@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "HIS-003-001",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel savant grec est célèbre pour le principe de la poussée exercée par un liquide sur un corps immergé ?",
+        "options": {
+          "A": "Pythagore",
+          "B": "Archimède",
+          "C": "Euclide",
+          "D": "Hippocrate"
+        },
+        "explanation": "Archimède a formulé le principe de la poussée d'Archimède, qui explique pourquoi un corps plongé dans un fluide subit une force vers le haut."
+      },
+      "en": {
+        "question": "Which Greek scholar is famous for the principle describing the upward force exerted by a fluid on an immersed body?",
+        "options": {
+          "A": "Pythagoras",
+          "B": "Archimedes",
+          "C": "Euclid",
+          "D": "Hippocrates"
+        },
+        "explanation": "Archimedes formulated the principle of buoyancy, explaining why a body immersed in a fluid experiences an upward force."
+      },
+      "es": {
+        "question": "¿Qué sabio griego es famoso por el principio que describe el empuje de un fluido sobre un cuerpo sumergido?",
+        "options": {
+          "A": "Pitágoras",
+          "B": "Arquímedes",
+          "C": "Euclides",
+          "D": "Hipócrates"
+        },
+        "explanation": "Arquímedes formuló el principio de flotación, que explica por qué un cuerpo sumergido en un fluido recibe una fuerza hacia arriba."
+      },
+      "pt": {
+        "question": "Qual sábio grego é famoso pelo princípio que descreve o empuxo exercido por um fluido sobre um corpo imerso?",
+        "options": {
+          "A": "Pitágoras",
+          "B": "Arquimedes",
+          "C": "Euclides",
+          "D": "Hipócrates"
+        },
+        "explanation": "Arquimedes formulou o princípio do empuxo, que explica por que um corpo imerso em um fluido sofre uma força para cima."
+      },
+      "ht": {
+        "question": "Ki savan grèk ki pi popilè pou prensip ki esplike fòs yon likid egzèse sou yon kò ki plonje ladan l?",
+        "options": {
+          "A": "Pitagò",
+          "B": "Achimèd",
+          "C": "Eklid",
+          "D": "Ipokrat"
+        },
+        "explanation": "Achimèd te fòmile prensip pouse Achimèd la, ki esplike poukisa yon kò ki plonje nan likid resevwa yon fòs anlè."
+      },
+      "de": {
+        "question": "Welcher griechische Gelehrte ist für das Prinzip des Auftriebs auf einen eingetauchten Körper bekannt?",
+        "options": {
+          "A": "Pythagoras",
+          "B": "Archimedes",
+          "C": "Euklid",
+          "D": "Hippokrates"
+        },
+        "explanation": "Archimedes formulierte das Auftriebsprinzip, das erklärt, warum ein eingetauchter Körper eine nach oben gerichtete Kraft erfährt."
+      },
+      "ar": {
+        "question": "أي عالم يوناني اشتهر بالمبدأ الذي يصف قوة دفع السائل لجسم مغمور فيه؟",
+        "options": {
+          "A": "فيثاغورس",
+          "B": "أرخميدس",
+          "C": "إقليدس",
+          "D": "أبقراط"
+        },
+        "explanation": "صاغ أرخميدس مبدأ الطفو الذي يفسر تعرض الجسم المغمور في مائع لقوة متجهة إلى أعلى."
+      },
+      "zh-CN": {
+        "question": "哪位希腊学者以描述液体对浸入其中物体的浮力原理而闻名？",
+        "options": {
+          "A": "毕达哥拉斯",
+          "B": "阿基米德",
+          "C": "欧几里得",
+          "D": "希波克拉底"
+        },
+        "explanation": "阿基米德提出了浮力原理，解释了浸入流体中的物体为何会受到向上的力。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-002",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel théorème de Pythagore relie les trois côtés d'un triangle rectangle ?",
+        "options": {
+          "A": "La somme des angles vaut 180 degrés",
+          "B": "Les trois côtés sont toujours égaux",
+          "C": "Le périmètre vaut deux fois l'aire",
+          "D": "Le carré de l'hypoténuse égale la somme des carrés des deux autres côtés"
+        },
+        "explanation": "Le théorème affirme que, dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés."
+      },
+      "en": {
+        "question": "Which theorem of Pythagoras relates the three sides of a right triangle?",
+        "options": {
+          "A": "The angles add up to 180 degrees",
+          "B": "All three sides are always equal",
+          "C": "The perimeter is twice the area",
+          "D": "The square of the hypotenuse equals the sum of the squares of the other two sides"
+        },
+        "explanation": "The theorem states that in a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides."
+      },
+      "es": {
+        "question": "¿Qué teorema de Pitágoras relaciona los tres lados de un triángulo rectángulo?",
+        "options": {
+          "A": "La suma de los ángulos es 180 grados",
+          "B": "Los tres lados siempre son iguales",
+          "C": "El perímetro es el doble del área",
+          "D": "El cuadrado de la hipotenusa es igual a la suma de los cuadrados de los otros dos lados"
+        },
+        "explanation": "El teorema afirma que, en un triángulo rectángulo, el cuadrado de la hipotenusa es igual a la suma de los cuadrados de los otros dos lados."
+      },
+      "pt": {
+        "question": "Qual teorema de Pitágoras relaciona os três lados de um triângulo retângulo?",
+        "options": {
+          "A": "A soma dos ângulos é 180 graus",
+          "B": "Os três lados são sempre iguais",
+          "C": "O perímetro é o dobro da área",
+          "D": "O quadrado da hipotenusa é igual à soma dos quadrados dos outros dois lados"
+        },
+        "explanation": "O teorema afirma que, em um triângulo retângulo, o quadrado da hipotenusa é igual à soma dos quadrados dos outros dois lados."
+      },
+      "ht": {
+        "question": "Ki teyorem Pitagò a ki montre relasyon ant twa kote yon triyang dwat?",
+        "options": {
+          "A": "Ang yo fè 180 degre an total",
+          "B": "Twa kote yo toujou egal",
+          "C": "Perimèt la se de fwa sipèfisi a",
+          "D": "Kare ipotenuz la egal ak sòm kare de lòt kote yo"
+        },
+        "explanation": "Teyorem nan di nan yon triyang dwat, kare ipotenuz la egal ak sòm kare de lòt kote yo."
+      },
+      "de": {
+        "question": "Welcher Satz des Pythagoras beschreibt die Beziehung zwischen den drei Seiten eines rechtwinkligen Dreiecks?",
+        "options": {
+          "A": "Die Winkel ergeben zusammen 180 Grad",
+          "B": "Alle drei Seiten sind immer gleich lang",
+          "C": "Der Umfang ist doppelt so groß wie die Fläche",
+          "D": "Das Quadrat der Hypotenuse entspricht der Summe der Quadrate der beiden anderen Seiten"
+        },
+        "explanation": "Der Satz besagt, dass in einem rechtwinkligen Dreieck das Quadrat der Hypotenuse der Summe der Quadrate der beiden anderen Seiten entspricht."
+      },
+      "ar": {
+        "question": "أي نظرية لفيثاغورس تربط بين أضلاع المثلث القائم الثلاثة؟",
+        "options": {
+          "A": "مجموع الزوايا يساوي 180 درجة",
+          "B": "الأضلاع الثلاثة متساوية دائمًا",
+          "C": "المحيط يساوي ضعف المساحة",
+          "D": "مربع الوتر يساوي مجموع مربعي الضلعين الآخرين"
+        },
+        "explanation": "تنص النظرية على أن مربع الوتر في المثلث القائم يساوي مجموع مربعي الضلعين الآخرين."
+      },
+      "zh-CN": {
+        "question": "毕达哥拉斯的哪个定理描述直角三角形三边之间的关系？",
+        "options": {
+          "A": "三个角之和为180度",
+          "B": "三条边总是相等",
+          "C": "周长等于面积的两倍",
+          "D": "斜边的平方等于另外两边平方之和"
+        },
+        "explanation": "该定理指出，在直角三角形中，斜边的平方等于另外两条边的平方之和。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-003",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel savant grec a estimé la circonférence de la Terre en comparant l'ombre du Soleil dans deux villes ?",
+        "options": {
+          "A": "Ératosthène",
+          "B": "Aristote",
+          "C": "Ptolémée",
+          "D": "Héron"
+        },
+        "explanation": "Ératosthène a utilisé la différence d'angle des ombres du Soleil à Syène et à Alexandrie pour estimer la circonférence terrestre."
+      },
+      "en": {
+        "question": "Which Greek scholar estimated Earth's circumference by comparing the Sun's shadow in two cities?",
+        "options": {
+          "A": "Eratosthenes",
+          "B": "Aristotle",
+          "C": "Ptolemy",
+          "D": "Hero"
+        },
+        "explanation": "Eratosthenes used the difference in the Sun's shadow angles at Syene and Alexandria to estimate Earth's circumference."
+      },
+      "es": {
+        "question": "¿Qué sabio griego estimó la circunferencia de la Tierra comparando la sombra del Sol en dos ciudades?",
+        "options": {
+          "A": "Eratóstenes",
+          "B": "Aristóteles",
+          "C": "Ptolomeo",
+          "D": "Herón"
+        },
+        "explanation": "Eratóstenes utilizó la diferencia en el ángulo de las sombras del Sol en Siena y Alejandría para estimar la circunferencia terrestre."
+      },
+      "pt": {
+        "question": "Qual sábio grego estimou a circunferência da Terra comparando a sombra do Sol em duas cidades?",
+        "options": {
+          "A": "Eratóstenes",
+          "B": "Aristóteles",
+          "C": "Ptolomeu",
+          "D": "Heron"
+        },
+        "explanation": "Eratóstenes usou a diferença dos ângulos das sombras do Sol em Siena e Alexandria para estimar a circunferência da Terra."
+      },
+      "ht": {
+        "question": "Ki savan grèk ki te estime sikonferans Latè lè li konpare lonbraj Solèy la nan de vil?",
+        "options": {
+          "A": "Eratostèn",
+          "B": "Aristòt",
+          "C": "Ptoleme",
+          "D": "Ewòn"
+        },
+        "explanation": "Eratostèn te sèvi ak diferans ang lonbraj Solèy la nan Syèn ak Aleksandri pou estime sikonferans Latè."
+      },
+      "de": {
+        "question": "Welcher griechische Gelehrte schätzte den Erdumfang durch den Vergleich von Sonnenschatten in zwei Städten?",
+        "options": {
+          "A": "Eratosthenes",
+          "B": "Aristoteles",
+          "C": "Ptolemäus",
+          "D": "Heron"
+        },
+        "explanation": "Eratosthenes nutzte den Unterschied der Sonnen-Schattenwinkel in Syene und Alexandria, um den Erdumfang zu schätzen."
+      },
+      "ar": {
+        "question": "أي عالم يوناني قدّر محيط الأرض بمقارنة ظل الشمس في مدينتين؟",
+        "options": {
+          "A": "إراتوستينس",
+          "B": "أرسطو",
+          "C": "بطليموس",
+          "D": "هيرون"
+        },
+        "explanation": "استخدم إراتوستينس اختلاف زوايا ظلال الشمس في أسوان والإسكندرية لتقدير محيط الأرض."
+      },
+      "zh-CN": {
+        "question": "哪位希腊学者通过比较两座城市的太阳影子估算了地球周长？",
+        "options": {
+          "A": "埃拉托色尼",
+          "B": "亚里士多德",
+          "C": "托勒密",
+          "D": "希罗"
+        },
+        "explanation": "埃拉托色尼利用锡耶纳和亚历山大城太阳影子角度的差异估算地球周长。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-004",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel médecin grec est souvent considéré comme une figure fondatrice de la médecine occidentale ?",
+        "options": {
+          "A": "Galien",
+          "B": "Avicenne",
+          "C": "Hippocrate",
+          "D": "Hérodote"
+        },
+        "explanation": "Hippocrate est associé à une approche de la médecine fondée sur l'observation des patients et l'étude des symptômes."
+      },
+      "en": {
+        "question": "Which Greek physician is often regarded as a founding figure of Western medicine?",
+        "options": {
+          "A": "Galen",
+          "B": "Avicenna",
+          "C": "Hippocrates",
+          "D": "Herodotus"
+        },
+        "explanation": "Hippocrates is associated with an approach to medicine based on observing patients and studying symptoms."
+      },
+      "es": {
+        "question": "¿Qué médico griego suele considerarse una figura fundadora de la medicina occidental?",
+        "options": {
+          "A": "Galeno",
+          "B": "Avicena",
+          "C": "Hipócrates",
+          "D": "Heródoto"
+        },
+        "explanation": "Hipócrates está asociado con un enfoque de la medicina basado en observar a los pacientes y estudiar los síntomas."
+      },
+      "pt": {
+        "question": "Qual médico grego é frequentemente considerado uma figura fundadora da medicina ocidental?",
+        "options": {
+          "A": "Galeno",
+          "B": "Avicena",
+          "C": "Hipócrates",
+          "D": "Heródoto"
+        },
+        "explanation": "Hipócrates está associado a uma abordagem da medicina baseada na observação dos pacientes e no estudo dos sintomas."
+      },
+      "ht": {
+        "question": "Ki doktè grèk yo souvan konsidere kòm youn nan fondatè medsin oksidantal la?",
+        "options": {
+          "A": "Galèn",
+          "B": "Avicen",
+          "C": "Ipokrat",
+          "D": "Ewodòt"
+        },
+        "explanation": "Yo asosye Ipokrat ak yon fason pratike medsin ki baze sou obsèvasyon pasyan yo ak etid sentòm yo."
+      },
+      "de": {
+        "question": "Welcher griechische Arzt gilt oft als eine Gründungsfigur der westlichen Medizin?",
+        "options": {
+          "A": "Galen",
+          "B": "Avicenna",
+          "C": "Hippokrates",
+          "D": "Herodot"
+        },
+        "explanation": "Hippokrates wird mit einem medizinischen Ansatz verbunden, der auf der Beobachtung von Patienten und der Untersuchung von Symptomen beruht."
+      },
+      "ar": {
+        "question": "أي طبيب يوناني يُعد غالبًا من الشخصيات المؤسسة للطب الغربي؟",
+        "options": {
+          "A": "جالينوس",
+          "B": "ابن سينا",
+          "C": "أبقراط",
+          "D": "هيرودوت"
+        },
+        "explanation": "يرتبط أبقراط بنهج طبي يعتمد على ملاحظة المرضى ودراسة الأعراض."
+      },
+      "zh-CN": {
+        "question": "哪位希腊医生常被视为西方医学的奠基人物之一？",
+        "options": {
+          "A": "盖伦",
+          "B": "阿维森纳",
+          "C": "希波克拉底",
+          "D": "希罗多德"
+        },
+        "explanation": "希波克拉底与一种基于观察病人和研究症状的医学方法相关联。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-005",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel mathématicien grec est connu pour son ouvrage Les Éléments ?",
+        "options": {
+          "A": "Euclide",
+          "B": "Archimède",
+          "C": "Ptolémée",
+          "D": "Héron"
+        },
+        "explanation": "Euclide a organisé des connaissances géométriques dans Les Éléments, un ouvrage qui a marqué l'enseignement des mathématiques pendant des siècles."
+      },
+      "en": {
+        "question": "Which Greek mathematician is known for his work Elements?",
+        "options": {
+          "A": "Euclid",
+          "B": "Archimedes",
+          "C": "Ptolemy",
+          "D": "Hero"
+        },
+        "explanation": "Euclid organized geometric knowledge in Elements, a work that influenced mathematics teaching for centuries."
+      },
+      "es": {
+        "question": "¿Qué matemático griego es conocido por su obra Elementos?",
+        "options": {
+          "A": "Euclides",
+          "B": "Arquímedes",
+          "C": "Ptolomeo",
+          "D": "Herón"
+        },
+        "explanation": "Euclides organizó conocimientos geométricos en Elementos, una obra que influyó en la enseñanza de las matemáticas durante siglos."
+      },
+      "pt": {
+        "question": "Qual matemático grego é conhecido por sua obra Elementos?",
+        "options": {
+          "A": "Euclides",
+          "B": "Arquimedes",
+          "C": "Ptolomeu",
+          "D": "Heron"
+        },
+        "explanation": "Euclides organizou conhecimentos geométricos em Elementos, obra que influenciou o ensino da matemática por séculos."
+      },
+      "ht": {
+        "question": "Ki matematisyen grèk ki konnen pou liv li ki rele Eleman yo?",
+        "options": {
+          "A": "Eklid",
+          "B": "Achimèd",
+          "C": "Ptoleme",
+          "D": "Ewòn"
+        },
+        "explanation": "Eklid te rasanble konesans jeyometri nan liv Eleman yo, yon liv ki te enfliyanse ansèyman matematik pandan plizyè syèk."
+      },
+      "de": {
+        "question": "Welcher griechische Mathematiker ist für sein Werk Elemente bekannt?",
+        "options": {
+          "A": "Euklid",
+          "B": "Archimedes",
+          "C": "Ptolemäus",
+          "D": "Heron"
+        },
+        "explanation": "Euklid ordnete geometrisches Wissen in den Elementen, einem Werk, das den Mathematikunterricht über Jahrhunderte prägte."
+      },
+      "ar": {
+        "question": "أي عالم رياضيات يوناني اشتهر بكتابه العناصر؟",
+        "options": {
+          "A": "إقليدس",
+          "B": "أرخميدس",
+          "C": "بطليموس",
+          "D": "هيرون"
+        },
+        "explanation": "نظّم إقليدس المعارف الهندسية في كتاب العناصر الذي أثّر في تعليم الرياضيات لقرون."
+      },
+      "zh-CN": {
+        "question": "哪位希腊数学家以著作《几何原本》闻名？",
+        "options": {
+          "A": "欧几里得",
+          "B": "阿基米德",
+          "C": "托勒密",
+          "D": "希罗"
+        },
+        "explanation": "欧几里得在《几何原本》中整理了几何知识，这部著作影响了数百年的数学教学。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-006",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel savant grec ancien est souvent associé à l'étude systématique des plantes ?",
+        "options": {
+          "A": "Ptolémée",
+          "B": "Hérodote",
+          "C": "Thalès",
+          "D": "Théophraste"
+        },
+        "explanation": "Théophraste a écrit des ouvrages importants sur les plantes et est souvent présenté comme l'un des fondateurs de la botanique."
+      },
+      "en": {
+        "question": "Which ancient Greek scholar is often associated with the systematic study of plants?",
+        "options": {
+          "A": "Ptolemy",
+          "B": "Herodotus",
+          "C": "Thales",
+          "D": "Theophrastus"
+        },
+        "explanation": "Theophrastus wrote important works about plants and is often described as one of the founders of botany."
+      },
+      "es": {
+        "question": "¿Qué sabio griego antiguo suele relacionarse con el estudio sistemático de las plantas?",
+        "options": {
+          "A": "Ptolomeo",
+          "B": "Heródoto",
+          "C": "Tales",
+          "D": "Teofrasto"
+        },
+        "explanation": "Teofrasto escribió obras importantes sobre las plantas y suele ser considerado uno de los fundadores de la botánica."
+      },
+      "pt": {
+        "question": "Qual sábio grego antigo é frequentemente associado ao estudo sistemático das plantas?",
+        "options": {
+          "A": "Ptolomeu",
+          "B": "Heródoto",
+          "C": "Tales",
+          "D": "Teofrasto"
+        },
+        "explanation": "Teofrasto escreveu obras importantes sobre plantas e é frequentemente considerado um dos fundadores da botânica."
+      },
+      "ht": {
+        "question": "Ki savan grèk nan tan lontan yo asosye ak etid sistematik plant yo?",
+        "options": {
+          "A": "Ptoleme",
+          "B": "Ewodòt",
+          "C": "Tales",
+          "D": "Teofrast"
+        },
+        "explanation": "Teofrast te ekri liv enpòtan sou plant, epi yo souvan konsidere l kòm youn nan fondatè botanik."
+      },
+      "de": {
+        "question": "Welcher antike griechische Gelehrte wird oft mit der systematischen Pflanzenkunde verbunden?",
+        "options": {
+          "A": "Ptolemäus",
+          "B": "Herodot",
+          "C": "Thales",
+          "D": "Theophrast"
+        },
+        "explanation": "Theophrast verfasste wichtige Werke über Pflanzen und gilt oft als einer der Begründer der Botanik."
+      },
+      "ar": {
+        "question": "أي عالم يوناني قديم ارتبط غالبًا بالدراسة المنهجية للنباتات؟",
+        "options": {
+          "A": "بطليموس",
+          "B": "هيرودوت",
+          "C": "طاليس",
+          "D": "ثيوفراستوس"
+        },
+        "explanation": "كتب ثيوفراستوس مؤلفات مهمة عن النباتات ويُعد غالبًا من مؤسسي علم النبات."
+      },
+      "zh-CN": {
+        "question": "哪位古希腊学者常与植物的系统研究联系在一起？",
+        "options": {
+          "A": "托勒密",
+          "B": "希罗多德",
+          "C": "泰勒斯",
+          "D": "泰奥弗拉斯托斯"
+        },
+        "explanation": "泰奥弗拉斯托斯撰写了重要的植物学著作，常被视为植物学的奠基者之一。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-007",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel astronome antique a écrit l'Almageste et défendu un modèle géocentrique ?",
+        "options": {
+          "A": "Ptolémée",
+          "B": "Aristote",
+          "C": "Ératosthène",
+          "D": "Pythagore"
+        },
+        "explanation": "Ptolémée a présenté dans l'Almageste un système astronomique géocentrique qui a influencé l'astronomie pendant de nombreux siècles."
+      },
+      "en": {
+        "question": "Which ancient astronomer wrote the Almagest and supported a geocentric model?",
+        "options": {
+          "A": "Ptolemy",
+          "B": "Aristotle",
+          "C": "Eratosthenes",
+          "D": "Pythagoras"
+        },
+        "explanation": "In the Almagest, Ptolemy presented a geocentric astronomical system that influenced astronomy for many centuries."
+      },
+      "es": {
+        "question": "¿Qué astrónomo antiguo escribió el Almagesto y defendió un modelo geocéntrico?",
+        "options": {
+          "A": "Ptolomeo",
+          "B": "Aristóteles",
+          "C": "Eratóstenes",
+          "D": "Pitágoras"
+        },
+        "explanation": "En el Almagesto, Ptolomeo presentó un sistema astronómico geocéntrico que influyó en la astronomía durante muchos siglos."
+      },
+      "pt": {
+        "question": "Qual astrônomo antigo escreveu o Almagesto e defendeu um modelo geocêntrico?",
+        "options": {
+          "A": "Ptolomeu",
+          "B": "Aristóteles",
+          "C": "Eratóstenes",
+          "D": "Pitágoras"
+        },
+        "explanation": "No Almagesto, Ptolomeu apresentou um sistema astronômico geocêntrico que influenciou a astronomia por muitos séculos."
+      },
+      "ht": {
+        "question": "Ki astwonòm nan tan lontan ki te ekri Almagest la epi ki te soutni modèl jeosantrik la?",
+        "options": {
+          "A": "Ptoleme",
+          "B": "Aristòt",
+          "C": "Eratostèn",
+          "D": "Pitagò"
+        },
+        "explanation": "Nan Almagest la, Ptoleme te prezante yon sistèm astwonomi ki mete Latè nan sant la, e sistèm sa a te enfliyanse astwonomi pandan anpil syèk."
+      },
+      "de": {
+        "question": "Welcher antike Astronom schrieb den Almagest und vertrat ein geozentrisches Modell?",
+        "options": {
+          "A": "Ptolemäus",
+          "B": "Aristoteles",
+          "C": "Eratosthenes",
+          "D": "Pythagoras"
+        },
+        "explanation": "Im Almagest stellte Ptolemäus ein geozentrisches astronomisches System vor, das die Astronomie über viele Jahrhunderte beeinflusste."
+      },
+      "ar": {
+        "question": "أي فلكي قديم ألّف المجسطي ودافع عن نموذج مركزية الأرض؟",
+        "options": {
+          "A": "بطليموس",
+          "B": "أرسطو",
+          "C": "إراتوستينس",
+          "D": "فيثاغورس"
+        },
+        "explanation": "عرض بطليموس في المجسطي نظامًا فلكيًا يجعل الأرض مركز الكون، وقد أثّر في علم الفلك لقرون عديدة."
+      },
+      "zh-CN": {
+        "question": "哪位古代天文学家撰写了《天文学大成》并支持地心模型？",
+        "options": {
+          "A": "托勒密",
+          "B": "亚里士多德",
+          "C": "埃拉托色尼",
+          "D": "毕达哥拉斯"
+        },
+        "explanation": "托勒密在《天文学大成》中提出了地心天文学体系，该体系影响了天文学许多世纪。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-008",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel phénomène céleste les astronomes mayas observaient-ils avec une attention particulière pour établir leurs calendriers ?",
+        "options": {
+          "A": "Les anneaux de Saturne",
+          "B": "Les aurores polaires",
+          "C": "Les mouvements de Vénus",
+          "D": "Les lunes de Mars"
+        },
+        "explanation": "Les Mayas suivaient notamment le cycle de Vénus, dont les mouvements occupaient une place importante dans leurs observations astronomiques et leurs calendriers."
+      },
+      "en": {
+        "question": "Which celestial phenomenon did Maya astronomers carefully observe when developing their calendars?",
+        "options": {
+          "A": "Saturn's rings",
+          "B": "The polar auroras",
+          "C": "The movements of Venus",
+          "D": "The moons of Mars"
+        },
+        "explanation": "The Maya closely tracked the cycle of Venus, whose movements were important in their astronomical observations and calendars."
+      },
+      "es": {
+        "question": "¿Qué fenómeno celeste observaban atentamente los astrónomos mayas para elaborar sus calendarios?",
+        "options": {
+          "A": "Los anillos de Saturno",
+          "B": "Las auroras polares",
+          "C": "Los movimientos de Venus",
+          "D": "Las lunas de Marte"
+        },
+        "explanation": "Los mayas seguían especialmente el ciclo de Venus, cuyos movimientos eran importantes en sus observaciones astronómicas y calendarios."
+      },
+      "pt": {
+        "question": "Que fenômeno celeste os astrônomos maias observavam atentamente para elaborar seus calendários?",
+        "options": {
+          "A": "Os anéis de Saturno",
+          "B": "As auroras polares",
+          "C": "Os movimentos de Vênus",
+          "D": "As luas de Marte"
+        },
+        "explanation": "Os maias acompanhavam especialmente o ciclo de Vênus, cujos movimentos eram importantes em suas observações astronômicas e calendários."
+      },
+      "ht": {
+        "question": "Ki fenomèn nan syèl la astwonòm Maya yo te obsève ak anpil atansyon pou prepare kalandriye yo?",
+        "options": {
+          "A": "Bag Satin",
+          "B": "Limyè polè yo",
+          "C": "Mouvman Venis",
+          "D": "Lalin Mas yo"
+        },
+        "explanation": "Maya yo te suiv sik Venis la, paske mouvman planèt sa a te enpòtan nan obsèvasyon astwonomi ak kalandriye yo."
+      },
+      "de": {
+        "question": "Welches Himmelsphänomen beobachteten Maya-Astronomen besonders genau für ihre Kalender?",
+        "options": {
+          "A": "Die Saturnringe",
+          "B": "Die Polarlichter",
+          "C": "Die Bewegungen der Venus",
+          "D": "Die Monde des Mars"
+        },
+        "explanation": "Die Maya verfolgten besonders den Zyklus der Venus, deren Bewegungen für ihre astronomischen Beobachtungen und Kalender wichtig waren."
+      },
+      "ar": {
+        "question": "أي ظاهرة سماوية راقبها فلكيو المايا بعناية عند إعداد تقاويمهم؟",
+        "options": {
+          "A": "حلقات زحل",
+          "B": "الشفق القطبي",
+          "C": "حركات كوكب الزهرة",
+          "D": "أقمار المريخ"
+        },
+        "explanation": "تابع المايا دورة كوكب الزهرة، إذ كانت حركاته مهمة في رصدهم الفلكي وتقويماتهم."
+      },
+      "zh-CN": {
+        "question": "玛雅天文学家在制定历法时特别仔细观察哪种天体现象？",
+        "options": {
+          "A": "土星环",
+          "B": "极光",
+          "C": "金星的运行",
+          "D": "火星的卫星"
+        },
+        "explanation": "玛雅人特别追踪金星的周期，因为金星的运行在他们的天文观测和历法中十分重要。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-009",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel instrument ancien permettait de mesurer la hauteur des astres au-dessus de l'horizon ?",
+        "options": {
+          "A": "La boussole",
+          "B": "Le thermomètre",
+          "C": "Le microscope",
+          "D": "L'astrolabe"
+        },
+        "explanation": "L'astrolabe était un instrument astronomique utilisé pour mesurer la position et la hauteur apparente des astres."
+      },
+      "en": {
+        "question": "Which ancient instrument was used to measure the altitude of celestial bodies above the horizon?",
+        "options": {
+          "A": "The compass",
+          "B": "The thermometer",
+          "C": "The microscope",
+          "D": "The astrolabe"
+        },
+        "explanation": "The astrolabe was an astronomical instrument used to measure the position and apparent altitude of celestial bodies."
+      },
+      "es": {
+        "question": "¿Qué instrumento antiguo permitía medir la altura de los astros sobre el horizonte?",
+        "options": {
+          "A": "La brújula",
+          "B": "El termómetro",
+          "C": "El microscopio",
+          "D": "El astrolabio"
+        },
+        "explanation": "El astrolabio era un instrumento astronómico utilizado para medir la posición y la altura aparente de los astros."
+      },
+      "pt": {
+        "question": "Que instrumento antigo permitia medir a altura dos astros acima do horizonte?",
+        "options": {
+          "A": "A bússola",
+          "B": "O termômetro",
+          "C": "O microscópio",
+          "D": "O astrolábio"
+        },
+        "explanation": "O astrolábio era um instrumento astronômico usado para medir a posição e a altura aparente dos astros."
+      },
+      "ht": {
+        "question": "Ki ansyen enstriman ki te pèmèt moun mezire wotè zetwal oswa lòt ast nan syèl la anlè orizon an?",
+        "options": {
+          "A": "Bousòl",
+          "B": "Tèmomèt",
+          "C": "Mikwoskòp",
+          "D": "Astwolab"
+        },
+        "explanation": "Astwolab la se te yon enstriman astwonomi yo te sèvi pou mezire pozisyon ak wotè ast ki nan syèl la."
+      },
+      "de": {
+        "question": "Mit welchem antiken Instrument konnte die Höhe von Himmelskörpern über dem Horizont gemessen werden?",
+        "options": {
+          "A": "Der Kompass",
+          "B": "Das Thermometer",
+          "C": "Das Mikroskop",
+          "D": "Das Astrolabium"
+        },
+        "explanation": "Das Astrolabium war ein astronomisches Instrument zur Messung der Position und scheinbaren Höhe von Himmelskörpern."
+      },
+      "ar": {
+        "question": "أي أداة قديمة استُخدمت لقياس ارتفاع الأجرام السماوية فوق الأفق؟",
+        "options": {
+          "A": "البوصلة",
+          "B": "مقياس الحرارة",
+          "C": "المجهر",
+          "D": "الإسطرلاب"
+        },
+        "explanation": "كان الإسطرلاب أداة فلكية تُستخدم لقياس مواقع الأجرام السماوية وارتفاعها الظاهري."
+      },
+      "zh-CN": {
+        "question": "哪种古代仪器可以测量天体在地平线以上的高度？",
+        "options": {
+          "A": "指南针",
+          "B": "温度计",
+          "C": "显微镜",
+          "D": "星盘"
+        },
+        "explanation": "星盘是一种天文仪器，用于测量天体的位置和视高度。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-010",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel penseur grec de l'Antiquité a proposé que la Terre tourne autour du Soleil ?",
+        "options": {
+          "A": "Aristarque de Samos",
+          "B": "Ptolémée",
+          "C": "Hérodote",
+          "D": "Hippocrate"
+        },
+        "explanation": "Aristarque de Samos a défendu très tôt une hypothèse héliocentrique, selon laquelle la Terre et les autres planètes tournent autour du Soleil."
+      },
+      "en": {
+        "question": "Which ancient Greek thinker proposed that Earth revolves around the Sun?",
+        "options": {
+          "A": "Aristarchus of Samos",
+          "B": "Ptolemy",
+          "C": "Herodotus",
+          "D": "Hippocrates"
+        },
+        "explanation": "Aristarchus of Samos argued early for a heliocentric idea in which Earth and the other planets revolve around the Sun."
+      },
+      "es": {
+        "question": "¿Qué pensador griego de la Antigüedad propuso que la Tierra gira alrededor del Sol?",
+        "options": {
+          "A": "Aristarco de Samos",
+          "B": "Ptolomeo",
+          "C": "Heródoto",
+          "D": "Hipócrates"
+        },
+        "explanation": "Aristarco de Samos defendió tempranamente una hipótesis heliocéntrica según la cual la Tierra y los demás planetas giran alrededor del Sol."
+      },
+      "pt": {
+        "question": "Qual pensador grego da Antiguidade propôs que a Terra gira em torno do Sol?",
+        "options": {
+          "A": "Aristarco de Samos",
+          "B": "Ptolomeu",
+          "C": "Heródoto",
+          "D": "Hipócrates"
+        },
+        "explanation": "Aristarco de Samos defendeu cedo uma hipótese heliocêntrica segundo a qual a Terra e os outros planetas giram em torno do Sol."
+      },
+      "ht": {
+        "question": "Ki pansè grèk nan tan lontan ki te pwopoze Latè ap vire toutotou Solèy la?",
+        "options": {
+          "A": "Aristak Samòs",
+          "B": "Ptoleme",
+          "C": "Ewodòt",
+          "D": "Ipokrat"
+        },
+        "explanation": "Aristak Samòs te defann yon lide elyosantrik byen bonè: Latè ak lòt planèt yo vire toutotou Solèy la."
+      },
+      "de": {
+        "question": "Welcher antike griechische Denker schlug vor, dass die Erde um die Sonne kreist?",
+        "options": {
+          "A": "Aristarch von Samos",
+          "B": "Ptolemäus",
+          "C": "Herodot",
+          "D": "Hippokrates"
+        },
+        "explanation": "Aristarch von Samos vertrat früh eine heliozentrische Vorstellung, nach der die Erde und andere Planeten die Sonne umkreisen."
+      },
+      "ar": {
+        "question": "أي مفكر يوناني قديم اقترح أن الأرض تدور حول الشمس؟",
+        "options": {
+          "A": "أريستارخوس الساموسي",
+          "B": "بطليموس",
+          "C": "هيرودوت",
+          "D": "أبقراط"
+        },
+        "explanation": "دافع أريستارخوس الساموسي مبكرًا عن تصور لمركزية الشمس، حيث تدور الأرض والكواكب الأخرى حول الشمس."
+      },
+      "zh-CN": {
+        "question": "哪位古希腊思想家提出地球围绕太阳运行？",
+        "options": {
+          "A": "萨摩斯的阿里斯塔克",
+          "B": "托勒密",
+          "C": "希罗多德",
+          "D": "希波克拉底"
+        },
+        "explanation": "萨摩斯的阿里斯塔克很早就提出日心观点，认为地球和其他行星围绕太阳运行。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-011",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle science étudie la structure, les roches et l'histoire physique de la Terre ?",
+        "options": {
+          "A": "L'astronomie",
+          "B": "La botanique",
+          "C": "La géologie",
+          "D": "La linguistique"
+        },
+        "explanation": "La géologie étudie la composition, la structure et l'évolution physique de la Terre."
+      },
+      "en": {
+        "question": "Which science studies Earth's structure, rocks, and physical history?",
+        "options": {
+          "A": "Astronomy",
+          "B": "Botany",
+          "C": "Geology",
+          "D": "Linguistics"
+        },
+        "explanation": "Geology studies Earth's composition, structure, and physical development."
+      },
+      "es": {
+        "question": "¿Qué ciencia estudia la estructura, las rocas y la historia física de la Tierra?",
+        "options": {
+          "A": "La astronomía",
+          "B": "La botánica",
+          "C": "La geología",
+          "D": "La lingüística"
+        },
+        "explanation": "La geología estudia la composición, la estructura y la evolución física de la Tierra."
+      },
+      "pt": {
+        "question": "Qual ciência estuda a estrutura, as rochas e a história física da Terra?",
+        "options": {
+          "A": "Astronomia",
+          "B": "Botânica",
+          "C": "Geologia",
+          "D": "Linguística"
+        },
+        "explanation": "A geologia estuda a composição, a estrutura e a evolução física da Terra."
+      },
+      "ht": {
+        "question": "Ki syans ki etidye estrikti Latè, wòch li yo ak istwa fizik li?",
+        "options": {
+          "A": "Astwonomi",
+          "B": "Botanik",
+          "C": "Jewoloji",
+          "D": "Lengwistik"
+        },
+        "explanation": "Jewoloji etidye konpozisyon, estrikti ak evolisyon fizik Latè."
+      },
+      "de": {
+        "question": "Welche Wissenschaft untersucht den Aufbau, die Gesteine und die physische Geschichte der Erde?",
+        "options": {
+          "A": "Astronomie",
+          "B": "Botanik",
+          "C": "Geologie",
+          "D": "Linguistik"
+        },
+        "explanation": "Die Geologie untersucht Zusammensetzung, Aufbau und physische Entwicklung der Erde."
+      },
+      "ar": {
+        "question": "أي علم يدرس بنية الأرض وصخورها وتاريخها الطبيعي؟",
+        "options": {
+          "A": "علم الفلك",
+          "B": "علم النبات",
+          "C": "علم الجيولوجيا",
+          "D": "علم اللغويات"
+        },
+        "explanation": "يدرس علم الجيولوجيا تركيب الأرض وبنيتها وتطورها الطبيعي."
+      },
+      "zh-CN": {
+        "question": "哪门科学研究地球的结构、岩石和自然历史？",
+        "options": {
+          "A": "天文学",
+          "B": "植物学",
+          "C": "地质学",
+          "D": "语言学"
+        },
+        "explanation": "地质学研究地球的组成、结构和自然演变。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-012",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel savant grec est célèbre pour avoir étudié les leviers et formulé une règle sur leur équilibre ?",
+        "options": {
+          "A": "Euclide",
+          "B": "Archimède",
+          "C": "Ptolémée",
+          "D": "Théophraste"
+        },
+        "explanation": "Archimède a étudié les leviers et leur équilibre. La tradition lui attribue la formule célèbre sur le pouvoir du levier."
+      },
+      "en": {
+        "question": "Which Greek scholar is famous for studying levers and formulating a rule about their balance?",
+        "options": {
+          "A": "Euclid",
+          "B": "Archimedes",
+          "C": "Ptolemy",
+          "D": "Theophrastus"
+        },
+        "explanation": "Archimedes studied levers and their balance. Tradition attributes to him a famous statement about the power of the lever."
+      },
+      "es": {
+        "question": "¿Qué sabio griego es famoso por estudiar las palancas y formular una regla sobre su equilibrio?",
+        "options": {
+          "A": "Euclides",
+          "B": "Arquímedes",
+          "C": "Ptolomeo",
+          "D": "Teofrasto"
+        },
+        "explanation": "Arquímedes estudió las palancas y su equilibrio. La tradición le atribuye una célebre frase sobre el poder de la palanca."
+      },
+      "pt": {
+        "question": "Qual sábio grego é famoso por estudar alavancas e formular uma regra sobre seu equilíbrio?",
+        "options": {
+          "A": "Euclides",
+          "B": "Arquimedes",
+          "C": "Ptolomeu",
+          "D": "Teofrasto"
+        },
+        "explanation": "Arquimedes estudou as alavancas e seu equilíbrio. A tradição lhe atribui uma frase famosa sobre o poder da alavanca."
+      },
+      "ht": {
+        "question": "Ki savan grèk ki te etidye levye yo epi ki te bay yon règ sou ekilib yo?",
+        "options": {
+          "A": "Eklid",
+          "B": "Achimèd",
+          "C": "Ptoleme",
+          "D": "Teofrast"
+        },
+        "explanation": "Achimèd te etidye levye ak ekilib yo. Tradisyon an asosye avè l yon pawòl popilè sou fòs levye a."
+      },
+      "de": {
+        "question": "Welcher griechische Gelehrte untersuchte Hebel und formulierte eine Regel zu ihrem Gleichgewicht?",
+        "options": {
+          "A": "Euklid",
+          "B": "Archimedes",
+          "C": "Ptolemäus",
+          "D": "Theophrast"
+        },
+        "explanation": "Archimedes untersuchte Hebel und ihr Gleichgewicht. Ihm wird traditionell ein berühmter Ausspruch über die Kraft des Hebels zugeschrieben."
+      },
+      "ar": {
+        "question": "أي عالم يوناني اشتهر بدراسة الروافع ووضع قاعدة لاتزانها؟",
+        "options": {
+          "A": "إقليدس",
+          "B": "أرخميدس",
+          "C": "بطليموس",
+          "D": "ثيوفراستوس"
+        },
+        "explanation": "درس أرخميدس الروافع واتزانها، وتنسب إليه المقولة الشهيرة عن قوة الرافعة."
+      },
+      "zh-CN": {
+        "question": "哪位希腊学者以研究杠杆并提出杠杆平衡定律而闻名？",
+        "options": {
+          "A": "欧几里得",
+          "B": "阿基米德",
+          "C": "托勒密",
+          "D": "泰奥弗拉斯托斯"
+        },
+        "explanation": "阿基米德研究了杠杆及其平衡。传统上，人们将关于杠杆力量的著名说法归于他。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-013",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle civilisation ancienne a développé un système de numération vigésimal utilisant un symbole pour le zéro ?",
+        "options": {
+          "A": "La civilisation maya",
+          "B": "La civilisation romaine",
+          "C": "La civilisation phénicienne",
+          "D": "La civilisation perse"
+        },
+        "explanation": "Les Mayas ont développé un système de numération en base vingt dans lequel le zéro occupait une place importante."
+      },
+      "en": {
+        "question": "Which ancient civilization developed a vigesimal number system using a symbol for zero?",
+        "options": {
+          "A": "The Maya civilization",
+          "B": "The Roman civilization",
+          "C": "The Phoenician civilization",
+          "D": "The Persian civilization"
+        },
+        "explanation": "The Maya developed a base-twenty number system in which zero played an important role."
+      },
+      "es": {
+        "question": "¿Qué civilización antigua desarrolló un sistema de numeración vigesimal que utilizaba un símbolo para el cero?",
+        "options": {
+          "A": "La civilización maya",
+          "B": "La civilización romana",
+          "C": "La civilización fenicia",
+          "D": "La civilización persa"
+        },
+        "explanation": "Los mayas desarrollaron un sistema de numeración de base veinte en el que el cero tenía un papel importante."
+      },
+      "pt": {
+        "question": "Qual civilização antiga desenvolveu um sistema de numeração vigesimal que utilizava um símbolo para o zero?",
+        "options": {
+          "A": "A civilização maia",
+          "B": "A civilização romana",
+          "C": "A civilização fenícia",
+          "D": "A civilização persa"
+        },
+        "explanation": "Os maias desenvolveram um sistema de numeração de base vinte no qual o zero tinha um papel importante."
+      },
+      "ht": {
+        "question": "Ki ansyen sivilizasyon ki te devlope yon sistèm nimerasyon ki baze sou ven epi ki te sèvi ak yon senbòl pou zewo?",
+        "options": {
+          "A": "Sivilizasyon Maya a",
+          "B": "Sivilizasyon women an",
+          "C": "Sivilizasyon Fenisyen an",
+          "D": "Sivilizasyon Pès la"
+        },
+        "explanation": "Maya yo te devlope yon sistèm nimerasyon ki baze sou ven, kote zewo te gen yon wòl enpòtan."
+      },
+      "de": {
+        "question": "Welche antike Zivilisation entwickelte ein Zwanzigersystem mit einem Symbol für die Null?",
+        "options": {
+          "A": "Die Maya-Zivilisation",
+          "B": "Die römische Zivilisation",
+          "C": "Die phönizische Zivilisation",
+          "D": "Die persische Zivilisation"
+        },
+        "explanation": "Die Maya entwickelten ein Zahlensystem zur Basis zwanzig, in dem die Null eine wichtige Rolle spielte."
+      },
+      "ar": {
+        "question": "أي حضارة قديمة طورت نظامًا عدديًا أساسه عشرون واستخدمت رمزًا للصفر؟",
+        "options": {
+          "A": "حضارة المايا",
+          "B": "الحضارة الرومانية",
+          "C": "الحضارة الفينيقية",
+          "D": "الحضارة الفارسية"
+        },
+        "explanation": "طوّر المايا نظامًا عدديًا أساسه عشرون، وكان للصفر فيه دور مهم."
+      },
+      "zh-CN": {
+        "question": "哪个古代文明发展了使用零符号的二十进制数字系统？",
+        "options": {
+          "A": "玛雅文明",
+          "B": "罗马文明",
+          "C": "腓尼基文明",
+          "D": "波斯文明"
+        },
+        "explanation": "玛雅人发展了以二十为底的数字系统，零在其中发挥了重要作用。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-014",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel mathématicien indien du VIIe siècle a formulé des règles de calcul concernant le zéro et les nombres négatifs ?",
+        "options": {
+          "A": "Aryabhata",
+          "B": "Brahmagupta",
+          "C": "Euclide",
+          "D": "Ptolémée"
+        },
+        "explanation": "Brahmagupta a formulé des règles arithmétiques concernant le zéro et les nombres négatifs dans son traité mathématique."
+      },
+      "en": {
+        "question": "Which 7th-century Indian mathematician formulated arithmetic rules involving zero and negative numbers?",
+        "options": {
+          "A": "Aryabhata",
+          "B": "Brahmagupta",
+          "C": "Euclid",
+          "D": "Ptolemy"
+        },
+        "explanation": "Brahmagupta formulated arithmetic rules involving zero and negative numbers in his mathematical treatise."
+      },
+      "es": {
+        "question": "¿Qué matemático indio del siglo VII formuló reglas de cálculo relacionadas con el cero y los números negativos?",
+        "options": {
+          "A": "Aryabhata",
+          "B": "Brahmagupta",
+          "C": "Euclides",
+          "D": "Ptolomeo"
+        },
+        "explanation": "Brahmagupta formuló reglas aritméticas relacionadas con el cero y los números negativos en su tratado matemático."
+      },
+      "pt": {
+        "question": "Qual matemático indiano do século VII formulou regras de cálculo envolvendo o zero e os números negativos?",
+        "options": {
+          "A": "Aryabhata",
+          "B": "Brahmagupta",
+          "C": "Euclides",
+          "D": "Ptolomeu"
+        },
+        "explanation": "Brahmagupta formulou regras aritméticas envolvendo o zero e os números negativos em seu tratado matemático."
+      },
+      "ht": {
+        "question": "Ki matematisyen Endyen nan 7yèm syèk la ki te bay règ kalkil sou zewo ak chif negatif?",
+        "options": {
+          "A": "Aryabhata",
+          "B": "Brahmagupta",
+          "C": "Eklid",
+          "D": "Ptoleme"
+        },
+        "explanation": "Brahmagupta te bay règ matematik sou kalkil ki sèvi ak zewo ak chif negatif."
+      },
+      "de": {
+        "question": "Welcher indische Mathematiker des 7. Jahrhunderts formulierte Rechenregeln für Null und negative Zahlen?",
+        "options": {
+          "A": "Aryabhata",
+          "B": "Brahmagupta",
+          "C": "Euklid",
+          "D": "Ptolemäus"
+        },
+        "explanation": "Brahmagupta formulierte in seiner mathematischen Abhandlung Rechenregeln für Null und negative Zahlen."
+      },
+      "ar": {
+        "question": "أي عالم رياضيات هندي في القرن السابع وضع قواعد حسابية تتعلق بالصفر والأعداد السالبة؟",
+        "options": {
+          "A": "أريابهاتا",
+          "B": "براهماجوبتا",
+          "C": "إقليدس",
+          "D": "بطليموس"
+        },
+        "explanation": "وضع براهماجوبتا في مؤلفه الرياضي قواعد حسابية تتعلق بالصفر والأعداد السالبة."
+      },
+      "zh-CN": {
+        "question": "哪位七世纪印度数学家提出了涉及零和负数的运算规则？",
+        "options": {
+          "A": "阿耶波多",
+          "B": "婆罗摩笈多",
+          "C": "欧几里得",
+          "D": "托勒密"
+        },
+        "explanation": "婆罗摩笈多在数学论著中提出了涉及零和负数的运算规则。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-015",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel philosophe grec est connu pour ses observations et ses écrits sur les animaux ?",
+        "options": {
+          "A": "Socrate",
+          "B": "Platon",
+          "C": "Aristote",
+          "D": "Épicure"
+        },
+        "explanation": "Aristote a étudié de nombreuses espèces animales et a écrit des ouvrages importants sur leur classification et leur comportement."
+      },
+      "en": {
+        "question": "Which Greek philosopher is known for his observations and writings about animals?",
+        "options": {
+          "A": "Socrates",
+          "B": "Plato",
+          "C": "Aristotle",
+          "D": "Epicurus"
+        },
+        "explanation": "Aristotle studied many animal species and wrote important works about their classification and behavior."
+      },
+      "es": {
+        "question": "¿Qué filósofo griego es conocido por sus observaciones y escritos sobre los animales?",
+        "options": {
+          "A": "Sócrates",
+          "B": "Platón",
+          "C": "Aristóteles",
+          "D": "Epicuro"
+        },
+        "explanation": "Aristóteles estudió numerosas especies animales y escribió obras importantes sobre su clasificación y comportamiento."
+      },
+      "pt": {
+        "question": "Qual filósofo grego é conhecido por suas observações e escritos sobre os animais?",
+        "options": {
+          "A": "Sócrates",
+          "B": "Platão",
+          "C": "Aristóteles",
+          "D": "Epicuro"
+        },
+        "explanation": "Aristóteles estudou muitas espécies animais e escreveu obras importantes sobre sua classificação e comportamento."
+      },
+      "ht": {
+        "question": "Ki filozòf grèk ki konnen pou obsèvasyon ak ekriti li sou bèt yo?",
+        "options": {
+          "A": "Sokrat",
+          "B": "Platon",
+          "C": "Aristòt",
+          "D": "Epikou"
+        },
+        "explanation": "Aristòt te etidye anpil espès bèt epi li te ekri liv enpòtan sou klasifikasyon ak konpòtman yo."
+      },
+      "de": {
+        "question": "Welcher griechische Philosoph ist für seine Beobachtungen und Schriften über Tiere bekannt?",
+        "options": {
+          "A": "Sokrates",
+          "B": "Platon",
+          "C": "Aristoteles",
+          "D": "Epikur"
+        },
+        "explanation": "Aristoteles untersuchte viele Tierarten und verfasste wichtige Werke über ihre Einteilung und ihr Verhalten."
+      },
+      "ar": {
+        "question": "أي فيلسوف يوناني اشتهر بملاحظاته وكتاباته عن الحيوانات؟",
+        "options": {
+          "A": "سقراط",
+          "B": "أفلاطون",
+          "C": "أرسطو",
+          "D": "أبيقور"
+        },
+        "explanation": "درس أرسطو أنواعًا كثيرة من الحيوانات وكتب مؤلفات مهمة عن تصنيفها وسلوكها."
+      },
+      "zh-CN": {
+        "question": "哪位希腊哲学家以观察动物和撰写相关著作而闻名？",
+        "options": {
+          "A": "苏格拉底",
+          "B": "柏拉图",
+          "C": "亚里士多德",
+          "D": "伊壁鸠鲁"
+        },
+        "explanation": "亚里士多德研究了许多动物种类，并撰写了有关动物分类和行为的重要著作。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-016",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel domaine scientifique étudie les êtres vivants, comme les plantes et les animaux ?",
+        "options": {
+          "A": "L'astronomie",
+          "B": "La géologie",
+          "C": "La géométrie",
+          "D": "La biologie"
+        },
+        "explanation": "La biologie est la science qui étudie les êtres vivants et leurs fonctions."
+      },
+      "en": {
+        "question": "Which scientific field studies living things, such as plants and animals?",
+        "options": {
+          "A": "Astronomy",
+          "B": "Geology",
+          "C": "Geometry",
+          "D": "Biology"
+        },
+        "explanation": "Biology is the science that studies living organisms and their functions."
+      },
+      "es": {
+        "question": "¿Qué campo científico estudia los seres vivos, como las plantas y los animales?",
+        "options": {
+          "A": "La astronomía",
+          "B": "La geología",
+          "C": "La geometría",
+          "D": "La biología"
+        },
+        "explanation": "La biología es la ciencia que estudia los seres vivos y sus funciones."
+      },
+      "pt": {
+        "question": "Qual área científica estuda os seres vivos, como plantas e animais?",
+        "options": {
+          "A": "Astronomia",
+          "B": "Geologia",
+          "C": "Geometria",
+          "D": "Biologia"
+        },
+        "explanation": "A biologia é a ciência que estuda os seres vivos e suas funções."
+      },
+      "ht": {
+        "question": "Ki domèn syantifik ki etidye èt vivan yo, tankou plant ak bèt?",
+        "options": {
+          "A": "Astwonomi",
+          "B": "Jewoloji",
+          "C": "Jewometri",
+          "D": "Byoloji"
+        },
+        "explanation": "Byoloji se syans ki etidye èt vivan yo ak fonksyon yo."
+      },
+      "de": {
+        "question": "Welches Wissenschaftsgebiet untersucht Lebewesen wie Pflanzen und Tiere?",
+        "options": {
+          "A": "Astronomie",
+          "B": "Geologie",
+          "C": "Geometrie",
+          "D": "Biologie"
+        },
+        "explanation": "Biologie ist die Wissenschaft, die Lebewesen und ihre Funktionen untersucht."
+      },
+      "ar": {
+        "question": "أي مجال علمي يدرس الكائنات الحية مثل النباتات والحيوانات؟",
+        "options": {
+          "A": "علم الفلك",
+          "B": "علم الجيولوجيا",
+          "C": "علم الهندسة",
+          "D": "علم الأحياء"
+        },
+        "explanation": "علم الأحياء هو العلم الذي يدرس الكائنات الحية ووظائفها."
+      },
+      "zh-CN": {
+        "question": "哪个科学领域研究植物和动物等生物？",
+        "options": {
+          "A": "天文学",
+          "B": "地质学",
+          "C": "几何学",
+          "D": "生物学"
+        },
+        "explanation": "生物学是研究生物及其功能的科学。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-017",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel mathématicien grec est associé à la méthode d'exhaustion, utilisée pour approcher des aires et des volumes ?",
+        "options": {
+          "A": "Eudoxe de Cnide",
+          "B": "Pythagore",
+          "C": "Thalès",
+          "D": "Hérodote"
+        },
+        "explanation": "Eudoxe de Cnide a développé la méthode d'exhaustion, qui permettait d'approcher certaines aires et certains volumes."
+      },
+      "en": {
+        "question": "Which Greek mathematician is associated with the method of exhaustion, used to approximate areas and volumes?",
+        "options": {
+          "A": "Eudoxus of Cnidus",
+          "B": "Pythagoras",
+          "C": "Thales",
+          "D": "Herodotus"
+        },
+        "explanation": "Eudoxus of Cnidus developed the method of exhaustion, which made it possible to approximate certain areas and volumes."
+      },
+      "es": {
+        "question": "¿Qué matemático griego está asociado con el método de agotamiento, utilizado para aproximar áreas y volúmenes?",
+        "options": {
+          "A": "Eudoxo de Cnido",
+          "B": "Pitágoras",
+          "C": "Tales",
+          "D": "Heródoto"
+        },
+        "explanation": "Eudoxo de Cnido desarrolló el método de agotamiento, que permitía aproximar ciertas áreas y volúmenes."
+      },
+      "pt": {
+        "question": "Qual matemático grego está associado ao método da exaustão, usado para aproximar áreas e volumes?",
+        "options": {
+          "A": "Eudoxo de Cnido",
+          "B": "Pitágoras",
+          "C": "Tales",
+          "D": "Heródoto"
+        },
+        "explanation": "Eudoxo de Cnido desenvolveu o método da exaustão, que permitia aproximar certas áreas e volumes."
+      },
+      "ht": {
+        "question": "Ki matematisyen grèk yo asosye ak metòd epwizman an, ki sèvi pou jwenn apwoksimasyon sifas ak volim?",
+        "options": {
+          "A": "Eudoks nan Knid",
+          "B": "Pitagò",
+          "C": "Tales",
+          "D": "Ewodòt"
+        },
+        "explanation": "Eudoks nan Knid te devlope metòd epwizman an, ki te pèmèt moun jwenn apwoksimasyon kèk sifas ak volim."
+      },
+      "de": {
+        "question": "Welcher griechische Mathematiker wird mit der Exhaustionsmethode zur Annäherung von Flächen und Volumen verbunden?",
+        "options": {
+          "A": "Eudoxos von Knidos",
+          "B": "Pythagoras",
+          "C": "Thales",
+          "D": "Herodot"
+        },
+        "explanation": "Eudoxos von Knidos entwickelte die Exhaustionsmethode, mit der sich bestimmte Flächen und Volumen annähernd berechnen ließen."
+      },
+      "ar": {
+        "question": "أي عالم رياضيات يوناني ارتبط بطريقة الاستنفاد المستخدمة لتقريب المساحات والحجوم؟",
+        "options": {
+          "A": "يودوكسوس من كنيدوس",
+          "B": "فيثاغورس",
+          "C": "طاليس",
+          "D": "هيرودوت"
+        },
+        "explanation": "طوّر يودوكسوس من كنيدوس طريقة الاستنفاد التي أتاحت تقريب حساب بعض المساحات والحجوم."
+      },
+      "zh-CN": {
+        "question": "哪位希腊数学家与用于近似计算面积和体积的穷竭法有关？",
+        "options": {
+          "A": "克尼多斯的欧多克索斯",
+          "B": "毕达哥拉斯",
+          "C": "泰勒斯",
+          "D": "希罗多德"
+        },
+        "explanation": "克尼多斯的欧多克索斯发展了穷竭法，可用于近似计算某些面积和体积。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-018",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Dans quelle ville antique se trouvait la célèbre bibliothèque qui était un grand centre de savoir ?",
+        "options": {
+          "A": "Athènes",
+          "B": "Alexandrie",
+          "C": "Sparte",
+          "D": "Carthage"
+        },
+        "explanation": "La bibliothèque d'Alexandrie, en Égypte, fut un centre majeur d'étude et de conservation des connaissances dans l'Antiquité."
+      },
+      "en": {
+        "question": "In which ancient city was the famous library that served as a major center of learning?",
+        "options": {
+          "A": "Athens",
+          "B": "Alexandria",
+          "C": "Sparta",
+          "D": "Carthage"
+        },
+        "explanation": "The Library of Alexandria in Egypt was a major center for study and the preservation of knowledge in antiquity."
+      },
+      "es": {
+        "question": "¿En qué ciudad antigua se encontraba la famosa biblioteca que era un gran centro de conocimiento?",
+        "options": {
+          "A": "Atenas",
+          "B": "Alejandría",
+          "C": "Esparta",
+          "D": "Cartago"
+        },
+        "explanation": "La Biblioteca de Alejandría, en Egipto, fue un importante centro de estudio y conservación del conocimiento en la Antigüedad."
+      },
+      "pt": {
+        "question": "Em qual cidade antiga ficava a famosa biblioteca que era um grande centro de conhecimento?",
+        "options": {
+          "A": "Atenas",
+          "B": "Alexandria",
+          "C": "Esparta",
+          "D": "Cartago"
+        },
+        "explanation": "A Biblioteca de Alexandria, no Egito, foi um importante centro de estudo e preservação do conhecimento na Antiguidade."
+      },
+      "ht": {
+        "question": "Nan ki vil ansyen te gen bibliyotèk ki te yon gwo sant konesans lan?",
+        "options": {
+          "A": "Atèn",
+          "B": "Aleksandri",
+          "C": "Espat",
+          "D": "Katag"
+        },
+        "explanation": "Bibliyotèk Aleksandri a nan peyi Lejip te yon gwo sant etid ak konsèvasyon konesans nan tan lontan."
+      },
+      "de": {
+        "question": "In welcher antiken Stadt befand sich die berühmte Bibliothek, die ein bedeutendes Wissenszentrum war?",
+        "options": {
+          "A": "Athen",
+          "B": "Alexandria",
+          "C": "Sparta",
+          "D": "Karthago"
+        },
+        "explanation": "Die Bibliothek von Alexandria in Ägypten war in der Antike ein bedeutendes Zentrum für Forschung und Wissensbewahrung."
+      },
+      "ar": {
+        "question": "في أي مدينة قديمة كانت توجد المكتبة الشهيرة التي كانت مركزًا كبيرًا للمعرفة؟",
+        "options": {
+          "A": "أثينا",
+          "B": "الإسكندرية",
+          "C": "إسبرطة",
+          "D": "قرطاج"
+        },
+        "explanation": "كانت مكتبة الإسكندرية في مصر مركزًا مهمًا للدراسة وحفظ المعرفة في العصور القديمة."
+      },
+      "zh-CN": {
+        "question": "哪座古城拥有那座著名的图书馆，它曾是重要的知识中心？",
+        "options": {
+          "A": "雅典",
+          "B": "亚历山大城",
+          "C": "斯巴达",
+          "D": "迦太基"
+        },
+        "explanation": "埃及的亚历山大图书馆是古代重要的研究和知识保存中心。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-019",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel ingénieur de l'Antiquité a décrit l'éolipyle, un dispositif expérimental utilisant la vapeur ?",
+        "options": {
+          "A": "Hippocrate",
+          "B": "Euclide",
+          "C": "Héron d'Alexandrie",
+          "D": "Aristote"
+        },
+        "explanation": "Héron d'Alexandrie a décrit l'éolipyle, un appareil dans lequel la vapeur provoquait un mouvement de rotation."
+      },
+      "en": {
+        "question": "Which ancient engineer described the aeolipile, an experimental device that used steam?",
+        "options": {
+          "A": "Hippocrates",
+          "B": "Euclid",
+          "C": "Hero of Alexandria",
+          "D": "Aristotle"
+        },
+        "explanation": "Hero of Alexandria described the aeolipile, a device in which steam produced rotational motion."
+      },
+      "es": {
+        "question": "¿Qué ingeniero de la Antigüedad describió la eolípila, un dispositivo experimental que utilizaba vapor?",
+        "options": {
+          "A": "Hipócrates",
+          "B": "Euclides",
+          "C": "Herón de Alejandría",
+          "D": "Aristóteles"
+        },
+        "explanation": "Herón de Alejandría describió la eolípila, un aparato en el que el vapor producía un movimiento giratorio."
+      },
+      "pt": {
+        "question": "Qual engenheiro da Antiguidade descreveu a eolípila, um dispositivo experimental que utilizava vapor?",
+        "options": {
+          "A": "Hipócrates",
+          "B": "Euclides",
+          "C": "Heron de Alexandria",
+          "D": "Aristóteles"
+        },
+        "explanation": "Heron de Alexandria descreveu a eolípila, um aparelho no qual o vapor produzia um movimento giratório."
+      },
+      "ht": {
+        "question": "Ki enjenyè nan tan lontan ki te dekri eolipil la, yon aparèy eksperimantal ki sèvi ak vapè?",
+        "options": {
+          "A": "Ipokrat",
+          "B": "Eklid",
+          "C": "Ewòn Aleksandri",
+          "D": "Aristòt"
+        },
+        "explanation": "Ewòn Aleksandri te dekri eolipil la, yon aparèy kote vapè te fè yon pati vire."
+      },
+      "de": {
+        "question": "Welcher antike Ingenieur beschrieb die Äolipile, eine Versuchsvorrichtung mit Dampf?",
+        "options": {
+          "A": "Hippokrates",
+          "B": "Euklid",
+          "C": "Heron von Alexandria",
+          "D": "Aristoteles"
+        },
+        "explanation": "Heron von Alexandria beschrieb die Äolipile, bei der Dampf eine Drehbewegung erzeugte."
+      },
+      "ar": {
+        "question": "أي مهندس من العصور القديمة وصف آلة هيرون، وهي جهاز تجريبي يستخدم البخار؟",
+        "options": {
+          "A": "أبقراط",
+          "B": "إقليدس",
+          "C": "هيرون الإسكندري",
+          "D": "أرسطو"
+        },
+        "explanation": "وصف هيرون الإسكندري آلة تعمل بالبخار وتنتج حركة دورانية."
+      },
+      "zh-CN": {
+        "question": "哪位古代工程师描述了汽转球这种使用蒸汽的实验装置？",
+        "options": {
+          "A": "希波克拉底",
+          "B": "欧几里得",
+          "C": "亚历山大城的希罗",
+          "D": "亚里士多德"
+        },
+        "explanation": "亚历山大城的希罗描述了汽转球，这种装置利用蒸汽产生旋转运动。"
+      }
+    }
+  },
+  {
+    "id": "HIS-003-020",
+    "categoryId": "history",
+    "seriesId": "HIS-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel savant grec antique a donné une approximation célèbre du nombre pi en étudiant des polygones ?",
+        "options": {
+          "A": "Ptolémée",
+          "B": "Théophraste",
+          "C": "Hippocrate",
+          "D": "Archimède"
+        },
+        "explanation": "Archimède a utilisé des polygones inscrits et circonscrits pour encadrer la valeur de pi et en obtenir une approximation remarquable."
+      },
+      "en": {
+        "question": "Which ancient Greek scholar gave a famous approximation of pi by studying polygons?",
+        "options": {
+          "A": "Ptolemy",
+          "B": "Theophrastus",
+          "C": "Hippocrates",
+          "D": "Archimedes"
+        },
+        "explanation": "Archimedes used inscribed and circumscribed polygons to bound the value of pi and obtain a remarkable approximation."
+      },
+      "es": {
+        "question": "¿Qué sabio griego antiguo obtuvo una aproximación famosa de pi al estudiar polígonos?",
+        "options": {
+          "A": "Ptolomeo",
+          "B": "Teofrasto",
+          "C": "Hipócrates",
+          "D": "Arquímedes"
+        },
+        "explanation": "Arquímedes utilizó polígonos inscritos y circunscritos para acotar el valor de pi y obtener una aproximación notable."
+      },
+      "pt": {
+        "question": "Qual sábio grego antigo obteve uma aproximação famosa de pi ao estudar polígonos?",
+        "options": {
+          "A": "Ptolomeu",
+          "B": "Teofrasto",
+          "C": "Hipócrates",
+          "D": "Arquimedes"
+        },
+        "explanation": "Arquimedes usou polígonos inscritos e circunscritos para limitar o valor de pi e obter uma aproximação notável."
+      },
+      "ht": {
+        "question": "Ki savan grèk nan tan lontan ki te bay yon apwoksimasyon popilè pou pi lè li te etidye poligòn?",
+        "options": {
+          "A": "Ptoleme",
+          "B": "Teofrast",
+          "C": "Ipokrat",
+          "D": "Achimèd"
+        },
+        "explanation": "Achimèd te sèvi ak poligòn ki andedan ak deyò sèk la pou jwenn yon bon apwoksimasyon valè pi."
+      },
+      "de": {
+        "question": "Welcher antike griechische Gelehrte fand durch die Untersuchung von Vielecken eine berühmte Näherung für Pi?",
+        "options": {
+          "A": "Ptolemäus",
+          "B": "Theophrast",
+          "C": "Hippokrates",
+          "D": "Archimedes"
+        },
+        "explanation": "Archimedes verwendete ein- und umbeschriebene Vielecke, um den Wert von Pi einzugrenzen und eine bemerkenswerte Näherung zu erhalten."
+      },
+      "ar": {
+        "question": "أي عالم يوناني قديم توصّل إلى تقريب مشهور للعدد باي من خلال دراسة المضلعات؟",
+        "options": {
+          "A": "بطليموس",
+          "B": "ثيوفراستوس",
+          "C": "أبقراط",
+          "D": "أرخميدس"
+        },
+        "explanation": "استخدم أرخميدس مضلعات مرسومة داخل الدائرة وخارجها لتحديد قيمة باي وتقريبها بدقة لافتة."
+      },
+      "zh-CN": {
+        "question": "哪位古希腊学者通过研究多边形得出了著名的圆周率近似值？",
+        "options": {
+          "A": "托勒密",
+          "B": "泰奥弗拉斯托斯",
+          "C": "希波克拉底",
+          "D": "阿基米德"
+        },
+        "explanation": "阿基米德利用内接和外切多边形确定圆周率的范围，并得出了很有价值的近似结果。"
+      }
+    }
+  }
+]
