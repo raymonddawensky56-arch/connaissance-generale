@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "HIS-004-001",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel empire était gouverné depuis la ville de Babylone sous Hammurabi ?",
+        "options": {
+          "A": "L'Empire babylonien",
+          "B": "L'Empire romain",
+          "C": "L'Empire perse",
+          "D": "L'Empire byzantin"
+        },
+        "explanation": "Hammurabi fut un roi de Babylone. Son règne est notamment connu pour un célèbre recueil de lois."
+      },
+      "en": {
+        "question": "Which empire was ruled from the city of Babylon under Hammurabi?",
+        "options": {
+          "A": "The Babylonian Empire",
+          "B": "The Roman Empire",
+          "C": "The Persian Empire",
+          "D": "The Byzantine Empire"
+        },
+        "explanation": "Hammurabi was a king of Babylon. His reign is especially known for a famous collection of laws."
+      },
+      "es": {
+        "question": "¿Qué imperio fue gobernado desde la ciudad de Babilonia bajo Hammurabi?",
+        "options": {
+          "A": "El Imperio babilónico",
+          "B": "El Imperio romano",
+          "C": "El Imperio persa",
+          "D": "El Imperio bizantino"
+        },
+        "explanation": "Hammurabi fue rey de Babilonia. Su reinado es conocido especialmente por una famosa colección de leyes."
+      },
+      "pt": {
+        "question": "Qual império era governado a partir da cidade da Babilônia sob Hamurábi?",
+        "options": {
+          "A": "O Império Babilônico",
+          "B": "O Império Romano",
+          "C": "O Império Persa",
+          "D": "O Império Bizantino"
+        },
+        "explanation": "Hamurábi foi rei da Babilônia. Seu reinado é especialmente conhecido por uma famosa coleção de leis."
+      },
+      "ht": {
+        "question": "Ki anpi ki te dirije depi vil Babilòn sou rèy Hammurabi?",
+        "options": {
+          "A": "Anpi Babilòn nan",
+          "B": "Anpi Women an",
+          "C": "Anpi Pès la",
+          "D": "Anpi Bizanten an"
+        },
+        "explanation": "Hammurabi te yon wa Babilòn. Rèy li a pi popilè sitou poutèt yon gwo koleksyon lwa."
+      },
+      "de": {
+        "question": "Welches Reich wurde unter Hammurabi von der Stadt Babylon aus regiert?",
+        "options": {
+          "A": "Das Babylonische Reich",
+          "B": "Das Römische Reich",
+          "C": "Das Persische Reich",
+          "D": "Das Byzantinische Reich"
+        },
+        "explanation": "Hammurabi war König von Babylon. Seine Herrschaft ist besonders für eine berühmte Gesetzessammlung bekannt."
+      },
+      "ar": {
+        "question": "أي إمبراطورية حُكمت من مدينة بابل في عهد حمورابي؟",
+        "options": {
+          "A": "الإمبراطورية البابلية",
+          "B": "الإمبراطورية الرومانية",
+          "C": "الإمبراطورية الفارسية",
+          "D": "الإمبراطورية البيزنطية"
+        },
+        "explanation": "كان حمورابي ملكًا لبابل، واشتهر عهده بمجموعة قوانين معروفة."
+      },
+      "zh-CN": {
+        "question": "汉谟拉比统治时期，哪个王国以巴比伦城为统治中心？",
+        "options": {
+          "A": "巴比伦帝国",
+          "B": "罗马帝国",
+          "C": "波斯帝国",
+          "D": "拜占庭帝国"
+        },
+        "explanation": "汉谟拉比是巴比伦国王，其统治时期以一部著名法典而闻名。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-002",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel empire antique a été fondé par Cyrus le Grand au VIe siècle avant notre ère ?",
+        "options": {
+          "A": "L'Empire assyrien",
+          "B": "L'Empire romain",
+          "C": "L'Empire achéménide",
+          "D": "L'Empire carthaginois"
+        },
+        "explanation": "Cyrus le Grand fonda l'Empire achéménide, qui devint l'un des plus vastes empires du monde antique."
+      },
+      "en": {
+        "question": "Which ancient empire was founded by Cyrus the Great in the 6th century BCE?",
+        "options": {
+          "A": "The Assyrian Empire",
+          "B": "The Roman Empire",
+          "C": "The Achaemenid Empire",
+          "D": "The Carthaginian Empire"
+        },
+        "explanation": "Cyrus the Great founded the Achaemenid Empire, which became one of the largest empires of the ancient world."
+      },
+      "es": {
+        "question": "¿Qué imperio antiguo fue fundado por Ciro el Grande en el siglo VI a. C.?",
+        "options": {
+          "A": "El Imperio asirio",
+          "B": "El Imperio romano",
+          "C": "El Imperio aqueménida",
+          "D": "El Imperio cartaginés"
+        },
+        "explanation": "Ciro el Grande fundó el Imperio aqueménida, que llegó a ser uno de los mayores imperios del mundo antiguo."
+      },
+      "pt": {
+        "question": "Qual império antigo foi fundado por Ciro, o Grande, no século VI a.C.?",
+        "options": {
+          "A": "O Império Assírio",
+          "B": "O Império Romano",
+          "C": "O Império Aquemênida",
+          "D": "O Império Cartaginês"
+        },
+        "explanation": "Ciro, o Grande, fundou o Império Aquemênida, que se tornou um dos maiores impérios do mundo antigo."
+      },
+      "ht": {
+        "question": "Ki ansyen anpi Siris Legran te fonde nan 6yèm syèk anvan epòk nou an?",
+        "options": {
+          "A": "Anpi Asiryen an",
+          "B": "Anpi Women an",
+          "C": "Anpi Achemenid la",
+          "D": "Anpi Katag la"
+        },
+        "explanation": "Siris Legran te fonde Anpi Achemenid la, ki te vin youn nan pi gwo anpi nan mond ansyen an."
+      },
+      "de": {
+        "question": "Welches antike Reich wurde im 6. Jahrhundert v. Chr. von Kyros dem Großen gegründet?",
+        "options": {
+          "A": "Das Assyrische Reich",
+          "B": "Das Römische Reich",
+          "C": "Das Achämenidenreich",
+          "D": "Das Karthagische Reich"
+        },
+        "explanation": "Kyros der Große gründete das Achämenidenreich, eines der größten Reiche der antiken Welt."
+      },
+      "ar": {
+        "question": "أي إمبراطورية قديمة أسسها كورش الكبير في القرن السادس قبل الميلاد؟",
+        "options": {
+          "A": "الإمبراطورية الآشورية",
+          "B": "الإمبراطورية الرومانية",
+          "C": "الإمبراطورية الأخمينية",
+          "D": "الإمبراطورية القرطاجية"
+        },
+        "explanation": "أسس كورش الكبير الإمبراطورية الأخمينية التي أصبحت من أكبر إمبراطوريات العالم القديم."
+      },
+      "zh-CN": {
+        "question": "居鲁士大帝在公元前六世纪建立了哪个古代帝国？",
+        "options": {
+          "A": "亚述帝国",
+          "B": "罗马帝国",
+          "C": "阿契美尼德帝国",
+          "D": "迦太基帝国"
+        },
+        "explanation": "居鲁士大帝建立了阿契美尼德帝国，它后来成为古代世界最大的帝国之一。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-003",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle ville était la capitale de l'Empire assyrien à l'époque de son apogée sous le roi Sennachérib ?",
+        "options": {
+          "A": "Memphis",
+          "B": "Athènes",
+          "C": "Carthage",
+          "D": "Ninive"
+        },
+        "explanation": "Ninive fut une capitale majeure de l'Assyrie et connut un grand développement sous Sennachérib."
+      },
+      "en": {
+        "question": "Which city was the capital of the Assyrian Empire at its height under King Sennacherib?",
+        "options": {
+          "A": "Memphis",
+          "B": "Athens",
+          "C": "Carthage",
+          "D": "Nineveh"
+        },
+        "explanation": "Nineveh was a major Assyrian capital and flourished under Sennacherib."
+      },
+      "es": {
+        "question": "¿Qué ciudad fue la capital del Imperio asirio durante su apogeo bajo el rey Senaquerib?",
+        "options": {
+          "A": "Menfis",
+          "B": "Atenas",
+          "C": "Cartago",
+          "D": "Nínive"
+        },
+        "explanation": "Nínive fue una capital importante de Asiria y prosperó bajo Senaquerib."
+      },
+      "pt": {
+        "question": "Qual cidade foi a capital do Império Assírio em seu auge sob o rei Senaqueribe?",
+        "options": {
+          "A": "Mênfis",
+          "B": "Atenas",
+          "C": "Cartago",
+          "D": "Nínive"
+        },
+        "explanation": "Nínive foi uma importante capital da Assíria e prosperou sob Senaqueribe."
+      },
+      "ht": {
+        "question": "Ki vil ki te kapital Anpi Asiryen an nan pi gwo epòk li sou rèy wa Senakerib?",
+        "options": {
+          "A": "Menfis",
+          "B": "Atèn",
+          "C": "Katag",
+          "D": "Niniv"
+        },
+        "explanation": "Niniv te yon gwo kapital peyi Asiri, epi li te devlope anpil sou rèy Senakerib."
+      },
+      "de": {
+        "question": "Welche Stadt war unter König Sanherib die Hauptstadt des Assyrischen Reiches auf seinem Höhepunkt?",
+        "options": {
+          "A": "Memphis",
+          "B": "Athen",
+          "C": "Karthago",
+          "D": "Ninive"
+        },
+        "explanation": "Ninive war eine bedeutende assyrische Hauptstadt und erlebte unter Sanherib eine Blütezeit."
+      },
+      "ar": {
+        "question": "أي مدينة كانت عاصمة الإمبراطورية الآشورية في أوجها في عهد الملك سنحاريب؟",
+        "options": {
+          "A": "منف",
+          "B": "أثينا",
+          "C": "قرطاج",
+          "D": "نينوى"
+        },
+        "explanation": "كانت نينوى عاصمة آشورية مهمة وازدهرت في عهد سنحاريب."
+      },
+      "zh-CN": {
+        "question": "在辛那赫里布国王统治时期，亚述帝国鼎盛时的首都是哪座城市？",
+        "options": {
+          "A": "孟菲斯",
+          "B": "雅典",
+          "C": "迦太基",
+          "D": "尼尼微"
+        },
+        "explanation": "尼尼微是亚述的重要都城，在辛那赫里布统治时期得到发展。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-004",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple a fondé la cité de Carthage, devenue une grande puissance méditerranéenne ?",
+        "options": {
+          "A": "Les Égyptiens",
+          "B": "Les Phéniciens",
+          "C": "Les Perses",
+          "D": "Les Macédoniens"
+        },
+        "explanation": "Des colons phéniciens venus de Tyr fondèrent Carthage, traditionnellement datée du IXe siècle avant notre ère."
+      },
+      "en": {
+        "question": "Which people founded the city of Carthage, which became a major Mediterranean power?",
+        "options": {
+          "A": "The Egyptians",
+          "B": "The Phoenicians",
+          "C": "The Persians",
+          "D": "The Macedonians"
+        },
+        "explanation": "Phoenician settlers from Tyre founded Carthage, traditionally dated to the 9th century BCE."
+      },
+      "es": {
+        "question": "¿Qué pueblo fundó la ciudad de Cartago, que llegó a ser una gran potencia mediterránea?",
+        "options": {
+          "A": "Los egipcios",
+          "B": "Los fenicios",
+          "C": "Los persas",
+          "D": "Los macedonios"
+        },
+        "explanation": "Colonos fenicios procedentes de Tiro fundaron Cartago, tradicionalmente situada en el siglo IX a. C."
+      },
+      "pt": {
+        "question": "Qual povo fundou a cidade de Cartago, que se tornou uma grande potência mediterrânea?",
+        "options": {
+          "A": "Os egípcios",
+          "B": "Os fenícios",
+          "C": "Os persas",
+          "D": "Os macedônios"
+        },
+        "explanation": "Colonos fenícios vindos de Tiro fundaram Cartago, tradicionalmente datada do século IX a.C."
+      },
+      "ht": {
+        "question": "Ki pèp ki te fonde vil Katag, ki te vin yon gwo pisans nan Mediterane a?",
+        "options": {
+          "A": "Ejipsyen yo",
+          "B": "Fenisyen yo",
+          "C": "Pès yo",
+          "D": "Masedwàn yo"
+        },
+        "explanation": "Moun Fenisyen ki te soti Tir te fonde Katag; tradisyon an mete fondasyon li nan 9yèm syèk anvan epòk nou an."
+      },
+      "de": {
+        "question": "Welches Volk gründete die Stadt Karthago, die zu einer bedeutenden Mittelmeermacht wurde?",
+        "options": {
+          "A": "Die Ägypter",
+          "B": "Die Phönizier",
+          "C": "Die Perser",
+          "D": "Die Makedonen"
+        },
+        "explanation": "Phönizische Siedler aus Tyros gründeten Karthago, dessen Gründung traditionell ins 9. Jahrhundert v. Chr. datiert wird."
+      },
+      "ar": {
+        "question": "أي شعب أسس مدينة قرطاج التي أصبحت قوة كبرى في البحر المتوسط؟",
+        "options": {
+          "A": "المصريون",
+          "B": "الفينيقيون",
+          "C": "الفرس",
+          "D": "المقدونيون"
+        },
+        "explanation": "أسس مستوطنون فينيقيون قدموا من صور مدينة قرطاج، ويُؤرخ تأسيسها تقليديًا إلى القرن التاسع قبل الميلاد."
+      },
+      "zh-CN": {
+        "question": "哪个民族建立了迦太基城，使其后来成为地中海强国？",
+        "options": {
+          "A": "埃及人",
+          "B": "腓尼基人",
+          "C": "波斯人",
+          "D": "马其顿人"
+        },
+        "explanation": "来自提尔的腓尼基移民建立了迦太基，其传统建城年代为公元前九世纪。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-005",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel chef macédonien a conquis l'Empire perse et créé un vaste empire au IVe siècle avant notre ère ?",
+        "options": {
+          "A": "Alexandre le Grand",
+          "B": "Philippe II",
+          "C": "Périclès",
+          "D": "Léonidas"
+        },
+        "explanation": "Alexandre le Grand renversa l'Empire achéménide et étendit son pouvoir de la Méditerranée jusqu'à l'Asie centrale et l'Inde du Nord-Ouest."
+      },
+      "en": {
+        "question": "Which Macedonian leader conquered the Persian Empire and created a vast empire in the 4th century BCE?",
+        "options": {
+          "A": "Alexander the Great",
+          "B": "Philip II",
+          "C": "Pericles",
+          "D": "Leonidas"
+        },
+        "explanation": "Alexander the Great defeated the Achaemenid Empire and extended his power from the Mediterranean to Central Asia and northwestern India."
+      },
+      "es": {
+        "question": "¿Qué líder macedonio conquistó el Imperio persa y creó un vasto imperio en el siglo IV a. C.?",
+        "options": {
+          "A": "Alejandro Magno",
+          "B": "Filipo II",
+          "C": "Pericles",
+          "D": "Leónidas"
+        },
+        "explanation": "Alejandro Magno derrotó al Imperio aqueménida y extendió su poder desde el Mediterráneo hasta Asia Central y el noroeste de la India."
+      },
+      "pt": {
+        "question": "Qual líder macedônio conquistou o Império Persa e criou um vasto império no século IV a.C.?",
+        "options": {
+          "A": "Alexandre, o Grande",
+          "B": "Filipe II",
+          "C": "Péricles",
+          "D": "Leônidas"
+        },
+        "explanation": "Alexandre, o Grande, derrotou o Império Aquemênida e estendeu seu poder do Mediterrâneo até a Ásia Central e o noroeste da Índia."
+      },
+      "ht": {
+        "question": "Ki chèf Masedwàn ki te konkeri Anpi Pès la epi ki te kreye yon gwo anpi nan 4yèm syèk anvan epòk nou an?",
+        "options": {
+          "A": "Aleksann Legran",
+          "B": "Filip II",
+          "C": "Perikles",
+          "D": "Leonidas"
+        },
+        "explanation": "Aleksann Legran te kraze Anpi Achemenid la epi li te elaji pouvwa li soti Mediterane a rive nan Azi Santral ak nòdwès End."
+      },
+      "de": {
+        "question": "Welcher makedonische Herrscher eroberte im 4. Jahrhundert v. Chr. das Perserreich und schuf ein großes Reich?",
+        "options": {
+          "A": "Alexander der Große",
+          "B": "Philipp II.",
+          "C": "Perikles",
+          "D": "Leonidas"
+        },
+        "explanation": "Alexander der Große besiegte das Achämenidenreich und dehnte seine Herrschaft vom Mittelmeer bis nach Zentralasien und Nordwestindien aus."
+      },
+      "ar": {
+        "question": "أي قائد مقدوني فتح الإمبراطورية الفارسية وأنشأ إمبراطورية واسعة في القرن الرابع قبل الميلاد؟",
+        "options": {
+          "A": "الإسكندر الأكبر",
+          "B": "فيليب الثاني",
+          "C": "بريكليس",
+          "D": "ليونيداس"
+        },
+        "explanation": "هزم الإسكندر الأكبر الإمبراطورية الأخمينية ووسّع نفوذه من البحر المتوسط إلى آسيا الوسطى وشمال غرب الهند."
+      },
+      "zh-CN": {
+        "question": "哪位马其顿领袖在公元前四世纪征服波斯帝国并建立了庞大帝国？",
+        "options": {
+          "A": "亚历山大大帝",
+          "B": "腓力二世",
+          "C": "伯里克利",
+          "D": "列奥尼达"
+        },
+        "explanation": "亚历山大大帝击败了阿契美尼德帝国，将势力从地中海扩展到中亚和印度西北部。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-006",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel empire indien ancien est associé à l'empereur Ashoka, connu pour avoir soutenu le bouddhisme ?",
+        "options": {
+          "A": "L'Empire Gupta",
+          "B": "L'Empire moghol",
+          "C": "L'Empire Maurya",
+          "D": "L'Empire Kushan"
+        },
+        "explanation": "Ashoka fut un empereur Maurya. Après la guerre de Kalinga, il promut des valeurs associées au bouddhisme et à la non-violence."
+      },
+      "en": {
+        "question": "Which ancient Indian empire is associated with Emperor Ashoka, known for supporting Buddhism?",
+        "options": {
+          "A": "The Gupta Empire",
+          "B": "The Mughal Empire",
+          "C": "The Maurya Empire",
+          "D": "The Kushan Empire"
+        },
+        "explanation": "Ashoka was a Mauryan emperor. After the Kalinga War, he promoted values associated with Buddhism and non-violence."
+      },
+      "es": {
+        "question": "¿Qué antiguo imperio indio está asociado con el emperador Ashoka, conocido por apoyar el budismo?",
+        "options": {
+          "A": "El Imperio gupta",
+          "B": "El Imperio mogol",
+          "C": "El Imperio maurya",
+          "D": "El Imperio kushán"
+        },
+        "explanation": "Ashoka fue un emperador maurya. Después de la guerra de Kalinga, promovió valores relacionados con el budismo y la no violencia."
+      },
+      "pt": {
+        "question": "Qual antigo império indiano está associado ao imperador Ashoka, conhecido por apoiar o budismo?",
+        "options": {
+          "A": "O Império Gupta",
+          "B": "O Império Mogol",
+          "C": "O Império Máuria",
+          "D": "O Império Cuchana"
+        },
+        "explanation": "Ashoka foi um imperador máuria. Após a Guerra de Kalinga, promoveu valores associados ao budismo e à não violência."
+      },
+      "ht": {
+        "question": "Ki ansyen anpi Endyen ki asosye ak anperè Ashoka, ki te konnen paske li te soutni Boudis?",
+        "options": {
+          "A": "Anpi Gupta a",
+          "B": "Anpi Mogòl la",
+          "C": "Anpi Maurya a",
+          "D": "Anpi Kushan an"
+        },
+        "explanation": "Ashoka te yon anperè Maurya. Apre lagè Kalinga a, li te ankouraje valè ki gen rapò ak Boudis ak san vyolans."
+      },
+      "de": {
+        "question": "Welches antike indische Reich ist mit Kaiser Ashoka verbunden, der den Buddhismus unterstützte?",
+        "options": {
+          "A": "Das Gupta-Reich",
+          "B": "Das Mogulreich",
+          "C": "Das Maurya-Reich",
+          "D": "Das Kuschan-Reich"
+        },
+        "explanation": "Ashoka war ein Kaiser des Maurya-Reiches. Nach dem Kalinga-Krieg förderte er Werte des Buddhismus und der Gewaltlosigkeit."
+      },
+      "ar": {
+        "question": "أي إمبراطورية هندية قديمة ارتبطت بالإمبراطور أشوكا المعروف بدعمه للبوذية؟",
+        "options": {
+          "A": "إمبراطورية جوبتا",
+          "B": "الإمبراطورية المغولية",
+          "C": "إمبراطورية موريا",
+          "D": "إمبراطورية كوشان"
+        },
+        "explanation": "كان أشوكا إمبراطورًا من سلالة موريا، وبعد حرب كالينغا شجّع قيمًا مرتبطة بالبوذية واللاعنف."
+      },
+      "zh-CN": {
+        "question": "哪一个古印度帝国与支持佛教的阿育王有关？",
+        "options": {
+          "A": "笈多帝国",
+          "B": "莫卧儿帝国",
+          "C": "孔雀王朝",
+          "D": "贵霜帝国"
+        },
+        "explanation": "阿育王是孔雀王朝的君主。羯陵伽战争后，他倡导与佛教和非暴力相关的价值观。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-007",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle dynastie chinoise est connue pour avoir unifié une grande partie de la Chine sous Qin Shi Huang ?",
+        "options": {
+          "A": "Han",
+          "B": "Tang",
+          "C": "Ming",
+          "D": "Qin"
+        },
+        "explanation": "La dynastie Qin unifia plusieurs États chinois en 221 avant notre ère sous Qin Shi Huang, premier empereur de Chine unifiée."
+      },
+      "en": {
+        "question": "Which Chinese dynasty is known for unifying much of China under Qin Shi Huang?",
+        "options": {
+          "A": "Han",
+          "B": "Tang",
+          "C": "Ming",
+          "D": "Qin"
+        },
+        "explanation": "The Qin dynasty unified several Chinese states in 221 BCE under Qin Shi Huang, the first emperor of unified China."
+      },
+      "es": {
+        "question": "¿Qué dinastía china es conocida por unificar gran parte de China bajo Qin Shi Huang?",
+        "options": {
+          "A": "Han",
+          "B": "Tang",
+          "C": "Ming",
+          "D": "Qin"
+        },
+        "explanation": "La dinastía Qin unificó varios estados chinos en 221 a. C. bajo Qin Shi Huang, primer emperador de la China unificada."
+      },
+      "pt": {
+        "question": "Qual dinastia chinesa é conhecida por unificar grande parte da China sob Qin Shi Huang?",
+        "options": {
+          "A": "Han",
+          "B": "Tang",
+          "C": "Ming",
+          "D": "Qin"
+        },
+        "explanation": "A dinastia Qin unificou vários estados chineses em 221 a.C. sob Qin Shi Huang, primeiro imperador da China unificada."
+      },
+      "ht": {
+        "question": "Ki dinasti Chinwa ki te ini yon gwo pati nan Lachin sou rèy Qin Shi Huang?",
+        "options": {
+          "A": "Han",
+          "B": "Tang",
+          "C": "Ming",
+          "D": "Qin"
+        },
+        "explanation": "Dinasti Qin nan te ini plizyè eta Chinwa an 221 anvan epòk nou an, sou rèy Qin Shi Huang, premye anperè Lachin ini."
+      },
+      "de": {
+        "question": "Welche chinesische Dynastie ist dafür bekannt, unter Qin Shi Huang große Teile Chinas geeint zu haben?",
+        "options": {
+          "A": "Han",
+          "B": "Tang",
+          "C": "Ming",
+          "D": "Qin"
+        },
+        "explanation": "Die Qin-Dynastie vereinte 221 v. Chr. unter Qin Shi Huang mehrere chinesische Staaten und begründete das geeinte Kaiserreich."
+      },
+      "ar": {
+        "question": "أي سلالة صينية اشتهرت بتوحيد جزء كبير من الصين في عهد تشين شي هوانغ؟",
+        "options": {
+          "A": "هان",
+          "B": "تانغ",
+          "C": "مينغ",
+          "D": "تشين"
+        },
+        "explanation": "وحّدت سلالة تشين عدة دول صينية عام 221 قبل الميلاد في عهد تشين شي هوانغ، أول إمبراطور للصين الموحدة."
+      },
+      "zh-CN": {
+        "question": "哪一个中国王朝以秦始皇统一中国大部分地区而闻名？",
+        "options": {
+          "A": "汉朝",
+          "B": "唐朝",
+          "C": "明朝",
+          "D": "秦朝"
+        },
+        "explanation": "公元前221年，秦朝在秦始皇统治下统一了多个中国诸侯国，秦始皇成为中国统一后的第一位皇帝。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-008",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel empire africain médiéval était célèbre pour la richesse de ses souverains et ses liens avec les routes transsahariennes ?",
+        "options": {
+          "A": "L'Empire du Ghana",
+          "B": "L'Empire du Mali",
+          "C": "L'Empire du Songhaï",
+          "D": "Le royaume du Kongo"
+        },
+        "explanation": "L'Empire du Mali, particulièrement puissant sous Mansa Moussa au XIVe siècle, contrôlait des régions importantes du commerce transsaharien."
+      },
+      "en": {
+        "question": "Which medieval African empire was famous for the wealth of its rulers and its links to trans-Saharan trade routes?",
+        "options": {
+          "A": "The Ghana Empire",
+          "B": "The Mali Empire",
+          "C": "The Songhai Empire",
+          "D": "The Kingdom of Kongo"
+        },
+        "explanation": "The Mali Empire, especially powerful under Mansa Musa in the 14th century, controlled important regions of trans-Saharan trade."
+      },
+      "es": {
+        "question": "¿Qué imperio africano medieval era famoso por la riqueza de sus gobernantes y sus vínculos con las rutas transaharianas?",
+        "options": {
+          "A": "El Imperio de Ghana",
+          "B": "El Imperio de Malí",
+          "C": "El Imperio songhai",
+          "D": "El Reino del Congo"
+        },
+        "explanation": "El Imperio de Malí, especialmente poderoso bajo Mansa Musa en el siglo XIV, controlaba importantes regiones del comercio transahariano."
+      },
+      "pt": {
+        "question": "Qual império africano medieval era famoso pela riqueza de seus governantes e por suas ligações com as rotas transaarianas?",
+        "options": {
+          "A": "O Império de Gana",
+          "B": "O Império do Mali",
+          "C": "O Império Songai",
+          "D": "O Reino do Congo"
+        },
+        "explanation": "O Império do Mali, especialmente poderoso sob Mansa Musa no século XIV, controlava regiões importantes do comércio transaariano."
+      },
+      "ht": {
+        "question": "Ki anpi afriken nan Mwayennaj ki te popilè pou richès chèf li yo ak lyen li ak wout komès transsaharyen yo?",
+        "options": {
+          "A": "Anpi Gana a",
+          "B": "Anpi Mali a",
+          "C": "Anpi Songayi a",
+          "D": "Wayòm Kongo a"
+        },
+        "explanation": "Anpi Mali a, sitou sou rèy Mansa Moussa nan 14yèm syèk la, te kontwole zòn enpòtan nan komès ki travèse Sahara a."
+      },
+      "de": {
+        "question": "Welches mittelalterliche afrikanische Reich war für den Reichtum seiner Herrscher und seine Verbindungen zu den Transsahara-Handelswegen bekannt?",
+        "options": {
+          "A": "Das Ghana-Reich",
+          "B": "Das Mali-Reich",
+          "C": "Das Songhai-Reich",
+          "D": "Das Königreich Kongo"
+        },
+        "explanation": "Das Mali-Reich war besonders unter Mansa Musa im 14. Jahrhundert mächtig und kontrollierte wichtige Gebiete des Transsahara-Handels."
+      },
+      "ar": {
+        "question": "أي إمبراطورية أفريقية في العصور الوسطى اشتهرت بثروة حكامها وصلاتها بطرق التجارة عبر الصحراء؟",
+        "options": {
+          "A": "إمبراطورية غانا",
+          "B": "إمبراطورية مالي",
+          "C": "إمبراطورية صنغاي",
+          "D": "مملكة الكونغو"
+        },
+        "explanation": "كانت إمبراطورية مالي، ولا سيما في عهد مانسا موسى في القرن الرابع عشر، تسيطر على مناطق مهمة من التجارة عبر الصحراء."
+      },
+      "zh-CN": {
+        "question": "哪个中世纪非洲帝国以统治者的财富及其与跨撒哈拉贸易路线的联系而闻名？",
+        "options": {
+          "A": "加纳帝国",
+          "B": "马里帝国",
+          "C": "桑海帝国",
+          "D": "刚果王国"
+        },
+        "explanation": "马里帝国在十四世纪曼萨·穆萨统治时期尤为强盛，控制着跨撒哈拉贸易的重要地区。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-009",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple a établi un vaste empire en Anatolie avant l'expansion de l'Empire perse ?",
+        "options": {
+          "A": "Les Lydiens",
+          "B": "Les Hittites",
+          "C": "Les Étrusques",
+          "D": "Les Parthes"
+        },
+        "explanation": "Les Hittites établirent un puissant royaume puis un empire en Anatolie, avec Hattusa comme capitale majeure."
+      },
+      "en": {
+        "question": "Which people established a large empire in Anatolia before the expansion of the Persian Empire?",
+        "options": {
+          "A": "The Lydians",
+          "B": "The Hittites",
+          "C": "The Etruscans",
+          "D": "The Parthians"
+        },
+        "explanation": "The Hittites established a powerful kingdom and later an empire in Anatolia, with Hattusa as a major capital."
+      },
+      "es": {
+        "question": "¿Qué pueblo estableció un vasto imperio en Anatolia antes de la expansión del Imperio persa?",
+        "options": {
+          "A": "Los lidios",
+          "B": "Los hititas",
+          "C": "Los etruscos",
+          "D": "Los partos"
+        },
+        "explanation": "Los hititas establecieron un poderoso reino y después un imperio en Anatolia, con Hattusa como capital importante."
+      },
+      "pt": {
+        "question": "Qual povo estabeleceu um vasto império na Anatólia antes da expansão do Império Persa?",
+        "options": {
+          "A": "Os lídios",
+          "B": "Os hititas",
+          "C": "Os etruscos",
+          "D": "Os partos"
+        },
+        "explanation": "Os hititas estabeleceram um reino poderoso e depois um império na Anatólia, tendo Hattusa como importante capital."
+      },
+      "ht": {
+        "question": "Ki pèp ki te tabli yon gwo anpi nan Anatoli anvan Anpi Pès la te elaji?",
+        "options": {
+          "A": "Lidyen yo",
+          "B": "Ittit yo",
+          "C": "Etwisk yo",
+          "D": "Pati yo"
+        },
+        "explanation": "Ittit yo te tabli yon wayòm pisan, epi apre sa yon anpi nan Anatoli; Hattusa te youn nan kapital prensipal yo."
+      },
+      "de": {
+        "question": "Welches Volk errichtete vor der Ausbreitung des Perserreiches ein großes Reich in Anatolien?",
+        "options": {
+          "A": "Die Lyder",
+          "B": "Die Hethiter",
+          "C": "Die Etrusker",
+          "D": "Die Parther"
+        },
+        "explanation": "Die Hethiter errichteten ein mächtiges Königreich und später ein Reich in Anatolien; Hattusa war eine bedeutende Hauptstadt."
+      },
+      "ar": {
+        "question": "أي شعب أقام إمبراطورية واسعة في الأناضول قبل توسع الإمبراطورية الفارسية؟",
+        "options": {
+          "A": "الليديون",
+          "B": "الحيثيون",
+          "C": "الإتروسكان",
+          "D": "الفرثيون"
+        },
+        "explanation": "أسس الحيثيون مملكة قوية ثم إمبراطورية في الأناضول، وكانت حاتوشا عاصمة رئيسية لهم."
+      },
+      "zh-CN": {
+        "question": "在波斯帝国扩张之前，哪个民族曾在安纳托利亚建立庞大帝国？",
+        "options": {
+          "A": "吕底亚人",
+          "B": "赫梯人",
+          "C": "伊特鲁里亚人",
+          "D": "帕提亚人"
+        },
+        "explanation": "赫梯人在安纳托利亚建立了强大的王国，后来发展为帝国，哈图沙是其重要都城。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-010",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle dynastie égyptienne est associée à l'apogée du Nouvel Empire et aux règnes de Séthi Ier et Ramsès II ?",
+        "options": {
+          "A": "La XVIIIe dynastie",
+          "B": "La XXVIe dynastie",
+          "C": "La XIXe dynastie",
+          "D": "La XXXe dynastie"
+        },
+        "explanation": "La XIXe dynastie comprend Séthi Ier et Ramsès II. Elle correspond à une période de puissance et de grands travaux en Égypte."
+      },
+      "en": {
+        "question": "Which Egyptian dynasty is associated with the height of the New Kingdom and the reigns of Seti I and Ramesses II?",
+        "options": {
+          "A": "The 18th Dynasty",
+          "B": "The 26th Dynasty",
+          "C": "The 19th Dynasty",
+          "D": "The 30th Dynasty"
+        },
+        "explanation": "The 19th Dynasty included Seti I and Ramesses II. It was a period of power and major building projects in Egypt."
+      },
+      "es": {
+        "question": "¿Qué dinastía egipcia está asociada con el apogeo del Imperio Nuevo y los reinados de Seti I y Ramsés II?",
+        "options": {
+          "A": "La dinastía XVIII",
+          "B": "La dinastía XXVI",
+          "C": "La dinastía XIX",
+          "D": "La dinastía XXX"
+        },
+        "explanation": "La dinastía XIX incluye a Seti I y Ramsés II. Fue un período de poder y grandes construcciones en Egipto."
+      },
+      "pt": {
+        "question": "Qual dinastia egípcia está associada ao auge do Império Novo e aos reinados de Seti I e Ramsés II?",
+        "options": {
+          "A": "A XVIII dinastia",
+          "B": "A XXVI dinastia",
+          "C": "A XIX dinastia",
+          "D": "A XXX dinastia"
+        },
+        "explanation": "A XIX dinastia inclui Seti I e Ramsés II. Foi um período de poder e grandes construções no Egito."
+      },
+      "ht": {
+        "question": "Ki dinasti Ejipsyen ki asosye ak pi gwo epòk Nouvo Wayòm nan ak rèy Seti I ak Ramsès II?",
+        "options": {
+          "A": "18yèm dinasti a",
+          "B": "26yèm dinasti a",
+          "C": "19yèm dinasti a",
+          "D": "30yèm dinasti a"
+        },
+        "explanation": "19yèm dinasti a te gen ladan Seti I ak Ramsès II. Se te yon peryòd fòs ak gwo konstriksyon nan peyi Lejip."
+      },
+      "de": {
+        "question": "Welche ägyptische Dynastie wird mit der Blütezeit des Neuen Reiches und den Herrschaften von Sethos I. und Ramses II. verbunden?",
+        "options": {
+          "A": "Die 18. Dynastie",
+          "B": "Die 26. Dynastie",
+          "C": "Die 19. Dynastie",
+          "D": "Die 30. Dynastie"
+        },
+        "explanation": "Die 19. Dynastie umfasste Sethos I. und Ramses II. Sie war eine Zeit der Macht und großer Bauprojekte in Ägypten."
+      },
+      "ar": {
+        "question": "أي أسرة مصرية ارتبطت بذروة الدولة الحديثة وحكمي سيتي الأول ورمسيس الثاني؟",
+        "options": {
+          "A": "الأسرة الثامنة عشرة",
+          "B": "الأسرة السادسة والعشرون",
+          "C": "الأسرة التاسعة عشرة",
+          "D": "الأسرة الثلاثون"
+        },
+        "explanation": "ضمت الأسرة التاسعة عشرة سيتي الأول ورمسيس الثاني، وشهدت فترة قوة ومشروعات بناء كبرى في مصر."
+      },
+      "zh-CN": {
+        "question": "哪个埃及王朝与新王国鼎盛时期以及塞提一世和拉美西斯二世的统治有关？",
+        "options": {
+          "A": "第十八王朝",
+          "B": "第二十六王朝",
+          "C": "第十九王朝",
+          "D": "第三十王朝"
+        },
+        "explanation": "第十九王朝包括塞提一世和拉美西斯二世，是埃及强盛并大兴建设的时期。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-011",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel empire a succédé à l'Empire romain d'Occident dans sa partie orientale et avait Constantinople pour capitale ?",
+        "options": {
+          "A": "L'Empire carolingien",
+          "B": "L'Empire ottoman",
+          "C": "L'Empire perse",
+          "D": "L'Empire byzantin"
+        },
+        "explanation": "L'Empire byzantin était la continuation de l'Empire romain d'Orient. Constantinople en fut la capitale pendant plus d'un millénaire."
+      },
+      "en": {
+        "question": "Which empire continued the eastern part of the Roman Empire and had Constantinople as its capital?",
+        "options": {
+          "A": "The Carolingian Empire",
+          "B": "The Ottoman Empire",
+          "C": "The Persian Empire",
+          "D": "The Byzantine Empire"
+        },
+        "explanation": "The Byzantine Empire was the continuation of the Eastern Roman Empire. Constantinople was its capital for more than a millennium."
+      },
+      "es": {
+        "question": "¿Qué imperio continuó la parte oriental del Imperio romano y tuvo Constantinopla como capital?",
+        "options": {
+          "A": "El Imperio carolingio",
+          "B": "El Imperio otomano",
+          "C": "El Imperio persa",
+          "D": "El Imperio bizantino"
+        },
+        "explanation": "El Imperio bizantino fue la continuación del Imperio romano de Oriente. Constantinopla fue su capital durante más de un milenio."
+      },
+      "pt": {
+        "question": "Qual império deu continuidade à parte oriental do Império Romano e teve Constantinopla como capital?",
+        "options": {
+          "A": "O Império Carolíngio",
+          "B": "O Império Otomano",
+          "C": "O Império Persa",
+          "D": "O Império Bizantino"
+        },
+        "explanation": "O Império Bizantino foi a continuação do Império Romano do Oriente. Constantinopla foi sua capital por mais de um milênio."
+      },
+      "ht": {
+        "question": "Ki anpi ki te kontinye pati lès Anpi Women an epi ki te gen Konstantinòp kòm kapital?",
+        "options": {
+          "A": "Anpi Karolengyen an",
+          "B": "Anpi Otoman an",
+          "C": "Anpi Pès la",
+          "D": "Anpi Bizanten an"
+        },
+        "explanation": "Anpi Bizanten an te kontinyasyon Anpi Women nan Lès la. Konstantinòp te kapital li pandan plis pase mil ane."
+      },
+      "de": {
+        "question": "Welches Reich führte den östlichen Teil des Römischen Reiches fort und hatte Konstantinopel als Hauptstadt?",
+        "options": {
+          "A": "Das Karolingerreich",
+          "B": "Das Osmanische Reich",
+          "C": "Das Persische Reich",
+          "D": "Das Byzantinische Reich"
+        },
+        "explanation": "Das Byzantinische Reich war die Fortsetzung des Oströmischen Reiches. Konstantinopel war mehr als ein Jahrtausend seine Hauptstadt."
+      },
+      "ar": {
+        "question": "أي إمبراطورية واصلت الجزء الشرقي من الإمبراطورية الرومانية وكانت القسطنطينية عاصمتها؟",
+        "options": {
+          "A": "الإمبراطورية الكارولنجية",
+          "B": "الإمبراطورية العثمانية",
+          "C": "الإمبراطورية الفارسية",
+          "D": "الإمبراطورية البيزنطية"
+        },
+        "explanation": "كانت الإمبراطورية البيزنطية امتدادًا للإمبراطورية الرومانية الشرقية، وكانت القسطنطينية عاصمتها لأكثر من ألف عام."
+      },
+      "zh-CN": {
+        "question": "哪个帝国延续了罗马帝国的东部，并以君士坦丁堡为首都？",
+        "options": {
+          "A": "加洛林帝国",
+          "B": "奥斯曼帝国",
+          "C": "波斯帝国",
+          "D": "拜占庭帝国"
+        },
+        "explanation": "拜占庭帝国是东罗马帝国的延续，君士坦丁堡作为其首都持续了一千多年。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-012",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel empire d'Asie centrale a été fondé par Tamerlan au XIVe siècle ?",
+        "options": {
+          "A": "L'Empire seldjoukide",
+          "B": "L'Empire timouride",
+          "C": "L'Empire mongol",
+          "D": "L'Empire moghol"
+        },
+        "explanation": "Tamerlan fonda l'Empire timouride, centré sur l'Asie centrale, avec Samarcande comme capitale majeure."
+      },
+      "en": {
+        "question": "Which Central Asian empire was founded by Timur in the 14th century?",
+        "options": {
+          "A": "The Seljuk Empire",
+          "B": "The Timurid Empire",
+          "C": "The Mongol Empire",
+          "D": "The Mughal Empire"
+        },
+        "explanation": "Timur founded the Timurid Empire, centered in Central Asia, with Samarkand as a major capital."
+      },
+      "es": {
+        "question": "¿Qué imperio de Asia Central fue fundado por Tamerlán en el siglo XIV?",
+        "options": {
+          "A": "El Imperio selyúcida",
+          "B": "El Imperio timúrida",
+          "C": "El Imperio mongol",
+          "D": "El Imperio mogol"
+        },
+        "explanation": "Tamerlán fundó el Imperio timúrida, centrado en Asia Central, con Samarcanda como capital importante."
+      },
+      "pt": {
+        "question": "Qual império da Ásia Central foi fundado por Tamerlão no século XIV?",
+        "options": {
+          "A": "O Império Seljúcida",
+          "B": "O Império Timúrida",
+          "C": "O Império Mongol",
+          "D": "O Império Mogol"
+        },
+        "explanation": "Tamerlão fundou o Império Timúrida, centrado na Ásia Central, com Samarcanda como importante capital."
+      },
+      "ht": {
+        "question": "Ki anpi nan Azi Santral Tamerlan te fonde nan 14yèm syèk la?",
+        "options": {
+          "A": "Anpi Seljoukid la",
+          "B": "Anpi Timourid la",
+          "C": "Anpi Mongòl la",
+          "D": "Anpi Mogòl la"
+        },
+        "explanation": "Tamerlan te fonde Anpi Timourid la, ki te santre nan Azi Santral, ak Samarkand kòm yon gwo kapital."
+      },
+      "de": {
+        "question": "Welches zentralasiatische Reich wurde im 14. Jahrhundert von Timur gegründet?",
+        "options": {
+          "A": "Das Seldschukenreich",
+          "B": "Das Timuridenreich",
+          "C": "Das Mongolenreich",
+          "D": "Das Mogulreich"
+        },
+        "explanation": "Timur gründete das Timuridenreich in Zentralasien; Samarkand war eine bedeutende Hauptstadt."
+      },
+      "ar": {
+        "question": "أي إمبراطورية في آسيا الوسطى أسسها تيمورلنك في القرن الرابع عشر؟",
+        "options": {
+          "A": "الدولة السلجوقية",
+          "B": "الدولة التيمورية",
+          "C": "الإمبراطورية المغولية",
+          "D": "الإمبراطورية المغولية الهندية"
+        },
+        "explanation": "أسس تيمورلنك الدولة التيمورية في آسيا الوسطى، وكانت سمرقند عاصمة مهمة لها."
+      },
+      "zh-CN": {
+        "question": "帖木儿在十四世纪建立了哪个中亚帝国？",
+        "options": {
+          "A": "塞尔柱帝国",
+          "B": "帖木儿帝国",
+          "C": "蒙古帝国",
+          "D": "莫卧儿帝国"
+        },
+        "explanation": "帖木儿建立了以中亚为中心的帖木儿帝国，撒马尔罕是其重要都城。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-013",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel empire était dirigé par les Mongols sous Gengis Khan au début du XIIIe siècle ?",
+        "options": {
+          "A": "L'Empire mongol",
+          "B": "L'Empire romain",
+          "C": "L'Empire byzantin",
+          "D": "L'Empire aztèque"
+        },
+        "explanation": "Gengis Khan unifia des tribus mongoles et lança les conquêtes qui donnèrent naissance au vaste Empire mongol."
+      },
+      "en": {
+        "question": "Which empire was led by the Mongols under Genghis Khan in the early 13th century?",
+        "options": {
+          "A": "The Mongol Empire",
+          "B": "The Roman Empire",
+          "C": "The Byzantine Empire",
+          "D": "The Aztec Empire"
+        },
+        "explanation": "Genghis Khan united Mongol tribes and began the conquests that created the vast Mongol Empire."
+      },
+      "es": {
+        "question": "¿Qué imperio fue dirigido por los mongoles bajo Gengis Kan a comienzos del siglo XIII?",
+        "options": {
+          "A": "El Imperio mongol",
+          "B": "El Imperio romano",
+          "C": "El Imperio bizantino",
+          "D": "El Imperio azteca"
+        },
+        "explanation": "Gengis Kan unificó tribus mongolas e inició las conquistas que dieron origen al vasto Imperio mongol."
+      },
+      "pt": {
+        "question": "Qual império foi liderado pelos mongóis sob Genghis Khan no início do século XIII?",
+        "options": {
+          "A": "O Império Mongol",
+          "B": "O Império Romano",
+          "C": "O Império Bizantino",
+          "D": "O Império Asteca"
+        },
+        "explanation": "Genghis Khan unificou tribos mongóis e iniciou as conquistas que deram origem ao vasto Império Mongol."
+      },
+      "ht": {
+        "question": "Ki anpi Mongòl yo te dirije sou Gengis Khan nan kòmansman 13yèm syèk la?",
+        "options": {
+          "A": "Anpi Mongòl la",
+          "B": "Anpi Women an",
+          "C": "Anpi Bizanten an",
+          "D": "Anpi Aztèk la"
+        },
+        "explanation": "Gengis Khan te ini tribi Mongòl yo epi li te kòmanse konkèt ki te bay gwo Anpi Mongòl la nesans."
+      },
+      "de": {
+        "question": "Welches Reich wurde zu Beginn des 13. Jahrhunderts von den Mongolen unter Dschingis Khan geführt?",
+        "options": {
+          "A": "Das Mongolische Reich",
+          "B": "Das Römische Reich",
+          "C": "Das Byzantinische Reich",
+          "D": "Das Aztekenreich"
+        },
+        "explanation": "Dschingis Khan vereinte mongolische Stämme und begann die Eroberungen, aus denen das riesige Mongolenreich entstand."
+      },
+      "ar": {
+        "question": "أي إمبراطورية قادها المغول بقيادة جنكيز خان في أوائل القرن الثالث عشر؟",
+        "options": {
+          "A": "الإمبراطورية المغولية",
+          "B": "الإمبراطورية الرومانية",
+          "C": "الإمبراطورية البيزنطية",
+          "D": "إمبراطورية الأزتك"
+        },
+        "explanation": "وحّد جنكيز خان القبائل المغولية وبدأ الفتوحات التي أدت إلى قيام الإمبراطورية المغولية الواسعة."
+      },
+      "zh-CN": {
+        "question": "十三世纪初，成吉思汗领导蒙古人建立并扩张的是哪个帝国？",
+        "options": {
+          "A": "蒙古帝国",
+          "B": "罗马帝国",
+          "C": "拜占庭帝国",
+          "D": "阿兹特克帝国"
+        },
+        "explanation": "成吉思汗统一了蒙古部落，并发动征服，建立了庞大的蒙古帝国。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-014",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel royaume antique d'Afrique avait pour centre la ville de Méroé, au sud de l'Égypte ?",
+        "options": {
+          "A": "Aksoum",
+          "B": "Carthage",
+          "C": "Koush",
+          "D": "Ghana"
+        },
+        "explanation": "Le royaume de Koush eut plusieurs centres politiques. Méroé devint une capitale importante et un grand centre de métallurgie du fer."
+      },
+      "en": {
+        "question": "Which ancient African kingdom was centered on the city of Meroë, south of Egypt?",
+        "options": {
+          "A": "Aksum",
+          "B": "Carthage",
+          "C": "Kush",
+          "D": "Ghana"
+        },
+        "explanation": "The Kingdom of Kush had several political centers. Meroë became an important capital and a major center of ironworking."
+      },
+      "es": {
+        "question": "¿Qué antiguo reino africano tenía su centro en la ciudad de Meroe, al sur de Egipto?",
+        "options": {
+          "A": "Aksum",
+          "B": "Cartago",
+          "C": "Kush",
+          "D": "Ghana"
+        },
+        "explanation": "El reino de Kush tuvo varios centros políticos. Meroe se convirtió en una capital importante y un gran centro de trabajo del hierro."
+      },
+      "pt": {
+        "question": "Qual antigo reino africano tinha seu centro na cidade de Meroé, ao sul do Egito?",
+        "options": {
+          "A": "Axum",
+          "B": "Cartago",
+          "C": "Cuxe",
+          "D": "Gana"
+        },
+        "explanation": "O reino de Cuxe teve vários centros políticos. Meroé tornou-se uma capital importante e um grande centro de trabalho do ferro."
+      },
+      "ht": {
+        "question": "Ki ansyen wayòm afriken ki te gen sant li nan vil Meroe, nan sid peyi Lejip?",
+        "options": {
+          "A": "Aksoum",
+          "B": "Katag",
+          "C": "Koush",
+          "D": "Gana"
+        },
+        "explanation": "Wayòm Koush la te gen plizyè sant politik. Meroe te vin yon kapital enpòtan ak yon gwo sant travay fè."
+      },
+      "de": {
+        "question": "Welches antike afrikanische Königreich hatte sein Zentrum in der Stadt Meroë südlich von Ägypten?",
+        "options": {
+          "A": "Aksum",
+          "B": "Karthago",
+          "C": "Kusch",
+          "D": "Ghana"
+        },
+        "explanation": "Das Königreich Kusch hatte mehrere politische Zentren. Meroë wurde eine bedeutende Hauptstadt und ein wichtiges Zentrum der Eisenverarbeitung."
+      },
+      "ar": {
+        "question": "أي مملكة أفريقية قديمة كان مركزها مدينة مروي جنوب مصر؟",
+        "options": {
+          "A": "أكسوم",
+          "B": "قرطاج",
+          "C": "كوش",
+          "D": "غانا"
+        },
+        "explanation": "كان لمملكة كوش عدة مراكز سياسية، وأصبحت مروي عاصمة مهمة ومركزًا كبيرًا لصناعة الحديد."
+      },
+      "zh-CN": {
+        "question": "哪个古代非洲王国以埃及以南的麦罗埃城为中心？",
+        "options": {
+          "A": "阿克苏姆",
+          "B": "迦太基",
+          "C": "库施",
+          "D": "加纳"
+        },
+        "explanation": "库施王国曾有多个政治中心。麦罗埃后来成为重要都城和炼铁中心。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-015",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel empire antique contrôlait une grande partie de l'Anatolie et du Proche-Orient au IIe millénaire avant notre ère ?",
+        "options": {
+          "A": "L'Empire romain",
+          "B": "L'Empire achéménide",
+          "C": "L'Empire Gupta",
+          "D": "L'Empire hittite"
+        },
+        "explanation": "L'Empire hittite fut une grande puissance de l'Anatolie et du Proche-Orient au IIe millénaire avant notre ère."
+      },
+      "en": {
+        "question": "Which ancient empire controlled much of Anatolia and the Near East in the 2nd millennium BCE?",
+        "options": {
+          "A": "The Roman Empire",
+          "B": "The Achaemenid Empire",
+          "C": "The Gupta Empire",
+          "D": "The Hittite Empire"
+        },
+        "explanation": "The Hittite Empire was a major power in Anatolia and the Near East during the 2nd millennium BCE."
+      },
+      "es": {
+        "question": "¿Qué imperio antiguo controló gran parte de Anatolia y el Próximo Oriente en el segundo milenio a. C.?",
+        "options": {
+          "A": "El Imperio romano",
+          "B": "El Imperio aqueménida",
+          "C": "El Imperio gupta",
+          "D": "El Imperio hitita"
+        },
+        "explanation": "El Imperio hitita fue una gran potencia de Anatolia y del Próximo Oriente durante el segundo milenio a. C."
+      },
+      "pt": {
+        "question": "Qual império antigo controlou grande parte da Anatólia e do Oriente Próximo no segundo milênio a.C.?",
+        "options": {
+          "A": "O Império Romano",
+          "B": "O Império Aquemênida",
+          "C": "O Império Gupta",
+          "D": "O Império Hitita"
+        },
+        "explanation": "O Império Hitita foi uma grande potência da Anatólia e do Oriente Próximo durante o segundo milênio a.C."
+      },
+      "ht": {
+        "question": "Ki ansyen anpi ki te kontwole anpil pati Anatoli ak Pwòch Oryan nan dezyèm milenè anvan epòk nou an?",
+        "options": {
+          "A": "Anpi Women an",
+          "B": "Anpi Achemenid la",
+          "C": "Anpi Gupta a",
+          "D": "Anpi Ittit la"
+        },
+        "explanation": "Anpi Ittit la te yon gwo pisans nan Anatoli ak Pwòch Oryan pandan dezyèm milenè anvan epòk nou an."
+      },
+      "de": {
+        "question": "Welches antike Reich beherrschte im 2. Jahrtausend v. Chr. große Teile Anatoliens und des Nahen Ostens?",
+        "options": {
+          "A": "Das Römische Reich",
+          "B": "Das Achämenidenreich",
+          "C": "Das Gupta-Reich",
+          "D": "Das Hethiterreich"
+        },
+        "explanation": "Das Hethiterreich war im 2. Jahrtausend v. Chr. eine bedeutende Macht in Anatolien und im Nahen Osten."
+      },
+      "ar": {
+        "question": "أي إمبراطورية قديمة سيطرت على أجزاء واسعة من الأناضول والشرق الأدنى في الألفية الثانية قبل الميلاد؟",
+        "options": {
+          "A": "الإمبراطورية الرومانية",
+          "B": "الإمبراطورية الأخمينية",
+          "C": "إمبراطورية جوبتا",
+          "D": "الإمبراطورية الحيثية"
+        },
+        "explanation": "كانت الإمبراطورية الحيثية قوة كبرى في الأناضول والشرق الأدنى خلال الألفية الثانية قبل الميلاد."
+      },
+      "zh-CN": {
+        "question": "哪个古代帝国在公元前第二千纪控制了安纳托利亚和近东的大部分地区？",
+        "options": {
+          "A": "罗马帝国",
+          "B": "阿契美尼德帝国",
+          "C": "笈多帝国",
+          "D": "赫梯帝国"
+        },
+        "explanation": "赫梯帝国在公元前第二千纪是安纳托利亚和近东的重要强国。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-016",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel titre portaient traditionnellement les souverains de l'Empire romain ?",
+        "options": {
+          "A": "Pharaon",
+          "B": "Empereur",
+          "C": "Consul",
+          "D": "Satrape"
+        },
+        "explanation": "Le titre d'empereur était porté par les dirigeants de l'Empire romain. Le premier empereur généralement reconnu fut Auguste."
+      },
+      "en": {
+        "question": "What title was traditionally held by the rulers of the Roman Empire?",
+        "options": {
+          "A": "Pharaoh",
+          "B": "Emperor",
+          "C": "Consul",
+          "D": "Satrap"
+        },
+        "explanation": "The title of emperor was held by the rulers of the Roman Empire. Augustus is generally regarded as the first emperor."
+      },
+      "es": {
+        "question": "¿Qué título llevaban tradicionalmente los gobernantes del Imperio romano?",
+        "options": {
+          "A": "Faraón",
+          "B": "Emperador",
+          "C": "Cónsul",
+          "D": "Sátrapa"
+        },
+        "explanation": "Los gobernantes del Imperio romano llevaban el título de emperador. Augusto suele considerarse el primer emperador."
+      },
+      "pt": {
+        "question": "Que título era tradicionalmente usado pelos governantes do Império Romano?",
+        "options": {
+          "A": "Faraó",
+          "B": "Imperador",
+          "C": "Cônsul",
+          "D": "Sátrapa"
+        },
+        "explanation": "Os governantes do Império Romano usavam o título de imperador. Augusto é geralmente considerado o primeiro imperador."
+      },
+      "ht": {
+        "question": "Ki tit chèf Anpi Women an te konn pote tradisyonèlman?",
+        "options": {
+          "A": "Farawon",
+          "B": "Anperè",
+          "C": "Konsil",
+          "D": "Satrap"
+        },
+        "explanation": "Chèf Anpi Women an te pote tit anperè. An jeneral, yo konsidere Ogis kòm premye anperè a."
+      },
+      "de": {
+        "question": "Welchen Titel trugen die Herrscher des Römischen Reiches traditionell?",
+        "options": {
+          "A": "Pharao",
+          "B": "Kaiser",
+          "C": "Konsul",
+          "D": "Satrap"
+        },
+        "explanation": "Die Herrscher des Römischen Reiches trugen den Kaisertitel. Augustus gilt allgemein als erster Kaiser."
+      },
+      "ar": {
+        "question": "ما اللقب الذي حمله حكام الإمبراطورية الرومانية تقليديًا؟",
+        "options": {
+          "A": "فرعون",
+          "B": "إمبراطور",
+          "C": "قنصل",
+          "D": "مرزبان"
+        },
+        "explanation": "حمل حكام الإمبراطورية الرومانية لقب الإمبراطور، ويُعد أغسطس عادة أول إمبراطور."
+      },
+      "zh-CN": {
+        "question": "罗马帝国的统治者传统上使用什么称号？",
+        "options": {
+          "A": "法老",
+          "B": "皇帝",
+          "C": "执政官",
+          "D": "总督"
+        },
+        "explanation": "罗马帝国的统治者使用皇帝称号，奥古斯都通常被认为是第一位罗马皇帝。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-017",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel empire a été dirigé par les souverains appelés pharaons ?",
+        "options": {
+          "A": "L'Égypte ancienne",
+          "B": "La Perse",
+          "C": "La Macédoine",
+          "D": "Carthage"
+        },
+        "explanation": "Les pharaons étaient les souverains de l'Égypte ancienne. Leur autorité associait pouvoir politique et dimension religieuse."
+      },
+      "en": {
+        "question": "Which empire was ruled by sovereigns known as pharaohs?",
+        "options": {
+          "A": "Ancient Egypt",
+          "B": "Persia",
+          "C": "Macedonia",
+          "D": "Carthage"
+        },
+        "explanation": "Pharaohs were the rulers of ancient Egypt. Their authority combined political power with a religious dimension."
+      },
+      "es": {
+        "question": "¿Qué imperio fue gobernado por soberanos conocidos como faraones?",
+        "options": {
+          "A": "El antiguo Egipto",
+          "B": "Persia",
+          "C": "Macedonia",
+          "D": "Cartago"
+        },
+        "explanation": "Los faraones eran los gobernantes del antiguo Egipto. Su autoridad combinaba el poder político con una dimensión religiosa."
+      },
+      "pt": {
+        "question": "Qual império foi governado por soberanos conhecidos como faraós?",
+        "options": {
+          "A": "O Egito Antigo",
+          "B": "A Pérsia",
+          "C": "A Macedônia",
+          "D": "Cartago"
+        },
+        "explanation": "Os faraós eram os governantes do Egito Antigo. Sua autoridade combinava poder político e dimensão religiosa."
+      },
+      "ht": {
+        "question": "Ki anpi ki te dirije pa chèf yo te rele farawon?",
+        "options": {
+          "A": "Ansyen peyi Lejip",
+          "B": "Pès",
+          "C": "Masedwàn",
+          "D": "Katag"
+        },
+        "explanation": "Farawon yo se te chèf ansyen peyi Lejip. Otorite yo te gen pouvwa politik ak yon dimansyon relijye."
+      },
+      "de": {
+        "question": "Welches Reich wurde von Herrschern regiert, die Pharaonen genannt wurden?",
+        "options": {
+          "A": "Das Alte Ägypten",
+          "B": "Persien",
+          "C": "Makedonien",
+          "D": "Karthago"
+        },
+        "explanation": "Pharaonen waren die Herrscher des Alten Ägypten. Ihre Autorität verband politische Macht mit einer religiösen Dimension."
+      },
+      "ar": {
+        "question": "أي إمبراطورية حكمها ملوك عُرفوا بلقب الفراعنة؟",
+        "options": {
+          "A": "مصر القديمة",
+          "B": "فارس",
+          "C": "مقدونيا",
+          "D": "قرطاج"
+        },
+        "explanation": "كان الفراعنة حكام مصر القديمة، وجمعت سلطتهم بين القوة السياسية والجانب الديني."
+      },
+      "zh-CN": {
+        "question": "哪个帝国由被称为法老的统治者统治？",
+        "options": {
+          "A": "古埃及",
+          "B": "波斯",
+          "C": "马其顿",
+          "D": "迦太基"
+        },
+        "explanation": "法老是古埃及的统治者，其权威兼具政治权力和宗教意义。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-018",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel empire a construit un vaste réseau routier reliant ses provinces, notamment la célèbre Route royale ?",
+        "options": {
+          "A": "L'Empire aztèque",
+          "B": "L'Empire romain",
+          "C": "L'Empire perse",
+          "D": "L'Empire inca"
+        },
+        "explanation": "Les rois achéménides organisèrent la Route royale pour faciliter les communications et l'administration de leur vaste empire."
+      },
+      "en": {
+        "question": "Which empire built an extensive road network connecting its provinces, including the famous Royal Road?",
+        "options": {
+          "A": "The Aztec Empire",
+          "B": "The Roman Empire",
+          "C": "The Persian Empire",
+          "D": "The Inca Empire"
+        },
+        "explanation": "The Achaemenid kings organized the Royal Road to improve communication and administration across their vast empire."
+      },
+      "es": {
+        "question": "¿Qué imperio construyó una extensa red de caminos que conectaba sus provincias, incluida la famosa Ruta Real?",
+        "options": {
+          "A": "El Imperio azteca",
+          "B": "El Imperio romano",
+          "C": "El Imperio persa",
+          "D": "El Imperio inca"
+        },
+        "explanation": "Los reyes aqueménidas organizaron la Ruta Real para facilitar las comunicaciones y la administración de su vasto imperio."
+      },
+      "pt": {
+        "question": "Qual império construiu uma extensa rede de estradas ligando suas províncias, incluindo a famosa Estrada Real?",
+        "options": {
+          "A": "O Império Asteca",
+          "B": "O Império Romano",
+          "C": "O Império Persa",
+          "D": "O Império Inca"
+        },
+        "explanation": "Os reis aquemênidas organizaram a Estrada Real para facilitar as comunicações e a administração de seu vasto império."
+      },
+      "ht": {
+        "question": "Ki anpi ki te konstwi yon gwo rezo wout ki konekte pwovens li yo, tankou Wout Wa a?",
+        "options": {
+          "A": "Anpi Aztèk la",
+          "B": "Anpi Women an",
+          "C": "Anpi Pès la",
+          "D": "Anpi Enka a"
+        },
+        "explanation": "Wa Achemenid yo te òganize Wout Wa a pou fasilite kominikasyon ak administrasyon gwo anpi yo a."
+      },
+      "de": {
+        "question": "Welches Reich baute ein ausgedehntes Straßennetz zwischen seinen Provinzen, darunter die berühmte Königsstraße?",
+        "options": {
+          "A": "Das Aztekenreich",
+          "B": "Das Römische Reich",
+          "C": "Das Persische Reich",
+          "D": "Das Inkareich"
+        },
+        "explanation": "Die achämenidischen Könige organisierten die Königsstraße, um Kommunikation und Verwaltung ihres großen Reiches zu erleichtern."
+      },
+      "ar": {
+        "question": "أي إمبراطورية أنشأت شبكة واسعة من الطرق تربط أقاليمها، ومنها الطريق الملكي الشهير؟",
+        "options": {
+          "A": "إمبراطورية الأزتك",
+          "B": "الإمبراطورية الرومانية",
+          "C": "الإمبراطورية الفارسية",
+          "D": "إمبراطورية الإنكا"
+        },
+        "explanation": "نظّم ملوك الأخمينيين الطريق الملكي لتسهيل الاتصالات وإدارة إمبراطوريتهم الواسعة."
+      },
+      "zh-CN": {
+        "question": "哪个帝国修建了连接各省的庞大道路网络，其中包括著名的御道？",
+        "options": {
+          "A": "阿兹特克帝国",
+          "B": "罗马帝国",
+          "C": "波斯帝国",
+          "D": "印加帝国"
+        },
+        "explanation": "阿契美尼德国王组织修建御道，以便加强庞大帝国境内的通信和行政管理。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-019",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel empire précolombien avait pour capitale Tenochtitlan ?",
+        "options": {
+          "A": "L'Empire inca",
+          "B": "L'Empire maya",
+          "C": "L'Empire de Tiwanaku",
+          "D": "L'Empire aztèque"
+        },
+        "explanation": "Tenochtitlan était la capitale de l'Empire aztèque, située sur une île du lac Texcoco, à l'emplacement de l'actuelle Mexico."
+      },
+      "en": {
+        "question": "Which pre-Columbian empire had Tenochtitlan as its capital?",
+        "options": {
+          "A": "The Inca Empire",
+          "B": "The Maya civilization",
+          "C": "The Tiwanaku state",
+          "D": "The Aztec Empire"
+        },
+        "explanation": "Tenochtitlan was the capital of the Aztec Empire, located on an island in Lake Texcoco where Mexico City now stands."
+      },
+      "es": {
+        "question": "¿Qué imperio precolombino tenía Tenochtitlan como capital?",
+        "options": {
+          "A": "El Imperio inca",
+          "B": "La civilización maya",
+          "C": "El Estado tiahuanacota",
+          "D": "El Imperio azteca"
+        },
+        "explanation": "Tenochtitlan fue la capital del Imperio azteca, situada en una isla del lago Texcoco, donde hoy se encuentra Ciudad de México."
+      },
+      "pt": {
+        "question": "Qual império pré-colombiano tinha Tenochtitlán como capital?",
+        "options": {
+          "A": "O Império Inca",
+          "B": "A civilização maia",
+          "C": "O Estado de Tiwanaku",
+          "D": "O Império Asteca"
+        },
+        "explanation": "Tenochtitlán foi a capital do Império Asteca, situada em uma ilha do lago Texcoco, onde hoje fica a Cidade do México."
+      },
+      "ht": {
+        "question": "Ki anpi anvan Kolon te gen Tenochtitlan kòm kapital li?",
+        "options": {
+          "A": "Anpi Enka a",
+          "B": "Sivilizasyon Maya a",
+          "C": "Eta Tiwanaku a",
+          "D": "Anpi Aztèk la"
+        },
+        "explanation": "Tenochtitlan te kapital Anpi Aztèk la. Li te sou yon zile nan lak Texcoco, kote vil Meksiko ye jodi a."
+      },
+      "de": {
+        "question": "Welches präkolumbische Reich hatte Tenochtitlan als Hauptstadt?",
+        "options": {
+          "A": "Das Inkareich",
+          "B": "Die Maya-Zivilisation",
+          "C": "Der Staat von Tiwanaku",
+          "D": "Das Aztekenreich"
+        },
+        "explanation": "Tenochtitlan war die Hauptstadt des Aztekenreiches und lag auf einer Insel im Texcoco-See, am Ort des heutigen Mexiko-Stadt."
+      },
+      "ar": {
+        "question": "أي إمبراطورية ما قبل كولومبوس كانت عاصمتها تينوختيتلان؟",
+        "options": {
+          "A": "إمبراطورية الإنكا",
+          "B": "حضارة المايا",
+          "C": "دولة تيواناكو",
+          "D": "إمبراطورية الأزتك"
+        },
+        "explanation": "كانت تينوختيتلان عاصمة إمبراطورية الأزتك، على جزيرة في بحيرة تيكسكوكو حيث تقع مكسيكو سيتي اليوم."
+      },
+      "zh-CN": {
+        "question": "哪个前哥伦布时期的帝国以特诺奇蒂特兰为首都？",
+        "options": {
+          "A": "印加帝国",
+          "B": "玛雅文明",
+          "C": "蒂亚瓦纳科政权",
+          "D": "阿兹特克帝国"
+        },
+        "explanation": "特诺奇蒂特兰是阿兹特克帝国的首都，位于特斯科科湖中的岛上，也就是今天墨西哥城所在的位置。"
+      }
+    }
+  },
+  {
+    "id": "HIS-004-020",
+    "categoryId": "history",
+    "seriesId": "HIS-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel souverain de l'Empire romain a fait construire un mur défensif célèbre dans le nord de la Bretagne romaine ?",
+        "options": {
+          "A": "Auguste",
+          "B": "Hadrien",
+          "C": "Néron",
+          "D": "Trajan"
+        },
+        "explanation": "L'empereur Hadrien fit construire le mur d'Hadrien au IIe siècle pour marquer et défendre la frontière septentrionale de la province romaine de Bretagne."
+      },
+      "en": {
+        "question": "Which Roman emperor ordered the construction of a famous defensive wall in the north of Roman Britain?",
+        "options": {
+          "A": "Augustus",
+          "B": "Hadrian",
+          "C": "Nero",
+          "D": "Trajan"
+        },
+        "explanation": "Emperor Hadrian ordered Hadrian's Wall in the 2nd century to mark and defend the northern frontier of the Roman province of Britannia."
+      },
+      "es": {
+        "question": "¿Qué emperador romano ordenó construir un famoso muro defensivo en el norte de la Britania romana?",
+        "options": {
+          "A": "Augusto",
+          "B": "Adriano",
+          "C": "Nerón",
+          "D": "Trajano"
+        },
+        "explanation": "El emperador Adriano mandó construir el muro de Adriano en el siglo II para marcar y defender la frontera norte de la provincia romana de Britania."
+      },
+      "pt": {
+        "question": "Qual imperador romano ordenou a construção de uma famosa muralha defensiva no norte da Britânia romana?",
+        "options": {
+          "A": "Augusto",
+          "B": "Adriano",
+          "C": "Nero",
+          "D": "Trajano"
+        },
+        "explanation": "O imperador Adriano mandou construir a Muralha de Adriano no século II para marcar e defender a fronteira norte da província romana da Britânia."
+      },
+      "ht": {
+        "question": "Ki anperè women ki te bay lòd pou konstwi yon miray defans popilè nan nò Bretay women an?",
+        "options": {
+          "A": "Ogis",
+          "B": "Adriyen",
+          "C": "Neron",
+          "D": "Trajan"
+        },
+        "explanation": "Anperè Adriyen te fè konstwi Miray Adriyen an nan 2yèm syèk la pou make epi defann fwontyè nò pwovens women Bretay la."
+      },
+      "de": {
+        "question": "Welcher römische Kaiser ließ im Norden des römischen Britannien einen berühmten Verteidigungswall errichten?",
+        "options": {
+          "A": "Augustus",
+          "B": "Hadrian",
+          "C": "Nero",
+          "D": "Trajan"
+        },
+        "explanation": "Kaiser Hadrian ließ im 2. Jahrhundert den Hadrianswall errichten, um die Nordgrenze der römischen Provinz Britannien zu markieren und zu schützen."
+      },
+      "ar": {
+        "question": "أي إمبراطور روماني أمر ببناء سور دفاعي شهير في شمال بريطانيا الرومانية؟",
+        "options": {
+          "A": "أغسطس",
+          "B": "هادريان",
+          "C": "نيرون",
+          "D": "تراجان"
+        },
+        "explanation": "أمر الإمبراطور هادريان ببناء سور هادريان في القرن الثاني لتحديد حدود مقاطعة بريطانيا الرومانية الشمالية والدفاع عنها."
+      },
+      "zh-CN": {
+        "question": "哪位罗马皇帝下令在罗马不列颠北部修建著名的防御墙？",
+        "options": {
+          "A": "奥古斯都",
+          "B": "哈德良",
+          "C": "尼禄",
+          "D": "图拉真"
+        },
+        "explanation": "罗马皇帝哈德良于二世纪下令修建哈德良长城，以标示并防守罗马不列颠行省的北部边界。"
+      }
+    }
+  }
+]
