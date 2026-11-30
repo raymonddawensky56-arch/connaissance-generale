@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "HIS-005-001",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle marchandise de luxe chinoise a donné son nom au célèbre réseau de routes commerciales reliant l'Asie de l'Est à la Méditerranée ?",
+        "options": {
+          "A": "La soie",
+          "B": "La porcelaine bleue",
+          "C": "Le thé vert",
+          "D": "Le papier de bambou"
+        },
+        "explanation": "La Route de la soie tire son nom du commerce très lucratif de la soie chinoise, dont le secret de fabrication fut longtemps jalousement gardé par la Chine impériale."
+      },
+      "en": {
+        "question": "Which Chinese luxury commodity gave its name to the famous trade route network linking East Asia to the Mediterranean?",
+        "options": {
+          "A": "Silk",
+          "B": "Blue porcelain",
+          "C": "Green tea",
+          "D": "Bamboo paper"
+        },
+        "explanation": "The Silk Road takes its name from the lucrative trade in Chinese silk, whose production secret was jealously guarded by imperial China for centuries."
+      },
+      "es": {
+        "question": "¿Qué mercancía de lujo china dio nombre a la famosa red de rutas comerciales que unía Asia Oriental con el Mediterráneo?",
+        "options": {
+          "A": "La seda",
+          "B": "La porcelana azul",
+          "C": "El té verde",
+          "D": "El papel de bambú"
+        },
+        "explanation": "La Ruta de la Seda toma su nombre del lucrativo comercio de la seda china, cuyo secreto de fabricación fue celosamente guardado por la China imperial."
+      },
+      "pt": {
+        "question": "Qual mercadoria de luxo chinesa deu nome à famosa rede de rotas comerciais que ligava a Ásia Oriental ao Mediterrâneo?",
+        "options": {
+          "A": "A seda",
+          "B": "A porcelana azul",
+          "C": "O chá verde",
+          "D": "O papel de bambu"
+        },
+        "explanation": "A Rota da Seda recebeu esse nome devido ao lucrativo comércio da seda chinesa, cujo segredo de fabricação foi zelosamente guardado pela China imperial."
+      },
+      "ht": {
+        "question": "Ki machandiz liks chinwa ki te bay non li ak gwo rezo wout komès ki te konekte Azi de Lès ak Mediterane a?",
+        "options": {
+          "A": "Swa",
+          "B": "Pòslèn ble",
+          "C": "Te vèt",
+          "D": "Papye banbou"
+        },
+        "explanation": "Wout Swa a pran non li nan komès swa chinwa a ki te rapòte anpil lajan, yon sekrè fabrikasyon Lachin enperyal te kenbe kache pandan plizyè syèk."
+      },
+      "de": {
+        "question": "Welche chinesische Luxusware gab dem berühmten Handelsnetzwerk zwischen Ostasien und dem Mittelmeerraum seinen Namen?",
+        "options": {
+          "A": "Seide",
+          "B": "Blaues Porzellan",
+          "C": "Grüner Tee",
+          "D": "Bambuspapier"
+        },
+        "explanation": "Die Seidenstraße verdankt ihren Namen dem lukrativen Handel mit chinesischer Seide, deren Herstellungsgeheimnis vom kaiserlichen China lange streng gehütet wurde."
+      },
+      "ar": {
+        "question": "ما السلعة الصينية الفاخرة التي أعطت اسمها لشبكة الطرق التجارية الشهيرة التي ربطت شرق آسيا بالبحر الأبيض المتوسط؟",
+        "options": {
+          "A": "الحرير",
+          "B": "الخزف الأزرق",
+          "C": "الشاي الأخضر",
+          "D": "ورق الخيزران"
+        },
+        "explanation": "استمد طريق الحرير اسمه من التجارة المربحة بالحرير الصيني، الذي احتفظت الصين الإمبراطورية بسر صناعته لقرون طويلة."
+      },
+      "zh-CN": {
+        "question": "哪种中国奢侈品为连接东亚与地中海的著名贸易路线网络命名？",
+        "options": {
+          "A": "丝绸",
+          "B": "青花瓷",
+          "C": "绿茶",
+          "D": "竹纸"
+        },
+        "explanation": "丝绸之路得名于利润丰厚的中国丝绸贸易，帝国时期的中国曾长期严守丝绸制作工艺的秘密。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-002",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Sous quelle dynastie chinoise l'envoyé Zhang Qian a-t-il ouvert les premiers contacts diplomatiques et commerciaux vers l'Asie centrale au IIe siècle av. J.-C. ?",
+        "options": {
+          "A": "La dynastie Qin",
+          "B": "La dynastie Han",
+          "C": "La dynastie Tang",
+          "D": "La dynastie Zhou"
+        },
+        "explanation": "Envoyé par l'empereur Wu de la dynastie Han vers 138 av. J.-C., Zhang Qian explora les régions de l'Ouest et posa les bases de la Route de la soie."
+      },
+      "en": {
+        "question": "Under which Chinese dynasty did the envoy Zhang Qian establish the first diplomatic and trade contacts toward Central Asia in the 2nd century BCE?",
+        "options": {
+          "A": "The Qin dynasty",
+          "B": "The Han dynasty",
+          "C": "The Tang dynasty",
+          "D": "The Zhou dynasty"
+        },
+        "explanation": "Sent by Emperor Wu of the Han dynasty around 138 BCE, Zhang Qian explored the Western Regions and laid the foundations of the Silk Road."
+      },
+      "es": {
+        "question": "¿Bajo qué dinastía china estableció el enviado Zhang Qian los primeros contactos diplomáticos y comerciales hacia Asia Central en el siglo II a. C.?",
+        "options": {
+          "A": "La dinastía Qin",
+          "B": "La dinastía Han",
+          "C": "La dinastía Tang",
+          "D": "La dinastía Zhou"
+        },
+        "explanation": "Enviado por el emperador Wu de la dinastía Han alrededor del 138 a. C., Zhang Qian exploró las Regiones Occidentales y sentó las bases de la Ruta de la Seda."
+      },
+      "pt": {
+        "question": "Sob qual dinastia chinesa o enviado Zhang Qian estabeleceu os primeiros contatos diplomáticos e comerciais com a Ásia Central no século II a.C.?",
+        "options": {
+          "A": "A dinastia Qin",
+          "B": "A dinastia Han",
+          "C": "A dinastia Tang",
+          "D": "A dinastia Zhou"
+        },
+        "explanation": "Enviado pelo imperador Wu da dinastia Han por volta de 138 a.C., Zhang Qian explorou as Regiões Ocidentais e lançou as bases da Rota da Seda."
+      },
+      "ht": {
+        "question": "Anba ki dinasti chinwa anvwaye Zhang Qian te louvri premye kontak diplomatik ak komèsyal nan direksyon Azi Santral nan 2yèm syèk anvan Jezikri?",
+        "options": {
+          "A": "Dinasti Qin",
+          "B": "Dinasti Han",
+          "C": "Dinasti Tang",
+          "D": "Dinasti Zhou"
+        },
+        "explanation": "Anperè Wu nan dinasti Han te voye Zhang Qian vè lane 138 anvan Jezikri pou eksplore rejyon Lwès yo epi poze baz Wout Swa a."
+      },
+      "de": {
+        "question": "Unter welcher chinesischen Dynastie knüpfte der Gesandte Zhang Qian im 2. Jahrhundert v. Chr. erste diplomatische und Handelskontakte nach Zentralasien?",
+        "options": {
+          "A": "Die Qin-Dynastie",
+          "B": "Die Han-Dynastie",
+          "C": "Die Tang-Dynastie",
+          "D": "Die Zhou-Dynastie"
+        },
+        "explanation": "Um 138 v. Chr. von Kaiser Wu der Han-Dynastie entsandt, erkundete Zhang Qian die Westregionen und legte den Grundstein für die Seidenstraße."
+      },
+      "ar": {
+        "question": "في عهد أي سلالة صينية أقام المبعوث تشانغ تشيان أولى الاتصالات الدبلوماسية والتجارية نحو آسيا الوسطى في القرن الثاني قبل الميلاد؟",
+        "options": {
+          "A": "سلالة تشين",
+          "B": "سلالة هان",
+          "C": "سلالة تانغ",
+          "D": "سلالة تشو"
+        },
+        "explanation": "أرسل الإمبراطور وو من سلالة هان المبعوث تشانغ تشيان نحو عام 138 قبل الميلاد لاستكشاف المناطق الغربية ووضع أسس طريق الحرير."
+      },
+      "zh-CN": {
+        "question": "公元前2世纪，使者张骞是在中国哪个朝代开辟了通往中亚的最初外交与贸易联系？",
+        "options": {
+          "A": "秦朝",
+          "B": "汉朝",
+          "C": "唐朝",
+          "D": "周朝"
+        },
+        "explanation": "公元前138年左右，汉武帝派遣张骞出使西域，奠定了丝绸之路的基础。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-003",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle région du sud de la péninsule Arabique était au cœur de la Route de l'encens dans l'Antiquité ?",
+        "options": {
+          "A": "La Mésopotamie",
+          "B": "La Phénicie",
+          "C": "L'Arabie heureuse (Yémen actuel)",
+          "D": "L'Anatolie"
+        },
+        "explanation": "L'Arabie heureuse (correspondant au Yémen et au Dhofar) produisait l'encens et la myrrhe, acheminés par caravanes vers la Méditerranée."
+      },
+      "en": {
+        "question": "Which region in the southern Arabian Peninsula was at the heart of the ancient Incense Route?",
+        "options": {
+          "A": "Mesopotamia",
+          "B": "Phoenicia",
+          "C": "Arabia Felix (present-day Yemen)",
+          "D": "Anatolia"
+        },
+        "explanation": "Arabia Felix (corresponding to Yemen and Dhofar) produced frankincense and myrrh, transported by camel caravans to the Mediterranean."
+      },
+      "es": {
+        "question": "¿Qué región del sur de la península arábiga estuvo en el corazón de la antigua Ruta del Incienso?",
+        "options": {
+          "A": "Mesopotamia",
+          "B": "Fenicia",
+          "C": "Arabia Feliz (actual Yemen)",
+          "D": "Anatolia"
+        },
+        "explanation": "La Arabia Feliz (correspondiente al actual Yemen y Dhofar) producía incienso y mirra, transportados en caravanas hacia el Mediterráneo."
+      },
+      "pt": {
+        "question": "Qual região no sul da Península Arábica estava no centro da antiga Rota do Incenso?",
+        "options": {
+          "A": "A Mesopotâmia",
+          "B": "A Fenícia",
+          "C": "A Arábia Feliz (atual Iêmen)",
+          "D": "A Anatólia"
+        },
+        "explanation": "A Arábia Feliz (correspondente ao atual Iêmen e Dófar) produzia incenso e mirra, transportados por caravanas até o Mediterrâneo."
+      },
+      "ht": {
+        "question": "Ki rejyon nan sid penensil Arabik la ki te nan kè Wout Lansan nan Antikite a?",
+        "options": {
+          "A": "Mezopotami",
+          "B": "Fenisi",
+          "C": "Arabi Erez (Yemèn jodi a)",
+          "D": "Anatoli"
+        },
+        "explanation": "Arabi Erez (ki koresponn ak Yemèn ak Dofa) te pwodui lansan ak lami, ke karavàn chamo te transpòte nan direksyon Mediterane a."
+      },
+      "de": {
+        "question": "Welche Region im Süden der Arabischen Halbinsel bildete das Herzstück der antiken Weihrauchstraße?",
+        "options": {
+          "A": "Mesopotamien",
+          "B": "Phönizien",
+          "C": "Arabia Felix (heutiger Jemen)",
+          "D": "Anatolien"
+        },
+        "explanation": "Arabia Felix (das heutige Jemen und Dhofar) produzierte Weihrauch und Myrrhe, die per Karawane ans Mittelmeer gebracht wurden."
+      },
+      "ar": {
+        "question": "أي منطقة في جنوب شبه الجزيرة العربية كانت في قلب طريق البخور القديم؟",
+        "options": {
+          "A": "بلاد ما بين النهرين",
+          "B": "فينيقيا",
+          "C": "العربية السعيدة (اليمن حالياً)",
+          "D": "الأناضول"
+        },
+        "explanation": "أنتجت العربية السعيدة (اليمن وظفار حالياً) اللبان والمر، اللذين نُقلا عبر القوافل نحو البحر الأبيض المتوسط."
+      },
+      "zh-CN": {
+        "question": "阿拉伯半岛南部的哪个地区是古代乳香之路的核心？",
+        "options": {
+          "A": "美索不达米亚",
+          "B": "腓尼基",
+          "C": "幸福阿拉伯（今也门）",
+          "D": "安纳托利亚"
+        },
+        "explanation": "幸福阿拉伯（今也门和佐法尔一带）盛产乳香和没药，通过驼队运往地中海地区。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-004",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple marchand contrôlait le carrefour caravanier de Pétra sur la Route de l'encens ?",
+        "options": {
+          "A": "Les Hittites",
+          "B": "Les Lydiens",
+          "C": "Les Étrusques",
+          "D": "Les Nabatéens"
+        },
+        "explanation": "Les Nabatéens bâtirent leur richesse en contrôlant les points d'eau et les taxes sur les caravanes d'encens transitant par Pétra."
+      },
+      "en": {
+        "question": "Which merchant people controlled the caravan crossroads of Petra along the Incense Route?",
+        "options": {
+          "A": "The Hittites",
+          "B": "The Lydians",
+          "C": "The Etruscans",
+          "D": "The Nabataeans"
+        },
+        "explanation": "The Nabataeans built their wealth by controlling desert water sources and taxing incense caravans passing through Petra."
+      },
+      "es": {
+        "question": "¿Qué pueblo comerciante controlaba el cruce caravanero de Petra en la Ruta del Incienso?",
+        "options": {
+          "A": "Los hititas",
+          "B": "Los lidios",
+          "C": "Los etruscos",
+          "D": "Los nabateos"
+        },
+        "explanation": "Los nabateos construyeron su riqueza controlando las fuentes de agua del desierto y cobrando peajes a las caravanas de incienso en Petra."
+      },
+      "pt": {
+        "question": "Qual povo mercador controlava o entroncamento de caravanas de Petra na Rota do Incenso?",
+        "options": {
+          "A": "Os hititas",
+          "B": "Os lídios",
+          "C": "Os etruscos",
+          "D": "Os nabateus"
+        },
+        "explanation": "Os nabateus construíram sua riqueza controlando as fontes de água do deserto e cobrando taxas das caravanas de incenso que passavam por Petra."
+      },
+      "ht": {
+        "question": "Ki pèp komèsan ki te kontwole kafou karavàn Petra sou Wout Lansan an?",
+        "options": {
+          "A": "Itit yo",
+          "B": "Lidyen yo",
+          "C": "Etrisk yo",
+          "D": "Nabateyen yo"
+        },
+        "explanation": "Nabateyen yo te bati richès yo lè yo te kontwole sous dlo nan dezè a epi yo te pran taks sou karavàn lansan ki t ap pase nan Petra."
+      },
+      "de": {
+        "question": "Welches Handelsvolk kontrollierte den Karawanenknotenpunkt Petra an der Weihrauchstraße?",
+        "options": {
+          "A": "Die Hethiter",
+          "B": "Die Lyder",
+          "C": "Die Etrusker",
+          "D": "Die Nabatäer"
+        },
+        "explanation": "Die Nabatäer gelangten zu Reichtum, indem sie Wasserstellen kontrollierten und Zölle auf die durch Petra ziehenden Weihrauchkarawanen erhoben."
+      },
+      "ar": {
+        "question": "أي شعب تجاري سيطر على ملتقى القوافل في البتراء على طريق البخور؟",
+        "options": {
+          "A": "الحيثيون",
+          "B": "الليديون",
+          "C": "الإتروسكان",
+          "D": "الأنباط"
+        },
+        "explanation": "بنى الأنباط ثروتهم من خلال السيطرة على مصادر المياه في الصحراء وفرض الضرائب على قوافل البخور المارة عبر البتراء."
+      },
+      "zh-CN": {
+        "question": "哪个商业民族控制着乳香之路上的商队枢纽佩特拉？",
+        "options": {
+          "A": "赫梯人",
+          "B": "吕底亚人",
+          "C": "伊特鲁里亚人",
+          "D": "纳巴泰人"
+        },
+        "explanation": "纳巴泰人通过控制沙漠水源并对途经佩特拉的乳香商队征税而积累了巨额财富。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-005",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "De quelle mer les routes antiques de l'ambre acheminaient-elles cette résine fossile vers la Méditerranée ?",
+        "options": {
+          "A": "La mer Baltique",
+          "B": "La mer Caspienne",
+          "C": "La mer Rouge",
+          "D": "La mer d'Aral"
+        },
+        "explanation": "Récolté sur les côtes de la mer Baltique, l'ambre était acheminé à travers l'Europe centrale jusqu'à Aquilée et Rome."
+      },
+      "en": {
+        "question": "From which sea did ancient Amber Road routes transport this fossilized resin to the Mediterranean?",
+        "options": {
+          "A": "The Baltic Sea",
+          "B": "The Caspian Sea",
+          "C": "The Red Sea",
+          "D": "The Aral Sea"
+        },
+        "explanation": "Harvested along the shores of the Baltic Sea, amber was carried across Central Europe down to Aquileia and Rome."
+      },
+      "es": {
+        "question": "¿Desde qué mar transportaban las antiguas rutas del ámbar esta resina fósil hacia el Mediterráneo?",
+        "options": {
+          "A": "El mar Báltico",
+          "B": "El mar Caspio",
+          "C": "El mar Rojo",
+          "D": "El mar de Aral"
+        },
+        "explanation": "Recolectado en las costas del mar Báltico, el ámbar se transportaba a través de Europa Central hasta Aquilea y Roma."
+      },
+      "pt": {
+        "question": "De qual mar as antigas rotas do âmbar transportavam essa resina fóssil para o Mediterrâneo?",
+        "options": {
+          "A": "O mar Báltico",
+          "B": "O mar Cáspio",
+          "C": "O mar Vermelho",
+          "D": "O mar de Aral"
+        },
+        "explanation": "Coletado nas margens do mar Báltico, o âmbar era transportado pela Europa Central até Aquileia e Roma."
+      },
+      "ht": {
+        "question": "Soti nan ki lanmè ansyen wout anm yo te transpòte rezin fosil sa a nan direksyon Mediterane a?",
+        "options": {
+          "A": "Lanmè Baltik",
+          "B": "Lanmè Kaspyèn",
+          "C": "Lanmè Wouj",
+          "D": "Lanmè Aral"
+        },
+        "explanation": "Yo te ranmase anm sou kòt lanmè Baltik la epi yo te transpòte l atravè Ewòp Santral rive jis nan Akileya ak Wòm."
+      },
+      "de": {
+        "question": "Von welchem Meer aus transportierten die antiken Bernsteinstraßen dieses fossile Harz bis ans Mittelmeer?",
+        "options": {
+          "A": "Der Ostsee",
+          "B": "Dem Kaspischen Meer",
+          "C": "Dem Roten Meer",
+          "D": "Dem Aralsee"
+        },
+        "explanation": "An den Küsten der Ostsee gesammelt, wurde Bernstein quer durch Mitteleuropa bis nach Aquileia und Rom gehandelt."
+      },
+      "ar": {
+        "question": "من أي بحر كانت طرق العنبر القديمة تنقل هذا الراتنج الأحفوري نحو البحر الأبيض المتوسط؟",
+        "options": {
+          "A": "بحر البلطيق",
+          "B": "بحر قزوين",
+          "C": "البحر الأحمر",
+          "D": "بحر آرال"
+        },
+        "explanation": "كان العنبر يُجمع على سواحل بحر البلطيق ويُنقل عبر أوروبا الوسطى وصولاً إلى أكويليا وروما."
+      },
+      "zh-CN": {
+        "question": "古代琥珀之路从哪片海域将这种化石树脂运往地中海？",
+        "options": {
+          "A": "波罗的海",
+          "B": "里海",
+          "C": "红海",
+          "D": "咸海"
+        },
+        "explanation": "琥珀采集自波罗的海沿岸，经中欧陆路运往阿奎莱亚和罗马。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-006",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel métal précieux de la Méditerranée occidentale les Phéniciens allaient-ils chercher jusqu'à Tartessos en Hispanie ?",
+        "options": {
+          "A": "Le platine",
+          "B": "L'argent",
+          "C": "Le mercure",
+          "D": "Le zinc"
+        },
+        "explanation": "Les Phéniciens fondèrent Gadès (Cadix) pour exploiter les riches mines d'argent de Tartessos et commercer également l'étain atlantique."
+      },
+      "en": {
+        "question": "Which precious metal from the western Mediterranean did the Phoenicians seek as far as Tartessos in Hispania?",
+        "options": {
+          "A": "Platinum",
+          "B": "Silver",
+          "C": "Mercury",
+          "D": "Zinc"
+        },
+        "explanation": "The Phoenicians founded Gadir (Cádiz) to tap the rich silver mines of Tartessos and also trade Atlantic tin."
+      },
+      "es": {
+        "question": "¿Qué metal precioso del Mediterráneo occidental buscaban los fenicios hasta Tartessos en Hispania?",
+        "options": {
+          "A": "El platino",
+          "B": "La plata",
+          "C": "El mercurio",
+          "D": "El zinc"
+        },
+        "explanation": "Los fenicios fundaron Gadir (Cádiz) para explotar las ricas minas de plata de Tartessos y comerciar también con el estaño atlántico."
+      },
+      "pt": {
+        "question": "Qual metal precioso do Mediterrâneo ocidental os fenícios buscavam até Tartessos, na Hispânia?",
+        "options": {
+          "A": "A platina",
+          "B": "A prata",
+          "C": "O mercúrio",
+          "D": "O zinco"
+        },
+        "explanation": "Os fenícios fundaram Gadir (Cádis) para explorar as ricas minas de prata de Tartessos e também comercializar o estanho atlântico."
+      },
+      "ht": {
+        "question": "Ki metal presye nan lwès Mediterane a Fenisyen yo t al chèche jis nan Tatesòs nan Ispanya?",
+        "options": {
+          "A": "Platin",
+          "B": "Ajan",
+          "C": "Mèki",
+          "D": "Zenk"
+        },
+        "explanation": "Fenisyen yo te fonde Gadès (Kadiks) pou eksplwate min ajan rich Tatesòs yo epi fè komès eten atlantik la tou."
+      },
+      "de": {
+        "question": "Welches Edelmetall aus dem westlichen Mittelmeerraum holten die Phönizier bis nach Tartessos in Hispanien?",
+        "options": {
+          "A": "Platin",
+          "B": "Silber",
+          "C": "Quecksilber",
+          "D": "Zink"
+        },
+        "explanation": "Die Phönizier gründeten Gadir (Cádiz), um die reichen Silberminen von Tartessos auszubeuten und atlantisches Zinn zu handeln."
+      },
+      "ar": {
+        "question": "ما المعدن النفيس في غرب المتوسط الذي سعى الفينيقيون لجلبه حتى تارتيسوس في هسبانيا؟",
+        "options": {
+          "A": "البلاتين",
+          "B": "الفضة",
+          "C": "الزئبق",
+          "D": "الزنك"
+        },
+        "explanation": "أسس الفينيقيون مدينة قادش لاستغلال مناجم الفضة الغنية في تارتيسوس والمتاجرة أيضاً بالقصدير الأطلسي."
+      },
+      "zh-CN": {
+        "question": "腓尼基人远赴伊比利亚的塔尔特索斯寻找西地中海的哪种贵金属？",
+        "options": {
+          "A": "铂金",
+          "B": "白银",
+          "C": "水银",
+          "D": "锌"
+        },
+        "explanation": "腓尼基人建立了加得斯（今加的斯），以开采塔尔特索斯丰富的银矿并贸易大西洋锡矿。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-007",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle voie terrestre perse reliait Suse à Sardes sur environ 2 600 kilomètres sous l'Empire achéménide ?",
+        "options": {
+          "A": "La Via Appia",
+          "B": "La Route de l'étain",
+          "C": "La Voie royale perse",
+          "D": "La Route du thé"
+        },
+        "explanation": "Réorganisée par Darius Ier, la Voie royale perse permettait aux courriers impériaux et aux marchands de traverser l'empire en quelques jours grâce à des relais."
+      },
+      "en": {
+        "question": "Which Persian overland highway linked Susa to Sardis across roughly 2,600 kilometers under the Achaemenid Empire?",
+        "options": {
+          "A": "The Via Appia",
+          "B": "The Tin Route",
+          "C": "The Persian Royal Road",
+          "D": "The Tea Horse Road"
+        },
+        "explanation": "Reorganized by Darius I, the Persian Royal Road allowed imperial couriers and merchants to cross the empire rapidly via relay stations."
+      },
+      "es": {
+        "question": "¿Qué vía terrestre persa unía Susa con Sardes a lo largo de unos 2600 kilómetros bajo el Imperio aqueménida?",
+        "options": {
+          "A": "La Vía Apia",
+          "B": "La Ruta del Estaño",
+          "C": "El Camino Real Persa",
+          "D": "La Ruta del Té"
+        },
+        "explanation": "Reorganizado por Darío I, el Camino Real Persa permitía a los mensajeros imperiales y comerciantes cruzar el imperio rápidamente mediante postas."
+      },
+      "pt": {
+        "question": "Qual via terrestre persa ligava Susa a Sardes ao longo de cerca de 2.600 quilômetros sob o Império Aquemênida?",
+        "options": {
+          "A": "A Via Ápia",
+          "B": "A Rota do Estanho",
+          "C": "A Estrada Real Persa",
+          "D": "A Rota do Chá"
+        },
+        "explanation": "Reorganizada por Dario I, a Estrada Real Persa permitia que mensageiros imperiais e mercadores atravessassem o império rapidamente por meio de postos."
+      },
+      "ht": {
+        "question": "Ki gwo wout tèrès pès ki te konekte Siz ak Sad sou anviwon 2 600 kilomèt anba Anpi Akemenid la?",
+        "options": {
+          "A": "Via Appia",
+          "B": "Wout Eten an",
+          "C": "Wout Wayal Pès la",
+          "D": "Wout Te a"
+        },
+        "explanation": "Dariyis I te reòganize Wout Wayal Pès la, sa ki te pèmèt mesaje enperyal yo ak komèsan yo travèse anpi a vit gras ak estasyon relè yo."
+      },
+      "de": {
+        "question": "Welche persische Überlandstraße verband unter dem Achämenidenreich Susa und Sardes über rund 2.600 Kilometer?",
+        "options": {
+          "A": "Die Via Appia",
+          "B": "Die Zinnstraße",
+          "C": "Die Persische Königsstraße",
+          "D": "Die Tee-Pferde-Straße"
+        },
+        "explanation": "Unter Dareios I. ausgebaut, ermöglichte die Persische Königsstraße Kurieren und Händlern durch Relaisstationen eine rasche Durchquerung des Reiches."
+      },
+      "ar": {
+        "question": "أي طريق بري فارسي ربط شوشان بسارديس على مسافة تقارب 2600 كيلومتر في عهد الإمبراطورية الأخمينية؟",
+        "options": {
+          "A": "طريق أبيا",
+          "B": "طريق القصدير",
+          "C": "الطريق الملكي الفارسي",
+          "D": "طريق الشاي والخيول"
+        },
+        "explanation": "أعاد دارا الأول تنظيم الطريق الملكي الفارسي، مما سمح للسعاة الإمبراطوريين والتجار بعبور الإمبراطورية بسرعة عبر محطات التبديل."
+      },
+      "zh-CN": {
+        "question": "在阿契美尼德帝国时期，哪条波斯陆路干线连接了苏萨与萨第斯，全长约2600公里？",
+        "options": {
+          "A": "阿皮亚大道",
+          "B": "锡之路",
+          "C": "波斯御道",
+          "D": "茶马古道"
+        },
+        "explanation": "经大流士一世整修的波斯御道设有驿站，使帝国信使与商旅能够迅速横穿帝国。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-008",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel phénomène météorologique saisonnier les marins grecs et romains utilisaient-ils pour traverser l'océan Indien vers l'Inde ?",
+        "options": {
+          "A": "Le mistral",
+          "B": "Le sirocco",
+          "C": "Le Gulf Stream",
+          "D": "Les vents de mousson"
+        },
+        "explanation": "La maîtrise des vents de mousson (attribuée au navigateur Hippalos) permit des liaisons maritimes directes entre les ports égyptiens de la mer Rouge et la côte de Malabar."
+      },
+      "en": {
+        "question": "Which seasonal weather phenomenon did Greek and Roman sailors use to cross the Indian Ocean toward India?",
+        "options": {
+          "A": "The mistral",
+          "B": "The sirocco",
+          "C": "The Gulf Stream",
+          "D": "The monsoon winds"
+        },
+        "explanation": "Mastering the monsoon winds (traditionally credited to the navigator Hippalus) enabled direct sea voyages between Egyptian Red Sea ports and India's Malabar Coast."
+      },
+      "es": {
+        "question": "¿Qué fenómeno meteorológico estacional utilizaban los marinos griegos y romanos para cruzar el océano Índico hacia la India?",
+        "options": {
+          "A": "El mistral",
+          "B": "El siroco",
+          "C": "La corriente del Golfo",
+          "D": "Los vientos monzónicos"
+        },
+        "explanation": "El dominio de los vientos monzónicos (atribuido al navegante Hípalo) permitió travesías directas entre los puertos egipcios del mar Rojo y la costa de Malabar."
+      },
+      "pt": {
+        "question": "Qual fenômeno meteorológico sazonal os marinheiros gregos e romanos usavam para atravessar o oceano Índico rumo à Índia?",
+        "options": {
+          "A": "O mistral",
+          "B": "O siroco",
+          "C": "A corrente do Golfo",
+          "D": "Os ventos de monção"
+        },
+        "explanation": "O domínio dos ventos de monção (atribuído ao navegador Hípalo) permitiu viagens diretas entre os portos egípcios do mar Vermelho e a costa de Malabar."
+      },
+      "ht": {
+        "question": "Ki fenomèn meteyolojik sezonye maren grèk ak women yo te itilize pou travèse oseyan Endyen an nan direksyon peyi Zend?",
+        "options": {
+          "A": "Van mistral la",
+          "B": "Van siwoko a",
+          "C": "Kouran Gòlf la",
+          "D": "Van mouson yo"
+        },
+        "explanation": "Metriz van mouson yo (ke yo atribiye ak navigatè Ipalòs) te pèmèt vwayaj maritim dirèk ant pò ejipsyen nan lanmè Wouj ak kòt Malabar nan peyi Zend."
+      },
+      "de": {
+        "question": "Welches saisonale Wetterphänomen nutzten griechische und römische Seefahrer zur Überquerung des Indischen Ozeans nach Indien?",
+        "options": {
+          "A": "Den Mistral",
+          "B": "Den Schirokko",
+          "C": "Den Golfstrom",
+          "D": "Die Monsunwinde"
+        },
+        "explanation": "Die Nutzung der Monsunwinde (traditionell dem Seefahrer Hippalos zugeschrieben) ermöglichte direkte Seefahrten vom Roten Meer zur indischen Malabarküste."
+      },
+      "ar": {
+        "question": "ما الظاهرة الجوية الموسمية التي استغلها البحارة اليونانيون والرومان لعبور المحيط الهندي نحو الهند؟",
+        "options": {
+          "A": "رياح الميسترال",
+          "B": "رياح الشهيلي",
+          "C": "تيار الخليج",
+          "D": "الرياح الموسمية"
+        },
+        "explanation": "أتاح إتقان الرياح الموسمية (المنسوب للملاح هيبالوس) رحلات بحرية مباشرة بين موانئ البحر الأحمر المصرية وساحل مالابار في الهند."
+      },
+      "zh-CN": {
+        "question": "希腊和罗马水手利用哪种季节性气象现象横渡印度洋前往印度？",
+        "options": {
+          "A": "密史脱拉风",
+          "B": "西罗科风",
+          "C": "墨西哥湾暖流",
+          "D": "季风"
+        },
+        "explanation": "对季风规律的掌握（传统上归功于航海家希帕卢斯）使船只得以从埃及红海港口直航印度马拉巴尔海岸。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-009",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel manuel de navigation gréco-romain du Ier siècle décrit les ports et les marchandises de la mer Rouge et de l'océan Indien ?",
+        "options": {
+          "A": "Le Périple de la mer Érythrée",
+          "B": "L'Anabase d'Arrien",
+          "C": "Les Histoires de Polybe",
+          "D": "La Germanie de Tacite"
+        },
+        "explanation": "Rédigé en grec au Ier siècle apr. J.-C., le Périple de la mer Érythrée est une source majeure sur le commerce maritime antique jusqu'en Inde."
+      },
+      "en": {
+        "question": "Which 1st-century Greco-Roman navigation manual describes the ports and trade goods of the Red Sea and Indian Ocean?",
+        "options": {
+          "A": "The Periplus of the Erythraean Sea",
+          "B": "Arrian's Anabasis",
+          "C": "Polybius's Histories",
+          "D": "Tacitus's Germania"
+        },
+        "explanation": "Written in Greek in the 1st century CE, the Periplus of the Erythraean Sea is a primary source on ancient maritime trade reaching India."
+      },
+      "es": {
+        "question": "¿Qué manual de navegación grecorromano del siglo I describe los puertos y mercancías del mar Rojo y el océano Índico?",
+        "options": {
+          "A": "El Periplo del mar Eritreo",
+          "B": "La Anábasis de Arriano",
+          "C": "Las Historias de Polibio",
+          "D": "La Germania de Tácito"
+        },
+        "explanation": "Escrito en griego en el siglo I d. C., el Periplo del mar Eritreo es una fuente fundamental sobre el comercio marítimo antiguo hasta la India."
+      },
+      "pt": {
+        "question": "Qual manual de navegação greco-romano do século I descreve os portos e mercadorias do mar Vermelho e do oceano Índico?",
+        "options": {
+          "A": "O Périplo do Mar Eritreu",
+          "B": "A Anábase de Arriano",
+          "C": "As Histórias de Políbio",
+          "D": "A Germânia de Tácito"
+        },
+        "explanation": "Escrito em grego no século I d.C., o Périplo do Mar Eritreu é uma fonte fundamental sobre o comércio marítimo antigo até a Índia."
+      },
+      "ht": {
+        "question": "Ki manyèl navigasyon greko-women nan 1ye syèk la ki dekri pò ak machandiz lanmè Wouj ak oseyan Endyen an?",
+        "options": {
+          "A": "Perip Lanmè Eritre a",
+          "B": "Anabaz Aryen an",
+          "C": "Istwa Polib yo",
+          "D": "Jèmani Tasit la"
+        },
+        "explanation": "Ekri an grèk nan 1ye syèk apre Jezikri, Perip Lanmè Eritre a se yon sous prensipal sou komès maritim antik ki te rive jis nan peyi Zend."
+      },
+      "de": {
+        "question": "Welches griechisch-römische Navigationshandbuch aus dem 1. Jahrhundert beschreibt die Häfen und Handelsgüter des Roten Meeres und des Indischen Ozeans?",
+        "options": {
+          "A": "Der Periplus Maris Erythraei",
+          "B": "Arrians Anabasis",
+          "C": "Polybios' Historien",
+          "D": "Tacitus' Germania"
+        },
+        "explanation": "Der im 1. Jahrhundert n. Chr. auf Griechisch verfasste Periplus Maris Erythraei ist eine Hauptquelle zum antiken Seehandel bis nach Indien."
+      },
+      "ar": {
+        "question": "أي دليل ملاحي يوناني روماني من القرن الأول الميلادي يصف موانئ وبضائع البحر الأحمر والمحيط الهندي؟",
+        "options": {
+          "A": "الطواف حول البحر الإرتري",
+          "B": "أناباسيس لأريانوس",
+          "C": "تواريخ بوليبيوس",
+          "D": "جرمانيا لتاسيتوس"
+        },
+        "explanation": "يُعد كتاب الطواف حول البحر الإرتري المكتوب باليونانية في القرن الأول الميلادي مصدراً رئيسياً عن التجارة البحرية القديمة وصولاً إلى الهند."
+      },
+      "zh-CN": {
+        "question": "公元1世纪的哪部希腊-罗马航海指南记述了红海与印度洋的港口及贸易商品？",
+        "options": {
+          "A": "《厄立特里亚海航行记》",
+          "B": "阿里安《远征记》",
+          "C": "波利比乌斯《通史》",
+          "D": "塔西佗《日耳曼尼亚志》"
+        },
+        "explanation": "公元1世纪用希腊文写成的《厄立特里亚海航行记》是研究古代通往印度的海上贸易的重要史料。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-010",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle épice indienne était si prisée à Rome qu'elle servait parfois de monnaie d'échange ou de rançon ?",
+        "options": {
+          "A": "La vanille",
+          "B": "Le poivre noir",
+          "C": "Le paprika",
+          "D": "Le clou de girofle d'Amérique"
+        },
+        "explanation": "Importé massivement depuis le sud de l'Inde (notamment Muziris), le poivre noir était stocké dans des entrepôts spéciaux à Rome, les Horrea Piperataria."
+      },
+      "en": {
+        "question": "Which Indian spice was so prized in Rome that it was sometimes used as currency or ransom?",
+        "options": {
+          "A": "Vanilla",
+          "B": "Black pepper",
+          "C": "Paprika",
+          "D": "American clove"
+        },
+        "explanation": "Imported in large quantities from southern India (especially Muziris), black pepper was stored in dedicated Roman warehouses called Horrea Piperataria."
+      },
+      "es": {
+        "question": "¿Qué especia india era tan apreciada en Roma que a veces se usaba como moneda de cambio o rescate?",
+        "options": {
+          "A": "La vainilla",
+          "B": "La pimienta negra",
+          "C": "El pimentón",
+          "D": "El clavo americano"
+        },
+        "explanation": "Importada masivamente desde el sur de la India (especialmente Muziris), la pimienta negra se almacenaba en Roma en los Horrea Piperataria."
+      },
+      "pt": {
+        "question": "Qual especiaria indiana era tão valorizada em Roma que às vezes era usada como moeda de troca ou resgate?",
+        "options": {
+          "A": "A baunilha",
+          "B": "A pimenta-do-reino",
+          "C": "A páprica",
+          "D": "O cravo americano"
+        },
+        "explanation": "Importada em grande escala do sul da Índia (especialmente Muziris), a pimenta-do-reino era armazenada em Roma nos Horrea Piperataria."
+      },
+      "ht": {
+        "question": "Ki epis endyen ki te tèlman gen valè nan Wòm ke pafwa yo te sèvi avè l kòm lajan oswa ranson?",
+        "options": {
+          "A": "Vaniy",
+          "B": "Pwav nwa",
+          "C": "Paprika",
+          "D": "Jiwòf Amerik"
+        },
+        "explanation": "Yo te enpòte pwav nwa an gwo kantite soti nan sid peyi Zend (sitou Muziris), epi yo te estoke l nan depo espesyal nan Wòm yo te rele Horrea Piperataria."
+      },
+      "de": {
+        "question": "Welches indische Gewürz war in Rom so begehrt, dass es bisweilen als Zahlungsmittel oder Lösegeld diente?",
+        "options": {
+          "A": "Vanille",
+          "B": "Schwarzer Pfeffer",
+          "C": "Paprika",
+          "D": "Amerikanische Nelke"
+        },
+        "explanation": "In großen Mengen aus Südindien (vor allem Muziris) importiert, wurde schwarzer Pfeffer in Rom in speziellen Lagerhäusern, den Horrea Piperataria, gelagert."
+      },
+      "ar": {
+        "question": "ما التابل الهندي الذي كان ذا قيمة عالية في روما لدرجة أنه استُخدم أحياناً كعملة أو فدية؟",
+        "options": {
+          "A": "الفانيليا",
+          "B": "الفلفل الأسود",
+          "C": "البابريكا",
+          "D": "القرنفل الأمريكي"
+        },
+        "explanation": "استُورد الفلفل الأسود بكميات كبيرة من جنوب الهند (ولا سيما موزيريس)، وخُزّن في مستودعات خاصة في روما تُعرف باسم هوريا بيبراتاريا."
+      },
+      "zh-CN": {
+        "question": "哪种印度香料在罗马极其珍贵，有时甚至被当作货币或赎金使用？",
+        "options": {
+          "A": "香草",
+          "B": "黑胡椒",
+          "C": "红椒粉",
+          "D": "美洲丁香"
+        },
+        "explanation": "黑胡椒大量从印度南部（尤其是穆齐里斯）进口，在罗马存放在专门的胡椒仓库（Horrea Piperataria）中。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-011",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité-oasis syrienne servait d'intermédiaire majeur entre l'Empire parthe et l'Empire romain aux IIe et IIIe siècles ?",
+        "options": {
+          "A": "Byblos",
+          "B": "Ougarit",
+          "C": "Palmyre",
+          "D": "Sidon"
+        },
+        "explanation": "Située au cœur du désert syrien, Palmyre organisait des caravanes reliant le golfe Persique aux ports méditerranéens."
+      },
+      "en": {
+        "question": "Which Syrian oasis city served as a major commercial intermediary between the Parthian and Roman Empires in the 2nd and 3rd centuries?",
+        "options": {
+          "A": "Byblos",
+          "B": "Ugarit",
+          "C": "Palmyra",
+          "D": "Sidon"
+        },
+        "explanation": "Located in the Syrian Desert, Palmyra organized caravans linking the Persian Gulf to Mediterranean ports."
+      },
+      "es": {
+        "question": "¿Qué ciudad oasis siria sirvió como gran intermediaria comercial entre los imperios parto y romano en los siglos II y III?",
+        "options": {
+          "A": "Biblos",
+          "B": "Ugarit",
+          "C": "Palmira",
+          "D": "Sidón"
+        },
+        "explanation": "Situada en el desierto sirio, Palmira organizaba caravanas que conectaban el golfo Pérsico con los puertos mediterráneos."
+      },
+      "pt": {
+        "question": "Qual cidade-oásis síria serviu como grande intermediária comercial entre os impérios Parta e Romano nos séculos II e III?",
+        "options": {
+          "A": "Biblos",
+          "B": "Ugarit",
+          "C": "Palmira",
+          "D": "Sídon"
+        },
+        "explanation": "Situada no deserto sírio, Palmira organizava caravanas que ligavam o golfo Pérsico aos portos mediterrâneos."
+      },
+      "ht": {
+        "question": "Ki vil-owazis siryen ki te sèvi kòm gwo entèmedyè komèsyal ant Anpi Pat la ak Anpi Women an nan 2yèm ak 3yèm syèk yo?",
+        "options": {
+          "A": "Biblos",
+          "B": "Ougarit",
+          "C": "Palmi",
+          "D": "Sidon"
+        },
+        "explanation": "Sitiye nan mitan dezè siryen an, Palmi te òganize karavàn ki te konekte gòlf Pèsik la ak pò Mediterane yo."
+      },
+      "de": {
+        "question": "Welche syrische Oasenstadt diente im 2. und 3. Jahrhundert als bedeutender Handelsvermittler zwischen dem Parther- und dem Römerreich?",
+        "options": {
+          "A": "Byblos",
+          "B": "Ugarit",
+          "C": "Palmyra",
+          "D": "Sidon"
+        },
+        "explanation": "In der syrischen Wüste gelegen, organisierte Palmyra Karawanen zwischen dem Persischen Golf und den Mittelmeerhäfen."
+      },
+      "ar": {
+        "question": "أي مدينة واحة سورية شكلت وسيطاً تجارياً رئيسياً بين الإمبراطوريتين البارثية والرومانية في القرنين الثاني والثالث؟",
+        "options": {
+          "A": "جبيل",
+          "B": "أوغاريت",
+          "C": "تدمر",
+          "D": "صيدا"
+        },
+        "explanation": "تقع تدمر في قلب البادية السورية، ونظمت قوافل ربطت الخليج العربي بموانئ البحر الأبيض المتوسط."
+      },
+      "zh-CN": {
+        "question": "公元2至3世纪，哪座叙利亚绿洲城市是帕提亚帝国与罗马帝国之间的重要商业中介？",
+        "options": {
+          "A": "比布鲁斯",
+          "B": "乌加里特",
+          "C": "巴尔米拉",
+          "D": "西顿"
+        },
+        "explanation": "巴尔米拉地处叙利亚沙漠腹地，组织商队连接波斯湾与地中海各港口。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-012",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quels étaient les deux produits fondamentaux échangés le long des premières routes transsahariennes antiques ?",
+        "options": {
+          "A": "Le marbre et l'huile d'olive",
+          "B": "Le papyrus et l'étain",
+          "C": "La laine et le vin",
+          "D": "L'or et le sel"
+        },
+        "explanation": "L'introduction progressive du dromadaire en Afrique du Nord favorisa les échanges entre le sel gemme du Sahara et l'or d'Afrique de l'Ouest."
+      },
+      "en": {
+        "question": "Which two fundamental commodities were exchanged along the earliest ancient trans-Saharan trade routes?",
+        "options": {
+          "A": "Marble and olive oil",
+          "B": "Papyrus and tin",
+          "C": "Wool and wine",
+          "D": "Gold and salt"
+        },
+        "explanation": "The gradual introduction of the dromedary camel in North Africa boosted trade exchanging Saharan rock salt for West African gold."
+      },
+      "es": {
+        "question": "¿Cuáles eran los dos productos fundamentales intercambiados en las primeras rutas transaharianas antiguas?",
+        "options": {
+          "A": "El mármol y el aceite de oliva",
+          "B": "El papiro y el estaño",
+          "C": "La lana y el vino",
+          "D": "El oro y la sal"
+        },
+        "explanation": "La introducción progresiva del dromedario en el norte de África impulsó el intercambio entre la sal gema del Sahara y el oro de África occidental."
+      },
+      "pt": {
+        "question": "Quais eram os dois produtos fundamentais trocados nas primeiras rotas transaarianas antigas?",
+        "options": {
+          "A": "O mármore e o azeite",
+          "B": "O papiro e o estanho",
+          "C": "A lã e o vinho",
+          "D": "O ouro e o sal"
+        },
+        "explanation": "A introdução gradual do dromedário no norte da África impulsionou a troca entre o sal-gema do Saara e o ouro da África Ocidental."
+      },
+      "ht": {
+        "question": "Ki de pwodwi fondamantal yo te konn echanje sou premye wout transayaryen nan Antikite a?",
+        "options": {
+          "A": "Mab ak lwil oliv",
+          "B": "Papiris ak eten",
+          "C": "Lenn ak diven",
+          "D": "Lò ak sèl"
+        },
+        "explanation": "Entwodiksyon pwogresif dromadè nan Afrik di Nò te favorize echanj ant sèl wòch Sahara a ak lò Afrik de Lwès la."
+      },
+      "de": {
+        "question": "Welche beiden Grundgüter wurden entlang der frühesten antiken Transsahara-Routen gehandelt?",
+        "options": {
+          "A": "Marmor und Olivenöl",
+          "B": "Papyrus und Zinn",
+          "C": "Wolle und Wein",
+          "D": "Gold und Salz"
+        },
+        "explanation": "Die allmähliche Einführung des Dromedars in Nordafrika förderte den Tausch von Steinsalz aus der Sahara gegen Gold aus Westafrika."
+      },
+      "ar": {
+        "question": "ما السلعتان الأساسيتان اللتان جرى تبادلهما عبر أقدم الطرق التجارية العابرة للصحراء الكبرى في العصور القديمة؟",
+        "options": {
+          "A": "الرخام وزيت الزيتون",
+          "B": "البردي والقصدير",
+          "C": "الصوف والنبيذ",
+          "D": "الذهب والملح"
+        },
+        "explanation": "عزز انتشار الجمل وحيد السنام في شمال أفريقيا التبادل التجاري بين الملح الصخري الصحراوي وذهب غرب أفريقيا."
+      },
+      "zh-CN": {
+        "question": "古代早期跨撒哈拉商路上主要交换哪两种基本商品？",
+        "options": {
+          "A": "大理石与橄榄油",
+          "B": "莎草纸与锡",
+          "C": "羊毛与葡萄酒",
+          "D": "黄金与食盐"
+        },
+        "explanation": "单峰驼在北非的逐步普及促进了撒哈拉岩盐与西非黄金之间的贸易往来。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-013",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "D'où provenait principalement le lapis-lazuli très recherché en Mésopotamie et en Égypte antique ?",
+        "options": {
+          "A": "Du Badakhchan (Afghanistan actuel)",
+          "B": "De Sicile",
+          "C": "De Gaule",
+          "D": "De Crète"
+        },
+        "explanation": "Les mines de Sar-e-Sang dans le Badakhchan fournissaient dès le IVe millénaire av. J.-C. le lapis-lazuli acheminé sur des milliers de kilomètres."
+      },
+      "en": {
+        "question": "Where did the lapis lazuli highly prized in ancient Mesopotamia and Egypt primarily originate?",
+        "options": {
+          "A": "Badakhshan (present-day Afghanistan)",
+          "B": "Sicily",
+          "C": "Gaul",
+          "D": "Crete"
+        },
+        "explanation": "As early as the 4th millennium BCE, the Sar-e-Sang mines in Badakhshan supplied lapis lazuli traded across thousands of kilometers."
+      },
+      "es": {
+        "question": "¿De dónde procedía principalmente el lapislázuli tan apreciado en la antigua Mesopotamia y Egipto?",
+        "options": {
+          "A": "De Badajshán (actual Afganistán)",
+          "B": "De Sicilia",
+          "C": "De la Galia",
+          "D": "De Creta"
+        },
+        "explanation": "Desde el IV milenio a. C., las minas de Sar-e-Sang en Badajshán suministraban lapislázuli transportado a lo largo de miles de kilómetros."
+      },
+      "pt": {
+        "question": "De onde provinha principalmente o lápis-lazúli muito apreciado na antiga Mesopotâmia e no Egito?",
+        "options": {
+          "A": "De Badakhshan (atual Afeganistão)",
+          "B": "Da Sicília",
+          "C": "Da Gália",
+          "D": "De Creta"
+        },
+        "explanation": "Desde o IV milênio a.C., as minas de Sar-e-Sang em Badakhshan forneciam lápis-lazúli transportado por milhares de quilômetros."
+      },
+      "ht": {
+        "question": "Ki kote lapi-lazili yo te tèlman chèche nan Mezopotami ak nan Ejip antik la te soti sitou?",
+        "options": {
+          "A": "Badakchan (Afganistan jodi a)",
+          "B": "Sisil",
+          "C": "Gol",
+          "D": "Krèt"
+        },
+        "explanation": "Depi 4yèm milenè anvan Jezikri, min Sar-e-Sang nan Badakchan te founi lapi-lazili ki te vwayaje sou plizyè milye kilomèt."
+      },
+      "de": {
+        "question": "Woher stammte hauptsächlich der im alten Mesopotamien und Ägypten hochgeschätzte Lapislazuli?",
+        "options": {
+          "A": "Aus Badachschan (heutiges Afghanistan)",
+          "B": "Aus Sizilien",
+          "C": "Aus Gallien",
+          "D": "Aus Kreta"
+        },
+        "explanation": "Bereits ab dem 4. Jahrtausend v. Chr. lieferten die Minen von Sar-e-Sang in Badachschan Lapislazuli über Tausende Kilometer hinweg."
+      },
+      "ar": {
+        "question": "من أين كان يأتي حجر اللازورد الثمين الذي حظي بتقدير كبير في بلاد الرافدين ومصر القديمة؟",
+        "options": {
+          "A": "بدخشان (أفغانستان حالياً)",
+          "B": "صقلية",
+          "C": "بلاد الغال",
+          "D": "جزيرة كريت"
+        },
+        "explanation": "منذ الألفية الرابعة قبل الميلاد، زودت مناجم سر سنك في بدخشان العالم القديم بحجر اللازورد المنقول عبر آلاف الكيلومترات."
+      },
+      "zh-CN": {
+        "question": "古代美索不达米亚和埃及备受珍视的青金石主要产自哪里？",
+        "options": {
+          "A": "巴达赫尚（今阿富汗）",
+          "B": "西西里",
+          "C": "高卢",
+          "D": "克里特"
+        },
+        "explanation": "早在公元前4千纪，巴达赫尚的萨雷桑矿区就出产青金石，并经数千公里商路运往各地。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-014",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Comment les textes cunéiformes mésopotamiens désignaient-ils la civilisation de la vallée de l'Indus avec laquelle ils commerçaient par mer ?",
+        "options": {
+          "A": "Pount",
+          "B": "Meluhha",
+          "C": "Thulé",
+          "D": "Ophir"
+        },
+        "explanation": "Les marchands mésopotamiens échangeaient via Dilmun (Bahreïn) et Magan (Oman) avec Meluhha, qui exportait cornaline, ivoire et bois précieux."
+      },
+      "en": {
+        "question": "What name did Mesopotamian cuneiform texts use for the Indus Valley civilization with which they traded by sea?",
+        "options": {
+          "A": "Punt",
+          "B": "Meluhha",
+          "C": "Thule",
+          "D": "Ophir"
+        },
+        "explanation": "Mesopotamian merchants traded via Dilmun (Bahrain) and Magan (Oman) with Meluhha, which exported carnelian, ivory, and fine timber."
+      },
+      "es": {
+        "question": "¿Con qué nombre designaban los textos cuneiformes mesopotámicos a la civilización del valle del Indo con la que comerciaban por mar?",
+        "options": {
+          "A": "Punt",
+          "B": "Meluhha",
+          "C": "Tule",
+          "D": "Ofir"
+        },
+        "explanation": "Los mercaderes mesopotámicos comerciaban a través de Dilmun (Baréin) y Magán (Omán) con Meluhha, exportadora de cornalina, marfil y maderas finas."
+      },
+      "pt": {
+        "question": "Com que nome os textos cuneiformes mesopotâmicos designavam a civilização do vale do Indo com a qual comerciavam por mar?",
+        "options": {
+          "A": "Punt",
+          "B": "Meluhha",
+          "C": "Tule",
+          "D": "Ofir"
+        },
+        "explanation": "Os mercadores mesopotâmicos comerciavam via Dilmun (Bahrein) e Magan (Omã) com Meluhha, que exportava cornalina, marfim e madeiras nobres."
+      },
+      "ht": {
+        "question": "Ki non tèks kineyifòm mezopotamyen yo te bay sivilizasyon vale Endis la ak ki yo te fè komès sou lanmè?",
+        "options": {
+          "A": "Pount",
+          "B": "Meluhha",
+          "C": "Tile",
+          "D": "Ofi"
+        },
+        "explanation": "Komèsan mezopotamyen yo te fè echanj atravè Dilmoun (Bareyn) ak Magan (Omàn) avèk Meluhha, ki te ekspòte kònlin, ivwa ak bwa presye."
+      },
+      "de": {
+        "question": "Mit welchem Namen bezeichneten mesopotamische Keilschrifttexte die Industal-Kultur, mit der sie Seehandel trieben?",
+        "options": {
+          "A": "Punt",
+          "B": "Meluhha",
+          "C": "Thule",
+          "D": "Ophir"
+        },
+        "explanation": "Mesopotamische Händler handelten über Dilmun (Bahrain) und Magan (Oman) mit Meluhha, das Karneol, Elfenbein und Edelhölzer exportierte."
+      },
+      "ar": {
+        "question": "بأي اسم أشارت النصوص المسمارية في بلاد الرافدين إلى حضارة وادي السند التي تاجرت معها بحراً؟",
+        "options": {
+          "A": "بونت",
+          "B": "ملوخا",
+          "C": "ثولي",
+          "D": "أوفير"
+        },
+        "explanation": "تاجر أهل بلاد الرافدين عبر دلمون (البحرين) وماجان (عُمان) مع ملوخا التي صدّرت العقيق الأحمر والعاج والأخشاب النفيسة."
+      },
+      "zh-CN": {
+        "question": "美索不达米亚楔形文字文献如何称呼与其进行海上贸易的印度河流域文明？",
+        "options": {
+          "A": "蓬特",
+          "B": "麦鲁哈",
+          "C": "图勒",
+          "D": "俄斐"
+        },
+        "explanation": "美索不达米亚商人经由迪尔穆恩（巴林）和马干（阿曼）与麦鲁哈贸易，后者出口红玉髓、象牙和珍贵木材。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-015",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle région de la corne de l'Afrique faisait l'objet d'expéditions maritimes égyptiennes pour l'encens, l'or et l'ébène ?",
+        "options": {
+          "A": "La Numidie",
+          "B": "La Cyrénaïque",
+          "C": "Le pays de Pount",
+          "D": "La Maurétanie"
+        },
+        "explanation": "La reine Hatchepsout fit immortaliser sur les murs de Deir el-Bahari sa célèbre expédition navale vers le pays de Pount au XVe siècle av. J.-C."
+      },
+      "en": {
+        "question": "Which region in the Horn of Africa was the destination of Egyptian maritime expeditions for frankincense, gold, and ebony?",
+        "options": {
+          "A": "Numidia",
+          "B": "Cyrenaica",
+          "C": "The Land of Punt",
+          "D": "Mauretania"
+        },
+        "explanation": "Queen Hatshepsut had her famous 15th-century BCE naval expedition to the Land of Punt carved on the walls of Deir el-Bahari."
+      },
+      "es": {
+        "question": "¿Qué región del Cuerno de África era destino de expediciones marítimas egipcias en busca de incienso, oro y ébano?",
+        "options": {
+          "A": "Numidia",
+          "B": "Cirenaica",
+          "C": "El país de Punt",
+          "D": "Mauritania"
+        },
+        "explanation": "La reina Hatshepsut hizo grabar en los muros de Deir el-Bahari su célebre expedición naval al país de Punt en el siglo XV a. C."
+      },
+      "pt": {
+        "question": "Qual região do Chifre da África era destino de expedições marítimas egípcias em busca de incenso, ouro e ébano?",
+        "options": {
+          "A": "A Numídia",
+          "B": "A Cirenaica",
+          "C": "A Terra de Punt",
+          "D": "A Mauritânia"
+        },
+        "explanation": "A rainha Hatshepsut mandou esculpir nas paredes de Deir el-Bahari sua célebre expedição naval à Terra de Punt no século XV a.C."
+      },
+      "ht": {
+        "question": "Ki rejyon nan Kòn Afrik la ki te destinasyon ekspedisyon maritim ejipsyen yo pou chèche lansan, lò ak ebèn?",
+        "options": {
+          "A": "Nimid",
+          "B": "Sirenayik",
+          "C": "Peyi Pount",
+          "D": "Moritani"
+        },
+        "explanation": "Rèn Hatchepsout te fè grave sou mi Deir el-Bahari gwo ekspedisyon naval li te voye nan peyi Pount nan 15yèm syèk anvan Jezikri."
+      },
+      "de": {
+        "question": "Welche Region am Horn von Afrika war das Ziel ägyptischer Seeexpeditionen für Weihrauch, Gold und Ebenholz?",
+        "options": {
+          "A": "Numidien",
+          "B": "Die Kyrenaika",
+          "C": "Das Land Punt",
+          "D": "Mauretanien"
+        },
+        "explanation": "Königin Hatschepsut ließ ihre berühmte Seeexpedition ins Land Punt aus dem 15. Jahrhundert v. Chr. an den Wänden von Deir el-Bahari verewigen."
+      },
+      "ar": {
+        "question": "أي منطقة في القرن الأفريقي كانت وجهة البعثات البحرية المصرية لجلب البخور والذهب والأبنوس؟",
+        "options": {
+          "A": "نوميديا",
+          "B": "قورينائية",
+          "C": "بلاد بونت",
+          "D": "موريطانيا"
+        },
+        "explanation": "خلّدت الملكة حتشبسوت على جدران معبد الدير البحري رحلتها البحرية الشهيرة إلى بلاد بونت في القرن الخامس عشر قبل الميلاد."
+      },
+      "zh-CN": {
+        "question": "非洲之角的哪个地区是埃及海上远征队寻找乳香、黄金和乌木的目的地？",
+        "options": {
+          "A": "努米底亚",
+          "B": "昔兰尼加",
+          "C": "蓬特之地",
+          "D": "毛里塔尼亚"
+        },
+        "explanation": "哈特谢普苏特女王将公元前15世纪前往蓬特之地的著名海上远征雕刻在了代尔埃尔巴哈里神庙的墙壁上。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-016",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel royaume d'Afrique de l'Est contrôlait le port d'Adoulis sur la mer Rouge, plaque tournante entre Rome et l'Inde ?",
+        "options": {
+          "A": "Le royaume du Ghana",
+          "B": "Le royaume du Kanem",
+          "C": "Le royaume du Bénin",
+          "D": "Le royaume d'Aksoum"
+        },
+        "explanation": "Le royaume d'Aksoum (Éthiopie et Érythrée actuelles) frappait sa propre monnaie d'or et exportait ivoire, corne de rhinocéros et écailles de tortue via Adoulis."
+      },
+      "en": {
+        "question": "Which East African kingdom controlled the Red Sea port of Adulis, a major hub between Rome and India?",
+        "options": {
+          "A": "The Kingdom of Ghana",
+          "B": "The Kingdom of Kanem",
+          "C": "The Kingdom of Benin",
+          "D": "The Kingdom of Aksum"
+        },
+        "explanation": "The Kingdom of Aksum (modern Ethiopia and Eritrea) minted its own gold coinage and exported ivory, rhinoceros horn, and tortoiseshell via Adulis."
+      },
+      "es": {
+        "question": "¿Qué reino de África Oriental controlaba el puerto de Adulis en el mar Rojo, centro clave entre Roma y la India?",
+        "options": {
+          "A": "El reino de Ghana",
+          "B": "El reino de Kanem",
+          "C": "El reino de Benín",
+          "D": "El reino de Aksum"
+        },
+        "explanation": "El reino de Aksum (actuales Etiopía y Eritrea) acuñaba su propia moneda de oro y exportaba marfil, cuerno de rinoceronte y carey desde Adulis."
+      },
+      "pt": {
+        "question": "Qual reino da África Oriental controlava o porto de Adulis no mar Vermelho, eixo fundamental entre Roma e a Índia?",
+        "options": {
+          "A": "O reino de Gana",
+          "B": "O reino de Kanem",
+          "C": "O reino do Benim",
+          "D": "O reino de Axum"
+        },
+        "explanation": "O reino de Axum (atuais Etiópia e Eritreia) cunhava sua própria moeda de ouro e exportava marfim, chifre de rinoceronte e casco de tartaruga por Adulis."
+      },
+      "ht": {
+        "question": "Ki wayòm nan Afrik de Lès ki te kontwole pò Adoulis sou lanmè Wouj, yon gwo kafou ant Wòm ak peyi Zend?",
+        "options": {
+          "A": "Wayòm Gana",
+          "B": "Wayòm Kanèm",
+          "C": "Wayòm Benen",
+          "D": "Wayòm Aksoum"
+        },
+        "explanation": "Wayòm Aksoum nan (Etyopi ak Eritre jodi a) te frape pwòp pyès monnen lò li epi li te ekspòte ivwa, kòn rinoseròs ak kal tòti atravè Adoulis."
+      },
+      "de": {
+        "question": "Welches ostafrikanische Königreich kontrollierte den Rotmeerhafen Adulis, ein Drehkreuz zwischen Rom und Indien?",
+        "options": {
+          "A": "Das Königreich Ghana",
+          "B": "Das Königreich Kanem",
+          "C": "Das Königreich Benin",
+          "D": "Das Königreich Aksum"
+        },
+        "explanation": "Das Königreich Aksum (heutiges Äthiopien und Eritrea) prägte eigene Goldmünzen und exportierte über Adulis Elfenbein, Nashornhorn und Schildpatt."
+      },
+      "ar": {
+        "question": "أي مملكة في شرق أفريقيا سيطرت على ميناء أدوليس على البحر الأحمر كمركز تجاري رئيسي بين روما والهند؟",
+        "options": {
+          "A": "مملكة غانا",
+          "B": "مملكة كانم",
+          "C": "مملكة بنين",
+          "D": "مملكة أكسوم"
+        },
+        "explanation": "سكّت مملكة أكسوم (إثيوبيا وإريتريا حالياً) عملتها الذهبية الخاصة وصدّرت العاج وقرون وحيد القرن ودرع السلاحف عبر ميناء أدوليس."
+      },
+      "zh-CN": {
+        "question": "哪个东非王国控制着红海港口阿杜利斯，使其成为罗马与印度之间的重要枢纽？",
+        "options": {
+          "A": "加纳王国",
+          "B": "加涅姆王国",
+          "C": "贝宁王国",
+          "D": "阿克苏姆王国"
+        },
+        "explanation": "阿克苏姆王国（今埃塞俄比亚和厄立特里亚一带）铸造自己的金币，并通过阿杜利斯港出口象牙、犀牛角和玳瑁。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-017",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "D'où provenait l'étain acheminé vers la Méditerranée par des routes maritimes et fluviales à travers la Gaule ?",
+        "options": {
+          "A": "Des Cornouailles (Grande-Bretagne)",
+          "B": "De Nubie",
+          "C": "De Bactriane",
+          "D": "D'Arménie"
+        },
+        "explanation": "Indispensable à la fabrication du bronze, l'étain des Cornouailles transitait par la Gaule jusqu'à Massalia (Marseille), fondée par les Grecs de Phocée."
+      },
+      "en": {
+        "question": "Where did the tin transported to the Mediterranean via maritime and river routes through Gaul originate?",
+        "options": {
+          "A": "Cornwall (Great Britain)",
+          "B": "Nubia",
+          "C": "Bactria",
+          "D": "Armenia"
+        },
+        "explanation": "Essential for making bronze, tin from Cornwall was transported across Gaul to Massalia (Marseille), founded by Phocaean Greeks."
+      },
+      "es": {
+        "question": "¿De dónde procedía el estaño transportado hacia el Mediterráneo por rutas marítimas y fluviales a través de la Galia?",
+        "options": {
+          "A": "De Cornualles (Gran Bretaña)",
+          "B": "De Nubia",
+          "C": "De Bactriana",
+          "D": "De Armenia"
+        },
+        "explanation": "Indispensable para fabricar bronce, el estaño de Cornualles transitaba por la Galia hasta Massalia (Marsella), fundada por los griegos foceos."
+      },
+      "pt": {
+        "question": "De onde provinha o estanho transportado para o Mediterrâneo por rotas marítimas e fluviais através da Gália?",
+        "options": {
+          "A": "Da Cornualha (Grã-Bretanha)",
+          "B": "Da Núbia",
+          "C": "Da Báctria",
+          "D": "Da Armênia"
+        },
+        "explanation": "Indispensável para fabricar bronze, o estanho da Cornualha transitava pela Gália até Massália (Marselha), fundada pelos gregos foceus."
+      },
+      "ht": {
+        "question": "Ki kote eten yo te konn transpòte nan direksyon Mediterane a sou wout maritim ak rivyè atravè Gol la te soti?",
+        "options": {
+          "A": "Kònway (Grann Bretay)",
+          "B": "Nibi",
+          "C": "Baktri",
+          "D": "Ameni"
+        },
+        "explanation": "Endispansab pou fè bwonz, eten Kònway la te pase atravè Gol rive jis nan Masalya (Masèy), ke Grèk Fose yo te fonde."
+      },
+      "de": {
+        "question": "Woher stammte das Zinn, das über See- und Flussrouten durch Gallien ans Mittelmeer gebracht wurde?",
+        "options": {
+          "A": "Aus Cornwall (Großbritannien)",
+          "B": "Aus Nubien",
+          "C": "Aus Baktrien",
+          "D": "Aus Armenien"
+        },
+        "explanation": "Unverzichtbar für die Bronzeherstellung, gelangte Zinn aus Cornwall durch Gallien bis nach Massalia (Marseille), einer Gründung phokäischer Griechen."
+      },
+      "ar": {
+        "question": "من أين كان يأتي القصدير المنقول إلى البحر الأبيض المتوسط عبر الطرق البحرية والنهرية مروراً ببلاد الغال؟",
+        "options": {
+          "A": "كورنوال (بريطانيا العظمى)",
+          "B": "النوبة",
+          "C": "باكتريا",
+          "D": "أرمينيا"
+        },
+        "explanation": "كان قصدير كورنوال ضرورياً لصناعة البرونز، وكان يُنقل عبر بلاد الغال إلى ماساليا (مرسيليا) التي أسسها الإغريق الفوكيون."
+      },
+      "zh-CN": {
+        "question": "经由高卢海路与河道运往地中海的锡主要产自哪里？",
+        "options": {
+          "A": "康沃尔（不列颠）",
+          "B": "努比亚",
+          "C": "巴克特里亚",
+          "D": "亚美尼亚"
+        },
+        "explanation": "康沃尔的锡是制造青铜不可或缺的原料，经由高卢转运至福西亚希腊人建立的马萨利亚（今马赛）。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-018",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple d'Asie centrale devint le principal intermédiaire marchand sur la Route de la soie entre la Chine et la Perse ?",
+        "options": {
+          "A": "Les Scythes",
+          "B": "Les Sogdiens",
+          "C": "Les Daces",
+          "D": "Les Sarmates"
+        },
+        "explanation": "Originaires de la région de Samarcande et Boukhara, les Sogdiens établirent un vaste réseau de comptoirs marchands jusqu'en Chine."
+      },
+      "en": {
+        "question": "Which Central Asian people became the primary merchant intermediaries along the Silk Road between China and Persia?",
+        "options": {
+          "A": "The Scythians",
+          "B": "The Sogdians",
+          "C": "The Dacians",
+          "D": "The Sarmatians"
+        },
+        "explanation": "Hailing from the region of Samarkand and Bukhara, the Sogdians built a vast network of trading colonies stretching deep into China."
+      },
+      "es": {
+        "question": "¿Qué pueblo de Asia Central se convirtió en el principal intermediario comercial de la Ruta de la Seda entre China y Persia?",
+        "options": {
+          "A": "Los escitas",
+          "B": "Los sogdianos",
+          "C": "Los dacios",
+          "D": "Los sármatas"
+        },
+        "explanation": "Originarios de la región de Samarcanda y Bujará, los sogdianos establecieron una extensa red de colonias comerciales hasta China."
+      },
+      "pt": {
+        "question": "Qual povo da Ásia Central tornou-se o principal intermediário comercial na Rota da Seda entre a China e a Pérsia?",
+        "options": {
+          "A": "Os citas",
+          "B": "Os sogdianos",
+          "C": "Os dácios",
+          "D": "Os sármatas"
+        },
+        "explanation": "Originários da região de Samarcanda e Bucara, os sogdianos estabeleceram uma vasta rede de entrepostos comerciais até a China."
+      },
+      "ht": {
+        "question": "Ki pèp nan Azi Santral ki te vin prensipal entèmedyè komèsyal sou Wout Swa a ant Lachin ak Pès?",
+        "options": {
+          "A": "Sit yo",
+          "B": "Sogdyen yo",
+          "C": "Das yo",
+          "D": "Samat yo"
+        },
+        "explanation": "Moun ki te soti nan rejyon Samakann ak Boukara, Sogdyen yo te etabli yon gwo rezo kontwa komèsyal ki te rive jis nan peyi Lachin."
+      },
+      "de": {
+        "question": "Welches zentralasiatische Volk wurde zum wichtigsten Handelsvermittler auf der Seidenstraße zwischen China und Persien?",
+        "options": {
+          "A": "Die Skythen",
+          "B": "Die Sogder",
+          "C": "Die Daker",
+          "D": "Die Sarmaten"
+        },
+        "explanation": "Aus der Region um Samarkand und Buchara stammend, errichteten die Sogder ein weitgespanntes Netz von Handelsniederlassungen bis nach China."
+      },
+      "ar": {
+        "question": "أي شعب من آسيا الوسطى أصبح الوسيط التجاري الرئيسي على طريق الحرير بين الصين وبلاد فارس؟",
+        "options": {
+          "A": "السكوثيون",
+          "B": "الصغديون",
+          "C": "الداقيون",
+          "D": "السرماتيون"
+        },
+        "explanation": "أنشأ الصغديون، المنحدرون من منطقة سمرقند وبخارى، شبكة واسعة من المستوطنات التجارية امتدت حتى عمق الصين."
+      },
+      "zh-CN": {
+        "question": "哪个中亚民族成为丝绸之路上中国与波斯之间最主要的商业中介？",
+        "options": {
+          "A": "斯基泰人",
+          "B": "粟特人",
+          "C": "达契亚人",
+          "D": "萨尔马提亚人"
+        },
+        "explanation": "源自撒马尔罕和布哈拉地区的粟特人建立了延伸至中国腹地的庞大商业聚落网络。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-019",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel grand port égyptien fondé en 331 av. J.-C. servait de terminal méditerranéen aux marchandises venues d'Inde et d'Arabie ?",
+        "options": {
+          "A": "Memphis",
+          "B": "Thèbes",
+          "C": "Alexandrie",
+          "D": "Tanis"
+        },
+        "explanation": "Les marchandises débarquées à Bérénice ou Myos Hormos traversaient le désert jusqu'au Nil, puis descendaient le fleuve jusqu'à Alexandrie."
+      },
+      "en": {
+        "question": "Which major Egyptian port founded in 331 BCE served as the Mediterranean terminus for goods arriving from India and Arabia?",
+        "options": {
+          "A": "Memphis",
+          "B": "Thebes",
+          "C": "Alexandria",
+          "D": "Tanis"
+        },
+        "explanation": "Goods unloaded at Berenike or Myos Hormos crossed the Eastern Desert to the Nile and sailed downstream to Alexandria."
+      },
+      "es": {
+        "question": "¿Qué gran puerto egipcio fundado en 331 a. C. servía de terminal mediterránea para las mercancías procedentes de la India y Arabia?",
+        "options": {
+          "A": "Menfis",
+          "B": "Tebas",
+          "C": "Alejandría",
+          "D": "Tanis"
+        },
+        "explanation": "Las mercancías desembarcadas en Berenice o Myos Hormos cruzaban el desierto hasta el Nilo y bajaban por el río hasta Alejandría."
+      },
+      "pt": {
+        "question": "Qual grande porto egípcio fundado em 331 a.C. servia como terminal mediterrâneo para mercadorias vindas da Índia e da Arábia?",
+        "options": {
+          "A": "Mênfis",
+          "B": "Tebas",
+          "C": "Alexandria",
+          "D": "Tânis"
+        },
+        "explanation": "As mercadorias desembarcadas em Berenice ou Myos Hormos atravessavam o deserto até o Nilo e seguiam rio abaixo até Alexandria."
+      },
+      "ht": {
+        "question": "Ki gwo pò ejipsyen ki te fonde nan lane 331 anvan Jezikri ki te sèvi kòm tèminal Mediterane pou machandiz ki te soti nan peyi Zend ak Arabi?",
+        "options": {
+          "A": "Menfis",
+          "B": "Tèb",
+          "C": "Aleksandri",
+          "D": "Tanis"
+        },
+        "explanation": "Machandiz ki te debake nan Berenis oswa Myos Hormos te travèse dezè a rive nan Nil la, epi yo te desann flèv la jis nan Aleksandri."
+      },
+      "de": {
+        "question": "Welcher 331 v. Chr. gegründete ägyptische Großhafen diente als Mittelmeer-Endpunkt für Waren aus Indien und Arabien?",
+        "options": {
+          "A": "Memphis",
+          "B": "Theben",
+          "C": "Alexandria",
+          "D": "Tanis"
+        },
+        "explanation": "Waren, die in Berenike oder Myos Hormos gelöscht wurden, gelangten durch die Wüste zum Nil und flussabwärts nach Alexandria."
+      },
+      "ar": {
+        "question": "أي ميناء مصري كبير تأسس عام 331 قبل الميلاد شكل محطة متوسطية للبضائع القادمة من الهند والجزيرة العربية؟",
+        "options": {
+          "A": "ممفيس",
+          "B": "طيبة",
+          "C": "الإسكندرية",
+          "D": "تانيس"
+        },
+        "explanation": "كانت البضائع المفرغة في برنيس أو ميوس هورموس تعبر الصحراء إلى النيل ثم تُنقل نهرياً نحو الإسكندرية."
+      },
+      "zh-CN": {
+        "question": "公元前331年建立的哪座埃及大港是来自印度和阿拉伯货物进入地中海的枢纽终点？",
+        "options": {
+          "A": "孟菲斯",
+          "B": "底比斯",
+          "C": "亚历山大港",
+          "D": "塔尼斯"
+        },
+        "explanation": "在贝勒尼基或米奥斯霍尔莫斯卸货的商品横穿沙漠抵达尼罗河，再顺流而下运往亚历山大港。"
+      }
+    }
+  },
+  {
+    "id": "HIS-005-020",
+    "categoryId": "history",
+    "seriesId": "HIS-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle ville oasis à l'extrémité occidentale du désert du Taklamakan marquait la jonction des branches nord et sud de la Route de la soie ?",
+        "options": {
+          "A": "Persépolis",
+          "B": "Ctésiphon",
+          "C": "Antioche",
+          "D": "Kachgar"
+        },
+        "explanation": "Située au pied du massif du Pamir, Kachgar était l'étape incontournable où se rejoignaient les pistes contournant le désert du Taklamakan."
+      },
+      "en": {
+        "question": "Which oasis city at the western edge of the Taklamakan Desert marked the junction of the northern and southern branches of the Silk Road?",
+        "options": {
+          "A": "Persepolis",
+          "B": "Ctesiphon",
+          "C": "Antioch",
+          "D": "Kashgar"
+        },
+        "explanation": "Located at the foot of the Pamir Mountains, Kashgar was the vital hub where caravan trails skirting the Taklamakan Desert converged."
+      },
+      "es": {
+        "question": "¿Qué ciudad oasis en el extremo occidental del desierto de Taklamakán marcaba la unión de las ramas norte y sur de la Ruta de la Seda?",
+        "options": {
+          "A": "Persépolis",
+          "B": "Ctesifonte",
+          "C": "Antioquía",
+          "D": "Kasgar"
+        },
+        "explanation": "Situada al pie de la cordillera del Pamir, Kasgar era la etapa imprescindible donde convergían las rutas que bordeaban el desierto de Taklamakán."
+      },
+      "pt": {
+        "question": "Qual cidade-oásis na extremidade ocidental do deserto de Taklamakan marcava a junção dos ramos norte e sul da Rota da Seda?",
+        "options": {
+          "A": "Persépolis",
+          "B": "Ctesifonte",
+          "C": "Antioquia",
+          "D": "Kashgar"
+        },
+        "explanation": "Situada ao pé das montanhas Pamir, Kashgar era a etapa indispensável onde convergiam as rotas que contornavam o deserto de Taklamakan."
+      },
+      "ht": {
+        "question": "Ki vil-owazis nan pwent lwès dezè Taklamakan ki te make kwazman branch nò ak branch sid Wout Swa a?",
+        "options": {
+          "A": "Pèsepolis",
+          "B": "Ktezifon",
+          "C": "Antyòch",
+          "D": "Kachga"
+        },
+        "explanation": "Sitiye nan pye mòn Pami yo, Kachga te etap enkontounab kote chemen ki t ap kontoune dezè Taklamakan yo te kontre."
+      },
+      "de": {
+        "question": "Welche Oasenstadt am Westrand der Taklamakan-Wüste bildete den Knotenpunkt zwischen der nördlichen und südlichen Route der Seidenstraße?",
+        "options": {
+          "A": "Persepolis",
+          "B": "Ktesiphon",
+          "C": "Antiochia",
+          "D": "Kaschgar"
+        },
+        "explanation": "Am Fuß des Pamirgebirges gelegen, war Kaschgar der unverzichtbare Knotenpunkt, an dem die Pfade rund um die Taklamakan-Wüste zusammenliefen."
+      },
+      "ar": {
+        "question": "أي مدينة واحة عند الطرف الغربي لصحراء تاكلاماكان شكلت نقطة التقاء الفرعين الشمالي والجنوبي لطريق الحرير؟",
+        "options": {
+          "A": "برسيبوليس",
+          "B": "طيسفون",
+          "C": "أنطاكية",
+          "D": "كاشغر"
+        },
+        "explanation": "تقع كاشغر عند سفح جبال البامير، وكانت المحطة الأساسية التي تلتقي فيها المسالك الالتفافية حول صحراء تاكلاماكان."
+      },
+      "zh-CN": {
+        "question": "塔克拉玛干沙漠西端的哪座绿洲城市是丝绸之路南北两道的交汇点？",
+        "options": {
+          "A": "波斯波利斯",
+          "B": "泰西封",
+          "C": "安条克",
+          "D": "喀什噶尔"
+        },
+        "explanation": "喀什噶尔地处帕米尔高原脚下，是绕行塔克拉玛干沙漠南北两道的必经交汇重镇。"
+      }
+    }
+  }
+]

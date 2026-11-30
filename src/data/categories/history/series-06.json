@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "HIS-006-001",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Dans l’Égypte ancienne, quel matériau servait souvent à fabriquer les feuilles pour écrire ?",
+        "options": {
+          "A": "Le papyrus",
+          "B": "La soie",
+          "C": "Le bambou",
+          "D": "Le lin tissé"
+        },
+        "explanation": "Le papyrus, fabriqué à partir d’une plante du Nil, était largement utilisé comme support d’écriture."
+      },
+      "en": {
+        "question": "In ancient Egypt, which material was commonly used to make writing sheets?",
+        "options": {
+          "A": "Papyrus",
+          "B": "Silk",
+          "C": "Bamboo",
+          "D": "Woven linen"
+        },
+        "explanation": "Papyrus, made from a plant growing along the Nile, was widely used as a writing surface."
+      },
+      "es": {
+        "question": "En el antiguo Egipto, ¿qué material se usaba habitualmente para fabricar hojas de escritura?",
+        "options": {
+          "A": "El papiro",
+          "B": "La seda",
+          "C": "El bambú",
+          "D": "El lino tejido"
+        },
+        "explanation": "El papiro, elaborado con una planta del Nilo, se utilizaba ampliamente como soporte de escritura."
+      },
+      "pt": {
+        "question": "No Egito antigo, que material era usado frequentemente para produzir folhas de escrita?",
+        "options": {
+          "A": "Papiro",
+          "B": "Seda",
+          "C": "Bambu",
+          "D": "Linho tecido"
+        },
+        "explanation": "O papiro, feito de uma planta do Nilo, era muito usado como suporte para a escrita."
+      },
+      "ht": {
+        "question": "Nan ansyen peyi Lejip, ki materyèl yo te konn sèvi pou fè fèy pou ekri?",
+        "options": {
+          "A": "Papiris",
+          "B": "Swa",
+          "C": "Banbou",
+          "D": "Twal len"
+        },
+        "explanation": "Yo te fè papiris ak yon plant ki grandi bò Nil la, epi yo te sèvi avè l anpil pou ekri."
+      },
+      "de": {
+        "question": "Welches Material wurde im alten Ägypten häufig für Schreibblätter verwendet?",
+        "options": {
+          "A": "Papyrus",
+          "B": "Seide",
+          "C": "Bambus",
+          "D": "Gewebtes Leinen"
+        },
+        "explanation": "Papyrus wurde aus einer Pflanze am Nil hergestellt und häufig als Schreibmaterial genutzt."
+      },
+      "ar": {
+        "question": "في مصر القديمة، ما المادة التي استُخدمت كثيرًا لصنع أوراق الكتابة؟",
+        "options": {
+          "A": "البردي",
+          "B": "الحرير",
+          "C": "الخيزران",
+          "D": "الكتان المنسوج"
+        },
+        "explanation": "صُنع ورق البردي من نبات ينمو قرب النيل، واستُخدم على نطاق واسع للكتابة."
+      },
+      "zh-CN": {
+        "question": "古埃及人常用什么材料制作书写用纸？",
+        "options": {
+          "A": "纸莎草",
+          "B": "丝绸",
+          "C": "竹子",
+          "D": "亚麻布"
+        },
+        "explanation": "纸莎草由尼罗河边生长的植物制成，曾被广泛用作书写材料。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-002",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Dans une maison romaine aisée, comment appelait-on généralement la cour intérieure à ciel ouvert ?",
+        "options": {
+          "A": "Le forum",
+          "B": "Le théâtre",
+          "C": "Le cirque",
+          "D": "L’atrium"
+        },
+        "explanation": "L’atrium était une pièce centrale souvent ouverte vers le ciel, qui organisait l’espace de la maison romaine."
+      },
+      "en": {
+        "question": "In a wealthy Roman house, what was the open-roof central hall generally called?",
+        "options": {
+          "A": "The forum",
+          "B": "The theatre",
+          "C": "The circus",
+          "D": "The atrium"
+        },
+        "explanation": "The atrium was a central space often open to the sky and organized the Roman house."
+      },
+      "es": {
+        "question": "En una casa romana acomodada, ¿cómo se llamaba normalmente el patio central abierto al cielo?",
+        "options": {
+          "A": "El foro",
+          "B": "El teatro",
+          "C": "El circo",
+          "D": "El atrio"
+        },
+        "explanation": "El atrio era un espacio central, a menudo abierto al cielo, que organizaba la casa romana."
+      },
+      "pt": {
+        "question": "Numa casa romana rica, como era geralmente chamado o espaço central aberto para o céu?",
+        "options": {
+          "A": "O fórum",
+          "B": "O teatro",
+          "C": "O circo",
+          "D": "O átrio"
+        },
+        "explanation": "O átrio era um espaço central, muitas vezes aberto para o céu, que organizava a casa romana."
+      },
+      "ht": {
+        "question": "Nan yon kay women ki te gen anpil mwayen, ki non yo te bay espas santral ki te ouvè anlè a?",
+        "options": {
+          "A": "Fowòm nan",
+          "B": "Teyat la",
+          "C": "Sik la",
+          "D": "Atriyòm nan"
+        },
+        "explanation": "Atriyòm nan se te yon espas santral, souvan ouvè anlè, ki te òganize kay women an."
+      },
+      "de": {
+        "question": "Wie nannte man in einem wohlhabenden römischen Haus den offenen Innenraum meist?",
+        "options": {
+          "A": "Forum",
+          "B": "Theater",
+          "C": "Zirkus",
+          "D": "Atrium"
+        },
+        "explanation": "Das Atrium war ein zentraler, oft zum Himmel offener Raum des römischen Hauses."
+      },
+      "ar": {
+        "question": "في المنزل الروماني الثري، ما اسم القاعة الداخلية المفتوحة غالبًا نحو السماء؟",
+        "options": {
+          "A": "المنتدى",
+          "B": "المسرح",
+          "C": "السيرك",
+          "D": "الأتريوم"
+        },
+        "explanation": "كان الأتريوم مساحة مركزية مفتوحة غالبًا نحو السماء وتنظم أجزاء المنزل الروماني."
+      },
+      "zh-CN": {
+        "question": "古罗马富裕住宅中，通常把向天空敞开的中央厅称为什么？",
+        "options": {
+          "A": "广场",
+          "B": "剧场",
+          "C": "竞技场",
+          "D": "中庭"
+        },
+        "explanation": "中庭是罗马住宅的中心空间，通常部分敞开于天空之下。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-003",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Dans l’Antiquité grecque, où les citoyens se réunissaient-ils souvent pour discuter des affaires publiques et commercer ?",
+        "options": {
+          "A": "Sur l’agora",
+          "B": "Dans le Colisée",
+          "C": "Dans une pyramide",
+          "D": "Dans un amphithéâtre"
+        },
+        "explanation": "L’agora était la place publique des cités grecques, utilisée pour les échanges et la vie civique."
+      },
+      "en": {
+        "question": "In ancient Greece, where did citizens often gather to discuss public matters and trade?",
+        "options": {
+          "A": "In the agora",
+          "B": "In the Colosseum",
+          "C": "In a pyramid",
+          "D": "In an amphitheatre"
+        },
+        "explanation": "The agora was the public square of Greek city-states, used for trade and civic life."
+      },
+      "es": {
+        "question": "En la antigua Grecia, ¿dónde se reunían a menudo los ciudadanos para debatir asuntos públicos y comerciar?",
+        "options": {
+          "A": "En el ágora",
+          "B": "En el Coliseo",
+          "C": "En una pirámide",
+          "D": "En un anfiteatro"
+        },
+        "explanation": "El ágora era la plaza pública de las ciudades griegas, destinada al comercio y a la vida cívica."
+      },
+      "pt": {
+        "question": "Na Grécia antiga, onde os cidadãos costumavam se reunir para discutir assuntos públicos e comerciar?",
+        "options": {
+          "A": "Na ágora",
+          "B": "No Coliseu",
+          "C": "Numa pirâmide",
+          "D": "Num anfiteatro"
+        },
+        "explanation": "A ágora era a praça pública das cidades gregas, usada para o comércio e a vida cívica."
+      },
+      "ht": {
+        "question": "Nan ansyen Grès, kote sitwayen yo te konn reyini pou pale sou zafè piblik epi fè komès?",
+        "options": {
+          "A": "Nan agora a",
+          "B": "Nan Kolize a",
+          "C": "Nan yon piramid",
+          "D": "Nan yon anfiteyat"
+        },
+        "explanation": "Agora a se te plas piblik vil grèk yo, kote moun te fè komès epi patisipe nan lavi sitwayen."
+      },
+      "de": {
+        "question": "Wo versammelten sich Bürger im antiken Griechenland oft, um öffentliche Angelegenheiten zu besprechen und Handel zu treiben?",
+        "options": {
+          "A": "Auf der Agora",
+          "B": "Im Kolosseum",
+          "C": "In einer Pyramide",
+          "D": "In einem Amphitheater"
+        },
+        "explanation": "Die Agora war der öffentliche Platz griechischer Städte für Handel und das bürgerliche Leben."
+      },
+      "ar": {
+        "question": "أين كان المواطنون يجتمعون غالبًا في اليونان القديمة لمناقشة الشؤون العامة والتجارة؟",
+        "options": {
+          "A": "في الأغورا",
+          "B": "في الكولوسيوم",
+          "C": "في هرم",
+          "D": "في مدرج روماني"
+        },
+        "explanation": "كانت الأغورا ساحة عامة في المدن اليونانية للتجارة والحياة المدنية."
+      },
+      "zh-CN": {
+        "question": "古希腊公民常在哪里聚集，讨论公共事务并进行交易？",
+        "options": {
+          "A": "集市广场",
+          "B": "斗兽场",
+          "C": "金字塔",
+          "D": "圆形剧场"
+        },
+        "explanation": "集市广场是希腊城邦的公共空间，用于贸易和公民生活。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-004",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel repas était souvent la base de l’alimentation dans de nombreuses régions de l’Empire romain ?",
+        "options": {
+          "A": "Le chocolat",
+          "B": "La pomme de terre",
+          "C": "Les céréales, notamment le blé",
+          "D": "Le maïs"
+        },
+        "explanation": "Les céréales comme le blé et l’orge formaient une part essentielle de l’alimentation méditerranéenne antique."
+      },
+      "en": {
+        "question": "Which food was often a staple in many parts of the Roman Empire?",
+        "options": {
+          "A": "Chocolate",
+          "B": "Potatoes",
+          "C": "Grains, especially wheat",
+          "D": "Corn"
+        },
+        "explanation": "Grains such as wheat and barley were essential parts of the ancient Mediterranean diet."
+      },
+      "es": {
+        "question": "¿Qué alimento era a menudo la base de la dieta en muchas regiones del Imperio romano?",
+        "options": {
+          "A": "El chocolate",
+          "B": "La patata",
+          "C": "Los cereales, especialmente el trigo",
+          "D": "El maíz"
+        },
+        "explanation": "Cereales como el trigo y la cebada eran fundamentales en la alimentación del Mediterráneo antiguo."
+      },
+      "pt": {
+        "question": "Que alimento era frequentemente a base da dieta em muitas regiões do Império Romano?",
+        "options": {
+          "A": "Chocolate",
+          "B": "Batata",
+          "C": "Cereais, especialmente trigo",
+          "D": "Milho"
+        },
+        "explanation": "Cereais como trigo e cevada eram essenciais na alimentação do Mediterrâneo antigo."
+      },
+      "ht": {
+        "question": "Ki manje ki te souvan baz alimantasyon nan anpil zòn nan Anpi Women an?",
+        "options": {
+          "A": "Chokola",
+          "B": "Pòmdetè",
+          "C": "Grenn sereyal, sitou ble",
+          "D": "Mayi"
+        },
+        "explanation": "Sereyal tankou ble ak lòj te gen anpil enpòtans nan manje moun nan zòn Mediterane nan tan lontan."
+      },
+      "de": {
+        "question": "Welches Nahrungsmittel war in vielen Teilen des Römischen Reiches ein Grundbestandteil der Ernährung?",
+        "options": {
+          "A": "Schokolade",
+          "B": "Kartoffeln",
+          "C": "Getreide, besonders Weizen",
+          "D": "Mais"
+        },
+        "explanation": "Getreide wie Weizen und Gerste war ein wichtiger Bestandteil der antiken Mittelmeerernährung."
+      },
+      "ar": {
+        "question": "ما الغذاء الذي كان أساسًا شائعًا للطعام في مناطق كثيرة من الإمبراطورية الرومانية؟",
+        "options": {
+          "A": "الشوكولاتة",
+          "B": "البطاطا",
+          "C": "الحبوب، وخاصة القمح",
+          "D": "الذرة"
+        },
+        "explanation": "كانت الحبوب مثل القمح والشعير عنصرًا أساسيًا في غذاء منطقة البحر المتوسط القديمة."
+      },
+      "zh-CN": {
+        "question": "在罗马帝国的许多地区，哪类食物常是日常饮食的基础？",
+        "options": {
+          "A": "巧克力",
+          "B": "土豆",
+          "C": "谷物，尤其是小麦",
+          "D": "玉米"
+        },
+        "explanation": "小麦和大麦等谷物是古代地中海饮食的重要组成部分。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-005",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Dans les villes romaines, à quoi servaient principalement les thermes ?",
+        "options": {
+          "A": "À stocker les récoltes",
+          "B": "À se laver, se détendre et socialiser",
+          "C": "À élire les empereurs",
+          "D": "À entraîner les chevaux"
+        },
+        "explanation": "Les thermes étaient des bains publics où les habitants pouvaient aussi se rencontrer et se détendre."
+      },
+      "en": {
+        "question": "In Roman cities, what were public baths mainly used for?",
+        "options": {
+          "A": "Storing harvests",
+          "B": "Bathing, relaxing, and socializing",
+          "C": "Electing emperors",
+          "D": "Training horses"
+        },
+        "explanation": "Roman baths were public bathing complexes that also served as places to meet and relax."
+      },
+      "es": {
+        "question": "En las ciudades romanas, ¿para qué servían principalmente las termas?",
+        "options": {
+          "A": "Para almacenar cosechas",
+          "B": "Para bañarse, relajarse y socializar",
+          "C": "Para elegir emperadores",
+          "D": "Para entrenar caballos"
+        },
+        "explanation": "Las termas eran complejos de baños públicos que también servían para reunirse y descansar."
+      },
+      "pt": {
+        "question": "Nas cidades romanas, para que serviam principalmente as termas?",
+        "options": {
+          "A": "Para armazenar colheitas",
+          "B": "Para tomar banho, relaxar e socializar",
+          "C": "Para eleger imperadores",
+          "D": "Para treinar cavalos"
+        },
+        "explanation": "As termas eram complexos de banhos públicos que também serviam para encontros e descanso."
+      },
+      "ht": {
+        "question": "Nan vil women yo, ki sa moun te konn fè prensipalman nan tèm yo?",
+        "options": {
+          "A": "Sere rekòt",
+          "B": "Benyen, detann yo epi rankontre lòt moun",
+          "C": "Chwazi anperè",
+          "D": "Antrene cheval"
+        },
+        "explanation": "Tèm women yo se te beny piblik kote moun te ka rankontre epi pran repo tou."
+      },
+      "de": {
+        "question": "Wozu dienten die Thermen in römischen Städten hauptsächlich?",
+        "options": {
+          "A": "Zur Lagerung von Ernten",
+          "B": "Zum Baden, Entspannen und für Begegnungen",
+          "C": "Zur Wahl der Kaiser",
+          "D": "Zum Trainieren von Pferden"
+        },
+        "explanation": "Thermen waren öffentliche Badeanlagen, die auch Orte der Begegnung und Erholung waren."
+      },
+      "ar": {
+        "question": "ما الاستخدام الأساسي للحمّامات العامة في المدن الرومانية؟",
+        "options": {
+          "A": "تخزين المحاصيل",
+          "B": "الاستحمام والاسترخاء والتواصل الاجتماعي",
+          "C": "انتخاب الأباطرة",
+          "D": "تدريب الخيول"
+        },
+        "explanation": "كانت الحمّامات الرومانية منشآت عامة للاستحمام والراحة واللقاء بين الناس."
+      },
+      "zh-CN": {
+        "question": "罗马城市中的公共浴场主要有什么用途？",
+        "options": {
+          "A": "储存收成",
+          "B": "洗浴、放松和社交",
+          "C": "选举皇帝",
+          "D": "训练马匹"
+        },
+        "explanation": "罗马浴场是公共洗浴设施，也常是人们交往和休息的场所。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-006",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel animal était couramment utilisé pour transporter des marchandises dans les régions désertiques d’Afrique du Nord et d’Arabie ?",
+        "options": {
+          "A": "Le yak",
+          "B": "Le renne",
+          "C": "Le lama",
+          "D": "Le dromadaire"
+        },
+        "explanation": "Le dromadaire était particulièrement adapté aux déplacements et au transport dans les milieux désertiques."
+      },
+      "en": {
+        "question": "Which animal was commonly used to carry goods across desert regions of North Africa and Arabia?",
+        "options": {
+          "A": "The yak",
+          "B": "The reindeer",
+          "C": "The llama",
+          "D": "The dromedary camel"
+        },
+        "explanation": "The dromedary was especially suited to travel and carrying loads in desert environments."
+      },
+      "es": {
+        "question": "¿Qué animal se utilizaba habitualmente para transportar mercancías por las regiones desérticas del norte de África y Arabia?",
+        "options": {
+          "A": "El yak",
+          "B": "El reno",
+          "C": "La llama",
+          "D": "El dromedario"
+        },
+        "explanation": "El dromedario estaba especialmente adaptado a los viajes y al transporte en zonas desérticas."
+      },
+      "pt": {
+        "question": "Que animal era usado com frequência para transportar mercadorias em regiões desérticas do norte da África e da Arábia?",
+        "options": {
+          "A": "O iaque",
+          "B": "A rena",
+          "C": "A lhama",
+          "D": "O dromedário"
+        },
+        "explanation": "O dromedário era especialmente adaptado às viagens e ao transporte em ambientes desérticos."
+      },
+      "ht": {
+        "question": "Ki bèt yo te konn sèvi souvan pou pote machandiz nan dezè Afrik Dinò ak Arabi?",
+        "options": {
+          "A": "Yak",
+          "B": "Rèn",
+          "C": "Lama",
+          "D": "Dromadè"
+        },
+        "explanation": "Dromadè a te byen adapte pou vwayaje epi pote chay nan zòn dezè."
+      },
+      "de": {
+        "question": "Welches Tier transportierte häufig Waren durch die Wüsten Nordafrikas und Arabiens?",
+        "options": {
+          "A": "Yak",
+          "B": "Rentier",
+          "C": "Lama",
+          "D": "Dromedar"
+        },
+        "explanation": "Das Dromedar war besonders gut an Reisen und Lastentransport in Wüsten angepasst."
+      },
+      "ar": {
+        "question": "أي حيوان استُخدم كثيرًا لنقل البضائع عبر صحارى شمال أفريقيا والجزيرة العربية؟",
+        "options": {
+          "A": "الياك",
+          "B": "الرنّة",
+          "C": "اللاما",
+          "D": "الجمل العربي"
+        },
+        "explanation": "كان الجمل العربي مناسبًا جدًا للسفر وحمل البضائع في البيئات الصحراوية."
+      },
+      "zh-CN": {
+        "question": "在北非和阿拉伯的沙漠地区，人们常用哪种动物运输货物？",
+        "options": {
+          "A": "牦牛",
+          "B": "驯鹿",
+          "C": "美洲驼",
+          "D": "单峰骆驼"
+        },
+        "explanation": "单峰骆驼特别适合在沙漠环境中旅行和驮运货物。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-007",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Dans l’Antiquité, quel était l’usage principal d’une lampe à huile domestique ?",
+        "options": {
+          "A": "Éclairer la maison",
+          "B": "Chauffer l’eau du bain",
+          "C": "Conserver les aliments",
+          "D": "Mesurer le temps"
+        },
+        "explanation": "Les lampes à huile fournissaient une lumière artificielle dans les maisons après le coucher du soleil."
+      },
+      "en": {
+        "question": "In antiquity, what was the main purpose of a household oil lamp?",
+        "options": {
+          "A": "Lighting the home",
+          "B": "Heating bathwater",
+          "C": "Preserving food",
+          "D": "Measuring time"
+        },
+        "explanation": "Oil lamps provided artificial light in homes after sunset."
+      },
+      "es": {
+        "question": "En la Antigüedad, ¿cuál era el uso principal de una lámpara doméstica de aceite?",
+        "options": {
+          "A": "Iluminar la casa",
+          "B": "Calentar el agua del baño",
+          "C": "Conservar alimentos",
+          "D": "Medir el tiempo"
+        },
+        "explanation": "Las lámparas de aceite proporcionaban luz artificial en las casas después del atardecer."
+      },
+      "pt": {
+        "question": "Na Antiguidade, qual era a principal função de uma lamparina doméstica a óleo?",
+        "options": {
+          "A": "Iluminar a casa",
+          "B": "Aquecer a água do banho",
+          "C": "Conservar alimentos",
+          "D": "Medir o tempo"
+        },
+        "explanation": "As lamparinas a óleo forneciam iluminação artificial às casas depois do pôr do sol."
+      },
+      "ht": {
+        "question": "Nan tan lontan, ki sa yon lanp lwil nan kay te sèvi prensipalman pou fè?",
+        "options": {
+          "A": "Bay kay la limyè",
+          "B": "Chofe dlo beny",
+          "C": "Konsève manje",
+          "D": "Mezire tan"
+        },
+        "explanation": "Lanp lwil yo te bay limyè nan kay apre solèy fin kouche."
+      },
+      "de": {
+        "question": "Wozu diente eine Öllampe im Haushalt in der Antike hauptsächlich?",
+        "options": {
+          "A": "Zur Beleuchtung des Hauses",
+          "B": "Zum Erwärmen des Badewassers",
+          "C": "Zur Konservierung von Lebensmitteln",
+          "D": "Zum Zeitmessen"
+        },
+        "explanation": "Öllampen spendeten nach Sonnenuntergang künstliches Licht in den Häusern."
+      },
+      "ar": {
+        "question": "ما الوظيفة الأساسية لمصباح الزيت المنزلي في العصور القديمة؟",
+        "options": {
+          "A": "إنارة المنزل",
+          "B": "تسخين ماء الاستحمام",
+          "C": "حفظ الطعام",
+          "D": "قياس الوقت"
+        },
+        "explanation": "وفّرت مصابيح الزيت إضاءة صناعية داخل المنازل بعد غروب الشمس."
+      },
+      "zh-CN": {
+        "question": "古代家庭使用油灯的主要目的是什么？",
+        "options": {
+          "A": "照亮房屋",
+          "B": "加热洗澡水",
+          "C": "保存食物",
+          "D": "测量时间"
+        },
+        "explanation": "日落后，油灯为住宅提供人工照明。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-008",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel vêtement était largement porté par les hommes citoyens dans la Rome antique lors de certaines occasions officielles ?",
+        "options": {
+          "A": "Le kimono",
+          "B": "Le kilt",
+          "C": "La toge",
+          "D": "Le poncho"
+        },
+        "explanation": "La toge était un vêtement romain associé au statut de citoyen et porté notamment lors d’occasions publiques."
+      },
+      "en": {
+        "question": "Which garment was widely worn by male citizens in ancient Rome on certain formal occasions?",
+        "options": {
+          "A": "The kimono",
+          "B": "The kilt",
+          "C": "The toga",
+          "D": "The poncho"
+        },
+        "explanation": "The toga was associated with Roman citizenship and was worn on public and formal occasions."
+      },
+      "es": {
+        "question": "¿Qué prenda llevaban ampliamente los ciudadanos varones de la antigua Roma en ciertas ocasiones oficiales?",
+        "options": {
+          "A": "El kimono",
+          "B": "El kilt",
+          "C": "La toga",
+          "D": "El poncho"
+        },
+        "explanation": "La toga estaba asociada a la ciudadanía romana y se llevaba en actos públicos y formales."
+      },
+      "pt": {
+        "question": "Que vestimenta era amplamente usada por cidadãos homens na Roma antiga em certas ocasiões oficiais?",
+        "options": {
+          "A": "O quimono",
+          "B": "O kilt",
+          "C": "A toga",
+          "D": "O poncho"
+        },
+        "explanation": "A toga estava associada à cidadania romana e era usada em ocasiões públicas e formais."
+      },
+      "ht": {
+        "question": "Ki rad sitwayen gason nan ansyen Wòm te konn mete anpil nan kèk okazyon ofisyèl?",
+        "options": {
+          "A": "Kimono",
+          "B": "Kilt",
+          "C": "Toga",
+          "D": "Poncho"
+        },
+        "explanation": "Toga a te asosye ak sitwayènte women epi yo te mete l nan okazyon piblik ak seremoni."
+      },
+      "de": {
+        "question": "Welches Kleidungsstück trugen männliche Bürger im alten Rom bei bestimmten offiziellen Anlässen häufig?",
+        "options": {
+          "A": "Kimono",
+          "B": "Kilt",
+          "C": "Toga",
+          "D": "Poncho"
+        },
+        "explanation": "Die Toga war mit dem römischen Bürgerstatus verbunden und wurde bei öffentlichen Anlässen getragen."
+      },
+      "ar": {
+        "question": "أي لباس كان يرتديه المواطنون الرجال في روما القديمة في بعض المناسبات الرسمية؟",
+        "options": {
+          "A": "الكيمونو",
+          "B": "الكيلت",
+          "C": "التوجا",
+          "D": "البونشو"
+        },
+        "explanation": "ارتبطت التوجا بالمواطنة الرومانية، وكان الرجال يرتدونها في المناسبات العامة والرسمية."
+      },
+      "zh-CN": {
+        "question": "古罗马男性公民在某些正式场合常穿哪种服装？",
+        "options": {
+          "A": "和服",
+          "B": "苏格兰短裙",
+          "C": "托加袍",
+          "D": "斗篷"
+        },
+        "explanation": "托加袍与罗马公民身份有关，常用于公共和正式场合。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-009",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Dans de nombreuses cités antiques, pourquoi les marchés étaient-ils importants ?",
+        "options": {
+          "A": "Uniquement pour les cérémonies religieuses",
+          "B": "Pour échanger des produits et rencontrer d’autres habitants",
+          "C": "Pour entraîner les soldats",
+          "D": "Pour juger les criminels"
+        },
+        "explanation": "Les marchés facilitaient l’approvisionnement, le commerce et les rencontres quotidiennes."
+      },
+      "en": {
+        "question": "Why were markets important in many ancient cities?",
+        "options": {
+          "A": "Only for religious ceremonies",
+          "B": "To exchange goods and meet other residents",
+          "C": "To train soldiers",
+          "D": "To try criminals"
+        },
+        "explanation": "Markets supported supplies, trade, and everyday social encounters."
+      },
+      "es": {
+        "question": "¿Por qué eran importantes los mercados en muchas ciudades antiguas?",
+        "options": {
+          "A": "Solo para ceremonias religiosas",
+          "B": "Para intercambiar productos y encontrarse con otros habitantes",
+          "C": "Para entrenar soldados",
+          "D": "Para juzgar criminales"
+        },
+        "explanation": "Los mercados facilitaban el abastecimiento, el comercio y los encuentros cotidianos."
+      },
+      "pt": {
+        "question": "Por que os mercados eram importantes em muitas cidades antigas?",
+        "options": {
+          "A": "Apenas para cerimônias religiosas",
+          "B": "Para trocar produtos e encontrar outros moradores",
+          "C": "Para treinar soldados",
+          "D": "Para julgar criminosos"
+        },
+        "explanation": "Os mercados facilitavam o abastecimento, o comércio e os encontros do dia a dia."
+      },
+      "ht": {
+        "question": "Poukisa mache yo te enpòtan nan anpil vil nan tan lontan?",
+        "options": {
+          "A": "Se sèlman pou seremoni relijye",
+          "B": "Pou fè echanj machandiz epi rankontre lòt moun",
+          "C": "Pou antrene sòlda",
+          "D": "Pou jije kriminèl"
+        },
+        "explanation": "Mache yo te ede moun jwenn pwovizyon, fè komès epi rankontre chak jou."
+      },
+      "de": {
+        "question": "Warum waren Märkte in vielen antiken Städten wichtig?",
+        "options": {
+          "A": "Nur für religiöse Zeremonien",
+          "B": "Zum Austausch von Waren und zur Begegnung mit anderen Einwohnern",
+          "C": "Zum Trainieren von Soldaten",
+          "D": "Zum Verurteilen von Verbrechern"
+        },
+        "explanation": "Märkte ermöglichten Versorgung, Handel und alltägliche Begegnungen."
+      },
+      "ar": {
+        "question": "لماذا كانت الأسواق مهمة في كثير من المدن القديمة؟",
+        "options": {
+          "A": "للاحتفالات الدينية فقط",
+          "B": "لتبادل السلع ولقاء السكان الآخرين",
+          "C": "لتدريب الجنود",
+          "D": "لمحاكمة المجرمين"
+        },
+        "explanation": "ساعدت الأسواق على توفير الاحتياجات والتجارة واللقاءات اليومية."
+      },
+      "zh-CN": {
+        "question": "为什么市场在许多古代城市中很重要？",
+        "options": {
+          "A": "只用于宗教仪式",
+          "B": "交换商品并与其他居民见面",
+          "C": "训练士兵",
+          "D": "审判罪犯"
+        },
+        "explanation": "市场有助于物资供应、贸易和日常社交。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-010",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel système permettait d’apporter de l’eau à certaines villes romaines depuis des sources éloignées ?",
+        "options": {
+          "A": "Les phares",
+          "B": "Les moulins à vent",
+          "C": "Les canaux maritimes",
+          "D": "Les aqueducs"
+        },
+        "explanation": "Les aqueducs transportaient l’eau grâce à des canalisations et parfois à des ponts en arc."
+      },
+      "en": {
+        "question": "Which system brought water to some Roman cities from distant sources?",
+        "options": {
+          "A": "Lighthouses",
+          "B": "Windmills",
+          "C": "Sea canals",
+          "D": "Aqueducts"
+        },
+        "explanation": "Aqueducts carried water through channels and, in some places, elevated arcades."
+      },
+      "es": {
+        "question": "¿Qué sistema llevaba agua a algunas ciudades romanas desde fuentes lejanas?",
+        "options": {
+          "A": "Los faros",
+          "B": "Los molinos de viento",
+          "C": "Los canales marítimos",
+          "D": "Los acueductos"
+        },
+        "explanation": "Los acueductos transportaban agua por canales y, en algunos lugares, por estructuras elevadas."
+      },
+      "pt": {
+        "question": "Que sistema levava água de fontes distantes para algumas cidades romanas?",
+        "options": {
+          "A": "Faróis",
+          "B": "Moinhos de vento",
+          "C": "Canais marítimos",
+          "D": "Aquedutos"
+        },
+        "explanation": "Os aquedutos transportavam água por canais e, em alguns trechos, por estruturas elevadas."
+      },
+      "ht": {
+        "question": "Ki sistèm ki te konn mennen dlo soti nan sous ki lwen pou rive nan kèk vil women?",
+        "options": {
+          "A": "Fa yo",
+          "B": "Moulen van",
+          "C": "Kannal lanmè",
+          "D": "Akwedik"
+        },
+        "explanation": "Akwedik yo te pote dlo nan kanal, pafwa sou gwo pon ak ark."
+      },
+      "de": {
+        "question": "Welches System brachte Wasser aus entfernten Quellen in manche römische Städte?",
+        "options": {
+          "A": "Leuchttürme",
+          "B": "Windmühlen",
+          "C": "Seekanäle",
+          "D": "Aquädukte"
+        },
+        "explanation": "Aquädukte leiteten Wasser in Kanälen und teilweise über erhöhte Bogenbrücken."
+      },
+      "ar": {
+        "question": "ما النظام الذي كان ينقل المياه من مصادر بعيدة إلى بعض المدن الرومانية؟",
+        "options": {
+          "A": "المنارات",
+          "B": "طواحين الهواء",
+          "C": "القنوات البحرية",
+          "D": "القنوات المائية"
+        },
+        "explanation": "نقلت القنوات المائية الماء عبر مجارٍ، وأحيانًا فوق جسور مرتفعة ذات أقواس."
+      },
+      "zh-CN": {
+        "question": "哪种设施能把远处水源的水输送到一些罗马城市？",
+        "options": {
+          "A": "灯塔",
+          "B": "风车",
+          "C": "海上运河",
+          "D": "高架水道"
+        },
+        "explanation": "高架水道通过水渠，有时也借助拱形高架桥输送水。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-011",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Dans l’Égypte ancienne, quel aliment était souvent fabriqué à partir de céréales et consommé quotidiennement ?",
+        "options": {
+          "A": "Le pain",
+          "B": "Le chocolat",
+          "C": "Le fromage fondu",
+          "D": "Les pâtes de tomate"
+        },
+        "explanation": "Le pain, préparé avec des céréales comme le blé ou l’orge, était un aliment courant en Égypte ancienne."
+      },
+      "en": {
+        "question": "In ancient Egypt, which food was often made from grain and eaten daily?",
+        "options": {
+          "A": "Bread",
+          "B": "Chocolate",
+          "C": "Melted cheese",
+          "D": "Tomato paste"
+        },
+        "explanation": "Bread made from grains such as wheat or barley was a common food in ancient Egypt."
+      },
+      "es": {
+        "question": "En el antiguo Egipto, ¿qué alimento se elaboraba a menudo con cereales y se consumía a diario?",
+        "options": {
+          "A": "El pan",
+          "B": "El chocolate",
+          "C": "El queso fundido",
+          "D": "La pasta de tomate"
+        },
+        "explanation": "El pan hecho con cereales como trigo o cebada era un alimento habitual en el antiguo Egipto."
+      },
+      "pt": {
+        "question": "No Egito antigo, que alimento era frequentemente feito de cereais e consumido diariamente?",
+        "options": {
+          "A": "Pão",
+          "B": "Chocolate",
+          "C": "Queijo derretido",
+          "D": "Extrato de tomate"
+        },
+        "explanation": "O pão feito de cereais como trigo ou cevada era comum no Egito antigo."
+      },
+      "ht": {
+        "question": "Nan ansyen peyi Lejip, ki manje yo te konn fè ak sereyal epi manje chak jou?",
+        "options": {
+          "A": "Pen",
+          "B": "Chokola",
+          "C": "Fwomaj fonn",
+          "D": "Pat tomat"
+        },
+        "explanation": "Pen ki fèt ak sereyal tankou ble oswa lòj te yon manje moun te konn manje souvan nan peyi Lejip."
+      },
+      "de": {
+        "question": "Welches Nahrungsmittel wurde im alten Ägypten häufig aus Getreide hergestellt und täglich gegessen?",
+        "options": {
+          "A": "Brot",
+          "B": "Schokolade",
+          "C": "Geschmolzener Käse",
+          "D": "Tomatenmark"
+        },
+        "explanation": "Brot aus Getreide wie Weizen oder Gerste gehörte im alten Ägypten zur üblichen Ernährung."
+      },
+      "ar": {
+        "question": "ما الطعام الذي كان يُصنع كثيرًا من الحبوب ويؤكل يوميًا في مصر القديمة؟",
+        "options": {
+          "A": "الخبز",
+          "B": "الشوكولاتة",
+          "C": "الجبن المذاب",
+          "D": "معجون الطماطم"
+        },
+        "explanation": "كان الخبز المصنوع من حبوب مثل القمح أو الشعير طعامًا شائعًا في مصر القديمة."
+      },
+      "zh-CN": {
+        "question": "古埃及人常用谷物制作并每天食用哪种食物？",
+        "options": {
+          "A": "面包",
+          "B": "巧克力",
+          "C": "融化的奶酪",
+          "D": "番茄酱"
+        },
+        "explanation": "用小麦或大麦等谷物制作的面包是古埃及常见的食物。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-012",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel rôle les enfants pouvaient-ils souvent jouer dans les foyers agricoles de l’Antiquité ?",
+        "options": {
+          "A": "Diriger les armées",
+          "B": "Construire seuls les temples",
+          "C": "Aider aux tâches domestiques et agricoles",
+          "D": "Frapper la monnaie officielle"
+        },
+        "explanation": "Dans de nombreuses sociétés agricoles anciennes, les enfants participaient aux travaux adaptés à leur âge au sein du foyer."
+      },
+      "en": {
+        "question": "What role could children often play in ancient farming households?",
+        "options": {
+          "A": "Leading armies",
+          "B": "Building temples alone",
+          "C": "Helping with household and farm tasks",
+          "D": "Minting official coins"
+        },
+        "explanation": "In many ancient farming societies, children helped with household and farm work suited to their age."
+      },
+      "es": {
+        "question": "¿Qué papel podían desempeñar a menudo los niños en los hogares agrícolas de la Antigüedad?",
+        "options": {
+          "A": "Dirigir ejércitos",
+          "B": "Construir templos solos",
+          "C": "Ayudar en las tareas domésticas y agrícolas",
+          "D": "Acuñar moneda oficial"
+        },
+        "explanation": "En muchas sociedades agrícolas antiguas, los niños colaboraban en tareas del hogar y del campo adecuadas a su edad."
+      },
+      "pt": {
+        "question": "Que papel as crianças podiam desempenhar com frequência nas famílias agrícolas da Antiguidade?",
+        "options": {
+          "A": "Liderar exércitos",
+          "B": "Construir templos sozinhas",
+          "C": "Ajudar nas tarefas domésticas e agrícolas",
+          "D": "Cunhar moedas oficiais"
+        },
+        "explanation": "Em muitas sociedades agrícolas antigas, as crianças ajudavam nas tarefas da casa e do campo adequadas à idade."
+      },
+      "ht": {
+        "question": "Ki wòl timoun yo te konn jwe souvan nan fanmi ki t ap fè agrikilti nan tan lontan?",
+        "options": {
+          "A": "Dirije lame",
+          "B": "Bati tanp poukont yo",
+          "C": "Ede nan travay kay ak travay jaden",
+          "D": "Fè pyès monnen leta"
+        },
+        "explanation": "Nan anpil sosyete agrikòl nan tan lontan, timoun yo te konn ede nan travay kay ak jaden ki te adapte ak laj yo."
+      },
+      "de": {
+        "question": "Welche Rolle konnten Kinder in landwirtschaftlichen Haushalten der Antike häufig übernehmen?",
+        "options": {
+          "A": "Armeen führen",
+          "B": "Allein Tempel bauen",
+          "C": "Bei Haus- und Feldarbeit helfen",
+          "D": "Offizielle Münzen prägen"
+        },
+        "explanation": "In vielen antiken Agrargesellschaften halfen Kinder bei altersgerechten Arbeiten im Haushalt und auf dem Feld."
+      },
+      "ar": {
+        "question": "ما الدور الذي كان الأطفال يؤدونه غالبًا في الأسر الزراعية القديمة؟",
+        "options": {
+          "A": "قيادة الجيوش",
+          "B": "بناء المعابد وحدهم",
+          "C": "المساعدة في أعمال المنزل والزراعة",
+          "D": "سكّ العملات الرسمية"
+        },
+        "explanation": "في مجتمعات زراعية قديمة كثيرة، ساعد الأطفال في أعمال المنزل والحقل المناسبة لأعمارهم."
+      },
+      "zh-CN": {
+        "question": "古代农业家庭中的孩子通常可能承担什么角色？",
+        "options": {
+          "A": "指挥军队",
+          "B": "独自建造神庙",
+          "C": "帮助做家务和农活",
+          "D": "铸造官方货币"
+        },
+        "explanation": "在许多古代农业社会，孩子会帮忙做适合其年龄的家务和农活。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-013",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Dans la Grèce antique, quel vêtement simple était souvent porté comme tunique par les hommes et les femmes ?",
+        "options": {
+          "A": "Le manteau de fourrure",
+          "B": "Le chiton",
+          "C": "La redingote",
+          "D": "Le pantalon en jean"
+        },
+        "explanation": "Le chiton était un vêtement antique constitué d’une tunique de tissu, attachée aux épaules."
+      },
+      "en": {
+        "question": "In ancient Greece, which simple garment was commonly worn as a tunic by men and women?",
+        "options": {
+          "A": "The fur coat",
+          "B": "The chiton",
+          "C": "The frock coat",
+          "D": "Jeans"
+        },
+        "explanation": "The chiton was an ancient tunic made from fabric and fastened at the shoulders."
+      },
+      "es": {
+        "question": "En la antigua Grecia, ¿qué prenda sencilla se usaba comúnmente como túnica por hombres y mujeres?",
+        "options": {
+          "A": "El abrigo de piel",
+          "B": "El quitón",
+          "C": "La levita",
+          "D": "Los vaqueros"
+        },
+        "explanation": "El quitón era una túnica antigua de tela, sujeta en los hombros."
+      },
+      "pt": {
+        "question": "Na Grécia antiga, que peça simples era usada com frequência como túnica por homens e mulheres?",
+        "options": {
+          "A": "O casaco de pele",
+          "B": "O quíton",
+          "C": "A sobrecasaca",
+          "D": "A calça jeans"
+        },
+        "explanation": "O quíton era uma túnica antiga de tecido, presa nos ombros."
+      },
+      "ht": {
+        "question": "Nan ansyen Grès, ki rad senp gason ak fi te konn mete tankou yon tunik?",
+        "options": {
+          "A": "Manto fouri",
+          "B": "Kiton",
+          "C": "Manto long",
+          "D": "Pantalon djins"
+        },
+        "explanation": "Kiton an se te yon tunik an twal yo te konn mare oswa fikse sou zepòl."
+      },
+      "de": {
+        "question": "Welches einfache Kleidungsstück trugen Männer und Frauen im antiken Griechenland häufig als Tunika?",
+        "options": {
+          "A": "Pelzmantel",
+          "B": "Chiton",
+          "C": "Gehrock",
+          "D": "Jeans"
+        },
+        "explanation": "Der Chiton war ein antikes Gewand aus Stoff, das an den Schultern befestigt wurde."
+      },
+      "ar": {
+        "question": "ما اللباس البسيط الذي كان الرجال والنساء يرتدونه كثيرًا كسترة في اليونان القديمة؟",
+        "options": {
+          "A": "معطف الفرو",
+          "B": "الخيتون",
+          "C": "المعطف الرسمي الطويل",
+          "D": "بنطال الجينز"
+        },
+        "explanation": "كان الخيتون لباسًا قديمًا يشبه السترة، مصنوعًا من القماش ومثبتًا عند الكتفين."
+      },
+      "zh-CN": {
+        "question": "古希腊男女常穿哪种简单的束肩式长袍？",
+        "options": {
+          "A": "皮草大衣",
+          "B": "希顿袍",
+          "C": "礼服大衣",
+          "D": "牛仔裤"
+        },
+        "explanation": "希顿袍是一种古代衣袍，通常用布料制成并固定在肩部。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-014",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "À quoi servaient souvent les amphores dans le commerce antique ?",
+        "options": {
+          "A": "À fabriquer des armes",
+          "B": "À décorer les temples uniquement",
+          "C": "À transporter des personnes",
+          "D": "À stocker et transporter des liquides ou des denrées"
+        },
+        "explanation": "Les amphores étaient des récipients en céramique utilisés pour conserver et transporter notamment le vin, l’huile et d’autres produits."
+      },
+      "en": {
+        "question": "What were amphorae commonly used for in ancient trade?",
+        "options": {
+          "A": "Making weapons",
+          "B": "Decorating temples only",
+          "C": "Transporting people",
+          "D": "Storing and carrying liquids or foodstuffs"
+        },
+        "explanation": "Amphorae were ceramic containers used to store and transport wine, oil, and other goods."
+      },
+      "es": {
+        "question": "¿Para qué se utilizaban habitualmente las ánforas en el comercio antiguo?",
+        "options": {
+          "A": "Para fabricar armas",
+          "B": "Solo para decorar templos",
+          "C": "Para transportar personas",
+          "D": "Para almacenar y transportar líquidos o alimentos"
+        },
+        "explanation": "Las ánforas eran recipientes de cerámica para almacenar y transportar vino, aceite y otros productos."
+      },
+      "pt": {
+        "question": "Para que as ânforas eram frequentemente usadas no comércio antigo?",
+        "options": {
+          "A": "Para fabricar armas",
+          "B": "Apenas para decorar templos",
+          "C": "Para transportar pessoas",
+          "D": "Para armazenar e transportar líquidos ou alimentos"
+        },
+        "explanation": "As ânforas eram recipientes de cerâmica usados para guardar e transportar vinho, azeite e outros produtos."
+      },
+      "ht": {
+        "question": "Nan komès tan lontan, pou ki sa yo te konn sèvi ak anfò yo?",
+        "options": {
+          "A": "Pou fè zam",
+          "B": "Pou dekore tanp sèlman",
+          "C": "Pou transpòte moun",
+          "D": "Pou sere epi transpòte likid oswa manje"
+        },
+        "explanation": "Anfò yo se te veso seramik yo te itilize pou sere epi transpòte diven, lwil ak lòt pwodui."
+      },
+      "de": {
+        "question": "Wofür wurden Amphoren im antiken Handel häufig verwendet?",
+        "options": {
+          "A": "Zur Herstellung von Waffen",
+          "B": "Nur zur Tempeldekoration",
+          "C": "Zum Transport von Menschen",
+          "D": "Zur Lagerung und Beförderung von Flüssigkeiten oder Lebensmitteln"
+        },
+        "explanation": "Amphoren waren Keramikgefäße zur Aufbewahrung und zum Transport von Wein, Öl und anderen Waren."
+      },
+      "ar": {
+        "question": "فيمَ استُخدمت الأمفورات كثيرًا في التجارة القديمة؟",
+        "options": {
+          "A": "صناعة الأسلحة",
+          "B": "تزيين المعابد فقط",
+          "C": "نقل الأشخاص",
+          "D": "تخزين ونقل السوائل أو المواد الغذائية"
+        },
+        "explanation": "كانت الأمفورات أوعية فخارية تُستخدم لحفظ ونقل النبيذ والزيت وسلع أخرى."
+      },
+      "zh-CN": {
+        "question": "古代贸易中，双耳陶罐通常有什么用途？",
+        "options": {
+          "A": "制造武器",
+          "B": "只用于装饰神庙",
+          "C": "运送人员",
+          "D": "储存和运输液体或食品"
+        },
+        "explanation": "双耳陶罐是陶制容器，用来储存和运输葡萄酒、橄榄油等商品。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-015",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel était l’un des principaux usages du feu dans les foyers de l’Antiquité ?",
+        "options": {
+          "A": "Cuire les aliments et se chauffer",
+          "B": "Produire de l’électricité",
+          "C": "Faire fonctionner des moteurs",
+          "D": "Imprimer des livres"
+        },
+        "explanation": "Le feu permettait notamment de préparer les repas, de chauffer les espaces et parfois d’éclairer."
+      },
+      "en": {
+        "question": "What was one of the main uses of fire in ancient homes?",
+        "options": {
+          "A": "Cooking food and providing warmth",
+          "B": "Generating electricity",
+          "C": "Running engines",
+          "D": "Printing books"
+        },
+        "explanation": "Fire was used to prepare meals, warm living spaces, and sometimes provide light."
+      },
+      "es": {
+        "question": "¿Cuál era uno de los principales usos del fuego en los hogares de la Antigüedad?",
+        "options": {
+          "A": "Cocinar alimentos y calentarse",
+          "B": "Producir electricidad",
+          "C": "Hacer funcionar motores",
+          "D": "Imprimir libros"
+        },
+        "explanation": "El fuego servía para preparar comidas, calentar los espacios y, a veces, iluminar."
+      },
+      "pt": {
+        "question": "Qual era um dos principais usos do fogo nas casas da Antiguidade?",
+        "options": {
+          "A": "Cozinhar alimentos e aquecer",
+          "B": "Produzir eletricidade",
+          "C": "Fazer motores funcionar",
+          "D": "Imprimir livros"
+        },
+        "explanation": "O fogo permitia preparar refeições, aquecer os ambientes e, às vezes, iluminar."
+      },
+      "ht": {
+        "question": "Ki youn nan pi gwo itilizasyon dife nan kay nan tan lontan?",
+        "options": {
+          "A": "Kwit manje epi chofe kò",
+          "B": "Pwodui elektrisite",
+          "C": "Fè motè mache",
+          "D": "Enprime liv"
+        },
+        "explanation": "Dife te sèvi pou prepare manje, chofe kay epi pafwa bay limyè."
+      },
+      "de": {
+        "question": "Was war eine der wichtigsten Funktionen des Feuers in antiken Haushalten?",
+        "options": {
+          "A": "Essen kochen und wärmen",
+          "B": "Strom erzeugen",
+          "C": "Motoren antreiben",
+          "D": "Bücher drucken"
+        },
+        "explanation": "Feuer diente zum Kochen, zum Erwärmen von Räumen und manchmal auch zur Beleuchtung."
+      },
+      "ar": {
+        "question": "ما أحد الاستخدامات الرئيسية للنار في المنازل القديمة؟",
+        "options": {
+          "A": "طهي الطعام والتدفئة",
+          "B": "إنتاج الكهرباء",
+          "C": "تشغيل المحركات",
+          "D": "طباعة الكتب"
+        },
+        "explanation": "استُخدمت النار لإعداد الطعام وتدفئة الأماكن وأحيانًا للإضاءة."
+      },
+      "zh-CN": {
+        "question": "古代家庭用火的主要用途之一是什么？",
+        "options": {
+          "A": "烹饪食物和取暖",
+          "B": "发电",
+          "C": "驱动发动机",
+          "D": "印刷书籍"
+        },
+        "explanation": "火可以用来做饭、取暖，有时也用于照明。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-016",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Dans les villes antiques, quel métier était souvent exercé dans de petites boutiques donnant sur la rue ?",
+        "options": {
+          "A": "Astronaute",
+          "B": "Pilote d’avion",
+          "C": "Artisan ou commerçant",
+          "D": "Opérateur informatique"
+        },
+        "explanation": "Les rues des villes antiques accueillaient de nombreuses boutiques et ateliers d’artisans et de marchands."
+      },
+      "en": {
+        "question": "In ancient cities, which occupation was often practiced in small shops opening onto the street?",
+        "options": {
+          "A": "Astronaut",
+          "B": "Airline pilot",
+          "C": "Craftsperson or merchant",
+          "D": "Computer operator"
+        },
+        "explanation": "Streets in ancient cities often contained shops and workshops run by craftspeople and merchants."
+      },
+      "es": {
+        "question": "En las ciudades antiguas, ¿qué oficio se ejercía a menudo en pequeñas tiendas abiertas a la calle?",
+        "options": {
+          "A": "Astronauta",
+          "B": "Piloto de avión",
+          "C": "Artesano o comerciante",
+          "D": "Operador informático"
+        },
+        "explanation": "Las calles de las ciudades antiguas tenían numerosas tiendas y talleres de artesanos y comerciantes."
+      },
+      "pt": {
+        "question": "Nas cidades antigas, que profissão era frequentemente exercida em pequenas lojas voltadas para a rua?",
+        "options": {
+          "A": "Astronauta",
+          "B": "Piloto de avião",
+          "C": "Artesão ou comerciante",
+          "D": "Operador de informática"
+        },
+        "explanation": "As ruas das cidades antigas abrigavam muitas lojas e oficinas de artesãos e comerciantes."
+      },
+      "ht": {
+        "question": "Nan vil tan lontan yo, ki metye moun te konn pratike nan ti boutik ki te bay sou lari?",
+        "options": {
+          "A": "Astwonòt",
+          "B": "Pilòt avyon",
+          "C": "Atizan oswa machann",
+          "D": "Teknisyen enfòmatik"
+        },
+        "explanation": "Nan lari vil ansyen yo te gen anpil boutik ak atelye atizan ak machann."
+      },
+      "de": {
+        "question": "Welcher Beruf wurde in antiken Städten häufig in kleinen, zur Straße offenen Läden ausgeübt?",
+        "options": {
+          "A": "Astronaut",
+          "B": "Flugzeugpilot",
+          "C": "Handwerker oder Händler",
+          "D": "Computerfachkraft"
+        },
+        "explanation": "In den Straßen antiker Städte gab es viele Läden und Werkstätten von Handwerkern und Händlern."
+      },
+      "ar": {
+        "question": "أي مهنة كانت تُمارس كثيرًا في المتاجر الصغيرة المطلة على الشوارع في المدن القديمة؟",
+        "options": {
+          "A": "رائد فضاء",
+          "B": "طيار طائرة",
+          "C": "حرفي أو تاجر",
+          "D": "مشغّل حاسوب"
+        },
+        "explanation": "كانت شوارع المدن القديمة تضم متاجر وورشًا كثيرة للحرفيين والتجار."
+      },
+      "zh-CN": {
+        "question": "古代城市中，常有人在临街小店里从事什么职业？",
+        "options": {
+          "A": "宇航员",
+          "B": "飞机驾驶员",
+          "C": "工匠或商人",
+          "D": "计算机操作员"
+        },
+        "explanation": "古代城市街道上常有许多工匠和商人的店铺与作坊。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-017",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel moyen de transport était essentiel pour les déplacements et le commerce sur les fleuves de l’Antiquité ?",
+        "options": {
+          "A": "Le tramway",
+          "B": "Le bateau",
+          "C": "Le train",
+          "D": "La montgolfière"
+        },
+        "explanation": "Les fleuves étaient des voies de circulation importantes, et les bateaux transportaient personnes et marchandises."
+      },
+      "en": {
+        "question": "Which means of transport was essential for travel and trade on rivers in antiquity?",
+        "options": {
+          "A": "The tram",
+          "B": "The boat",
+          "C": "The train",
+          "D": "The hot-air balloon"
+        },
+        "explanation": "Rivers were important routes, and boats carried both people and goods."
+      },
+      "es": {
+        "question": "¿Qué medio de transporte era esencial para viajar y comerciar por los ríos en la Antigüedad?",
+        "options": {
+          "A": "El tranvía",
+          "B": "El barco",
+          "C": "El tren",
+          "D": "El globo aerostático"
+        },
+        "explanation": "Los ríos eran vías importantes y los barcos transportaban personas y mercancías."
+      },
+      "pt": {
+        "question": "Que meio de transporte era essencial para viajar e comerciar pelos rios na Antiguidade?",
+        "options": {
+          "A": "O bonde",
+          "B": "O barco",
+          "C": "O trem",
+          "D": "O balão de ar quente"
+        },
+        "explanation": "Os rios eram rotas importantes, e os barcos transportavam pessoas e mercadorias."
+      },
+      "ht": {
+        "question": "Ki mwayen transpò ki te enpòtan anpil pou vwayaje ak fè komès sou rivyè nan tan lontan?",
+        "options": {
+          "A": "Tram",
+          "B": "Bato",
+          "C": "Tren",
+          "D": "Balon lè cho"
+        },
+        "explanation": "Rivyè yo te gwo wout transpò, epi bato te pote moun ak machandiz."
+      },
+      "de": {
+        "question": "Welches Verkehrsmittel war in der Antike für Reisen und Handel auf Flüssen unverzichtbar?",
+        "options": {
+          "A": "Straßenbahn",
+          "B": "Boot oder Schiff",
+          "C": "Zug",
+          "D": "Heißluftballon"
+        },
+        "explanation": "Flüsse waren wichtige Verkehrswege, und Boote transportierten Menschen und Waren."
+      },
+      "ar": {
+        "question": "ما وسيلة النقل الأساسية للسفر والتجارة عبر الأنهار في العصور القديمة؟",
+        "options": {
+          "A": "الترام",
+          "B": "القارب أو السفينة",
+          "C": "القطار",
+          "D": "المنطاد"
+        },
+        "explanation": "كانت الأنهار طرقًا مهمة، وكانت القوارب تنقل الأشخاص والبضائع."
+      },
+      "zh-CN": {
+        "question": "在古代，哪种交通工具对河流上的旅行和贸易至关重要？",
+        "options": {
+          "A": "有轨电车",
+          "B": "船",
+          "C": "火车",
+          "D": "热气球"
+        },
+        "explanation": "河流是重要的交通路线，船只负责运送人员和货物。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-018",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Dans la Rome antique, quel espace était souvent réservé aux boutiques et aux activités commerciales dans les bâtiments donnant sur la rue ?",
+        "options": {
+          "A": "Le sanctuaire",
+          "B": "Le donjon",
+          "C": "La salle du trône",
+          "D": "Les locaux du rez-de-chaussée"
+        },
+        "explanation": "Dans les immeubles romains, les pièces du rez-de-chaussée donnant sur la rue pouvaient accueillir des boutiques."
+      },
+      "en": {
+        "question": "In ancient Rome, which area in street-facing buildings was often used for shops and commercial activity?",
+        "options": {
+          "A": "The sanctuary",
+          "B": "The keep",
+          "C": "The throne room",
+          "D": "The ground-floor premises"
+        },
+        "explanation": "In Roman buildings, ground-floor rooms opening onto the street could be used as shops."
+      },
+      "es": {
+        "question": "En la antigua Roma, ¿qué espacio de los edificios que daban a la calle se destinaba a menudo a tiendas y actividades comerciales?",
+        "options": {
+          "A": "El santuario",
+          "B": "La torre del homenaje",
+          "C": "La sala del trono",
+          "D": "Los locales de la planta baja"
+        },
+        "explanation": "En los edificios romanos, las habitaciones de la planta baja que daban a la calle podían funcionar como tiendas."
+      },
+      "pt": {
+        "question": "Na Roma antiga, que espaço dos edifícios voltados para a rua era frequentemente usado para lojas e atividades comerciais?",
+        "options": {
+          "A": "O santuário",
+          "B": "A torre de menagem",
+          "C": "A sala do trono",
+          "D": "Os espaços do rés do chão"
+        },
+        "explanation": "Nos edifícios romanos, os cômodos do térreo voltados para a rua podiam abrigar lojas."
+      },
+      "ht": {
+        "question": "Nan ansyen Wòm, ki espas nan bilding ki bay sou lari yo te souvan sèvi pou boutik ak komès?",
+        "options": {
+          "A": "Tanp lan",
+          "B": "Gwo fò won an",
+          "C": "Sal twòn nan",
+          "D": "Espas nan etaj tè a"
+        },
+        "explanation": "Nan bilding women yo, chanm nan etaj tè ki bay sou lari te ka sèvi kòm boutik."
+      },
+      "de": {
+        "question": "Welcher Bereich straßenseitiger Gebäude wurde im alten Rom häufig für Läden und Handel genutzt?",
+        "options": {
+          "A": "Das Heiligtum",
+          "B": "Der Bergfried",
+          "C": "Der Thronsaal",
+          "D": "Die Räume im Erdgeschoss"
+        },
+        "explanation": "In römischen Gebäuden konnten Räume im Erdgeschoss zur Straße hin als Geschäfte dienen."
+      },
+      "ar": {
+        "question": "أي جزء من المباني المطلة على الشوارع في روما القديمة كان يُستخدم غالبًا للمتاجر والتجارة؟",
+        "options": {
+          "A": "المزار",
+          "B": "البرج المحصّن",
+          "C": "قاعة العرش",
+          "D": "محلات الطابق الأرضي"
+        },
+        "explanation": "كانت الغرف في الطابق الأرضي من المباني الرومانية تُستخدم أحيانًا متاجر تطل على الشارع."
+      },
+      "zh-CN": {
+        "question": "古罗马临街建筑中，哪个区域常用于商店和商业活动？",
+        "options": {
+          "A": "圣所",
+          "B": "堡楼",
+          "C": "王座厅",
+          "D": "底层店面"
+        },
+        "explanation": "罗马建筑临街的底层房间可以用作商铺。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-019",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle pratique aidait à conserver certains aliments avant l’existence des réfrigérateurs ?",
+        "options": {
+          "A": "Le séchage ou le salage",
+          "B": "La congélation électrique",
+          "C": "L’emballage sous vide industriel",
+          "D": "La pasteurisation moderne"
+        },
+        "explanation": "Le séchage et le salage limitaient la détérioration de nombreux aliments et étaient connus depuis l’Antiquité."
+      },
+      "en": {
+        "question": "Which practice helped preserve some foods before refrigerators existed?",
+        "options": {
+          "A": "Drying or salting",
+          "B": "Electric freezing",
+          "C": "Industrial vacuum packaging",
+          "D": "Modern pasteurization"
+        },
+        "explanation": "Drying and salting slowed the spoilage of many foods and were known in antiquity."
+      },
+      "es": {
+        "question": "¿Qué práctica ayudaba a conservar algunos alimentos antes de que existieran los refrigeradores?",
+        "options": {
+          "A": "El secado o la salazón",
+          "B": "La congelación eléctrica",
+          "C": "El envasado industrial al vacío",
+          "D": "La pasteurización moderna"
+        },
+        "explanation": "El secado y la salazón retrasaban el deterioro de muchos alimentos y ya se conocían en la Antigüedad."
+      },
+      "pt": {
+        "question": "Que prática ajudava a conservar alguns alimentos antes da existência de refrigeradores?",
+        "options": {
+          "A": "A secagem ou a salga",
+          "B": "O congelamento elétrico",
+          "C": "A embalagem industrial a vácuo",
+          "D": "A pasteurização moderna"
+        },
+        "explanation": "A secagem e a salga retardavam a deterioração de muitos alimentos e eram conhecidas na Antiguidade."
+      },
+      "ht": {
+        "question": "Ki metòd ki te ede konsève kèk manje anvan frijidè te egziste?",
+        "options": {
+          "A": "Seche oswa sale manje",
+          "B": "Glase ak elektrisite",
+          "C": "Mete manje nan anbalaj vakyòm endistriyèl",
+          "D": "Pasterizasyon modèn"
+        },
+        "explanation": "Seche ak sale manje te ede yo pa gate vit, epi moun te konnen metòd sa yo depi tan lontan."
+      },
+      "de": {
+        "question": "Welche Methode half vor der Erfindung des Kühlschranks, manche Lebensmittel haltbar zu machen?",
+        "options": {
+          "A": "Trocknen oder Salzen",
+          "B": "Elektrisches Einfrieren",
+          "C": "Industrielle Vakuumverpackung",
+          "D": "Moderne Pasteurisierung"
+        },
+        "explanation": "Trocknen und Salzen verlangsamten den Verderb vieler Lebensmittel und waren bereits in der Antike bekannt."
+      },
+      "ar": {
+        "question": "أي ممارسة ساعدت على حفظ بعض الأطعمة قبل اختراع الثلاجات؟",
+        "options": {
+          "A": "التجفيف أو التمليح",
+          "B": "التجميد الكهربائي",
+          "C": "التغليف الصناعي بالتفريغ",
+          "D": "البسترة الحديثة"
+        },
+        "explanation": "كان التجفيف والتمليح يبطئان فساد كثير من الأطعمة، وكانا معروفين في العصور القديمة."
+      },
+      "zh-CN": {
+        "question": "在冰箱出现以前，哪种方法有助于保存某些食物？",
+        "options": {
+          "A": "风干或腌制",
+          "B": "电力冷冻",
+          "C": "工业真空包装",
+          "D": "现代巴氏杀菌"
+        },
+        "explanation": "风干和腌制能减缓许多食物变质，古代人已经使用这些方法。"
+      }
+    }
+  },
+  {
+    "id": "HIS-006-020",
+    "categoryId": "history",
+    "seriesId": "HIS-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Dans plusieurs sociétés antiques, quel lieu accueillait souvent les spectacles et les représentations publiques ?",
+        "options": {
+          "A": "Le grenier",
+          "B": "Le port",
+          "C": "Le théâtre",
+          "D": "La bibliothèque privée"
+        },
+        "explanation": "Les théâtres accueillaient des pièces, des récitations et d’autres spectacles destinés au public."
+      },
+      "en": {
+        "question": "In several ancient societies, which place often hosted performances and public shows?",
+        "options": {
+          "A": "The granary",
+          "B": "The harbor",
+          "C": "The theatre",
+          "D": "The private library"
+        },
+        "explanation": "Theatres hosted plays, recitations, and other performances for audiences."
+      },
+      "es": {
+        "question": "En varias sociedades antiguas, ¿qué lugar acogía a menudo espectáculos y representaciones públicas?",
+        "options": {
+          "A": "El granero",
+          "B": "El puerto",
+          "C": "El teatro",
+          "D": "La biblioteca privada"
+        },
+        "explanation": "Los teatros acogían obras, recitaciones y otros espectáculos para el público."
+      },
+      "pt": {
+        "question": "Em várias sociedades antigas, que lugar frequentemente recebia espetáculos e apresentações públicas?",
+        "options": {
+          "A": "O celeiro",
+          "B": "O porto",
+          "C": "O teatro",
+          "D": "A biblioteca particular"
+        },
+        "explanation": "Os teatros recebiam peças, recitações e outras apresentações destinadas ao público."
+      },
+      "ht": {
+        "question": "Nan plizyè sosyete nan tan lontan, ki kote ki te konn resevwa espektak ak reprezantasyon piblik?",
+        "options": {
+          "A": "Depo grenn",
+          "B": "Pò a",
+          "C": "Teyat la",
+          "D": "Bibliyotèk prive a"
+        },
+        "explanation": "Teyat yo te resevwa pyès teyat, resitasyon ak lòt espektak pou piblik la."
+      },
+      "de": {
+        "question": "Welcher Ort bot in mehreren antiken Gesellschaften häufig Aufführungen und öffentliche Darbietungen?",
+        "options": {
+          "A": "Der Getreidespeicher",
+          "B": "Der Hafen",
+          "C": "Das Theater",
+          "D": "Die Privatbibliothek"
+        },
+        "explanation": "Theater boten dem Publikum Stücke, Rezitationen und andere Darbietungen."
+      },
+      "ar": {
+        "question": "أي مكان كان يستضيف غالبًا العروض والتمثيليات العامة في مجتمعات قديمة متعددة؟",
+        "options": {
+          "A": "مخزن الحبوب",
+          "B": "الميناء",
+          "C": "المسرح",
+          "D": "المكتبة الخاصة"
+        },
+        "explanation": "استضافت المسارح المسرحيات والإلقاءات وغيرها من العروض للجمهور."
+      },
+      "zh-CN": {
+        "question": "在多个古代社会中，哪个场所常举办演出和公共表演？",
+        "options": {
+          "A": "粮仓",
+          "B": "港口",
+          "C": "剧场",
+          "D": "私人图书馆"
+        },
+        "explanation": "剧场会为观众上演戏剧、朗诵和其他表演。"
+      }
+    }
+  }
+]
