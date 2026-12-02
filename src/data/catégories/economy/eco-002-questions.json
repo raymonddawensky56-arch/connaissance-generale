@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ECO-002-001",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Comment les premières sociétés pratiquaient-elles principalement le commerce avant l'apparition de la monnaie ?",
+        "options": {
+          "A": "Par le troc, en échangeant directement des biens",
+          "B": "Avec des cartes bancaires",
+          "C": "Avec des billets imprimés",
+          "D": "Grâce aux virements électroniques"
+        },
+        "explanation": "Le troc consistait à échanger directement un bien contre un autre, sans utiliser de monnaie."
+      },
+      "en": {
+        "question": "How did early societies mainly trade before money appeared?",
+        "options": {
+          "A": "Through barter, directly exchanging goods",
+          "B": "With bank cards",
+          "C": "With printed banknotes",
+          "D": "Through electronic transfers"
+        },
+        "explanation": "Barter involved directly exchanging one good for another without using money."
+      },
+      "es": {
+        "question": "¿Cómo comerciaban principalmente las primeras sociedades antes de la aparición del dinero?",
+        "options": {
+          "A": "Mediante el trueque, intercambiando bienes directamente",
+          "B": "Con tarjetas bancarias",
+          "C": "Con billetes impresos",
+          "D": "Mediante transferencias electrónicas"
+        },
+        "explanation": "El trueque consistía en intercambiar directamente un bien por otro sin utilizar dinero."
+      },
+      "pt": {
+        "question": "Como as primeiras sociedades realizavam principalmente o comércio antes do surgimento da moeda?",
+        "options": {
+          "A": "Por meio do escambo, trocando bens diretamente",
+          "B": "Com cartões bancários",
+          "C": "Com notas impressas",
+          "D": "Por transferências eletrônicas"
+        },
+        "explanation": "O escambo consistia em trocar diretamente um bem por outro sem utilizar dinheiro."
+      },
+      "ht": {
+        "question": "Kijan premye sosyete yo te konn fè komès sitou anvan lajan te parèt?",
+        "options": {
+          "A": "Avèk twòk, kote yo te chanje byen youn pou lòt dirèkteman",
+          "B": "Avèk kat labank",
+          "C": "Avèk biye enprime",
+          "D": "Avèk transfè elektwonik"
+        },
+        "explanation": "Twòk se te yon fason pou chanje yon byen dirèkteman pou yon lòt san itilize lajan."
+      },
+      "de": {
+        "question": "Wie betrieben frühe Gesellschaften hauptsächlich Handel, bevor Geld aufkam?",
+        "options": {
+          "A": "Durch Tauschhandel, bei dem Waren direkt getauscht wurden",
+          "B": "Mit Bankkarten",
+          "C": "Mit gedruckten Banknoten",
+          "D": "Durch elektronische Überweisungen"
+        },
+        "explanation": "Beim Tauschhandel wurde eine Ware direkt gegen eine andere getauscht, ohne Geld zu verwenden."
+      },
+      "ar": {
+        "question": "كيف كانت المجتمعات الأولى تمارس التجارة بشكل أساسي قبل ظهور النقود؟",
+        "options": {
+          "A": "عن طريق المقايضة وتبادل السلع مباشرة",
+          "B": "باستخدام البطاقات المصرفية",
+          "C": "باستخدام الأوراق النقدية المطبوعة",
+          "D": "عن طريق التحويلات الإلكترونية"
+        },
+        "explanation": "كانت المقايضة تعني تبادل سلعة بأخرى مباشرة دون استخدام النقود."
+      },
+      "zh-CN": {
+        "question": "在货币出现之前，早期社会主要如何进行贸易？",
+        "options": {
+          "A": "通过物物交换直接交换商品",
+          "B": "使用银行卡",
+          "C": "使用印刷纸币",
+          "D": "通过电子转账"
+        },
+        "explanation": "物物交换是指不使用货币，直接用一种商品交换另一种商品。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-002",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel problème pouvait rendre le troc difficile ?",
+        "options": {
+          "A": "L'existence des banques centrales",
+          "B": "La nécessité de trouver deux personnes ayant chacune ce que l'autre souhaite",
+          "C": "L'utilisation des billets de banque",
+          "D": "La présence des distributeurs automatiques"
+        },
+        "explanation": "Le troc exigeait que les deux personnes souhaitent précisément les biens proposés par l'autre."
+      },
+      "en": {
+        "question": "What problem could make barter difficult?",
+        "options": {
+          "A": "The existence of central banks",
+          "B": "The need to find two people who each want what the other offers",
+          "C": "The use of banknotes",
+          "D": "The presence of ATMs"
+        },
+        "explanation": "Barter required both people to want exactly the goods offered by the other."
+      },
+      "es": {
+        "question": "¿Qué problema podía dificultar el trueque?",
+        "options": {
+          "A": "La existencia de bancos centrales",
+          "B": "La necesidad de encontrar dos personas que quieran lo que la otra ofrece",
+          "C": "El uso de billetes",
+          "D": "La presencia de cajeros automáticos"
+        },
+        "explanation": "El trueque requería que ambas personas desearan los bienes que ofrecía la otra."
+      },
+      "pt": {
+        "question": "Que problema podia dificultar o escambo?",
+        "options": {
+          "A": "A existência de bancos centrais",
+          "B": "A necessidade de encontrar duas pessoas que desejassem o que a outra oferece",
+          "C": "O uso de notas bancárias",
+          "D": "A presença de caixas eletrônicos"
+        },
+        "explanation": "O escambo exigia que as duas pessoas desejassem os bens oferecidos uma pela outra."
+      },
+      "ht": {
+        "question": "Ki pwoblèm ki te ka fè twòk difisil?",
+        "options": {
+          "A": "Egzistans bank santral yo",
+          "B": "Bezwen jwenn de moun ki chak vle sa lòt la genyen",
+          "C": "Itilizasyon biye",
+          "D": "Prezans machin ATM yo"
+        },
+        "explanation": "Nan twòk, chak moun te dwe vle byen lòt moun nan t ap ofri a."
+      },
+      "de": {
+        "question": "Welches Problem konnte den Tauschhandel erschweren?",
+        "options": {
+          "A": "Die Existenz von Zentralbanken",
+          "B": "Zwei Personen finden zu müssen, die jeweils das wollen, was die andere anbietet",
+          "C": "Die Verwendung von Banknoten",
+          "D": "Das Vorhandensein von Geldautomaten"
+        },
+        "explanation": "Beim Tauschhandel mussten beide Personen genau die Waren des jeweils anderen haben wollen."
+      },
+      "ar": {
+        "question": "ما المشكلة التي كان من الممكن أن تجعل المقايضة صعبة؟",
+        "options": {
+          "A": "وجود البنوك المركزية",
+          "B": "ضرورة العثور على شخصين يريد كل منهما ما يقدمه الآخر",
+          "C": "استخدام الأوراق النقدية",
+          "D": "وجود أجهزة الصراف الآلي"
+        },
+        "explanation": "كانت المقايضة تتطلب أن يرغب كل شخص في السلعة التي يقدمها الشخص الآخر."
+      },
+      "zh-CN": {
+        "question": "什么问题可能使物物交换变得困难？",
+        "options": {
+          "A": "中央银行的存在",
+          "B": "必须找到双方都想要对方所提供物品的人",
+          "C": "纸币的使用",
+          "D": "自动取款机的存在"
+        },
+        "explanation": "物物交换要求双方都恰好想要对方提供的商品。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-003",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel type d'objet a parfois servi de monnaie dans différentes sociétés anciennes ?",
+        "options": {
+          "A": "Les téléphones portables",
+          "B": "Les cartes de crédit",
+          "C": "Les coquillages",
+          "D": "Les billets de banque modernes"
+        },
+        "explanation": "Certains coquillages, notamment les cauris, ont servi de moyen d'échange dans plusieurs régions du monde."
+      },
+      "en": {
+        "question": "What type of object sometimes served as money in different ancient societies?",
+        "options": {
+          "A": "Mobile phones",
+          "B": "Credit cards",
+          "C": "Shells",
+          "D": "Modern banknotes"
+        },
+        "explanation": "Some shells, especially cowrie shells, served as a medium of exchange in several parts of the world."
+      },
+      "es": {
+        "question": "¿Qué tipo de objeto sirvió a veces como dinero en distintas sociedades antiguas?",
+        "options": {
+          "A": "Teléfonos móviles",
+          "B": "Tarjetas de crédito",
+          "C": "Conchas",
+          "D": "Billetes modernos"
+        },
+        "explanation": "Algunas conchas, especialmente las conchas de cauri, se utilizaron como medio de intercambio en varias regiones."
+      },
+      "pt": {
+        "question": "Que tipo de objeto serviu às vezes como moeda em diferentes sociedades antigas?",
+        "options": {
+          "A": "Telefones celulares",
+          "B": "Cartões de crédito",
+          "C": "Conchas",
+          "D": "Notas modernas"
+        },
+        "explanation": "Algumas conchas, especialmente os búzios, foram utilizadas como meio de troca em várias regiões."
+      },
+      "ht": {
+        "question": "Ki kalite objè ki te sèvi pafwa kòm lajan nan kèk ansyen sosyete?",
+        "options": {
+          "A": "Telefòn mobil",
+          "B": "Kat kredi",
+          "C": "Koki lanmè",
+          "D": "Biye modèn"
+        },
+        "explanation": "Gen kèk koki lanmè, tankou koki kaori, ki te sèvi kòm mwayen echanj nan plizyè rejyon."
+      },
+      "de": {
+        "question": "Welche Art von Gegenstand diente in verschiedenen alten Gesellschaften manchmal als Geld?",
+        "options": {
+          "A": "Mobiltelefone",
+          "B": "Kreditkarten",
+          "C": "Muscheln",
+          "D": "Moderne Banknoten"
+        },
+        "explanation": "Einige Muscheln, insbesondere Kaurischnecken, dienten in mehreren Weltregionen als Tauschmittel."
+      },
+      "ar": {
+        "question": "ما نوع الأشياء التي استُخدمت أحيانًا كنقود في مجتمعات قديمة مختلفة؟",
+        "options": {
+          "A": "الهواتف المحمولة",
+          "B": "بطاقات الائتمان",
+          "C": "الأصداف البحرية",
+          "D": "الأوراق النقدية الحديثة"
+        },
+        "explanation": "استُخدمت بعض الأصداف، وخاصة أصداف الكاوري، وسيلةً للتبادل في مناطق عديدة من العالم."
+      },
+      "zh-CN": {
+        "question": "在不同的古代社会中，哪种物品有时被用作货币？",
+        "options": {
+          "A": "手机",
+          "B": "信用卡",
+          "C": "贝壳",
+          "D": "现代纸币"
+        },
+        "explanation": "一些贝壳，尤其是货贝，曾在世界多个地区被用作交换媒介。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-004",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi les métaux comme l'or et l'argent ont-ils été utilisés comme monnaie ?",
+        "options": {
+          "A": "Parce qu'ils étaient toujours gratuits",
+          "B": "Parce qu'ils disparaissaient rapidement",
+          "C": "Parce qu'ils ne pouvaient pas être transportés",
+          "D": "Parce qu'ils étaient durables, divisibles et relativement rares"
+        },
+        "explanation": "L'or et l'argent possédaient des caractéristiques utiles pour conserver et échanger de la valeur."
+      },
+      "en": {
+        "question": "Why were metals such as gold and silver used as money?",
+        "options": {
+          "A": "Because they were always free",
+          "B": "Because they disappeared quickly",
+          "C": "Because they could not be transported",
+          "D": "Because they were durable, divisible and relatively scarce"
+        },
+        "explanation": "Gold and silver had useful characteristics for storing and exchanging value."
+      },
+      "es": {
+        "question": "¿Por qué se utilizaron metales como el oro y la plata como dinero?",
+        "options": {
+          "A": "Porque siempre eran gratuitos",
+          "B": "Porque desaparecían rápidamente",
+          "C": "Porque no podían transportarse",
+          "D": "Porque eran duraderos, divisibles y relativamente escasos"
+        },
+        "explanation": "El oro y la plata tenían características útiles para conservar e intercambiar valor."
+      },
+      "pt": {
+        "question": "Por que metais como ouro e prata foram utilizados como moeda?",
+        "options": {
+          "A": "Porque eram sempre gratuitos",
+          "B": "Porque desapareciam rapidamente",
+          "C": "Porque não podiam ser transportados",
+          "D": "Porque eram duráveis, divisíveis e relativamente escassos"
+        },
+        "explanation": "O ouro e a prata possuíam características úteis para guardar e trocar valor."
+      },
+      "ht": {
+        "question": "Poukisa yo te itilize metal tankou lò ak ajan kòm lajan?",
+        "options": {
+          "A": "Paske yo te toujou gratis",
+          "B": "Paske yo te disparèt rapid",
+          "C": "Paske yo pa t ka transpòte",
+          "D": "Paske yo te solid, yo te ka divize epi yo pa t twò anpil"
+        },
+        "explanation": "Lò ak ajan te gen karakteristik ki itil pou konsève valè epi fè echanj."
+      },
+      "de": {
+        "question": "Warum wurden Metalle wie Gold und Silber als Geld verwendet?",
+        "options": {
+          "A": "Weil sie immer kostenlos waren",
+          "B": "Weil sie schnell verschwanden",
+          "C": "Weil sie nicht transportiert werden konnten",
+          "D": "Weil sie haltbar, teilbar und relativ selten waren"
+        },
+        "explanation": "Gold und Silber hatten nützliche Eigenschaften, um Wert zu speichern und auszutauschen."
+      },
+      "ar": {
+        "question": "لماذا استُخدمت معادن مثل الذهب والفضة كنقود؟",
+        "options": {
+          "A": "لأنها كانت مجانية دائمًا",
+          "B": "لأنها كانت تختفي بسرعة",
+          "C": "لأنه لم يكن من الممكن نقلها",
+          "D": "لأنها كانت متينة وقابلة للتقسيم ونادرة نسبيًا"
+        },
+        "explanation": "امتلك الذهب والفضة خصائص مفيدة لحفظ القيمة وتبادلها."
+      },
+      "zh-CN": {
+        "question": "为什么黄金和白银等金属曾被用作货币？",
+        "options": {
+          "A": "因为它们总是免费的",
+          "B": "因为它们很快就会消失",
+          "C": "因为它们无法运输",
+          "D": "因为它们耐用、可分割且相对稀少"
+        },
+        "explanation": "黄金和白银具有适合储存和交换价值的特性。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-005",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle ancienne civilisation est souvent associée à l'utilisation de pièces métalliques standardisées en Lydie ?",
+        "options": {
+          "A": "Les Lydiens",
+          "B": "Les Incas",
+          "C": "Les Vikings",
+          "D": "Les Aztèques"
+        },
+        "explanation": "Le royaume de Lydie, en Asie Mineure, est célèbre pour ses premières pièces métalliques standardisées, notamment au VIIe siècle avant notre ère."
+      },
+      "en": {
+        "question": "Which ancient civilization is often associated with the use of standardized metal coins in Lydia?",
+        "options": {
+          "A": "The Lydians",
+          "B": "The Incas",
+          "C": "The Vikings",
+          "D": "The Aztecs"
+        },
+        "explanation": "The kingdom of Lydia in Asia Minor is famous for early standardized metal coins, especially in the 7th century BCE."
+      },
+      "es": {
+        "question": "¿Qué antigua civilización se asocia a menudo con el uso de monedas metálicas estandarizadas en Lidia?",
+        "options": {
+          "A": "Los lidios",
+          "B": "Los incas",
+          "C": "Los vikingos",
+          "D": "Los aztecas"
+        },
+        "explanation": "El reino de Lidia, en Asia Menor, es famoso por sus primeras monedas metálicas estandarizadas, especialmente en el siglo VII a. C."
+      },
+      "pt": {
+        "question": "Qual civilização antiga é frequentemente associada ao uso de moedas metálicas padronizadas na Lídia?",
+        "options": {
+          "A": "Os lídios",
+          "B": "Os incas",
+          "C": "Os vikings",
+          "D": "Os astecas"
+        },
+        "explanation": "O reino da Lídia, na Ásia Menor, é famoso por suas primeiras moedas metálicas padronizadas, especialmente no século VII a.C."
+      },
+      "ht": {
+        "question": "Ki ansyen sivilizasyon yo souvan asosye ak itilizasyon pyès monnen metal estandadize nan Lidi?",
+        "options": {
+          "A": "Lidyen yo",
+          "B": "Enka yo",
+          "C": "Viking yo",
+          "D": "Aztèk yo"
+        },
+        "explanation": "Wayòm Lidi a, nan Azi Minè, te vin popilè pou premye pyès monnen metal estandadize yo, sitou nan 7yèm syèk anvan epòk nou an."
+      },
+      "de": {
+        "question": "Welche antike Zivilisation wird häufig mit standardisierten Metallmünzen in Lydien verbunden?",
+        "options": {
+          "A": "Die Lyder",
+          "B": "Die Inka",
+          "C": "Die Wikinger",
+          "D": "Die Azteken"
+        },
+        "explanation": "Das Königreich Lydien in Kleinasien ist für frühe standardisierte Metallmünzen bekannt, insbesondere aus dem 7. Jahrhundert v. Chr."
+      },
+      "ar": {
+        "question": "أي حضارة قديمة ترتبط غالبًا باستخدام العملات المعدنية الموحدة في ليديا؟",
+        "options": {
+          "A": "الليديون",
+          "B": "الإنكا",
+          "C": "الفايكنغ",
+          "D": "الأزتك"
+        },
+        "explanation": "اشتهرت مملكة ليديا في آسيا الصغرى بإصدار عملات معدنية موحدة مبكرة، خاصة في القرن السابع قبل الميلاد."
+      },
+      "zh-CN": {
+        "question": "哪一个古代文明常与吕底亚使用标准化金属硬币联系在一起？",
+        "options": {
+          "A": "吕底亚人",
+          "B": "印加人",
+          "C": "维京人",
+          "D": "阿兹特克人"
+        },
+        "explanation": "小亚细亚的吕底亚王国以早期标准化金属硬币闻名，尤其是在公元前七世纪。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-006",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel métal était utilisé dans certaines des premières pièces de monnaie de Lydie ?",
+        "options": {
+          "A": "L'aluminium pur",
+          "B": "L'électrum, un alliage naturel d'or et d'argent",
+          "C": "Le plastique",
+          "D": "Le fer inoxydable"
+        },
+        "explanation": "Les premières pièces lydiennes étaient notamment fabriquées en électrum, un alliage naturel d'or et d'argent."
+      },
+      "en": {
+        "question": "What metal was used in some of Lydia's earliest coins?",
+        "options": {
+          "A": "Pure aluminum",
+          "B": "Electrum, a natural alloy of gold and silver",
+          "C": "Plastic",
+          "D": "Stainless steel"
+        },
+        "explanation": "Some of Lydia's earliest coins were made of electrum, a natural alloy of gold and silver."
+      },
+      "es": {
+        "question": "¿Qué metal se utilizó en algunas de las primeras monedas de Lidia?",
+        "options": {
+          "A": "Aluminio puro",
+          "B": "Electro, una aleación natural de oro y plata",
+          "C": "Plástico",
+          "D": "Acero inoxidable"
+        },
+        "explanation": "Algunas de las primeras monedas lidias se fabricaron con electro, una aleación natural de oro y plata."
+      },
+      "pt": {
+        "question": "Que metal foi utilizado em algumas das primeiras moedas da Lídia?",
+        "options": {
+          "A": "Alumínio puro",
+          "B": "Eletro, uma liga natural de ouro e prata",
+          "C": "Plástico",
+          "D": "Aço inoxidável"
+        },
+        "explanation": "Algumas das primeiras moedas lídias foram feitas de eletro, uma liga natural de ouro e prata."
+      },
+      "ht": {
+        "question": "Ki metal yo te itilize nan kèk nan premye pyès monnen Lidi yo?",
+        "options": {
+          "A": "Aliminyòm pi",
+          "B": "Elektwòm, yon alyaj natirèl lò ak ajan",
+          "C": "Plastik",
+          "D": "Asye ki pa wouye"
+        },
+        "explanation": "Yo te fè kèk nan premye pyès monnen Lidi yo ak elektwòm, yon melanj natirèl lò ak ajan."
+      },
+      "de": {
+        "question": "Welches Metall wurde für einige der frühesten Münzen Lydiens verwendet?",
+        "options": {
+          "A": "Reines Aluminium",
+          "B": "Elektron, eine natürliche Legierung aus Gold und Silber",
+          "C": "Kunststoff",
+          "D": "Edelstahl"
+        },
+        "explanation": "Einige der frühesten lydischen Münzen bestanden aus Elektron, einer natürlichen Legierung aus Gold und Silber."
+      },
+      "ar": {
+        "question": "ما المعدن الذي استُخدم في بعض أقدم عملات ليديا؟",
+        "options": {
+          "A": "الألومنيوم النقي",
+          "B": "الإلكتروم، وهو سبيكة طبيعية من الذهب والفضة",
+          "C": "البلاستيك",
+          "D": "الفولاذ المقاوم للصدأ"
+        },
+        "explanation": "صُنعت بعض أقدم عملات ليديا من الإلكتروم، وهو سبيكة طبيعية من الذهب والفضة."
+      },
+      "zh-CN": {
+        "question": "吕底亚的一些早期硬币使用了哪种金属？",
+        "options": {
+          "A": "纯铝",
+          "B": "琥珀金，即天然的金银合金",
+          "C": "塑料",
+          "D": "不锈钢"
+        },
+        "explanation": "吕底亚的一些早期硬币由琥珀金制成，这是一种天然的金银合金。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-007",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel était l'un des principaux avantages des pièces de monnaie frappées ?",
+        "options": {
+          "A": "Elles pouvaient se transformer en nourriture",
+          "B": "Elles remplaçaient toutes les lois",
+          "C": "Elles facilitaient les échanges grâce à un poids et une valeur reconnus",
+          "D": "Elles n'avaient jamais besoin d'être fabriquées"
+        },
+        "explanation": "Les pièces standardisées facilitaient les transactions, car leur poids et leur valeur étaient plus facilement reconnus."
+      },
+      "en": {
+        "question": "What was one major advantage of minted coins?",
+        "options": {
+          "A": "They could turn into food",
+          "B": "They replaced all laws",
+          "C": "They made exchanges easier through recognized weight and value",
+          "D": "They never needed to be produced"
+        },
+        "explanation": "Standardized coins made transactions easier because their weight and value were more easily recognized."
+      },
+      "es": {
+        "question": "¿Cuál era una de las principales ventajas de las monedas acuñadas?",
+        "options": {
+          "A": "Podían convertirse en alimentos",
+          "B": "Reemplazaban todas las leyes",
+          "C": "Facilitaban los intercambios gracias a un peso y valor reconocidos",
+          "D": "Nunca necesitaban fabricarse"
+        },
+        "explanation": "Las monedas estandarizadas facilitaban las transacciones porque su peso y valor eran más fáciles de reconocer."
+      },
+      "pt": {
+        "question": "Qual era uma das principais vantagens das moedas cunhadas?",
+        "options": {
+          "A": "Elas podiam se transformar em alimentos",
+          "B": "Elas substituíam todas as leis",
+          "C": "Facilitavam as trocas graças a um peso e valor reconhecidos",
+          "D": "Nunca precisavam ser fabricadas"
+        },
+        "explanation": "As moedas padronizadas facilitavam as transações porque seu peso e valor eram mais facilmente reconhecidos."
+      },
+      "ht": {
+        "question": "Ki youn nan pi gwo avantaj pyès monnen yo te genyen?",
+        "options": {
+          "A": "Yo te ka tounen manje",
+          "B": "Yo te ranplase tout lwa yo",
+          "C": "Yo te fasilite echanj paske moun te rekonèt pwa ak valè yo",
+          "D": "Yo pa t janm bezwen fabrike"
+        },
+        "explanation": "Pyès monnen estandadize yo te fè tranzaksyon yo pi fasil paske moun te kapab rekonèt pwa ak valè yo."
+      },
+      "de": {
+        "question": "Was war ein wichtiger Vorteil geprägter Münzen?",
+        "options": {
+          "A": "Sie konnten sich in Lebensmittel verwandeln",
+          "B": "Sie ersetzten alle Gesetze",
+          "C": "Sie erleichterten den Handel durch anerkanntes Gewicht und anerkannten Wert",
+          "D": "Sie mussten nie hergestellt werden"
+        },
+        "explanation": "Standardisierte Münzen erleichterten Transaktionen, weil Gewicht und Wert leichter erkennbar waren."
+      },
+      "ar": {
+        "question": "ما إحدى المزايا الرئيسية للعملات المعدنية المسكوكة؟",
+        "options": {
+          "A": "كان بإمكانها التحول إلى طعام",
+          "B": "كانت تحل محل جميع القوانين",
+          "C": "كانت تسهل التبادل بفضل وزنها وقيمتها المعروفين",
+          "D": "لم تكن تحتاج إلى تصنيع"
+        },
+        "explanation": "سهّلت العملات الموحدة المعاملات لأن وزنها وقيمتها كانا أسهل في التعرف عليهما."
+      },
+      "zh-CN": {
+        "question": "铸造硬币的一个主要优点是什么？",
+        "options": {
+          "A": "它们可以变成食物",
+          "B": "它们取代了所有法律",
+          "C": "凭借公认的重量和价值，它们使交易更加方便",
+          "D": "它们永远不需要制造"
+        },
+        "explanation": "标准化硬币使交易更方便，因为人们更容易识别其重量和价值。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-008",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle civilisation a largement développé l'utilisation de pièces de monnaie dans le monde méditerranéen antique ?",
+        "options": {
+          "A": "Les Mayas",
+          "B": "Les Polynésiens",
+          "C": "Les Inuits",
+          "D": "Les Grecs anciens"
+        },
+        "explanation": "Les cités grecques ont largement utilisé et diffusé les pièces de monnaie dans leurs échanges commerciaux."
+      },
+      "en": {
+        "question": "Which civilization widely developed the use of coins in the ancient Mediterranean world?",
+        "options": {
+          "A": "The Maya",
+          "B": "The Polynesians",
+          "C": "The Inuit",
+          "D": "The ancient Greeks"
+        },
+        "explanation": "Greek city-states widely used and spread coins through their commercial exchanges."
+      },
+      "es": {
+        "question": "¿Qué civilización desarrolló ampliamente el uso de monedas en el mundo mediterráneo antiguo?",
+        "options": {
+          "A": "Los mayas",
+          "B": "Los polinesios",
+          "C": "Los inuit",
+          "D": "Los antiguos griegos"
+        },
+        "explanation": "Las ciudades griegas utilizaron y difundieron ampliamente las monedas en sus intercambios comerciales."
+      },
+      "pt": {
+        "question": "Qual civilização desenvolveu amplamente o uso de moedas no mundo mediterrâneo antigo?",
+        "options": {
+          "A": "Os maias",
+          "B": "Os polinésios",
+          "C": "Os inuítes",
+          "D": "Os antigos gregos"
+        },
+        "explanation": "As cidades gregas utilizaram e difundiram amplamente as moedas em suas trocas comerciais."
+      },
+      "ht": {
+        "question": "Ki sivilizasyon ki te devlope itilizasyon pyès monnen anpil nan ansyen mond Mediterane a?",
+        "options": {
+          "A": "Maya yo",
+          "B": "Polinezyen yo",
+          "C": "Enuit yo",
+          "D": "Ansyen Grèk yo"
+        },
+        "explanation": "Vil grèk yo te itilize pyès monnen anpil epi yo te ede gaye yo nan komès."
+      },
+      "de": {
+        "question": "Welche Zivilisation verbreitete die Verwendung von Münzen in der antiken Mittelmeerwelt besonders stark?",
+        "options": {
+          "A": "Die Maya",
+          "B": "Die Polynesier",
+          "C": "Die Inuit",
+          "D": "Die alten Griechen"
+        },
+        "explanation": "Die griechischen Stadtstaaten verwendeten Münzen weitgehend und verbreiteten sie im Handel."
+      },
+      "ar": {
+        "question": "أي حضارة طورت استخدام العملات على نطاق واسع في عالم البحر المتوسط القديم؟",
+        "options": {
+          "A": "المايا",
+          "B": "البولينيزيون",
+          "C": "الإنويت",
+          "D": "اليونانيون القدماء"
+        },
+        "explanation": "استخدمت المدن اليونانية العملات على نطاق واسع وأسهمت في انتشارها عبر التبادل التجاري."
+      },
+      "zh-CN": {
+        "question": "哪个文明在古代地中海世界广泛发展了硬币的使用？",
+        "options": {
+          "A": "玛雅人",
+          "B": "波利尼西亚人",
+          "C": "因纽特人",
+          "D": "古希腊人"
+        },
+        "explanation": "希腊城邦广泛使用硬币，并通过商业往来推动了硬币的传播。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-009",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel rôle les pièces de monnaie romaines ont-elles joué dans l'Empire romain ?",
+        "options": {
+          "A": "Elles ont facilité le commerce et le paiement des soldats",
+          "B": "Elles ont remplacé toutes les routes",
+          "C": "Elles ont servi uniquement à décorer les temples",
+          "D": "Elles ont interdit les échanges"
+        },
+        "explanation": "La monnaie romaine facilitait les échanges, les impôts et les paiements dans un vaste empire."
+      },
+      "en": {
+        "question": "What role did Roman coins play in the Roman Empire?",
+        "options": {
+          "A": "They facilitated trade and the payment of soldiers",
+          "B": "They replaced all roads",
+          "C": "They were used only to decorate temples",
+          "D": "They prohibited trade"
+        },
+        "explanation": "Roman money facilitated trade, taxation and payments across a vast empire."
+      },
+      "es": {
+        "question": "¿Qué función desempeñaron las monedas romanas en el Imperio romano?",
+        "options": {
+          "A": "Facilitaron el comercio y el pago de los soldados",
+          "B": "Reemplazaron todas las carreteras",
+          "C": "Solo sirvieron para decorar templos",
+          "D": "Prohibieron los intercambios"
+        },
+        "explanation": "La moneda romana facilitó el comercio, los impuestos y los pagos en un vasto imperio."
+      },
+      "pt": {
+        "question": "Que papel as moedas romanas desempenharam no Império Romano?",
+        "options": {
+          "A": "Facilitaram o comércio e o pagamento dos soldados",
+          "B": "Substituíram todas as estradas",
+          "C": "Serviram apenas para decorar templos",
+          "D": "Proibiram as trocas"
+        },
+        "explanation": "A moeda romana facilitava o comércio, os impostos e os pagamentos em um vasto império."
+      },
+      "ht": {
+        "question": "Ki wòl pyès monnen women yo te jwe nan Anpi Women an?",
+        "options": {
+          "A": "Yo te fasilite komès ak peman sòlda yo",
+          "B": "Yo te ranplase tout wout yo",
+          "C": "Yo te sèvi sèlman pou dekore tanp",
+          "D": "Yo te entèdi echanj"
+        },
+        "explanation": "Lajan women an te fasilite komès, taks ak peman nan yon gwo anpi."
+      },
+      "de": {
+        "question": "Welche Rolle spielten römische Münzen im Römischen Reich?",
+        "options": {
+          "A": "Sie erleichterten den Handel und die Bezahlung der Soldaten",
+          "B": "Sie ersetzten alle Straßen",
+          "C": "Sie dienten nur zur Dekoration von Tempeln",
+          "D": "Sie verboten den Handel"
+        },
+        "explanation": "Das römische Geld erleichterte Handel, Steuern und Zahlungen in einem großen Reich."
+      },
+      "ar": {
+        "question": "ما الدور الذي أدته العملات الرومانية في الإمبراطورية الرومانية؟",
+        "options": {
+          "A": "سهّلت التجارة ودفع أجور الجنود",
+          "B": "حلّت محل جميع الطرق",
+          "C": "استُخدمت فقط لتزيين المعابد",
+          "D": "منعت التبادل التجاري"
+        },
+        "explanation": "سهّلت العملة الرومانية التجارة والضرائب والمدفوعات في إمبراطورية واسعة."
+      },
+      "zh-CN": {
+        "question": "罗马硬币在罗马帝国中发挥了什么作用？",
+        "options": {
+          "A": "促进贸易并用于支付士兵报酬",
+          "B": "取代了所有道路",
+          "C": "只用于装饰神庙",
+          "D": "禁止商品交换"
+        },
+        "explanation": "罗马货币促进了庞大帝国内的贸易、税收和支付。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-010",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle forme de monnaie est apparue en Chine ancienne et a contribué à l'histoire du papier-monnaie ?",
+        "options": {
+          "A": "Les cartes magnétiques",
+          "B": "Les premiers billets en papier",
+          "C": "Les pièces en plastique",
+          "D": "Les chèques électroniques"
+        },
+        "explanation": "La Chine a développé très tôt des formes de papier-monnaie, notamment sous les dynasties Tang et Song."
+      },
+      "en": {
+        "question": "What form of money appeared in ancient China and contributed to the history of paper currency?",
+        "options": {
+          "A": "Magnetic cards",
+          "B": "Early paper money",
+          "C": "Plastic coins",
+          "D": "Electronic checks"
+        },
+        "explanation": "China developed early forms of paper money, notably during the Tang and Song dynasties."
+      },
+      "es": {
+        "question": "¿Qué forma de dinero apareció en la antigua China y contribuyó a la historia del papel moneda?",
+        "options": {
+          "A": "Tarjetas magnéticas",
+          "B": "Los primeros billetes de papel",
+          "C": "Monedas de plástico",
+          "D": "Cheques electrónicos"
+        },
+        "explanation": "China desarrolló formas tempranas de papel moneda, especialmente durante las dinastías Tang y Song."
+      },
+      "pt": {
+        "question": "Que forma de dinheiro surgiu na China antiga e contribuiu para a história do papel-moeda?",
+        "options": {
+          "A": "Cartões magnéticos",
+          "B": "As primeiras notas de papel",
+          "C": "Moedas de plástico",
+          "D": "Cheques eletrônicos"
+        },
+        "explanation": "A China desenvolveu formas antigas de papel-moeda, especialmente durante as dinastias Tang e Song."
+      },
+      "ht": {
+        "question": "Ki fòm lajan ki te parèt nan ansyen Lachin epi ki te kontribye nan istwa lajan papye?",
+        "options": {
+          "A": "Kat mayetik",
+          "B": "Premye biye an papye yo",
+          "C": "Pyès monnen plastik",
+          "D": "Chèk elektwonik"
+        },
+        "explanation": "Lachin te devlope premye fòm lajan papye yo, sitou pandan dinasti Tang ak Song."
+      },
+      "de": {
+        "question": "Welche Geldform entstand im alten China und trug zur Geschichte des Papiergeldes bei?",
+        "options": {
+          "A": "Magnetkarten",
+          "B": "Frühe Papiergeldscheine",
+          "C": "Plastikmünzen",
+          "D": "Elektronische Schecks"
+        },
+        "explanation": "China entwickelte früh Formen von Papiergeld, insbesondere während der Tang- und Song-Dynastien."
+      },
+      "ar": {
+        "question": "ما شكل النقود الذي ظهر في الصين القديمة وأسهم في تاريخ العملة الورقية؟",
+        "options": {
+          "A": "البطاقات المغناطيسية",
+          "B": "الأوراق النقدية الأولى",
+          "C": "العملات البلاستيكية",
+          "D": "الشيكات الإلكترونية"
+        },
+        "explanation": "طورت الصين أشكالًا مبكرة من النقود الورقية، خاصة في عهد أسرتي تانغ وسونغ."
+      },
+      "zh-CN": {
+        "question": "中国古代出现了哪种货币形式，并推动了纸币的发展？",
+        "options": {
+          "A": "磁卡",
+          "B": "早期纸币",
+          "C": "塑料硬币",
+          "D": "电子支票"
+        },
+        "explanation": "中国很早就发展了纸币形式，尤其是在唐朝和宋朝时期。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-011",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi le papier-monnaie a-t-il été particulièrement utile pour les grands échanges ?",
+        "options": {
+          "A": "Parce qu'il était toujours fabriqué en or",
+          "B": "Parce qu'il ne pouvait jamais être perdu",
+          "C": "Parce qu'il était plus léger et plus facile à transporter que de grandes quantités de pièces",
+          "D": "Parce qu'il supprimait le besoin de commercer"
+        },
+        "explanation": "Le papier-monnaie permettait de transporter plus facilement une valeur importante que des sacs de pièces métalliques."
+      },
+      "en": {
+        "question": "Why was paper money especially useful for large transactions?",
+        "options": {
+          "A": "Because it was always made of gold",
+          "B": "Because it could never be lost",
+          "C": "Because it was lighter and easier to carry than large quantities of coins",
+          "D": "Because it eliminated the need for trade"
+        },
+        "explanation": "Paper money made it easier to carry substantial value than bags of metal coins."
+      },
+      "es": {
+        "question": "¿Por qué el papel moneda fue especialmente útil para las grandes transacciones?",
+        "options": {
+          "A": "Porque siempre estaba hecho de oro",
+          "B": "Porque nunca podía perderse",
+          "C": "Porque era más ligero y fácil de transportar que grandes cantidades de monedas",
+          "D": "Porque eliminaba la necesidad de comerciar"
+        },
+        "explanation": "El papel moneda permitía transportar grandes valores más fácilmente que los sacos de monedas metálicas."
+      },
+      "pt": {
+        "question": "Por que o papel-moeda foi especialmente útil para grandes transações?",
+        "options": {
+          "A": "Porque era sempre feito de ouro",
+          "B": "Porque nunca podia ser perdido",
+          "C": "Porque era mais leve e fácil de transportar do que grandes quantidades de moedas",
+          "D": "Porque eliminava a necessidade de comércio"
+        },
+        "explanation": "O papel-moeda permitia transportar valores elevados com mais facilidade do que sacos de moedas metálicas."
+      },
+      "ht": {
+        "question": "Poukisa lajan papye te itil anpil pou gwo tranzaksyon?",
+        "options": {
+          "A": "Paske yo te toujou fè li ak lò",
+          "B": "Paske li pa t janm ka pèdi",
+          "C": "Paske li te pi lejè epi pi fasil pou pote pase anpil pyès monnen",
+          "D": "Paske li te elimine bezwen fè komès"
+        },
+        "explanation": "Lajan papye te fè li pi fasil pou pote gwo valè pase lè moun t ap pote sak pyès monnen metal."
+      },
+      "de": {
+        "question": "Warum war Papiergeld für große Geschäfte besonders nützlich?",
+        "options": {
+          "A": "Weil es immer aus Gold bestand",
+          "B": "Weil es niemals verloren gehen konnte",
+          "C": "Weil es leichter und einfacher zu transportieren war als große Mengen Münzen",
+          "D": "Weil es Handel überflüssig machte"
+        },
+        "explanation": "Mit Papiergeld ließ sich ein hoher Wert leichter transportieren als mit Säcken voller Metallmünzen."
+      },
+      "ar": {
+        "question": "لماذا كان النقد الورقي مفيدًا بشكل خاص في المعاملات الكبيرة؟",
+        "options": {
+          "A": "لأنه كان مصنوعًا دائمًا من الذهب",
+          "B": "لأنه لا يمكن أن يضيع أبدًا",
+          "C": "لأنه كان أخف وأسهل نقلًا من كميات كبيرة من العملات المعدنية",
+          "D": "لأنه ألغى الحاجة إلى التجارة"
+        },
+        "explanation": "أتاح النقد الورقي نقل قيمة كبيرة بسهولة أكبر من حمل أكياس العملات المعدنية."
+      },
+      "zh-CN": {
+        "question": "为什么纸币对大额交易特别有用？",
+        "options": {
+          "A": "因为它总是由黄金制成",
+          "B": "因为它永远不会丢失",
+          "C": "因为它比大量硬币更轻便、更容易携带",
+          "D": "因为它消除了贸易的必要性"
+        },
+        "explanation": "与携带成袋的金属硬币相比，纸币让人们更容易携带较大价值。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-012",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel était le rôle des banques dans le développement de la monnaie papier en Europe ?",
+        "options": {
+          "A": "Interdire toute forme de paiement",
+          "B": "Remplacer les gouvernements",
+          "C": "Fabriquer toutes les pièces antiques",
+          "D": "Émettre des reçus et des billets liés aux dépôts d'argent"
+        },
+        "explanation": "Des banques ont émis des reçus puis des billets représentant des sommes déposées ou reconnues."
+      },
+      "en": {
+        "question": "What role did banks play in the development of paper money in Europe?",
+        "options": {
+          "A": "Banning all forms of payment",
+          "B": "Replacing governments",
+          "C": "Manufacturing all ancient coins",
+          "D": "Issuing receipts and notes linked to deposited money"
+        },
+        "explanation": "Some banks issued receipts and later notes representing deposited or acknowledged sums."
+      },
+      "es": {
+        "question": "¿Qué papel desempeñaron los bancos en el desarrollo del papel moneda en Europa?",
+        "options": {
+          "A": "Prohibir todas las formas de pago",
+          "B": "Reemplazar a los gobiernos",
+          "C": "Fabricar todas las monedas antiguas",
+          "D": "Emitir recibos y billetes vinculados a depósitos de dinero"
+        },
+        "explanation": "Algunos bancos emitieron recibos y posteriormente billetes que representaban cantidades depositadas o reconocidas."
+      },
+      "pt": {
+        "question": "Qual foi o papel dos bancos no desenvolvimento do papel-moeda na Europa?",
+        "options": {
+          "A": "Proibir todas as formas de pagamento",
+          "B": "Substituir os governos",
+          "C": "Fabricar todas as moedas antigas",
+          "D": "Emitir recibos e notas ligados a depósitos de dinheiro"
+        },
+        "explanation": "Alguns bancos emitiram recibos e depois notas que representavam quantias depositadas ou reconhecidas."
+      },
+      "ht": {
+        "question": "Ki wòl bank yo te jwe nan devlopman lajan papye ann Ewòp?",
+        "options": {
+          "A": "Entèdi tout fòm peman",
+          "B": "Ranplase gouvènman yo",
+          "C": "Fabrike tout ansyen pyès monnen",
+          "D": "Bay resi ak biye ki te reprezante lajan moun te depoze"
+        },
+        "explanation": "Gen kèk bank ki te bay resi, epi pita yo te bay biye ki te reprezante lajan moun te depoze oswa yo te rekonèt."
+      },
+      "de": {
+        "question": "Welche Rolle spielten Banken bei der Entwicklung des Papiergeldes in Europa?",
+        "options": {
+          "A": "Alle Zahlungsformen zu verbieten",
+          "B": "Regierungen zu ersetzen",
+          "C": "Alle antiken Münzen herzustellen",
+          "D": "Quittungen und Banknoten auszugeben, die mit Einlagen verbunden waren"
+        },
+        "explanation": "Einige Banken gaben Quittungen und später Banknoten aus, die eingezahlte oder anerkannte Beträge repräsentierten."
+      },
+      "ar": {
+        "question": "ما دور البنوك في تطور النقود الورقية في أوروبا؟",
+        "options": {
+          "A": "حظر جميع أشكال الدفع",
+          "B": "استبدال الحكومات",
+          "C": "صناعة جميع العملات القديمة",
+          "D": "إصدار إيصالات وأوراق نقدية مرتبطة بالأموال المودعة"
+        },
+        "explanation": "أصدرت بعض البنوك إيصالات ثم أوراقًا نقدية تمثل مبالغ مودعة أو معترفًا بها."
+      },
+      "zh-CN": {
+        "question": "银行在欧洲纸币发展过程中发挥了什么作用？",
+        "options": {
+          "A": "禁止所有支付方式",
+          "B": "取代政府",
+          "C": "制造所有古代硬币",
+          "D": "发行与存款相关的收据和纸币"
+        },
+        "explanation": "一些银行先发行收据，后来发行代表已存入或得到认可金额的纸币。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-013",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Qu'appelle-t-on une monnaie métallique ?",
+        "options": {
+          "A": "Une monnaie fabriquée à partir d'un métal",
+          "B": "Une monnaie stockée uniquement sur Internet",
+          "C": "Un document administratif",
+          "D": "Un paiement effectué par téléphone"
+        },
+        "explanation": "La monnaie métallique comprend les pièces fabriquées à partir de métaux comme l'or, l'argent, le cuivre ou leurs alliages."
+      },
+      "en": {
+        "question": "What is metallic money?",
+        "options": {
+          "A": "Money made from metal",
+          "B": "Money stored only on the Internet",
+          "C": "An administrative document",
+          "D": "A payment made by phone"
+        },
+        "explanation": "Metallic money includes coins made from metals such as gold, silver, copper or their alloys."
+      },
+      "es": {
+        "question": "¿Qué es el dinero metálico?",
+        "options": {
+          "A": "Dinero fabricado con metal",
+          "B": "Dinero almacenado únicamente en Internet",
+          "C": "Un documento administrativo",
+          "D": "Un pago realizado por teléfono"
+        },
+        "explanation": "El dinero metálico incluye monedas fabricadas con metales como oro, plata, cobre o sus aleaciones."
+      },
+      "pt": {
+        "question": "O que é moeda metálica?",
+        "options": {
+          "A": "Moeda fabricada a partir de metal",
+          "B": "Dinheiro armazenado apenas na Internet",
+          "C": "Um documento administrativo",
+          "D": "Um pagamento feito por telefone"
+        },
+        "explanation": "A moeda metálica inclui peças feitas de metais como ouro, prata, cobre ou suas ligas."
+      },
+      "ht": {
+        "question": "Kisa lajan metalik ye?",
+        "options": {
+          "A": "Lajan yo fabrike ak metal",
+          "B": "Lajan yo sere sèlman sou entènèt",
+          "C": "Yon dokiman administratif",
+          "D": "Yon peman yo fè nan telefòn"
+        },
+        "explanation": "Lajan metalik gen ladan pyès monnen yo fè ak metal tankou lò, ajan, kwiv oswa melanj metal sa yo."
+      },
+      "de": {
+        "question": "Was versteht man unter Metallgeld?",
+        "options": {
+          "A": "Geld, das aus Metall hergestellt wird",
+          "B": "Geld, das nur im Internet gespeichert ist",
+          "C": "Ein Verwaltungsdokument",
+          "D": "Eine Zahlung per Telefon"
+        },
+        "explanation": "Metallgeld umfasst Münzen aus Metallen wie Gold, Silber, Kupfer oder deren Legierungen."
+      },
+      "ar": {
+        "question": "ما المقصود بالنقود المعدنية؟",
+        "options": {
+          "A": "نقود مصنوعة من المعدن",
+          "B": "نقود مخزنة على الإنترنت فقط",
+          "C": "وثيقة إدارية",
+          "D": "دفعة تتم عبر الهاتف"
+        },
+        "explanation": "تشمل النقود المعدنية العملات المصنوعة من معادن مثل الذهب والفضة والنحاس أو سبائكها."
+      },
+      "zh-CN": {
+        "question": "什么是金属货币？",
+        "options": {
+          "A": "由金属制成的货币",
+          "B": "仅存储在互联网上的货币",
+          "C": "行政文件",
+          "D": "通过电话进行的付款"
+        },
+        "explanation": "金属货币包括由黄金、白银、铜或其合金制成的硬币。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-014",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que signifie l'expression « monnaie fiduciaire » dans son usage moderne ?",
+        "options": {
+          "A": "Une monnaie toujours composée d'or",
+          "B": "Une monnaie dont la valeur repose principalement sur la confiance et le cadre légal",
+          "C": "Une monnaie fabriquée uniquement en argent",
+          "D": "Une monnaie qui ne peut pas être utilisée pour acheter"
+        },
+        "explanation": "La monnaie fiduciaire moderne tire sa valeur de la confiance accordée à l'émetteur et du cadre institutionnel qui la soutient."
+      },
+      "en": {
+        "question": "What does the term 'fiat money' mean in modern usage?",
+        "options": {
+          "A": "Money always made of gold",
+          "B": "Money whose value mainly relies on trust and legal institutions",
+          "C": "Money made only of silver",
+          "D": "Money that cannot be used for purchases"
+        },
+        "explanation": "Modern fiat money derives its value from trust in the issuer and the institutions supporting it."
+      },
+      "es": {
+        "question": "¿Qué significa la expresión «dinero fiduciario» en su uso moderno?",
+        "options": {
+          "A": "Dinero compuesto siempre de oro",
+          "B": "Dinero cuyo valor depende principalmente de la confianza y del marco legal",
+          "C": "Dinero fabricado únicamente con plata",
+          "D": "Dinero que no puede utilizarse para comprar"
+        },
+        "explanation": "El dinero fiduciario moderno obtiene su valor de la confianza en el emisor y de las instituciones que lo respaldan."
+      },
+      "pt": {
+        "question": "O que significa a expressão «moeda fiduciária» em seu uso moderno?",
+        "options": {
+          "A": "Uma moeda sempre composta de ouro",
+          "B": "Uma moeda cujo valor depende principalmente da confiança e do quadro legal",
+          "C": "Uma moeda fabricada apenas com prata",
+          "D": "Uma moeda que não pode ser usada para compras"
+        },
+        "explanation": "A moeda fiduciária moderna obtém seu valor da confiança no emissor e das instituições que a sustentam."
+      },
+      "ht": {
+        "question": "Kisa ekspresyon «lajan fidisyè» vle di nan itilizasyon modèn li?",
+        "options": {
+          "A": "Lajan ki toujou fèt ak lò",
+          "B": "Lajan ki gen valè li sitou grasa konfyans ak kad legal la",
+          "C": "Lajan ki fèt sèlman ak ajan",
+          "D": "Lajan yo pa ka itilize pou achte"
+        },
+        "explanation": "Lajan fidisyè modèn nan gen valè grasa konfyans moun mete nan enstitisyon ki bay li a ak sistèm legal la."
+      },
+      "de": {
+        "question": "Was bedeutet der Begriff „Fiatgeld“ im modernen Gebrauch?",
+        "options": {
+          "A": "Geld, das immer aus Gold besteht",
+          "B": "Geld, dessen Wert hauptsächlich auf Vertrauen und dem rechtlichen Rahmen beruht",
+          "C": "Geld, das nur aus Silber hergestellt wird",
+          "D": "Geld, das nicht zum Einkaufen verwendet werden kann"
+        },
+        "explanation": "Modernes Fiatgeld erhält seinen Wert durch das Vertrauen in den Herausgeber und die unterstützenden Institutionen."
+      },
+      "ar": {
+        "question": "ماذا يعني مصطلح «النقود الورقية الإلزامية» في الاستخدام الحديث؟",
+        "options": {
+          "A": "نقود تتكون دائمًا من الذهب",
+          "B": "نقود تعتمد قيمتها أساسًا على الثقة والإطار القانوني",
+          "C": "نقود مصنوعة من الفضة فقط",
+          "D": "نقود لا يمكن استخدامها للشراء"
+        },
+        "explanation": "تستمد النقود الإلزامية الحديثة قيمتها من الثقة بالجهة المصدرة والمؤسسات التي تدعمها."
+      },
+      "zh-CN": {
+        "question": "现代语境中的“法定货币”是什么意思？",
+        "options": {
+          "A": "始终由黄金组成的货币",
+          "B": "其价值主要依赖信任和法律制度的货币",
+          "C": "仅由白银制成的货币",
+          "D": "不能用于购买商品的货币"
+        },
+        "explanation": "现代法定货币的价值来自人们对发行机构的信任以及支持它的制度。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-015",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel organisme est généralement chargé d'émettre les billets et pièces d'une monnaie nationale ?",
+        "options": {
+          "A": "Une école primaire",
+          "B": "Une entreprise de transport",
+          "C": "La banque centrale ou une autorité monétaire compétente",
+          "D": "Un magasin de détail"
+        },
+        "explanation": "Dans de nombreux pays, la banque centrale ou une autorité monétaire est responsable de l'émission de la monnaie nationale."
+      },
+      "en": {
+        "question": "Which institution is generally responsible for issuing a country's banknotes and coins?",
+        "options": {
+          "A": "A primary school",
+          "B": "A transport company",
+          "C": "The central bank or a competent monetary authority",
+          "D": "A retail store"
+        },
+        "explanation": "In many countries, the central bank or a monetary authority is responsible for issuing national currency."
+      },
+      "es": {
+        "question": "¿Qué institución suele encargarse de emitir los billetes y monedas de una moneda nacional?",
+        "options": {
+          "A": "Una escuela primaria",
+          "B": "Una empresa de transporte",
+          "C": "El banco central o una autoridad monetaria competente",
+          "D": "Una tienda minorista"
+        },
+        "explanation": "En muchos países, el banco central o una autoridad monetaria es responsable de emitir la moneda nacional."
+      },
+      "pt": {
+        "question": "Qual instituição geralmente é responsável por emitir as notas e moedas de uma moeda nacional?",
+        "options": {
+          "A": "Uma escola primária",
+          "B": "Uma empresa de transporte",
+          "C": "O banco central ou uma autoridade monetária competente",
+          "D": "Uma loja de varejo"
+        },
+        "explanation": "Em muitos países, o banco central ou uma autoridade monetária é responsável pela emissão da moeda nacional."
+      },
+      "ht": {
+        "question": "Ki enstitisyon ki jeneralman responsab pou bay biye ak pyès monnen yon peyi?",
+        "options": {
+          "A": "Yon lekòl primè",
+          "B": "Yon konpayi transpò",
+          "C": "Bank santral la oswa yon otorite monetè ki gen responsablite sa a",
+          "D": "Yon magazen"
+        },
+        "explanation": "Nan anpil peyi, se bank santral la oswa yon otorite monetè ki responsab bay lajan nasyonal la."
+      },
+      "de": {
+        "question": "Welche Institution ist normalerweise für die Ausgabe der Banknoten und Münzen eines Landes zuständig?",
+        "options": {
+          "A": "Eine Grundschule",
+          "B": "Ein Verkehrsunternehmen",
+          "C": "Die Zentralbank oder eine zuständige Währungsbehörde",
+          "D": "Ein Einzelhandelsgeschäft"
+        },
+        "explanation": "In vielen Ländern ist die Zentralbank oder eine Währungsbehörde für die Ausgabe der Landeswährung verantwortlich."
+      },
+      "ar": {
+        "question": "ما المؤسسة المسؤولة عادة عن إصدار الأوراق النقدية والعملات المعدنية لعملة وطنية؟",
+        "options": {
+          "A": "مدرسة ابتدائية",
+          "B": "شركة نقل",
+          "C": "البنك المركزي أو سلطة نقدية مختصة",
+          "D": "متجر للبيع بالتجزئة"
+        },
+        "explanation": "في العديد من البلدان، يكون البنك المركزي أو السلطة النقدية مسؤولًا عن إصدار العملة الوطنية."
+      },
+      "zh-CN": {
+        "question": "通常由哪个机构负责发行一个国家的纸币和硬币？",
+        "options": {
+          "A": "小学",
+          "B": "运输公司",
+          "C": "中央银行或有权负责的货币机构",
+          "D": "零售商店"
+        },
+        "explanation": "在许多国家，中央银行或货币主管机构负责发行本国货币。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-016",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce que la monnaie scripturale ?",
+        "options": {
+          "A": "Une pièce ancienne en cuivre",
+          "B": "Un billet imprimé à la main",
+          "C": "Une monnaie fabriquée uniquement en or",
+          "D": "De la monnaie inscrite sur des comptes bancaires"
+        },
+        "explanation": "La monnaie scripturale correspond aux sommes enregistrées sur les comptes bancaires et utilisées notamment par virements ou paiements."
+      },
+      "en": {
+        "question": "What is deposit money?",
+        "options": {
+          "A": "An ancient copper coin",
+          "B": "A banknote printed by hand",
+          "C": "Money made only of gold",
+          "D": "Money recorded in bank accounts"
+        },
+        "explanation": "Deposit money consists of amounts recorded in bank accounts and used through transfers and payments."
+      },
+      "es": {
+        "question": "¿Qué es el dinero bancario o escritural?",
+        "options": {
+          "A": "Una antigua moneda de cobre",
+          "B": "Un billete impreso a mano",
+          "C": "Dinero fabricado únicamente con oro",
+          "D": "Dinero registrado en cuentas bancarias"
+        },
+        "explanation": "El dinero bancario corresponde a cantidades registradas en cuentas y utilizadas mediante transferencias y pagos."
+      },
+      "pt": {
+        "question": "O que é moeda escritural?",
+        "options": {
+          "A": "Uma antiga moeda de cobre",
+          "B": "Uma nota impressa à mão",
+          "C": "Dinheiro fabricado apenas com ouro",
+          "D": "Dinheiro registrado em contas bancárias"
+        },
+        "explanation": "A moeda escritural corresponde aos valores registrados em contas bancárias e utilizados por transferências e pagamentos."
+      },
+      "ht": {
+        "question": "Kisa lajan nan kont labank ye?",
+        "options": {
+          "A": "Yon ansyen pyès monnen an kwiv",
+          "B": "Yon biye yo enprime alamen",
+          "C": "Lajan ki fèt sèlman ak lò",
+          "D": "Lajan ki anrejistre nan kont labank"
+        },
+        "explanation": "Lajan nan kont labank se montan ki anrejistre nan kont epi moun itilize li pou transfè ak peman."
+      },
+      "de": {
+        "question": "Was ist Buchgeld?",
+        "options": {
+          "A": "Eine alte Kupfermünze",
+          "B": "Eine handgedruckte Banknote",
+          "C": "Geld, das nur aus Gold besteht",
+          "D": "Geld, das auf Bankkonten verbucht ist"
+        },
+        "explanation": "Buchgeld besteht aus Beträgen auf Bankkonten, die unter anderem für Überweisungen und Zahlungen verwendet werden."
+      },
+      "ar": {
+        "question": "ما النقود المصرفية المسجلة في الحسابات؟",
+        "options": {
+          "A": "عملة نحاسية قديمة",
+          "B": "ورقة نقدية مطبوعة يدويًا",
+          "C": "نقود مصنوعة من الذهب فقط",
+          "D": "أموال مسجلة في الحسابات المصرفية"
+        },
+        "explanation": "النقود المصرفية هي مبالغ مسجلة في الحسابات وتُستخدم في التحويلات والمدفوعات."
+      },
+      "zh-CN": {
+        "question": "什么是银行存款货币？",
+        "options": {
+          "A": "古代铜币",
+          "B": "手工印制的纸币",
+          "C": "仅由黄金制成的货币",
+          "D": "记录在银行账户中的资金"
+        },
+        "explanation": "银行存款货币是记录在银行账户中的金额，可用于转账和支付。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-017",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel changement majeur les cartes bancaires ont-elles apporté aux paiements ?",
+        "options": {
+          "A": "Elles ont permis de payer sans remettre directement des espèces",
+          "B": "Elles ont supprimé toutes les banques",
+          "C": "Elles ont remplacé toutes les monnaies nationales",
+          "D": "Elles ont rendu les achats gratuits"
+        },
+        "explanation": "Les cartes bancaires permettent d'effectuer des paiements électroniques liés à un compte ou à un crédit."
+      },
+      "en": {
+        "question": "What major change did bank cards bring to payments?",
+        "options": {
+          "A": "They made it possible to pay without handing over cash directly",
+          "B": "They eliminated all banks",
+          "C": "They replaced all national currencies",
+          "D": "They made purchases free"
+        },
+        "explanation": "Bank cards allow electronic payments linked to an account or credit facility."
+      },
+      "es": {
+        "question": "¿Qué cambio importante aportaron las tarjetas bancarias a los pagos?",
+        "options": {
+          "A": "Permitieron pagar sin entregar dinero en efectivo directamente",
+          "B": "Eliminaron todos los bancos",
+          "C": "Reemplazaron todas las monedas nacionales",
+          "D": "Hicieron gratuitas las compras"
+        },
+        "explanation": "Las tarjetas bancarias permiten realizar pagos electrónicos vinculados a una cuenta o a un crédito."
+      },
+      "pt": {
+        "question": "Que mudança importante os cartões bancários trouxeram aos pagamentos?",
+        "options": {
+          "A": "Permitem pagar sem entregar dinheiro em espécie diretamente",
+          "B": "Eliminaram todos os bancos",
+          "C": "Substituíram todas as moedas nacionais",
+          "D": "Tornaram as compras gratuitas"
+        },
+        "explanation": "Os cartões bancários permitem realizar pagamentos eletrônicos ligados a uma conta ou crédito."
+      },
+      "ht": {
+        "question": "Ki gwo chanjman kat labank yo pote nan peman?",
+        "options": {
+          "A": "Yo pèmèt moun peye san yo pa bay lajan kach dirèkteman",
+          "B": "Yo elimine tout bank yo",
+          "C": "Yo ranplase tout lajan nasyonal yo",
+          "D": "Yo fè acha yo gratis"
+        },
+        "explanation": "Kat labank pèmèt moun fè peman elektwonik ki konekte ak yon kont oswa yon kredi."
+      },
+      "de": {
+        "question": "Welche wichtige Veränderung brachten Bankkarten für Zahlungen?",
+        "options": {
+          "A": "Sie ermöglichten Zahlungen ohne direkte Übergabe von Bargeld",
+          "B": "Sie schafften alle Banken ab",
+          "C": "Sie ersetzten alle Landeswährungen",
+          "D": "Sie machten Einkäufe kostenlos"
+        },
+        "explanation": "Bankkarten ermöglichen elektronische Zahlungen, die mit einem Konto oder Kredit verbunden sind."
+      },
+      "ar": {
+        "question": "ما التغيير الكبير الذي أحدثته البطاقات المصرفية في عمليات الدفع؟",
+        "options": {
+          "A": "أتاحت الدفع دون تسليم النقود الورقية مباشرة",
+          "B": "ألغت جميع البنوك",
+          "C": "استبدلت جميع العملات الوطنية",
+          "D": "جعلت المشتريات مجانية"
+        },
+        "explanation": "تتيح البطاقات المصرفية إجراء مدفوعات إلكترونية مرتبطة بحساب أو ائتمان."
+      },
+      "zh-CN": {
+        "question": "银行卡给支付方式带来了什么重大变化？",
+        "options": {
+          "A": "人们可以不直接交付现金而完成付款",
+          "B": "它们消除了所有银行",
+          "C": "它们取代了所有国家货币",
+          "D": "它们使购物变成免费"
+        },
+        "explanation": "银行卡可以进行与账户或信用额度相关的电子支付。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-018",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'un paiement sans contact ?",
+        "options": {
+          "A": "Un paiement effectué uniquement avec des pièces d'or",
+          "B": "Un paiement réalisé en approchant une carte ou un appareil compatible d'un terminal",
+          "C": "Un paiement qui ne coûte jamais rien",
+          "D": "Un échange de marchandises sans monnaie"
+        },
+        "explanation": "Le paiement sans contact utilise une technologie de communication à courte distance pour transmettre les informations de paiement."
+      },
+      "en": {
+        "question": "What is a contactless payment?",
+        "options": {
+          "A": "A payment made only with gold coins",
+          "B": "A payment made by bringing a compatible card or device near a terminal",
+          "C": "A payment that never costs anything",
+          "D": "An exchange of goods without money"
+        },
+        "explanation": "Contactless payment uses short-range communication technology to transmit payment information."
+      },
+      "es": {
+        "question": "¿Qué es un pago sin contacto?",
+        "options": {
+          "A": "Un pago realizado únicamente con monedas de oro",
+          "B": "Un pago realizado acercando una tarjeta o dispositivo compatible a un terminal",
+          "C": "Un pago que nunca cuesta nada",
+          "D": "Un intercambio de productos sin dinero"
+        },
+        "explanation": "El pago sin contacto utiliza una tecnología de comunicación de corto alcance para transmitir los datos del pago."
+      },
+      "pt": {
+        "question": "O que é um pagamento por aproximação?",
+        "options": {
+          "A": "Um pagamento feito apenas com moedas de ouro",
+          "B": "Um pagamento realizado aproximando um cartão ou dispositivo compatível de um terminal",
+          "C": "Um pagamento que nunca custa nada",
+          "D": "Uma troca de mercadorias sem dinheiro"
+        },
+        "explanation": "O pagamento por aproximação utiliza uma tecnologia de comunicação de curto alcance para transmitir informações de pagamento."
+      },
+      "ht": {
+        "question": "Kisa peman san kontak ye?",
+        "options": {
+          "A": "Yon peman yo fè sèlman ak pyès monnen lò",
+          "B": "Yon peman yo fè lè yo pwoche yon kat oswa yon aparèy ki konpatib bò yon tèminal",
+          "C": "Yon peman ki pa janm koute anyen",
+          "D": "Yon echanj machandiz san lajan"
+        },
+        "explanation": "Peman san kontak itilize yon teknoloji kominikasyon sou ti distans pou voye enfòmasyon peman."
+      },
+      "de": {
+        "question": "Was ist eine kontaktlose Zahlung?",
+        "options": {
+          "A": "Eine Zahlung, die nur mit Goldmünzen erfolgt",
+          "B": "Eine Zahlung, bei der eine kompatible Karte oder ein Gerät an ein Terminal gehalten wird",
+          "C": "Eine Zahlung, die niemals etwas kostet",
+          "D": "Ein Warentausch ohne Geld"
+        },
+        "explanation": "Kontaktloses Bezahlen nutzt eine Kommunikationstechnologie über kurze Entfernungen zur Übertragung von Zahlungsinformationen."
+      },
+      "ar": {
+        "question": "ما هو الدفع دون تلامس؟",
+        "options": {
+          "A": "دفع يتم باستخدام العملات الذهبية فقط",
+          "B": "دفع يتم بتقريب بطاقة أو جهاز متوافق من جهاز الدفع",
+          "C": "دفع لا يكلف أي شيء أبدًا",
+          "D": "تبادل السلع دون نقود"
+        },
+        "explanation": "يستخدم الدفع دون تلامس تقنية اتصال قصيرة المدى لنقل معلومات الدفع."
+      },
+      "zh-CN": {
+        "question": "什么是非接触式支付？",
+        "options": {
+          "A": "只能使用金币进行的支付",
+          "B": "将兼容的卡片或设备靠近终端完成的支付",
+          "C": "永远不需要花钱的支付",
+          "D": "不使用货币的商品交换"
+        },
+        "explanation": "非接触式支付使用短距离通信技术传输支付信息。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-019",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle innovation a rendu possibles de nombreux paiements et transferts d'argent par Internet ?",
+        "options": {
+          "A": "Le boulier antique",
+          "B": "La monnaie en coquillages",
+          "C": "Les systèmes de paiement électronique",
+          "D": "Les pièces frappées à la main"
+        },
+        "explanation": "Les systèmes de paiement électronique permettent d'effectuer des transactions à distance à l'aide de réseaux numériques."
+      },
+      "en": {
+        "question": "Which innovation made many online payments and money transfers possible?",
+        "options": {
+          "A": "The ancient abacus",
+          "B": "Shell currency",
+          "C": "Electronic payment systems",
+          "D": "Hand-struck coins"
+        },
+        "explanation": "Electronic payment systems allow remote transactions through digital networks."
+      },
+      "es": {
+        "question": "¿Qué innovación hizo posibles muchos pagos y transferencias de dinero por Internet?",
+        "options": {
+          "A": "El ábaco antiguo",
+          "B": "La moneda de conchas",
+          "C": "Los sistemas de pago electrónico",
+          "D": "Las monedas acuñadas a mano"
+        },
+        "explanation": "Los sistemas de pago electrónico permiten realizar transacciones a distancia mediante redes digitales."
+      },
+      "pt": {
+        "question": "Que inovação tornou possíveis muitos pagamentos e transferências de dinheiro pela Internet?",
+        "options": {
+          "A": "O ábaco antigo",
+          "B": "A moeda feita de conchas",
+          "C": "Os sistemas de pagamento eletrônico",
+          "D": "As moedas cunhadas à mão"
+        },
+        "explanation": "Os sistemas de pagamento eletrônico permitem realizar transações à distância por meio de redes digitais."
+      },
+      "ht": {
+        "question": "Ki inovasyon ki te fè anpil peman ak transfè lajan sou entènèt vin posib?",
+        "options": {
+          "A": "Ansyen abak la",
+          "B": "Lajan ki fèt ak koki",
+          "C": "Sistèm peman elektwonik yo",
+          "D": "Pyès monnen yo te frape alamen"
+        },
+        "explanation": "Sistèm peman elektwonik yo pèmèt moun fè tranzaksyon a distans atravè rezo dijital."
+      },
+      "de": {
+        "question": "Welche Innovation ermöglichte viele Online-Zahlungen und Geldüberweisungen?",
+        "options": {
+          "A": "Der antike Abakus",
+          "B": "Muschelgeld",
+          "C": "Elektronische Zahlungssysteme",
+          "D": "Von Hand geprägte Münzen"
+        },
+        "explanation": "Elektronische Zahlungssysteme ermöglichen Ferntransaktionen über digitale Netzwerke."
+      },
+      "ar": {
+        "question": "أي ابتكار أتاح العديد من المدفوعات وتحويلات الأموال عبر الإنترنت؟",
+        "options": {
+          "A": "المعداد القديم",
+          "B": "النقود المصنوعة من الأصداف",
+          "C": "أنظمة الدفع الإلكتروني",
+          "D": "العملات المسكوكة يدويًا"
+        },
+        "explanation": "تتيح أنظمة الدفع الإلكتروني إجراء المعاملات عن بُعد باستخدام الشبكات الرقمية."
+      },
+      "zh-CN": {
+        "question": "哪项创新使许多网上支付和转账成为可能？",
+        "options": {
+          "A": "古代算盘",
+          "B": "贝壳货币",
+          "C": "电子支付系统",
+          "D": "手工铸造的硬币"
+        },
+        "explanation": "电子支付系统使人们能够通过数字网络进行远程交易。"
+      }
+    }
+  },
+  {
+    "id": "ECO-002-020",
+    "categoryId": "economy",
+    "seriesId": "ECO-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle est une caractéristique importante de l'évolution de la monnaie jusqu'à aujourd'hui ?",
+        "options": {
+          "A": "Elle est toujours restée sous forme de coquillages",
+          "B": "Elle a complètement supprimé les échanges commerciaux",
+          "C": "Elle n'a jamais changé depuis l'Antiquité",
+          "D": "Elle est passée de formes matérielles à des formes de plus en plus numériques"
+        },
+        "explanation": "L'histoire de la monnaie montre une évolution du troc et des objets utilisés comme moyens d'échange vers les pièces, les billets et les paiements numériques."
+      },
+      "en": {
+        "question": "What is an important feature of the evolution of money up to today?",
+        "options": {
+          "A": "It has always remained in the form of shells",
+          "B": "It has completely eliminated trade",
+          "C": "It has never changed since ancient times",
+          "D": "It has moved from physical forms toward increasingly digital forms"
+        },
+        "explanation": "The history of money shows a development from barter and objects used as exchange media to coins, banknotes and digital payments."
+      },
+      "es": {
+        "question": "¿Cuál es una característica importante de la evolución del dinero hasta hoy?",
+        "options": {
+          "A": "Siempre ha permanecido en forma de conchas",
+          "B": "Ha eliminado completamente el comercio",
+          "C": "Nunca ha cambiado desde la Antigüedad",
+          "D": "Ha pasado de formas materiales a formas cada vez más digitales"
+        },
+        "explanation": "La historia del dinero muestra una evolución desde el trueque y los objetos usados como medios de intercambio hasta las monedas, los billetes y los pagos digitales."
+      },
+      "pt": {
+        "question": "Qual é uma característica importante da evolução do dinheiro até hoje?",
+        "options": {
+          "A": "Sempre permaneceu na forma de conchas",
+          "B": "Eliminou completamente o comércio",
+          "C": "Nunca mudou desde a Antiguidade",
+          "D": "Passou de formas materiais para formas cada vez mais digitais"
+        },
+        "explanation": "A história do dinheiro mostra uma evolução do escambo e dos objetos usados como meios de troca para moedas, notas e pagamentos digitais."
+      },
+      "ht": {
+        "question": "Ki karakteristik enpòtan ki montre kijan lajan evolye jouk jounen jodi a?",
+        "options": {
+          "A": "Li toujou rete sou fòm koki",
+          "B": "Li elimine komès nèt",
+          "C": "Li pa janm chanje depi nan tan lontan",
+          "D": "Li pase nan fòm materyèl pou rive nan fòm ki vin pi dijital"
+        },
+        "explanation": "Istwa lajan montre kijan li te pase nan twòk ak objè yo te itilize pou fè echanj, rive nan pyès monnen, biye ak peman dijital."
+      },
+      "de": {
+        "question": "Was ist ein wichtiges Merkmal der Entwicklung des Geldes bis heute?",
+        "options": {
+          "A": "Es ist immer in Form von Muscheln geblieben",
+          "B": "Es hat den Handel vollständig abgeschafft",
+          "C": "Es hat sich seit der Antike nie verändert",
+          "D": "Es hat sich von materiellen zu zunehmend digitalen Formen entwickelt"
+        },
+        "explanation": "Die Geldgeschichte zeigt eine Entwicklung vom Tauschhandel und verwendeten Tauschgegenständen über Münzen und Banknoten bis hin zu digitalen Zahlungen."
+      },
+      "ar": {
+        "question": "ما إحدى السمات المهمة لتطور النقود حتى اليوم؟",
+        "options": {
+          "A": "ظلت دائمًا على شكل أصداف",
+          "B": "ألغت التجارة تمامًا",
+          "C": "لم تتغير منذ العصور القديمة",
+          "D": "انتقلت من الأشكال المادية إلى أشكال رقمية متزايدة"
+        },
+        "explanation": "يُظهر تاريخ النقود تطورها من المقايضة والأشياء المستخدمة للتبادل إلى العملات المعدنية والأوراق النقدية والمدفوعات الرقمية."
+      },
+      "zh-CN": {
+        "question": "直到今天，货币发展过程中的一个重要特点是什么？",
+        "options": {
+          "A": "它始终保持贝壳的形式",
+          "B": "它彻底消除了商业贸易",
+          "C": "它自古以来从未改变",
+          "D": "它从实物形式逐渐发展为越来越数字化的形式"
+        },
+        "explanation": "货币史展示了从物物交换和交换物品，到硬币、纸币以及数字支付的发展过程。"
+      }
+    }
+  }
+]
