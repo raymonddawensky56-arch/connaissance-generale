@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "HIS-007-001",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel matériau les Mésopotamiens utilisaient-ils couramment pour fabriquer des tablettes d’écriture ?",
+        "options": {
+          "A": "L’argile",
+          "B": "Le verre",
+          "C": "Le fer",
+          "D": "Le papier"
+        },
+        "explanation": "Les scribes gravaient les signes cunéiformes dans l’argile humide, puis les tablettes pouvaient sécher ou être cuites."
+      },
+      "en": {
+        "question": "What material did Mesopotamians commonly use to make writing tablets?",
+        "options": {
+          "A": "Clay",
+          "B": "Glass",
+          "C": "Iron",
+          "D": "Paper"
+        },
+        "explanation": "Scribes pressed cuneiform signs into wet clay; tablets could then be dried or fired."
+      },
+      "es": {
+        "question": "¿Qué material utilizaban habitualmente los mesopotámicos para fabricar tablillas de escritura?",
+        "options": {
+          "A": "La arcilla",
+          "B": "El vidrio",
+          "C": "El hierro",
+          "D": "El papel"
+        },
+        "explanation": "Los escribas grababan signos cuneiformes en arcilla húmeda; después las tablillas podían secarse o cocerse."
+      },
+      "pt": {
+        "question": "Que material os mesopotâmios usavam com frequência para fabricar tabuletas de escrita?",
+        "options": {
+          "A": "Argila",
+          "B": "Vidro",
+          "C": "Ferro",
+          "D": "Papel"
+        },
+        "explanation": "Os escribas gravavam sinais cuneiformes na argila úmida; depois, as tabuletas podiam secar ou ser cozidas."
+      },
+      "ht": {
+        "question": "Ki materyèl moun Mezopotami yo te konn sèvi anpil pou fè tablèt ekriti?",
+        "options": {
+          "A": "Ajil",
+          "B": "Vè",
+          "C": "Fè",
+          "D": "Papye"
+        },
+        "explanation": "Moun ki t ap ekri yo te grave siy ekriti kuneifòm yo nan ajil mouye; apre sa, tablèt yo te ka seche oswa kwit."
+      },
+      "de": {
+        "question": "Welches Material verwendeten die Mesopotamier häufig für Schrifttafeln?",
+        "options": {
+          "A": "Ton",
+          "B": "Glas",
+          "C": "Eisen",
+          "D": "Papier"
+        },
+        "explanation": "Schreiber ritzten Keilschriftzeichen in feuchten Ton; anschließend konnten die Tafeln trocknen oder gebrannt werden."
+      },
+      "ar": {
+        "question": "ما المادة التي استخدمها سكان بلاد الرافدين عادةً لصنع ألواح الكتابة؟",
+        "options": {
+          "A": "الطين",
+          "B": "الزجاج",
+          "C": "الحديد",
+          "D": "الورق"
+        },
+        "explanation": "كان الكتبة ينقشون العلامات المسمارية في الطين الرطب، ثم تُجفف الألواح أو تُحرق."
+      },
+      "zh-CN": {
+        "question": "美索不达米亚人通常用什么材料制作书写泥板？",
+        "options": {
+          "A": "黏土",
+          "B": "玻璃",
+          "C": "铁",
+          "D": "纸"
+        },
+        "explanation": "书吏把楔形文字刻在湿黏土上，随后将泥板晾干或烧制。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-002",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle invention a permis de produire des copies de textes en grande quantité dans la Chine ancienne ?",
+        "options": {
+          "A": "La boussole",
+          "B": "La machine à vapeur",
+          "C": "L’imprimerie avec des caractères gravés",
+          "D": "Le télescope"
+        },
+        "explanation": "Les premières techniques chinoises d’impression sur bois permettaient de reproduire des textes sur papier."
+      },
+      "en": {
+        "question": "Which invention made it possible to produce many copies of texts in ancient China?",
+        "options": {
+          "A": "The compass",
+          "B": "The steam engine",
+          "C": "Printing with carved blocks",
+          "D": "The telescope"
+        },
+        "explanation": "Early Chinese woodblock printing techniques made it possible to reproduce texts on paper."
+      },
+      "es": {
+        "question": "¿Qué invento permitió producir muchas copias de textos en la antigua China?",
+        "options": {
+          "A": "La brújula",
+          "B": "La máquina de vapor",
+          "C": "La impresión con bloques tallados",
+          "D": "El telescopio"
+        },
+        "explanation": "Las primeras técnicas chinas de impresión con bloques de madera permitían reproducir textos en papel."
+      },
+      "pt": {
+        "question": "Que invenção permitiu produzir muitas cópias de textos na China antiga?",
+        "options": {
+          "A": "A bússola",
+          "B": "A máquina a vapor",
+          "C": "A impressão com blocos gravados",
+          "D": "O telescópio"
+        },
+        "explanation": "As primeiras técnicas chinesas de impressão com blocos de madeira permitiam reproduzir textos em papel."
+      },
+      "ht": {
+        "question": "Ki envansyon ki te pèmèt moun fè anpil kopi tèks nan ansyen Lachin?",
+        "options": {
+          "A": "Bousòl la",
+          "B": "Machin vapè a",
+          "C": "Enpresyon ak blòk yo te grave",
+          "D": "Teleskòp la"
+        },
+        "explanation": "Premye teknik enpresyon Chinwa ak blòk bwa te pèmèt moun repwodui tèks sou papye."
+      },
+      "de": {
+        "question": "Welche Erfindung ermöglichte es im alten China, viele Textkopien herzustellen?",
+        "options": {
+          "A": "Der Kompass",
+          "B": "Die Dampfmaschine",
+          "C": "Drucken mit geschnitzten Druckstöcken",
+          "D": "Das Teleskop"
+        },
+        "explanation": "Frühe chinesische Holzblockdruckverfahren ermöglichten die Vervielfältigung von Texten auf Papier."
+      },
+      "ar": {
+        "question": "أي اختراع أتاح إنتاج نسخ كثيرة من النصوص في الصين القديمة؟",
+        "options": {
+          "A": "البوصلة",
+          "B": "المحرك البخاري",
+          "C": "الطباعة باستخدام قوالب محفورة",
+          "D": "التلسكوب"
+        },
+        "explanation": "أتاحت تقنيات الطباعة الصينية المبكرة بالقوالب الخشبية نسخ النصوص على الورق."
+      },
+      "zh-CN": {
+        "question": "哪项发明使古代中国能够大量复制文本？",
+        "options": {
+          "A": "指南针",
+          "B": "蒸汽机",
+          "C": "雕版印刷",
+          "D": "望远镜"
+        },
+        "explanation": "中国早期的木版印刷技术使人们能够在纸上复制文本。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-003",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "À quoi servait principalement le nilomètre dans l’Égypte ancienne ?",
+        "options": {
+          "A": "À mesurer la hauteur de la crue du Nil",
+          "B": "À observer les étoiles",
+          "C": "À peser les céréales",
+          "D": "À mesurer les distances routières"
+        },
+        "explanation": "Le nilomètre servait à mesurer le niveau du Nil, information importante pour l’agriculture et les impôts."
+      },
+      "en": {
+        "question": "What was the main purpose of a nilometer in ancient Egypt?",
+        "options": {
+          "A": "To measure the height of the Nile flood",
+          "B": "To observe stars",
+          "C": "To weigh grain",
+          "D": "To measure road distances"
+        },
+        "explanation": "A nilometer measured the Nile’s level, important information for farming and taxation."
+      },
+      "es": {
+        "question": "¿Cuál era la función principal del nilómetro en el antiguo Egipto?",
+        "options": {
+          "A": "Medir la altura de la crecida del Nilo",
+          "B": "Observar las estrellas",
+          "C": "Pesar los cereales",
+          "D": "Medir distancias por carretera"
+        },
+        "explanation": "El nilómetro medía el nivel del Nilo, un dato importante para la agricultura y los impuestos."
+      },
+      "pt": {
+        "question": "Qual era a principal função do nilômetro no Egito antigo?",
+        "options": {
+          "A": "Medir a altura da cheia do Nilo",
+          "B": "Observar as estrelas",
+          "C": "Pesar cereais",
+          "D": "Medir distâncias nas estradas"
+        },
+        "explanation": "O nilômetro media o nível do Nilo, informação importante para a agricultura e os impostos."
+      },
+      "ht": {
+        "question": "Ki prensipal fonksyon nilomèt la te genyen nan ansyen peyi Lejip?",
+        "options": {
+          "A": "Mezire wotè dlo Nil la lè li debòde",
+          "B": "Obsève zetwal yo",
+          "C": "Peze sereyal",
+          "D": "Mezire distans sou wout"
+        },
+        "explanation": "Nilomèt la te mezire nivo Nil la, yon enfòmasyon ki te enpòtan pou agrikilti ak taks."
+      },
+      "de": {
+        "question": "Wozu diente der Nilometer hauptsächlich im alten Ägypten?",
+        "options": {
+          "A": "Zur Messung der Höhe des Nilhochwassers",
+          "B": "Zur Beobachtung der Sterne",
+          "C": "Zum Wiegen von Getreide",
+          "D": "Zur Messung von Straßenentfernungen"
+        },
+        "explanation": "Der Nilometer maß den Nilstand, eine wichtige Information für Landwirtschaft und Steuern."
+      },
+      "ar": {
+        "question": "ما الوظيفة الأساسية لمقياس النيل في مصر القديمة؟",
+        "options": {
+          "A": "قياس ارتفاع فيضان النيل",
+          "B": "رصد النجوم",
+          "C": "وزن الحبوب",
+          "D": "قياس مسافات الطرق"
+        },
+        "explanation": "كان مقياس النيل يقيس مستوى النهر، وهي معلومة مهمة للزراعة والضرائب."
+      },
+      "zh-CN": {
+        "question": "古埃及尼罗河水尺的主要用途是什么？",
+        "options": {
+          "A": "测量尼罗河洪水水位",
+          "B": "观测星星",
+          "C": "称量谷物",
+          "D": "测量道路距离"
+        },
+        "explanation": "尼罗河水尺测量河流水位，这对农业和税收都很重要。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-004",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel outil les agriculteurs de l’Antiquité utilisaient-ils pour retourner la terre avant les semailles ?",
+        "options": {
+          "A": "Le gouvernail",
+          "B": "La charrue",
+          "C": "Le compas",
+          "D": "La balance"
+        },
+        "explanation": "La charrue, souvent tirée par des animaux, ouvrait et retournait le sol pour préparer les semailles."
+      },
+      "en": {
+        "question": "Which tool did ancient farmers use to turn the soil before sowing?",
+        "options": {
+          "A": "A rudder",
+          "B": "A plough",
+          "C": "A compass",
+          "D": "A balance"
+        },
+        "explanation": "The plough, often pulled by animals, opened and turned the soil before sowing."
+      },
+      "es": {
+        "question": "¿Qué herramienta utilizaban los agricultores antiguos para remover la tierra antes de sembrar?",
+        "options": {
+          "A": "El timón",
+          "B": "El arado",
+          "C": "La brújula",
+          "D": "La balanza"
+        },
+        "explanation": "El arado, a menudo tirado por animales, abría y removía la tierra antes de la siembra."
+      },
+      "pt": {
+        "question": "Que ferramenta os agricultores da Antiguidade usavam para revolver a terra antes de semear?",
+        "options": {
+          "A": "O leme",
+          "B": "O arado",
+          "C": "A bússola",
+          "D": "A balança"
+        },
+        "explanation": "O arado, muitas vezes puxado por animais, abria e revolvia o solo antes da semeadura."
+      },
+      "ht": {
+        "question": "Ki zouti kiltivatè nan tan lontan te itilize pou vire tè a anvan yo simen?",
+        "options": {
+          "A": "Gouvènay",
+          "B": "Chari a",
+          "C": "Bousòl la",
+          "D": "Balans lan"
+        },
+        "explanation": "Chari a, souvan bèt te rale l, te ouvri epi vire tè a pou prepare simen."
+      },
+      "de": {
+        "question": "Welches Werkzeug verwendeten Bauern der Antike, um den Boden vor der Aussaat zu wenden?",
+        "options": {
+          "A": "Ein Steuerruder",
+          "B": "Einen Pflug",
+          "C": "Einen Kompass",
+          "D": "Eine Waage"
+        },
+        "explanation": "Der oft von Tieren gezogene Pflug öffnete und wendete den Boden vor der Aussaat."
+      },
+      "ar": {
+        "question": "ما الأداة التي استخدمها مزارعو العصور القديمة لقلب التربة قبل البذر؟",
+        "options": {
+          "A": "الدفة",
+          "B": "المحراث",
+          "C": "البوصلة",
+          "D": "الميزان"
+        },
+        "explanation": "كان المحراث، الذي تجره الحيوانات غالبًا، يشق التربة ويقلبها استعدادًا للبذر."
+      },
+      "zh-CN": {
+        "question": "古代农民在播种前用什么工具翻土？",
+        "options": {
+          "A": "船舵",
+          "B": "犁",
+          "C": "指南针",
+          "D": "天平"
+        },
+        "explanation": "犁通常由动物牵引，用来开垦并翻动土壤，为播种做准备。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-005",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple de l’Antiquité est associé au développement du verre soufflé ?",
+        "options": {
+          "A": "Les Phéniciens",
+          "B": "Les Romains",
+          "C": "Les Babyloniens",
+          "D": "Les Hittites"
+        },
+        "explanation": "Le soufflage du verre s’est développé au Proche-Orient, notamment dans les régions syro-palestiniennes, à partir du Ier siècle av. J.-C."
+      },
+      "en": {
+        "question": "Which ancient people is associated with the development of glassblowing?",
+        "options": {
+          "A": "The Phoenicians",
+          "B": "The Romans",
+          "C": "The Babylonians",
+          "D": "The Hittites"
+        },
+        "explanation": "Glassblowing developed in the Near East, especially in the Syro-Palestinian region, from the 1st century BCE."
+      },
+      "es": {
+        "question": "¿Qué pueblo antiguo se asocia con el desarrollo del vidrio soplado?",
+        "options": {
+          "A": "Los fenicios",
+          "B": "Los romanos",
+          "C": "Los babilonios",
+          "D": "Los hititas"
+        },
+        "explanation": "El vidrio soplado se desarrolló en el Próximo Oriente, especialmente en la región sirio-palestina, desde el siglo I a. C."
+      },
+      "pt": {
+        "question": "Qual povo da Antiguidade está associado ao desenvolvimento do vidro soprado?",
+        "options": {
+          "A": "Os fenícios",
+          "B": "Os romanos",
+          "C": "Os babilônios",
+          "D": "Os hititas"
+        },
+        "explanation": "A técnica do vidro soprado desenvolveu-se no Oriente Próximo, especialmente na região sírio-palestina, a partir do século I a.C."
+      },
+      "ht": {
+        "question": "Ki pèp nan tan lontan yo asosye ak devlopman teknik soufle vè a?",
+        "options": {
+          "A": "Fenisyen yo",
+          "B": "Women yo",
+          "C": "Babilonyen yo",
+          "D": "Ittit yo"
+        },
+        "explanation": "Teknik soufle vè a te devlope nan Pwòch Oryan, sitou nan zòn Siri ak Palestin, apati premye syèk anvan Jezi Kris."
+      },
+      "de": {
+        "question": "Welches Volk der Antike wird mit der Entwicklung der Glasbläserei verbunden?",
+        "options": {
+          "A": "Die Phönizier",
+          "B": "Die Römer",
+          "C": "Die Babylonier",
+          "D": "Die Hethiter"
+        },
+        "explanation": "Die Glasbläserei entwickelte sich ab dem 1. Jahrhundert v. Chr. im Nahen Osten, besonders in der syrisch-palästinensischen Region."
+      },
+      "ar": {
+        "question": "أي شعب قديم ارتبط بتطور نفخ الزجاج؟",
+        "options": {
+          "A": "الفينيقيون",
+          "B": "الرومان",
+          "C": "البابليون",
+          "D": "الحيثيون"
+        },
+        "explanation": "تطورت تقنية نفخ الزجاج في الشرق الأدنى، ولا سيما في المنطقة السورية الفلسطينية، منذ القرن الأول قبل الميلاد."
+      },
+      "zh-CN": {
+        "question": "哪一古代民族与吹制玻璃技术的发展有关？",
+        "options": {
+          "A": "腓尼基人",
+          "B": "罗马人",
+          "C": "巴比伦人",
+          "D": "赫梯人"
+        },
+        "explanation": "公元前1世纪起，吹制玻璃技术在近东地区，尤其是叙利亚—巴勒斯坦地区发展起来。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-006",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Lequel de ces objets servait à orienter les voyageurs en mer après son introduction en Méditerranée ?",
+        "options": {
+          "A": [
+            "Le sablier",
+            "An hourglass",
+            "El reloj de arena",
+            "A ampulheta",
+            "Sabliye",
+            "Die Sanduhr",
+            "الساعة الرملية",
+            "沙漏"
+          ],
+          "B": [
+            "La balance",
+            "A balance",
+            "La balanza",
+            "A balança",
+            "Balans",
+            "Die Waage",
+            "الميزان",
+            "天平"
+          ],
+          "C": [
+            "La boussole",
+            "A compass",
+            "La brújula",
+            "A bússola",
+            "Bousòl",
+            "Der Kompass",
+            "البوصلة",
+            "指南针"
+          ],
+          "D": [
+            "Le cadran solaire",
+            "A sundial",
+            "El reloj de sol",
+            "O relógio de sol",
+            "Revèy solèy",
+            "Die Sonnenuhr",
+            "المزولة الشمسية",
+            "日晷"
+          ]
+        },
+        "explanation": "La boussole indique une direction grâce à une aiguille aimantée. Son usage maritime s’est développé progressivement."
+      },
+      "en": {
+        "question": "Which object helped travellers at sea find direction after its introduction to the Mediterranean?",
+        "options": {
+          "A": "Le sablier",
+          "B": "La balance",
+          "C": "La boussole",
+          "D": "Le cadran solaire"
+        },
+        "explanation": "A compass indicates direction with a magnetized needle. Its maritime use developed gradually."
+      },
+      "es": {
+        "question": "¿Qué objeto ayudaba a orientarse a los viajeros en el mar tras su llegada al Mediterráneo?",
+        "options": {
+          "A": "An hourglass",
+          "B": "A balance",
+          "C": "A compass",
+          "D": "A sundial"
+        },
+        "explanation": "La brújula indica una dirección mediante una aguja imantada. Su uso marítimo se desarrolló gradualmente."
+      },
+      "pt": {
+        "question": "Qual objeto ajudava os viajantes no mar a encontrar a direção após sua chegada ao Mediterrâneo?",
+        "options": {
+          "A": "El reloj de arena",
+          "B": "La balanza",
+          "C": "La brújula",
+          "D": "El reloj de sol"
+        },
+        "explanation": "A bússola indica uma direção por meio de uma agulha magnetizada. Seu uso marítimo desenvolveu-se gradualmente."
+      },
+      "ht": {
+        "question": "Ki objè ki te ede vwayajè sou lanmè jwenn direksyon apre li te rive nan Mediterane a?",
+        "options": {
+          "A": "A ampulheta",
+          "B": "A balança",
+          "C": "A bússola",
+          "D": "O relógio de sol"
+        },
+        "explanation": "Bousòl la montre direksyon avèk yon zegwi ki gen mayetis. Itilizasyon li sou lanmè te devlope piti piti."
+      },
+      "de": {
+        "question": "Welcher Gegenstand half Seefahrern nach seiner Einführung im Mittelmeer bei der Orientierung?",
+        "options": {
+          "A": "Sabliye",
+          "B": "Balans",
+          "C": "Bousòl",
+          "D": "Revèy solèy"
+        },
+        "explanation": "Ein Kompass zeigt mit einer magnetisierten Nadel die Richtung an. Seine Nutzung auf See entwickelte sich allmählich."
+      },
+      "ar": {
+        "question": "أي أداة ساعدت البحارة على تحديد الاتجاه بعد وصولها إلى البحر المتوسط؟",
+        "options": {
+          "A": "Die Sanduhr",
+          "B": "Die Waage",
+          "C": "Der Kompass",
+          "D": "Die Sonnenuhr"
+        },
+        "explanation": "تحدد البوصلة الاتجاه بواسطة إبرة ممغنطة، وتطور استخدامها البحري تدريجيًا."
+      },
+      "zh-CN": {
+        "question": "哪种器具传入地中海后帮助海上旅行者辨别方向？",
+        "options": {
+          "A": "الساعة الرملية",
+          "B": "الميزان",
+          "C": "البوصلة",
+          "D": "المزولة الشمسية"
+        },
+        "explanation": "指南针通过磁针指示方向，其航海用途逐渐发展起来。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-007",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel système permettait d’acheminer l’eau vers les villes romaines ?",
+        "options": {
+          "A": [
+            "Les amphithéâtres",
+            "Amphitheatres",
+            "Los anfiteatros",
+            "Os anfiteatros",
+            "Anfiteyat",
+            "Amphitheater",
+            "المدرجات",
+            "圆形剧场"
+          ],
+          "B": [
+            "Les aqueducs",
+            "Aqueducts",
+            "Los acueductos",
+            "Os aquedutos",
+            "Akwedik",
+            "Aquädukte",
+            "القنوات المائية",
+            "引水渠"
+          ],
+          "C": [
+            "Les ziggourats",
+            "Ziggurats",
+            "Los zigurats",
+            "Os zigurates",
+            "Zigirat",
+            "Zikkurate",
+            "الزقورات",
+            "塔庙"
+          ],
+          "D": [
+            "Les pyramides",
+            "Pyramids",
+            "Las pirámides",
+            "As pirâmides",
+            "Piramid",
+            "Pyramiden",
+            "الأهرامات",
+            "金字塔"
+          ]
+        },
+        "explanation": "Les aqueducs conduisaient l’eau depuis des sources jusqu’aux villes, souvent grâce à une pente régulière."
+      },
+      "en": {
+        "question": "Which system carried water to Roman cities?",
+        "options": {
+          "A": "Les amphithéâtres",
+          "B": "Les aqueducs",
+          "C": "Les ziggourats",
+          "D": "Les pyramides"
+        },
+        "explanation": "Aqueducts carried water from sources to cities, often using a gentle, steady gradient."
+      },
+      "es": {
+        "question": "¿Qué sistema llevaba agua a las ciudades romanas?",
+        "options": {
+          "A": "Amphitheatres",
+          "B": "Aqueducts",
+          "C": "Ziggurats",
+          "D": "Pyramids"
+        },
+        "explanation": "Los acueductos conducían agua desde las fuentes hasta las ciudades, a menudo mediante una pendiente regular."
+      },
+      "pt": {
+        "question": "Que sistema transportava água para as cidades romanas?",
+        "options": {
+          "A": "Los anfiteatros",
+          "B": "Los acueductos",
+          "C": "Los zigurats",
+          "D": "Las pirámides"
+        },
+        "explanation": "Os aquedutos levavam água das fontes até as cidades, muitas vezes usando uma inclinação constante."
+      },
+      "ht": {
+        "question": "Ki sistèm ki te pote dlo rive nan vil women yo?",
+        "options": {
+          "A": "Os anfiteatros",
+          "B": "Os aquedutos",
+          "C": "Os zigurates",
+          "D": "As pirâmides"
+        },
+        "explanation": "Akwedik yo te pote dlo soti nan sous rive nan vil, souvan avèk yon pant ki regilye."
+      },
+      "de": {
+        "question": "Welches System leitete Wasser in römische Städte?",
+        "options": {
+          "A": "Anfiteyat",
+          "B": "Akwedik",
+          "C": "Zigirat",
+          "D": "Piramid"
+        },
+        "explanation": "Aquädukte leiteten Wasser von Quellen in Städte, häufig mithilfe eines gleichmäßigen Gefälles."
+      },
+      "ar": {
+        "question": "أي نظام كان ينقل المياه إلى المدن الرومانية؟",
+        "options": {
+          "A": "Amphitheater",
+          "B": "Aquädukte",
+          "C": "Zikkurate",
+          "D": "Pyramiden"
+        },
+        "explanation": "كانت القنوات تنقل المياه من الينابيع إلى المدن، غالبًا باستخدام انحدار منتظم."
+      },
+      "zh-CN": {
+        "question": "哪种系统把水输送到罗马城市？",
+        "options": {
+          "A": "المدرجات",
+          "B": "القنوات المائية",
+          "C": "الزقورات",
+          "D": "الأهرامات"
+        },
+        "explanation": "引水渠利用稳定的坡度，把水从水源输送到城市。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-008",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel appareil antique utilisait l’ombre du Soleil pour indiquer l’heure ?",
+        "options": {
+          "A": [
+            "Le cadran solaire",
+            "A sundial",
+            "El reloj de sol",
+            "O relógio de sol",
+            "Revèy solèy",
+            "Die Sonnenuhr",
+            "المزولة الشمسية",
+            "日晷"
+          ],
+          "B": [
+            "La clepsydre",
+            "A water clock",
+            "La clepsidra",
+            "A clepsidra",
+            "Klepsid",
+            "Die Wasseruhr",
+            "الساعة المائية",
+            "水钟"
+          ],
+          "C": [
+            "La balance",
+            "A balance",
+            "La balanza",
+            "A balança",
+            "Balans",
+            "Die Waage",
+            "الميزان",
+            "天平"
+          ],
+          "D": [
+            "Le boulier",
+            "An abacus",
+            "El ábaco",
+            "O ábaco",
+            "Abak",
+            "Der Abakus",
+            "المعداد",
+            "算盘"
+          ]
+        },
+        "explanation": "Un cadran solaire indique l’heure grâce à la position de l’ombre projetée par un objet au Soleil."
+      },
+      "en": {
+        "question": "Which ancient device used the Sun’s shadow to indicate the time?",
+        "options": {
+          "A": "Le cadran solaire",
+          "B": "La clepsydre",
+          "C": "La balance",
+          "D": "Le boulier"
+        },
+        "explanation": "A sundial tells time from the position of the shadow cast by an object in sunlight."
+      },
+      "es": {
+        "question": "¿Qué aparato antiguo utilizaba la sombra del Sol para indicar la hora?",
+        "options": {
+          "A": "A sundial",
+          "B": "A water clock",
+          "C": "A balance",
+          "D": "An abacus"
+        },
+        "explanation": "Un reloj de sol indica la hora mediante la posición de la sombra proyectada por un objeto."
+      },
+      "pt": {
+        "question": "Que aparelho antigo usava a sombra do Sol para indicar as horas?",
+        "options": {
+          "A": "El reloj de sol",
+          "B": "La clepsidra",
+          "C": "La balanza",
+          "D": "El ábaco"
+        },
+        "explanation": "Um relógio de sol indica as horas pela posição da sombra projetada por um objeto."
+      },
+      "ht": {
+        "question": "Ki aparèy ansyen ki te sèvi ak lonbraj Solèy la pou montre lè?",
+        "options": {
+          "A": "O relógio de sol",
+          "B": "A clepsidra",
+          "C": "A balança",
+          "D": "O ábaco"
+        },
+        "explanation": "Revèy solèy la montre lè a dapre pozisyon lonbraj yon objè fè anba solèy."
+      },
+      "de": {
+        "question": "Welches antike Gerät nutzte den Schatten der Sonne zur Zeitanzeige?",
+        "options": {
+          "A": "Revèy solèy",
+          "B": "Klepsid",
+          "C": "Balans",
+          "D": "Abak"
+        },
+        "explanation": "Eine Sonnenuhr zeigt die Zeit anhand der Position eines Schattens an."
+      },
+      "ar": {
+        "question": "أي جهاز قديم استخدم ظل الشمس لمعرفة الوقت؟",
+        "options": {
+          "A": "Die Sonnenuhr",
+          "B": "Die Wasseruhr",
+          "C": "Die Waage",
+          "D": "Der Abakus"
+        },
+        "explanation": "تعرض المزولة الوقت من خلال موضع الظل الذي يصنعه جسم تحت الشمس."
+      },
+      "zh-CN": {
+        "question": "哪种古代器具利用太阳的影子显示时间？",
+        "options": {
+          "A": "المزولة الشمسية",
+          "B": "الساعة المائية",
+          "C": "الميزان",
+          "D": "المعداد"
+        },
+        "explanation": "日晷根据物体在阳光下投射的影子位置来显示时间。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-009",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel outil était utilisé dans l’Antiquité pour tracer des cercles et mesurer des distances sur une carte ?",
+        "options": {
+          "A": [
+            "Le marteau",
+            "A hammer",
+            "El martillo",
+            "O martelo",
+            "Mato",
+            "Der Hammer",
+            "المطرقة",
+            "锤子"
+          ],
+          "B": [
+            "La faucille",
+            "A sickle",
+            "La hoz",
+            "A foice",
+            "Kouto digo",
+            "Die Sichel",
+            "المنجل",
+            "镰刀"
+          ],
+          "C": [
+            "La pince",
+            "Pliers",
+            "Los alicates",
+            "O alicate",
+            "Pens",
+            "Die Zange",
+            "الكماشة",
+            "钳子"
+          ],
+          "D": [
+            "Le compas",
+            "A compass",
+            "El compás",
+            "O compasso",
+            "Konpa",
+            "Der Zirkel",
+            "الفرجار",
+            "圆规"
+          ]
+        },
+        "explanation": "Le compas permet de tracer des cercles et de reporter des mesures."
+      },
+      "en": {
+        "question": "Which tool was used in antiquity to draw circles and measure distances on a map?",
+        "options": {
+          "A": "Le marteau",
+          "B": "La faucille",
+          "C": "La pince",
+          "D": "Le compas"
+        },
+        "explanation": "A compass can draw circles and transfer measurements."
+      },
+      "es": {
+        "question": "¿Qué herramienta se utilizaba en la Antigüedad para trazar círculos y medir distancias en un mapa?",
+        "options": {
+          "A": "A hammer",
+          "B": "A sickle",
+          "C": "Pliers",
+          "D": "A compass"
+        },
+        "explanation": "El compás permite trazar círculos y trasladar medidas."
+      },
+      "pt": {
+        "question": "Que ferramenta era usada na Antiguidade para traçar círculos e medir distâncias em um mapa?",
+        "options": {
+          "A": "El martillo",
+          "B": "La hoz",
+          "C": "Los alicates",
+          "D": "El compás"
+        },
+        "explanation": "O compasso permite traçar círculos e transferir medidas."
+      },
+      "ht": {
+        "question": "Ki zouti yo te sèvi nan tan lontan pou trase sèk epi mezire distans sou yon kat?",
+        "options": {
+          "A": "O martelo",
+          "B": "A foice",
+          "C": "O alicate",
+          "D": "O compasso"
+        },
+        "explanation": "Konpa a sèvi pou trase sèk epi repwodui mezi."
+      },
+      "de": {
+        "question": "Welches Werkzeug wurde in der Antike verwendet, um Kreise zu zeichnen und Entfernungen auf einer Karte zu messen?",
+        "options": {
+          "A": "Mato",
+          "B": "Kouto digo",
+          "C": "Pens",
+          "D": "Konpa"
+        },
+        "explanation": "Ein Zirkel kann Kreise zeichnen und Maße übertragen."
+      },
+      "ar": {
+        "question": "أي أداة استُخدمت في العصور القديمة لرسم الدوائر وقياس المسافات على الخريطة؟",
+        "options": {
+          "A": "Der Hammer",
+          "B": "Die Sichel",
+          "C": "Die Zange",
+          "D": "Der Zirkel"
+        },
+        "explanation": "يتيح الفرجار رسم الدوائر ونقل القياسات."
+      },
+      "zh-CN": {
+        "question": "古代用什么工具画圆并测量地图上的距离？",
+        "options": {
+          "A": "المطرقة",
+          "B": "المنجل",
+          "C": "الكماشة",
+          "D": "الفرجار"
+        },
+        "explanation": "圆规可以画圆并转移长度。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-010",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel instrument grec ancien permettait d’étudier les angles et les positions des astres ?",
+        "options": {
+          "A": [
+            "Le métier à tisser",
+            "A loom",
+            "El telar",
+            "O tear",
+            "Tise",
+            "Der Webstuhl",
+            "النول",
+            "织布机"
+          ],
+          "B": [
+            "Le niveau à bulle",
+            "A spirit level",
+            "El nivel de burbuja",
+            "O nível de bolha",
+            "Nivo ak ti boul lè",
+            "Die Wasserwaage",
+            "ميزان التسوية",
+            "水平仪"
+          ],
+          "C": [
+            "La balance romaine",
+            "A Roman scale",
+            "La balanza romana",
+            "A balança romana",
+            "Balans women",
+            "Die römische Waage",
+            "الميزان الروماني",
+            "罗马秤"
+          ],
+          "D": [
+            "L’astrolabe",
+            "The astrolabe",
+            "El astrolabio",
+            "O astrolábio",
+            "Astwolab",
+            "Das Astrolabium",
+            "الإسطرلاب",
+            "星盘"
+          ]
+        },
+        "explanation": "L’astrolabe permettait notamment de représenter la position des astres et de résoudre certains problèmes astronomiques."
+      },
+      "en": {
+        "question": "Which ancient Greek instrument helped study angles and the positions of celestial bodies?",
+        "options": {
+          "A": "Le métier à tisser",
+          "B": "Le niveau à bulle",
+          "C": "La balance romaine",
+          "D": "L’astrolabe"
+        },
+        "explanation": "The astrolabe could represent celestial positions and help solve certain astronomical problems."
+      },
+      "es": {
+        "question": "¿Qué instrumento griego antiguo permitía estudiar los ángulos y las posiciones de los astros?",
+        "options": {
+          "A": "A loom",
+          "B": "A spirit level",
+          "C": "A Roman scale",
+          "D": "The astrolabe"
+        },
+        "explanation": "El astrolabio permitía representar la posición de los astros y resolver ciertos problemas astronómicos."
+      },
+      "pt": {
+        "question": "Que instrumento grego antigo permitia estudar ângulos e posições dos astros?",
+        "options": {
+          "A": "El telar",
+          "B": "El nivel de burbuja",
+          "C": "La balanza romana",
+          "D": "El astrolabio"
+        },
+        "explanation": "O astrolábio permitia representar a posição dos astros e resolver certos problemas astronômicos."
+      },
+      "ht": {
+        "question": "Ki enstriman ansyen grèk ki te pèmèt moun etidye ang ak pozisyon ast yo?",
+        "options": {
+          "A": "O tear",
+          "B": "O nível de bolha",
+          "C": "A balança romana",
+          "D": "O astrolábio"
+        },
+        "explanation": "Astwolab la te pèmèt moun montre pozisyon ast yo epi rezoud kèk pwoblèm astwonomi."
+      },
+      "de": {
+        "question": "Welches antike griechische Instrument half bei der Untersuchung von Winkeln und Himmelskörperpositionen?",
+        "options": {
+          "A": "Tise",
+          "B": "Nivo ak ti boul lè",
+          "C": "Balans women",
+          "D": "Astwolab"
+        },
+        "explanation": "Das Astrolabium stellte unter anderem Himmelskörperpositionen dar und half bei astronomischen Aufgaben."
+      },
+      "ar": {
+        "question": "أي أداة يونانية قديمة ساعدت على دراسة الزوايا ومواقع الأجرام السماوية؟",
+        "options": {
+          "A": "Der Webstuhl",
+          "B": "Die Wasserwaage",
+          "C": "Die römische Waage",
+          "D": "Das Astrolabium"
+        },
+        "explanation": "أمكن استخدام الإسطرلاب لتمثيل مواقع الأجرام السماوية وحل بعض المسائل الفلكية."
+      },
+      "zh-CN": {
+        "question": "哪种古希腊仪器可用于研究角度和天体位置？",
+        "options": {
+          "A": "النول",
+          "B": "ميزان التسوية",
+          "C": "الميزان الروماني",
+          "D": "الإسطرلاب"
+        },
+        "explanation": "星盘可用于表示天体位置，并帮助解决一些天文学问题。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-011",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle innovation a facilité le transport de lourdes charges sur des chariots ?",
+        "options": {
+          "A": [
+            "Le gouvernail",
+            "The rudder",
+            "El timón",
+            "O leme",
+            "Gouvènay",
+            "Das Steuerruder",
+            "الدفة",
+            "船舵"
+          ],
+          "B": [
+            "La voile latine",
+            "The lateen sail",
+            "La vela latina",
+            "A vela latina",
+            "Vwal laten",
+            "Das Lateinersegel",
+            "الشراع المثلث",
+            "三角帆"
+          ],
+          "C": [
+            "La roue",
+            "The wheel",
+            "La rueda",
+            "A roda",
+            "Wou a",
+            "Das Rad",
+            "العجلة",
+            "车轮"
+          ],
+          "D": [
+            "Le miroir",
+            "The mirror",
+            "El espejo",
+            "O espelho",
+            "Miwa",
+            "Der Spiegel",
+            "المرآة",
+            "镜子"
+          ]
+        },
+        "explanation": "La roue a permis de déplacer des charges sur des véhicules avec moins d’effort que le traînage direct."
+      },
+      "en": {
+        "question": "Which innovation made it easier to transport heavy loads on carts?",
+        "options": {
+          "A": "Le gouvernail",
+          "B": "La voile latine",
+          "C": "La roue",
+          "D": "Le miroir"
+        },
+        "explanation": "The wheel allowed loads to be moved on vehicles with less effort than dragging them directly."
+      },
+      "es": {
+        "question": "¿Qué innovación facilitó el transporte de cargas pesadas en carros?",
+        "options": {
+          "A": "The rudder",
+          "B": "The lateen sail",
+          "C": "The wheel",
+          "D": "The mirror"
+        },
+        "explanation": "La rueda permitió transportar cargas en vehículos con menos esfuerzo que arrastrarlas directamente."
+      },
+      "pt": {
+        "question": "Que inovação facilitou o transporte de cargas pesadas em carroças?",
+        "options": {
+          "A": "El timón",
+          "B": "La vela latina",
+          "C": "La rueda",
+          "D": "El espejo"
+        },
+        "explanation": "A roda permitiu transportar cargas em veículos com menos esforço do que arrastá-las diretamente."
+      },
+      "ht": {
+        "question": "Ki inovasyon ki te rann li pi fasil pou transpòte chay lou sou charyo?",
+        "options": {
+          "A": "O leme",
+          "B": "A vela latina",
+          "C": "A roda",
+          "D": "O espelho"
+        },
+        "explanation": "Wou a te pèmèt transpòte chay sou machin ak mwens efò pase trennen yo atè."
+      },
+      "de": {
+        "question": "Welche Innovation erleichterte den Transport schwerer Lasten auf Karren?",
+        "options": {
+          "A": "Gouvènay",
+          "B": "Vwal laten",
+          "C": "Wou a",
+          "D": "Miwa"
+        },
+        "explanation": "Das Rad ermöglichte den Transport von Lasten auf Fahrzeugen mit weniger Kraftaufwand als beim direkten Ziehen."
+      },
+      "ar": {
+        "question": "أي ابتكار سهّل نقل الأحمال الثقيلة على العربات؟",
+        "options": {
+          "A": "Das Steuerruder",
+          "B": "Das Lateinersegel",
+          "C": "Das Rad",
+          "D": "Der Spiegel"
+        },
+        "explanation": "أتاحت العجلة نقل الأحمال على المركبات بجهد أقل من جرها مباشرة."
+      },
+      "zh-CN": {
+        "question": "哪项创新让马车运输重物更加容易？",
+        "options": {
+          "A": "الدفة",
+          "B": "الشراع المثلث",
+          "C": "العجلة",
+          "D": "المرآة"
+        },
+        "explanation": "车轮让人们能够用更少的力在车辆上搬运重物。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-012",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel procédé permettait de conserver certains aliments en les faisant sécher ?",
+        "options": {
+          "A": [
+            "La congélation électrique",
+            "Electric freezing",
+            "La congelación eléctrica",
+            "O congelamento elétrico",
+            "Konjelasyon elektrik",
+            "Elektrisches Einfrieren",
+            "التجميد الكهربائي",
+            "电力冷冻"
+          ],
+          "B": [
+            "Le séchage",
+            "Drying",
+            "El secado",
+            "A secagem",
+            "Sechaj",
+            "Das Trocknen",
+            "التجفيف",
+            "干燥"
+          ],
+          "C": [
+            "La pasteurisation industrielle",
+            "Industrial pasteurization",
+            "La pasteurización industrial",
+            "A pasteurização industrial",
+            "Pasterizasyon endistriyèl",
+            "Industrielle Pasteurisierung",
+            "البسترة الصناعية",
+            "工业巴氏杀菌"
+          ],
+          "D": [
+            "La réfrigération mécanique",
+            "Mechanical refrigeration",
+            "La refrigeración mecánica",
+            "A refrigeração mecânica",
+            "Refwadisman mekanik",
+            "Mechanische Kühlung",
+            "التبريد الميكانيكي",
+            "机械制冷"
+          ]
+        },
+        "explanation": "Le séchage réduit l’humidité disponible et ralentit la détérioration de nombreux aliments."
+      },
+      "en": {
+        "question": "Which process helped preserve some foods by removing moisture?",
+        "options": {
+          "A": "La congélation électrique",
+          "B": "Le séchage",
+          "C": "La pasteurisation industrielle",
+          "D": "La réfrigération mécanique"
+        },
+        "explanation": "Drying reduces available moisture and slows the spoilage of many foods."
+      },
+      "es": {
+        "question": "¿Qué proceso permitía conservar algunos alimentos al secarlos?",
+        "options": {
+          "A": "Electric freezing",
+          "B": "Drying",
+          "C": "Industrial pasteurization",
+          "D": "Mechanical refrigeration"
+        },
+        "explanation": "El secado reduce la humedad disponible y ralentiza el deterioro de muchos alimentos."
+      },
+      "pt": {
+        "question": "Que processo ajudava a conservar certos alimentos por meio da secagem?",
+        "options": {
+          "A": "La congelación eléctrica",
+          "B": "El secado",
+          "C": "La pasteurización industrial",
+          "D": "La refrigeración mecánica"
+        },
+        "explanation": "A secagem reduz a umidade disponível e retarda a deterioração de muitos alimentos."
+      },
+      "ht": {
+        "question": "Ki metòd ki te ede konsève kèk manje lè yo seche yo?",
+        "options": {
+          "A": "O congelamento elétrico",
+          "B": "A secagem",
+          "C": "A pasteurização industrial",
+          "D": "A refrigeração mecânica"
+        },
+        "explanation": "Sechaj diminye imidite epi li fè anpil manje gate pi dousman."
+      },
+      "de": {
+        "question": "Welches Verfahren half, bestimmte Lebensmittel durch Trocknen haltbar zu machen?",
+        "options": {
+          "A": "Konjelasyon elektrik",
+          "B": "Sechaj",
+          "C": "Pasterizasyon endistriyèl",
+          "D": "Refwadisman mekanik"
+        },
+        "explanation": "Trocknen verringert die verfügbare Feuchtigkeit und verlangsamt den Verderb vieler Lebensmittel."
+      },
+      "ar": {
+        "question": "أي عملية ساعدت على حفظ بعض الأطعمة عن طريق تجفيفها؟",
+        "options": {
+          "A": "Elektrisches Einfrieren",
+          "B": "Das Trocknen",
+          "C": "Industrielle Pasteurisierung",
+          "D": "Mechanische Kühlung"
+        },
+        "explanation": "يقلل التجفيف الرطوبة المتاحة ويبطئ فساد كثير من الأطعمة."
+      },
+      "zh-CN": {
+        "question": "哪种方法通过脱水帮助保存某些食物？",
+        "options": {
+          "A": "التجميد الكهربائي",
+          "B": "التجفيف",
+          "C": "البسترة الصناعية",
+          "D": "التبريد الميكانيكي"
+        },
+        "explanation": "干燥会减少水分，从而减缓许多食物变质。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-013",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel instrument de navigation ancien mesurait la hauteur d’un astre au-dessus de l’horizon ?",
+        "options": {
+          "A": [
+            "Le quadrant",
+            "The quadrant",
+            "El cuadrante",
+            "O quadrante",
+            "Kadran an",
+            "Der Quadrant",
+            "الربع",
+            "象限仪"
+          ],
+          "B": [
+            "Le thermomètre",
+            "The thermometer",
+            "El termómetro",
+            "O termômetro",
+            "Tèmomèt",
+            "Das Thermometer",
+            "مقياس الحرارة",
+            "温度计"
+          ],
+          "C": [
+            "Le métier à tisser",
+            "The loom",
+            "El telar",
+            "O tear",
+            "Tise",
+            "Der Webstuhl",
+            "النول",
+            "织布机"
+          ],
+          "D": [
+            "La clef",
+            "The key",
+            "La llave",
+            "A chave",
+            "Kle",
+            "Der Schlüssel",
+            "المفتاح",
+            "钥匙"
+          ]
+        },
+        "explanation": "Le quadrant pouvait servir à mesurer des angles et la hauteur apparente d’un astre."
+      },
+      "en": {
+        "question": "Which ancient navigation instrument measured a celestial body’s height above the horizon?",
+        "options": {
+          "A": "Le quadrant",
+          "B": "Le thermomètre",
+          "C": "Le métier à tisser",
+          "D": "La clef"
+        },
+        "explanation": "A quadrant could be used to measure angles and the apparent altitude of a celestial body."
+      },
+      "es": {
+        "question": "¿Qué instrumento antiguo de navegación medía la altura de un astro sobre el horizonte?",
+        "options": {
+          "A": "The quadrant",
+          "B": "The thermometer",
+          "C": "The loom",
+          "D": "The key"
+        },
+        "explanation": "El cuadrante podía medir ángulos y la altura aparente de un astro."
+      },
+      "pt": {
+        "question": "Que instrumento antigo de navegação media a altura de um astro acima do horizonte?",
+        "options": {
+          "A": "El cuadrante",
+          "B": "El termómetro",
+          "C": "El telar",
+          "D": "La llave"
+        },
+        "explanation": "O quadrante podia medir ângulos e a altura aparente de um astro."
+      },
+      "ht": {
+        "question": "Ki ansyen enstriman navigasyon ki te mezire wotè yon ast anlè orizon an?",
+        "options": {
+          "A": "O quadrante",
+          "B": "O termômetro",
+          "C": "O tear",
+          "D": "A chave"
+        },
+        "explanation": "Kadran an te ka sèvi pou mezire ang ak wotè yon ast jan li parèt."
+      },
+      "de": {
+        "question": "Welches antike Navigationsinstrument maß die Höhe eines Gestirns über dem Horizont?",
+        "options": {
+          "A": "Kadran an",
+          "B": "Tèmomèt",
+          "C": "Tise",
+          "D": "Kle"
+        },
+        "explanation": "Ein Quadrant konnte Winkel und die scheinbare Höhe eines Himmelskörpers messen."
+      },
+      "ar": {
+        "question": "أي أداة ملاحة قديمة كانت تقيس ارتفاع جرم سماوي فوق الأفق؟",
+        "options": {
+          "A": "Der Quadrant",
+          "B": "Das Thermometer",
+          "C": "Der Webstuhl",
+          "D": "Der Schlüssel"
+        },
+        "explanation": "كان الربع يُستخدم لقياس الزوايا والارتفاع الظاهري للأجرام السماوية."
+      },
+      "zh-CN": {
+        "question": "哪种古代航海仪器测量天体在地平线以上的高度？",
+        "options": {
+          "A": "الربع",
+          "B": "مقياس الحرارة",
+          "C": "النول",
+          "D": "المفتاح"
+        },
+        "explanation": "象限仪可用于测量角度和天体的视高度。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-014",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel système d’écriture utilisait des nœuds sur des cordelettes dans l’empire inca ?",
+        "options": {
+          "A": [
+            "Le papyrus",
+            "Papyrus",
+            "El papiro",
+            "O papiro",
+            "Papiris",
+            "Papyrus",
+            "البردي",
+            "纸莎草"
+          ],
+          "B": [
+            "Les tablettes cunéiformes",
+            "Cuneiform tablets",
+            "Las tablillas cuneiformes",
+            "As tabuletas cuneiformes",
+            "Tablèt kuneifòm",
+            "Keilschrifttafeln",
+            "الألواح المسمارية",
+            "楔形文字泥板"
+          ],
+          "C": [
+            "Les parchemins",
+            "Parchments",
+            "Los pergaminos",
+            "Os pergaminhos",
+            "Pègamèn",
+            "Pergamente",
+            "الرقوق",
+            "羊皮纸"
+          ],
+          "D": [
+            "Les quipus",
+            "Quipus",
+            "Los quipus",
+            "Os quipus",
+            "Kipou",
+            "Quipus",
+            "الكيبو",
+            "结绳"
+          ]
+        },
+        "explanation": "Les quipus étaient des cordelettes de couleurs et de nœuds utilisées pour conserver des informations, notamment des comptes."
+      },
+      "en": {
+        "question": "Which recording system used knots on cords in the Inca Empire?",
+        "options": {
+          "A": "Le papyrus",
+          "B": "Les tablettes cunéiformes",
+          "C": "Les parchemins",
+          "D": "Les quipus"
+        },
+        "explanation": "Quipus were colored, knotted cords used to record information, including numerical accounts."
+      },
+      "es": {
+        "question": "¿Qué sistema de registro utilizaba nudos en cordeles en el Imperio inca?",
+        "options": {
+          "A": "Papyrus",
+          "B": "Cuneiform tablets",
+          "C": "Parchments",
+          "D": "Quipus"
+        },
+        "explanation": "Los quipus eran cordeles de colores con nudos usados para conservar información, incluidos registros numéricos."
+      },
+      "pt": {
+        "question": "Que sistema de registro usava nós em cordões no Império Inca?",
+        "options": {
+          "A": "El papiro",
+          "B": "Las tablillas cuneiformes",
+          "C": "Los pergaminos",
+          "D": "Los quipus"
+        },
+        "explanation": "Os quipus eram cordões coloridos com nós usados para registrar informações, inclusive contagens numéricas."
+      },
+      "ht": {
+        "question": "Ki sistèm anrejistreman ki te sèvi ak ne sou kòd nan Anpi Enka a?",
+        "options": {
+          "A": "O papiro",
+          "B": "As tabuletas cuneiformes",
+          "C": "Os pergaminhos",
+          "D": "Os quipus"
+        },
+        "explanation": "Kipou yo se kòd ki gen koulè ak ne, yo te sèvi pou konsève enfòmasyon tankou chif ak kont."
+      },
+      "de": {
+        "question": "Welches Aufzeichnungssystem verwendete im Inkareich Knoten auf Schnüren?",
+        "options": {
+          "A": "Papiris",
+          "B": "Tablèt kuneifòm",
+          "C": "Pègamèn",
+          "D": "Kipou"
+        },
+        "explanation": "Quipus waren farbige Knotenschnüre zur Aufzeichnung von Informationen, darunter Zahlen und Abrechnungen."
+      },
+      "ar": {
+        "question": "أي نظام تسجيل استخدم العقد على الحبال في إمبراطورية الإنكا؟",
+        "options": {
+          "A": "Papyrus",
+          "B": "Keilschrifttafeln",
+          "C": "Pergamente",
+          "D": "Quipus"
+        },
+        "explanation": "كانت الكيبو حبالًا ملونة ذات عقد تُستخدم لحفظ المعلومات، ومنها الحسابات."
+      },
+      "zh-CN": {
+        "question": "印加帝国使用哪种在绳子上打结的记录系统？",
+        "options": {
+          "A": "البردي",
+          "B": "الألواح المسمارية",
+          "C": "الرقوق",
+          "D": "الكيبو"
+        },
+        "explanation": "结绳是带有颜色和结的绳索，用于记录信息，包括数字和账目。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-015",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel outil permettait de maintenir une pièce de bois pendant qu’un artisan la travaillait ?",
+        "options": {
+          "A": [
+            "Le burin",
+            "A chisel",
+            "El cincel",
+            "O cinzel",
+            "Burin",
+            "Der Meißel",
+            "الإزميل",
+            "凿子"
+          ],
+          "B": [
+            "L’étau",
+            "A vice",
+            "El tornillo de banco",
+            "A morsa",
+            "Etau",
+            "Der Schraubstock",
+            "الملزمة",
+            "台钳"
+          ],
+          "C": [
+            "La voile",
+            "A sail",
+            "La vela",
+            "A vela",
+            "Vwal",
+            "Das Segel",
+            "الشراع",
+            "帆"
+          ],
+          "D": [
+            "Le gouvernail",
+            "A rudder",
+            "El timón",
+            "O leme",
+            "Gouvènay",
+            "Das Steuerruder",
+            "الدفة",
+            "船舵"
+          ]
+        },
+        "explanation": "L’étau maintient solidement une pièce afin qu’elle ne bouge pas pendant le travail."
+      },
+      "en": {
+        "question": "Which tool held a piece of wood steady while a craftsperson worked on it?",
+        "options": {
+          "A": "Le burin",
+          "B": "L’étau",
+          "C": "La voile",
+          "D": "Le gouvernail"
+        },
+        "explanation": "A vice holds a piece firmly so it does not move during work."
+      },
+      "es": {
+        "question": "¿Qué herramienta sujetaba una pieza de madera mientras el artesano la trabajaba?",
+        "options": {
+          "A": "A chisel",
+          "B": "A vice",
+          "C": "A sail",
+          "D": "A rudder"
+        },
+        "explanation": "El tornillo de banco sujeta firmemente una pieza para que no se mueva durante el trabajo."
+      },
+      "pt": {
+        "question": "Que ferramenta mantinha um pedaço de madeira firme enquanto o artesão trabalhava nele?",
+        "options": {
+          "A": "El cincel",
+          "B": "El tornillo de banco",
+          "C": "La vela",
+          "D": "El timón"
+        },
+        "explanation": "A morsa prende firmemente uma peça para que ela não se mova durante o trabalho."
+      },
+      "ht": {
+        "question": "Ki zouti ki te kenbe yon moso bwa byen fèm pandan atizan an t ap travay sou li?",
+        "options": {
+          "A": "O cinzel",
+          "B": "A morsa",
+          "C": "A vela",
+          "D": "O leme"
+        },
+        "explanation": "Etau a kenbe yon moso byen sere pou li pa deplase pandan travay la."
+      },
+      "de": {
+        "question": "Welches Werkzeug hielt ein Stück Holz fest, während ein Handwerker daran arbeitete?",
+        "options": {
+          "A": "Burin",
+          "B": "Etau",
+          "C": "Vwal",
+          "D": "Gouvènay"
+        },
+        "explanation": "Ein Schraubstock hält ein Werkstück fest, damit es sich während der Arbeit nicht bewegt."
+      },
+      "ar": {
+        "question": "أي أداة كانت تثبت قطعة الخشب أثناء عمل الحرفي عليها؟",
+        "options": {
+          "A": "Der Meißel",
+          "B": "Der Schraubstock",
+          "C": "Das Segel",
+          "D": "Das Steuerruder"
+        },
+        "explanation": "تثبت الملزمة القطعة بإحكام كي لا تتحرك أثناء العمل."
+      },
+      "zh-CN": {
+        "question": "工匠加工木料时，用什么工具固定木块？",
+        "options": {
+          "A": "الإزميل",
+          "B": "الملزمة",
+          "C": "الشراع",
+          "D": "الدفة"
+        },
+        "explanation": "台钳能牢牢固定工件，防止加工时移动。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-016",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel instrument servait à peser des marchandises dans les marchés antiques ?",
+        "options": {
+          "A": [
+            "Le cadran solaire",
+            "A sundial",
+            "El reloj de sol",
+            "O relógio de sol",
+            "Revèy solèy",
+            "Die Sonnenuhr",
+            "المزولة الشمسية",
+            "日晷"
+          ],
+          "B": [
+            "Le sextant",
+            "A sextant",
+            "El sextante",
+            "O sextante",
+            "Sextan",
+            "Der Sextant",
+            "السدس",
+            "六分仪"
+          ],
+          "C": [
+            "La balance",
+            "A balance",
+            "La balanza",
+            "A balança",
+            "Balans",
+            "Die Waage",
+            "الميزان",
+            "天平"
+          ],
+          "D": [
+            "Le compas",
+            "A compass",
+            "El compás",
+            "O compasso",
+            "Konpa",
+            "Der Zirkel",
+            "الفرجار",
+            "圆规"
+          ]
+        },
+        "explanation": "La balance compare le poids d’une marchandise à celui de poids de référence."
+      },
+      "en": {
+        "question": "Which instrument was used to weigh goods in ancient markets?",
+        "options": {
+          "A": "Le cadran solaire",
+          "B": "Le sextant",
+          "C": "La balance",
+          "D": "Le compas"
+        },
+        "explanation": "A balance compares the weight of goods with standard weights."
+      },
+      "es": {
+        "question": "¿Qué instrumento se utilizaba para pesar mercancías en los mercados antiguos?",
+        "options": {
+          "A": "A sundial",
+          "B": "A sextant",
+          "C": "A balance",
+          "D": "A compass"
+        },
+        "explanation": "La balanza compara el peso de una mercancía con pesas de referencia."
+      },
+      "pt": {
+        "question": "Que instrumento era usado para pesar mercadorias nos mercados antigos?",
+        "options": {
+          "A": "El reloj de sol",
+          "B": "El sextante",
+          "C": "La balanza",
+          "D": "El compás"
+        },
+        "explanation": "A balança compara o peso de uma mercadoria com pesos de referência."
+      },
+      "ht": {
+        "question": "Ki enstriman yo te sèvi pou peze machandiz nan mache tan lontan yo?",
+        "options": {
+          "A": "O relógio de sol",
+          "B": "O sextante",
+          "C": "A balança",
+          "D": "O compasso"
+        },
+        "explanation": "Balans lan konpare pwa machandiz la ak pwa referans."
+      },
+      "de": {
+        "question": "Welches Instrument wurde auf antiken Märkten zum Wiegen von Waren verwendet?",
+        "options": {
+          "A": "Revèy solèy",
+          "B": "Sextan",
+          "C": "Balans",
+          "D": "Konpa"
+        },
+        "explanation": "Eine Waage vergleicht das Gewicht einer Ware mit Referenzgewichten."
+      },
+      "ar": {
+        "question": "أي أداة كانت تُستخدم لوزن البضائع في الأسواق القديمة؟",
+        "options": {
+          "A": "Die Sonnenuhr",
+          "B": "Der Sextant",
+          "C": "Die Waage",
+          "D": "Der Zirkel"
+        },
+        "explanation": "يقارن الميزان وزن البضائع بأوزان معيارية."
+      },
+      "zh-CN": {
+        "question": "古代市场用什么器具称量货物？",
+        "options": {
+          "A": "المزولة الشمسية",
+          "B": "السدس",
+          "C": "الميزان",
+          "D": "الفرجار"
+        },
+        "explanation": "天平将货物重量与标准砝码进行比较。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-017",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel moyen technique a permis aux anciens navires de mieux avancer contre le vent ?",
+        "options": {
+          "A": [
+            "Une ancre en pierre",
+            "A stone anchor",
+            "Un ancla de piedra",
+            "Uma âncora de pedra",
+            "Yon lank an wòch",
+            "Ein Steinanker",
+            "مرساة حجرية",
+            "石锚"
+          ],
+          "B": [
+            "Une coque peinte",
+            "A painted hull",
+            "Un casco pintado",
+            "Um casco pintado",
+            "Yon kòk bato ki pentire",
+            "Ein bemalter Schiffsrumpf",
+            "هيكل سفينة مطلي",
+            "涂漆船体"
+          ],
+          "C": [
+            "Une voile orientable",
+            "An adjustable sail",
+            "Una vela orientable",
+            "Uma vela ajustável",
+            "Yon vwal yo ka oryante",
+            "Ein verstellbares Segel",
+            "شراع قابل للتوجيه",
+            "可调整方向的帆"
+          ],
+          "D": [
+            "Une rame décorée",
+            "A decorated oar",
+            "Un remo decorado",
+            "Um remo decorado",
+            "Yon pagay dekore",
+            "Ein verziertes Ruder",
+            "مجداف مزخرف",
+            "装饰船桨"
+          ]
+        },
+        "explanation": "Une voile que l’on pouvait orienter permettait de mieux utiliser certaines directions du vent."
+      },
+      "en": {
+        "question": "Which technical feature helped ancient ships sail more effectively against the wind?",
+        "options": {
+          "A": "Une ancre en pierre",
+          "B": "Une coque peinte",
+          "C": "Une voile orientable",
+          "D": "Une rame décorée"
+        },
+        "explanation": "An adjustable sail helped make better use of certain wind directions."
+      },
+      "es": {
+        "question": "¿Qué recurso técnico ayudó a los barcos antiguos a avanzar mejor contra el viento?",
+        "options": {
+          "A": "A stone anchor",
+          "B": "A painted hull",
+          "C": "An adjustable sail",
+          "D": "A decorated oar"
+        },
+        "explanation": "Una vela orientable permitía aprovechar mejor ciertas direcciones del viento."
+      },
+      "pt": {
+        "question": "Que recurso técnico ajudou os navios antigos a avançar melhor contra o vento?",
+        "options": {
+          "A": "Un ancla de piedra",
+          "B": "Un casco pintado",
+          "C": "Una vela orientable",
+          "D": "Un remo decorado"
+        },
+        "explanation": "Uma vela ajustável permitia aproveitar melhor certas direções do vento."
+      },
+      "ht": {
+        "question": "Ki mwayen teknik ki te ede bato ansyen yo avanse pi byen kont van an?",
+        "options": {
+          "A": "Uma âncora de pedra",
+          "B": "Um casco pintado",
+          "C": "Uma vela ajustável",
+          "D": "Um remo decorado"
+        },
+        "explanation": "Yon vwal yo ka oryante te pèmèt maren yo pwofite kèk direksyon van pi byen."
+      },
+      "de": {
+        "question": "Welche technische Einrichtung half antiken Schiffen, besser gegen den Wind zu segeln?",
+        "options": {
+          "A": "Yon lank an wòch",
+          "B": "Yon kòk bato ki pentire",
+          "C": "Yon vwal yo ka oryante",
+          "D": "Yon pagay dekore"
+        },
+        "explanation": "Ein verstellbares Segel half, bestimmte Windrichtungen besser zu nutzen."
+      },
+      "ar": {
+        "question": "أي وسيلة تقنية ساعدت السفن القديمة على التقدم بشكل أفضل عكس الرياح؟",
+        "options": {
+          "A": "Ein Steinanker",
+          "B": "Ein bemalter Schiffsrumpf",
+          "C": "Ein verstellbares Segel",
+          "D": "Ein verziertes Ruder"
+        },
+        "explanation": "أتاح الشراع القابل للتوجيه الاستفادة بشكل أفضل من اتجاهات معينة للرياح."
+      },
+      "zh-CN": {
+        "question": "哪种技术帮助古代船只更好地逆风航行？",
+        "options": {
+          "A": "مرساة حجرية",
+          "B": "هيكل سفينة مطلي",
+          "C": "شراع قابل للتوجيه",
+          "D": "مجداف مزخرف"
+        },
+        "explanation": "可调整方向的帆有助于更好地利用某些风向。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-018",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle technique a permis de construire des arcs solides dans l’architecture romaine ?",
+        "options": {
+          "A": [
+            "L’assemblage de bambou",
+            "Bamboo assembly",
+            "El ensamblaje de bambú",
+            "A montagem de bambu",
+            "Rasanbleman banbou",
+            "Bambusverbindungen",
+            "تركيب الخيزران",
+            "竹材拼接"
+          ],
+          "B": [
+            "Le verre soufflé",
+            "Blown glass",
+            "El vidrio soplado",
+            "O vidro soprado",
+            "Vè soufle",
+            "Geblasenes Glas",
+            "الزجاج المنفوخ",
+            "吹制玻璃"
+          ],
+          "C": [
+            "Le tissage de lin",
+            "Linen weaving",
+            "El tejido de lino",
+            "A tecelagem de linho",
+            "Tise twal len",
+            "Leinenweberei",
+            "نسج الكتان",
+            "亚麻编织"
+          ],
+          "D": [
+            "La maçonnerie en voussoirs",
+            "Voussoir masonry",
+            "La mampostería con dovelas",
+            "A alvenaria com aduelas",
+            "Masonri ak wòch ki gen fòm kwen",
+            "Keilsteinmauerwerk",
+            "البناء بأحجار إسفينية",
+            "楔形拱石砌筑"
+          ]
+        },
+        "explanation": "Les arcs romains étaient formés de pierres taillées en forme de coin, qui répartissaient les charges."
+      },
+      "en": {
+        "question": "Which technique made it possible to build strong arches in Roman architecture?",
+        "options": {
+          "A": "L’assemblage de bambou",
+          "B": "Le verre soufflé",
+          "C": "Le tissage de lin",
+          "D": "La maçonnerie en voussoirs"
+        },
+        "explanation": "Roman arches used wedge-shaped stones that distributed the loads."
+      },
+      "es": {
+        "question": "¿Qué técnica permitió construir arcos resistentes en la arquitectura romana?",
+        "options": {
+          "A": "Bamboo assembly",
+          "B": "Blown glass",
+          "C": "Linen weaving",
+          "D": "Voussoir masonry"
+        },
+        "explanation": "Los arcos romanos utilizaban piedras en forma de cuña que distribuían las cargas."
+      },
+      "pt": {
+        "question": "Que técnica permitiu construir arcos resistentes na arquitetura romana?",
+        "options": {
+          "A": "El ensamblaje de bambú",
+          "B": "El vidrio soplado",
+          "C": "El tejido de lino",
+          "D": "La mampostería con dovelas"
+        },
+        "explanation": "Os arcos romanos usavam pedras em forma de cunha que distribuíam as cargas."
+      },
+      "ht": {
+        "question": "Ki teknik ki te pèmèt Women yo bati ark ki solid?",
+        "options": {
+          "A": "A montagem de bambu",
+          "B": "O vidro soprado",
+          "C": "A tecelagem de linho",
+          "D": "A alvenaria com aduelas"
+        },
+        "explanation": "Ark women yo te fèt ak wòch ki gen fòm kwen, ki te ede distribye pwa a."
+      },
+      "de": {
+        "question": "Welche Technik ermöglichte den Bau stabiler Bögen in der römischen Architektur?",
+        "options": {
+          "A": "Rasanbleman banbou",
+          "B": "Vè soufle",
+          "C": "Tise twal len",
+          "D": "Masonri ak wòch ki gen fòm kwen"
+        },
+        "explanation": "Römische Bögen bestanden aus keilförmigen Steinen, die die Last verteilten."
+      },
+      "ar": {
+        "question": "أي تقنية أتاحت بناء أقواس قوية في العمارة الرومانية؟",
+        "options": {
+          "A": "Bambusverbindungen",
+          "B": "Geblasenes Glas",
+          "C": "Leinenweberei",
+          "D": "Keilsteinmauerwerk"
+        },
+        "explanation": "تكوّنت الأقواس الرومانية من أحجار إسفينية توزع الأحمال."
+      },
+      "zh-CN": {
+        "question": "哪种技术使罗马建筑能够建造坚固的拱门？",
+        "options": {
+          "A": "تركيب الخيزران",
+          "B": "الزجاج المنفوخ",
+          "C": "نسج الكتان",
+          "D": "البناء بأحجار إسفينية"
+        },
+        "explanation": "罗马拱门使用楔形石块来分散承重压力。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-019",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel outil de mesure était utilisé pour tracer des lignes droites et vérifier des angles droits ?",
+        "options": {
+          "A": [
+            "Le tamis",
+            "A sieve",
+            "El tamiz",
+            "A peneira",
+            "Van",
+            "Das Sieb",
+            "المنخل",
+            "筛子"
+          ],
+          "B": [
+            "Le soufflet",
+            "A bellows",
+            "El fuelle",
+            "O fole",
+            "Souflet",
+            "Der Blasebalg",
+            "المنفاخ",
+            "风箱"
+          ],
+          "C": [
+            "La faucille",
+            "A sickle",
+            "La hoz",
+            "A foice",
+            "Kouto digo",
+            "Die Sichel",
+            "ال镰刀",
+            "镰刀"
+          ],
+          "D": [
+            "L’équerre",
+            "A square",
+            "La escuadra",
+            "O esquadro",
+            "Eker la",
+            "Der Winkel",
+            "الكوس",
+            "角尺"
+          ]
+        },
+        "explanation": "L’équerre sert à tracer ou vérifier un angle droit, notamment dans les travaux de construction."
+      },
+      "en": {
+        "question": "Which measuring tool was used to draw straight lines and check right angles?",
+        "options": {
+          "A": "Le tamis",
+          "B": "Le soufflet",
+          "C": "La faucille",
+          "D": "L’équerre"
+        },
+        "explanation": "A square is used to draw or check a right angle, especially in construction."
+      },
+      "es": {
+        "question": "¿Qué herramienta de medición se utilizaba para trazar líneas rectas y comprobar ángulos rectos?",
+        "options": {
+          "A": "A sieve",
+          "B": "A bellows",
+          "C": "A sickle",
+          "D": "A square"
+        },
+        "explanation": "La escuadra sirve para trazar o comprobar un ángulo recto, especialmente en la construcción."
+      },
+      "pt": {
+        "question": "Que ferramenta de medição era usada para traçar linhas retas e verificar ângulos retos?",
+        "options": {
+          "A": "El tamiz",
+          "B": "El fuelle",
+          "C": "La hoz",
+          "D": "La escuadra"
+        },
+        "explanation": "O esquadro serve para traçar ou verificar um ângulo reto, especialmente na construção."
+      },
+      "ht": {
+        "question": "Ki zouti mezi yo te sèvi pou trase liy dwat epi verifye ang dwat?",
+        "options": {
+          "A": "A peneira",
+          "B": "O fole",
+          "C": "A foice",
+          "D": "O esquadro"
+        },
+        "explanation": "Eker la sèvi pou trase oswa verifye yon ang dwat, sitou nan konstriksyon."
+      },
+      "de": {
+        "question": "Welches Messwerkzeug wurde verwendet, um gerade Linien zu ziehen und rechte Winkel zu prüfen?",
+        "options": {
+          "A": "Van",
+          "B": "Souflet",
+          "C": "Kouto digo",
+          "D": "Eker la"
+        },
+        "explanation": "Ein Winkel dient dazu, einen rechten Winkel zu zeichnen oder zu prüfen, besonders beim Bauen."
+      },
+      "ar": {
+        "question": "أي أداة قياس استُخدمت لرسم خطوط مستقيمة والتحقق من الزوايا القائمة؟",
+        "options": {
+          "A": "Das Sieb",
+          "B": "Der Blasebalg",
+          "C": "Die Sichel",
+          "D": "Der Winkel"
+        },
+        "explanation": "تُستخدم الكوس لرسم زاوية قائمة أو التحقق منها، خاصة في البناء."
+      },
+      "zh-CN": {
+        "question": "哪种测量工具用于画直线并检查直角？",
+        "options": {
+          "A": "المنخل",
+          "B": "المنفاخ",
+          "C": "ال镰刀",
+          "D": "الكوس"
+        },
+        "explanation": "角尺用于画出或检查直角，尤其是在建筑施工中。"
+      }
+    }
+  },
+  {
+    "id": "HIS-007-020",
+    "categoryId": "history",
+    "seriesId": "HIS-007",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel matériau était utilisé pour fabriquer de nombreuses pièces métalliques et des outils dans l’Antiquité ?",
+        "options": {
+          "A": [
+            "Le papier",
+            "Paper",
+            "El papel",
+            "O papel",
+            "Papye",
+            "Papier",
+            "الورق",
+            "纸"
+          ],
+          "B": [
+            "Le bronze",
+            "Bronze",
+            "El bronce",
+            "O bronze",
+            "Bwonz",
+            "Bronze",
+            "البرونز",
+            "青铜"
+          ],
+          "C": [
+            "La soie",
+            "Silk",
+            "La seda",
+            "A seda",
+            "Swa",
+            "Seide",
+            "الحرير",
+            "丝绸"
+          ],
+          "D": [
+            "Le verre",
+            "Glass",
+            "El vidrio",
+            "O vidro",
+            "Vè",
+            "Glas",
+            "الزجاج",
+            "玻璃"
+          ]
+        },
+        "explanation": "Le bronze, alliage principalement de cuivre et d’étain, a servi à fabriquer des outils, des armes et des objets."
+      },
+      "en": {
+        "question": "Which material was used to make many metal objects and tools in antiquity?",
+        "options": {
+          "A": "Le papier",
+          "B": "Le bronze",
+          "C": "La soie",
+          "D": "Le verre"
+        },
+        "explanation": "Bronze, an alloy mainly of copper and tin, was used to make tools, weapons, and objects."
+      },
+      "es": {
+        "question": "¿Qué material se utilizaba para fabricar muchos objetos metálicos y herramientas en la Antigüedad?",
+        "options": {
+          "A": "Paper",
+          "B": "Bronze",
+          "C": "Silk",
+          "D": "Glass"
+        },
+        "explanation": "El bronce, una aleación principalmente de cobre y estaño, se utilizó para fabricar herramientas, armas y objetos."
+      },
+      "pt": {
+        "question": "Que material era usado para fabricar muitos objetos metálicos e ferramentas na Antiguidade?",
+        "options": {
+          "A": "El papel",
+          "B": "El bronce",
+          "C": "La seda",
+          "D": "El vidrio"
+        },
+        "explanation": "O bronze, uma liga composta principalmente de cobre e estanho, foi usado para fabricar ferramentas, armas e objetos."
+      },
+      "ht": {
+        "question": "Ki materyèl yo te sèvi pou fè anpil objè an metal ak zouti nan tan lontan?",
+        "options": {
+          "A": "O papel",
+          "B": "O bronze",
+          "C": "A seda",
+          "D": "O vidro"
+        },
+        "explanation": "Bwonz, yon melanj sitou kwiv ak eten, te sèvi pou fè zouti, zam ak lòt objè."
+      },
+      "de": {
+        "question": "Welches Material wurde in der Antike für viele Metallgegenstände und Werkzeuge verwendet?",
+        "options": {
+          "A": "Papye",
+          "B": "Bwonz",
+          "C": "Swa",
+          "D": "Vè"
+        },
+        "explanation": "Bronze, eine Legierung hauptsächlich aus Kupfer und Zinn, wurde für Werkzeuge und Gegenstände verwendet."
+      },
+      "ar": {
+        "question": "أي مادة استُخدمت لصنع كثير من الأدوات والأشياء المعدنية في العصور القديمة؟",
+        "options": {
+          "A": "Papier",
+          "B": "Bronze",
+          "C": "Seide",
+          "D": "Glas"
+        },
+        "explanation": "استُخدم البرونز، وهو سبيكة تتكون أساسًا من النحاس والقصدير، لصنع الأدوات والأشياء."
+      },
+      "zh-CN": {
+        "question": "古代常用什么材料制作许多金属器物和工具？",
+        "options": {
+          "A": "الورق",
+          "B": "البرونز",
+          "C": "الحرير",
+          "D": "الزجاج"
+        },
+        "explanation": "青铜主要由铜和锡组成，曾用于制造工具、武器和器物。"
+      }
+    }
+  }
+]

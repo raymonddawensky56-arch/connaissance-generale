@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "HIS-008-001",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité de Mésopotamie est souvent considérée comme l'une des plus anciennes grandes villes du monde ?",
+        "options": {
+          "A": "Uruk",
+          "B": "Sparte",
+          "C": "Athènes",
+          "D": "Carthage"
+        },
+        "explanation": "Uruk, située en Mésopotamie, fut l'une des premières grandes villes de l'histoire."
+      },
+      "en": {
+        "question": "Which Mesopotamian city is often considered one of the world's earliest major cities?",
+        "options": {
+          "A": "Uruk",
+          "B": "Sparta",
+          "C": "Athens",
+          "D": "Carthage"
+        },
+        "explanation": "Uruk, in Mesopotamia, was one of the earliest major cities in history."
+      },
+      "es": {
+        "question": "¿Qué ciudad de Mesopotamia es considerada una de las primeras grandes ciudades del mundo?",
+        "options": {
+          "A": "Uruk",
+          "B": "Esparta",
+          "C": "Atenas",
+          "D": "Cartago"
+        },
+        "explanation": "Uruk, en Mesopotamia, fue una de las primeras grandes ciudades de la historia."
+      },
+      "pt": {
+        "question": "Qual cidade da Mesopotâmia é considerada uma das primeiras grandes cidades do mundo?",
+        "options": {
+          "A": "Uruk",
+          "B": "Esparta",
+          "C": "Atenas",
+          "D": "Cartago"
+        },
+        "explanation": "Uruk, na Mesopotâmia, foi uma das primeiras grandes cidades da história."
+      },
+      "ht": {
+        "question": "Ki vil nan Mezopotami yo konsidere kòm youn nan premye gwo vil nan mond lan?",
+        "options": {
+          "A": "Ourouk",
+          "B": "Espat",
+          "C": "Atèn",
+          "D": "Katag"
+        },
+        "explanation": "Ourouk, nan Mezopotami, se te youn nan premye gwo vil nan listwa."
+      },
+      "de": {
+        "question": "Welche mesopotamische Stadt gilt als eine der frühesten Großstädte der Welt?",
+        "options": {
+          "A": "Uruk",
+          "B": "Sparta",
+          "C": "Athen",
+          "D": "Karthago"
+        },
+        "explanation": "Uruk in Mesopotamien war eine der frühesten Großstädte der Geschichte."
+      },
+      "ar": {
+        "question": "أي مدينة في بلاد الرافدين تُعد من أقدم المدن الكبرى في العالم؟",
+        "options": {
+          "A": "أوروك",
+          "B": "إسبرطة",
+          "C": "أثينا",
+          "D": "قرطاج"
+        },
+        "explanation": "كانت أوروك في بلاد الرافدين واحدة من أقدم المدن الكبرى في التاريخ."
+      },
+      "zh-CN": {
+        "question": "美索不达米亚的哪座城市被认为是世界上最早的大城市之一？",
+        "options": {
+          "A": "乌鲁克",
+          "B": "斯巴达",
+          "C": "雅典",
+          "D": "迦太基"
+        },
+        "explanation": "美索不达米亚的乌鲁克是历史上最早的大城市之一。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-002",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle ancienne cité sumérienne était célèbre pour sa ziggourat dédiée au dieu-lune Nanna ?",
+        "options": {
+          "A": "Ninive",
+          "B": "Ur",
+          "C": "Memphis",
+          "D": "Éphèse"
+        },
+        "explanation": "La ziggourat d'Ur était un monument religieux majeur dédié au dieu-lune Nanna."
+      },
+      "en": {
+        "question": "Which ancient Sumerian city was famous for its ziggurat dedicated to the moon god Nanna?",
+        "options": {
+          "A": "Nineveh",
+          "B": "Ur",
+          "C": "Memphis",
+          "D": "Ephesus"
+        },
+        "explanation": "The ziggurat of Ur was an important religious monument dedicated to the moon god Nanna."
+      },
+      "es": {
+        "question": "¿Qué antigua ciudad sumeria era famosa por su zigurat dedicado al dios lunar Nanna?",
+        "options": {
+          "A": "Nínive",
+          "B": "Ur",
+          "C": "Menfis",
+          "D": "Éfeso"
+        },
+        "explanation": "El zigurat de Ur era un importante monumento religioso dedicado al dios lunar Nanna."
+      },
+      "pt": {
+        "question": "Qual antiga cidade suméria era famosa por seu zigurate dedicado ao deus lunar Nanna?",
+        "options": {
+          "A": "Nínive",
+          "B": "Ur",
+          "C": "Mênfis",
+          "D": "Éfeso"
+        },
+        "explanation": "O zigurate de Ur era um importante monumento religioso dedicado ao deus lunar Nanna."
+      },
+      "ht": {
+        "question": "Ki ansyen vil Sumeryen ki te gen yon zigourat ki te dedye pou dye lalin Nanna?",
+        "options": {
+          "A": "Niniv",
+          "B": "Our",
+          "C": "Menfis",
+          "D": "Efèz"
+        },
+        "explanation": "Zigourat Our la se te yon gwo moniman relijye ki te dedye pou dye lalin Nanna."
+      },
+      "de": {
+        "question": "Welche alte sumerische Stadt war für ihre dem Mondgott Nanna geweihte Zikkurat bekannt?",
+        "options": {
+          "A": "Ninive",
+          "B": "Ur",
+          "C": "Memphis",
+          "D": "Ephesos"
+        },
+        "explanation": "Die Zikkurat von Ur war ein bedeutendes religiöses Bauwerk zu Ehren des Mondgottes Nanna."
+      },
+      "ar": {
+        "question": "أي مدينة سومرية قديمة اشتهرت بزقورتها المخصصة لإله القمر نانا؟",
+        "options": {
+          "A": "نينوى",
+          "B": "أور",
+          "C": "منف",
+          "D": "أفسس"
+        },
+        "explanation": "كانت زقورة أور معلماً دينياً مهماً مخصصاً لإله القمر نانا."
+      },
+      "zh-CN": {
+        "question": "哪座古代苏美尔城市以供奉月神南纳的阶梯神庙而闻名？",
+        "options": {
+          "A": "尼尼微",
+          "B": "乌尔",
+          "C": "孟菲斯",
+          "D": "以弗所"
+        },
+        "explanation": "乌尔的阶梯神庙是供奉月神南纳的重要宗教建筑。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-003",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité mésopotamienne était associée au roi Hammurabi et à son célèbre code de lois ?",
+        "options": {
+          "A": "Uruk",
+          "B": "Assur",
+          "C": "Babylone",
+          "D": "Byblos"
+        },
+        "explanation": "Hammurabi régna sur Babylone et son code est l'un des plus célèbres recueils de lois de l'Antiquité."
+      },
+      "en": {
+        "question": "Which Mesopotamian city was associated with King Hammurabi and his famous law code?",
+        "options": {
+          "A": "Uruk",
+          "B": "Ashur",
+          "C": "Babylon",
+          "D": "Byblos"
+        },
+        "explanation": "Hammurabi ruled Babylon, and his code is one of antiquity's best-known collections of laws."
+      },
+      "es": {
+        "question": "¿Qué ciudad mesopotámica estaba relacionada con el rey Hammurabi y su famoso código de leyes?",
+        "options": {
+          "A": "Uruk",
+          "B": "Assur",
+          "C": "Babilonia",
+          "D": "Biblos"
+        },
+        "explanation": "Hammurabi gobernó Babilonia y su código es una de las colecciones de leyes más conocidas de la Antigüedad."
+      },
+      "pt": {
+        "question": "Qual cidade mesopotâmica estava ligada ao rei Hamurábi e ao seu famoso código de leis?",
+        "options": {
+          "A": "Uruk",
+          "B": "Assur",
+          "C": "Babilônia",
+          "D": "Biblos"
+        },
+        "explanation": "Hamurábi governou a Babilônia, e seu código é uma das coletâneas de leis mais conhecidas da Antiguidade."
+      },
+      "ht": {
+        "question": "Ki vil nan Mezopotami ki te asosye ak wa Amourabi ak pi popilè kòd lwa li a?",
+        "options": {
+          "A": "Ourouk",
+          "B": "Asour",
+          "C": "Babilòn",
+          "D": "Biblos"
+        },
+        "explanation": "Amourabi te dirije Babilòn, epi kòd lwa li a se youn nan pi popilè nan tan lontan."
+      },
+      "de": {
+        "question": "Welche mesopotamische Stadt war mit König Hammurabi und seinem berühmten Gesetzeskodex verbunden?",
+        "options": {
+          "A": "Uruk",
+          "B": "Assur",
+          "C": "Babylon",
+          "D": "Byblos"
+        },
+        "explanation": "Hammurabi herrschte über Babylon; sein Kodex gehört zu den bekanntesten Gesetzessammlungen der Antike."
+      },
+      "ar": {
+        "question": "أي مدينة في بلاد الرافدين ارتبطت بالملك حمورابي ومدونة قوانينه الشهيرة؟",
+        "options": {
+          "A": "أوروك",
+          "B": "آشور",
+          "C": "بابل",
+          "D": "جبيل"
+        },
+        "explanation": "حكم حمورابي بابل، وتُعد مدونته من أشهر مجموعات القوانين في العصور القديمة."
+      },
+      "zh-CN": {
+        "question": "哪座美索不达米亚城市与汉谟拉比国王及其著名法典有关？",
+        "options": {
+          "A": "乌鲁克",
+          "B": "亚述",
+          "C": "巴比伦",
+          "D": "比布鲁斯"
+        },
+        "explanation": "汉谟拉比统治巴比伦，他的法典是古代最著名的法典之一。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-004",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle grande cité assyrienne fut la capitale du roi Sennachérib ?",
+        "options": {
+          "A": "Ur",
+          "B": "Thèbes",
+          "C": "Suse",
+          "D": "Ninive"
+        },
+        "explanation": "Sennachérib fit de Ninive une capitale prestigieuse de l'Empire assyrien."
+      },
+      "en": {
+        "question": "Which great Assyrian city became the capital of King Sennacherib?",
+        "options": {
+          "A": "Ur",
+          "B": "Thebes",
+          "C": "Susa",
+          "D": "Nineveh"
+        },
+        "explanation": "Sennacherib made Nineveh a prestigious capital of the Assyrian Empire."
+      },
+      "es": {
+        "question": "¿Qué gran ciudad asiria fue la capital del rey Senaquerib?",
+        "options": {
+          "A": "Ur",
+          "B": "Tebas",
+          "C": "Susa",
+          "D": "Nínive"
+        },
+        "explanation": "Senaquerib convirtió Nínive en una prestigiosa capital del Imperio asirio."
+      },
+      "pt": {
+        "question": "Qual grande cidade assíria foi a capital do rei Senaqueribe?",
+        "options": {
+          "A": "Ur",
+          "B": "Tebas",
+          "C": "Susa",
+          "D": "Nínive"
+        },
+        "explanation": "Senaqueribe transformou Nínive em uma capital prestigiosa do Império Assírio."
+      },
+      "ht": {
+        "question": "Ki gwo vil Asiryen ki te vin kapital wa Senakerib la?",
+        "options": {
+          "A": "Our",
+          "B": "Tèb",
+          "C": "Souz",
+          "D": "Niniv"
+        },
+        "explanation": "Senakerib te fè Niniv tounen yon kapital enpòtan nan Anpi Asiryen an."
+      },
+      "de": {
+        "question": "Welche große assyrische Stadt war die Hauptstadt von König Sanherib?",
+        "options": {
+          "A": "Ur",
+          "B": "Theben",
+          "C": "Susa",
+          "D": "Ninive"
+        },
+        "explanation": "Sanherib machte Ninive zu einer bedeutenden Hauptstadt des Assyrischen Reiches."
+      },
+      "ar": {
+        "question": "أي مدينة آشورية كبرى أصبحت عاصمة الملك سنحاريب؟",
+        "options": {
+          "A": "أور",
+          "B": "طيبة",
+          "C": "سوسة",
+          "D": "نينوى"
+        },
+        "explanation": "جعل سنحاريب نينوى عاصمة مرموقة للإمبراطورية الآشورية."
+      },
+      "zh-CN": {
+        "question": "哪座亚述大城市成为了辛那赫里布国王的首都？",
+        "options": {
+          "A": "乌尔",
+          "B": "底比斯",
+          "C": "苏萨",
+          "D": "尼尼微"
+        },
+        "explanation": "辛那赫里布使尼尼微成为亚述帝国的重要首都。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-005",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité était la capitale de l'Empire hittite en Anatolie ?",
+        "options": {
+          "A": "Hattusa",
+          "B": "Babylone",
+          "C": "Alexandrie",
+          "D": "Carthage"
+        },
+        "explanation": "Hattusa était la capitale du royaume puis de l'Empire hittite, dans l'actuelle Turquie."
+      },
+      "en": {
+        "question": "Which city was the capital of the Hittite Empire in Anatolia?",
+        "options": {
+          "A": "Hattusa",
+          "B": "Babylon",
+          "C": "Alexandria",
+          "D": "Carthage"
+        },
+        "explanation": "Hattusa was the capital of the Hittite kingdom and later empire, in present-day Turkey."
+      },
+      "es": {
+        "question": "¿Qué ciudad fue la capital del Imperio hitita en Anatolia?",
+        "options": {
+          "A": "Hattusa",
+          "B": "Babilonia",
+          "C": "Alejandría",
+          "D": "Cartago"
+        },
+        "explanation": "Hattusa fue la capital del reino y después del Imperio hitita, en la actual Turquía."
+      },
+      "pt": {
+        "question": "Qual cidade foi a capital do Império Hitita na Anatólia?",
+        "options": {
+          "A": "Hattusa",
+          "B": "Babilônia",
+          "C": "Alexandria",
+          "D": "Cartago"
+        },
+        "explanation": "Hattusa foi a capital do reino e depois do Império Hitita, na atual Turquia."
+      },
+      "ht": {
+        "question": "Ki vil ki te kapital Anpi Itit la nan Anatoli?",
+        "options": {
+          "A": "Hattousa",
+          "B": "Babilòn",
+          "C": "Aleksandri",
+          "D": "Katag"
+        },
+        "explanation": "Hattousa te kapital wayòm Itit la epi pita Anpi Itit la, nan peyi Tiki jodi a."
+      },
+      "de": {
+        "question": "Welche Stadt war die Hauptstadt des hethitischen Reiches in Anatolien?",
+        "options": {
+          "A": "Hattusa",
+          "B": "Babylon",
+          "C": "Alexandria",
+          "D": "Karthago"
+        },
+        "explanation": "Hattusa war die Hauptstadt des hethitischen Königreichs und späteren Reiches im heutigen Türkei."
+      },
+      "ar": {
+        "question": "أي مدينة كانت عاصمة الإمبراطورية الحيثية في الأناضول؟",
+        "options": {
+          "A": "حاتوشا",
+          "B": "بابل",
+          "C": "الإسكندرية",
+          "D": "قرطاج"
+        },
+        "explanation": "كانت حاتوشا عاصمة المملكة الحيثية ثم الإمبراطورية الحيثية في تركيا الحالية."
+      },
+      "zh-CN": {
+        "question": "安纳托利亚的赫梯帝国以哪座城市为首都？",
+        "options": {
+          "A": "哈图沙",
+          "B": "巴比伦",
+          "C": "亚历山大城",
+          "D": "迦太基"
+        },
+        "explanation": "哈图沙是赫梯王国及其后来的帝国的首都，位于今天的土耳其。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-006",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle ancienne ville égyptienne fut l'une des principales capitales de l'Égypte pendant l'Ancien Empire ?",
+        "options": {
+          "A": "Alexandrie",
+          "B": "Memphis",
+          "C": "Carthage",
+          "D": "Sparte"
+        },
+        "explanation": "Memphis fut une capitale majeure de l'Égypte ancienne, notamment durant l'Ancien Empire."
+      },
+      "en": {
+        "question": "Which ancient Egyptian city was one of Egypt's main capitals during the Old Kingdom?",
+        "options": {
+          "A": "Alexandria",
+          "B": "Memphis",
+          "C": "Carthage",
+          "D": "Sparta"
+        },
+        "explanation": "Memphis was a major capital of ancient Egypt, especially during the Old Kingdom."
+      },
+      "es": {
+        "question": "¿Qué antigua ciudad egipcia fue una de las principales capitales de Egipto durante el Reino Antiguo?",
+        "options": {
+          "A": "Alejandría",
+          "B": "Menfis",
+          "C": "Cartago",
+          "D": "Esparta"
+        },
+        "explanation": "Menfis fue una capital importante del antiguo Egipto, especialmente durante el Reino Antiguo."
+      },
+      "pt": {
+        "question": "Qual antiga cidade egípcia foi uma das principais capitais do Egito durante o Antigo Império?",
+        "options": {
+          "A": "Alexandria",
+          "B": "Mênfis",
+          "C": "Cartago",
+          "D": "Esparta"
+        },
+        "explanation": "Mênfis foi uma importante capital do Egito antigo, especialmente durante o Antigo Império."
+      },
+      "ht": {
+        "question": "Ki ansyen vil Ejipsyen ki te youn nan kapital prensipal peyi Lejip pandan Ansyen Anpi a?",
+        "options": {
+          "A": "Aleksandri",
+          "B": "Menfis",
+          "C": "Katag",
+          "D": "Espat"
+        },
+        "explanation": "Menfis te youn nan gwo kapital ansyen peyi Lejip, sitou pandan Ansyen Anpi a."
+      },
+      "de": {
+        "question": "Welche altägyptische Stadt war während des Alten Reiches eine der wichtigsten Hauptstädte Ägyptens?",
+        "options": {
+          "A": "Alexandria",
+          "B": "Memphis",
+          "C": "Karthago",
+          "D": "Sparta"
+        },
+        "explanation": "Memphis war eine bedeutende Hauptstadt des alten Ägypten, besonders während des Alten Reiches."
+      },
+      "ar": {
+        "question": "أي مدينة مصرية قديمة كانت إحدى العواصم الرئيسية لمصر خلال الدولة القديمة؟",
+        "options": {
+          "A": "الإسكندرية",
+          "B": "منف",
+          "C": "قرطاج",
+          "D": "إسبرطة"
+        },
+        "explanation": "كانت منف عاصمة مهمة لمصر القديمة، خاصة خلال عصر الدولة القديمة."
+      },
+      "zh-CN": {
+        "question": "古埃及哪座城市曾是古王国时期的主要首都之一？",
+        "options": {
+          "A": "亚历山大城",
+          "B": "孟菲斯",
+          "C": "迦太基",
+          "D": "斯巴达"
+        },
+        "explanation": "孟菲斯是古埃及的重要首都，尤其在古王国时期。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-007",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité égyptienne était particulièrement associée au dieu Amon et à de grands temples ?",
+        "options": {
+          "A": "Ur",
+          "B": "Babylone",
+          "C": "Thèbes",
+          "D": "Hattusa"
+        },
+        "explanation": "Thèbes fut un grand centre religieux, notamment consacré au culte d'Amon."
+      },
+      "en": {
+        "question": "Which Egyptian city was especially associated with the god Amun and great temples?",
+        "options": {
+          "A": "Ur",
+          "B": "Babylon",
+          "C": "Thebes",
+          "D": "Hattusa"
+        },
+        "explanation": "Thebes was a major religious center, especially devoted to the worship of Amun."
+      },
+      "es": {
+        "question": "¿Qué ciudad egipcia estaba especialmente relacionada con el dios Amón y sus grandes templos?",
+        "options": {
+          "A": "Ur",
+          "B": "Babilonia",
+          "C": "Tebas",
+          "D": "Hattusa"
+        },
+        "explanation": "Tebas fue un importante centro religioso, especialmente dedicado al culto de Amón."
+      },
+      "pt": {
+        "question": "Qual cidade egípcia estava especialmente associada ao deus Amon e a grandes templos?",
+        "options": {
+          "A": "Ur",
+          "B": "Babilônia",
+          "C": "Tebas",
+          "D": "Hattusa"
+        },
+        "explanation": "Tebas foi um grande centro religioso, especialmente dedicado ao culto de Amon."
+      },
+      "ht": {
+        "question": "Ki vil Ejipsyen ki te gen gwo relasyon ak dye Amon ak gwo tanp li yo?",
+        "options": {
+          "A": "Our",
+          "B": "Babilòn",
+          "C": "Tèb",
+          "D": "Hattousa"
+        },
+        "explanation": "Tèb te yon gwo sant relijye, sitou pou adorasyon dye Amon."
+      },
+      "de": {
+        "question": "Welche ägyptische Stadt war besonders mit dem Gott Amun und großen Tempeln verbunden?",
+        "options": {
+          "A": "Ur",
+          "B": "Babylon",
+          "C": "Theben",
+          "D": "Hattusa"
+        },
+        "explanation": "Theben war ein bedeutendes religiöses Zentrum, besonders für die Verehrung des Amun."
+      },
+      "ar": {
+        "question": "أي مدينة مصرية ارتبطت بشكل خاص بالإله آمون والمعابد الكبرى؟",
+        "options": {
+          "A": "أور",
+          "B": "بابل",
+          "C": "طيبة",
+          "D": "حاتوشا"
+        },
+        "explanation": "كانت طيبة مركزاً دينياً كبيراً، وخاصة لعبادة الإله آمون."
+      },
+      "zh-CN": {
+        "question": "哪座埃及城市尤其与阿蒙神和大型神庙有关？",
+        "options": {
+          "A": "乌尔",
+          "B": "巴比伦",
+          "C": "底比斯",
+          "D": "哈图沙"
+        },
+        "explanation": "底比斯是重要的宗教中心，尤其以崇拜阿蒙神而闻名。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-008",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité fut fondée par Alexandre le Grand en Égypte et devint un grand centre culturel ?",
+        "options": {
+          "A": "Memphis",
+          "B": "Sparte",
+          "C": "Uruk",
+          "D": "Alexandrie"
+        },
+        "explanation": "Alexandrie fut fondée par Alexandre le Grand en 331 av. J.-C. et devint un centre majeur du savoir."
+      },
+      "en": {
+        "question": "Which city was founded by Alexander the Great in Egypt and became a major cultural center?",
+        "options": {
+          "A": "Memphis",
+          "B": "Sparta",
+          "C": "Uruk",
+          "D": "Alexandria"
+        },
+        "explanation": "Alexandria was founded by Alexander the Great in 331 BCE and became a major center of learning."
+      },
+      "es": {
+        "question": "¿Qué ciudad fue fundada por Alejandro Magno en Egipto y se convirtió en un gran centro cultural?",
+        "options": {
+          "A": "Menfis",
+          "B": "Esparta",
+          "C": "Uruk",
+          "D": "Alejandría"
+        },
+        "explanation": "Alejandría fue fundada por Alejandro Magno en 331 a. C. y se convirtió en un importante centro del saber."
+      },
+      "pt": {
+        "question": "Qual cidade foi fundada por Alexandre, o Grande, no Egito e se tornou um grande centro cultural?",
+        "options": {
+          "A": "Mênfis",
+          "B": "Esparta",
+          "C": "Uruk",
+          "D": "Alexandria"
+        },
+        "explanation": "Alexandria foi fundada por Alexandre, o Grande, em 331 a.C. e tornou-se um importante centro de conhecimento."
+      },
+      "ht": {
+        "question": "Ki vil Aleksann Legran te fonde nan peyi Lejip ki te vin yon gwo sant kiltirèl?",
+        "options": {
+          "A": "Menfis",
+          "B": "Espat",
+          "C": "Ourouk",
+          "D": "Aleksandri"
+        },
+        "explanation": "Aleksandri te fonde pa Aleksann Legran nan ane 331 anvan Jezi Kris, epi li te vin yon gwo sant konesans."
+      },
+      "de": {
+        "question": "Welche Stadt gründete Alexander der Große in Ägypten, die später ein bedeutendes Kulturzentrum wurde?",
+        "options": {
+          "A": "Memphis",
+          "B": "Sparta",
+          "C": "Uruk",
+          "D": "Alexandria"
+        },
+        "explanation": "Alexandria wurde 331 v. Chr. von Alexander dem Großen gegründet und entwickelte sich zu einem bedeutenden Wissenszentrum."
+      },
+      "ar": {
+        "question": "أي مدينة أسسها الإسكندر الأكبر في مصر وأصبحت مركزاً ثقافياً كبيراً؟",
+        "options": {
+          "A": "منف",
+          "B": "إسبرطة",
+          "C": "أوروك",
+          "D": "الإسكندرية"
+        },
+        "explanation": "أسس الإسكندر الأكبر الإسكندرية عام 331 قبل الميلاد، وأصبحت مركزاً مهماً للعلم والمعرفة."
+      },
+      "zh-CN": {
+        "question": "亚历山大大帝在埃及建立了哪座后来成为重要文化中心的城市？",
+        "options": {
+          "A": "孟菲斯",
+          "B": "斯巴达",
+          "C": "乌鲁克",
+          "D": "亚历山大城"
+        },
+        "explanation": "亚历山大城由亚历山大大帝于公元前331年建立，后来成为重要的知识中心。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-009",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité grecque est considérée comme le berceau de la démocratie ?",
+        "options": {
+          "A": "Athènes",
+          "B": "Sparte",
+          "C": "Corinthe",
+          "D": "Argos"
+        },
+        "explanation": "Athènes développa au Ve siècle av. J.-C. une forme ancienne de démocratie directe."
+      },
+      "en": {
+        "question": "Which Greek city is considered the birthplace of democracy?",
+        "options": {
+          "A": "Athens",
+          "B": "Sparta",
+          "C": "Corinth",
+          "D": "Argos"
+        },
+        "explanation": "Athens developed an early form of direct democracy in the fifth century BCE."
+      },
+      "es": {
+        "question": "¿Qué ciudad griega es considerada la cuna de la democracia?",
+        "options": {
+          "A": "Atenas",
+          "B": "Esparta",
+          "C": "Corinto",
+          "D": "Argos"
+        },
+        "explanation": "Atenas desarrolló una forma temprana de democracia directa en el siglo V a. C."
+      },
+      "pt": {
+        "question": "Qual cidade grega é considerada o berço da democracia?",
+        "options": {
+          "A": "Atenas",
+          "B": "Esparta",
+          "C": "Corinto",
+          "D": "Argos"
+        },
+        "explanation": "Atenas desenvolveu uma forma antiga de democracia direta no século V a.C."
+      },
+      "ht": {
+        "question": "Ki vil grèk yo konsidere kòm bèso demokrasi a?",
+        "options": {
+          "A": "Atèn",
+          "B": "Espat",
+          "C": "Korent",
+          "D": "Agòs"
+        },
+        "explanation": "Atèn te devlope yon premye fòm demokrasi dirèk nan senkyèm syèk anvan Jezi Kris."
+      },
+      "de": {
+        "question": "Welche griechische Stadt gilt als Wiege der Demokratie?",
+        "options": {
+          "A": "Athen",
+          "B": "Sparta",
+          "C": "Korinth",
+          "D": "Argos"
+        },
+        "explanation": "Athen entwickelte im fünften Jahrhundert v. Chr. eine frühe Form der direkten Demokratie."
+      },
+      "ar": {
+        "question": "أي مدينة يونانية تُعد مهد الديمقراطية؟",
+        "options": {
+          "A": "أثينا",
+          "B": "إسبرطة",
+          "C": "كورنثوس",
+          "D": "أرغوس"
+        },
+        "explanation": "طورت أثينا شكلاً مبكراً من الديمقراطية المباشرة في القرن الخامس قبل الميلاد."
+      },
+      "zh-CN": {
+        "question": "哪座希腊城市被认为是民主制度的发源地？",
+        "options": {
+          "A": "雅典",
+          "B": "斯巴达",
+          "C": "科林斯",
+          "D": "阿尔戈斯"
+        },
+        "explanation": "雅典在公元前五世纪发展出早期的直接民主制度。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-010",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité grecque était connue pour son organisation sociale fortement tournée vers la formation militaire ?",
+        "options": {
+          "A": "Milet",
+          "B": "Sparte",
+          "C": "Athènes",
+          "D": "Delphes"
+        },
+        "explanation": "Sparte organisait une grande partie de la vie de ses citoyens autour de la discipline et de l'entraînement militaire."
+      },
+      "en": {
+        "question": "Which Greek city was known for a social system strongly focused on military training?",
+        "options": {
+          "A": "Miletus",
+          "B": "Sparta",
+          "C": "Athens",
+          "D": "Delphi"
+        },
+        "explanation": "Sparta organized much of its citizens' lives around discipline and military training."
+      },
+      "es": {
+        "question": "¿Qué ciudad griega era conocida por una organización social centrada en la formación militar?",
+        "options": {
+          "A": "Mileto",
+          "B": "Esparta",
+          "C": "Atenas",
+          "D": "Delfos"
+        },
+        "explanation": "Esparta organizaba gran parte de la vida de sus ciudadanos alrededor de la disciplina y el entrenamiento militar."
+      },
+      "pt": {
+        "question": "Qual cidade grega era conhecida por uma organização social fortemente voltada ao treinamento militar?",
+        "options": {
+          "A": "Mileto",
+          "B": "Esparta",
+          "C": "Atenas",
+          "D": "Delfos"
+        },
+        "explanation": "Esparta organizava grande parte da vida de seus cidadãos em torno da disciplina e do treinamento militar."
+      },
+      "ht": {
+        "question": "Ki vil grèk ki te gen yon òganizasyon sosyal ki te santre anpil sou fòmasyon militè?",
+        "options": {
+          "A": "Milè",
+          "B": "Espat",
+          "C": "Atèn",
+          "D": "Delfi"
+        },
+        "explanation": "Espat te òganize yon gwo pati nan lavi sitwayen li yo sou disiplin ak fòmasyon militè."
+      },
+      "de": {
+        "question": "Welche griechische Stadt war für eine Gesellschaftsordnung bekannt, die stark auf militärische Ausbildung ausgerichtet war?",
+        "options": {
+          "A": "Milet",
+          "B": "Sparta",
+          "C": "Athen",
+          "D": "Delphi"
+        },
+        "explanation": "Sparta richtete einen großen Teil des Lebens ihrer Bürger auf Disziplin und militärische Ausbildung aus."
+      },
+      "ar": {
+        "question": "أي مدينة يونانية عُرفت بنظام اجتماعي يركز بشدة على التدريب العسكري؟",
+        "options": {
+          "A": "ميليتوس",
+          "B": "إسبرطة",
+          "C": "أثينا",
+          "D": "دلفي"
+        },
+        "explanation": "نظمت إسبرطة جانباً كبيراً من حياة مواطنيها حول الانضباط والتدريب العسكري."
+      },
+      "zh-CN": {
+        "question": "哪座希腊城市以高度重视军事训练的社会制度而闻名？",
+        "options": {
+          "A": "米利都",
+          "B": "斯巴达",
+          "C": "雅典",
+          "D": "德尔斐"
+        },
+        "explanation": "斯巴达人的生活很大程度上围绕纪律和军事训练展开。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-011",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité fondée par les Phéniciens devint une grande puissance commerciale en Méditerranée occidentale ?",
+        "options": {
+          "A": "Athènes",
+          "B": "Alexandrie",
+          "C": "Carthage",
+          "D": "Babylone"
+        },
+        "explanation": "Carthage fut fondée par des Phéniciens venus de Tyr et devint une grande puissance maritime et commerciale."
+      },
+      "en": {
+        "question": "Which city founded by the Phoenicians became a major trading power in the western Mediterranean?",
+        "options": {
+          "A": "Athens",
+          "B": "Alexandria",
+          "C": "Carthage",
+          "D": "Babylon"
+        },
+        "explanation": "Carthage was founded by Phoenicians from Tyre and became a major maritime and trading power."
+      },
+      "es": {
+        "question": "¿Qué ciudad fundada por los fenicios se convirtió en una gran potencia comercial del Mediterráneo occidental?",
+        "options": {
+          "A": "Atenas",
+          "B": "Alejandría",
+          "C": "Cartago",
+          "D": "Babilonia"
+        },
+        "explanation": "Cartago fue fundada por fenicios procedentes de Tiro y se convirtió en una gran potencia marítima y comercial."
+      },
+      "pt": {
+        "question": "Qual cidade fundada pelos fenícios se tornou uma grande potência comercial no Mediterrâneo ocidental?",
+        "options": {
+          "A": "Atenas",
+          "B": "Alexandria",
+          "C": "Cartago",
+          "D": "Babilônia"
+        },
+        "explanation": "Cartago foi fundada por fenícios vindos de Tiro e tornou-se uma grande potência marítima e comercial."
+      },
+      "ht": {
+        "question": "Ki vil Fenisyen te fonde ki te vin yon gwo pisans komèsyal nan lwès lanmè Mediterane a?",
+        "options": {
+          "A": "Atèn",
+          "B": "Aleksandri",
+          "C": "Katag",
+          "D": "Babilòn"
+        },
+        "explanation": "Fenisyen ki te soti Tir te fonde Katag, epi vil la te vin yon gwo pisans maritim ak komèsyal."
+      },
+      "de": {
+        "question": "Welche von Phöniziern gegründete Stadt wurde zu einer bedeutenden Handelsmacht im westlichen Mittelmeer?",
+        "options": {
+          "A": "Athen",
+          "B": "Alexandria",
+          "C": "Karthago",
+          "D": "Babylon"
+        },
+        "explanation": "Karthago wurde von Phöniziern aus Tyros gegründet und entwickelte sich zu einer bedeutenden See- und Handelsmacht."
+      },
+      "ar": {
+        "question": "أي مدينة أسسها الفينيقيون وأصبحت قوة تجارية كبرى في غرب البحر المتوسط؟",
+        "options": {
+          "A": "أثينا",
+          "B": "الإسكندرية",
+          "C": "قرطاج",
+          "D": "بابل"
+        },
+        "explanation": "أسس الفينيقيون القادمون من صور قرطاج، وأصبحت قوة بحرية وتجارية كبرى."
+      },
+      "zh-CN": {
+        "question": "哪座由腓尼基人建立的城市后来成为地中海西部的重要商业强国？",
+        "options": {
+          "A": "雅典",
+          "B": "亚历山大城",
+          "C": "迦太基",
+          "D": "巴比伦"
+        },
+        "explanation": "迦太基由来自推罗的腓尼基人建立，后来成为重要的海上和贸易强国。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-012",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité antique devint le centre politique d'un vaste empire qui domina une grande partie de la Méditerranée ?",
+        "options": {
+          "A": "Uruk",
+          "B": "Hattusa",
+          "C": "Mohenjo-daro",
+          "D": "Rome"
+        },
+        "explanation": "Rome devint le centre de la République puis de l'Empire romain, qui domina une grande partie du monde méditerranéen."
+      },
+      "en": {
+        "question": "Which ancient city became the political center of a vast empire that dominated much of the Mediterranean?",
+        "options": {
+          "A": "Uruk",
+          "B": "Hattusa",
+          "C": "Mohenjo-daro",
+          "D": "Rome"
+        },
+        "explanation": "Rome became the center of the Roman Republic and later the Roman Empire, which dominated much of the Mediterranean world."
+      },
+      "es": {
+        "question": "¿Qué ciudad antigua se convirtió en el centro político de un vasto imperio que dominó gran parte del Mediterráneo?",
+        "options": {
+          "A": "Uruk",
+          "B": "Hattusa",
+          "C": "Mohenjo-daro",
+          "D": "Roma"
+        },
+        "explanation": "Roma fue el centro de la República y después del Imperio romano, que dominó gran parte del mundo mediterráneo."
+      },
+      "pt": {
+        "question": "Qual cidade antiga se tornou o centro político de um vasto império que dominou grande parte do Mediterrâneo?",
+        "options": {
+          "A": "Uruk",
+          "B": "Hattusa",
+          "C": "Mohenjo-daro",
+          "D": "Roma"
+        },
+        "explanation": "Roma tornou-se o centro da República e depois do Império Romano, que dominou grande parte do mundo mediterrâneo."
+      },
+      "ht": {
+        "question": "Ki ansyen vil ki te vin sant politik yon gwo anpi ki te domine anpil nan zòn Mediterane a?",
+        "options": {
+          "A": "Ourouk",
+          "B": "Hattousa",
+          "C": "Mohenjo-daro",
+          "D": "Wòm"
+        },
+        "explanation": "Wòm te vin sant Repiblik Women an epi pita Anpi Women an, ki te domine anpil nan mond Mediterane a."
+      },
+      "de": {
+        "question": "Welche antike Stadt wurde zum politischen Zentrum eines riesigen Reiches, das große Teile des Mittelmeerraums beherrschte?",
+        "options": {
+          "A": "Uruk",
+          "B": "Hattusa",
+          "C": "Mohenjo-Daro",
+          "D": "Rom"
+        },
+        "explanation": "Rom wurde zum Zentrum der Römischen Republik und später des Römischen Reiches, das große Teile des Mittelmeerraums beherrschte."
+      },
+      "ar": {
+        "question": "أي مدينة قديمة أصبحت المركز السياسي لإمبراطورية واسعة سيطرت على جزء كبير من البحر المتوسط؟",
+        "options": {
+          "A": "أوروك",
+          "B": "حاتوشا",
+          "C": "موهينجو دارو",
+          "D": "روما"
+        },
+        "explanation": "أصبحت روما مركز الجمهورية الرومانية ثم الإمبراطورية التي سيطرت على جزء كبير من عالم البحر المتوسط."
+      },
+      "zh-CN": {
+        "question": "哪座古代城市成为了一个统治地中海大部分地区的庞大帝国的政治中心？",
+        "options": {
+          "A": "乌鲁克",
+          "B": "哈图沙",
+          "C": "摩亨佐-达罗",
+          "D": "罗马"
+        },
+        "explanation": "罗马先后成为罗马共和国和罗马帝国的中心，后者统治了地中海世界的广大地区。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-013",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité était la capitale cérémonielle de l'Empire achéménide et abritait le grand palais de Darius Ier ?",
+        "options": {
+          "A": "Persépolis",
+          "B": "Athènes",
+          "C": "Alexandrie",
+          "D": "Ninive"
+        },
+        "explanation": "Persépolis fut une capitale cérémonielle majeure de l'Empire achéménide, avec un vaste complexe palatial."
+      },
+      "en": {
+        "question": "Which city was the ceremonial capital of the Achaemenid Empire and housed the great palace of Darius I?",
+        "options": {
+          "A": "Persepolis",
+          "B": "Athens",
+          "C": "Alexandria",
+          "D": "Nineveh"
+        },
+        "explanation": "Persepolis was a major ceremonial capital of the Achaemenid Empire, with a vast palace complex."
+      },
+      "es": {
+        "question": "¿Qué ciudad fue la capital ceremonial del Imperio aqueménida y albergó el gran palacio de Darío I?",
+        "options": {
+          "A": "Persépolis",
+          "B": "Atenas",
+          "C": "Alejandría",
+          "D": "Nínive"
+        },
+        "explanation": "Persépolis fue una importante capital ceremonial del Imperio aqueménida, con un amplio complejo palaciego."
+      },
+      "pt": {
+        "question": "Qual cidade foi a capital cerimonial do Império Aquemênida e abrigou o grande palácio de Dario I?",
+        "options": {
+          "A": "Persépolis",
+          "B": "Atenas",
+          "C": "Alexandria",
+          "D": "Nínive"
+        },
+        "explanation": "Persépolis foi uma importante capital cerimonial do Império Aquemênida, com um grande complexo palaciano."
+      },
+      "ht": {
+        "question": "Ki vil ki te kapital seremonièl Anpi Akemenid la epi ki te gen gwo palè Dariyis Premye a?",
+        "options": {
+          "A": "Persepolis",
+          "B": "Atèn",
+          "C": "Aleksandri",
+          "D": "Niniv"
+        },
+        "explanation": "Persepolis te yon gwo kapital seremonièl Anpi Akemenid la, ak yon gwo konplèks palè."
+      },
+      "de": {
+        "question": "Welche Stadt war die zeremonielle Hauptstadt des Achämenidenreiches und beherbergte den großen Palast von Dareios I.?",
+        "options": {
+          "A": "Persepolis",
+          "B": "Athen",
+          "C": "Alexandria",
+          "D": "Ninive"
+        },
+        "explanation": "Persepolis war eine bedeutende zeremonielle Hauptstadt des Achämenidenreiches mit einer großen Palastanlage."
+      },
+      "ar": {
+        "question": "أي مدينة كانت العاصمة الاحتفالية للإمبراطورية الأخمينية واحتوت على قصر داريوس الأول الكبير؟",
+        "options": {
+          "A": "برسبوليس",
+          "B": "أثينا",
+          "C": "الإسكندرية",
+          "D": "نينوى"
+        },
+        "explanation": "كانت برسبوليس عاصمة احتفالية مهمة للإمبراطورية الأخمينية، واحتوت على مجمع قصور واسع."
+      },
+      "zh-CN": {
+        "question": "哪座城市是阿契美尼德帝国的礼仪首都，并拥有大流士一世的宏伟宫殿？",
+        "options": {
+          "A": "波斯波利斯",
+          "B": "雅典",
+          "C": "亚历山大城",
+          "D": "尼尼微"
+        },
+        "explanation": "波斯波利斯是阿契美尼德帝国重要的礼仪首都，拥有庞大的宫殿建筑群。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-014",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité de la civilisation de l'Indus est célèbre pour son grand bain public ?",
+        "options": {
+          "A": "Harappa",
+          "B": "Mohenjo-daro",
+          "C": "Babylone",
+          "D": "Suse"
+        },
+        "explanation": "Mohenjo-daro possédait le Grand Bain, un remarquable ouvrage public de la civilisation de l'Indus."
+      },
+      "en": {
+        "question": "Which city of the Indus civilization is famous for its Great Bath?",
+        "options": {
+          "A": "Harappa",
+          "B": "Mohenjo-daro",
+          "C": "Babylon",
+          "D": "Susa"
+        },
+        "explanation": "Mohenjo-daro had the Great Bath, a remarkable public structure of the Indus civilization."
+      },
+      "es": {
+        "question": "¿Qué ciudad de la civilización del Indo es famosa por su Gran Baño?",
+        "options": {
+          "A": "Harappa",
+          "B": "Mohenjo-daro",
+          "C": "Babilonia",
+          "D": "Susa"
+        },
+        "explanation": "Mohenjo-daro tenía el Gran Baño, una notable construcción pública de la civilización del Indo."
+      },
+      "pt": {
+        "question": "Qual cidade da civilização do Indo é famosa por seu Grande Banho?",
+        "options": {
+          "A": "Harappa",
+          "B": "Mohenjo-daro",
+          "C": "Babilônia",
+          "D": "Susa"
+        },
+        "explanation": "Mohenjo-daro possuía o Grande Banho, uma notável construção pública da civilização do Indo."
+      },
+      "ht": {
+        "question": "Ki vil nan sivilizasyon Endis la ki pi popilè pou Gwo Basen li a?",
+        "options": {
+          "A": "Harappa",
+          "B": "Mohenjo-daro",
+          "C": "Babilòn",
+          "D": "Souz"
+        },
+        "explanation": "Mohenjo-daro te gen Gwo Basen an, yon konstriksyon piblik remakab nan sivilizasyon Endis la."
+      },
+      "de": {
+        "question": "Welche Stadt der Indus-Kultur ist für ihr großes Badebecken bekannt?",
+        "options": {
+          "A": "Harappa",
+          "B": "Mohenjo-Daro",
+          "C": "Babylon",
+          "D": "Susa"
+        },
+        "explanation": "Mohenjo-Daro besaß das Große Bad, ein bemerkenswertes öffentliches Bauwerk der Indus-Kultur."
+      },
+      "ar": {
+        "question": "أي مدينة من حضارة وادي السند اشتهرت بالحمام الكبير؟",
+        "options": {
+          "A": "هارابا",
+          "B": "موهينجو دارو",
+          "C": "بابل",
+          "D": "سوسة"
+        },
+        "explanation": "احتوت موهينجو دارو على الحمام الكبير، وهو مبنى عام مميز من حضارة وادي السند."
+      },
+      "zh-CN": {
+        "question": "印度河文明的哪座城市以大型公共浴池而闻名？",
+        "options": {
+          "A": "哈拉帕",
+          "B": "摩亨佐-达罗",
+          "C": "巴比伦",
+          "D": "苏萨"
+        },
+        "explanation": "摩亨佐-达罗拥有大型公共浴池，这是印度河文明一项引人注目的公共建筑。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-015",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité de la vallée de l'Indus a donné son nom à une grande civilisation de l'âge du bronze ?",
+        "options": {
+          "A": "Ur",
+          "B": "Ninive",
+          "C": "Harappa",
+          "D": "Thèbes"
+        },
+        "explanation": "Harappa est l'un des sites majeurs qui ont donné leur nom à la civilisation harappéenne, aussi appelée civilisation de l'Indus."
+      },
+      "en": {
+        "question": "Which Indus Valley city gave its name to a major Bronze Age civilization?",
+        "options": {
+          "A": "Ur",
+          "B": "Nineveh",
+          "C": "Harappa",
+          "D": "Thebes"
+        },
+        "explanation": "Harappa is one of the major sites that gave its name to the Harappan civilization, also known as the Indus civilization."
+      },
+      "es": {
+        "question": "¿Qué ciudad del valle del Indo dio su nombre a una gran civilización de la Edad del Bronce?",
+        "options": {
+          "A": "Ur",
+          "B": "Nínive",
+          "C": "Harappa",
+          "D": "Tebas"
+        },
+        "explanation": "Harappa es uno de los principales yacimientos que dieron nombre a la civilización harappa, también llamada civilización del Indo."
+      },
+      "pt": {
+        "question": "Qual cidade do vale do Indo deu nome a uma grande civilização da Idade do Bronze?",
+        "options": {
+          "A": "Ur",
+          "B": "Nínive",
+          "C": "Harappa",
+          "D": "Tebas"
+        },
+        "explanation": "Harappa é um dos principais sítios que deram nome à civilização harappiana, também chamada civilização do Indo."
+      },
+      "ht": {
+        "question": "Ki vil nan vale Endis la ki te bay yon gwo sivilizasyon nan Laj Bwonz la non li?",
+        "options": {
+          "A": "Our",
+          "B": "Niniv",
+          "C": "Harappa",
+          "D": "Tèb"
+        },
+        "explanation": "Harappa se youn nan gwo sit ki te bay sivilizasyon Harappa a non li, yo rele l tou sivilizasyon Endis la."
+      },
+      "de": {
+        "question": "Welche Stadt im Industal gab einer bedeutenden Zivilisation der Bronzezeit ihren Namen?",
+        "options": {
+          "A": "Ur",
+          "B": "Ninive",
+          "C": "Harappa",
+          "D": "Theben"
+        },
+        "explanation": "Harappa ist eine der bedeutenden Fundstätten, nach denen die Harappa-Kultur, auch Indus-Kultur genannt, benannt wurde."
+      },
+      "ar": {
+        "question": "أي مدينة في وادي السند أعطت اسمها لحضارة كبرى من العصر البرونزي؟",
+        "options": {
+          "A": "أور",
+          "B": "نينوى",
+          "C": "هارابا",
+          "D": "طيبة"
+        },
+        "explanation": "هارابا من المواقع الرئيسية التي سُمّيت باسمها حضارة هارابا، المعروفة أيضاً بحضارة وادي السند."
+      },
+      "zh-CN": {
+        "question": "印度河流域的哪座城市为青铜时代的一大文明提供了名称？",
+        "options": {
+          "A": "乌尔",
+          "B": "尼尼微",
+          "C": "哈拉帕",
+          "D": "底比斯"
+        },
+        "explanation": "哈拉帕是重要的考古遗址之一，哈拉帕文明也被称为印度河文明。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-016",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle ville chinoise fut la capitale de plusieurs dynasties et un important centre de la Chine ancienne ?",
+        "options": {
+          "A": "Canton",
+          "B": "Nankin",
+          "C": "Suzhou",
+          "D": "Chang'an"
+        },
+        "explanation": "Chang'an, l'actuelle Xi'an, fut la capitale de plusieurs dynasties et un grand centre politique et culturel."
+      },
+      "en": {
+        "question": "Which Chinese city was the capital of several dynasties and an important center of ancient China?",
+        "options": {
+          "A": "Canton",
+          "B": "Nanjing",
+          "C": "Suzhou",
+          "D": "Chang'an"
+        },
+        "explanation": "Chang'an, present-day Xi'an, was the capital of several dynasties and a major political and cultural center."
+      },
+      "es": {
+        "question": "¿Qué ciudad china fue capital de varias dinastías y un importante centro de la China antigua?",
+        "options": {
+          "A": "Cantón",
+          "B": "Nankín",
+          "C": "Suzhou",
+          "D": "Chang'an"
+        },
+        "explanation": "Chang'an, la actual Xi'an, fue capital de varias dinastías y un importante centro político y cultural."
+      },
+      "pt": {
+        "question": "Qual cidade chinesa foi capital de várias dinastias e um importante centro da China antiga?",
+        "options": {
+          "A": "Cantão",
+          "B": "Nanquin",
+          "C": "Suzhou",
+          "D": "Chang'an"
+        },
+        "explanation": "Chang'an, a atual Xi'an, foi capital de várias dinastias e um importante centro político e cultural."
+      },
+      "ht": {
+        "question": "Ki vil Chinwa ki te kapital plizyè dinasti epi yon gwo sant nan ansyen peyi Lachin?",
+        "options": {
+          "A": "Kanton",
+          "B": "Nankin",
+          "C": "Suzhou",
+          "D": "Chang'an"
+        },
+        "explanation": "Chang'an, ki se Xi'an jodi a, te kapital plizyè dinasti ak yon gwo sant politik ak kiltirèl."
+      },
+      "de": {
+        "question": "Welche chinesische Stadt war Hauptstadt mehrerer Dynastien und ein wichtiges Zentrum des alten China?",
+        "options": {
+          "A": "Kanton",
+          "B": "Nanjing",
+          "C": "Suzhou",
+          "D": "Chang'an"
+        },
+        "explanation": "Chang'an, das heutige Xi'an, war Hauptstadt mehrerer Dynastien und ein bedeutendes politisches und kulturelles Zentrum."
+      },
+      "ar": {
+        "question": "أي مدينة صينية كانت عاصمة لعدة سلالات ومركزاً مهماً للصين القديمة؟",
+        "options": {
+          "A": "قوانغتشو",
+          "B": "نانجينغ",
+          "C": "سوتشو",
+          "D": "تشانغآن"
+        },
+        "explanation": "كانت تشانغآن، المعروفة اليوم باسم شيآن، عاصمة لعدة سلالات ومركزاً سياسياً وثقافياً مهماً."
+      },
+      "zh-CN": {
+        "question": "中国哪座城市曾是多个朝代的都城，也是古代中国的重要中心？",
+        "options": {
+          "A": "广州",
+          "B": "南京",
+          "C": "苏州",
+          "D": "长安"
+        },
+        "explanation": "长安，也就是今天的西安，曾是多个朝代的都城和重要的政治文化中心。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-017",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité de Crète était le centre principal de la civilisation minoenne ?",
+        "options": {
+          "A": "Cnossos",
+          "B": "Mycènes",
+          "C": "Troie",
+          "D": "Delphes"
+        },
+        "explanation": "Cnossos était le principal centre palatial de la civilisation minoenne en Crète."
+      },
+      "en": {
+        "question": "Which city in Crete was the main center of the Minoan civilization?",
+        "options": {
+          "A": "Knossos",
+          "B": "Mycenae",
+          "C": "Troy",
+          "D": "Delphi"
+        },
+        "explanation": "Knossos was the main palace center of the Minoan civilization on Crete."
+      },
+      "es": {
+        "question": "¿Qué ciudad de Creta fue el principal centro de la civilización minoica?",
+        "options": {
+          "A": "Cnosos",
+          "B": "Micenas",
+          "C": "Troya",
+          "D": "Delfos"
+        },
+        "explanation": "Cnosos fue el principal centro palaciego de la civilización minoica en Creta."
+      },
+      "pt": {
+        "question": "Qual cidade de Creta foi o principal centro da civilização minoica?",
+        "options": {
+          "A": "Cnossos",
+          "B": "Micenas",
+          "C": "Troia",
+          "D": "Delfos"
+        },
+        "explanation": "Cnossos foi o principal centro palaciano da civilização minoica em Creta."
+      },
+      "ht": {
+        "question": "Ki vil nan zile Krèt ki te pi gwo sant sivilizasyon Minoyen an?",
+        "options": {
+          "A": "Knossos",
+          "B": "Mikèn",
+          "C": "Twoua",
+          "D": "Delfi"
+        },
+        "explanation": "Knossos te pi gwo sant palè sivilizasyon Minoyen an nan zile Krèt."
+      },
+      "de": {
+        "question": "Welche Stadt auf Kreta war das wichtigste Zentrum der minoischen Kultur?",
+        "options": {
+          "A": "Knossos",
+          "B": "Mykene",
+          "C": "Troja",
+          "D": "Delphi"
+        },
+        "explanation": "Knossos war das wichtigste Palastzentrum der minoischen Kultur auf Kreta."
+      },
+      "ar": {
+        "question": "أي مدينة في جزيرة كريت كانت المركز الرئيسي للحضارة المينوية؟",
+        "options": {
+          "A": "كنوسوس",
+          "B": "موكناي",
+          "C": "طروادة",
+          "D": "دلفي"
+        },
+        "explanation": "كانت كنوسوس المركز الرئيسي للقصور في الحضارة المينوية بجزيرة كريت."
+      },
+      "zh-CN": {
+        "question": "克里特岛上的哪座城市是米诺斯文明的主要中心？",
+        "options": {
+          "A": "克诺索斯",
+          "B": "迈锡尼",
+          "C": "特洛伊",
+          "D": "德尔斐"
+        },
+        "explanation": "克诺索斯是克里特岛米诺斯文明最重要的宫殿中心。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-018",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité grecque de l'âge du bronze est associée au roi Agamemnon dans la tradition homérique ?",
+        "options": {
+          "A": "Athènes",
+          "B": "Mycènes",
+          "C": "Sparte",
+          "D": "Milet"
+        },
+        "explanation": "Mycènes est traditionnellement associée à Agamemnon, le chef grec dans les récits de la guerre de Troie."
+      },
+      "en": {
+        "question": "Which Bronze Age Greek city is associated with King Agamemnon in Homeric tradition?",
+        "options": {
+          "A": "Athens",
+          "B": "Mycenae",
+          "C": "Sparta",
+          "D": "Miletus"
+        },
+        "explanation": "Mycenae is traditionally associated with Agamemnon, the Greek leader in stories of the Trojan War."
+      },
+      "es": {
+        "question": "¿Qué ciudad griega de la Edad del Bronce está asociada con el rey Agamenón en la tradición homérica?",
+        "options": {
+          "A": "Atenas",
+          "B": "Micenas",
+          "C": "Esparta",
+          "D": "Mileto"
+        },
+        "explanation": "Micenas se asocia tradicionalmente con Agamenón, el líder griego en los relatos de la guerra de Troya."
+      },
+      "pt": {
+        "question": "Qual cidade grega da Idade do Bronze está associada ao rei Agamenon na tradição homérica?",
+        "options": {
+          "A": "Atenas",
+          "B": "Micenas",
+          "C": "Esparta",
+          "D": "Mileto"
+        },
+        "explanation": "Micenas é tradicionalmente associada a Agamenon, o líder grego nas narrativas da Guerra de Troia."
+      },
+      "ht": {
+        "question": "Ki vil grèk nan Laj Bwonz la ki asosye ak wa Agamemnon nan tradisyon istwa Omè yo?",
+        "options": {
+          "A": "Atèn",
+          "B": "Mikèn",
+          "C": "Espat",
+          "D": "Milè"
+        },
+        "explanation": "Tradisyonèlman, Mikèn asosye ak Agamemnon, chèf grèk nan istwa lagè Twoua a."
+      },
+      "de": {
+        "question": "Welche griechische Stadt der Bronzezeit wird in der homerischen Tradition mit König Agamemnon verbunden?",
+        "options": {
+          "A": "Athen",
+          "B": "Mykene",
+          "C": "Sparta",
+          "D": "Milet"
+        },
+        "explanation": "Mykene wird traditionell mit Agamemnon verbunden, dem griechischen Anführer in den Erzählungen vom Trojanischen Krieg."
+      },
+      "ar": {
+        "question": "أي مدينة يونانية من العصر البرونزي ارتبطت بالملك أجاممنون في التراث الهوميري؟",
+        "options": {
+          "A": "أثينا",
+          "B": "موكناي",
+          "C": "إسبرطة",
+          "D": "ميليتوس"
+        },
+        "explanation": "ترتبط موكناي تقليدياً بأجاممنون، القائد اليوناني في روايات حرب طروادة."
+      },
+      "zh-CN": {
+        "question": "在荷马传统中，哪座青铜时代的希腊城市与阿伽门农国王有关？",
+        "options": {
+          "A": "雅典",
+          "B": "迈锡尼",
+          "C": "斯巴达",
+          "D": "米利都"
+        },
+        "explanation": "迈锡尼在传统上与阿伽门农有关，他是特洛伊战争故事中的希腊领袖。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-019",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité antique d'Asie Mineure était célèbre pour le temple d'Artémis, l'une des Sept Merveilles du monde antique ?",
+        "options": {
+          "A": "Troie",
+          "B": "Sardes",
+          "C": "Éphèse",
+          "D": "Pergame"
+        },
+        "explanation": "Éphèse abritait le célèbre temple d'Artémis, considéré comme l'une des Sept Merveilles du monde antique."
+      },
+      "en": {
+        "question": "Which ancient city in Asia Minor was famous for the Temple of Artemis, one of the Seven Wonders of the ancient world?",
+        "options": {
+          "A": "Troy",
+          "B": "Sardis",
+          "C": "Ephesus",
+          "D": "Pergamon"
+        },
+        "explanation": "Ephesus housed the famous Temple of Artemis, considered one of the Seven Wonders of the ancient world."
+      },
+      "es": {
+        "question": "¿Qué ciudad antigua de Asia Menor era famosa por el templo de Artemisa, una de las Siete Maravillas del mundo antiguo?",
+        "options": {
+          "A": "Troya",
+          "B": "Sardes",
+          "C": "Éfeso",
+          "D": "Pérgamo"
+        },
+        "explanation": "Éfeso albergaba el famoso templo de Artemisa, considerado una de las Siete Maravillas del mundo antiguo."
+      },
+      "pt": {
+        "question": "Qual cidade antiga da Ásia Menor era famosa pelo templo de Ártemis, uma das Sete Maravilhas do mundo antigo?",
+        "options": {
+          "A": "Troia",
+          "B": "Sardes",
+          "C": "Éfeso",
+          "D": "Pérgamo"
+        },
+        "explanation": "Éfeso abrigava o famoso templo de Ártemis, considerado uma das Sete Maravilhas do mundo antigo."
+      },
+      "ht": {
+        "question": "Ki ansyen vil nan Azi Minè ki te popilè pou tanp Atemis la, youn nan Sèt Mèvèy mond ansyen an?",
+        "options": {
+          "A": "Twoua",
+          "B": "Sard",
+          "C": "Efèz",
+          "D": "Pègam"
+        },
+        "explanation": "Efèz te gen pi popilè tanp Atemis la, yo te konsidere kòm youn nan Sèt Mèvèy mond ansyen an."
+      },
+      "de": {
+        "question": "Welche antike Stadt in Kleinasien war für den Artemistempel bekannt, eines der Sieben Weltwunder der Antike?",
+        "options": {
+          "A": "Troja",
+          "B": "Sardes",
+          "C": "Ephesos",
+          "D": "Pergamon"
+        },
+        "explanation": "Ephesos beherbergte den berühmten Artemistempel, der zu den Sieben Weltwundern der Antike zählte."
+      },
+      "ar": {
+        "question": "أي مدينة قديمة في آسيا الصغرى اشتهرت بمعبد أرتميس، أحد عجائب الدنيا السبع القديمة؟",
+        "options": {
+          "A": "طروادة",
+          "B": "سارديس",
+          "C": "أفسس",
+          "D": "برغامون"
+        },
+        "explanation": "احتوت أفسس على معبد أرتميس الشهير، الذي عُدّ من عجائب الدنيا السبع القديمة."
+      },
+      "zh-CN": {
+        "question": "小亚细亚的哪座古城以阿尔忒弥斯神庙而闻名，该神庙是古代世界七大奇迹之一？",
+        "options": {
+          "A": "特洛伊",
+          "B": "萨第斯",
+          "C": "以弗所",
+          "D": "帕加马"
+        },
+        "explanation": "以弗所拥有著名的阿尔忒弥斯神庙，它被列为古代世界七大奇迹之一。"
+      }
+    }
+  },
+  {
+    "id": "HIS-008-020",
+    "categoryId": "history",
+    "seriesId": "HIS-008",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle cité romaine fut ensevelie lors de l'éruption du Vésuve en 79 apr. J.-C. ?",
+        "options": {
+          "A": "Ostie",
+          "B": "Ravenne",
+          "C": "Milan",
+          "D": "Pompéi"
+        },
+        "explanation": "Pompéi fut ensevelie sous les matériaux volcaniques lors de l'éruption du Vésuve en 79 apr. J.-C."
+      },
+      "en": {
+        "question": "Which Roman city was buried during the eruption of Mount Vesuvius in 79 CE?",
+        "options": {
+          "A": "Ostia",
+          "B": "Ravenna",
+          "C": "Milan",
+          "D": "Pompeii"
+        },
+        "explanation": "Pompeii was buried by volcanic material during the eruption of Mount Vesuvius in 79 CE."
+      },
+      "es": {
+        "question": "¿Qué ciudad romana quedó sepultada durante la erupción del Vesubio en el año 79 d. C.?",
+        "options": {
+          "A": "Ostia",
+          "B": "Rávena",
+          "C": "Milán",
+          "D": "Pompeya"
+        },
+        "explanation": "Pompeya quedó sepultada por materiales volcánicos durante la erupción del Vesubio en el año 79 d. C."
+      },
+      "pt": {
+        "question": "Qual cidade romana foi soterrada durante a erupção do Vesúvio em 79 d.C.?",
+        "options": {
+          "A": "Óstia",
+          "B": "Ravena",
+          "C": "Milão",
+          "D": "Pompeia"
+        },
+        "explanation": "Pompeia foi soterrada por materiais vulcânicos durante a erupção do Vesúvio em 79 d.C."
+      },
+      "ht": {
+        "question": "Ki vil women ki te antere anba sann pandan eripsyon vòlkan Vezèv la nan ane 79 apre Jezi Kris?",
+        "options": {
+          "A": "Ostia",
+          "B": "Ravèn",
+          "C": "Milan",
+          "D": "Ponpeyi"
+        },
+        "explanation": "Ponpeyi te antere anba materyèl vòlkanik pandan eripsyon Vezèv la nan ane 79 apre Jezi Kris."
+      },
+      "de": {
+        "question": "Welche römische Stadt wurde beim Ausbruch des Vesuvs im Jahr 79 n. Chr. verschüttet?",
+        "options": {
+          "A": "Ostia",
+          "B": "Ravenna",
+          "C": "Mailand",
+          "D": "Pompeji"
+        },
+        "explanation": "Pompeji wurde beim Ausbruch des Vesuvs im Jahr 79 n. Chr. unter vulkanischem Material begraben."
+      },
+      "ar": {
+        "question": "أي مدينة رومانية دُفنت أثناء ثوران بركان فيزوف عام 79 ميلادية؟",
+        "options": {
+          "A": "أوستيا",
+          "B": "رافينا",
+          "C": "ميلانو",
+          "D": "بومبي"
+        },
+        "explanation": "دُفنت بومبي تحت المواد البركانية أثناء ثوران بركان فيزوف عام 79 ميلادية."
+      },
+      "zh-CN": {
+        "question": "哪座罗马城市在公元79年维苏威火山喷发时被掩埋？",
+        "options": {
+          "A": "奥斯蒂亚",
+          "B": "拉文纳",
+          "C": "米兰",
+          "D": "庞贝"
+        },
+        "explanation": "公元79年维苏威火山喷发时，庞贝被火山物质掩埋。"
+      }
+    }
+  }
+]
