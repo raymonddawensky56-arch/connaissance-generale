@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ECO-004-001",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que représente l'offre en économie ?",
+        "options": {
+          "A": "La quantité que les consommateurs souhaitent acheter",
+          "B": "La quantité que les vendeurs souhaitent proposer",
+          "C": "Le montant des impôts",
+          "D": "Le nombre de consommateurs"
+        },
+        "explanation": "L'offre désigne la quantité d'un bien ou service que les vendeurs souhaitent vendre à différents prix."
+      },
+      "en": {
+        "question": "What does supply represent in economics?",
+        "options": {
+          "A": "The quantity consumers want to buy",
+          "B": "The quantity sellers want to offer",
+          "C": "The amount of taxes",
+          "D": "The number of consumers"
+        },
+        "explanation": "Supply is the quantity of a good or service that sellers are willing to sell at different prices."
+      },
+      "es": {
+        "question": "¿Qué representa la oferta en economía?",
+        "options": {
+          "A": "La cantidad que los consumidores desean comprar",
+          "B": "La cantidad que los vendedores desean ofrecer",
+          "C": "El importe de los impuestos",
+          "D": "El número de consumidores"
+        },
+        "explanation": "La oferta es la cantidad de un bien o servicio que los vendedores desean vender a distintos precios."
+      },
+      "pt": {
+        "question": "O que representa a oferta na economia?",
+        "options": {
+          "A": "A quantidade que os consumidores desejam comprar",
+          "B": "A quantidade que os vendedores desejam oferecer",
+          "C": "O valor dos impostos",
+          "D": "O número de consumidores"
+        },
+        "explanation": "A oferta é a quantidade de um bem ou serviço que os vendedores desejam vender a diferentes preços."
+      },
+      "ht": {
+        "question": "Kisa òf la reprezante nan ekonomi?",
+        "options": {
+          "A": "Kantite konsomatè yo vle achte",
+          "B": "Kantite vandè yo vle mete sou mache a",
+          "C": "Kantite taks yo",
+          "D": "Kantite konsomatè yo"
+        },
+        "explanation": "Òf la se kantite yon byen oswa sèvis vandè yo vle vann selon diferan pri."
+      },
+      "de": {
+        "question": "Was bedeutet das Angebot in der Wirtschaft?",
+        "options": {
+          "A": "Die Menge, die Verbraucher kaufen möchten",
+          "B": "Die Menge, die Verkäufer anbieten möchten",
+          "C": "Die Höhe der Steuern",
+          "D": "Die Anzahl der Verbraucher"
+        },
+        "explanation": "Das Angebot bezeichnet die Menge eines Gutes oder einer Dienstleistung, die Verkäufer zu verschiedenen Preisen verkaufen möchten."
+      },
+      "ar": {
+        "question": "ماذا يمثل العرض في علم الاقتصاد؟",
+        "options": {
+          "A": "الكمية التي يرغب المستهلكون في شرائها",
+          "B": "الكمية التي يرغب البائعون في تقديمها",
+          "C": "قيمة الضرائب",
+          "D": "عدد المستهلكين"
+        },
+        "explanation": "العرض هو كمية السلعة أو الخدمة التي يرغب البائعون في بيعها بأسعار مختلفة."
+      },
+      "zh-CN": {
+        "question": "经济学中的供给代表什么？",
+        "options": {
+          "A": "消费者想购买的数量",
+          "B": "卖方愿意提供的数量",
+          "C": "税收金额",
+          "D": "消费者人数"
+        },
+        "explanation": "供给是卖方在不同价格下愿意出售的商品或服务数量。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-002",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Que désigne la demande ?",
+        "options": {
+          "A": "La quantité que les acheteurs souhaitent acquérir",
+          "B": "La quantité produite par les usines",
+          "C": "Le nombre de magasins",
+          "D": "Le revenu de l'État"
+        },
+        "explanation": "La demande représente la quantité d'un produit que les consommateurs souhaitent et peuvent acheter à différents prix."
+      },
+      "en": {
+        "question": "What does demand mean?",
+        "options": {
+          "A": "The quantity buyers want to purchase",
+          "B": "The quantity produced by factories",
+          "C": "The number of stores",
+          "D": "Government revenue"
+        },
+        "explanation": "Demand is the quantity of a product consumers are willing and able to buy at different prices."
+      },
+      "es": {
+        "question": "¿Qué significa la demanda?",
+        "options": {
+          "A": "La cantidad que los compradores desean adquirir",
+          "B": "La cantidad producida por las fábricas",
+          "C": "El número de tiendas",
+          "D": "Los ingresos del Estado"
+        },
+        "explanation": "La demanda es la cantidad de un producto que los consumidores desean y pueden comprar a distintos precios."
+      },
+      "pt": {
+        "question": "O que significa a demanda?",
+        "options": {
+          "A": "A quantidade que os compradores desejam adquirir",
+          "B": "A quantidade produzida pelas fábricas",
+          "C": "O número de lojas",
+          "D": "A receita do governo"
+        },
+        "explanation": "A demanda é a quantidade de um produto que os consumidores desejam e podem comprar a diferentes preços."
+      },
+      "ht": {
+        "question": "Kisa demann lan vle di?",
+        "options": {
+          "A": "Kantite achtè yo vle achte",
+          "B": "Kantite faktori yo pwodui",
+          "C": "Kantite magazen yo",
+          "D": "Revni Leta"
+        },
+        "explanation": "Demann lan se kantite yon pwodwi konsomatè yo vle epi kapab achte selon diferan pri."
+      },
+      "de": {
+        "question": "Was bedeutet die Nachfrage?",
+        "options": {
+          "A": "Die Menge, die Käufer erwerben möchten",
+          "B": "Die Menge, die Fabriken herstellen",
+          "C": "Die Anzahl der Geschäfte",
+          "D": "Die Staatseinnahmen"
+        },
+        "explanation": "Die Nachfrage ist die Menge eines Produkts, die Verbraucher zu verschiedenen Preisen kaufen möchten und können."
+      },
+      "ar": {
+        "question": "ماذا يعني الطلب؟",
+        "options": {
+          "A": "الكمية التي يرغب المشترون في اقتنائها",
+          "B": "الكمية التي تنتجها المصانع",
+          "C": "عدد المتاجر",
+          "D": "إيرادات الدولة"
+        },
+        "explanation": "الطلب هو كمية المنتج التي يرغب المستهلكون ويستطيعون شراءها بأسعار مختلفة."
+      },
+      "zh-CN": {
+        "question": "需求是什么意思？",
+        "options": {
+          "A": "买方希望购买的数量",
+          "B": "工厂生产的数量",
+          "C": "商店的数量",
+          "D": "政府收入"
+        },
+        "explanation": "需求是消费者在不同价格下愿意并且能够购买的产品数量。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-003",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Selon la loi de la demande, que se passe-t-il généralement lorsque le prix augmente ?",
+        "options": {
+          "A": "La demande augmente toujours",
+          "B": "La demande ne change jamais",
+          "C": "La quantité demandée diminue",
+          "D": "L'offre disparaît"
+        },
+        "explanation": "Toutes choses égales par ailleurs, une hausse du prix entraîne généralement une baisse de la quantité demandée."
+      },
+      "en": {
+        "question": "According to the law of demand, what usually happens when the price rises?",
+        "options": {
+          "A": "Demand always increases",
+          "B": "Demand never changes",
+          "C": "Quantity demanded decreases",
+          "D": "Supply disappears"
+        },
+        "explanation": "All else being equal, a higher price generally leads to a lower quantity demanded."
+      },
+      "es": {
+        "question": "Según la ley de la demanda, ¿qué suele ocurrir cuando aumenta el precio?",
+        "options": {
+          "A": "La demanda siempre aumenta",
+          "B": "La demanda nunca cambia",
+          "C": "La cantidad demandada disminuye",
+          "D": "La oferta desaparece"
+        },
+        "explanation": "En igualdad de condiciones, un precio más alto suele reducir la cantidad demandada."
+      },
+      "pt": {
+        "question": "Segundo a lei da demanda, o que geralmente acontece quando o preço aumenta?",
+        "options": {
+          "A": "A demanda sempre aumenta",
+          "B": "A demanda nunca muda",
+          "C": "A quantidade demandada diminui",
+          "D": "A oferta desaparece"
+        },
+        "explanation": "Mantidas as demais condições, um preço mais alto geralmente reduz a quantidade demandada."
+      },
+      "ht": {
+        "question": "Dapre lwa demann lan, kisa ki rive anjeneral lè pri a monte?",
+        "options": {
+          "A": "Demann lan toujou ogmante",
+          "B": "Demann lan pa janm chanje",
+          "C": "Kantite moun mande a diminye",
+          "D": "Òf la disparèt"
+        },
+        "explanation": "Lè tout lòt kondisyon rete menm jan, yon pri ki pi wo anjeneral fè kantite moun mande a diminye."
+      },
+      "de": {
+        "question": "Was geschieht nach dem Nachfragegesetz normalerweise, wenn der Preis steigt?",
+        "options": {
+          "A": "Die Nachfrage steigt immer",
+          "B": "Die Nachfrage ändert sich nie",
+          "C": "Die nachgefragte Menge sinkt",
+          "D": "Das Angebot verschwindet"
+        },
+        "explanation": "Unter sonst gleichen Bedingungen führt ein höherer Preis normalerweise zu einer geringeren nachgefragten Menge."
+      },
+      "ar": {
+        "question": "وفقًا لقانون الطلب، ماذا يحدث عادة عندما يرتفع السعر؟",
+        "options": {
+          "A": "يزداد الطلب دائمًا",
+          "B": "لا يتغير الطلب أبدًا",
+          "C": "تنخفض الكمية المطلوبة",
+          "D": "يختفي العرض"
+        },
+        "explanation": "مع ثبات العوامل الأخرى، يؤدي ارتفاع السعر عادة إلى انخفاض الكمية المطلوبة."
+      },
+      "zh-CN": {
+        "question": "根据需求定律，价格上涨时通常会发生什么？",
+        "options": {
+          "A": "需求总是增加",
+          "B": "需求永远不变",
+          "C": "需求量减少",
+          "D": "供给消失"
+        },
+        "explanation": "在其他条件不变时，价格上涨通常会使需求量下降。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-004",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Selon la loi de l'offre, que font généralement les producteurs lorsque le prix augmente ?",
+        "options": {
+          "A": "Ils arrêtent toute production",
+          "B": "Ils réduisent toujours leurs ventes",
+          "C": "Ils quittent le marché",
+          "D": "Ils souhaitent offrir davantage"
+        },
+        "explanation": "Un prix plus élevé peut rendre la production plus rentable et encourager les producteurs à offrir une quantité plus importante."
+      },
+      "en": {
+        "question": "According to the law of supply, what do producers usually do when the price rises?",
+        "options": {
+          "A": "They stop all production",
+          "B": "They always reduce sales",
+          "C": "They leave the market",
+          "D": "They want to supply more"
+        },
+        "explanation": "A higher price can make production more profitable and encourage producers to offer a larger quantity."
+      },
+      "es": {
+        "question": "Según la ley de la oferta, ¿qué suelen hacer los productores cuando aumenta el precio?",
+        "options": {
+          "A": "Detienen toda la producción",
+          "B": "Siempre reducen sus ventas",
+          "C": "Abandonan el mercado",
+          "D": "Desean ofrecer más cantidad"
+        },
+        "explanation": "Un precio más alto puede hacer que producir sea más rentable y animar a ofrecer una cantidad mayor."
+      },
+      "pt": {
+        "question": "Segundo a lei da oferta, o que os produtores geralmente fazem quando o preço aumenta?",
+        "options": {
+          "A": "Param toda a produção",
+          "B": "Sempre reduzem as vendas",
+          "C": "Saem do mercado",
+          "D": "Desejam oferecer mais"
+        },
+        "explanation": "Um preço mais alto pode tornar a produção mais lucrativa e incentivar uma oferta maior."
+      },
+      "ht": {
+        "question": "Dapre lwa òf la, kisa pwodiktè yo fè anjeneral lè pri a monte?",
+        "options": {
+          "A": "Yo sispann tout pwodiksyon",
+          "B": "Yo toujou diminye lavant yo",
+          "C": "Yo kite mache a",
+          "D": "Yo vle ofri plis pwodwi"
+        },
+        "explanation": "Yon pri ki pi wo ka fè pwodiksyon an pi rentab epi ankouraje pwodiktè yo ofri plis."
+      },
+      "de": {
+        "question": "Was tun Produzenten nach dem Angebotsgesetz normalerweise, wenn der Preis steigt?",
+        "options": {
+          "A": "Sie stellen die gesamte Produktion ein",
+          "B": "Sie reduzieren immer ihre Verkäufe",
+          "C": "Sie verlassen den Markt",
+          "D": "Sie möchten mehr anbieten"
+        },
+        "explanation": "Ein höherer Preis kann die Produktion rentabler machen und Produzenten zu einem größeren Angebot anregen."
+      },
+      "ar": {
+        "question": "وفقًا لقانون العرض، ماذا يفعل المنتجون عادة عندما يرتفع السعر؟",
+        "options": {
+          "A": "يوقفون الإنتاج كله",
+          "B": "يخفضون مبيعاتهم دائمًا",
+          "C": "يغادرون السوق",
+          "D": "يرغبون في عرض كمية أكبر"
+        },
+        "explanation": "قد يجعل السعر الأعلى الإنتاج أكثر ربحية ويشجع المنتجين على تقديم كمية أكبر."
+      },
+      "zh-CN": {
+        "question": "根据供给定律，价格上涨时生产者通常会怎么做？",
+        "options": {
+          "A": "停止所有生产",
+          "B": "总是减少销售",
+          "C": "退出市场",
+          "D": "希望提供更多产品"
+        },
+        "explanation": "较高的价格可能使生产更有利可图，并鼓励生产者增加供给。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-005",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Comment appelle-t-on le prix auquel l'offre et la demande se rencontrent ?",
+        "options": {
+          "A": "Le prix d'équilibre",
+          "B": "Le prix administratif",
+          "C": "Le prix historique",
+          "D": "Le prix d'importation"
+        },
+        "explanation": "Le prix d'équilibre est celui pour lequel la quantité offerte correspond à la quantité demandée."
+      },
+      "en": {
+        "question": "What is the price called when supply and demand meet?",
+        "options": {
+          "A": "Equilibrium price",
+          "B": "Administrative price",
+          "C": "Historical price",
+          "D": "Import price"
+        },
+        "explanation": "The equilibrium price is the price at which quantity supplied equals quantity demanded."
+      },
+      "es": {
+        "question": "¿Cómo se llama el precio en el que se encuentran la oferta y la demanda?",
+        "options": {
+          "A": "Precio de equilibrio",
+          "B": "Precio administrativo",
+          "C": "Precio histórico",
+          "D": "Precio de importación"
+        },
+        "explanation": "El precio de equilibrio es aquel en el que la cantidad ofrecida es igual a la cantidad demandada."
+      },
+      "pt": {
+        "question": "Como se chama o preço em que a oferta e a demanda se encontram?",
+        "options": {
+          "A": "Preço de equilíbrio",
+          "B": "Preço administrativo",
+          "C": "Preço histórico",
+          "D": "Preço de importação"
+        },
+        "explanation": "O preço de equilíbrio é aquele em que a quantidade ofertada corresponde à quantidade demandada."
+      },
+      "ht": {
+        "question": "Ki non pri kote òf ak demann rankontre?",
+        "options": {
+          "A": "Pri ekilib la",
+          "B": "Pri administratif la",
+          "C": "Pri istorik la",
+          "D": "Pri enpòtasyon an"
+        },
+        "explanation": "Pri ekilib la se pri kote kantite yo ofri a egal ak kantite moun mande a."
+      },
+      "de": {
+        "question": "Wie nennt man den Preis, bei dem Angebot und Nachfrage zusammentreffen?",
+        "options": {
+          "A": "Gleichgewichtspreis",
+          "B": "Verwaltungspreis",
+          "C": "Historischer Preis",
+          "D": "Importpreis"
+        },
+        "explanation": "Der Gleichgewichtspreis ist der Preis, bei dem angebotene und nachgefragte Menge übereinstimmen."
+      },
+      "ar": {
+        "question": "ماذا يسمى السعر الذي يلتقي عنده العرض والطلب؟",
+        "options": {
+          "A": "سعر التوازن",
+          "B": "السعر الإداري",
+          "C": "السعر التاريخي",
+          "D": "سعر الاستيراد"
+        },
+        "explanation": "سعر التوازن هو السعر الذي تتساوى عنده الكمية المعروضة والكمية المطلوبة."
+      },
+      "zh-CN": {
+        "question": "供给和需求相遇时的价格叫什么？",
+        "options": {
+          "A": "均衡价格",
+          "B": "行政价格",
+          "C": "历史价格",
+          "D": "进口价格"
+        },
+        "explanation": "均衡价格是供给量与需求量相等时的价格。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-006",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Que se produit-il lorsque la quantité demandée dépasse la quantité offerte au prix actuel ?",
+        "options": {
+          "A": "Un surplus",
+          "B": "Une baisse automatique des besoins",
+          "C": "Une pénurie",
+          "D": "Une disparition du marché"
+        },
+        "explanation": "Lorsque les acheteurs veulent davantage de produits que les vendeurs n'en proposent, il y a une pénurie."
+      },
+      "en": {
+        "question": "What happens when quantity demanded exceeds quantity supplied at the current price?",
+        "options": {
+          "A": "A surplus",
+          "B": "An automatic decrease in needs",
+          "C": "A shortage",
+          "D": "The market disappears"
+        },
+        "explanation": "A shortage occurs when buyers want more of a product than sellers offer."
+      },
+      "es": {
+        "question": "¿Qué ocurre cuando la cantidad demandada supera la cantidad ofrecida al precio actual?",
+        "options": {
+          "A": "Un excedente",
+          "B": "Una reducción automática de las necesidades",
+          "C": "Una escasez",
+          "D": "La desaparición del mercado"
+        },
+        "explanation": "Hay escasez cuando los compradores desean más productos de los que ofrecen los vendedores."
+      },
+      "pt": {
+        "question": "O que acontece quando a quantidade demandada supera a quantidade ofertada ao preço atual?",
+        "options": {
+          "A": "Um excedente",
+          "B": "Uma redução automática das necessidades",
+          "C": "Uma escassez",
+          "D": "O desaparecimento do mercado"
+        },
+        "explanation": "Há escassez quando os compradores desejam mais produtos do que os vendedores oferecem."
+      },
+      "ht": {
+        "question": "Kisa ki rive lè kantite moun mande a depase kantite vandè yo ofri nan pri aktyèl la?",
+        "options": {
+          "A": "Yon sipli",
+          "B": "Bezwen yo diminye otomatikman",
+          "C": "Yon mank pwodwi",
+          "D": "Mache a disparèt"
+        },
+        "explanation": "Gen mank lè achtè yo vle plis pwodwi pase kantite vandè yo mete sou mache a."
+      },
+      "de": {
+        "question": "Was geschieht, wenn die nachgefragte Menge beim aktuellen Preis größer als die angebotene Menge ist?",
+        "options": {
+          "A": "Ein Überschuss",
+          "B": "Ein automatischer Rückgang des Bedarfs",
+          "C": "Ein Mangel",
+          "D": "Das Verschwinden des Marktes"
+        },
+        "explanation": "Ein Mangel entsteht, wenn Käufer mehr Produkte möchten, als Verkäufer anbieten."
+      },
+      "ar": {
+        "question": "ماذا يحدث عندما تتجاوز الكمية المطلوبة الكمية المعروضة بالسعر الحالي؟",
+        "options": {
+          "A": "فائض",
+          "B": "انخفاض تلقائي في الاحتياجات",
+          "C": "نقص",
+          "D": "اختفاء السوق"
+        },
+        "explanation": "يحدث النقص عندما يرغب المشترون في منتجات أكثر مما يعرضه البائعون."
+      },
+      "zh-CN": {
+        "question": "在当前价格下，需求量超过供给量时会发生什么？",
+        "options": {
+          "A": "过剩",
+          "B": "需求自动减少",
+          "C": "短缺",
+          "D": "市场消失"
+        },
+        "explanation": "当买方想购买的产品多于卖方提供的数量时，就会出现短缺。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-007",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que signifie un surplus sur un marché ?",
+        "options": {
+          "A": "La demande dépasse l'offre",
+          "B": "L'offre dépasse la demande",
+          "C": "Les prix sont toujours nuls",
+          "D": "Il n'existe aucun vendeur"
+        },
+        "explanation": "Un surplus apparaît lorsque la quantité offerte est supérieure à la quantité demandée au prix considéré."
+      },
+      "en": {
+        "question": "What does a market surplus mean?",
+        "options": {
+          "A": "Demand exceeds supply",
+          "B": "Supply exceeds demand",
+          "C": "Prices are always zero",
+          "D": "There are no sellers"
+        },
+        "explanation": "A surplus occurs when quantity supplied is greater than quantity demanded at a given price."
+      },
+      "es": {
+        "question": "¿Qué significa un excedente en un mercado?",
+        "options": {
+          "A": "La demanda supera la oferta",
+          "B": "La oferta supera la demanda",
+          "C": "Los precios siempre son cero",
+          "D": "No hay vendedores"
+        },
+        "explanation": "Un excedente aparece cuando la cantidad ofrecida supera la cantidad demandada al precio considerado."
+      },
+      "pt": {
+        "question": "O que significa um excedente em um mercado?",
+        "options": {
+          "A": "A demanda supera a oferta",
+          "B": "A oferta supera a demanda",
+          "C": "Os preços são sempre zero",
+          "D": "Não existem vendedores"
+        },
+        "explanation": "Um excedente ocorre quando a quantidade ofertada é maior que a quantidade demandada ao preço considerado."
+      },
+      "ht": {
+        "question": "Kisa yon sipli vle di sou yon mache?",
+        "options": {
+          "A": "Demann depase òf",
+          "B": "Òf depase demann",
+          "C": "Pri yo toujou zewo",
+          "D": "Pa gen vandè"
+        },
+        "explanation": "Yon sipli parèt lè kantite yo ofri a pi gwo pase kantite moun mande a nan pri sa a."
+      },
+      "de": {
+        "question": "Was bedeutet ein Überschuss auf einem Markt?",
+        "options": {
+          "A": "Die Nachfrage übersteigt das Angebot",
+          "B": "Das Angebot übersteigt die Nachfrage",
+          "C": "Die Preise sind immer null",
+          "D": "Es gibt keine Verkäufer"
+        },
+        "explanation": "Ein Überschuss entsteht, wenn die angebotene Menge bei einem bestimmten Preis größer als die nachgefragte Menge ist."
+      },
+      "ar": {
+        "question": "ماذا يعني وجود فائض في السوق؟",
+        "options": {
+          "A": "الطلب أكبر من العرض",
+          "B": "العرض أكبر من الطلب",
+          "C": "الأسعار تساوي صفرًا دائمًا",
+          "D": "لا يوجد بائعون"
+        },
+        "explanation": "يظهر الفائض عندما تكون الكمية المعروضة أكبر من الكمية المطلوبة عند سعر معين."
+      },
+      "zh-CN": {
+        "question": "市场上的过剩意味着什么？",
+        "options": {
+          "A": "需求超过供给",
+          "B": "供给超过需求",
+          "C": "价格总是为零",
+          "D": "没有卖方"
+        },
+        "explanation": "在某一价格下，供给量大于需求量时就会出现过剩。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-008",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Si le revenu des consommateurs augmente, que peut-il arriver à la demande d'un bien normal ?",
+        "options": {
+          "A": "Elle disparaît nécessairement",
+          "B": "Elle devient toujours nulle",
+          "C": "Elle ne peut jamais changer",
+          "D": "Elle peut augmenter"
+        },
+        "explanation": "Pour un bien normal, une hausse du revenu entraîne généralement une augmentation de la demande, toutes choses égales par ailleurs."
+      },
+      "en": {
+        "question": "If consumers' income rises, what may happen to demand for a normal good?",
+        "options": {
+          "A": "It necessarily disappears",
+          "B": "It always becomes zero",
+          "C": "It can never change",
+          "D": "It may increase"
+        },
+        "explanation": "For a normal good, higher income generally increases demand, all else being equal."
+      },
+      "es": {
+        "question": "Si aumentan los ingresos de los consumidores, ¿qué puede ocurrir con la demanda de un bien normal?",
+        "options": {
+          "A": "Desaparece necesariamente",
+          "B": "Siempre llega a cero",
+          "C": "Nunca puede cambiar",
+          "D": "Puede aumentar"
+        },
+        "explanation": "Para un bien normal, un aumento de los ingresos suele elevar la demanda, manteniendo lo demás constante."
+      },
+      "pt": {
+        "question": "Se a renda dos consumidores aumentar, o que pode acontecer com a demanda de um bem normal?",
+        "options": {
+          "A": "Ela necessariamente desaparece",
+          "B": "Sempre chega a zero",
+          "C": "Nunca pode mudar",
+          "D": "Ela pode aumentar"
+        },
+        "explanation": "Para um bem normal, o aumento da renda geralmente eleva a demanda, mantendo os demais fatores constantes."
+      },
+      "ht": {
+        "question": "Si revni konsomatè yo ogmante, kisa ki ka rive demann pou yon byen nòmal?",
+        "options": {
+          "A": "Li disparèt nesesèman",
+          "B": "Li toujou vin zewo",
+          "C": "Li pa janm ka chanje",
+          "D": "Li ka ogmante"
+        },
+        "explanation": "Pou yon byen nòmal, lè revni ogmante, demann lan anjeneral ogmante tou, si lòt kondisyon yo pa chanje."
+      },
+      "de": {
+        "question": "Was kann mit der Nachfrage nach einem normalen Gut geschehen, wenn das Einkommen der Verbraucher steigt?",
+        "options": {
+          "A": "Sie verschwindet zwangsläufig",
+          "B": "Sie wird immer null",
+          "C": "Sie kann sich nie ändern",
+          "D": "Sie kann steigen"
+        },
+        "explanation": "Bei einem normalen Gut steigt die Nachfrage bei höherem Einkommen normalerweise, wenn andere Faktoren gleich bleiben."
+      },
+      "ar": {
+        "question": "إذا ارتفع دخل المستهلكين، ماذا قد يحدث للطلب على سلعة عادية؟",
+        "options": {
+          "A": "يختفي بالضرورة",
+          "B": "يصبح صفرًا دائمًا",
+          "C": "لا يمكن أن يتغير أبدًا",
+          "D": "قد يزداد"
+        },
+        "explanation": "بالنسبة إلى السلعة العادية، تؤدي زيادة الدخل عادة إلى زيادة الطلب مع ثبات العوامل الأخرى."
+      },
+      "zh-CN": {
+        "question": "如果消费者收入增加，正常商品的需求可能发生什么变化？",
+        "options": {
+          "A": "必然消失",
+          "B": "总是变为零",
+          "C": "永远不会变化",
+          "D": "可能增加"
+        },
+        "explanation": "对于正常商品，在其他条件不变时，收入增加通常会使需求增加。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-009",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Que peut provoquer une hausse du coût des matières premières pour les producteurs ?",
+        "options": {
+          "A": "Une diminution de l'offre",
+          "B": "Une augmentation automatique de la demande",
+          "C": "La disparition des consommateurs",
+          "D": "Une baisse obligatoire des salaires"
+        },
+        "explanation": "Des coûts de production plus élevés peuvent rendre la production moins rentable et réduire la quantité offerte."
+      },
+      "en": {
+        "question": "What can a rise in raw material costs cause for producers?",
+        "options": {
+          "A": "A decrease in supply",
+          "B": "An automatic increase in demand",
+          "C": "The disappearance of consumers",
+          "D": "A mandatory wage decrease"
+        },
+        "explanation": "Higher production costs can make production less profitable and reduce the quantity supplied."
+      },
+      "es": {
+        "question": "¿Qué puede provocar un aumento del costo de las materias primas para los productores?",
+        "options": {
+          "A": "Una disminución de la oferta",
+          "B": "Un aumento automático de la demanda",
+          "C": "La desaparición de los consumidores",
+          "D": "Una reducción obligatoria de los salarios"
+        },
+        "explanation": "Los costos de producción más altos pueden reducir la rentabilidad y la cantidad ofrecida."
+      },
+      "pt": {
+        "question": "O que o aumento do custo das matérias-primas pode provocar para os produtores?",
+        "options": {
+          "A": "Uma diminuição da oferta",
+          "B": "Um aumento automático da demanda",
+          "C": "O desaparecimento dos consumidores",
+          "D": "Uma redução obrigatória dos salários"
+        },
+        "explanation": "Custos de produção mais altos podem reduzir a rentabilidade e a quantidade ofertada."
+      },
+      "ht": {
+        "question": "Kisa yon ogmantasyon nan pri matyè premyè ka lakòz pou pwodiktè yo?",
+        "options": {
+          "A": "Yon diminisyon nan òf la",
+          "B": "Yon ogmantasyon otomatik nan demann lan",
+          "C": "Konsomatè yo disparèt",
+          "D": "Salè yo oblije diminye"
+        },
+        "explanation": "Lè depans pwodiksyon ogmante, pwodiksyon an ka vin mwens rentab epi kantite yo ofri a ka diminye."
+      },
+      "de": {
+        "question": "Was kann ein Anstieg der Rohstoffkosten für Produzenten bewirken?",
+        "options": {
+          "A": "Eine Verringerung des Angebots",
+          "B": "Einen automatischen Anstieg der Nachfrage",
+          "C": "Das Verschwinden der Verbraucher",
+          "D": "Eine verpflichtende Lohnsenkung"
+        },
+        "explanation": "Höhere Produktionskosten können die Produktion weniger rentabel machen und das Angebot verringern."
+      },
+      "ar": {
+        "question": "ماذا قد تؤدي إليه زيادة تكلفة المواد الخام بالنسبة للمنتجين؟",
+        "options": {
+          "A": "انخفاض العرض",
+          "B": "زيادة تلقائية في الطلب",
+          "C": "اختفاء المستهلكين",
+          "D": "انخفاض إلزامي للأجور"
+        },
+        "explanation": "قد تجعل تكاليف الإنتاج المرتفعة الإنتاج أقل ربحية وتؤدي إلى انخفاض الكمية المعروضة."
+      },
+      "zh-CN": {
+        "question": "原材料成本上涨可能给生产者带来什么影响？",
+        "options": {
+          "A": "供给减少",
+          "B": "需求自动增加",
+          "C": "消费者消失",
+          "D": "工资必须下降"
+        },
+        "explanation": "生产成本上升可能降低生产的盈利能力，并减少供给量。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-010",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Si un produit devient très populaire auprès des consommateurs, que peut-il arriver à sa demande ?",
+        "options": {
+          "A": "Elle disparaît",
+          "B": "Elle devient forcément négative",
+          "C": "Elle augmente",
+          "D": "Elle est indépendante des préférences"
+        },
+        "explanation": "Une hausse des préférences pour un produit peut déplacer la demande vers la droite et augmenter la quantité demandée à chaque prix."
+      },
+      "en": {
+        "question": "If a product becomes very popular with consumers, what may happen to its demand?",
+        "options": {
+          "A": "It disappears",
+          "B": "It necessarily becomes negative",
+          "C": "It increases",
+          "D": "It is unrelated to preferences"
+        },
+        "explanation": "Stronger consumer preferences can shift demand to the right, increasing the quantity demanded at each price."
+      },
+      "es": {
+        "question": "Si un producto se vuelve muy popular entre los consumidores, ¿qué puede ocurrir con su demanda?",
+        "options": {
+          "A": "Desaparece",
+          "B": "Se vuelve necesariamente negativa",
+          "C": "Aumenta",
+          "D": "No depende de las preferencias"
+        },
+        "explanation": "Una mayor preferencia por un producto puede desplazar la demanda hacia la derecha y aumentar la cantidad demandada a cada precio."
+      },
+      "pt": {
+        "question": "Se um produto se tornar muito popular entre os consumidores, o que pode acontecer com sua demanda?",
+        "options": {
+          "A": "Ela desaparece",
+          "B": "Torna-se necessariamente negativa",
+          "C": "Ela aumenta",
+          "D": "Não depende das preferencias"
+        },
+        "explanation": "Uma preferência maior pode deslocar a demanda para a direita e aumentar a quantidade demandada a cada preço."
+      },
+      "ht": {
+        "question": "Si yon pwodwi vin trè popilè, kisa ki ka rive demann pou li?",
+        "options": {
+          "A": "Li disparèt",
+          "B": "Li vin negatif nesesèman",
+          "C": "Li ogmante",
+          "D": "Li pa gen rapò ak preferans moun"
+        },
+        "explanation": "Lè konsomatè yo prefere yon pwodwi plis, demann lan ka ogmante pou tout nivo pri."
+      },
+      "de": {
+        "question": "Was kann mit der Nachfrage nach einem Produkt geschehen, wenn es bei Verbrauchern sehr beliebt wird?",
+        "options": {
+          "A": "Sie verschwindet",
+          "B": "Sie wird zwangsläufig negativ",
+          "C": "Sie steigt",
+          "D": "Sie hängt nicht von Vorlieben ab"
+        },
+        "explanation": "Eine stärkere Beliebtheit kann die Nachfragekurve nach rechts verschieben und die nachgefragte Menge bei jedem Preis erhöhen."
+      },
+      "ar": {
+        "question": "إذا أصبح منتج ما شائعًا جدًا بين المستهلكين، ماذا قد يحدث للطلب عليه؟",
+        "options": {
+          "A": "يختفي",
+          "B": "يصبح سلبيًا بالضرورة",
+          "C": "يزداد",
+          "D": "لا يرتبط بالتفضيلات"
+        },
+        "explanation": "قد يؤدي ازدياد تفضيل المستهلكين للمنتج إلى انتقال الطلب وزيادة الكمية المطلوبة عند كل سعر."
+      },
+      "zh-CN": {
+        "question": "如果一种产品在消费者中变得非常受欢迎，其需求可能会怎样？",
+        "options": {
+          "A": "消失",
+          "B": "必然变成负数",
+          "C": "增加",
+          "D": "与偏好无关"
+        },
+        "explanation": "消费者偏好增强可能使需求曲线向右移动，并提高每个价格下的需求量。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-011",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Que peut provoquer l'arrivée de nouveaux producteurs sur un marché ?",
+        "options": {
+          "A": "La disparition de toute demande",
+          "B": "Une interdiction des échanges",
+          "C": "Une baisse certaine de la qualité",
+          "D": "Une augmentation de l'offre"
+        },
+        "explanation": "L'entrée de nouveaux producteurs augmente généralement le nombre de vendeurs et la quantité totale proposée."
+      },
+      "en": {
+        "question": "What can the arrival of new producers in a market cause?",
+        "options": {
+          "A": "The disappearance of all demand",
+          "B": "A ban on trade",
+          "C": "A certain decline in quality",
+          "D": "An increase in supply"
+        },
+        "explanation": "New producers generally increase the number of sellers and the total quantity offered."
+      },
+      "es": {
+        "question": "¿Qué puede provocar la llegada de nuevos productores a un mercado?",
+        "options": {
+          "A": "La desaparición de toda demanda",
+          "B": "La prohibición del comercio",
+          "C": "Una disminución segura de la calidad",
+          "D": "Un aumento de la oferta"
+        },
+        "explanation": "La entrada de nuevos productores suele aumentar el número de vendedores y la cantidad total ofrecida."
+      },
+      "pt": {
+        "question": "O que a chegada de novos produtores a um mercado pode provocar?",
+        "options": {
+          "A": "O desaparecimento de toda a demanda",
+          "B": "Uma proibição do comércio",
+          "C": "Uma queda certa da qualidade",
+          "D": "Um aumento da oferta"
+        },
+        "explanation": "A entrada de novos produtores geralmente aumenta o número de vendedores e a quantidade total oferecida."
+      },
+      "ht": {
+        "question": "Kisa nouvo pwodiktè ki antre sou yon mache ka lakòz?",
+        "options": {
+          "A": "Tout demann disparèt",
+          "B": "Yo entèdi komès",
+          "C": "Kalite a diminye san mank",
+          "D": "Òf la ogmante"
+        },
+        "explanation": "Lè nouvo pwodiktè antre sou mache a, kantite vandè ak kantite pwodwi ki disponib anjeneral ogmante."
+      },
+      "de": {
+        "question": "Was kann der Eintritt neuer Produzenten in einen Markt bewirken?",
+        "options": {
+          "A": "Das Verschwinden der gesamten Nachfrage",
+          "B": "Ein Handelsverbot",
+          "C": "Einen sicheren Qualitätsrückgang",
+          "D": "Eine Zunahme des Angebots"
+        },
+        "explanation": "Neue Produzenten erhöhen normalerweise die Zahl der Verkäufer und die insgesamt angebotene Menge."
+      },
+      "ar": {
+        "question": "ماذا قد يؤدي إليه دخول منتجين جدد إلى السوق؟",
+        "options": {
+          "A": "اختفاء الطلب كله",
+          "B": "حظر التجارة",
+          "C": "انخفاض مؤكد في الجودة",
+          "D": "زيادة العرض"
+        },
+        "explanation": "يؤدي دخول منتجين جدد عادة إلى زيادة عدد البائعين والكمية الإجمالية المعروضة."
+      },
+      "zh-CN": {
+        "question": "新生产者进入市场可能带来什么结果？",
+        "options": {
+          "A": "所有需求消失",
+          "B": "贸易被禁止",
+          "C": "质量必然下降",
+          "D": "供给增加"
+        },
+        "explanation": "新生产者进入通常会增加卖方数量和市场提供的总数量。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-012",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que désigne un bien substituable ?",
+        "options": {
+          "A": "Un produit qui ne peut jamais être remplacé",
+          "B": "Un produit pouvant remplacer un autre pour satisfaire un besoin",
+          "C": "Un produit toujours gratuit",
+          "D": "Un produit interdit à la vente"
+        },
+        "explanation": "Deux biens sont substituables lorsque les consommateurs peuvent utiliser l'un à la place de l'autre, comme le thé et le café."
+      },
+      "en": {
+        "question": "What is a substitute good?",
+        "options": {
+          "A": "A product that can never be replaced",
+          "B": "A product that can replace another to satisfy a need",
+          "C": "A product that is always free",
+          "D": "A product banned from sale"
+        },
+        "explanation": "Two goods are substitutes when consumers can use one instead of the other, such as tea and coffee."
+      },
+      "es": {
+        "question": "¿Qué es un bien sustitutivo?",
+        "options": {
+          "A": "Un producto que nunca puede reemplazarse",
+          "B": "Un producto que puede sustituir a otro para satisfacer una necesidad",
+          "C": "Un producto siempre gratuito",
+          "D": "Un producto prohibido para la venta"
+        },
+        "explanation": "Dos bienes son sustitutivos cuando los consumidores pueden usar uno en lugar del otro, como el té y el café."
+      },
+      "pt": {
+        "question": "O que é um bem substituto?",
+        "options": {
+          "A": "Um produto que nunca pode ser substituído",
+          "B": "Um produto que pode substituir outro para satisfazer uma necessidade",
+          "C": "Um produto sempre gratuito",
+          "D": "Um produto proibido para venda"
+        },
+        "explanation": "Dois bens são substitutos quando os consumidores podem usar um no lugar do outro, como chá e café."
+      },
+      "ht": {
+        "question": "Kisa yon byen ranplasan ye?",
+        "options": {
+          "A": "Yon pwodwi yo pa ka ranplase ditou",
+          "B": "Yon pwodwi ki ka pran plas yon lòt pou satisfè yon bezwen",
+          "C": "Yon pwodwi ki toujou gratis",
+          "D": "Yon pwodwi yo entèdi vann"
+        },
+        "explanation": "De byen se ranplasan lè konsomatè yo ka itilize youn olye de lòt, tankou te ak kafe."
+      },
+      "de": {
+        "question": "Was ist ein Substitutionsgut?",
+        "options": {
+          "A": "Ein Produkt, das niemals ersetzt werden kann",
+          "B": "Ein Produkt, das ein anderes zur Bedürfnisbefriedigung ersetzen kann",
+          "C": "Ein immer kostenloses Produkt",
+          "D": "Ein Produkt, dessen Verkauf verboten ist"
+        },
+        "explanation": "Zwei Güter sind Substitute, wenn Verbraucher eines anstelle des anderen verwenden können, etwa Tee und Kaffee."
+      },
+      "ar": {
+        "question": "ما السلعة البديلة؟",
+        "options": {
+          "A": "منتج لا يمكن استبداله أبدًا",
+          "B": "منتج يمكن أن يحل محل منتج آخر لتلبية حاجة",
+          "C": "منتج مجاني دائمًا",
+          "D": "منتج ممنوع البيع"
+        },
+        "explanation": "تكون السلعتان بديلتين عندما يستطيع المستهلك استخدام إحداهما بدلًا من الأخرى، مثل الشاي والقهوة."
+      },
+      "zh-CN": {
+        "question": "什么是替代品？",
+        "options": {
+          "A": "永远无法替代的产品",
+          "B": "能够替代另一种产品以满足需求的产品",
+          "C": "永远免费的产品",
+          "D": "禁止销售的产品"
+        },
+        "explanation": "当消费者可以用一种商品代替另一种商品时，它们就是替代品，例如茶和咖啡。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-013",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Que désigne un bien complémentaire ?",
+        "options": {
+          "A": "Un bien souvent utilisé avec un autre",
+          "B": "Un bien qui remplace toujours tous les autres",
+          "C": "Un bien sans aucun coût",
+          "D": "Un bien qui n'a aucun acheteur"
+        },
+        "explanation": "Deux biens sont complémentaires lorsqu'ils sont souvent consommés ensemble, comme une voiture et le carburant."
+      },
+      "en": {
+        "question": "What is a complementary good?",
+        "options": {
+          "A": "A good often used with another",
+          "B": "A good that always replaces all others",
+          "C": "A good with no cost",
+          "D": "A good with no buyers"
+        },
+        "explanation": "Two goods are complementary when they are often consumed together, such as a car and fuel."
+      },
+      "es": {
+        "question": "¿Qué es un bien complementario?",
+        "options": {
+          "A": "Un bien que suele utilizarse junto con otro",
+          "B": "Un bien que siempre sustituye a todos los demás",
+          "C": "Un bien sin ningún costo",
+          "D": "Un bien sin compradores"
+        },
+        "explanation": "Dos bienes son complementarios cuando suelen consumirse juntos, como un automóvil y el combustible."
+      },
+      "pt": {
+        "question": "O que é um bem complementar?",
+        "options": {
+          "A": "Um bem frequentemente usado com outro",
+          "B": "Um bem que sempre substitui todos os outros",
+          "C": "Um bem sem custo",
+          "D": "Um bem sem compradores"
+        },
+        "explanation": "Dois bens são complementares quando costumam ser consumidos juntos, como um carro e o combustível."
+      },
+      "ht": {
+        "question": "Kisa yon byen konplemantè ye?",
+        "options": {
+          "A": "Yon byen yo souvan itilize ansanm ak yon lòt",
+          "B": "Yon byen ki toujou ranplase tout lòt yo",
+          "C": "Yon byen ki pa gen okenn pri",
+          "D": "Yon byen ki pa gen achtè"
+        },
+        "explanation": "De byen konplemantè se byen moun souvan itilize ansanm, tankou yon machin ak gaz."
+      },
+      "de": {
+        "question": "Was ist ein komplementäres Gut?",
+        "options": {
+          "A": "Ein Gut, das häufig zusammen mit einem anderen verwendet wird",
+          "B": "Ein Gut, das immer alle anderen ersetzt",
+          "C": "Ein Gut ohne Kosten",
+          "D": "Ein Gut ohne Käufer"
+        },
+        "explanation": "Zwei Güter sind komplementär, wenn sie häufig gemeinsam genutzt werden, etwa ein Auto und Kraftstoff."
+      },
+      "ar": {
+        "question": "ما السلعة المكملة؟",
+        "options": {
+          "A": "سلعة تُستخدم غالبًا مع سلعة أخرى",
+          "B": "سلعة تحل دائمًا محل جميع السلع الأخرى",
+          "C": "سلعة بلا تكلفة",
+          "D": "سلعة ليس لها مشترون"
+        },
+        "explanation": "تكون السلعتان مكملتين عندما تُستهلكان معًا غالبًا، مثل السيارة والوقود."
+      },
+      "zh-CN": {
+        "question": "什么是互补品？",
+        "options": {
+          "A": "经常与另一种商品一起使用的商品",
+          "B": "总是替代所有其他商品的商品",
+          "C": "没有成本的商品",
+          "D": "没有买家的商品"
+        },
+        "explanation": "当两种商品经常一起消费时，它们就是互补品，例如汽车和燃料。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-014",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Si le prix du café augmente, que peut-il arriver à la demande de thé, considéré comme substitut ?",
+        "options": {
+          "A": "Elle disparaît forcément",
+          "B": "Elle reste toujours identique",
+          "C": "Elle peut augmenter",
+          "D": "Elle devient illégale"
+        },
+        "explanation": "Lorsque le prix d'un bien augmente, certains consommateurs peuvent se tourner vers son substitut, ce qui augmente la demande de ce dernier."
+      },
+      "en": {
+        "question": "If the price of coffee rises, what may happen to demand for tea, a substitute?",
+        "options": {
+          "A": "It necessarily disappears",
+          "B": "It always stays the same",
+          "C": "It may increase",
+          "D": "It becomes illegal"
+        },
+        "explanation": "When one good becomes more expensive, some consumers may switch to its substitute, increasing demand for that substitute."
+      },
+      "es": {
+        "question": "Si aumenta el precio del café, ¿qué puede ocurrir con la demanda de té, considerado un sustituto?",
+        "options": {
+          "A": "Desaparece necesariamente",
+          "B": "Siempre permanece igual",
+          "C": "Puede aumentar",
+          "D": "Se vuelve ilegal"
+        },
+        "explanation": "Cuando un bien se encarece, algunos consumidores pueden elegir su sustituto, aumentando la demanda de este."
+      },
+      "pt": {
+        "question": "Se o preço do café aumentar, o que pode acontecer com a demanda por chá, considerado um substituto?",
+        "options": {
+          "A": "Ela necessariamente desaparece",
+          "B": "Permanece sempre igual",
+          "C": "Pode aumentar",
+          "D": "Torna-se ilegal"
+        },
+        "explanation": "Quando um bem fica mais caro, alguns consumidores podem escolher seu substituto, aumentando a demanda por ele."
+      },
+      "ht": {
+        "question": "Si pri kafe a monte, kisa ki ka rive demann pou te, ki se yon ranplasan?",
+        "options": {
+          "A": "Li disparèt nesesèman",
+          "B": "Li toujou rete menm jan",
+          "C": "Li ka ogmante",
+          "D": "Li vin ilegal"
+        },
+        "explanation": "Lè yon pwodwi vin pi chè, kèk konsomatè ka chwazi pwodwi ki ranplase li, sa ki ogmante demann pou lòt pwodwi a."
+      },
+      "de": {
+        "question": "Was kann mit der Nachfrage nach Tee als Ersatz für Kaffee geschehen, wenn der Kaffeepreis steigt?",
+        "options": {
+          "A": "Sie verschwindet zwangsläufig",
+          "B": "Sie bleibt immer gleich",
+          "C": "Sie kann steigen",
+          "D": "Sie wird illegal"
+        },
+        "explanation": "Wird ein Gut teurer, können Verbraucher auf sein Ersatzgut ausweichen und dadurch dessen Nachfrage erhöhen."
+      },
+      "ar": {
+        "question": "إذا ارتفع سعر القهوة، ماذا قد يحدث للطلب على الشاي باعتباره بديلًا؟",
+        "options": {
+          "A": "يختفي بالضرورة",
+          "B": "يبقى كما هو دائمًا",
+          "C": "قد يزداد",
+          "D": "يصبح غير قانوني"
+        },
+        "explanation": "عندما يصبح أحد المنتجات أغلى، قد يتجه بعض المستهلكين إلى بديله، فيزداد الطلب على البديل."
+      },
+      "zh-CN": {
+        "question": "如果咖啡价格上涨，作为替代品的茶叶需求可能怎样变化？",
+        "options": {
+          "A": "必然消失",
+          "B": "始终不变",
+          "C": "可能增加",
+          "D": "变成非法商品"
+        },
+        "explanation": "一种商品变贵时，一些消费者可能转向其替代品，从而增加对替代品的需求。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-015",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Si le prix de l'essence augmente, que peut-il arriver à la demande de voitures très consommatrices de carburant ?",
+        "options": {
+          "A": "Elle augmente nécessairement",
+          "B": "Elle peut diminuer",
+          "C": "Elle devient infinie",
+          "D": "Elle n'est jamais affectée"
+        },
+        "explanation": "L'essence et les voitures qui en consomment beaucoup sont complémentaires. Un carburant plus cher peut réduire l'intérêt pour ces voitures."
+      },
+      "en": {
+        "question": "If gasoline prices rise, what may happen to demand for fuel-intensive cars?",
+        "options": {
+          "A": "It necessarily increases",
+          "B": "It may decrease",
+          "C": "It becomes infinite",
+          "D": "It is never affected"
+        },
+        "explanation": "Gasoline and fuel-intensive cars are complementary. More expensive fuel may reduce interest in those cars."
+      },
+      "es": {
+        "question": "Si aumenta el precio de la gasolina, ¿qué puede ocurrir con la demanda de automóviles que consumen mucho combustible?",
+        "options": {
+          "A": "Aumenta necesariamente",
+          "B": "Puede disminuir",
+          "C": "Se vuelve infinita",
+          "D": "Nunca se ve afectada"
+        },
+        "explanation": "La gasolina y los automóviles que consumen mucho combustible son complementarios. Un combustible más caro puede reducir el interés por esos vehículos."
+      },
+      "pt": {
+        "question": "Se o preço da gasolina aumentar, o que pode acontecer com a demanda por carros que consomem muito combustível?",
+        "options": {
+          "A": "Necessariamente aumenta",
+          "B": "Pode diminuir",
+          "C": "Torna-se infinita",
+          "D": "Nunca é afetada"
+        },
+        "explanation": "Gasolina e carros que consomem muito combustível são complementares. Um combustível mais caro pode reduzir o interesse por esses carros."
+      },
+      "ht": {
+        "question": "Si pri gazolin monte, kisa ki ka rive demann pou machin ki boule anpil gaz?",
+        "options": {
+          "A": "Li ogmante nesesèman",
+          "B": "Li ka diminye",
+          "C": "Li vin san limit",
+          "D": "Sa pa janm gen efè sou li"
+        },
+        "explanation": "Gazolin ak machin ki konsome anpil gaz se byen konplemantè. Lè gaz la vin pi chè, moun ka vin mwens enterese nan machin sa yo."
+      },
+      "de": {
+        "question": "Was kann mit der Nachfrage nach verbrauchsstarken Autos geschehen, wenn die Benzinpreise steigen?",
+        "options": {
+          "A": "Sie steigt zwangsläufig",
+          "B": "Sie kann sinken",
+          "C": "Sie wird unendlich",
+          "D": "Sie ist nie betroffen"
+        },
+        "explanation": "Benzin und verbrauchsstarke Autos sind komplementär. Teurerer Kraftstoff kann das Interesse an solchen Autos verringern."
+      },
+      "ar": {
+        "question": "إذا ارتفع سعر البنزين، ماذا قد يحدث للطلب على السيارات كثيرة استهلاك الوقود؟",
+        "options": {
+          "A": "يزداد بالضرورة",
+          "B": "قد ينخفض",
+          "C": "يصبح لا نهائيًا",
+          "D": "لا يتأثر أبدًا"
+        },
+        "explanation": "البنزين والسيارات كثيرة الاستهلاك للوقود سلعتان مكملتان. وقد يقل الاهتمام بهذه السيارات عندما يصبح الوقود أغلى."
+      },
+      "zh-CN": {
+        "question": "如果汽油价格上涨，高油耗汽车的需求可能怎样变化？",
+        "options": {
+          "A": "必然增加",
+          "B": "可能减少",
+          "C": "变成无限大",
+          "D": "永远不受影响"
+        },
+        "explanation": "汽油与高油耗汽车属于互补品。燃油价格上涨可能降低消费者对这类汽车的兴趣。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-016",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel est l'effet possible d'une nouvelle technologie qui réduit les coûts de fabrication ?",
+        "options": {
+          "A": "Une disparition de tous les vendeurs",
+          "B": "Une baisse automatique de la demande",
+          "C": "Une interdiction de produire",
+          "D": "Une augmentation de l'offre"
+        },
+        "explanation": "Une technologie plus efficace peut réduire les coûts de production et permettre aux entreprises de proposer davantage de produits."
+      },
+      "en": {
+        "question": "What is a possible effect of new technology that reduces manufacturing costs?",
+        "options": {
+          "A": "All sellers disappear",
+          "B": "Demand automatically falls",
+          "C": "Production is banned",
+          "D": "Supply increases"
+        },
+        "explanation": "More efficient technology can lower production costs and allow businesses to offer more products."
+      },
+      "es": {
+        "question": "¿Cuál es un posible efecto de una nueva tecnología que reduce los costos de fabricación?",
+        "options": {
+          "A": "La desaparición de todos los vendedores",
+          "B": "Una caída automática de la demanda",
+          "C": "La prohibición de producir",
+          "D": "Un aumento de la oferta"
+        },
+        "explanation": "Una tecnología más eficiente puede reducir los costos de producción y permitir ofrecer más productos."
+      },
+      "pt": {
+        "question": "Qual é um possível efeito de uma nova tecnologia que reduz os custos de fabricação?",
+        "options": {
+          "A": "O desaparecimento de todos os vendedores",
+          "B": "Uma queda automática da demanda",
+          "C": "A proibição de produzir",
+          "D": "Um aumento da oferta"
+        },
+        "explanation": "Uma tecnologia mais eficiente pode reduzir os custos de produção e permitir que as empresas ofereçam mais produtos."
+      },
+      "ht": {
+        "question": "Ki efè yon nouvo teknoloji ki diminye depans fabrikasyon ka genyen?",
+        "options": {
+          "A": "Tout vandè disparèt",
+          "B": "Demann lan diminye otomatikman",
+          "C": "Yo entèdi pwodiksyon",
+          "D": "Òf la ogmante"
+        },
+        "explanation": "Yon teknoloji ki pi efikas ka diminye depans pwodiksyon epi pèmèt antrepriz yo ofri plis pwodwi."
+      },
+      "de": {
+        "question": "Welche mögliche Wirkung hat eine neue Technologie, die Herstellungskosten senkt?",
+        "options": {
+          "A": "Alle Verkäufer verschwinden",
+          "B": "Die Nachfrage sinkt automatisch",
+          "C": "Die Produktion wird verboten",
+          "D": "Das Angebot steigt"
+        },
+        "explanation": "Effizientere Technologie kann Produktionskosten senken und Unternehmen ermöglichen, mehr Produkte anzubieten."
+      },
+      "ar": {
+        "question": "ما الأثر المحتمل لتكنولوجيا جديدة تقلل تكاليف التصنيع؟",
+        "options": {
+          "A": "اختفاء جميع البائعين",
+          "B": "انخفاض الطلب تلقائيًا",
+          "C": "حظر الإنتاج",
+          "D": "زيادة العرض"
+        },
+        "explanation": "قد تقلل التكنولوجيا الأكثر كفاءة تكاليف الإنتاج وتسمح للشركات بتقديم منتجات أكثر."
+      },
+      "zh-CN": {
+        "question": "降低制造成本的新技术可能产生什么影响？",
+        "options": {
+          "A": "所有卖方消失",
+          "B": "需求自动下降",
+          "C": "禁止生产",
+          "D": "供给增加"
+        },
+        "explanation": "效率更高的技术可以降低生产成本，使企业能够提供更多产品。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-017",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Que représente la courbe de demande sur un graphique économique ?",
+        "options": {
+          "A": "La relation entre le prix et la quantité demandée",
+          "B": "La relation entre les impôts et la population",
+          "C": "Le nombre d'entreprises d'un pays",
+          "D": "Le niveau des salaires uniquement"
+        },
+        "explanation": "La courbe de demande montre généralement comment la quantité demandée varie selon le prix, les autres facteurs étant constants."
+      },
+      "en": {
+        "question": "What does the demand curve represent on an economic graph?",
+        "options": {
+          "A": "The relationship between price and quantity demanded",
+          "B": "The relationship between taxes and population",
+          "C": "The number of businesses in a country",
+          "D": "Wage levels only"
+        },
+        "explanation": "The demand curve generally shows how quantity demanded changes with price, other factors being equal."
+      },
+      "es": {
+        "question": "¿Qué representa la curva de demanda en un gráfico económico?",
+        "options": {
+          "A": "La relación entre el precio y la cantidad demandada",
+          "B": "La relación entre los impuestos y la población",
+          "C": "El número de empresas de un país",
+          "D": "Únicamente el nivel de los salarios"
+        },
+        "explanation": "La curva de demanda muestra cómo varía la cantidad demandada según el precio, manteniendo constantes los demás factores."
+      },
+      "pt": {
+        "question": "O que representa a curva de demanda em um gráfico econômico?",
+        "options": {
+          "A": "A relação entre o preço e a quantidade demandada",
+          "B": "A relação entre impostos e população",
+          "C": "O número de empresas de um país",
+          "D": "Somente o nível dos salários"
+        },
+        "explanation": "A curva de demanda mostra como a quantidade demandada varia conforme o preço, mantendo os outros fatores constantes."
+      },
+      "ht": {
+        "question": "Kisa koub demann lan reprezante sou yon grafik ekonomik?",
+        "options": {
+          "A": "Relasyon ant pri ak kantite moun mande",
+          "B": "Relasyon ant taks ak popilasyon",
+          "C": "Kantite antrepriz nan yon peyi",
+          "D": "Nivo salè sèlman"
+        },
+        "explanation": "Koub demann lan montre kijan kantite moun mande a chanje selon pri a, pandan lòt faktè yo rete menm jan."
+      },
+      "de": {
+        "question": "Was stellt die Nachfragekurve in einem Wirtschaftsdiagramm dar?",
+        "options": {
+          "A": "Den Zusammenhang zwischen Preis und nachgefragter Menge",
+          "B": "Den Zusammenhang zwischen Steuern und Bevölkerung",
+          "C": "Die Zahl der Unternehmen eines Landes",
+          "D": "Nur das Lohnniveau"
+        },
+        "explanation": "Die Nachfragekurve zeigt, wie sich die nachgefragte Menge bei unterschiedlichen Preisen verändert, wenn andere Faktoren gleich bleiben."
+      },
+      "ar": {
+        "question": "ماذا يمثل منحنى الطلب في الرسم الاقتصادي؟",
+        "options": {
+          "A": "العلاقة بين السعر والكمية المطلوبة",
+          "B": "العلاقة بين الضرائب والسكان",
+          "C": "عدد الشركات في بلد ما",
+          "D": "مستوى الأجور فقط"
+        },
+        "explanation": "يوضح منحنى الطلب كيف تتغير الكمية المطلوبة مع تغير السعر مع ثبات العوامل الأخرى."
+      },
+      "zh-CN": {
+        "question": "经济图表中的需求曲线代表什么？",
+        "options": {
+          "A": "价格与需求量之间的关系",
+          "B": "税收与人口之间的关系",
+          "C": "一个国家的企业数量",
+          "D": "仅仅是工资水平"
+        },
+        "explanation": "需求曲线通常表示在其他条件不变时，需求量如何随价格变化。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-018",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Que représente la courbe d'offre sur un graphique économique ?",
+        "options": {
+          "A": "Le revenu moyen des familles",
+          "B": "Le nombre d'acheteurs",
+          "C": "La relation entre le prix et la quantité offerte",
+          "D": "Le montant des dépenses publiques"
+        },
+        "explanation": "La courbe d'offre indique comment la quantité que les producteurs souhaitent vendre varie selon le prix, toutes choses égales par ailleurs."
+      },
+      "en": {
+        "question": "What does the supply curve represent on an economic graph?",
+        "options": {
+          "A": "Average household income",
+          "B": "The number of buyers",
+          "C": "The relationship between price and quantity supplied",
+          "D": "The amount of public spending"
+        },
+        "explanation": "The supply curve shows how the quantity producers wish to sell changes with price, all else being equal."
+      },
+      "es": {
+        "question": "¿Qué representa la curva de oferta en un gráfico económico?",
+        "options": {
+          "A": "El ingreso medio de las familias",
+          "B": "El número de compradores",
+          "C": "La relación entre el precio y la cantidad ofrecida",
+          "D": "El gasto público"
+        },
+        "explanation": "La curva de oferta indica cómo cambia la cantidad que los productores desean vender según el precio, manteniendo lo demás constante."
+      },
+      "pt": {
+        "question": "O que representa a curva de oferta em um gráfico econômico?",
+        "options": {
+          "A": "A renda média das famílias",
+          "B": "O número de compradores",
+          "C": "A relação entre o preço e a quantidade ofertada",
+          "D": "O valor dos gastos públicos"
+        },
+        "explanation": "A curva de oferta mostra como varia a quantidade que os produtores desejam vender conforme o preço, mantendo os demais fatores constantes."
+      },
+      "ht": {
+        "question": "Kisa koub òf la reprezante sou yon grafik ekonomik?",
+        "options": {
+          "A": "Revni mwayèn fanmi yo",
+          "B": "Kantite achtè yo",
+          "C": "Relasyon ant pri ak kantite yo ofri",
+          "D": "Kantite depans Leta"
+        },
+        "explanation": "Koub òf la montre kijan kantite pwodiktè yo vle vann chanje selon pri a, si lòt kondisyon yo rete menm jan."
+      },
+      "de": {
+        "question": "Was stellt die Angebotskurve in einem Wirtschaftsdiagramm dar?",
+        "options": {
+          "A": "Das durchschnittliche Haushaltseinkommen",
+          "B": "Die Anzahl der Käufer",
+          "C": "Den Zusammenhang zwischen Preis und angebotener Menge",
+          "D": "Die Höhe der Staatsausgaben"
+        },
+        "explanation": "Die Angebotskurve zeigt, wie sich die von Produzenten gewünschte Verkaufsmenge bei unterschiedlichen Preisen verändert."
+      },
+      "ar": {
+        "question": "ماذا يمثل منحنى العرض في الرسم الاقتصادي؟",
+        "options": {
+          "A": "متوسط دخل الأسر",
+          "B": "عدد المشترين",
+          "C": "العلاقة بين السعر والكمية المعروضة",
+          "D": "قيمة الإنفاق العام"
+        },
+        "explanation": "يوضح منحنى العرض كيف تتغير الكمية التي يرغب المنتجون في بيعها مع تغير السعر مع ثبات العوامل الأخرى."
+      },
+      "zh-CN": {
+        "question": "经济图表中的供给曲线代表什么？",
+        "options": {
+          "A": "家庭平均收入",
+          "B": "买方数量",
+          "C": "价格与供给量之间的关系",
+          "D": "公共支出金额"
+        },
+        "explanation": "供给曲线表示在其他条件不变时，生产者愿意出售的数量如何随价格变化。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-019",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Dans un marché concurrentiel, que peut-il se passer si la demande augmente alors que l'offre reste stable ?",
+        "options": {
+          "A": "Le prix d'équilibre baisse toujours",
+          "B": "Le prix et la quantité d'équilibre peuvent augmenter",
+          "C": "La quantité échangée devient nulle",
+          "D": "L'offre disparaît immédiatement"
+        },
+        "explanation": "Une hausse de la demande, avec une offre inchangée, tend à augmenter le prix d'équilibre et la quantité échangée."
+      },
+      "en": {
+        "question": "In a competitive market, what may happen if demand rises while supply stays constant?",
+        "options": {
+          "A": "The equilibrium price always falls",
+          "B": "The equilibrium price and quantity may rise",
+          "C": "The quantity traded becomes zero",
+          "D": "Supply immediately disappears"
+        },
+        "explanation": "An increase in demand with unchanged supply tends to raise both the equilibrium price and the quantity traded."
+      },
+      "es": {
+        "question": "En un mercado competitivo, ¿qué puede ocurrir si aumenta la demanda mientras la oferta permanece estable?",
+        "options": {
+          "A": "El precio de equilibrio siempre baja",
+          "B": "El precio y la cantidad de equilibrio pueden aumentar",
+          "C": "La cantidad intercambiada llega a cero",
+          "D": "La oferta desaparece inmediatamente"
+        },
+        "explanation": "Un aumento de la demanda con una oferta constante tiende a elevar el precio de equilibrio y la cantidad intercambiada."
+      },
+      "pt": {
+        "question": "Em um mercado competitivo, o que pode acontecer se a demanda aumentar enquanto a oferta permanecer estável?",
+        "options": {
+          "A": "O preço de equilíbrio sempre cai",
+          "B": "O preço e a quantidade de equilíbrio podem aumentar",
+          "C": "A quantidade negociada chega a zero",
+          "D": "A oferta desaparece imediatamente"
+        },
+        "explanation": "O aumento da demanda com oferta constante tende a elevar o preço de equilíbrio e a quantidade negociada."
+      },
+      "ht": {
+        "question": "Nan yon mache konpetitif, kisa ki ka rive si demann lan ogmante pandan òf la rete menm jan?",
+        "options": {
+          "A": "Pri ekilib la toujou bese",
+          "B": "Pri ak kantite ekilib la ka ogmante",
+          "C": "Kantite tranzaksyon an vin zewo",
+          "D": "Òf la disparèt tousuit"
+        },
+        "explanation": "Lè demann lan ogmante epi òf la pa chanje, pri ekilib la ak kantite yo fè echanj la gen tandans ogmante."
+      },
+      "de": {
+        "question": "Was kann in einem Wettbewerbsmarkt geschehen, wenn die Nachfrage steigt und das Angebot gleich bleibt?",
+        "options": {
+          "A": "Der Gleichgewichtspreis sinkt immer",
+          "B": "Gleichgewichtspreis und Gleichgewichtsmenge können steigen",
+          "C": "Die gehandelte Menge wird null",
+          "D": "Das Angebot verschwindet sofort"
+        },
+        "explanation": "Eine höhere Nachfrage bei unverändertem Angebot führt tendenziell zu einem höheren Gleichgewichtspreis und einer größeren Handelsmenge."
+      },
+      "ar": {
+        "question": "في سوق تنافسية، ماذا قد يحدث إذا زاد الطلب وبقي العرض ثابتًا؟",
+        "options": {
+          "A": "ينخفض سعر التوازن دائمًا",
+          "B": "قد يرتفع سعر التوازن وكميته",
+          "C": "تصبح الكمية المتداولة صفرًا",
+          "D": "يختفي العرض فورًا"
+        },
+        "explanation": "تميل زيادة الطلب مع ثبات العرض إلى رفع سعر التوازن والكمية المتداولة."
+      },
+      "zh-CN": {
+        "question": "在竞争市场中，如果需求增加而供给保持不变，可能发生什么？",
+        "options": {
+          "A": "均衡价格总是下降",
+          "B": "均衡价格和数量可能上升",
+          "C": "交易数量变为零",
+          "D": "供给立即消失"
+        },
+        "explanation": "在供给不变时，需求增加通常会推动均衡价格和交易数量上升。"
+      }
+    }
+  },
+  {
+    "id": "ECO-004-020",
+    "categoryId": "economy",
+    "seriesId": "ECO-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi le prix d'équilibre est-il important dans un marché ?",
+        "options": {
+          "A": "Il garantit que tous les produits sont gratuits",
+          "B": "Il supprime tous les producteurs",
+          "C": "Il fixe les revenus de chaque famille",
+          "D": "Il coordonne les décisions des acheteurs et des vendeurs"
+        },
+        "explanation": "Le prix d'équilibre aide à faire correspondre les quantités que les acheteurs souhaitent acquérir et celles que les vendeurs souhaitent proposer."
+      },
+      "en": {
+        "question": "Why is the equilibrium price important in a market?",
+        "options": {
+          "A": "It guarantees that all products are free",
+          "B": "It removes all producers",
+          "C": "It determines every family's income",
+          "D": "It coordinates the decisions of buyers and sellers"
+        },
+        "explanation": "The equilibrium price helps match the quantities buyers wish to purchase with the quantities sellers wish to offer."
+      },
+      "es": {
+        "question": "¿Por qué es importante el precio de equilibrio en un mercado?",
+        "options": {
+          "A": "Garantiza que todos los productos sean gratuitos",
+          "B": "Elimina a todos los productores",
+          "C": "Fija los ingresos de cada familia",
+          "D": "Coordina las decisiones de compradores y vendedores"
+        },
+        "explanation": "El precio de equilibrio ayuda a igualar las cantidades que los compradores desean adquirir y las que los vendedores desean ofrecer."
+      },
+      "pt": {
+        "question": "Por que o preço de equilíbrio é importante em um mercado?",
+        "options": {
+          "A": "Garante que todos os produtos sejam gratuitos",
+          "B": "Elimina todos os produtores",
+          "C": "Define a renda de cada família",
+          "D": "Coordena as decisões de compradores e vendedores"
+        },
+        "explanation": "O preço de equilíbrio ajuda a compatibilizar as quantidades que os compradores desejam adquirir com as que os vendedores desejam oferecer."
+      },
+      "ht": {
+        "question": "Poukisa pri ekilib la enpòtan nan yon mache?",
+        "options": {
+          "A": "Li garanti tout pwodwi gratis",
+          "B": "Li retire tout pwodiktè yo",
+          "C": "Li fikse revni chak fanmi",
+          "D": "Li kowòdone desizyon achtè ak vandè yo"
+        },
+        "explanation": "Pri ekilib la ede fè kantite achtè yo vle achte a koresponn ak kantite vandè yo vle ofri a."
+      },
+      "de": {
+        "question": "Warum ist der Gleichgewichtspreis auf einem Markt wichtig?",
+        "options": {
+          "A": "Er garantiert, dass alle Produkte kostenlos sind",
+          "B": "Er beseitigt alle Produzenten",
+          "C": "Er legt das Einkommen jeder Familie fest",
+          "D": "Er koordiniert die Entscheidungen von Käufern und Verkäufern"
+        },
+        "explanation": "Der Gleichgewichtspreis hilft, die Kaufwünsche der Verbraucher mit den Verkaufsangeboten der Anbieter in Einklang zu bringen."
+      },
+      "ar": {
+        "question": "لماذا يعد سعر التوازن مهمًا في السوق؟",
+        "options": {
+          "A": "يضمن أن جميع المنتجات مجانية",
+          "B": "يلغي جميع المنتجين",
+          "C": "يحدد دخل كل أسرة",
+          "D": "ينسق قرارات المشترين والبائعين"
+        },
+        "explanation": "يساعد سعر التوازن على التوفيق بين الكميات التي يرغب المشترون في شرائها والكميات التي يرغب البائعون في عرضها."
+      },
+      "zh-CN": {
+        "question": "为什么均衡价格在市场中很重要？",
+        "options": {
+          "A": "它保证所有产品免费",
+          "B": "它消除所有生产者",
+          "C": "它决定每个家庭的收入",
+          "D": "它协调买方和卖方的决策"
+        },
+        "explanation": "均衡价格有助于使买方希望购买的数量与卖方希望提供的数量相匹配。"
+      }
+    }
+  }
+]

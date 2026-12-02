@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ECO-003-001",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que représente la demande sur un marché ?",
+        "options": {
+          "A": "La quantité de produits fabriqués",
+          "B": "La quantité que les consommateurs souhaitent acheter",
+          "C": "Le nombre de magasins",
+          "D": "Le montant des impôts"
+        },
+        "explanation": "La demande représente la quantité d'un bien ou service que les consommateurs souhaitent et peuvent acheter."
+      },
+      "en": {
+        "question": "What does demand represent in a market?",
+        "options": {
+          "A": "The quantity of products manufactured",
+          "B": "The quantity consumers want to buy",
+          "C": "The number of stores",
+          "D": "The amount of taxes"
+        },
+        "explanation": "Demand represents the quantity of a good or service that consumers are willing and able to buy."
+      },
+      "es": {
+        "question": "¿Qué representa la demanda en un mercado?",
+        "options": {
+          "A": "La cantidad de productos fabricados",
+          "B": "La cantidad que los consumidores desean comprar",
+          "C": "El número de tiendas",
+          "D": "El importe de los impuestos"
+        },
+        "explanation": "La demanda representa la cantidad de un bien o servicio que los consumidores desean y pueden comprar."
+      },
+      "pt": {
+        "question": "O que representa a procura em um mercado?",
+        "options": {
+          "A": "A quantidade de produtos fabricados",
+          "B": "A quantidade que os consumidores desejam comprar",
+          "C": "O número de lojas",
+          "D": "O valor dos impostos"
+        },
+        "explanation": "A procura representa a quantidade de um bem ou serviço que os consumidores desejam e podem comprar."
+      },
+      "ht": {
+        "question": "Kisa demann reprezante nan yon mache?",
+        "options": {
+          "A": "Kantite pwodwi yo fabrike",
+          "B": "Kantite konsomatè yo vle achte",
+          "C": "Kantite magazen",
+          "D": "Montan taks yo"
+        },
+        "explanation": "Demann reprezante kantite yon byen oswa sèvis konsomatè yo vle epi kapab achte."
+      },
+      "de": {
+        "question": "Was bedeutet Nachfrage auf einem Markt?",
+        "options": {
+          "A": "Die Menge der hergestellten Produkte",
+          "B": "Die Menge, die Verbraucher kaufen möchten",
+          "C": "Die Anzahl der Geschäfte",
+          "D": "Die Höhe der Steuern"
+        },
+        "explanation": "Die Nachfrage bezeichnet die Menge eines Gutes oder einer Dienstleistung, die Verbraucher kaufen möchten und können."
+      },
+      "ar": {
+        "question": "ماذا يمثل الطلب في السوق؟",
+        "options": {
+          "A": "كمية المنتجات المصنّعة",
+          "B": "الكمية التي يرغب المستهلكون في شرائها",
+          "C": "عدد المتاجر",
+          "D": "قيمة الضرائب"
+        },
+        "explanation": "يمثل الطلب كمية السلعة أو الخدمة التي يرغب المستهلكون في شرائها ويستطيعون دفع ثمنها."
+      },
+      "zh-CN": {
+        "question": "市场中的需求代表什么？",
+        "options": {
+          "A": "制造的产品数量",
+          "B": "消费者希望购买的数量",
+          "C": "商店的数量",
+          "D": "税收金额"
+        },
+        "explanation": "需求是消费者愿意并有能力购买的商品或服务数量。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-002",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Que représente l'offre sur un marché ?",
+        "options": {
+          "A": "Le nombre de consommateurs",
+          "B": "La quantité de monnaie en circulation",
+          "C": "La quantité que les producteurs souhaitent vendre",
+          "D": "Le revenu des ménages"
+        },
+        "explanation": "L'offre correspond à la quantité d'un bien ou service que les producteurs sont prêts à vendre."
+      },
+      "en": {
+        "question": "What does supply represent in a market?",
+        "options": {
+          "A": "The number of consumers",
+          "B": "The amount of money in circulation",
+          "C": "The quantity producers want to sell",
+          "D": "Household income"
+        },
+        "explanation": "Supply is the quantity of a good or service that producers are willing to sell."
+      },
+      "es": {
+        "question": "¿Qué representa la oferta en un mercado?",
+        "options": {
+          "A": "El número de consumidores",
+          "B": "La cantidad de dinero en circulación",
+          "C": "La cantidad que los productores desean vender",
+          "D": "Los ingresos de los hogares"
+        },
+        "explanation": "La oferta es la cantidad de un bien o servicio que los productores están dispuestos a vender."
+      },
+      "pt": {
+        "question": "O que representa a oferta em um mercado?",
+        "options": {
+          "A": "O número de consumidores",
+          "B": "A quantidade de dinheiro em circulação",
+          "C": "A quantidade que os produtores desejam vender",
+          "D": "A renda das famílias"
+        },
+        "explanation": "A oferta é a quantidade de um bem ou serviço que os produtores estão dispuestos a vender."
+      },
+      "ht": {
+        "question": "Kisa òf la reprezante nan yon mache?",
+        "options": {
+          "A": "Kantite konsomatè yo",
+          "B": "Kantite lajan k ap sikile",
+          "C": "Kantite pwodiktè yo vle vann",
+          "D": "Revni fanmi yo"
+        },
+        "explanation": "Òf la se kantite yon byen oswa sèvis pwodiktè yo dispoze vann."
+      },
+      "de": {
+        "question": "Was bedeutet Angebot auf einem Markt?",
+        "options": {
+          "A": "Die Anzahl der Verbraucher",
+          "B": "Die Geldmenge im Umlauf",
+          "C": "Die Menge, die Produzenten verkaufen möchten",
+          "D": "Das Einkommen der Haushalte"
+        },
+        "explanation": "Das Angebot ist die Menge eines Gutes oder einer Dienstleistung, die Produzenten verkaufen möchten."
+      },
+      "ar": {
+        "question": "ماذا يمثل العرض في السوق؟",
+        "options": {
+          "A": "عدد المستهلكين",
+          "B": "كمية الأموال المتداولة",
+          "C": "الكمية التي يرغب المنتجون في بيعها",
+          "D": "دخل الأسر"
+        },
+        "explanation": "العرض هو كمية السلعة أو الخدمة التي يرغب المنتجون في بيعها."
+      },
+      "zh-CN": {
+        "question": "市场中的供给代表什么？",
+        "options": {
+          "A": "消费者数量",
+          "B": "流通中的货币数量",
+          "C": "生产者希望出售的数量",
+          "D": "家庭收入"
+        },
+        "explanation": "供给是生产者愿意出售的商品或服务数量。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-003",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Selon la loi générale de la demande, que se passe-t-il lorsque le prix augmente, toutes choses égales par ailleurs ?",
+        "options": {
+          "A": "La quantité demandée diminue généralement",
+          "B": "La quantité demandée augmente toujours",
+          "C": "L'offre disparaît",
+          "D": "Le marché ferme"
+        },
+        "explanation": "En général, lorsque le prix augmente, les consommateurs achètent une quantité plus faible du produit."
+      },
+      "en": {
+        "question": "According to the general law of demand, what happens when the price rises, other things being equal?",
+        "options": {
+          "A": "Quantity demanded generally decreases",
+          "B": "Quantity demanded always increases",
+          "C": "Supply disappears",
+          "D": "The market closes"
+        },
+        "explanation": "Generally, when the price rises, consumers buy a smaller quantity of the product."
+      },
+      "es": {
+        "question": "Según la ley general de la demanda, ¿qué ocurre cuando aumenta el precio, manteniendo lo demás constante?",
+        "options": {
+          "A": "La cantidad demandada generalmente disminuye",
+          "B": "La cantidad demandada siempre aumenta",
+          "C": "La oferta desaparece",
+          "D": "El mercado cierra"
+        },
+        "explanation": "Generalmente, cuando aumenta el precio, los consumidores compran una cantidad menor del producto."
+      },
+      "pt": {
+        "question": "Segundo a lei geral da procura, o que acontece quando o preço aumenta, mantendo os outros fatores constantes?",
+        "options": {
+          "A": "A quantidade procurada geralmente diminui",
+          "B": "A quantidade procurada sempre aumenta",
+          "C": "A oferta desaparece",
+          "D": "O mercado fecha"
+        },
+        "explanation": "Em geral, quando o preço aumenta, os consumidores compram uma quantidade menor do produto."
+      },
+      "ht": {
+        "question": "Dapre lwa jeneral demann lan, kisa k rive lè pri a monte, si lòt bagay yo rete menm jan?",
+        "options": {
+          "A": "Kantite yo mande a jeneralman diminye",
+          "B": "Kantite yo mande a toujou ogmante",
+          "C": "Òf la disparèt",
+          "D": "Mache a fèmen"
+        },
+        "explanation": "An jeneral, lè pri a monte, konsomatè yo achte yon kantite pwodwi ki pi piti."
+      },
+      "de": {
+        "question": "Was geschieht nach dem allgemeinen Nachfragegesetz, wenn der Preis steigt und alle anderen Faktoren gleich bleiben?",
+        "options": {
+          "A": "Die nachgefragte Menge sinkt normalerweise",
+          "B": "Die nachgefragte Menge steigt immer",
+          "C": "Das Angebot verschwindet",
+          "D": "Der Markt schließt"
+        },
+        "explanation": "Wenn der Preis steigt, kaufen Verbraucher normalerweise eine geringere Menge des Produkts."
+      },
+      "ar": {
+        "question": "وفقًا لقانون الطلب العام، ماذا يحدث عندما يرتفع السعر مع ثبات العوامل الأخرى؟",
+        "options": {
+          "A": "تنخفض الكمية المطلوبة عادةً",
+          "B": "تزداد الكمية المطلوبة دائمًا",
+          "C": "يختفي العرض",
+          "D": "يُغلق السوق"
+        },
+        "explanation": "عادةً ما يشتري المستهلكون كمية أقل من المنتج عندما يرتفع سعره."
+      },
+      "zh-CN": {
+        "question": "根据一般需求规律，在其他条件不变时，价格上涨会怎样？",
+        "options": {
+          "A": "需求量通常会减少",
+          "B": "需求量总是增加",
+          "C": "供给消失",
+          "D": "市场关闭"
+        },
+        "explanation": "通常，价格上涨时，消费者购买的产品数量会减少。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-004",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Selon la loi générale de l'offre, que font généralement les producteurs lorsque le prix de vente augmente ?",
+        "options": {
+          "A": "Ils arrêtent toujours la production",
+          "B": "Ils réduisent automatiquement leurs ventes",
+          "C": "Ils quittent tous le marché",
+          "D": "Ils sont incités à offrir une quantité plus importante"
+        },
+        "explanation": "Un prix plus élevé peut rendre la production et la vente plus rentables, ce qui encourage généralement une hausse de l'offre."
+      },
+      "en": {
+        "question": "According to the general law of supply, what do producers generally do when the selling price rises?",
+        "options": {
+          "A": "They always stop production",
+          "B": "They automatically reduce sales",
+          "C": "They all leave the market",
+          "D": "They are encouraged to supply a larger quantity"
+        },
+        "explanation": "A higher price can make production and sales more profitable, generally encouraging greater supply."
+      },
+      "es": {
+        "question": "Según la ley general de la oferta, ¿qué suelen hacer los productores cuando aumenta el precio de venta?",
+        "options": {
+          "A": "Siempre detienen la producción",
+          "B": "Reducen automáticamente las ventas",
+          "C": "Todos abandonan el mercado",
+          "D": "Se sienten motivados a ofrecer una cantidad mayor"
+        },
+        "explanation": "Un precio más alto puede hacer que producir y vender sea más rentable, lo que generalmente aumenta la oferta."
+      },
+      "pt": {
+        "question": "Segundo a lei geral da oferta, o que os produtores geralmente fazem quando o preço de venda aumenta?",
+        "options": {
+          "A": "Sempre interrompem a produção",
+          "B": "Reduzem automaticamente as vendas",
+          "C": "Todos saem do mercado",
+          "D": "São incentivados a oferecer uma quantidade maior"
+        },
+        "explanation": "Um preço mais alto pode tornar a produção e a venda mais lucrativas, incentivando geralmente o aumento da oferta."
+      },
+      "ht": {
+        "question": "Dapre lwa jeneral òf la, kisa pwodiktè yo fè anjeneral lè pri vant lan ogmante?",
+        "options": {
+          "A": "Yo toujou sispann pwodiksyon an",
+          "B": "Yo diminye lavant yo otomatikman",
+          "C": "Yo tout kite mache a",
+          "D": "Sa ankouraje yo ofri yon pi gwo kantite"
+        },
+        "explanation": "Yon pri ki pi wo ka fè pwodiksyon ak lavant vin pi pwofitab, sa ki ankouraje ogmantasyon òf la."
+      },
+      "de": {
+        "question": "Was tun Produzenten nach dem allgemeinen Angebotsgesetz normalerweise, wenn der Verkaufspreis steigt?",
+        "options": {
+          "A": "Sie stellen immer die Produktion ein",
+          "B": "Sie verringern automatisch ihre Verkäufe",
+          "C": "Sie verlassen alle den Markt",
+          "D": "Sie werden dazu angeregt, eine größere Menge anzubieten"
+        },
+        "explanation": "Ein höherer Preis kann Produktion und Verkauf rentabler machen und dadurch das Angebot erhöhen."
+      },
+      "ar": {
+        "question": "وفقًا لقانون العرض العام، ماذا يفعل المنتجون عادةً عندما يرتفع سعر البيع؟",
+        "options": {
+          "A": "يتوقفون دائمًا عن الإنتاج",
+          "B": "يقللون المبيعات تلقائيًا",
+          "C": "يغادرون السوق جميعًا",
+          "D": "يُشجَّعون على عرض كمية أكبر"
+        },
+        "explanation": "قد يجعل السعر الأعلى الإنتاج والبيع أكثر ربحية، مما يشجع عادةً على زيادة العرض."
+      },
+      "zh-CN": {
+        "question": "根据一般供给规律，销售价格上涨时，生产者通常会怎么做？",
+        "options": {
+          "A": "总是停止生产",
+          "B": "自动减少销售",
+          "C": "全部退出市场",
+          "D": "受到鼓励，提供更多数量"
+        },
+        "explanation": "较高的价格可能使生产和销售更有利可图，从而通常鼓励增加供给。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-005",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Comment appelle-t-on le point où l'offre et la demande se rencontrent ?",
+        "options": {
+          "A": "Le déficit commercial",
+          "B": "L'équilibre du marché",
+          "C": "La dette publique",
+          "D": "La production nationale"
+        },
+        "explanation": "L'équilibre du marché est atteint lorsque la quantité offerte correspond à la quantité demandée."
+      },
+      "en": {
+        "question": "What is the point where supply and demand meet called?",
+        "options": {
+          "A": "Trade deficit",
+          "B": "Market equilibrium",
+          "C": "Public debt",
+          "D": "National production"
+        },
+        "explanation": "Market equilibrium occurs when the quantity supplied equals the quantity demanded."
+      },
+      "es": {
+        "question": "¿Cómo se llama el punto en el que se encuentran la oferta y la demanda?",
+        "options": {
+          "A": "El déficit comercial",
+          "B": "El equilibrio del mercado",
+          "C": "La deuda pública",
+          "D": "La producción nacional"
+        },
+        "explanation": "El equilibrio del mercado se alcanza cuando la cantidad ofrecida coincide con la cantidad demandada."
+      },
+      "pt": {
+        "question": "Como se chama o ponto em que a oferta e a procura se encontram?",
+        "options": {
+          "A": "O défice comercial",
+          "B": "O equilíbrio do mercado",
+          "C": "A dívida pública",
+          "D": "A produção nacional"
+        },
+        "explanation": "O equilíbrio do mercado ocorre quando a quantidade oferecida é igual à quantidade procurada."
+      },
+      "ht": {
+        "question": "Kijan yo rele pwen kote òf ak demann rankontre?",
+        "options": {
+          "A": "Defisi komèsyal",
+          "B": "Ekilib mache a",
+          "C": "Dèt piblik",
+          "D": "Pwodiksyon nasyonal"
+        },
+        "explanation": "Ekilib mache a rive lè kantite yo ofri a egal ak kantite yo mande a."
+      },
+      "de": {
+        "question": "Wie nennt man den Punkt, an dem Angebot und Nachfrage zusammentreffen?",
+        "options": {
+          "A": "Handelsdefizit",
+          "B": "Marktgleichgewicht",
+          "C": "Staatsschulden",
+          "D": "Nationale Produktion"
+        },
+        "explanation": "Das Marktgleichgewicht ist erreicht, wenn die angebotene Menge der nachgefragten Menge entspricht."
+      },
+      "ar": {
+        "question": "ماذا تسمى النقطة التي يلتقي فيها العرض والطلب؟",
+        "options": {
+          "A": "العجز التجاري",
+          "B": "توازن السوق",
+          "C": "الدين العام",
+          "D": "الإنتاج الوطني"
+        },
+        "explanation": "يتحقق توازن السوق عندما تتساوى الكمية المعروضة مع الكمية المطلوبة."
+      },
+      "zh-CN": {
+        "question": "供给与需求相遇的点叫什么？",
+        "options": {
+          "A": "贸易逆差",
+          "B": "市场均衡",
+          "C": "公共债务",
+          "D": "国民生产"
+        },
+        "explanation": "当供给量等于需求量时，市场达到均衡。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-006",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Que désigne le prix d'équilibre ?",
+        "options": {
+          "A": "Le prix le plus élevé possible",
+          "B": "Le prix fixé par chaque consommateur",
+          "C": "Le prix auquel la quantité offerte égale la quantité demandée",
+          "D": "Le prix qui ne change jamais"
+        },
+        "explanation": "Le prix d'équilibre est celui pour lequel les quantités offertes et demandées sont égales."
+      },
+      "en": {
+        "question": "What does the equilibrium price mean?",
+        "options": {
+          "A": "The highest possible price",
+          "B": "The price set by each consumer",
+          "C": "The price at which quantity supplied equals quantity demanded",
+          "D": "A price that never changes"
+        },
+        "explanation": "The equilibrium price is the price at which supplied and demanded quantities are equal."
+      },
+      "es": {
+        "question": "¿Qué significa el precio de equilibrio?",
+        "options": {
+          "A": "El precio más alto posible",
+          "B": "El precio fijado por cada consumidor",
+          "C": "El precio al que la cantidad ofrecida iguala la cantidad demandada",
+          "D": "Un precio que nunca cambia"
+        },
+        "explanation": "El precio de equilibrio es aquel en el que las cantidades ofrecidas y demandadas son iguales."
+      },
+      "pt": {
+        "question": "O que significa o preço de equilíbrio?",
+        "options": {
+          "A": "O preço mais alto possível",
+          "B": "O preço definido por cada consumidor",
+          "C": "O preço em que a quantidade oferecida é igual à quantidade procurada",
+          "D": "Um preço que nunca muda"
+        },
+        "explanation": "O preço de equilíbrio é aquele em que as quantidades oferecida e procurada são iguais."
+      },
+      "ht": {
+        "question": "Kisa pri ekilib la vle di?",
+        "options": {
+          "A": "Pri ki pi wo posib la",
+          "B": "Pri chak konsomatè fikse",
+          "C": "Pri kote kantite òf la egal ak kantite demann lan",
+          "D": "Yon pri ki pa janm chanje"
+        },
+        "explanation": "Pri ekilib la se pri kote kantite yo ofri a egal ak kantite yo mande a."
+      },
+      "de": {
+        "question": "Was bedeutet der Gleichgewichtspreis?",
+        "options": {
+          "A": "Der höchstmögliche Preis",
+          "B": "Der von jedem Verbraucher festgelegte Preis",
+          "C": "Der Preis, bei dem Angebot und Nachfrage gleich groß sind",
+          "D": "Ein Preis, der sich nie ändert"
+        },
+        "explanation": "Der Gleichgewichtspreis ist der Preis, bei dem angebotene und nachgefragte Mengen übereinstimmen."
+      },
+      "ar": {
+        "question": "ماذا يعني سعر التوازن؟",
+        "options": {
+          "A": "أعلى سعر ممكن",
+          "B": "السعر الذي يحدده كل مستهلك",
+          "C": "السعر الذي تتساوى عنده الكمية المعروضة والمطلوبة",
+          "D": "سعر لا يتغير أبدًا"
+        },
+        "explanation": "سعر التوازن هو السعر الذي تتساوى عنده الكميات المعروضة والمطلوبة."
+      },
+      "zh-CN": {
+        "question": "均衡价格是什么意思？",
+        "options": {
+          "A": "可能的最高价格",
+          "B": "每位消费者设定的价格",
+          "C": "供给量等于需求量时的价格",
+          "D": "永远不变的价格"
+        },
+        "explanation": "均衡价格是供给量与需求量相等时的价格。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-007",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Que peut provoquer une pénurie sur un marché ?",
+        "options": {
+          "A": "Une demande supérieure à l'offre disponible",
+          "B": "Une offre supérieure à la demande",
+          "C": "Une disparition des consommateurs",
+          "D": "Une baisse automatique des besoins"
+        },
+        "explanation": "Une pénurie apparaît lorsque la quantité demandée dépasse la quantité disponible à la vente."
+      },
+      "en": {
+        "question": "What can cause a shortage in a market?",
+        "options": {
+          "A": "Demand exceeding available supply",
+          "B": "Supply exceeding demand",
+          "C": "Consumers disappearing",
+          "D": "Needs automatically decreasing"
+        },
+        "explanation": "A shortage occurs when the quantity demanded exceeds the quantity available for sale."
+      },
+      "es": {
+        "question": "¿Qué puede provocar una escasez en un mercado?",
+        "options": {
+          "A": "Una demanda superior a la oferta disponible",
+          "B": "Una oferta superior a la demanda",
+          "C": "La desaparición de los consumidores",
+          "D": "Una disminución automática de las necesidades"
+        },
+        "explanation": "Hay escasez cuando la cantidad demandada supera la cantidad disponible para la venta."
+      },
+      "pt": {
+        "question": "O que pode provocar uma escassez em um mercado?",
+        "options": {
+          "A": "Uma procura superior à oferta disponível",
+          "B": "Uma oferta superior à procura",
+          "C": "O desaparecimento dos consumidores",
+          "D": "Uma diminuição automática das necessidades"
+        },
+        "explanation": "A escassez ocorre quando a quantidade procurada supera a quantidade disponível para venda."
+      },
+      "ht": {
+        "question": "Kisa ki ka lakòz yon mank nan yon mache?",
+        "options": {
+          "A": "Demann ki pi wo pase òf ki disponib la",
+          "B": "Òf ki pi wo pase demann lan",
+          "C": "Konsomatè yo disparèt",
+          "D": "Bezwen yo diminye otomatikman"
+        },
+        "explanation": "Mank rive lè kantite moun mande a depase kantite ki disponib pou vann."
+      },
+      "de": {
+        "question": "Was kann einen Mangel auf einem Markt verursachen?",
+        "options": {
+          "A": "Eine Nachfrage, die das verfügbare Angebot übersteigt",
+          "B": "Ein Angebot, das die Nachfrage übersteigt",
+          "C": "Das Verschwinden der Verbraucher",
+          "D": "Eine automatische Abnahme der Bedürfnisse"
+        },
+        "explanation": "Ein Mangel entsteht, wenn die nachgefragte Menge größer ist als die verfügbare Verkaufsmenge."
+      },
+      "ar": {
+        "question": "ما الذي قد يسبب نقصًا في السوق؟",
+        "options": {
+          "A": "زيادة الطلب على العرض المتاح",
+          "B": "زيادة العرض على الطلب",
+          "C": "اختفاء المستهلكين",
+          "D": "انخفاض الاحتياجات تلقائيًا"
+        },
+        "explanation": "يحدث النقص عندما تتجاوز الكمية المطلوبة الكمية المتاحة للبيع."
+      },
+      "zh-CN": {
+        "question": "什么情况可能导致市场短缺？",
+        "options": {
+          "A": "需求超过可供应的数量",
+          "B": "供给超过需求",
+          "C": "消费者消失",
+          "D": "需求自动减少"
+        },
+        "explanation": "当需求量超过可供销售的数量时，就会出现短缺。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-008",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Que signifie un excédent d'offre ?",
+        "options": {
+          "A": "Les consommateurs achètent tout",
+          "B": "Les prix sont toujours nuls",
+          "C": "La demande dépasse l'offre",
+          "D": "La quantité offerte dépasse la quantité demandée"
+        },
+        "explanation": "Un excédent d'offre se produit lorsque les vendeurs proposent davantage de produits que les acheteurs n'en souhaitent."
+      },
+      "en": {
+        "question": "What does a surplus of supply mean?",
+        "options": {
+          "A": "Consumers buy everything",
+          "B": "Prices are always zero",
+          "C": "Demand exceeds supply",
+          "D": "Quantity supplied exceeds quantity demanded"
+        },
+        "explanation": "A surplus occurs when sellers offer more products than buyers want to purchase."
+      },
+      "es": {
+        "question": "¿Qué significa un exceso de oferta?",
+        "options": {
+          "A": "Los consumidores compran todo",
+          "B": "Los precios siempre son cero",
+          "C": "La demanda supera la oferta",
+          "D": "La cantidad ofrecida supera la cantidad demandada"
+        },
+        "explanation": "Hay un exceso de oferta cuando los vendedores ofrecen más productos de los que los compradores desean adquirir."
+      },
+      "pt": {
+        "question": "O que significa um excesso de oferta?",
+        "options": {
+          "A": "Os consumidores compram tudo",
+          "B": "Os preços são sempre zero",
+          "C": "A procura supera a oferta",
+          "D": "A quantidade oferecida supera a quantidade procurada"
+        },
+        "explanation": "Há excesso de oferta quando os vendedores oferecem mais produtos do que os compradores desejam adquirir."
+      },
+      "ht": {
+        "question": "Kisa yon sipli òf vle di?",
+        "options": {
+          "A": "Konsomatè yo achte tout bagay",
+          "B": "Pri yo toujou zewo",
+          "C": "Demann lan depase òf la",
+          "D": "Kantite yo ofri a depase kantite yo mande a"
+        },
+        "explanation": "Sipli òf rive lè vandè yo ofri plis pwodwi pase achtè yo vle achte."
+      },
+      "de": {
+        "question": "Was bedeutet ein Angebotsüberschuss?",
+        "options": {
+          "A": "Die Verbraucher kaufen alles",
+          "B": "Die Preise sind immer null",
+          "C": "Die Nachfrage übersteigt das Angebot",
+          "D": "Die angebotene Menge übersteigt die nachgefragte Menge"
+        },
+        "explanation": "Ein Angebotsüberschuss entsteht, wenn Verkäufer mehr anbieten, als Käufer kaufen möchten."
+      },
+      "ar": {
+        "question": "ماذا يعني فائض العرض؟",
+        "options": {
+          "A": "يشتري المستهلكون كل شيء",
+          "B": "تكون الأسعار دائمًا صفرًا",
+          "C": "يتجاوز الطلب العرض",
+          "D": "تتجاوز الكمية المعروضة الكمية المطلوبة"
+        },
+        "explanation": "يحدث فائض العرض عندما يعرض البائعون منتجات أكثر مما يرغب المشترون في شرائه."
+      },
+      "zh-CN": {
+        "question": "供给过剩是什么意思？",
+        "options": {
+          "A": "消费者买下所有商品",
+          "B": "价格总是为零",
+          "C": "需求超过供给",
+          "D": "供给量超过需求量"
+        },
+        "explanation": "当卖家提供的商品多于买家想购买的数量时，就会出现供给过剩。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-009",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel facteur peut faire augmenter la demande d'un produit normal ?",
+        "options": {
+          "A": "Une baisse du nombre d'acheteurs",
+          "B": "Une hausse du revenu des consommateurs",
+          "C": "Une interdiction de vente",
+          "D": "Une disparition du produit"
+        },
+        "explanation": "Pour un produit normal, une hausse du revenu peut permettre aux consommateurs d'en acheter davantage."
+      },
+      "en": {
+        "question": "Which factor can increase demand for a normal good?",
+        "options": {
+          "A": "A decrease in the number of buyers",
+          "B": "An increase in consumer income",
+          "C": "A sales ban",
+          "D": "The product disappearing"
+        },
+        "explanation": "For a normal good, higher income can allow consumers to buy more of it."
+      },
+      "es": {
+        "question": "¿Qué factor puede aumentar la demanda de un bien normal?",
+        "options": {
+          "A": "Una disminución del número de compradores",
+          "B": "Un aumento de los ingresos de los consumidores",
+          "C": "Una prohibición de venta",
+          "D": "La desaparición del producto"
+        },
+        "explanation": "En un bien normal, un aumento de los ingresos puede permitir que los consumidores compren más."
+      },
+      "pt": {
+        "question": "Que fator pode aumentar a procura por um bem normal?",
+        "options": {
+          "A": "Uma diminuição do número de compradores",
+          "B": "Um aumento da renda dos consumidores",
+          "C": "Uma proibição de venda",
+          "D": "O desaparecimento do produto"
+        },
+        "explanation": "Para um bem normal, o aumento da renda pode permitir que os consumidores comprem mais."
+      },
+      "ht": {
+        "question": "Ki faktè ki ka ogmante demann pou yon byen nòmal?",
+        "options": {
+          "A": "Yon diminisyon nan kantite achtè",
+          "B": "Yon ogmantasyon nan revni konsomatè yo",
+          "C": "Yon entèdiksyon lavant",
+          "D": "Pwodwi a disparèt"
+        },
+        "explanation": "Pou yon byen nòmal, plis revni ka pèmèt konsomatè yo achte plis ladan l."
+      },
+      "de": {
+        "question": "Welcher Faktor kann die Nachfrage nach einem normalen Gut erhöhen?",
+        "options": {
+          "A": "Eine geringere Anzahl von Käufern",
+          "B": "Ein höheres Einkommen der Verbraucher",
+          "C": "Ein Verkaufsverbot",
+          "D": "Das Verschwinden des Produkts"
+        },
+        "explanation": "Bei einem normalen Gut kann ein höheres Einkommen den Verbrauchern ermöglichen, mehr davon zu kaufen."
+      },
+      "ar": {
+        "question": "أي عامل يمكن أن يزيد الطلب على سلعة عادية؟",
+        "options": {
+          "A": "انخفاض عدد المشترين",
+          "B": "ارتفاع دخل المستهلكين",
+          "C": "حظر البيع",
+          "D": "اختفاء المنتج"
+        },
+        "explanation": "بالنسبة إلى السلعة العادية، قد يسمح ارتفاع الدخل للمستهلكين بشراء كمية أكبر منها."
+      },
+      "zh-CN": {
+        "question": "哪种因素可能增加对正常商品的需求？",
+        "options": {
+          "A": "买家数量减少",
+          "B": "消费者收入增加",
+          "C": "禁止销售",
+          "D": "产品消失"
+        },
+        "explanation": "对于正常商品，收入增加可能使消费者能够购买更多。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-010",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Que peut provoquer une hausse du coût des matières premières pour les producteurs ?",
+        "options": {
+          "A": "Une baisse certaine des coûts",
+          "B": "Une disparition de la demande",
+          "C": "Une augmentation des coûts de production",
+          "D": "Une gratuité des produits"
+        },
+        "explanation": "Des matières premières plus chères augmentent généralement les dépenses nécessaires à la fabrication."
+      },
+      "en": {
+        "question": "What can a rise in raw material costs cause for producers?",
+        "options": {
+          "A": "A certain decrease in costs",
+          "B": "Demand disappearing",
+          "C": "An increase in production costs",
+          "D": "Products becoming free"
+        },
+        "explanation": "More expensive raw materials generally increase the expenses needed for manufacturing."
+      },
+      "es": {
+        "question": "¿Qué puede provocar un aumento del costo de las materias primas para los productores?",
+        "options": {
+          "A": "Una reducción segura de los costos",
+          "B": "La desaparición de la demanda",
+          "C": "Un aumento de los costos de producción",
+          "D": "La gratuidad de los productos"
+        },
+        "explanation": "Las materias primas más caras suelen aumentar los gastos necesarios para fabricar."
+      },
+      "pt": {
+        "question": "O que o aumento do custo das matérias-primas pode provocar para os produtores?",
+        "options": {
+          "A": "Uma redução certa dos custos",
+          "B": "O desaparecimento da procura",
+          "C": "Um aumento dos custos de produção",
+          "D": "A gratuidade dos produtos"
+        },
+        "explanation": "Matérias-primas mais caras geralmente aumentam as despesas necessárias para fabricar."
+      },
+      "ht": {
+        "question": "Kisa ogmantasyon pri matyè premyè yo ka lakòz pou pwodiktè yo?",
+        "options": {
+          "A": "Yon diminisyon sèten nan depans yo",
+          "B": "Demann lan disparèt",
+          "C": "Yon ogmantasyon nan depans pwodiksyon",
+          "D": "Pwodwi yo vin gratis"
+        },
+        "explanation": "Lè matyè premyè yo vin pi chè, depans pou fabrike pwodwi yo jeneralman ogmante."
+      },
+      "de": {
+        "question": "Was kann ein Anstieg der Rohstoffkosten für Produzenten verursachen?",
+        "options": {
+          "A": "Eine sichere Kostensenkung",
+          "B": "Das Verschwinden der Nachfrage",
+          "C": "Höhere Produktionskosten",
+          "D": "Kostenlose Produkte"
+        },
+        "explanation": "Teurere Rohstoffe erhöhen normalerweise die Ausgaben für die Herstellung."
+      },
+      "ar": {
+        "question": "ماذا قد تؤدي إليه زيادة تكلفة المواد الخام بالنسبة للمنتجين؟",
+        "options": {
+          "A": "انخفاض مؤكد في التكاليف",
+          "B": "اختفاء الطلب",
+          "C": "ارتفاع تكاليف الإنتاج",
+          "D": "أن تصبح المنتجات مجانية"
+        },
+        "explanation": "تؤدي المواد الخام الأكثر تكلفة عادةً إلى زيادة نفقات التصنيع."
+      },
+      "zh-CN": {
+        "question": "原材料成本上升可能给生产者带来什么影响？",
+        "options": {
+          "A": "成本必然下降",
+          "B": "需求消失",
+          "C": "生产成本增加",
+          "D": "产品变成免费"
+        },
+        "explanation": "原材料价格上涨通常会增加制造产品所需的支出。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-011",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel effet une amélioration des techniques de production peut-elle avoir sur l'offre ?",
+        "options": {
+          "A": "Elle peut augmenter l'offre",
+          "B": "Elle supprime toujours les consommateurs",
+          "C": "Elle interdit les échanges",
+          "D": "Elle rend tous les prix identiques"
+        },
+        "explanation": "Des techniques plus efficaces peuvent réduire les coûts et permettre aux producteurs d'offrir davantage."
+      },
+      "en": {
+        "question": "What effect can improved production techniques have on supply?",
+        "options": {
+          "A": "They can increase supply",
+          "B": "They always eliminate consumers",
+          "C": "They prohibit trade",
+          "D": "They make all prices identical"
+        },
+        "explanation": "More efficient techniques can reduce costs and allow producers to supply more."
+      },
+      "es": {
+        "question": "¿Qué efecto pueden tener las mejoras en las técnicas de producción sobre la oferta?",
+        "options": {
+          "A": "Pueden aumentar la oferta",
+          "B": "Siempre eliminan a los consumidores",
+          "C": "Prohíben los intercambios",
+          "D": "Hacen que todos los precios sean iguales"
+        },
+        "explanation": "Las técnicas más eficientes pueden reducir los costos y permitir que los productores ofrezcan más."
+      },
+      "pt": {
+        "question": "Que efeito a melhoria das técnicas de produção pode ter sobre a oferta?",
+        "options": {
+          "A": "Pode aumentar a oferta",
+          "B": "Sempre elimina os consumidores",
+          "C": "Proíbe as trocas",
+          "D": "Torna todos os preços iguais"
+        },
+        "explanation": "Técnicas mais eficientes podem reduzir os custos e permitir que os produtores ofereçam mais."
+      },
+      "ht": {
+        "question": "Ki efè amelyorasyon teknik pwodiksyon yo ka genyen sou òf la?",
+        "options": {
+          "A": "Yo ka ogmante òf la",
+          "B": "Yo toujou elimine konsomatè yo",
+          "C": "Yo entèdi echanj yo",
+          "D": "Yo fè tout pri yo menm"
+        },
+        "explanation": "Teknik ki pi efikas ka diminye depans yo epi pèmèt pwodiktè yo ofri plis."
+      },
+      "de": {
+        "question": "Welche Wirkung können verbesserte Produktionstechniken auf das Angebot haben?",
+        "options": {
+          "A": "Sie können das Angebot erhöhen",
+          "B": "Sie beseitigen immer die Verbraucher",
+          "C": "Sie verbieten den Handel",
+          "D": "Sie machen alle Preise gleich"
+        },
+        "explanation": "Effizientere Techniken können Kosten senken und es Produzenten ermöglichen, mehr anzubieten."
+      },
+      "ar": {
+        "question": "ما تأثير تحسين تقنيات الإنتاج على العرض؟",
+        "options": {
+          "A": "يمكن أن يزيد العرض",
+          "B": "يقضي دائمًا على المستهلكين",
+          "C": "يمنع التبادل التجاري",
+          "D": "يجعل جميع الأسعار متساوية"
+        },
+        "explanation": "يمكن للتقنيات الأكثر كفاءة أن تخفض التكاليف وتسمح للمنتجين بعرض كمية أكبر."
+      },
+      "zh-CN": {
+        "question": "改进生产技术会对供给产生什么影响？",
+        "options": {
+          "A": "可能增加供给",
+          "B": "总是消除消费者",
+          "C": "禁止交易",
+          "D": "使所有价格相同"
+        },
+        "explanation": "更高效的技术可以降低成本，使生产者能够提供更多产品。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-012",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Que désigne un marché concurrentiel ?",
+        "options": {
+          "A": "Un marché sans acheteurs",
+          "B": "Un marché où un seul vendeur décide de tout",
+          "C": "Un marché où les produits sont toujours gratuits",
+          "D": "Un marché où plusieurs vendeurs se disputent les clients"
+        },
+        "explanation": "La concurrence existe lorsque plusieurs entreprises cherchent à attirer les mêmes consommateurs."
+      },
+      "en": {
+        "question": "What is a competitive market?",
+        "options": {
+          "A": "A market without buyers",
+          "B": "A market where one seller decides everything",
+          "C": "A market where products are always free",
+          "D": "A market where several sellers compete for customers"
+        },
+        "explanation": "Competition exists when several businesses try to attract the same consumers."
+      },
+      "es": {
+        "question": "¿Qué es un mercado competitivo?",
+        "options": {
+          "A": "Un mercado sin compradores",
+          "B": "Un mercado donde un solo vendedor decide todo",
+          "C": "Un mercado donde los productos siempre son gratuitos",
+          "D": "Un mercado donde varios vendedores compiten por los clientes"
+        },
+        "explanation": "Existe competencia cuando varias empresas intentan atraer a los mismos consumidores."
+      },
+      "pt": {
+        "question": "O que é um mercado concorrencial?",
+        "options": {
+          "A": "Um mercado sem compradores",
+          "B": "Um mercado em que um único vendedor decide tudo",
+          "C": "Um mercado em que os produtos são sempre gratuitos",
+          "D": "Um mercado em que vários vendedores disputam os clientes"
+        },
+        "explanation": "Há concorrência quando várias empresas procuram atrair os mesmos consumidores."
+      },
+      "ht": {
+        "question": "Kisa yon mache konpetitif ye?",
+        "options": {
+          "A": "Yon mache san achtè",
+          "B": "Yon mache kote yon sèl vandè deside tout bagay",
+          "C": "Yon mache kote pwodwi yo toujou gratis",
+          "D": "Yon mache kote plizyè vandè ap fè konpetisyon pou jwenn kliyan"
+        },
+        "explanation": "Konpetisyon egziste lè plizyè antrepriz ap chèche atire menm konsomatè yo."
+      },
+      "de": {
+        "question": "Was ist ein Wettbewerbsmarkt?",
+        "options": {
+          "A": "Ein Markt ohne Käufer",
+          "B": "Ein Markt, auf dem ein Verkäufer alles entscheidet",
+          "C": "Ein Markt, auf dem Produkte immer kostenlos sind",
+          "D": "Ein Markt, auf dem mehrere Verkäufer um Kunden konkurrieren"
+        },
+        "explanation": "Wettbewerb besteht, wenn mehrere Unternehmen versuchen, dieselben Verbraucher zu gewinnen."
+      },
+      "ar": {
+        "question": "ما السوق التنافسي؟",
+        "options": {
+          "A": "سوق بلا مشترين",
+          "B": "سوق يقرر فيه بائع واحد كل شيء",
+          "C": "سوق تكون فيه المنتجات مجانية دائمًا",
+          "D": "سوق يتنافس فيه عدة بائعين على جذب العملاء"
+        },
+        "explanation": "توجد المنافسة عندما تسعى عدة شركات إلى جذب المستهلكين أنفسهم."
+      },
+      "zh-CN": {
+        "question": "什么是竞争性市场？",
+        "options": {
+          "A": "没有买家的市场",
+          "B": "由一个卖家决定一切的市场",
+          "C": "商品总是免费的市场",
+          "D": "多个卖家争夺顾客的市场"
+        },
+        "explanation": "当多家企业努力吸引同一批消费者时，就存在竞争。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-013",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que peut faire un vendeur pour attirer davantage de clients face à ses concurrents ?",
+        "options": {
+          "A": "Cacher tous ses produits",
+          "B": "Améliorer la qualité ou proposer un prix attractif",
+          "C": "Refuser toutes les commandes",
+          "D": "Supprimer les informations sur ses produits"
+        },
+        "explanation": "La qualité, le prix et le service peuvent aider une entreprise à se distinguer de ses concurrents."
+      },
+      "en": {
+        "question": "What can a seller do to attract more customers against competitors?",
+        "options": {
+          "A": "Hide all products",
+          "B": "Improve quality or offer an attractive price",
+          "C": "Reject all orders",
+          "D": "Remove information about products"
+        },
+        "explanation": "Quality, price and service can help a business stand out from competitors."
+      },
+      "es": {
+        "question": "¿Qué puede hacer un vendedor para atraer más clientes frente a sus competidores?",
+        "options": {
+          "A": "Ocultar todos sus productos",
+          "B": "Mejorar la calidad u ofrecer un precio atractivo",
+          "C": "Rechazar todos los pedidos",
+          "D": "Eliminar la información sobre sus productos"
+        },
+        "explanation": "La calidad, el precio y el servicio pueden ayudar a una empresa a distinguirse de sus competidores."
+      },
+      "pt": {
+        "question": "O que um vendedor pode fazer para atrair mais clientes diante dos concorrentes?",
+        "options": {
+          "A": "Esconder todos os produtos",
+          "B": "Melhorar a qualidade ou oferecer um preço atraente",
+          "C": "Recusar todos os pedidos",
+          "D": "Eliminar as informações sobre os produtos"
+        },
+        "explanation": "A qualidade, o preço e o serviço podem ajudar uma empresa a se destacar dos concorrentes."
+      },
+      "ht": {
+        "question": "Kisa yon vandè ka fè pou atire plis kliyan devan konpetitè li yo?",
+        "options": {
+          "A": "Kache tout pwodwi li yo",
+          "B": "Amelyore kalite a oswa ofri yon pri ki atiran",
+          "C": "Refize tout kòmand yo",
+          "D": "Retire enfòmasyon sou pwodwi li yo"
+        },
+        "explanation": "Kalite, pri ak sèvis ka ede yon antrepriz diferan tèt li ak konpetitè li yo."
+      },
+      "de": {
+        "question": "Was kann ein Verkäufer tun, um gegenüber Wettbewerbern mehr Kunden anzuziehen?",
+        "options": {
+          "A": "Alle Produkte verstecken",
+          "B": "Die Qualität verbessern oder einen attraktiven Preis anbieten",
+          "C": "Alle Bestellungen ablehnen",
+          "D": "Informationen über seine Produkte entfernen"
+        },
+        "explanation": "Qualität, Preis und Service können einem Unternehmen helfen, sich von Wettbewerbern abzuheben."
+      },
+      "ar": {
+        "question": "ماذا يمكن للبائع أن يفعل لجذب مزيد من العملاء مقارنة بمنافسيه؟",
+        "options": {
+          "A": "إخفاء جميع منتجاته",
+          "B": "تحسين الجودة أو تقديم سعر جذاب",
+          "C": "رفض جميع الطلبات",
+          "D": "حذف المعلومات عن منتجاته"
+        },
+        "explanation": "يمكن للجودة والسعر والخدمة أن تساعد الشركة على التميز عن منافسيها."
+      },
+      "zh-CN": {
+        "question": "卖家可以怎样做，才能在竞争中吸引更多顾客？",
+        "options": {
+          "A": "隐藏所有商品",
+          "B": "提高质量或提供有吸引力的价格",
+          "C": "拒绝所有订单",
+          "D": "删除商品信息"
+        },
+        "explanation": "质量、价格和服务可以帮助企业在竞争者中脱颖而出。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-014",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'un monopole ?",
+        "options": {
+          "A": "Un marché avec des milliers de vendeurs",
+          "B": "Un marché sans aucun produit",
+          "C": "Une situation où un seul vendeur domine l'offre d'un marché",
+          "D": "Une situation où tous les prix sont identiques"
+        },
+        "explanation": "Un monopole existe lorsqu'un seul fournisseur contrôle l'offre d'un produit ou service sur un marché donné."
+      },
+      "en": {
+        "question": "What is a monopoly?",
+        "options": {
+          "A": "A market with thousands of sellers",
+          "B": "A market without any products",
+          "C": "A situation where one seller dominates market supply",
+          "D": "A situation where all prices are identical"
+        },
+        "explanation": "A monopoly exists when one supplier controls the supply of a product or service in a given market."
+      },
+      "es": {
+        "question": "¿Qué es un monopolio?",
+        "options": {
+          "A": "Un mercado con miles de vendedores",
+          "B": "Un mercado sin productos",
+          "C": "Una situación en la que un solo vendedor domina la oferta de un mercado",
+          "D": "Una situación en la que todos los precios son iguales"
+        },
+        "explanation": "Existe un monopolio cuando un solo proveedor controla la oferta de un producto o servicio en un mercado determinado."
+      },
+      "pt": {
+        "question": "O que é um monopólio?",
+        "options": {
+          "A": "Um mercado com milhares de vendedores",
+          "B": "Um mercado sem produtos",
+          "C": "Uma situação em que um único vendedor domina a oferta de um mercado",
+          "D": "Uma situação em que todos os preços são iguais"
+        },
+        "explanation": "Existe um monopólio quando um único fornecedor controla a oferta de um produto ou serviço em determinado mercado."
+      },
+      "ht": {
+        "question": "Kisa yon monopòl ye?",
+        "options": {
+          "A": "Yon mache ki gen plizyè milye vandè",
+          "B": "Yon mache ki pa gen okenn pwodwi",
+          "C": "Yon sitiyasyon kote yon sèl vandè domine òf yon mache",
+          "D": "Yon sitiyasyon kote tout pri yo menm"
+        },
+        "explanation": "Monopòl egziste lè yon sèl founisè kontwole òf yon pwodwi oswa sèvis nan yon mache."
+      },
+      "de": {
+        "question": "Was ist ein Monopol?",
+        "options": {
+          "A": "Ein Markt mit Tausenden von Verkäufern",
+          "B": "Ein Markt ohne Produkte",
+          "C": "Eine Situation, in der ein einziger Verkäufer das Marktangebot beherrscht",
+          "D": "Eine Situation, in der alle Preise gleich sind"
+        },
+        "explanation": "Ein Monopol besteht, wenn ein einziger Anbieter das Angebot eines Produkts oder einer Dienstleistung auf einem Markt kontrolliert."
+      },
+      "ar": {
+        "question": "ما الاحتكار؟",
+        "options": {
+          "A": "سوق يضم آلاف البائعين",
+          "B": "سوق بلا منتجات",
+          "C": "حالة يهيمن فيها بائع واحد على عرض سلعة في السوق",
+          "D": "حالة تكون فيها جميع الأسعار متساوية"
+        },
+        "explanation": "يحدث الاحتكار عندما يسيطر مورد واحد على عرض منتج أو خدمة في سوق معين."
+      },
+      "zh-CN": {
+        "question": "什么是垄断？",
+        "options": {
+          "A": "拥有数千名卖家的市场",
+          "B": "没有任何商品的市场",
+          "C": "一个卖家主导市场供给的情况",
+          "D": "所有价格都相同的情况"
+        },
+        "explanation": "当一个供应商控制特定市场中某种商品或服务的供给时，就形成垄断。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-015",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel est le rôle principal d'un consommateur sur un marché ?",
+        "options": {
+          "A": "Acheter des biens et des services pour satisfaire ses besoins",
+          "B": "Fixer seul tous les salaires",
+          "C": "Imprimer la monnaie",
+          "D": "Diriger toutes les entreprises"
+        },
+        "explanation": "Les consommateurs achètent des biens et services et leurs choix influencent la demande."
+      },
+      "en": {
+        "question": "What is the main role of a consumer in a market?",
+        "options": {
+          "A": "Buying goods and services to meet needs",
+          "B": "Setting all wages alone",
+          "C": "Printing money",
+          "D": "Managing all businesses"
+        },
+        "explanation": "Consumers buy goods and services, and their choices influence demand."
+      },
+      "es": {
+        "question": "¿Cuál es la función principal de un consumidor en un mercado?",
+        "options": {
+          "A": "Comprar bienes y servicios para satisfacer sus necesidades",
+          "B": "Fijar por sí solo todos los salarios",
+          "C": "Imprimir dinero",
+          "D": "Dirigir todas las empresas"
+        },
+        "explanation": "Los consumidores compran bienes y servicios, y sus decisiones influyen en la demanda."
+      },
+      "pt": {
+        "question": "Qual é o principal papel de um consumidor em um mercado?",
+        "options": {
+          "A": "Comprar bens e serviços para satisfazer suas necessidades",
+          "B": "Definir sozinho todos os salários",
+          "C": "Imprimir dinheiro",
+          "D": "Dirigir todas as empresas"
+        },
+        "explanation": "Os consumidores compram bens e serviços, e suas escolhas influenciam a procura."
+      },
+      "ht": {
+        "question": "Ki wòl prensipal yon konsomatè genyen nan yon mache?",
+        "options": {
+          "A": "Achte byen ak sèvis pou satisfè bezwen li",
+          "B": "Fikse tout salè poukont li",
+          "C": "Enprime lajan",
+          "D": "Dirije tout antrepriz yo"
+        },
+        "explanation": "Konsomatè yo achte byen ak sèvis, epi chwa yo enfliyanse demann lan."
+      },
+      "de": {
+        "question": "Was ist die Hauptaufgabe eines Verbrauchers auf einem Markt?",
+        "options": {
+          "A": "Waren und Dienstleistungen kaufen, um Bedürfnisse zu erfüllen",
+          "B": "Alle Löhne allein festlegen",
+          "C": "Geld drucken",
+          "D": "Alle Unternehmen leiten"
+        },
+        "explanation": "Verbraucher kaufen Waren und Dienstleistungen, und ihre Entscheidungen beeinflussen die Nachfrage."
+      },
+      "ar": {
+        "question": "ما الدور الرئيسي للمستهلك في السوق؟",
+        "options": {
+          "A": "شراء السلع والخدمات لتلبية احتياجاته",
+          "B": "تحديد جميع الأجور بمفرده",
+          "C": "طباعة النقود",
+          "D": "إدارة جميع الشركات"
+        },
+        "explanation": "يشتري المستهلكون السلع والخدمات، وتؤثر اختياراتهم في الطلب."
+      },
+      "zh-CN": {
+        "question": "消费者在市场中的主要作用是什么？",
+        "options": {
+          "A": "购买商品和服务以满足需求",
+          "B": "独自决定所有工资",
+          "C": "印制货币",
+          "D": "管理所有企业"
+        },
+        "explanation": "消费者购买商品和服务，他们的选择会影响需求。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-016",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'un prix plafond fixé par les autorités ?",
+        "options": {
+          "A": "Un prix toujours supérieur au marché",
+          "B": "Un prix choisi par les consommateurs",
+          "C": "Un prix réservé aux exportations",
+          "D": "Un prix maximum légal qu'un vendeur ne peut pas dépasser"
+        },
+        "explanation": "Un prix plafond est une limite légale supérieure au prix qui peut être demandé pour un bien ou service."
+      },
+      "en": {
+        "question": "What is a price ceiling set by authorities?",
+        "options": {
+          "A": "A price always above the market price",
+          "B": "A price chosen by consumers",
+          "C": "A price reserved for exports",
+          "D": "A legal maximum price that a seller cannot exceed"
+        },
+        "explanation": "A price ceiling is a legal upper limit on the price that can be charged for a good or service."
+      },
+      "es": {
+        "question": "¿Qué es un precio máximo fijado por las autoridades?",
+        "options": {
+          "A": "Un precio siempre superior al del mercado",
+          "B": "Un precio elegido por los consumidores",
+          "C": "Un precio reservado a las exportaciones",
+          "D": "Un precio máximo legal que el vendedor no puede superar"
+        },
+        "explanation": "Un precio máximo es un límite legal superior al precio que se puede cobrar por un bien o servicio."
+      },
+      "pt": {
+        "question": "O que é um preço máximo fixado pelas autoridades?",
+        "options": {
+          "A": "Um preço sempre superior ao do mercado",
+          "B": "Um preço escolhido pelos consumidores",
+          "C": "Um preço reservado às exportações",
+          "D": "Um preço máximo legal que o vendedor não pode ultrapassar"
+        },
+        "explanation": "Um preço máximo é um limite legal para o valor cobrado por um bem ou serviço."
+      },
+      "ht": {
+        "question": "Kisa yon pri plafon otorite yo fikse ye?",
+        "options": {
+          "A": "Yon pri ki toujou pi wo pase pri mache a",
+          "B": "Yon pri konsomatè yo chwazi",
+          "C": "Yon pri ki rezève pou ekspòtasyon",
+          "D": "Yon pri maksimòm lalwa pèmèt vandè a pa depase"
+        },
+        "explanation": "Pri plafon an se limit legal ki pi wo yo ka mande pou yon byen oswa sèvis."
+      },
+      "de": {
+        "question": "Was ist ein von den Behörden festgelegter Höchstpreis?",
+        "options": {
+          "A": "Ein Preis, der immer über dem Marktpreis liegt",
+          "B": "Ein von Verbrauchern gewählter Preis",
+          "C": "Ein Preis nur für Exporte",
+          "D": "Ein gesetzlicher Höchstpreis, den Verkäufer nicht überschreiten dürfen"
+        },
+        "explanation": "Ein Höchstpreis ist eine gesetzliche Obergrenze für den Preis eines Gutes oder einer Dienstleistung."
+      },
+      "ar": {
+        "question": "ما السعر الأقصى الذي تحدده السلطات؟",
+        "options": {
+          "A": "سعر أعلى دائمًا من سعر السوق",
+          "B": "سعر يختاره المستهلكون",
+          "C": "سعر مخصص للصادرات",
+          "D": "حد قانوني أعلى لا يجوز للبائع تجاوزه"
+        },
+        "explanation": "السعر الأقصى هو حد قانوني أعلى للسعر الذي يمكن طلبه مقابل سلعة أو خدمة."
+      },
+      "zh-CN": {
+        "question": "政府设定的价格上限是什么？",
+        "options": {
+          "A": "始终高于市场价格的价格",
+          "B": "消费者选择的价格",
+          "C": "专供出口的价格",
+          "D": "卖家不得超过的法定最高价格"
+        },
+        "explanation": "价格上限是商品或服务收费的法定最高限额。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-017",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'un prix plancher fixé par les autorités ?",
+        "options": {
+          "A": "Un prix minimum choisi par les clients",
+          "B": "Un prix minimum légal en dessous duquel la vente est interdite",
+          "C": "Un prix réservé aux produits importés",
+          "D": "Un prix qui change chaque minute"
+        },
+        "explanation": "Un prix plancher est une limite légale inférieure au prix auquel un bien ou service peut être vendu."
+      },
+      "en": {
+        "question": "What is a price floor set by authorities?",
+        "options": {
+          "A": "A minimum price chosen by customers",
+          "B": "A legal minimum price below which selling is prohibited",
+          "C": "A price reserved for imported products",
+          "D": "A price that changes every minute"
+        },
+        "explanation": "A price floor is a legal lower limit on the price at which a good or service may be sold."
+      },
+      "es": {
+        "question": "¿Qué es un precio mínimo fijado por las autoridades?",
+        "options": {
+          "A": "Un precio mínimo elegido por los clientes",
+          "B": "Un precio mínimo legal por debajo del cual está prohibido vender",
+          "C": "Un precio reservado a los productos importados",
+          "D": "Un precio que cambia cada minuto"
+        },
+        "explanation": "Un precio mínimo es un límite legal inferior al precio al que se puede vender un bien o servicio."
+      },
+      "pt": {
+        "question": "O que é um preço mínimo fixado pelas autoridades?",
+        "options": {
+          "A": "Um preço mínimo escolhido pelos clientes",
+          "B": "Um preço mínimo legal abaixo do qual a venda é proibida",
+          "C": "Um preço reservado aos produtos importados",
+          "D": "Um preço que muda a cada minuto"
+        },
+        "explanation": "Um preço mínimo é um limite legal inferior ao preço pelo qual um bem ou serviço pode ser vendido."
+      },
+      "ht": {
+        "question": "Kisa yon pri minimòm otorite yo fikse ye?",
+        "options": {
+          "A": "Yon pri minimòm kliyan yo chwazi",
+          "B": "Yon pri minimòm lalwa fikse, anba li vant lan entèdi",
+          "C": "Yon pri ki rezève pou pwodwi enpòte",
+          "D": "Yon pri ki chanje chak minit"
+        },
+        "explanation": "Pri minimòm nan se limit legal ki pi ba pou vann yon byen oswa sèvis."
+      },
+      "de": {
+        "question": "Was ist ein von den Behörden festgelegter Mindestpreis?",
+        "options": {
+          "A": "Ein von Kunden gewählter Mindestpreis",
+          "B": "Ein gesetzlicher Mindestpreis, unter dem der Verkauf verboten ist",
+          "C": "Ein Preis nur für importierte Produkte",
+          "D": "Ein Preis, der sich jede Minute ändert"
+        },
+        "explanation": "Ein Mindestpreis ist eine gesetzliche Untergrenze für den Verkaufspreis eines Gutes oder einer Dienstleistung."
+      },
+      "ar": {
+        "question": "ما السعر الأدنى الذي تحدده السلطات؟",
+        "options": {
+          "A": "سعر أدنى يختاره العملاء",
+          "B": "سعر أدنى قانوني يُحظر البيع دونه",
+          "C": "سعر مخصص للمنتجات المستوردة",
+          "D": "سعر يتغير كل دقيقة"
+        },
+        "explanation": "السعر الأدنى هو حد قانوني أدنى لسعر بيع سلعة أو خدمة."
+      },
+      "zh-CN": {
+        "question": "政府设定的价格下限是什么？",
+        "options": {
+          "A": "顾客选择的最低价格",
+          "B": "低于该价格禁止销售的法定最低价格",
+          "C": "专供进口商品的价格",
+          "D": "每分钟都变化的价格"
+        },
+        "explanation": "价格下限是商品或服务销售价格的法定最低限额。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-018",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Comment une publicité peut-elle influencer la demande ?",
+        "options": {
+          "A": "Elle supprime toujours les prix",
+          "B": "Elle interdit les achats",
+          "C": "Elle peut faire connaître un produit et encourager son achat",
+          "D": "Elle transforme automatiquement un produit en service"
+        },
+        "explanation": "La publicité informe les consommateurs et peut modifier leurs préférences ou leur intérêt pour un produit."
+      },
+      "en": {
+        "question": "How can advertising influence demand?",
+        "options": {
+          "A": "It always removes prices",
+          "B": "It prohibits purchases",
+          "C": "It can make a product known and encourage people to buy it",
+          "D": "It automatically turns a product into a service"
+        },
+        "explanation": "Advertising informs consumers and can change their preferences or interest in a product."
+      },
+      "es": {
+        "question": "¿Cómo puede influir la publicidad en la demanda?",
+        "options": {
+          "A": "Siempre elimina los precios",
+          "B": "Prohíbe las compras",
+          "C": "Puede dar a conocer un producto y fomentar su compra",
+          "D": "Transforma automáticamente un producto en un servicio"
+        },
+        "explanation": "La publicidad informa a los consumidores y puede cambiar sus preferencias o su interés por un producto."
+      },
+      "pt": {
+        "question": "Como a publicidade pode influenciar a procura?",
+        "options": {
+          "A": "Sempre elimina os preços",
+          "B": "Proíbe as compras",
+          "C": "Pode divulgar um produto e incentivar sua compra",
+          "D": "Transforma automaticamente um produto em serviço"
+        },
+        "explanation": "A publicidade informa os consumidores e pode alterar suas preferências ou seu interesse por um produto."
+      },
+      "ht": {
+        "question": "Kijan piblisite ka enfliyanse demann lan?",
+        "options": {
+          "A": "Li toujou retire pri yo",
+          "B": "Li entèdi acha yo",
+          "C": "Li ka fè moun konnen yon pwodwi epi ankouraje yo achte li",
+          "D": "Li transfòme yon pwodwi an sèvis otomatikman"
+        },
+        "explanation": "Piblisite bay konsomatè yo enfòmasyon epi li ka chanje preferans yo oswa enterè yo pou yon pwodwi."
+      },
+      "de": {
+        "question": "Wie kann Werbung die Nachfrage beeinflussen?",
+        "options": {
+          "A": "Sie beseitigt immer die Preise",
+          "B": "Sie verbietet Käufe",
+          "C": "Sie kann ein Produkt bekannt machen und zum Kauf anregen",
+          "D": "Sie verwandelt automatisch ein Produkt in eine Dienstleistung"
+        },
+        "explanation": "Werbung informiert Verbraucher und kann ihre Vorlieben oder ihr Interesse an einem Produkt verändern."
+      },
+      "ar": {
+        "question": "كيف يمكن للإعلان أن يؤثر في الطلب؟",
+        "options": {
+          "A": "يزيل الأسعار دائمًا",
+          "B": "يمنع عمليات الشراء",
+          "C": "يمكنه تعريف الناس بمنتج وتشجيعهم على شرائه",
+          "D": "يحوّل المنتج تلقائيًا إلى خدمة"
+        },
+        "explanation": "تُطلع الإعلانات المستهلكين على المنتجات وقد تغير تفضيلاتهم أو اهتمامهم بها."
+      },
+      "zh-CN": {
+        "question": "广告如何影响需求？",
+        "options": {
+          "A": "它总是取消价格",
+          "B": "它禁止购买",
+          "C": "它可以让人们了解产品并鼓励购买",
+          "D": "它自动把商品变成服务"
+        },
+        "explanation": "广告向消费者提供信息，并可能改变他们的偏好或对产品的兴趣。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-019",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel est l'effet possible d'une augmentation du nombre de consommateurs sur un marché ?",
+        "options": {
+          "A": "La disparition automatique de l'offre",
+          "B": "La fermeture de toutes les entreprises",
+          "C": "La suppression des échanges",
+          "D": "Une hausse possible de la demande"
+        },
+        "explanation": "Lorsque davantage de personnes souhaitent acheter un produit, la demande totale peut augmenter."
+      },
+      "en": {
+        "question": "What is a possible effect of an increase in the number of consumers in a market?",
+        "options": {
+          "A": "The automatic disappearance of supply",
+          "B": "The closure of all businesses",
+          "C": "The end of trade",
+          "D": "A possible increase in demand"
+        },
+        "explanation": "When more people want to buy a product, total demand can increase."
+      },
+      "es": {
+        "question": "¿Cuál es un posible efecto del aumento del número de consumidores en un mercado?",
+        "options": {
+          "A": "La desaparición automática de la oferta",
+          "B": "El cierre de todas las empresas",
+          "C": "La eliminación de los intercambios",
+          "D": "Un posible aumento de la demanda"
+        },
+        "explanation": "Cuando más personas desean comprar un producto, la demanda total puede aumentar."
+      },
+      "pt": {
+        "question": "Qual é um possível efeito do aumento do número de consumidores em um mercado?",
+        "options": {
+          "A": "O desaparecimento automático da oferta",
+          "B": "O fechamento de todas as empresas",
+          "C": "O fim das trocas",
+          "D": "Um possível aumento da procura"
+        },
+        "explanation": "Quando mais pessoas desejam comprar um produto, a procura total pode aumentar."
+      },
+      "ht": {
+        "question": "Ki efè ogmantasyon kantite konsomatè nan yon mache ka genyen?",
+        "options": {
+          "A": "Òf la disparèt otomatikman",
+          "B": "Tout antrepriz yo fèmen",
+          "C": "Echanj yo sispann",
+          "D": "Demann lan ka ogmante"
+        },
+        "explanation": "Lè plis moun vle achte yon pwodwi, demann total la ka ogmante."
+      },
+      "de": {
+        "question": "Welche mögliche Wirkung hat eine steigende Zahl von Verbrauchern auf einem Markt?",
+        "options": {
+          "A": "Das automatische Verschwinden des Angebots",
+          "B": "Die Schließung aller Unternehmen",
+          "C": "Das Ende des Handels",
+          "D": "Ein möglicher Anstieg der Nachfrage"
+        },
+        "explanation": "Wenn mehr Menschen ein Produkt kaufen möchten, kann die Gesamtnachfrage steigen."
+      },
+      "ar": {
+        "question": "ما التأثير المحتمل لزيادة عدد المستهلكين في السوق؟",
+        "options": {
+          "A": "اختفاء العرض تلقائيًا",
+          "B": "إغلاق جميع الشركات",
+          "C": "إلغاء التبادل التجاري",
+          "D": "احتمال زيادة الطلب"
+        },
+        "explanation": "عندما يرغب عدد أكبر من الناس في شراء منتج، قد يزداد الطلب الإجمالي."
+      },
+      "zh-CN": {
+        "question": "市场中的消费者数量增加可能产生什么影响？",
+        "options": {
+          "A": "供给自动消失",
+          "B": "所有企业关闭",
+          "C": "交易被取消",
+          "D": "需求可能增加"
+        },
+        "explanation": "当更多人想购买某种商品时，总需求可能增加。"
+      }
+    }
+  },
+  {
+    "id": "ECO-003-020",
+    "categoryId": "economy",
+    "seriesId": "ECO-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi les marchés jouent-ils un rôle important dans l'économie ?",
+        "options": {
+          "A": "Ils empêchent tous les échanges",
+          "B": "Ils permettent la rencontre entre acheteurs et vendeurs",
+          "C": "Ils fixent les besoins de chaque personne",
+          "D": "Ils remplacent toutes les entreprises"
+        },
+        "explanation": "Les marchés organisent les échanges entre acheteurs et vendeurs et contribuent à déterminer les prix et les quantités échangées."
+      },
+      "en": {
+        "question": "Why do markets play an important role in the economy?",
+        "options": {
+          "A": "They prevent all trade",
+          "B": "They allow buyers and sellers to meet",
+          "C": "They determine everyone's needs",
+          "D": "They replace all businesses"
+        },
+        "explanation": "Markets organize exchanges between buyers and sellers and help determine prices and quantities traded."
+      },
+      "es": {
+        "question": "¿Por qué los mercados desempeñan un papel importante en la economía?",
+        "options": {
+          "A": "Impiden todos los intercambios",
+          "B": "Permiten el encuentro entre compradores y vendedores",
+          "C": "Determinan las necesidades de cada persona",
+          "D": "Reemplazan a todas las empresas"
+        },
+        "explanation": "Los mercados organizan los intercambios entre compradores y vendedores y contribuyen a determinar los precios y las cantidades intercambiadas."
+      },
+      "pt": {
+        "question": "Por que os mercados desempenham um papel importante na economia?",
+        "options": {
+          "A": "Impedem todas as trocas",
+          "B": "Permitem o encontro entre compradores e vendedores",
+          "C": "Definem as necessidades de cada pessoa",
+          "D": "Substituem todas as empresas"
+        },
+        "explanation": "Os mercados organizam as trocas entre compradores e vendedores e ajudam a determinar os preços e as quantidades negociadas."
+      },
+      "ht": {
+        "question": "Poukisa mache yo jwe yon wòl enpòtan nan ekonomi an?",
+        "options": {
+          "A": "Yo anpeche tout echanj",
+          "B": "Yo pèmèt achtè ak vandè rankontre",
+          "C": "Yo fikse bezwen chak moun",
+          "D": "Yo ranplase tout antrepriz yo"
+        },
+        "explanation": "Mache yo òganize echanj ant achtè ak vandè epi yo ede detèmine pri ak kantite pwodwi yo fè echanj."
+      },
+      "de": {
+        "question": "Warum spielen Märkte eine wichtige Rolle in der Wirtschaft?",
+        "options": {
+          "A": "Sie verhindern jeden Handel",
+          "B": "Sie ermöglichen das Zusammentreffen von Käufern und Verkäufern",
+          "C": "Sie bestimmen die Bedürfnisse jedes Menschen",
+          "D": "Sie ersetzen alle Unternehmen"
+        },
+        "explanation": "Märkte organisieren den Austausch zwischen Käufern und Verkäufern und tragen zur Bestimmung von Preisen und Handelsmengen bei."
+      },
+      "ar": {
+        "question": "لماذا تؤدي الأسواق دورًا مهمًا في الاقتصاد؟",
+        "options": {
+          "A": "تمنع جميع المبادلات",
+          "B": "تتيح التقاء المشترين والبائعين",
+          "C": "تحدد احتياجات كل شخص",
+          "D": "تحل محل جميع الشركات"
+        },
+        "explanation": "تنظم الأسواق التبادل بين المشترين والبائعين وتساهم في تحديد الأسعار والكميات المتداولة."
+      },
+      "zh-CN": {
+        "question": "为什么市场在经济中发挥重要作用？",
+        "options": {
+          "A": "它们阻止所有交易",
+          "B": "它们让买家和卖家进行交易",
+          "C": "它们决定每个人的需求",
+          "D": "它们取代所有企业"
+        },
+        "explanation": "市场组织买卖双方之间的交易，并有助于决定价格和交易数量。"
+      }
+    }
+  }
+]
