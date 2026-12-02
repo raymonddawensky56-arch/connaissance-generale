@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ECO-001-001",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que cherche principalement à étudier l'économie ?",
+        "options": {
+          "A": "Les phénomènes météorologiques",
+          "B": "La production, la distribution et la consommation des biens et services",
+          "C": "Les mouvements des planètes",
+          "D": "Les langues anciennes"
+        },
+        "explanation": "L'économie étudie la manière dont les ressources sont utilisées pour produire, distribuer et consommer des biens et services."
+      },
+      "en": {
+        "question": "What does economics mainly study?",
+        "options": {
+          "A": "Weather phenomena",
+          "B": "The production, distribution and consumption of goods and services",
+          "C": "The movements of planets",
+          "D": "Ancient languages"
+        },
+        "explanation": "Economics studies how resources are used to produce, distribute and consume goods and services."
+      },
+      "es": {
+        "question": "¿Qué estudia principalmente la economía?",
+        "options": {
+          "A": "Los fenómenos meteorológicos",
+          "B": "La producción, distribución y consumo de bienes y servicios",
+          "C": "Los movimientos de los planetas",
+          "D": "Las lenguas antiguas"
+        },
+        "explanation": "La economía estudia cómo se utilizan los recursos para producir, distribuir y consumir bienes y servicios."
+      },
+      "pt": {
+        "question": "O que a economia estuda principalmente?",
+        "options": {
+          "A": "Os fenômenos meteorológicos",
+          "B": "A produção, distribuição e consumo de bens e serviços",
+          "C": "Os movimentos dos planetas",
+          "D": "As línguas antigas"
+        },
+        "explanation": "A economia estuda como os recursos são utilizados para produzir, distribuir e consumir bens e serviços."
+      },
+      "ht": {
+        "question": "Ki sa ekonomi etidye sitou?",
+        "options": {
+          "A": "Fenomèn meteyowolojik yo",
+          "B": "Pwodiksyon, distribisyon ak konsomasyon byen ak sèvis",
+          "C": "Mouvman planèt yo",
+          "D": "Lang ansyen yo"
+        },
+        "explanation": "Ekonomi etidye fason yo itilize resous yo pou pwodui, distribye ak konsome byen ak sèvis."
+      },
+      "de": {
+        "question": "Was untersucht die Wirtschaftswissenschaft hauptsächlich?",
+        "options": {
+          "A": "Wetterphänomene",
+          "B": "Die Produktion, Verteilung und den Verbrauch von Gütern und Dienstleistungen",
+          "C": "Die Bewegungen der Planeten",
+          "D": "Alte Sprachen"
+        },
+        "explanation": "Die Wirtschaftswissenschaft untersucht, wie Ressourcen zur Produktion, Verteilung und zum Verbrauch von Gütern und Dienstleistungen eingesetzt werden."
+      },
+      "ar": {
+        "question": "ماذا يدرس علم الاقتصاد بشكل أساسي؟",
+        "options": {
+          "A": "الظواهر الجوية",
+          "B": "إنتاج السلع والخدمات وتوزيعها واستهلاكها",
+          "C": "حركة الكواكب",
+          "D": "اللغات القديمة"
+        },
+        "explanation": "يدرس علم الاقتصاد كيفية استخدام الموارد لإنتاج السلع والخدمات وتوزيعها واستهلاكها."
+      },
+      "zh-CN": {
+        "question": "经济学主要研究什么？",
+        "options": {
+          "A": "气象现象",
+          "B": "商品和服务的生产、分配与消费",
+          "C": "行星的运动",
+          "D": "古代语言"
+        },
+        "explanation": "经济学研究如何利用资源生产、分配和消费商品与服务。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-002",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi les ressources économiques sont-elles considérées comme limitées ?",
+        "options": {
+          "A": "Parce qu'elles sont toutes gratuites",
+          "B": "Parce qu'elles ne servent à rien",
+          "C": "Parce que les besoins humains sont toujours satisfaits",
+          "D": "Parce qu'elles ne permettent pas de satisfaire tous les besoins simultanément"
+        },
+        "explanation": "La rareté signifie que les ressources disponibles sont insuffisantes pour satisfaire tous les besoins et désirs."
+      },
+      "en": {
+        "question": "Why are economic resources considered limited?",
+        "options": {
+          "A": "Because they are all free",
+          "B": "Because they are useless",
+          "C": "Because human needs are always satisfied",
+          "D": "Because they cannot satisfy all needs at the same time"
+        },
+        "explanation": "Scarcity means available resources are insufficient to satisfy every need and desire."
+      },
+      "es": {
+        "question": "¿Por qué se consideran limitados los recursos económicos?",
+        "options": {
+          "A": "Porque todos son gratuitos",
+          "B": "Porque no sirven para nada",
+          "C": "Porque las necesidades humanas siempre están satisfechas",
+          "D": "Porque no permiten satisfacer todas las necesidades al mismo tiempo"
+        },
+        "explanation": "La escasez significa que los recursos disponibles no son suficientes para satisfacer todas las necesidades y deseos."
+      },
+      "pt": {
+        "question": "Por que os recursos econômicos são considerados limitados?",
+        "options": {
+          "A": "Porque todos são gratuitos",
+          "B": "Porque não servem para nada",
+          "C": "Porque as necessidades humanas estão sempre satisfeitas",
+          "D": "Porque não permitem satisfazer todas as necessidades ao mesmo tempo"
+        },
+        "explanation": "A escassez significa que os recursos disponíveis não são suficientes para satisfazer todas as necessidades e desejos."
+      },
+      "ht": {
+        "question": "Poukisa yo konsidere resous ekonomik yo kòm resous ki limite?",
+        "options": {
+          "A": "Paske yo tout gratis",
+          "B": "Paske yo pa itil anyen",
+          "C": "Paske tout bezwen moun toujou satisfè",
+          "D": "Paske yo pa ka satisfè tout bezwen yo an menm tan"
+        },
+        "explanation": "Rate vle di resous ki disponib yo pa ase pou satisfè tout bezwen ak tout dezi moun."
+      },
+      "de": {
+        "question": "Warum gelten wirtschaftliche Ressourcen als begrenzt?",
+        "options": {
+          "A": "Weil sie alle kostenlos sind",
+          "B": "Weil sie nutzlos sind",
+          "C": "Weil menschliche Bedürfnisse immer erfüllt werden",
+          "D": "Weil sie nicht alle Bedürfnisse gleichzeitig erfüllen können"
+        },
+        "explanation": "Knappheit bedeutet, dass die verfügbaren Ressourcen nicht ausreichen, um alle Bedürfnisse und Wünsche zu erfüllen."
+      },
+      "ar": {
+        "question": "لماذا تُعتبر الموارد الاقتصادية محدودة؟",
+        "options": {
+          "A": "لأنها كلها مجانية",
+          "B": "لأنها غير مفيدة",
+          "C": "لأن احتياجات الإنسان مُشبعة دائمًا",
+          "D": "لأنها لا تستطيع تلبية جميع الاحتياجات في الوقت نفسه"
+        },
+        "explanation": "تعني الندرة أن الموارد المتاحة لا تكفي لتلبية جميع الاحتياجات والرغبات."
+      },
+      "zh-CN": {
+        "question": "为什么经济资源被认为是有限的？",
+        "options": {
+          "A": "因为它们全部免费",
+          "B": "因为它们毫无用处",
+          "C": "因为人类需求总能得到满足",
+          "D": "因为它们无法同时满足所有需求"
+        },
+        "explanation": "稀缺意味着现有资源不足以满足所有需求和愿望。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-003",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Qu'appelle-t-on un bien économique ?",
+        "options": {
+          "A": "Un bien rare qui a une utilité et nécessite généralement des ressources pour être obtenu",
+          "B": "Un objet sans aucune utilité",
+          "C": "Un produit toujours disponible en quantité illimitée",
+          "D": "Un service obligatoirement gratuit"
+        },
+        "explanation": "Un bien économique répond à un besoin et sa disponibilité est limitée par rapport à la demande."
+      },
+      "en": {
+        "question": "What is an economic good?",
+        "options": {
+          "A": "A scarce good that has utility and generally requires resources to obtain",
+          "B": "An object with no usefulness",
+          "C": "A product always available in unlimited quantities",
+          "D": "A service that must be free"
+        },
+        "explanation": "An economic good satisfies a need and has limited availability relative to demand."
+      },
+      "es": {
+        "question": "¿Qué es un bien económico?",
+        "options": {
+          "A": "Un bien escaso que es útil y generalmente requiere recursos para obtenerse",
+          "B": "Un objeto sin ninguna utilidad",
+          "C": "Un producto siempre disponible en cantidades ilimitadas",
+          "D": "Un servicio obligatoriamente gratuito"
+        },
+        "explanation": "Un bien económico satisface una necesidad y su disponibilidad es limitada en relación con la demanda."
+      },
+      "pt": {
+        "question": "O que é um bem econômico?",
+        "options": {
+          "A": "Um bem escasso, útil e que geralmente exige recursos para ser obtido",
+          "B": "Um objeto sem nenhuma utilidade",
+          "C": "Um produto sempre disponível em quantidades ilimitadas",
+          "D": "Um serviço obrigatoriamente gratuito"
+        },
+        "explanation": "Um bem econômico satisfaz uma necessidade e sua disponibilidade é limitada em relação à demanda."
+      },
+      "ht": {
+        "question": "Kisa yo rele yon byen ekonomik?",
+        "options": {
+          "A": "Yon byen ki ra, ki itil epi ki mande resous pou jwenn li an jeneral",
+          "B": "Yon objè ki pa itil ditou",
+          "C": "Yon pwodwi ki toujou disponib san limit",
+          "D": "Yon sèvis ki oblije gratis"
+        },
+        "explanation": "Yon byen ekonomik satisfè yon bezwen epi kantite li disponib la limite parapò ak demann lan."
+      },
+      "de": {
+        "question": "Was versteht man unter einem wirtschaftlichen Gut?",
+        "options": {
+          "A": "Ein knappes Gut mit Nutzen, für dessen Beschaffung normalerweise Ressourcen benötigt werden",
+          "B": "Ein Gegenstand ohne jeglichen Nutzen",
+          "C": "Ein Produkt, das immer unbegrenzt verfügbar ist",
+          "D": "Eine Dienstleistung, die kostenlos sein muss"
+        },
+        "explanation": "Ein wirtschaftliches Gut erfüllt ein Bedürfnis und ist im Verhältnis zur Nachfrage nur begrenzt verfügbar."
+      },
+      "ar": {
+        "question": "ما المقصود بالسلعة الاقتصادية؟",
+        "options": {
+          "A": "سلعة نادرة ذات منفعة وتتطلب عادة موارد للحصول عليها",
+          "B": "شيء لا فائدة منه",
+          "C": "منتج متوفر دائمًا بكميات غير محدودة",
+          "D": "خدمة يجب أن تكون مجانية"
+        },
+        "explanation": "السلعة الاقتصادية تلبي حاجة ويكون توفرها محدودًا مقارنة بالطلب عليها."
+      },
+      "zh-CN": {
+        "question": "什么是经济物品？",
+        "options": {
+          "A": "一种有用且通常需要投入资源才能获得的稀缺物品",
+          "B": "一种毫无用途的物品",
+          "C": "一种始终无限供应的产品",
+          "D": "一种必须免费的服务"
+        },
+        "explanation": "经济物品能够满足需求，其供应量相对于需求而言是有限的。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-004",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel est l'objectif principal de la production économique ?",
+        "options": {
+          "A": "Réduire tous les échanges",
+          "B": "Supprimer les besoins humains",
+          "C": "Créer des biens et des services pour répondre aux besoins",
+          "D": "Empêcher la consommation"
+        },
+        "explanation": "La production consiste à transformer des ressources en biens et services utiles."
+      },
+      "en": {
+        "question": "What is the main purpose of economic production?",
+        "options": {
+          "A": "To reduce all exchanges",
+          "B": "To eliminate human needs",
+          "C": "To create goods and services that meet needs",
+          "D": "To prevent consumption"
+        },
+        "explanation": "Production involves transforming resources into useful goods and services."
+      },
+      "es": {
+        "question": "¿Cuál es el objetivo principal de la producción económica?",
+        "options": {
+          "A": "Reducir todos los intercambios",
+          "B": "Eliminar las necesidades humanas",
+          "C": "Crear bienes y servicios para satisfacer necesidades",
+          "D": "Impedir el consumo"
+        },
+        "explanation": "La producción consiste en transformar recursos en bienes y servicios útiles."
+      },
+      "pt": {
+        "question": "Qual é o principal objetivo da produção econômica?",
+        "options": {
+          "A": "Reduzir todas as trocas",
+          "B": "Eliminar as necessidades humanas",
+          "C": "Criar bens e serviços para atender às necessidades",
+          "D": "Impedir o consumo"
+        },
+        "explanation": "A produção consiste em transformar recursos em bens e serviços úteis."
+      },
+      "ht": {
+        "question": "Ki objektif prensipal pwodiksyon ekonomik la?",
+        "options": {
+          "A": "Diminye tout echanj yo",
+          "B": "Elimine bezwen moun",
+          "C": "Kreye byen ak sèvis pou satisfè bezwen yo",
+          "D": "Anpeche konsomasyon"
+        },
+        "explanation": "Pwodiksyon se transfòme resous yo an byen ak sèvis ki itil."
+      },
+      "de": {
+        "question": "Was ist das Hauptziel der wirtschaftlichen Produktion?",
+        "options": {
+          "A": "Alle Austauschvorgänge zu verringern",
+          "B": "Menschliche Bedürfnisse abzuschaffen",
+          "C": "Güter und Dienstleistungen zur Bedürfnisbefriedigung herzustellen",
+          "D": "Den Verbrauch zu verhindern"
+        },
+        "explanation": "Produktion bedeutet, Ressourcen in nützliche Güter und Dienstleistungen umzuwandeln."
+      },
+      "ar": {
+        "question": "ما الهدف الرئيسي من الإنتاج الاقتصادي؟",
+        "options": {
+          "A": "تقليل جميع المبادلات",
+          "B": "إلغاء احتياجات الإنسان",
+          "C": "إنشاء السلع والخدمات لتلبية الاحتياجات",
+          "D": "منع الاستهلاك"
+        },
+        "explanation": "الإنتاج هو تحويل الموارد إلى سلع وخدمات مفيدة."
+      },
+      "zh-CN": {
+        "question": "经济生产的主要目的是什么？",
+        "options": {
+          "A": "减少所有交换活动",
+          "B": "消除人类需求",
+          "C": "创造商品和服务以满足需求",
+          "D": "阻止消费"
+        },
+        "explanation": "生产是将资源转化为有用的商品和服务。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-005",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Qui est considéré comme un consommateur dans une économie ?",
+        "options": {
+          "A": "Uniquement le propriétaire d'une usine",
+          "B": "Une personne ou une organisation qui utilise des biens ou des services",
+          "C": "Uniquement une banque centrale",
+          "D": "Seulement un gouvernement"
+        },
+        "explanation": "Un consommateur utilise des biens ou des services pour satisfaire ses besoins."
+      },
+      "en": {
+        "question": "Who is considered a consumer in an economy?",
+        "options": {
+          "A": "Only a factory owner",
+          "B": "A person or organization that uses goods or services",
+          "C": "Only a central bank",
+          "D": "Only a government"
+        },
+        "explanation": "A consumer uses goods or services to satisfy needs."
+      },
+      "es": {
+        "question": "¿Quién se considera consumidor en una economía?",
+        "options": {
+          "A": "Únicamente el propietario de una fábrica",
+          "B": "Una persona u organización que utiliza bienes o servicios",
+          "C": "Únicamente un banco central",
+          "D": "Solamente un gobierno"
+        },
+        "explanation": "Un consumidor utiliza bienes o servicios para satisfacer necesidades."
+      },
+      "pt": {
+        "question": "Quem é considerado consumidor em uma economia?",
+        "options": {
+          "A": "Apenas o proprietário de uma fábrica",
+          "B": "Uma pessoa ou organização que utiliza bens ou serviços",
+          "C": "Apenas um banco central",
+          "D": "Somente um governo"
+        },
+        "explanation": "Um consumidor utiliza bens ou serviços para satisfazer necessidades."
+      },
+      "ht": {
+        "question": "Ki moun yo konsidere kòm yon konsomatè nan yon ekonomi?",
+        "options": {
+          "A": "Se sèlman mèt yon faktori",
+          "B": "Yon moun oswa yon òganizasyon ki itilize byen oswa sèvis",
+          "C": "Se sèlman yon bank santral",
+          "D": "Se sèlman yon gouvènman"
+        },
+        "explanation": "Yon konsomatè itilize byen oswa sèvis pou satisfè bezwen li."
+      },
+      "de": {
+        "question": "Wer gilt in einer Wirtschaft als Verbraucher?",
+        "options": {
+          "A": "Nur der Eigentümer einer Fabrik",
+          "B": "Eine Person oder Organisation, die Güter oder Dienstleistungen nutzt",
+          "C": "Nur eine Zentralbank",
+          "D": "Nur eine Regierung"
+        },
+        "explanation": "Ein Verbraucher nutzt Güter oder Dienstleistungen, um Bedürfnisse zu erfüllen."
+      },
+      "ar": {
+        "question": "من يُعتبر مستهلكًا في الاقتصاد؟",
+        "options": {
+          "A": "مالك مصنع فقط",
+          "B": "شخص أو منظمة تستخدم السلع أو الخدمات",
+          "C": "بنك مركزي فقط",
+          "D": "حكومة فقط"
+        },
+        "explanation": "يستخدم المستهلك السلع أو الخدمات لتلبية احتياجاته."
+      },
+      "zh-CN": {
+        "question": "在经济中，谁被认为是消费者？",
+        "options": {
+          "A": "只有工厂所有者",
+          "B": "使用商品或服务的个人或组织",
+          "C": "只有中央银行",
+          "D": "只有政府"
+        },
+        "explanation": "消费者使用商品或服务来满足需求。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-006",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel élément est généralement nécessaire pour produire un bien ?",
+        "options": {
+          "A": "Une publicité obligatoire",
+          "B": "Un vote électoral",
+          "C": "Une frontière internationale",
+          "D": "Des facteurs de production comme le travail et le capital"
+        },
+        "explanation": "Le travail, le capital et les ressources naturelles font partie des principaux facteurs de production."
+      },
+      "en": {
+        "question": "What is generally needed to produce a good?",
+        "options": {
+          "A": "Mandatory advertising",
+          "B": "An election vote",
+          "C": "An international border",
+          "D": "Production factors such as labor and capital"
+        },
+        "explanation": "Labor, capital and natural resources are among the main factors of production."
+      },
+      "es": {
+        "question": "¿Qué suele ser necesario para producir un bien?",
+        "options": {
+          "A": "Publicidad obligatoria",
+          "B": "Una votación electoral",
+          "C": "Una frontera internacional",
+          "D": "Factores de producción como el trabajo y el capital"
+        },
+        "explanation": "El trabajo, el capital y los recursos naturales forman parte de los principales factores de producción."
+      },
+      "pt": {
+        "question": "O que geralmente é necessário para produzir um bem?",
+        "options": {
+          "A": "Publicidade obrigatória",
+          "B": "Uma votação eleitoral",
+          "C": "Uma fronteira internacional",
+          "D": "Fatores de produção como trabalho e capital"
+        },
+        "explanation": "O trabalho, o capital e os recursos naturais estão entre os principais fatores de produção."
+      },
+      "ht": {
+        "question": "Ki sa ki nesesè an jeneral pou pwodui yon byen?",
+        "options": {
+          "A": "Piblisite obligatwa",
+          "B": "Yon vòt elektoral",
+          "C": "Yon fwontyè entènasyonal",
+          "D": "Faktè pwodiksyon tankou travay ak kapital"
+        },
+        "explanation": "Travay, kapital ak resous natirèl se pami prensipal faktè pwodiksyon yo."
+      },
+      "de": {
+        "question": "Was wird normalerweise benötigt, um ein Gut herzustellen?",
+        "options": {
+          "A": "Pflichtwerbung",
+          "B": "Eine Wahlabstimmung",
+          "C": "Eine internationale Grenze",
+          "D": "Produktionsfaktoren wie Arbeit und Kapital"
+        },
+        "explanation": "Arbeit, Kapital und natürliche Ressourcen gehören zu den wichtigsten Produktionsfaktoren."
+      },
+      "ar": {
+        "question": "ما العنصر المطلوب عادة لإنتاج سلعة؟",
+        "options": {
+          "A": "إعلان إلزامي",
+          "B": "تصويت انتخابي",
+          "C": "حدود دولية",
+          "D": "عوامل إنتاج مثل العمل ورأس المال"
+        },
+        "explanation": "يُعد العمل ورأس المال والموارد الطبيعية من أهم عوامل الإنتاج."
+      },
+      "zh-CN": {
+        "question": "生产一种商品通常需要什么？",
+        "options": {
+          "A": "强制广告",
+          "B": "选举投票",
+          "C": "国际边界",
+          "D": "劳动和资本等生产要素"
+        },
+        "explanation": "劳动、资本和自然资源是主要的生产要素。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-007",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Que désigne le terme « service » en économie ?",
+        "options": {
+          "A": "Une activité qui répond à un besoin sans nécessairement produire un objet matériel",
+          "B": "Un objet obligatoirement fabriqué en usine",
+          "C": "Une ressource naturelle non transformée",
+          "D": "Une monnaie étrangère"
+        },
+        "explanation": "Un service est une prestation immatérielle, comme un transport, un soin ou un cours."
+      },
+      "en": {
+        "question": "What does the term 'service' mean in economics?",
+        "options": {
+          "A": "An activity that meets a need without necessarily producing a physical object",
+          "B": "An object that must be factory-made",
+          "C": "An unprocessed natural resource",
+          "D": "A foreign currency"
+        },
+        "explanation": "A service is an intangible activity, such as transportation, healthcare or teaching."
+      },
+      "es": {
+        "question": "¿Qué significa el término «servicio» en economía?",
+        "options": {
+          "A": "Una actividad que satisface una necesidad sin producir necesariamente un objeto material",
+          "B": "Un objeto que obligatoriamente se fabrica en una fábrica",
+          "C": "Un recurso natural sin transformar",
+          "D": "Una moneda extranjera"
+        },
+        "explanation": "Un servicio es una prestación inmaterial, como el transporte, la atención médica o la enseñanza."
+      },
+      "pt": {
+        "question": "O que significa o termo «serviço» na economia?",
+        "options": {
+          "A": "Uma atividade que atende a uma necessidade sem necessariamente produzir um objeto material",
+          "B": "Um objeto obrigatoriamente fabricado em uma fábrica",
+          "C": "Um recurso natural não transformado",
+          "D": "Uma moeda estrangeira"
+        },
+        "explanation": "Um serviço é uma atividade imaterial, como transporte, atendimento médico ou ensino."
+      },
+      "ht": {
+        "question": "Kisa mo «sèvis» la vle di nan ekonomi?",
+        "options": {
+          "A": "Yon aktivite ki satisfè yon bezwen san li pa oblije pwodui yon objè fizik",
+          "B": "Yon objè yo oblije fabrike nan yon faktori",
+          "C": "Yon resous natirèl yo poko transfòme",
+          "D": "Yon lajan etranje"
+        },
+        "explanation": "Yon sèvis se yon aktivite ki pa materyèl, tankou transpò, swen sante oswa ansèyman."
+      },
+      "de": {
+        "question": "Was bedeutet der Begriff „Dienstleistung“ in der Wirtschaft?",
+        "options": {
+          "A": "Eine Tätigkeit, die ein Bedürfnis erfüllt, ohne unbedingt einen materiellen Gegenstand herzustellen",
+          "B": "Ein Gegenstand, der zwingend in einer Fabrik hergestellt wird",
+          "C": "Ein unverarbeiteter natürlicher Rohstoff",
+          "D": "Eine ausländische Währung"
+        },
+        "explanation": "Eine Dienstleistung ist eine immaterielle Leistung, etwa Transport, Gesundheitsversorgung oder Unterricht."
+      },
+      "ar": {
+        "question": "ماذا يعني مصطلح «الخدمة» في علم الاقتصاد؟",
+        "options": {
+          "A": "نشاط يلبي حاجة دون أن ينتج بالضرورة شيئًا ماديًا",
+          "B": "شيء يجب تصنيعه في مصنع",
+          "C": "مورد طبيعي غير مُعالج",
+          "D": "عملة أجنبية"
+        },
+        "explanation": "الخدمة نشاط غير مادي مثل النقل أو الرعاية الصحية أو التعليم."
+      },
+      "zh-CN": {
+        "question": "经济学中的“服务”是什么意思？",
+        "options": {
+          "A": "满足某种需求但不一定生产实体物品的活动",
+          "B": "必须在工厂制造的物品",
+          "C": "未经加工的自然资源",
+          "D": "外国货币"
+        },
+        "explanation": "服务是一种非实物活动，例如交通、医疗或教育。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-008",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce que la consommation ?",
+        "options": {
+          "A": "La création de nouvelles lois",
+          "B": "La fabrication exclusive de machines",
+          "C": "L'utilisation de biens et de services pour satisfaire des besoins",
+          "D": "La collecte des impôts"
+        },
+        "explanation": "La consommation correspond à l'utilisation de biens et services par les ménages, les entreprises ou les administrations."
+      },
+      "en": {
+        "question": "What is consumption?",
+        "options": {
+          "A": "The creation of new laws",
+          "B": "The exclusive manufacture of machines",
+          "C": "The use of goods and services to satisfy needs",
+          "D": "The collection of taxes"
+        },
+        "explanation": "Consumption is the use of goods and services by households, businesses or public administrations."
+      },
+      "es": {
+        "question": "¿Qué es el consumo?",
+        "options": {
+          "A": "La creación de nuevas leyes",
+          "B": "La fabricación exclusiva de máquinas",
+          "C": "El uso de bienes y servicios para satisfacer necesidades",
+          "D": "La recaudación de impuestos"
+        },
+        "explanation": "El consumo es el uso de bienes y servicios por hogares, empresas o administraciones públicas."
+      },
+      "pt": {
+        "question": "O que é consumo?",
+        "options": {
+          "A": "A criação de novas leis",
+          "B": "A fabricação exclusiva de máquinas",
+          "C": "O uso de bens e serviços para satisfazer necessidades",
+          "D": "A arrecadação de impostos"
+        },
+        "explanation": "O consumo é o uso de bens e serviços por famílias, empresas ou administrações públicas."
+      },
+      "ht": {
+        "question": "Kisa konsomasyon ye?",
+        "options": {
+          "A": "Kreyasyon nouvo lwa",
+          "B": "Fabrikasyon machin sèlman",
+          "C": "Itilizasyon byen ak sèvis pou satisfè bezwen",
+          "D": "Koleksyon taks"
+        },
+        "explanation": "Konsomasyon se itilizasyon byen ak sèvis pa fanmi, antrepriz oswa administrasyon piblik."
+      },
+      "de": {
+        "question": "Was ist Konsum?",
+        "options": {
+          "A": "Die Schaffung neuer Gesetze",
+          "B": "Die ausschließliche Herstellung von Maschinen",
+          "C": "Die Nutzung von Gütern und Dienstleistungen zur Bedürfnisbefriedigung",
+          "D": "Die Erhebung von Steuern"
+        },
+        "explanation": "Konsum ist die Nutzung von Gütern und Dienstleistungen durch Haushalte, Unternehmen oder öffentliche Verwaltungen."
+      },
+      "ar": {
+        "question": "ما هو الاستهلاك؟",
+        "options": {
+          "A": "إنشاء قوانين جديدة",
+          "B": "التصنيع الحصري للآلات",
+          "C": "استخدام السلع والخدمات لتلبية الاحتياجات",
+          "D": "تحصيل الضرائب"
+        },
+        "explanation": "الاستهلاك هو استخدام الأسر والشركات والإدارات العامة للسلع والخدمات."
+      },
+      "zh-CN": {
+        "question": "什么是消费？",
+        "options": {
+          "A": "制定新法律",
+          "B": "专门制造机器",
+          "C": "使用商品和服务来满足需求",
+          "D": "征收税款"
+        },
+        "explanation": "消费是家庭、企业或公共机构对商品和服务的使用。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-009",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel est le rôle général d'une entreprise dans l'économie ?",
+        "options": {
+          "A": "Organiser les élections",
+          "B": "Produire ou vendre des biens et des services",
+          "C": "Établir les frontières des pays",
+          "D": "Remplacer toutes les institutions publiques"
+        },
+        "explanation": "Une entreprise combine des ressources pour produire ou vendre des biens et services."
+      },
+      "en": {
+        "question": "What is the general role of a business in the economy?",
+        "options": {
+          "A": "Organizing elections",
+          "B": "Producing or selling goods and services",
+          "C": "Establishing national borders",
+          "D": "Replacing all public institutions"
+        },
+        "explanation": "A business combines resources to produce or sell goods and services."
+      },
+      "es": {
+        "question": "¿Cuál es la función general de una empresa en la economía?",
+        "options": {
+          "A": "Organizar elecciones",
+          "B": "Producir o vender bienes y servicios",
+          "C": "Establecer las fronteras de los países",
+          "D": "Reemplazar todas las instituciones públicas"
+        },
+        "explanation": "Una empresa combina recursos para producir o vender bienes y servicios."
+      },
+      "pt": {
+        "question": "Qual é a função geral de uma empresa na economia?",
+        "options": {
+          "A": "Organizar eleições",
+          "B": "Produzir ou vender bens e serviços",
+          "C": "Estabelecer as fronteiras dos países",
+          "D": "Substituir todas as instituições públicas"
+        },
+        "explanation": "Uma empresa combina recursos para produzir ou vender bens e serviços."
+      },
+      "ht": {
+        "question": "Ki wòl jeneral yon antrepriz nan ekonomi an?",
+        "options": {
+          "A": "Òganize eleksyon",
+          "B": "Pwodui oswa vann byen ak sèvis",
+          "C": "Fikse fwontyè peyi yo",
+          "D": "Ranplase tout enstitisyon piblik yo"
+        },
+        "explanation": "Yon antrepriz mete resous ansanm pou pwodui oswa vann byen ak sèvis."
+      },
+      "de": {
+        "question": "Welche allgemeine Rolle hat ein Unternehmen in der Wirtschaft?",
+        "options": {
+          "A": "Wahlen zu organisieren",
+          "B": "Güter und Dienstleistungen herzustellen oder zu verkaufen",
+          "C": "Staatsgrenzen festzulegen",
+          "D": "Alle öffentlichen Einrichtungen zu ersetzen"
+        },
+        "explanation": "Ein Unternehmen kombiniert Ressourcen, um Güter und Dienstleistungen herzustellen oder zu verkaufen."
+      },
+      "ar": {
+        "question": "ما الدور العام للشركة في الاقتصاد؟",
+        "options": {
+          "A": "تنظيم الانتخابات",
+          "B": "إنتاج السلع والخدمات أو بيعها",
+          "C": "تحديد حدود الدول",
+          "D": "استبدال جميع المؤسسات العامة"
+        },
+        "explanation": "تجمع الشركة الموارد لإنتاج السلع والخدمات أو بيعها."
+      },
+      "zh-CN": {
+        "question": "企业在经济中的一般作用是什么？",
+        "options": {
+          "A": "组织选举",
+          "B": "生产或销售商品和服务",
+          "C": "划定国家边界",
+          "D": "取代所有公共机构"
+        },
+        "explanation": "企业整合资源来生产或销售商品和服务。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-010",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Que signifie le mot « marché » en économie ?",
+        "options": {
+          "A": "Uniquement un bâtiment où l'on vend des fruits",
+          "B": "Une institution qui fabrique la monnaie",
+          "C": "Un lieu réservé aux administrations",
+          "D": "Un espace réel ou virtuel où se rencontrent offre et demande"
+        },
+        "explanation": "Un marché peut être physique ou numérique et permet aux vendeurs et aux acheteurs d'échanger."
+      },
+      "en": {
+        "question": "What does the word 'market' mean in economics?",
+        "options": {
+          "A": "Only a building where fruit is sold",
+          "B": "An institution that manufactures money",
+          "C": "A place reserved for public administrations",
+          "D": "A physical or virtual space where supply and demand meet"
+        },
+        "explanation": "A market can be physical or digital and allows sellers and buyers to exchange."
+      },
+      "es": {
+        "question": "¿Qué significa la palabra «mercado» en economía?",
+        "options": {
+          "A": "Únicamente un edificio donde se venden frutas",
+          "B": "Una institución que fabrica dinero",
+          "C": "Un lugar reservado para las administraciones",
+          "D": "Un espacio físico o virtual donde se encuentran la oferta y la demanda"
+        },
+        "explanation": "Un mercado puede ser físico o digital y permite el intercambio entre vendedores y compradores."
+      },
+      "pt": {
+        "question": "O que significa a palavra «mercado» na economia?",
+        "options": {
+          "A": "Apenas um edifício onde se vendem frutas",
+          "B": "Uma instituição que fabrica dinheiro",
+          "C": "Um local reservado às administrações",
+          "D": "Um espaço físico ou virtual onde oferta e demanda se encontram"
+        },
+        "explanation": "Um mercado pode ser físico ou digital e permite trocas entre vendedores e compradores."
+      },
+      "ht": {
+        "question": "Kisa mo «mache» vle di nan ekonomi?",
+        "options": {
+          "A": "Se sèlman yon bilding kote yo vann fwi",
+          "B": "Yon enstitisyon ki fabrike lajan",
+          "C": "Yon kote ki rezève pou administrasyon yo",
+          "D": "Yon espas fizik oswa vityèl kote òf ak demann rankontre"
+        },
+        "explanation": "Yon mache kapab fizik oswa dijital epi li pèmèt vandè ak achtè fè echanj."
+      },
+      "de": {
+        "question": "Was bedeutet das Wort „Markt“ in der Wirtschaft?",
+        "options": {
+          "A": "Nur ein Gebäude, in dem Obst verkauft wird",
+          "B": "Eine Institution, die Geld herstellt",
+          "C": "Ein Ort, der öffentlichen Verwaltungen vorbehalten ist",
+          "D": "Ein realer oder virtueller Raum, in dem Angebot und Nachfrage zusammentreffen"
+        },
+        "explanation": "Ein Markt kann physisch oder digital sein und ermöglicht den Austausch zwischen Verkäufern und Käufern."
+      },
+      "ar": {
+        "question": "ماذا تعني كلمة «السوق» في علم الاقتصاد؟",
+        "options": {
+          "A": "مبنى تُباع فيه الفواكه فقط",
+          "B": "مؤسسة تصنع النقود",
+          "C": "مكان مخصص للإدارات العامة",
+          "D": "مكان حقيقي أو افتراضي يلتقي فيه العرض والطلب"
+        },
+        "explanation": "يمكن أن يكون السوق ماديًا أو رقميًا، ويسمح بالتبادل بين البائعين والمشترين."
+      },
+      "zh-CN": {
+        "question": "经济学中的“市场”是什么意思？",
+        "options": {
+          "A": "仅指一个卖水果的建筑",
+          "B": "制造货币的机构",
+          "C": "专供公共行政部门使用的地方",
+          "D": "供给与需求相遇的实体或虚拟空间"
+        },
+        "explanation": "市场可以是实体的，也可以是数字化的，为买卖双方提供交易空间。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-011",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce que le coût d'opportunité ?",
+        "options": {
+          "A": "La valeur de la meilleure possibilité à laquelle on renonce en faisant un choix",
+          "B": "Le prix total de tous les produits d'un pays",
+          "C": "Une taxe payée à l'étranger",
+          "D": "Le bénéfice garanti d'une entreprise"
+        },
+        "explanation": "Faire un choix signifie renoncer à une autre possibilité : sa meilleure alternative représente le coût d'opportunité."
+      },
+      "en": {
+        "question": "What is opportunity cost?",
+        "options": {
+          "A": "The value of the best alternative given up when making a choice",
+          "B": "The total price of all products in a country",
+          "C": "A tax paid abroad",
+          "D": "A guaranteed business profit"
+        },
+        "explanation": "Making a choice means giving up another possibility; the best alternative represents the opportunity cost."
+      },
+      "es": {
+        "question": "¿Qué es el costo de oportunidad?",
+        "options": {
+          "A": "El valor de la mejor alternativa a la que se renuncia al elegir",
+          "B": "El precio total de todos los productos de un país",
+          "C": "Un impuesto pagado en el extranjero",
+          "D": "El beneficio garantizado de una empresa"
+        },
+        "explanation": "Elegir implica renunciar a otra posibilidad; la mejor alternativa representa el costo de oportunidad."
+      },
+      "pt": {
+        "question": "O que é custo de oportunidade?",
+        "options": {
+          "A": "O valor da melhor alternativa abandonada ao fazer uma escolha",
+          "B": "O preço total de todos os produtos de um país",
+          "C": "Um imposto pago no exterior",
+          "D": "O lucro garantido de uma empresa"
+        },
+        "explanation": "Escolher significa abrir mão de outra possibilidade; a melhor alternativa representa o custo de oportunidade."
+      },
+      "ht": {
+        "question": "Kisa pri opòtinite ye?",
+        "options": {
+          "A": "Valè pi bon lòt chwa ou abandone lè ou pran yon desizyon",
+          "B": "Pri total tout pwodwi nan yon peyi",
+          "C": "Yon taks yo peye aletranje",
+          "D": "Benefis yon antrepriz ki garanti"
+        },
+        "explanation": "Lè ou fè yon chwa, ou abandone yon lòt posibilite; pi bon lòt opsyon an reprezante pri opòtinite a."
+      },
+      "de": {
+        "question": "Was sind Opportunitätskosten?",
+        "options": {
+          "A": "Der Wert der besten Alternative, auf die man bei einer Entscheidung verzichtet",
+          "B": "Der Gesamtpreis aller Produkte eines Landes",
+          "C": "Eine im Ausland gezahlte Steuer",
+          "D": "Der garantierte Gewinn eines Unternehmens"
+        },
+        "explanation": "Eine Entscheidung bedeutet, auf eine andere Möglichkeit zu verzichten; die beste Alternative stellt die Opportunitätskosten dar."
+      },
+      "ar": {
+        "question": "ما تكلفة الفرصة البديلة؟",
+        "options": {
+          "A": "قيمة أفضل خيار نتنازل عنه عند اتخاذ قرار",
+          "B": "السعر الإجمالي لجميع منتجات بلد ما",
+          "C": "ضريبة تُدفع في الخارج",
+          "D": "ربح مضمون لشركة"
+        },
+        "explanation": "يعني الاختيار التخلي عن إمكانية أخرى، وتمثل أفضل إمكانية متروكة تكلفة الفرصة البديلة."
+      },
+      "zh-CN": {
+        "question": "什么是机会成本？",
+        "options": {
+          "A": "做出选择时放弃的最佳替代方案的价值",
+          "B": "一个国家所有产品的总价格",
+          "C": "在国外缴纳的税款",
+          "D": "企业保证获得的利润"
+        },
+        "explanation": "做出选择意味着放弃其他可能性，其中最好的替代方案就是机会成本。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-012",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle est la différence entre un besoin et un désir ?",
+        "options": {
+          "A": "Un besoin est toujours un luxe",
+          "B": "Un désir est indispensable à la survie",
+          "C": "Un besoin répond à une nécessité, tandis qu'un désir exprime une préférence",
+          "D": "Il n'existe aucune différence"
+        },
+        "explanation": "Les besoins correspondent à des nécessités, alors que les désirs peuvent concerner des envies supplémentaires."
+      },
+      "en": {
+        "question": "What is the difference between a need and a want?",
+        "options": {
+          "A": "A need is always a luxury",
+          "B": "A want is essential for survival",
+          "C": "A need is a necessity, while a want expresses a preference",
+          "D": "There is no difference"
+        },
+        "explanation": "Needs are necessities, whereas wants can involve additional preferences."
+      },
+      "es": {
+        "question": "¿Cuál es la diferencia entre una necesidad y un deseo?",
+        "options": {
+          "A": "Una necesidad siempre es un lujo",
+          "B": "Un deseo es indispensable para sobrevivir",
+          "C": "Una necesidad responde a algo necesario, mientras que un deseo expresa una preferencia",
+          "D": "No existe ninguna diferencia"
+        },
+        "explanation": "Las necesidades corresponden a cosas necesarias, mientras que los deseos pueden incluir preferencias adicionales."
+      },
+      "pt": {
+        "question": "Qual é a diferença entre uma necessidade e um desejo?",
+        "options": {
+          "A": "Uma necessidade é sempre um luxo",
+          "B": "Um desejo é indispensável para sobreviver",
+          "C": "Uma necessidade corresponde a algo necessário, enquanto um desejo expressa uma preferência",
+          "D": "Não existe nenhuma diferença"
+        },
+        "explanation": "As necessidades correspondem ao que é necessário, enquanto os desejos podem incluir preferências adicionais."
+      },
+      "ht": {
+        "question": "Ki diferans ki genyen ant yon bezwen ak yon dezi?",
+        "options": {
+          "A": "Yon bezwen toujou yon liks",
+          "B": "Yon dezi endispansab pou siviv",
+          "C": "Yon bezwen se yon nesesite, tandiske yon dezi montre yon preferans",
+          "D": "Pa gen okenn diferans"
+        },
+        "explanation": "Bezwen yo se bagay ki nesesè, tandiske dezi yo kapab gen ladan lòt bagay yon moun ta renmen."
+      },
+      "de": {
+        "question": "Was ist der Unterschied zwischen einem Bedürfnis und einem Wunsch?",
+        "options": {
+          "A": "Ein Bedürfnis ist immer Luxus",
+          "B": "Ein Wunsch ist zum Überleben unerlässlich",
+          "C": "Ein Bedürfnis ist notwendig, während ein Wunsch eine Vorliebe ausdrückt",
+          "D": "Es gibt keinen Unterschied"
+        },
+        "explanation": "Bedürfnisse sind Notwendigkeiten, während Wünsche zusätzliche Vorlieben umfassen können."
+      },
+      "ar": {
+        "question": "ما الفرق بين الحاجة والرغبة؟",
+        "options": {
+          "A": "الحاجة دائمًا من الكماليات",
+          "B": "الرغبة ضرورية للبقاء",
+          "C": "الحاجة أمر ضروري، بينما تعبر الرغبة عن تفضيل",
+          "D": "لا يوجد أي فرق"
+        },
+        "explanation": "الحاجات تمثل الضروريات، بينما قد تشمل الرغبات تفضيلات إضافية."
+      },
+      "zh-CN": {
+        "question": "需要和愿望有什么区别？",
+        "options": {
+          "A": "需要总是奢侈品",
+          "B": "愿望是生存必不可少的",
+          "C": "需要是必需的，而愿望表达一种偏好",
+          "D": "两者没有任何区别"
+        },
+        "explanation": "需要属于必要事项，而愿望可能包含额外的偏好。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-013",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que représente le revenu d'un ménage ?",
+        "options": {
+          "A": "Uniquement ses dépenses mensuelles",
+          "B": "L'argent et les ressources monétaires qu'il reçoit",
+          "C": "La quantité de produits qu'il fabrique",
+          "D": "Le montant des impôts d'un pays"
+        },
+        "explanation": "Le revenu d'un ménage comprend notamment les salaires, les revenus d'activité et certaines prestations reçues."
+      },
+      "en": {
+        "question": "What does a household's income represent?",
+        "options": {
+          "A": "Only its monthly expenses",
+          "B": "The money and monetary resources it receives",
+          "C": "The quantity of products it manufactures",
+          "D": "The amount of a country's taxes"
+        },
+        "explanation": "Household income includes wages, earnings from activities and certain benefits received."
+      },
+      "es": {
+        "question": "¿Qué representa el ingreso de un hogar?",
+        "options": {
+          "A": "Únicamente sus gastos mensuales",
+          "B": "El dinero y los recursos monetarios que recibe",
+          "C": "La cantidad de productos que fabrica",
+          "D": "El importe de los impuestos de un país"
+        },
+        "explanation": "Los ingresos de un hogar incluyen salarios, ingresos por actividades y ciertas prestaciones recibidas."
+      },
+      "pt": {
+        "question": "O que representa a renda de uma família?",
+        "options": {
+          "A": "Apenas suas despesas mensais",
+          "B": "O dinheiro e os recursos monetários que recebe",
+          "C": "A quantidade de produtos que fabrica",
+          "D": "O valor dos impostos de um país"
+        },
+        "explanation": "A renda familiar inclui salários, rendimentos de atividades e determinados benefícios recebidos."
+      },
+      "ht": {
+        "question": "Kisa revni yon fanmi reprezante?",
+        "options": {
+          "A": "Se sèlman depans li fè chak mwa",
+          "B": "Lajan ak lòt resous monetè li resevwa",
+          "C": "Kantite pwodwi li fabrike",
+          "D": "Montan taks yon peyi"
+        },
+        "explanation": "Revni yon fanmi gen ladan salè, lajan li touche nan aktivite li yo ak kèk èd li resevwa."
+      },
+      "de": {
+        "question": "Was stellt das Einkommen eines Haushalts dar?",
+        "options": {
+          "A": "Nur seine monatlichen Ausgaben",
+          "B": "Das Geld und die finanziellen Mittel, die er erhält",
+          "C": "Die Menge der von ihm hergestellten Produkte",
+          "D": "Die Höhe der Steuern eines Landes"
+        },
+        "explanation": "Das Haushaltseinkommen umfasst unter anderem Löhne, Einkünfte aus Tätigkeiten und bestimmte erhaltene Leistungen."
+      },
+      "ar": {
+        "question": "ماذا يمثل دخل الأسرة؟",
+        "options": {
+          "A": "نفقاتها الشهرية فقط",
+          "B": "الأموال والموارد النقدية التي تحصل عليها",
+          "C": "كمية المنتجات التي تصنعها",
+          "D": "قيمة الضرائب في بلد ما"
+        },
+        "explanation": "يشمل دخل الأسرة الأجور والدخل من الأنشطة وبعض المساعدات التي تحصل عليها."
+      },
+      "zh-CN": {
+        "question": "家庭收入代表什么？",
+        "options": {
+          "A": "仅指每月支出",
+          "B": "家庭收到的金钱和货币资源",
+          "C": "家庭制造的产品数量",
+          "D": "一个国家的税收金额"
+        },
+        "explanation": "家庭收入包括工资、经营或劳动所得以及某些收到的补助。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-014",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "À quoi sert principalement un budget personnel ?",
+        "options": {
+          "A": "À fixer les prix de tous les magasins",
+          "B": "À contrôler la monnaie d'un pays",
+          "C": "À déterminer les salaires nationaux",
+          "D": "À organiser ses revenus et ses dépenses"
+        },
+        "explanation": "Un budget aide à comparer les ressources disponibles aux dépenses prévues."
+      },
+      "en": {
+        "question": "What is a personal budget mainly used for?",
+        "options": {
+          "A": "Setting prices in all stores",
+          "B": "Controlling a country's currency",
+          "C": "Determining national wages",
+          "D": "Organizing income and expenses"
+        },
+        "explanation": "A budget helps compare available resources with planned expenses."
+      },
+      "es": {
+        "question": "¿Para qué sirve principalmente un presupuesto personal?",
+        "options": {
+          "A": "Para fijar los precios de todas las tiendas",
+          "B": "Para controlar la moneda de un país",
+          "C": "Para determinar los salarios nacionales",
+          "D": "Para organizar los ingresos y los gastos"
+        },
+        "explanation": "Un presupuesto ayuda a comparar los recursos disponibles con los gastos previstos."
+      },
+      "pt": {
+        "question": "Para que serve principalmente um orçamento pessoal?",
+        "options": {
+          "A": "Para definir os preços de todas as lojas",
+          "B": "Para controlar a moeda de um país",
+          "C": "Para determinar os salários nacionais",
+          "D": "Para organizar receitas e despesas"
+        },
+        "explanation": "Um orçamento ajuda a comparar os recursos disponíveis com as despesas previstas."
+      },
+      "ht": {
+        "question": "Pou ki sa yon bidjè pèsonèl sèvi sitou?",
+        "options": {
+          "A": "Pou fikse pri tout magazen yo",
+          "B": "Pou kontwole lajan yon peyi",
+          "C": "Pou detèmine salè nasyonal yo",
+          "D": "Pou òganize revni ak depans"
+        },
+        "explanation": "Yon bidjè ede konpare resous yon moun genyen ak depans li prevwa fè."
+      },
+      "de": {
+        "question": "Wozu dient ein persönliches Budget hauptsächlich?",
+        "options": {
+          "A": "Zur Festlegung der Preise aller Geschäfte",
+          "B": "Zur Kontrolle der Währung eines Landes",
+          "C": "Zur Festlegung nationaler Löhne",
+          "D": "Zur Organisation von Einnahmen und Ausgaben"
+        },
+        "explanation": "Ein Budget hilft, verfügbare Mittel mit geplanten Ausgaben zu vergleichen."
+      },
+      "ar": {
+        "question": "ما الغرض الرئيسي من الميزانية الشخصية؟",
+        "options": {
+          "A": "تحديد أسعار جميع المتاجر",
+          "B": "التحكم في عملة بلد ما",
+          "C": "تحديد الأجور الوطنية",
+          "D": "تنظيم الدخل والنفقات"
+        },
+        "explanation": "تساعد الميزانية على مقارنة الموارد المتاحة بالنفقات المخطط لها."
+      },
+      "zh-CN": {
+        "question": "个人预算的主要用途是什么？",
+        "options": {
+          "A": "制定所有商店的价格",
+          "B": "控制一个国家的货币",
+          "C": "确定全国工资",
+          "D": "安排收入和支出"
+        },
+        "explanation": "预算有助于比较可用资源与计划支出。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-015",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Que signifie épargner ?",
+        "options": {
+          "A": "Mettre de côté une partie de ses ressources au lieu de tout dépenser",
+          "B": "Dépenser tout son revenu immédiatement",
+          "C": "Acheter uniquement des produits importés",
+          "D": "Emprunter sans rembourser"
+        },
+        "explanation": "L'épargne est la partie du revenu qui n'est pas consommée immédiatement et qui est mise de côté."
+      },
+      "en": {
+        "question": "What does saving mean?",
+        "options": {
+          "A": "Setting aside part of one's resources instead of spending everything",
+          "B": "Spending all income immediately",
+          "C": "Buying only imported products",
+          "D": "Borrowing without repaying"
+        },
+        "explanation": "Saving is the part of income that is not consumed immediately and is set aside."
+      },
+      "es": {
+        "question": "¿Qué significa ahorrar?",
+        "options": {
+          "A": "Reservar una parte de los recursos en lugar de gastarlo todo",
+          "B": "Gastar todos los ingresos inmediatamente",
+          "C": "Comprar únicamente productos importados",
+          "D": "Pedir prestado sin devolverlo"
+        },
+        "explanation": "El ahorro es la parte del ingreso que no se consume inmediatamente y se reserva."
+      },
+      "pt": {
+        "question": "O que significa poupar?",
+        "options": {
+          "A": "Guardar uma parte dos recursos em vez de gastar tudo",
+          "B": "Gastar toda a renda imediatamente",
+          "C": "Comprar apenas produtos importados",
+          "D": "Pedir empréstimos sem pagar"
+        },
+        "explanation": "A poupança é a parte da renda que não é consumida imediatamente e fica reservada."
+      },
+      "ht": {
+        "question": "Kisa ekonomize vle di?",
+        "options": {
+          "A": "Mete yon pati nan resous ou sou kote olye ou depanse tout bagay",
+          "B": "Depanse tout revni ou tousuit",
+          "C": "Achte pwodwi ki soti aletranje sèlman",
+          "D": "Prete lajan san remèt li"
+        },
+        "explanation": "Ekonomi se pati nan revni yon moun li pa depanse tousuit, men li mete sou kote."
+      },
+      "de": {
+        "question": "Was bedeutet Sparen?",
+        "options": {
+          "A": "Einen Teil seiner Mittel zurücklegen, statt alles auszugeben",
+          "B": "Das gesamte Einkommen sofort ausgeben",
+          "C": "Nur importierte Produkte kaufen",
+          "D": "Geld leihen, ohne es zurückzuzahlen"
+        },
+        "explanation": "Ersparnisse sind der Teil des Einkommens, der nicht sofort verbraucht, sondern zurückgelegt wird."
+      },
+      "ar": {
+        "question": "ماذا يعني الادخار؟",
+        "options": {
+          "A": "تخصيص جزء من الموارد بدلًا من إنفاقها كلها",
+          "B": "إنفاق الدخل كله فورًا",
+          "C": "شراء المنتجات المستوردة فقط",
+          "D": "الاقتراض دون السداد"
+        },
+        "explanation": "الادخار هو الجزء من الدخل الذي لا يُستهلك فورًا بل يتم الاحتفاظ به."
+      },
+      "zh-CN": {
+        "question": "储蓄是什么意思？",
+        "options": {
+          "A": "留出一部分资源，而不是把所有资源都花掉",
+          "B": "立即花掉全部收入",
+          "C": "只购买进口商品",
+          "D": "借钱却不偿还"
+        },
+        "explanation": "储蓄是收入中没有立即用于消费而被保留下来的部分。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-016",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle est la fonction principale de la monnaie dans les échanges ?",
+        "options": {
+          "A": "Remplacer tous les biens",
+          "B": "Supprimer les prix",
+          "C": "Servir de moyen d'échange",
+          "D": "Garantir que tous les produits sont gratuits"
+        },
+        "explanation": "La monnaie facilite les échanges en évitant de devoir échanger directement un bien contre un autre."
+      },
+      "en": {
+        "question": "What is the main function of money in exchanges?",
+        "options": {
+          "A": "Replacing all goods",
+          "B": "Eliminating prices",
+          "C": "Serving as a medium of exchange",
+          "D": "Guaranteeing that all products are free"
+        },
+        "explanation": "Money facilitates exchanges by avoiding the need to trade one good directly for another."
+      },
+      "es": {
+        "question": "¿Cuál es la función principal del dinero en los intercambios?",
+        "options": {
+          "A": "Reemplazar todos los bienes",
+          "B": "Eliminar los precios",
+          "C": "Servir como medio de intercambio",
+          "D": "Garantizar que todos los productos sean gratuitos"
+        },
+        "explanation": "El dinero facilita los intercambios y evita tener que cambiar directamente un bien por otro."
+      },
+      "pt": {
+        "question": "Qual é a principal função do dinheiro nas trocas?",
+        "options": {
+          "A": "Substituir todos os bens",
+          "B": "Eliminar os preços",
+          "C": "Servir como meio de troca",
+          "D": "Garantir que todos os produtos sejam gratuitos"
+        },
+        "explanation": "O dinheiro facilita as trocas, evitando a necessidade de trocar diretamente um bem por outro."
+      },
+      "ht": {
+        "question": "Ki fonksyon prensipal lajan genyen nan echanj yo?",
+        "options": {
+          "A": "Ranplase tout byen yo",
+          "B": "Elimine pri yo",
+          "C": "Sèvi kòm mwayen echanj",
+          "D": "Garanti tout pwodwi yo gratis"
+        },
+        "explanation": "Lajan fasilite echanj yo paske moun pa bezwen chanje yon byen dirèkteman pou yon lòt."
+      },
+      "de": {
+        "question": "Welche Hauptfunktion hat Geld beim Austausch?",
+        "options": {
+          "A": "Alle Güter zu ersetzen",
+          "B": "Preise abzuschaffen",
+          "C": "Als Tauschmittel zu dienen",
+          "D": "Zu garantieren, dass alle Produkte kostenlos sind"
+        },
+        "explanation": "Geld erleichtert den Austausch, da Güter nicht mehr direkt gegen andere Güter getauscht werden müssen."
+      },
+      "ar": {
+        "question": "ما الوظيفة الرئيسية للنقود في المبادلات؟",
+        "options": {
+          "A": "استبدال جميع السلع",
+          "B": "إلغاء الأسعار",
+          "C": "العمل كوسيلة للتبادل",
+          "D": "ضمان أن جميع المنتجات مجانية"
+        },
+        "explanation": "تُسهّل النقود المبادلات لأنها تلغي الحاجة إلى مقايضة سلعة بأخرى مباشرة."
+      },
+      "zh-CN": {
+        "question": "货币在交换中的主要作用是什么？",
+        "options": {
+          "A": "取代所有商品",
+          "B": "取消价格",
+          "C": "充当交换媒介",
+          "D": "保证所有产品免费"
+        },
+        "explanation": "货币使交易更方便，人们不必再直接用一种商品交换另一种商品。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-017",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'une ressource naturelle utilisée dans la production ?",
+        "options": {
+          "A": "Un billet de banque",
+          "B": "Une matière provenant de la nature, comme l'eau ou le bois",
+          "C": "Un contrat commercial",
+          "D": "Une publicité télévisée"
+        },
+        "explanation": "Les ressources naturelles sont des éléments issus de la nature qui peuvent contribuer à la production."
+      },
+      "en": {
+        "question": "What is a natural resource used in production?",
+        "options": {
+          "A": "A banknote",
+          "B": "A material from nature, such as water or wood",
+          "C": "A commercial contract",
+          "D": "A television advertisement"
+        },
+        "explanation": "Natural resources are elements from nature that can contribute to production."
+      },
+      "es": {
+        "question": "¿Qué es un recurso natural utilizado en la producción?",
+        "options": {
+          "A": "Un billete",
+          "B": "Un material procedente de la naturaleza, como el agua o la madera",
+          "C": "Un contrato comercial",
+          "D": "Un anuncio televisivo"
+        },
+        "explanation": "Los recursos naturales son elementos de la naturaleza que pueden contribuir a la producción."
+      },
+      "pt": {
+        "question": "O que é um recurso natural utilizado na produção?",
+        "options": {
+          "A": "Uma nota de dinheiro",
+          "B": "Um material proveniente da natureza, como água ou madeira",
+          "C": "Um contrato comercial",
+          "D": "Um anúncio de televisão"
+        },
+        "explanation": "Os recursos naturais são elementos da natureza que podem contribuir para a produção."
+      },
+      "ht": {
+        "question": "Kisa yon resous natirèl yo itilize nan pwodiksyon ye?",
+        "options": {
+          "A": "Yon biye lajan",
+          "B": "Yon materyèl ki soti nan lanati, tankou dlo oswa bwa",
+          "C": "Yon kontra komèsyal",
+          "D": "Yon piblisite nan televizyon"
+        },
+        "explanation": "Resous natirèl yo se eleman ki soti nan lanati epi ki kapab ede nan pwodiksyon."
+      },
+      "de": {
+        "question": "Was ist eine natürliche Ressource, die in der Produktion verwendet wird?",
+        "options": {
+          "A": "Ein Geldschein",
+          "B": "Ein Stoff aus der Natur, wie Wasser oder Holz",
+          "C": "Ein Handelsvertrag",
+          "D": "Eine Fernsehwerbung"
+        },
+        "explanation": "Natürliche Ressourcen sind Elemente aus der Natur, die zur Produktion beitragen können."
+      },
+      "ar": {
+        "question": "ما المورد الطبيعي المستخدم في الإنتاج؟",
+        "options": {
+          "A": "ورقة نقدية",
+          "B": "مادة من الطبيعة مثل الماء أو الخشب",
+          "C": "عقد تجاري",
+          "D": "إعلان تلفزيوني"
+        },
+        "explanation": "الموارد الطبيعية هي عناصر من الطبيعة يمكن أن تساهم في الإنتاج."
+      },
+      "zh-CN": {
+        "question": "什么是用于生产的自然资源？",
+        "options": {
+          "A": "纸币",
+          "B": "来自自然界的材料，例如水或木材",
+          "C": "商业合同",
+          "D": "电视广告"
+        },
+        "explanation": "自然资源是来自自然界、能够用于生产的要素。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-018",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Que signifie la productivité en économie ?",
+        "options": {
+          "A": "Le nombre de magasins dans une ville",
+          "B": "La quantité d'argent imprimée chaque jour",
+          "C": "Le nombre de clients d'une banque",
+          "D": "La quantité produite par rapport aux ressources utilisées"
+        },
+        "explanation": "La productivité mesure l'efficacité avec laquelle des ressources sont transformées en production."
+      },
+      "en": {
+        "question": "What does productivity mean in economics?",
+        "options": {
+          "A": "The number of stores in a city",
+          "B": "The amount of money printed each day",
+          "C": "The number of customers at a bank",
+          "D": "The amount produced relative to the resources used"
+        },
+        "explanation": "Productivity measures how efficiently resources are transformed into output."
+      },
+      "es": {
+        "question": "¿Qué significa la productividad en economía?",
+        "options": {
+          "A": "El número de tiendas en una ciudad",
+          "B": "La cantidad de dinero impresa cada día",
+          "C": "El número de clientes de un banco",
+          "D": "La cantidad producida en relación con los recursos utilizados"
+        },
+        "explanation": "La productividad mide la eficiencia con la que los recursos se transforman en producción."
+      },
+      "pt": {
+        "question": "O que significa produtividade na economia?",
+        "options": {
+          "A": "O número de lojas em uma cidade",
+          "B": "A quantidade de dinheiro impressa por dia",
+          "C": "O número de clientes de um banco",
+          "D": "A quantidade produzida em relação aos recursos utilizados"
+        },
+        "explanation": "A produtividade mede a eficiência com que os recursos são transformados em produção."
+      },
+      "ht": {
+        "question": "Kisa pwodiktivite vle di nan ekonomi?",
+        "options": {
+          "A": "Kantite magazen nan yon vil",
+          "B": "Kantite lajan yo enprime chak jou",
+          "C": "Kantite kliyan yon bank genyen",
+          "D": "Kantite yo pwodui parapò ak resous yo itilize"
+        },
+        "explanation": "Pwodiktivite mezire efikasite fason yo transfòme resous yo an pwodiksyon."
+      },
+      "de": {
+        "question": "Was bedeutet Produktivität in der Wirtschaft?",
+        "options": {
+          "A": "Die Anzahl der Geschäfte in einer Stadt",
+          "B": "Die täglich gedruckte Geldmenge",
+          "C": "Die Anzahl der Kunden einer Bank",
+          "D": "Die produzierte Menge im Verhältnis zu den eingesetzten Ressourcen"
+        },
+        "explanation": "Produktivität misst, wie effizient Ressourcen in Produktion umgewandelt werden."
+      },
+      "ar": {
+        "question": "ماذا تعني الإنتاجية في علم الاقتصاد؟",
+        "options": {
+          "A": "عدد المتاجر في مدينة",
+          "B": "كمية الأموال المطبوعة يوميًا",
+          "C": "عدد عملاء البنك",
+          "D": "كمية الإنتاج مقارنة بالموارد المستخدمة"
+        },
+        "explanation": "تقيس الإنتاجية مدى كفاءة تحويل الموارد إلى إنتاج."
+      },
+      "zh-CN": {
+        "question": "经济学中的生产率是什么意思？",
+        "options": {
+          "A": "一座城市中的商店数量",
+          "B": "每天印制的货币数量",
+          "C": "一家银行的客户数量",
+          "D": "产出数量与所使用资源之间的关系"
+        },
+        "explanation": "生产率衡量将资源转化为产出的效率。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-019",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel est le rôle général de l'État dans une économie ?",
+        "options": {
+          "A": "Acheter tous les produits du monde",
+          "B": "Supprimer toute activité privée",
+          "C": "Fournir des services publics, établir des règles et intervenir selon les besoins",
+          "D": "Fixer obligatoirement le prix de chaque produit"
+        },
+        "explanation": "L'État peut fournir des services publics, réglementer les activités et agir pour répondre à certains besoins collectifs."
+      },
+      "en": {
+        "question": "What is the general role of the state in an economy?",
+        "options": {
+          "A": "Buying every product in the world",
+          "B": "Eliminating all private activity",
+          "C": "Providing public services, setting rules and intervening when needed",
+          "D": "Compulsorily setting the price of every product"
+        },
+        "explanation": "The state can provide public services, regulate activities and act to meet certain collective needs."
+      },
+      "es": {
+        "question": "¿Cuál es la función general del Estado en una economía?",
+        "options": {
+          "A": "Comprar todos los productos del mundo",
+          "B": "Eliminar toda actividad privada",
+          "C": "Proporcionar servicios públicos, establecer normas e intervenir cuando sea necesario",
+          "D": "Fijar obligatoriamente el precio de cada producto"
+        },
+        "explanation": "El Estado puede proporcionar servicios públicos, regular actividades y actuar para satisfacer ciertas necesidades colectivas."
+      },
+      "pt": {
+        "question": "Qual é a função geral do Estado em uma economia?",
+        "options": {
+          "A": "Comprar todos os produtos do mundo",
+          "B": "Eliminar toda atividade privada",
+          "C": "Oferecer serviços públicos, estabelecer regras e intervir quando necessário",
+          "D": "Fixar obrigatoriamente o preço de cada produto"
+        },
+        "explanation": "O Estado pode oferecer serviços públicos, regulamentar atividades e agir para atender a certas necessidades coletivas."
+      },
+      "ht": {
+        "question": "Ki wòl jeneral Leta genyen nan yon ekonomi?",
+        "options": {
+          "A": "Achte tout pwodwi ki nan mond lan",
+          "B": "Elimine tout aktivite prive",
+          "C": "Bay sèvis piblik, etabli règ epi entèvni lè sa nesesè",
+          "D": "Fikse pri chak pwodwi obligatwaman"
+        },
+        "explanation": "Leta kapab bay sèvis piblik, kontwole aktivite yo epi aji pou satisfè kèk bezwen kolektif."
+      },
+      "de": {
+        "question": "Welche allgemeine Rolle hat der Staat in einer Wirtschaft?",
+        "options": {
+          "A": "Alle Produkte der Welt zu kaufen",
+          "B": "Jede private Tätigkeit abzuschaffen",
+          "C": "Öffentliche Dienstleistungen bereitzustellen, Regeln festzulegen und bei Bedarf einzugreifen",
+          "D": "Verpflichtend den Preis jedes Produkts festzulegen"
+        },
+        "explanation": "Der Staat kann öffentliche Dienstleistungen bereitstellen, Tätigkeiten regulieren und auf bestimmte kollektive Bedürfnisse reagieren."
+      },
+      "ar": {
+        "question": "ما الدور العام للدولة في الاقتصاد؟",
+        "options": {
+          "A": "شراء جميع منتجات العالم",
+          "B": "إلغاء جميع الأنشطة الخاصة",
+          "C": "توفير الخدمات العامة ووضع القواعد والتدخل عند الحاجة",
+          "D": "تحديد سعر كل منتج بشكل إلزامي"
+        },
+        "explanation": "يمكن للدولة توفير الخدمات العامة وتنظيم الأنشطة والعمل لتلبية بعض الاحتياجات الجماعية."
+      },
+      "zh-CN": {
+        "question": "政府在经济中的一般作用是什么？",
+        "options": {
+          "A": "购买世界上所有产品",
+          "B": "消除所有私人活动",
+          "C": "提供公共服务、制定规则并在需要时进行干预",
+          "D": "强制规定每种产品的价格"
+        },
+        "explanation": "政府可以提供公共服务、规范经济活动，并满足某些集体需求。"
+      }
+    }
+  },
+  {
+    "id": "ECO-001-020",
+    "categoryId": "economy",
+    "seriesId": "ECO-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi les individus et les sociétés doivent-ils faire des choix économiques ?",
+        "options": {
+          "A": "Parce que tous les biens sont illimités",
+          "B": "Parce que les ressources sont limitées alors que les besoins et les désirs sont nombreux",
+          "C": "Parce que l'argent n'a aucune utilité",
+          "D": "Parce que la production est toujours gratuite"
+        },
+        "explanation": "La rareté oblige les individus et les sociétés à choisir comment utiliser leurs ressources disponibles."
+      },
+      "en": {
+        "question": "Why must individuals and societies make economic choices?",
+        "options": {
+          "A": "Because all goods are unlimited",
+          "B": "Because resources are limited while needs and wants are numerous",
+          "C": "Because money has no use",
+          "D": "Because production is always free"
+        },
+        "explanation": "Scarcity requires individuals and societies to choose how to use their available resources."
+      },
+      "es": {
+        "question": "¿Por qué las personas y las sociedades deben tomar decisiones económicas?",
+        "options": {
+          "A": "Porque todos los bienes son ilimitados",
+          "B": "Porque los recursos son limitados mientras que las necesidades y los deseos son numerosos",
+          "C": "Porque el dinero no tiene ninguna utilidad",
+          "D": "Porque la producción siempre es gratuita"
+        },
+        "explanation": "La escasez obliga a las personas y a las sociedades a elegir cómo utilizar sus recursos disponibles."
+      },
+      "pt": {
+        "question": "Por que indivíduos e sociedades precisam fazer escolhas econômicas?",
+        "options": {
+          "A": "Porque todos os bens são ilimitados",
+          "B": "Porque os recursos são limitados, enquanto as necessidades e os desejos são numerosos",
+          "C": "Porque o dinheiro não tem utilidade",
+          "D": "Porque a produção é sempre gratuita"
+        },
+        "explanation": "A escassez obriga indivíduos e sociedades a escolher como utilizar os recursos disponíveis."
+      },
+      "ht": {
+        "question": "Poukisa moun ak sosyete yo dwe fè chwa ekonomik?",
+        "options": {
+          "A": "Paske tout byen yo san limit",
+          "B": "Paske resous yo limite, pandan bezwen ak dezi yo anpil",
+          "C": "Paske lajan pa itil anyen",
+          "D": "Paske pwodiksyon toujou gratis"
+        },
+        "explanation": "Rate resous yo oblije moun ak sosyete yo chwazi kijan pou itilize sa yo genyen."
+      },
+      "de": {
+        "question": "Warum müssen Einzelpersonen und Gesellschaften wirtschaftliche Entscheidungen treffen?",
+        "options": {
+          "A": "Weil alle Güter unbegrenzt vorhanden sind",
+          "B": "Weil Ressourcen begrenzt sind, während Bedürfnisse und Wünsche zahlreich sind",
+          "C": "Weil Geld keinen Nutzen hat",
+          "D": "Weil Produktion immer kostenlos ist"
+        },
+        "explanation": "Knappheit zwingt Einzelpersonen und Gesellschaften dazu, zu entscheiden, wie sie ihre verfügbaren Ressourcen nutzen."
+      },
+      "ar": {
+        "question": "لماذا يجب على الأفراد والمجتمعات اتخاذ خيارات اقتصادية؟",
+        "options": {
+          "A": "لأن جميع السلع غير محدودة",
+          "B": "لأن الموارد محدودة بينما الاحتياجات والرغبات كثيرة",
+          "C": "لأن المال ليس له أي فائدة",
+          "D": "لأن الإنتاج مجاني دائمًا"
+        },
+        "explanation": "تجبر الندرة الأفراد والمجتمعات على اختيار كيفية استخدام مواردهم المتاحة."
+      },
+      "zh-CN": {
+        "question": "为什么个人和社会必须做出经济选择？",
+        "options": {
+          "A": "因为所有商品都是无限的",
+          "B": "因为资源有限，而需求和愿望很多",
+          "C": "因为金钱毫无用处",
+          "D": "因为生产总是免费的"
+        },
+        "explanation": "资源稀缺迫使个人和社会选择如何使用现有资源。"
+      }
+    }
+  }
+]
