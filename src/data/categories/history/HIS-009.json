@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "HIS-009-001",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle bataille de 490 av. J.-C. opposa les Athéniens aux Perses ?",
+        "options": {
+          "A": "Marathon",
+          "B": "Salamine",
+          "C": "Cannae",
+          "D": "Actium"
+        },
+        "explanation": "La bataille de Marathon fut une victoire athénienne contre les Perses."
+      },
+      "en": {
+        "question": "Which battle in 490 BCE pitted the Athenians against the Persians?",
+        "options": {
+          "A": "Marathon",
+          "B": "Salamis",
+          "C": "Cannae",
+          "D": "Actium"
+        },
+        "explanation": "The Battle of Marathon was an Athenian victory against the Persians."
+      },
+      "es": {
+        "question": "¿Qué batalla del 490 a. C. enfrentó a los atenienses contra los persas?",
+        "options": {
+          "A": "Maratón",
+          "B": "Salamina",
+          "C": "Cannas",
+          "D": "Accio"
+        },
+        "explanation": "La batalla de Maratón fue una victoria ateniense contra los persas."
+      },
+      "pt": {
+        "question": "Qual batalha de 490 a.C. colocou os atenienses contra os persas?",
+        "options": {
+          "A": "Maratona",
+          "B": "Salamina",
+          "C": "Canas",
+          "D": "Áccio"
+        },
+        "explanation": "A Batalha de Maratona foi uma vitória ateniense contra os persas."
+      },
+      "ht": {
+        "question": "Ki batay nan ane 490 anvan Jezi Kris ki te mete Atèn yo fas ak Pès yo?",
+        "options": {
+          "A": "Maraton",
+          "B": "Salamin",
+          "C": "Kann",
+          "D": "Aktiyòm"
+        },
+        "explanation": "Batay Maraton an te yon viktwa Atèn yo sou Pès yo."
+      },
+      "de": {
+        "question": "Welche Schlacht im Jahr 490 v. Chr. brachte die Athener den Persern entgegen?",
+        "options": {
+          "A": "Marathon",
+          "B": "Salamis",
+          "C": "Cannae",
+          "D": "Actium"
+        },
+        "explanation": "Die Schlacht bei Marathon war ein Sieg der Athener über die Perser."
+      },
+      "ar": {
+        "question": "أي معركة وقعت عام 490 قبل الميلاد بين الأثينيين والفرس؟",
+        "options": {
+          "A": "ماراثون",
+          "B": "سلاميس",
+          "C": "كاني",
+          "D": "أكتيوم"
+        },
+        "explanation": "كانت معركة ماراثون انتصاراً أثينياً على الفرس."
+      },
+      "zh-CN": {
+        "question": "公元前490年，雅典人与波斯人之间发生了哪场战役？",
+        "options": {
+          "A": "马拉松战役",
+          "B": "萨拉米斯战役",
+          "C": "坎尼战役",
+          "D": "亚克兴战役"
+        },
+        "explanation": "马拉松战役是雅典人战胜波斯人的一场战役。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-002",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel roi perse dirigea l'invasion de la Grèce en 480 av. J.-C. ?",
+        "options": {
+          "A": "Cyrus II",
+          "B": "Xerxès Ier",
+          "C": "Darius III",
+          "D": "Artaxerxès II"
+        },
+        "explanation": "Xerxès Ier conduisit la grande expédition perse contre la Grèce."
+      },
+      "en": {
+        "question": "Which Persian king led the invasion of Greece in 480 BCE?",
+        "options": {
+          "A": "Cyrus II",
+          "B": "Xerxes I",
+          "C": "Darius III",
+          "D": "Artaxerxes II"
+        },
+        "explanation": "Xerxes I led the major Persian expedition against Greece."
+      },
+      "es": {
+        "question": "¿Qué rey persa dirigió la invasión de Grecia en 480 a. C.?",
+        "options": {
+          "A": "Ciro II",
+          "B": "Jerjes I",
+          "C": "Darío III",
+          "D": "Artajerjes II"
+        },
+        "explanation": "Jerjes I dirigió la gran expedición persa contra Grecia."
+      },
+      "pt": {
+        "question": "Qual rei persa liderou a invasão da Grécia em 480 a.C.?",
+        "options": {
+          "A": "Ciro II",
+          "B": "Xerxes I",
+          "C": "Dario III",
+          "D": "Artaxerxes II"
+        },
+        "explanation": "Xerxes I liderou a grande expedição persa contra a Grécia."
+      },
+      "ht": {
+        "question": "Ki wa Pès ki te dirije envazyon Grès la nan ane 480 anvan Jezi Kris?",
+        "options": {
+          "A": "Siris II",
+          "B": "Ksèksès I",
+          "C": "Dariyis III",
+          "D": "Atakzèksès II"
+        },
+        "explanation": "Ksèksès I te dirije gwo ekspedisyon Pès la kont Grès."
+      },
+      "de": {
+        "question": "Welcher persische König führte 480 v. Chr. den Einmarsch in Griechenland an?",
+        "options": {
+          "A": "Kyros II.",
+          "B": "Xerxes I.",
+          "C": "Dareios III.",
+          "D": "Artaxerxes II."
+        },
+        "explanation": "Xerxes I. führte den großen persischen Feldzug gegen Griechenland."
+      },
+      "ar": {
+        "question": "أي ملك فارسي قاد غزو اليونان عام 480 قبل الميلاد؟",
+        "options": {
+          "A": "كورش الثاني",
+          "B": "خشايارشا الأول",
+          "C": "داريوس الثالث",
+          "D": "أرتحشستا الثاني"
+        },
+        "explanation": "قاد خشايارشا الأول الحملة الفارسية الكبرى ضد اليونان."
+      },
+      "zh-CN": {
+        "question": "公元前480年，哪位波斯国王率军入侵希腊？",
+        "options": {
+          "A": "居鲁士二世",
+          "B": "薛西斯一世",
+          "C": "大流士三世",
+          "D": "阿尔塔薛西斯二世"
+        },
+        "explanation": "薛西斯一世率领波斯大军远征希腊。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-003",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Dans quel détroit eut lieu la célèbre bataille navale de Salamine en 480 av. J.-C. ?",
+        "options": {
+          "A": "Bosphore",
+          "B": "Dardanelles",
+          "C": "Détroit de Salamine",
+          "D": "Gibraltar"
+        },
+        "explanation": "La bataille de Salamine se déroula dans les eaux proches de l'île de Salamine."
+      },
+      "en": {
+        "question": "In which strait did the famous naval Battle of Salamis take place in 480 BCE?",
+        "options": {
+          "A": "Bosphorus",
+          "B": "Dardanelles",
+          "C": "Strait of Salamis",
+          "D": "Gibraltar"
+        },
+        "explanation": "The Battle of Salamis took place in the waters near the island of Salamis."
+      },
+      "es": {
+        "question": "¿En qué estrecho tuvo lugar la famosa batalla naval de Salamina en 480 a. C.?",
+        "options": {
+          "A": "Bósforo",
+          "B": "Dardanelos",
+          "C": "Estrecho de Salamina",
+          "D": "Gibraltar"
+        },
+        "explanation": "La batalla de Salamina ocurrió en las aguas cercanas a la isla de Salamina."
+      },
+      "pt": {
+        "question": "Em que estreito ocorreu a famosa batalha naval de Salamina em 480 a.C.?",
+        "options": {
+          "A": "Bósforo",
+          "B": "Dardanelos",
+          "C": "Estreito de Salamina",
+          "D": "Gibraltar"
+        },
+        "explanation": "A batalha ocorreu nas águas próximas à ilha de Salamina."
+      },
+      "ht": {
+        "question": "Nan ki zòn lanmè pi popilè batay naval Salamin nan te fèt nan ane 480 anvan Jezi Kris?",
+        "options": {
+          "A": "Bosfò",
+          "B": "Dardànèl",
+          "C": "Detwa Salamin",
+          "D": "Gibraltar"
+        },
+        "explanation": "Batay Salamin nan te fèt nan dlo ki toupre zile Salamin nan."
+      },
+      "de": {
+        "question": "In welcher Meerenge fand 480 v. Chr. die berühmte Seeschlacht von Salamis statt?",
+        "options": {
+          "A": "Bosporus",
+          "B": "Dardanellen",
+          "C": "Meerenge von Salamis",
+          "D": "Gibraltar"
+        },
+        "explanation": "Die Schlacht fand in den Gewässern nahe der Insel Salamis statt."
+      },
+      "ar": {
+        "question": "في أي مضيق وقعت معركة سلاميس البحرية الشهيرة عام 480 قبل الميلاد؟",
+        "options": {
+          "A": "البوسفور",
+          "B": "الدردنيل",
+          "C": "مضيق سلاميس",
+          "D": "جبل طارق"
+        },
+        "explanation": "وقعت المعركة في المياه القريبة من جزيرة سلاميس."
+      },
+      "zh-CN": {
+        "question": "公元前480年著名的萨拉米斯海战发生在哪里？",
+        "options": {
+          "A": "博斯普鲁斯海峡",
+          "B": "达达尼尔海峡",
+          "C": "萨拉米斯岛附近海域",
+          "D": "直布罗陀海峡"
+        },
+        "explanation": "萨拉米斯海战发生在萨拉米斯岛附近的海域。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-004",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle bataille de 479 av. J.-C. mit fin à la principale invasion perse de la Grèce ?",
+        "options": {
+          "A": "Marathon",
+          "B": "Cannae",
+          "C": "Zama",
+          "D": "Platées"
+        },
+        "explanation": "La victoire grecque de Platées contribua à mettre fin à l'invasion perse."
+      },
+      "en": {
+        "question": "Which battle in 479 BCE helped end the main Persian invasion of Greece?",
+        "options": {
+          "A": "Marathon",
+          "B": "Cannae",
+          "C": "Zama",
+          "D": "Plataea"
+        },
+        "explanation": "The Greek victory at Plataea helped bring the Persian invasion to an end."
+      },
+      "es": {
+        "question": "¿Qué batalla del 479 a. C. ayudó a poner fin a la principal invasión persa de Grecia?",
+        "options": {
+          "A": "Maratón",
+          "B": "Cannas",
+          "C": "Zama",
+          "D": "Platea"
+        },
+        "explanation": "La victoria griega en Platea contribuyó al final de la invasión persa."
+      },
+      "pt": {
+        "question": "Qual batalha de 479 a.C. ajudou a encerrar a principal invasão persa da Grécia?",
+        "options": {
+          "A": "Maratona",
+          "B": "Canas",
+          "C": "Zama",
+          "D": "Plateia"
+        },
+        "explanation": "A vitória grega em Plateia contribuiu para o fim da invasão persa."
+      },
+      "ht": {
+        "question": "Ki batay nan ane 479 anvan Jezi Kris ki te ede mete fen nan gwo envazyon Pès la nan Grès?",
+        "options": {
+          "A": "Maraton",
+          "B": "Kann",
+          "C": "Zama",
+          "D": "Platè"
+        },
+        "explanation": "Viktwa Grèk yo nan Platè te ede mete fen nan envazyon Pès la."
+      },
+      "de": {
+        "question": "Welche Schlacht von 479 v. Chr. trug dazu bei, den großen persischen Einfall in Griechenland zu beenden?",
+        "options": {
+          "A": "Marathon",
+          "B": "Cannae",
+          "C": "Zama",
+          "D": "Plataiai"
+        },
+        "explanation": "Der griechische Sieg bei Plataiai trug zum Ende des persischen Einfalls bei."
+      },
+      "ar": {
+        "question": "أي معركة عام 479 قبل الميلاد ساعدت على إنهاء الغزو الفارسي الرئيسي لليونان؟",
+        "options": {
+          "A": "ماراثون",
+          "B": "كاني",
+          "C": "زاما",
+          "D": "بلاتيا"
+        },
+        "explanation": "ساهم انتصار اليونانيين في بلاتيا في إنهاء الغزو الفارسي."
+      },
+      "zh-CN": {
+        "question": "公元前479年的哪场战役帮助结束了波斯对希腊的主要入侵？",
+        "options": {
+          "A": "马拉松战役",
+          "B": "坎尼战役",
+          "C": "扎马战役",
+          "D": "普拉提亚战役"
+        },
+        "explanation": "希腊人在普拉提亚获胜，促使波斯入侵走向结束。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-005",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle guerre opposa Athènes et ses alliés à Sparte et à ses alliés entre 431 et 404 av. J.-C. ?",
+        "options": {
+          "A": "Guerre du Péloponnèse",
+          "B": "Guerre de Troie",
+          "C": "Guerre des Gaules",
+          "D": "Guerre sociale"
+        },
+        "explanation": "La guerre du Péloponnèse opposa les deux grandes puissances grecques et leurs alliés."
+      },
+      "en": {
+        "question": "Which war pitted Athens and its allies against Sparta and its allies from 431 to 404 BCE?",
+        "options": {
+          "A": "Peloponnesian War",
+          "B": "Trojan War",
+          "C": "Gallic Wars",
+          "D": "Social War"
+        },
+        "explanation": "The Peloponnesian War opposed the two major Greek powers and their allies."
+      },
+      "es": {
+        "question": "¿Qué guerra enfrentó a Atenas y sus aliados contra Esparta y sus aliados entre 431 y 404 a. C.?",
+        "options": {
+          "A": "Guerra del Peloponeso",
+          "B": "Guerra de Troya",
+          "C": "Guerras galas",
+          "D": "Guerra Social"
+        },
+        "explanation": "La guerra del Peloponeso enfrentó a las dos principales potencias griegas y sus aliados."
+      },
+      "pt": {
+        "question": "Qual guerra opôs Atenas e seus aliados a Esparta e seus aliados entre 431 e 404 a.C.?",
+        "options": {
+          "A": "Guerra do Peloponeso",
+          "B": "Guerra de Troia",
+          "C": "Guerras Gálicas",
+          "D": "Guerra Social"
+        },
+        "explanation": "A Guerra do Peloponeso opôs as duas principais potências gregas e seus aliados."
+      },
+      "ht": {
+        "question": "Ki lagè ki te opoze Atèn ak alye li yo kont Espat ak alye li yo ant 431 ak 404 anvan Jezi Kris?",
+        "options": {
+          "A": "Lagè Peloponèz la",
+          "B": "Lagè Twà a",
+          "C": "Lagè Gal yo",
+          "D": "Lagè Sosyal la"
+        },
+        "explanation": "Lagè Peloponèz la te opoze de pi gwo pisans grèk yo ak alye yo."
+      },
+      "de": {
+        "question": "Welcher Krieg brachte Athen und seine Verbündeten zwischen 431 und 404 v. Chr. gegen Sparta und dessen Verbündete?",
+        "options": {
+          "A": "Peloponnesischer Krieg",
+          "B": "Trojanischer Krieg",
+          "C": "Gallischer Krieg",
+          "D": "Bundesgenossenkrieg"
+        },
+        "explanation": "Der Peloponnesische Krieg stellte die beiden großen griechischen Mächte und ihre Verbündeten gegeneinander."
+      },
+      "ar": {
+        "question": "أي حرب واجهت أثينا وحلفاءها ضد إسبرطة وحلفائها بين عامي 431 و404 قبل الميلاد؟",
+        "options": {
+          "A": "الحرب البيلوبونيسية",
+          "B": "حرب طروادة",
+          "C": "حروب الغال",
+          "D": "الحرب الاجتماعية"
+        },
+        "explanation": "واجهت الحرب البيلوبونيسية القوتين اليونانيتين الكبريين وحلفاءهما."
+      },
+      "zh-CN": {
+        "question": "公元前431年至前404年，雅典及其盟友与斯巴达及其盟友之间的战争叫什么？",
+        "options": {
+          "A": "伯罗奔尼撒战争",
+          "B": "特洛伊战争",
+          "C": "高卢战争",
+          "D": "同盟者战争"
+        },
+        "explanation": "伯罗奔尼撒战争是古希腊两大势力及其盟友之间的冲突。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-006",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel historien grec est connu pour avoir raconté la guerre du Péloponnèse ?",
+        "options": {
+          "A": "Hérodote",
+          "B": "Thucydide",
+          "C": "Plutarque",
+          "D": "Xénophon"
+        },
+        "explanation": "Thucydide est l'auteur de l'Histoire de la guerre du Péloponnèse."
+      },
+      "en": {
+        "question": "Which Greek historian is known for writing about the Peloponnesian War?",
+        "options": {
+          "A": "Herodotus",
+          "B": "Thucydides",
+          "C": "Plutarch",
+          "D": "Xenophon"
+        },
+        "explanation": "Thucydides wrote the History of the Peloponnesian War."
+      },
+      "es": {
+        "question": "¿Qué historiador griego es conocido por narrar la guerra del Peloponeso?",
+        "options": {
+          "A": "Heródoto",
+          "B": "Tucídides",
+          "C": "Plutarco",
+          "D": "Jenofonte"
+        },
+        "explanation": "Tucídides escribió la Historia de la guerra del Peloponeso."
+      },
+      "pt": {
+        "question": "Qual historiador grego é conhecido por narrar a Guerra do Peloponeso?",
+        "options": {
+          "A": "Heródoto",
+          "B": "Tucídides",
+          "C": "Plutarco",
+          "D": "Xenofonte"
+        },
+        "explanation": "Tucídides escreveu a História da Guerra do Peloponeso."
+      },
+      "ht": {
+        "question": "Ki istoryen grèk ki pi popilè pou rakonte Lagè Peloponèz la?",
+        "options": {
+          "A": "Ewodòt",
+          "B": "Tisidid",
+          "C": "Plitak",
+          "D": "Ksenofòn"
+        },
+        "explanation": "Tisidid te ekri Istwa Lagè Peloponèz la."
+      },
+      "de": {
+        "question": "Welcher griechische Historiker ist für seinen Bericht über den Peloponnesischen Krieg bekannt?",
+        "options": {
+          "A": "Herodot",
+          "B": "Thukydides",
+          "C": "Plutarch",
+          "D": "Xenophon"
+        },
+        "explanation": "Thukydides verfasste die Geschichte des Peloponnesischen Krieges."
+      },
+      "ar": {
+        "question": "أي مؤرخ يوناني اشتهر بكتابة تاريخ الحرب البيلوبونيسية؟",
+        "options": {
+          "A": "هيرودوت",
+          "B": "ثوسيديديس",
+          "C": "بلوتارخ",
+          "D": "زينوفون"
+        },
+        "explanation": "كتب ثوسيديديس تاريخ الحرب البيلوبونيسية."
+      },
+      "zh-CN": {
+        "question": "哪位希腊历史学家以记述伯罗奔尼撒战争而闻名？",
+        "options": {
+          "A": "希罗多德",
+          "B": "修昔底德",
+          "C": "普鲁塔克",
+          "D": "色诺芬"
+        },
+        "explanation": "修昔底德撰写了《伯罗奔尼撒战争史》。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-007",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel roi de Macédoine conquit l'Empire perse au IVe siècle av. J.-C. ?",
+        "options": {
+          "A": "Philippe II",
+          "B": "Antigone",
+          "C": "Alexandre le Grand",
+          "D": "Ptolémée Ier"
+        },
+        "explanation": "Alexandre le Grand renversa l'Empire achéménide et étendit son pouvoir jusqu'en Asie."
+      },
+      "en": {
+        "question": "Which Macedonian king conquered the Persian Empire in the fourth century BCE?",
+        "options": {
+          "A": "Philip II",
+          "B": "Antigonus",
+          "C": "Alexander the Great",
+          "D": "Ptolemy I"
+        },
+        "explanation": "Alexander the Great defeated the Achaemenid Empire and expanded his rule into Asia."
+      },
+      "es": {
+        "question": "¿Qué rey de Macedonia conquistó el Imperio persa en el siglo IV a. C.?",
+        "options": {
+          "A": "Filipo II",
+          "B": "Antígono",
+          "C": "Alejandro Magno",
+          "D": "Ptolomeo I"
+        },
+        "explanation": "Alejandro Magno derrotó al Imperio aqueménida y extendió su dominio por Asia."
+      },
+      "pt": {
+        "question": "Qual rei da Macedônia conquistou o Império Persa no século IV a.C.?",
+        "options": {
+          "A": "Filipe II",
+          "B": "Antígono",
+          "C": "Alexandre, o Grande",
+          "D": "Ptolomeu I"
+        },
+        "explanation": "Alexandre, o Grande, derrotou o Império Aquemênida e expandiu seu domínio pela Ásia."
+      },
+      "ht": {
+        "question": "Ki wa Masedwàn ki te konkeri Anpi Pès la nan katriyèm syèk anvan Jezi Kris?",
+        "options": {
+          "A": "Filip II",
+          "B": "Antigòn",
+          "C": "Aleksann Legran",
+          "D": "Ptoleme I"
+        },
+        "explanation": "Aleksann Legran te bat Anpi Akemenid la epi li te elaji pouvwa li nan Azi."
+      },
+      "de": {
+        "question": "Welcher makedonische König eroberte im vierten Jahrhundert v. Chr. das Perserreich?",
+        "options": {
+          "A": "Philipp II.",
+          "B": "Antigonos",
+          "C": "Alexander der Große",
+          "D": "Ptolemaios I."
+        },
+        "explanation": "Alexander der Große besiegte das Achämenidenreich und weitete seine Herrschaft nach Asien aus."
+      },
+      "ar": {
+        "question": "أي ملك مقدوني فتح الإمبراطورية الفارسية في القرن الرابع قبل الميلاد؟",
+        "options": {
+          "A": "فيليب الثاني",
+          "B": "أنتيغونوس",
+          "C": "الإسكندر الأكبر",
+          "D": "بطليموس الأول"
+        },
+        "explanation": "هزم الإسكندر الأكبر الإمبراطورية الأخمينية ووسع حكمه في آسيا."
+      },
+      "zh-CN": {
+        "question": "公元前4世纪，哪位马其顿国王征服了波斯帝国？",
+        "options": {
+          "A": "腓力二世",
+          "B": "安提柯",
+          "C": "亚历山大大帝",
+          "D": "托勒密一世"
+        },
+        "explanation": "亚历山大大帝击败了阿契美尼德王朝，并将势力扩展到亚洲。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-008",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle bataille de 331 av. J.-C. fut une victoire décisive d'Alexandre sur Darius III ?",
+        "options": {
+          "A": "Marathon",
+          "B": "Zama",
+          "C": "Salamine",
+          "D": "Gaugamèles"
+        },
+        "explanation": "La bataille de Gaugamèles permit à Alexandre de prendre l'avantage décisif sur les Perses."
+      },
+      "en": {
+        "question": "Which battle in 331 BCE was a decisive victory for Alexander over Darius III?",
+        "options": {
+          "A": "Marathon",
+          "B": "Zama",
+          "C": "Salamis",
+          "D": "Gaugamela"
+        },
+        "explanation": "The Battle of Gaugamela gave Alexander a decisive advantage over the Persians."
+      },
+      "es": {
+        "question": "¿Qué batalla del 331 a. C. fue una victoria decisiva de Alejandro sobre Darío III?",
+        "options": {
+          "A": "Maratón",
+          "B": "Zama",
+          "C": "Salamina",
+          "D": "Gaugamela"
+        },
+        "explanation": "La batalla de Gaugamela dio a Alejandro una ventaja decisiva sobre los persas."
+      },
+      "pt": {
+        "question": "Qual batalha de 331 a.C. foi uma vitória decisiva de Alexandre sobre Dario III?",
+        "options": {
+          "A": "Maratona",
+          "B": "Zama",
+          "C": "Salamina",
+          "D": "Gaugamela"
+        },
+        "explanation": "A batalha de Gaugamela deu a Alexandre uma vantagem decisiva sobre os persas."
+      },
+      "ht": {
+        "question": "Ki batay nan ane 331 anvan Jezi Kris ki te yon gwo viktwa Aleksann sou Dariyis III?",
+        "options": {
+          "A": "Maraton",
+          "B": "Zama",
+          "C": "Salamin",
+          "D": "Gawgamel"
+        },
+        "explanation": "Batay Gawgamel la te bay Aleksann yon avantaj desizif sou Pès yo."
+      },
+      "de": {
+        "question": "Welche Schlacht von 331 v. Chr. war ein entscheidender Sieg Alexanders über Dareios III.?",
+        "options": {
+          "A": "Marathon",
+          "B": "Zama",
+          "C": "Salamis",
+          "D": "Gaugamela"
+        },
+        "explanation": "Der Sieg bei Gaugamela verschaffte Alexander einen entscheidenden Vorteil gegenüber den Persern."
+      },
+      "ar": {
+        "question": "أي معركة عام 331 قبل الميلاد كانت انتصاراً حاسماً للإسكندر على داريوس الثالث؟",
+        "options": {
+          "A": "ماراثون",
+          "B": "زاما",
+          "C": "سلاميس",
+          "D": "غوغميلا"
+        },
+        "explanation": "منح انتصار غوغميلا الإسكندر أفضلية حاسمة على الفرس."
+      },
+      "zh-CN": {
+        "question": "公元前331年，亚历山大大帝在哪场战役中决定性地击败了大流士三世？",
+        "options": {
+          "A": "马拉松战役",
+          "B": "扎马战役",
+          "C": "萨拉米斯战役",
+          "D": "高加米拉战役"
+        },
+        "explanation": "高加米拉战役使亚历山大取得了对波斯人的决定性优势。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-009",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple d'Italie fut le principal adversaire de Rome lors des guerres samnites ?",
+        "options": {
+          "A": "Les Samnites",
+          "B": "Les Étrusques",
+          "C": "Les Grecs",
+          "D": "Les Ligures"
+        },
+        "explanation": "Les Samnites étaient un peuple d'Italie centrale qui affronta Rome lors de plusieurs guerres."
+      },
+      "en": {
+        "question": "Which Italian people were Rome's main opponents in the Samnite Wars?",
+        "options": {
+          "A": "The Samnites",
+          "B": "The Etruscans",
+          "C": "The Greeks",
+          "D": "The Ligurians"
+        },
+        "explanation": "The Samnites were a people of central Italy who fought Rome in several wars."
+      },
+      "es": {
+        "question": "¿Qué pueblo de Italia fue el principal adversario de Roma durante las guerras samnitas?",
+        "options": {
+          "A": "Los samnitas",
+          "B": "Los etruscos",
+          "C": "Los griegos",
+          "D": "Los ligures"
+        },
+        "explanation": "Los samnitas eran un pueblo de Italia central que combatió contra Roma en varias guerras."
+      },
+      "pt": {
+        "question": "Qual povo da Itália foi o principal adversário de Roma nas Guerras Samnitas?",
+        "options": {
+          "A": "Os samnitas",
+          "B": "Os etruscos",
+          "C": "Os gregos",
+          "D": "Os lígures"
+        },
+        "explanation": "Os samnitas eram um povo da Itália central que enfrentou Roma em várias guerras."
+      },
+      "ht": {
+        "question": "Ki pèp nan Itali ki te pi gwo advèsè Wòm pandan Lagè Samnit yo?",
+        "options": {
+          "A": "Samnit yo",
+          "B": "Etwisk yo",
+          "C": "Grèk yo",
+          "D": "Ligur yo"
+        },
+        "explanation": "Samnit yo se te yon pèp nan mitan Itali ki te fè plizyè lagè kont Wòm."
+      },
+      "de": {
+        "question": "Welches Volk Italiens war Roms wichtigster Gegner in den Samnitenkriegen?",
+        "options": {
+          "A": "Die Samniten",
+          "B": "Die Etrusker",
+          "C": "Die Griechen",
+          "D": "Die Ligurer"
+        },
+        "explanation": "Die Samniten lebten in Mittelitalien und führten mehrere Kriege gegen Rom."
+      },
+      "ar": {
+        "question": "أي شعب في إيطاليا كان الخصم الرئيسي لروما خلال الحروب السامنية؟",
+        "options": {
+          "A": "السامنيون",
+          "B": "الإتروسكان",
+          "C": "اليونانيون",
+          "D": "الليغوريون"
+        },
+        "explanation": "كان السامنيون شعباً من وسط إيطاليا خاض عدة حروب ضد روما."
+      },
+      "zh-CN": {
+        "question": "在萨莫奈战争中，罗马的主要对手是哪一个意大利民族？",
+        "options": {
+          "A": "萨莫奈人",
+          "B": "伊特鲁里亚人",
+          "C": "希腊人",
+          "D": "利古里亚人"
+        },
+        "explanation": "萨莫奈人居住在意大利中部，曾多次与罗马交战。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-010",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel général carthaginois traversa les Alpes avec son armée pendant la deuxième guerre punique ?",
+        "options": {
+          "A": "Hasdrubal",
+          "B": "Hannibal",
+          "C": "Hamilcar",
+          "D": "Magon"
+        },
+        "explanation": "Hannibal est célèbre pour avoir traversé les Alpes afin d'attaquer les Romains en Italie."
+      },
+      "en": {
+        "question": "Which Carthaginian general crossed the Alps with his army during the Second Punic War?",
+        "options": {
+          "A": "Hasdrubal",
+          "B": "Hannibal",
+          "C": "Hamilcar",
+          "D": "Mago"
+        },
+        "explanation": "Hannibal is famous for crossing the Alps to attack the Romans in Italy."
+      },
+      "es": {
+        "question": "¿Qué general cartaginés cruzó los Alpes con su ejército durante la segunda guerra púnica?",
+        "options": {
+          "A": "Asdrúbal",
+          "B": "Aníbal",
+          "C": "Amílcar",
+          "D": "Magón"
+        },
+        "explanation": "Aníbal es famoso por cruzar los Alpes para atacar a los romanos en Italia."
+      },
+      "pt": {
+        "question": "Qual general cartaginês atravessou os Alpes com seu exército durante a Segunda Guerra Púnica?",
+        "options": {
+          "A": "Asdrúbal",
+          "B": "Aníbal",
+          "C": "Amílcar",
+          "D": "Magão"
+        },
+        "explanation": "Aníbal ficou famoso por atravessar os Alpes para atacar os romanos na Itália."
+      },
+      "ht": {
+        "question": "Ki jeneral Katag ki te travèse Alp yo ak lame li pandan Dezyèm Lagè Pinik la?",
+        "options": {
+          "A": "Asdribal",
+          "B": "Anibal",
+          "C": "Amilkar",
+          "D": "Magon"
+        },
+        "explanation": "Anibal te vin popilè paske li te travèse Alp yo pou atake Women yo nan Itali."
+      },
+      "de": {
+        "question": "Welcher karthagische Feldherr überquerte während des Zweiten Punischen Krieges mit seinem Heer die Alpen?",
+        "options": {
+          "A": "Hasdrubal",
+          "B": "Hannibal",
+          "C": "Hamilkar",
+          "D": "Mago"
+        },
+        "explanation": "Hannibal ist für die Überquerung der Alpen bekannt, um die Römer in Italien anzugreifen."
+      },
+      "ar": {
+        "question": "أي قائد قرطاجي عبر جبال الألب بجيشه خلال الحرب البونيقية الثانية؟",
+        "options": {
+          "A": "صدربعل",
+          "B": "حنبعل",
+          "C": "حملقار",
+          "D": "ماجو"
+        },
+        "explanation": "اشتهر حنبعل بعبور جبال الألب لمهاجمة الرومان في إيطاليا."
+      },
+      "zh-CN": {
+        "question": "第二次布匿战争期间，哪位迦太基将领率军翻越了阿尔卑斯山？",
+        "options": {
+          "A": "哈斯德鲁巴",
+          "B": "汉尼拔",
+          "C": "哈米尔卡",
+          "D": "马戈"
+        },
+        "explanation": "汉尼拔因翻越阿尔卑斯山进攻意大利的罗马人而闻名。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-011",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle bataille de 216 av. J.-C. est célèbre pour la victoire d'Hannibal sur les Romains ?",
+        "options": {
+          "A": "Zama",
+          "B": "Pydna",
+          "C": "Cannae",
+          "D": "Actium"
+        },
+        "explanation": "La bataille de Cannae fut une grande victoire carthaginoise pendant la deuxième guerre punique."
+      },
+      "en": {
+        "question": "Which battle in 216 BCE is famous for Hannibal's victory over the Romans?",
+        "options": {
+          "A": "Zama",
+          "B": "Pydna",
+          "C": "Cannae",
+          "D": "Actium"
+        },
+        "explanation": "The Battle of Cannae was a major Carthaginian victory during the Second Punic War."
+      },
+      "es": {
+        "question": "¿Qué batalla del 216 a. C. es famosa por la victoria de Aníbal sobre los romanos?",
+        "options": {
+          "A": "Zama",
+          "B": "Pidna",
+          "C": "Cannas",
+          "D": "Accio"
+        },
+        "explanation": "La batalla de Cannas fue una gran victoria cartaginesa durante la segunda guerra púnica."
+      },
+      "pt": {
+        "question": "Qual batalha de 216 a.C. é famosa pela vitória de Aníbal sobre os romanos?",
+        "options": {
+          "A": "Zama",
+          "B": "Pidna",
+          "C": "Canas",
+          "D": "Áccio"
+        },
+        "explanation": "A batalha de Canas foi uma grande vitória cartaginesa durante a Segunda Guerra Púnica."
+      },
+      "ht": {
+        "question": "Ki batay nan ane 216 anvan Jezi Kris ki pi popilè pou viktwa Anibal sou Women yo?",
+        "options": {
+          "A": "Zama",
+          "B": "Pidna",
+          "C": "Kann",
+          "D": "Aktiyòm"
+        },
+        "explanation": "Batay Kann nan te yon gwo viktwa Katag pandan Dezyèm Lagè Pinik la."
+      },
+      "de": {
+        "question": "Welche Schlacht von 216 v. Chr. ist für Hannibals Sieg über die Römer bekannt?",
+        "options": {
+          "A": "Zama",
+          "B": "Pydna",
+          "C": "Cannae",
+          "D": "Actium"
+        },
+        "explanation": "Die Schlacht von Cannae war ein großer karthagischer Sieg im Zweiten Punischen Krieg."
+      },
+      "ar": {
+        "question": "أي معركة عام 216 قبل الميلاد اشتهرت بانتصار حنبعل على الرومان؟",
+        "options": {
+          "A": "زاما",
+          "B": "بيدنا",
+          "C": "كاني",
+          "D": "أكتيوم"
+        },
+        "explanation": "كانت معركة كاني انتصاراً قرطاجياً كبيراً خلال الحرب البونيقية الثانية."
+      },
+      "zh-CN": {
+        "question": "公元前216年，汉尼拔在哪场战役中击败了罗马人？",
+        "options": {
+          "A": "扎马战役",
+          "B": "皮德纳战役",
+          "C": "坎尼战役",
+          "D": "亚克兴战役"
+        },
+        "explanation": "坎尼战役是第二次布匿战争期间迦太基的一场重大胜利。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-012",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle bataille de 202 av. J.-C. marqua la défaite d'Hannibal face à Scipion l'Africain ?",
+        "options": {
+          "A": "Cannae",
+          "B": "Marathon",
+          "C": "Philippes",
+          "D": "Zama"
+        },
+        "explanation": "À Zama, Scipion l'Africain remporta une victoire décisive contre Hannibal."
+      },
+      "en": {
+        "question": "Which battle in 202 BCE marked Hannibal's defeat by Scipio Africanus?",
+        "options": {
+          "A": "Cannae",
+          "B": "Marathon",
+          "C": "Philippi",
+          "D": "Zama"
+        },
+        "explanation": "At Zama, Scipio Africanus won a decisive victory against Hannibal."
+      },
+      "es": {
+        "question": "¿Qué batalla del 202 a. C. marcó la derrota de Aníbal frente a Escipión el Africano?",
+        "options": {
+          "A": "Cannas",
+          "B": "Maratón",
+          "C": "Filipos",
+          "D": "Zama"
+        },
+        "explanation": "En Zama, Escipión el Africano obtuvo una victoria decisiva contra Aníbal."
+      },
+      "pt": {
+        "question": "Qual batalha de 202 a.C. marcou a derrota de Aníbal diante de Cipião Africano?",
+        "options": {
+          "A": "Canas",
+          "B": "Maratona",
+          "C": "Filipos",
+          "D": "Zama"
+        },
+        "explanation": "Em Zama, Cipião Africano conquistou uma vitória decisiva contra Aníbal."
+      },
+      "ht": {
+        "question": "Ki batay nan ane 202 anvan Jezi Kris ki te make defèt Anibal devan Sisyon Afriken an?",
+        "options": {
+          "A": "Kann",
+          "B": "Maraton",
+          "C": "Filip",
+          "D": "Zama"
+        },
+        "explanation": "Nan Zama, Sisyon Afriken an te genyen yon viktwa desizif kont Anibal."
+      },
+      "de": {
+        "question": "Welche Schlacht von 202 v. Chr. führte zur Niederlage Hannibals gegen Scipio Africanus?",
+        "options": {
+          "A": "Cannae",
+          "B": "Marathon",
+          "C": "Philippi",
+          "D": "Zama"
+        },
+        "explanation": "Bei Zama errang Scipio Africanus einen entscheidenden Sieg über Hannibal."
+      },
+      "ar": {
+        "question": "أي معركة عام 202 قبل الميلاد شهدت هزيمة حنبعل أمام سكيبيو الإفريقي؟",
+        "options": {
+          "A": "كاني",
+          "B": "ماراثون",
+          "C": "فيليبي",
+          "D": "زاما"
+        },
+        "explanation": "حقق سكيبيو الإفريقي في زاما انتصاراً حاسماً على حنبعل."
+      },
+      "zh-CN": {
+        "question": "公元前202年，哪场战役标志着汉尼拔被大西庇阿击败？",
+        "options": {
+          "A": "坎尼战役",
+          "B": "马拉松战役",
+          "C": "腓立比战役",
+          "D": "扎马战役"
+        },
+        "explanation": "大西庇阿在扎马战役中决定性地击败了汉尼拔。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-013",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Comment appelle-t-on les guerres menées par Rome contre Carthage ?",
+        "options": {
+          "A": "Guerres puniques",
+          "B": "Guerres médiques",
+          "C": "Guerres samnites",
+          "D": "Guerres civiles"
+        },
+        "explanation": "Les trois guerres puniques opposèrent Rome et Carthage entre 264 et 146 av. J.-C."
+      },
+      "en": {
+        "question": "What is the name given to the wars fought between Rome and Carthage?",
+        "options": {
+          "A": "Punic Wars",
+          "B": "Greco-Persian Wars",
+          "C": "Samnite Wars",
+          "D": "Civil Wars"
+        },
+        "explanation": "The three Punic Wars were fought between Rome and Carthage from 264 to 146 BCE."
+      },
+      "es": {
+        "question": "¿Cómo se llaman las guerras entre Roma y Cartago?",
+        "options": {
+          "A": "Guerras púnicas",
+          "B": "Guerras médicas",
+          "C": "Guerras samnitas",
+          "D": "Guerras civiles"
+        },
+        "explanation": "Las tres guerras púnicas enfrentaron a Roma y Cartago entre 264 y 146 a. C."
+      },
+      "pt": {
+        "question": "Como são chamadas as guerras travadas entre Roma e Cartago?",
+        "options": {
+          "A": "Guerras Púnicas",
+          "B": "Guerras Médicas",
+          "C": "Guerras Samnitas",
+          "D": "Guerras Civis"
+        },
+        "explanation": "As três Guerras Púnicas opuseram Roma e Cartago entre 264 e 146 a.C."
+      },
+      "ht": {
+        "question": "Ki non yo bay lagè ki te fèt ant Wòm ak Katag yo?",
+        "options": {
+          "A": "Lagè Pinik yo",
+          "B": "Lagè Med yo",
+          "C": "Lagè Samnit yo",
+          "D": "Lagè Sivil yo"
+        },
+        "explanation": "Twa Lagè Pinik yo te opoze Wòm ak Katag ant 264 ak 146 anvan Jezi Kris."
+      },
+      "de": {
+        "question": "Wie nennt man die Kriege zwischen Rom und Karthago?",
+        "options": {
+          "A": "Punische Kriege",
+          "B": "Perserkriege",
+          "C": "Samnitenkriege",
+          "D": "Bürgerkriege"
+        },
+        "explanation": "Die drei Punischen Kriege fanden zwischen Rom und Karthago von 264 bis 146 v. Chr. statt."
+      },
+      "ar": {
+        "question": "ما الاسم الذي يُطلق على الحروب التي خاضتها روما ضد قرطاج؟",
+        "options": {
+          "A": "الحروب البونيقية",
+          "B": "الحروب الفارسية",
+          "C": "الحروب السامنية",
+          "D": "الحروب الأهلية"
+        },
+        "explanation": "دارت الحروب البونيقية الثلاث بين روما وقرطاج من 264 إلى 146 قبل الميلاد."
+      },
+      "zh-CN": {
+        "question": "罗马与迦太基之间的战争被称为什么？",
+        "options": {
+          "A": "布匿战争",
+          "B": "希波战争",
+          "C": "萨莫奈战争",
+          "D": "内战"
+        },
+        "explanation": "三次布匿战争发生于公元前264年至前146年之间。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-014",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple gaulois fut vaincu par Jules César lors du siège d'Alésia en 52 av. J.-C. ?",
+        "options": {
+          "A": "Les Éduens",
+          "B": "Les forces de Vercingétorix",
+          "C": "Les Wisigoths",
+          "D": "Les Huns"
+        },
+        "explanation": "Vercingétorix dirigeait une coalition gauloise qui se rendit à César après le siège d'Alésia."
+      },
+      "en": {
+        "question": "Which Gallic forces were defeated by Julius Caesar at the siege of Alesia in 52 BCE?",
+        "options": {
+          "A": "The Aedui",
+          "B": "The forces of Vercingetorix",
+          "C": "The Visigoths",
+          "D": "The Huns"
+        },
+        "explanation": "Vercingetorix led a Gallic coalition that surrendered to Caesar after the siege of Alesia."
+      },
+      "es": {
+        "question": "¿Qué fuerzas galas fueron derrotadas por Julio César en el asedio de Alesia en 52 a. C.?",
+        "options": {
+          "A": "Los eduos",
+          "B": "Las fuerzas de Vercingétorix",
+          "C": "Los visigodos",
+          "D": "Los hunos"
+        },
+        "explanation": "Vercingétorix dirigió una coalición gala que se rindió ante César tras el asedio de Alesia."
+      },
+      "pt": {
+        "question": "Quais forças gaulesas foram derrotadas por Júlio César no cerco de Alésia em 52 a.C.?",
+        "options": {
+          "A": "Os éduos",
+          "B": "As forças de Vercingetórix",
+          "C": "Os visigodos",
+          "D": "Os hunos"
+        },
+        "explanation": "Vercingetórix liderou uma coalizão gaulesa que se rendeu a César após o cerco de Alésia."
+      },
+      "ht": {
+        "question": "Ki fòs Gal Jil Seza te bat pandan syèj Alèzi a nan ane 52 anvan Jezi Kris?",
+        "options": {
+          "A": "Ediyen yo",
+          "B": "Fòs Vèsenjètoriks yo",
+          "C": "Vizigòt yo",
+          "D": "En yo"
+        },
+        "explanation": "Vèsenjètoriks te dirije yon kowalisyon Gal ki te rann tèt li bay Seza apre syèj Alèzi a."
+      },
+      "de": {
+        "question": "Welche gallischen Kräfte besiegte Julius Caesar bei der Belagerung von Alesia im Jahr 52 v. Chr.?",
+        "options": {
+          "A": "Die Aeduer",
+          "B": "Die Truppen des Vercingetorix",
+          "C": "Die Westgoten",
+          "D": "Die Hunnen"
+        },
+        "explanation": "Vercingetorix führte eine gallische Koalition an, die sich nach der Belagerung von Alesia Caesar ergab."
+      },
+      "ar": {
+        "question": "أي قوات غالية هزمها يوليوس قيصر في حصار أليسيا عام 52 قبل الميلاد؟",
+        "options": {
+          "A": "الإيدويون",
+          "B": "قوات فرسن جتريكس",
+          "C": "القوط الغربيون",
+          "D": "الهون"
+        },
+        "explanation": "قاد فرسن جتريكس تحالفاً غالياً استسلم لقيصر بعد حصار أليسيا."
+      },
+      "zh-CN": {
+        "question": "公元前52年，尤利乌斯·恺撒在阿莱西亚围城战中击败了哪支高卢力量？",
+        "options": {
+          "A": "埃杜伊人",
+          "B": "维钦托利的军队",
+          "C": "西哥特人",
+          "D": "匈人"
+        },
+        "explanation": "维钦托利领导高卢联盟，在阿莱西亚围城战后向恺撒投降。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-015",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel événement de 49 av. J.-C. marqua le début de la guerre civile entre Jules César et ses adversaires ?",
+        "options": {
+          "A": "La bataille de Zama",
+          "B": "La prise de Carthage",
+          "C": "Le franchissement du Rubicon",
+          "D": "La bataille de Marathon"
+        },
+        "explanation": "Le franchissement du Rubicon par César déclencha une guerre civile romaine."
+      },
+      "en": {
+        "question": "Which event in 49 BCE marked the beginning of the civil war between Julius Caesar and his opponents?",
+        "options": {
+          "A": "Battle of Zama",
+          "B": "Fall of Carthage",
+          "C": "Crossing the Rubicon",
+          "D": "Battle of Marathon"
+        },
+        "explanation": "Caesar's crossing of the Rubicon triggered a Roman civil war."
+      },
+      "es": {
+        "question": "¿Qué acontecimiento del 49 a. C. marcó el inicio de la guerra civil entre Julio César y sus adversarios?",
+        "options": {
+          "A": "Batalla de Zama",
+          "B": "Caída de Cartago",
+          "C": "Cruce del Rubicón",
+          "D": "Batalla de Maratón"
+        },
+        "explanation": "El cruce del Rubicón por César desencadenó una guerra civil romana."
+      },
+      "pt": {
+        "question": "Qual acontecimento de 49 a.C. marcou o início da guerra civil entre Júlio César e seus adversários?",
+        "options": {
+          "A": "Batalha de Zama",
+          "B": "Queda de Cartago",
+          "C": "Travessia do Rubicão",
+          "D": "Batalha de Maratona"
+        },
+        "explanation": "A travessia do Rubicão por César desencadeou uma guerra civil romana."
+      },
+      "ht": {
+        "question": "Ki evènman nan ane 49 anvan Jezi Kris ki te make kòmansman lagè sivil ant Jil Seza ak advèsè li yo?",
+        "options": {
+          "A": "Batay Zama",
+          "B": "Tonbe Katag",
+          "C": "Travèse Rivyè Rubikon an",
+          "D": "Batay Maraton"
+        },
+        "explanation": "Lè Seza te travèse Rubikon an, sa te deklanche yon lagè sivil nan Wòm."
+      },
+      "de": {
+        "question": "Welches Ereignis im Jahr 49 v. Chr. markierte den Beginn des Bürgerkriegs zwischen Julius Caesar und seinen Gegnern?",
+        "options": {
+          "A": "Schlacht von Zama",
+          "B": "Fall Karthagos",
+          "C": "Überschreitung des Rubikon",
+          "D": "Schlacht von Marathon"
+        },
+        "explanation": "Caesars Überschreitung des Rubikon löste einen römischen Bürgerkrieg aus."
+      },
+      "ar": {
+        "question": "أي حدث عام 49 قبل الميلاد مثّل بداية الحرب الأهلية بين يوليوس قيصر وخصومه؟",
+        "options": {
+          "A": "معركة زاما",
+          "B": "سقوط قرطاج",
+          "C": "عبور نهر روبيكون",
+          "D": "معركة ماراثون"
+        },
+        "explanation": "أدى عبور قيصر لنهر روبيكون إلى اندلاع حرب أهلية رومانية."
+      },
+      "zh-CN": {
+        "question": "公元前49年，尤利乌斯·恺撒与其对手之间的内战因哪一事件而开始？",
+        "options": {
+          "A": "扎马战役",
+          "B": "迦太基陷落",
+          "C": "渡过卢比孔河",
+          "D": "马拉松战役"
+        },
+        "explanation": "恺撒渡过卢比孔河，引发了罗马内战。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-016",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle bataille navale de 31 av. J.-C. opposa Octave aux forces de Marc Antoine et Cléopâtre ?",
+        "options": {
+          "A": "Salamine",
+          "B": "Mylae",
+          "C": "Cannae",
+          "D": "Actium"
+        },
+        "explanation": "La bataille d'Actium fut une victoire d'Octave qui contribua à la fin de la République romaine."
+      },
+      "en": {
+        "question": "Which naval battle in 31 BCE pitted Octavian against the forces of Mark Antony and Cleopatra?",
+        "options": {
+          "A": "Salamis",
+          "B": "Mylae",
+          "C": "Cannae",
+          "D": "Actium"
+        },
+        "explanation": "The Battle of Actium was an Octavian victory that helped bring the Roman Republic to an end."
+      },
+      "es": {
+        "question": "¿Qué batalla naval del 31 a. C. enfrentó a Octavio contra las fuerzas de Marco Antonio y Cleopatra?",
+        "options": {
+          "A": "Salamina",
+          "B": "Milae",
+          "C": "Cannas",
+          "D": "Accio"
+        },
+        "explanation": "La batalla de Accio fue una victoria de Octavio que contribuyó al fin de la República romana."
+      },
+      "pt": {
+        "question": "Qual batalha naval de 31 a.C. opôs Otaviano às forças de Marco Antônio e Cleópatra?",
+        "options": {
+          "A": "Salamina",
+          "B": "Mílae",
+          "C": "Canas",
+          "D": "Áccio"
+        },
+        "explanation": "A batalha de Áccio foi uma vitória de Otaviano que contribuiu para o fim da República Romana."
+      },
+      "ht": {
+        "question": "Ki batay naval nan ane 31 anvan Jezi Kris ki te opoze Oktav ak fòs Mak Antwàn ak Kleopat?",
+        "options": {
+          "A": "Salamin",
+          "B": "Mile",
+          "C": "Kann",
+          "D": "Aktiyòm"
+        },
+        "explanation": "Batay Aktiyòm nan te yon viktwa Oktav ki te kontribye nan fen Repiblik Women an."
+      },
+      "de": {
+        "question": "Welche Seeschlacht von 31 v. Chr. brachte Octavian gegen die Streitkräfte von Marcus Antonius und Kleopatra?",
+        "options": {
+          "A": "Salamis",
+          "B": "Mylae",
+          "C": "Cannae",
+          "D": "Actium"
+        },
+        "explanation": "Die Schlacht bei Actium war ein Sieg Octavians und trug zum Ende der römischen Republik bei."
+      },
+      "ar": {
+        "question": "أي معركة بحرية عام 31 قبل الميلاد واجه فيها أوكتافيان قوات مارك أنطونيو وكليوباترا؟",
+        "options": {
+          "A": "سلاميس",
+          "B": "ميلاي",
+          "C": "كاني",
+          "D": "أكتيوم"
+        },
+        "explanation": "كان انتصار أوكتافيان في أكتيوم عاملاً مهماً في نهاية الجمهورية الرومانية."
+      },
+      "zh-CN": {
+        "question": "公元前31年，屋大维与马克·安东尼和克娄巴特拉的军队在哪场海战中交锋？",
+        "options": {
+          "A": "萨拉米斯海战",
+          "B": "米莱海战",
+          "C": "坎尼战役",
+          "D": "亚克兴海战"
+        },
+        "explanation": "屋大维在亚克兴海战中获胜，这场胜利推动了罗马共和国的终结。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-017",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple venu d'Asie centrale est associé à Attila et à de grandes migrations en Europe au Ve siècle ?",
+        "options": {
+          "A": "Les Huns",
+          "B": "Les Phéniciens",
+          "C": "Les Perses",
+          "D": "Les Étrusques"
+        },
+        "explanation": "Les Huns, dirigés notamment par Attila, jouèrent un rôle important dans l'histoire de l'Europe au Ve siècle."
+      },
+      "en": {
+        "question": "Which people from Central Asia were associated with Attila and major migrations in Europe during the fifth century?",
+        "options": {
+          "A": "The Huns",
+          "B": "The Phoenicians",
+          "C": "The Persians",
+          "D": "The Etruscans"
+        },
+        "explanation": "The Huns, led by figures such as Attila, played an important role in fifth-century European history."
+      },
+      "es": {
+        "question": "¿Qué pueblo procedente de Asia Central se asocia con Atila y grandes migraciones en Europa durante el siglo V?",
+        "options": {
+          "A": "Los hunos",
+          "B": "Los fenicios",
+          "C": "Los persas",
+          "D": "Los etruscos"
+        },
+        "explanation": "Los hunos, dirigidos entre otros por Atila, tuvieron un papel importante en la Europa del siglo V."
+      },
+      "pt": {
+        "question": "Qual povo vindo da Ásia Central está associado a Átila e às grandes migrações na Europa no século V?",
+        "options": {
+          "A": "Os hunos",
+          "B": "Os fenícios",
+          "C": "Os persas",
+          "D": "Os etruscos"
+        },
+        "explanation": "Os hunos, liderados por figuras como Átila, tiveram papel importante na história europeia do século V."
+      },
+      "ht": {
+        "question": "Ki pèp ki soti nan Azi Santral ki asosye ak Atila ak gwo migrasyon ann Ewòp nan senkyèm syèk la?",
+        "options": {
+          "A": "En yo",
+          "B": "Fenisyen yo",
+          "C": "Pès yo",
+          "D": "Etwisk yo"
+        },
+        "explanation": "En yo, sitou anba direksyon Atila, te jwe yon gwo wòl nan istwa Ewòp nan senkyèm syèk la."
+      },
+      "de": {
+        "question": "Welches Volk aus Zentralasien wird mit Attila und großen Wanderungen in Europa im fünften Jahrhundert verbunden?",
+        "options": {
+          "A": "Die Hunnen",
+          "B": "Die Phönizier",
+          "C": "Die Perser",
+          "D": "Die Etrusker"
+        },
+        "explanation": "Die Hunnen unter Anführern wie Attila spielten im fünften Jahrhundert eine wichtige Rolle in Europa."
+      },
+      "ar": {
+        "question": "أي شعب قدم من آسيا الوسطى وارتبط بأتيلا والهجرات الكبرى في أوروبا خلال القرن الخامس؟",
+        "options": {
+          "A": "الهون",
+          "B": "الفينيقيون",
+          "C": "الفرس",
+          "D": "الإتروسكان"
+        },
+        "explanation": "لعب الهون بقيادة شخصيات مثل أتيلا دوراً مهماً في تاريخ أوروبا خلال القرن الخامس."
+      },
+      "zh-CN": {
+        "question": "公元5世纪，哪个来自中亚的民族与阿提拉及欧洲的大规模迁徙有关？",
+        "options": {
+          "A": "匈人",
+          "B": "腓尼基人",
+          "C": "波斯人",
+          "D": "伊特鲁里亚人"
+        },
+        "explanation": "匈人在阿提拉等领袖的带领下，对5世纪欧洲历史产生了重要影响。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-018",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle bataille de 451 opposa une coalition romaine et ses alliés aux Huns d'Attila en Gaule ?",
+        "options": {
+          "A": "Actium",
+          "B": "Champs Catalauniques",
+          "C": "Gaugamèles",
+          "D": "Zama"
+        },
+        "explanation": "La bataille des Champs Catalauniques fut un affrontement majeur entre les forces d'Attila et une coalition menée par Aetius."
+      },
+      "en": {
+        "question": "Which battle in 451 pitted a Roman coalition and its allies against Attila's Huns in Gaul?",
+        "options": {
+          "A": "Actium",
+          "B": "Catalaunian Plains",
+          "C": "Gaugamela",
+          "D": "Zama"
+        },
+        "explanation": "The Battle of the Catalaunian Plains was a major clash between Attila's forces and a coalition led by Aetius."
+      },
+      "es": {
+        "question": "¿Qué batalla del año 451 enfrentó en la Galia a una coalición romana y sus aliados contra los hunos de Atila?",
+        "options": {
+          "A": "Accio",
+          "B": "Campos Cataláunicos",
+          "C": "Gaugamela",
+          "D": "Zama"
+        },
+        "explanation": "La batalla de los Campos Cataláunicos enfrentó a las fuerzas de Atila con una coalición dirigida por Aecio."
+      },
+      "pt": {
+        "question": "Qual batalha de 451 opôs na Gália uma coalizão romana e seus aliados aos hunos de Átila?",
+        "options": {
+          "A": "Áccio",
+          "B": "Campos Cataláunicos",
+          "C": "Gaugamela",
+          "D": "Zama"
+        },
+        "explanation": "A batalha dos Campos Cataláunicos foi um grande confronto entre as forças de Átila e uma coalizão liderada por Aécio."
+      },
+      "ht": {
+        "question": "Ki batay nan ane 451 ki te opoze yon kowalisyon women ak alye li yo kont En Atila yo nan Gal?",
+        "options": {
+          "A": "Aktiyòm",
+          "B": "Plèn Katalaunik yo",
+          "C": "Gawgamel",
+          "D": "Zama"
+        },
+        "explanation": "Batay Plèn Katalaunik yo te yon gwo konfwontasyon ant fòs Atila yo ak yon kowalisyon Aesyis te dirije."
+      },
+      "de": {
+        "question": "Welche Schlacht von 451 brachte in Gallien ein römisches Bündnis gegen Attilas Hunnen?",
+        "options": {
+          "A": "Actium",
+          "B": "Katalaunische Felder",
+          "C": "Gaugamela",
+          "D": "Zama"
+        },
+        "explanation": "Die Schlacht auf den Katalaunischen Feldern war eine große Auseinandersetzung zwischen Attilas Truppen und einer von Aetius geführten Koalition."
+      },
+      "ar": {
+        "question": "أي معركة عام 451 واجه فيها تحالف روماني وحلفاؤه الهون بقيادة أتيلا في بلاد الغال؟",
+        "options": {
+          "A": "أكتيوم",
+          "B": "سهول كاتالونيا",
+          "C": "غوغميلا",
+          "D": "زاما"
+        },
+        "explanation": "كانت معركة سهول كاتالونيا مواجهة كبرى بين قوات أتيلا وتحالف قاده أيتيوس."
+      },
+      "zh-CN": {
+        "question": "公元451年，高卢地区哪场战役中罗马联盟及其盟友与阿提拉的匈人交战？",
+        "options": {
+          "A": "亚克兴战役",
+          "B": "卡塔劳尼亚平原战役",
+          "C": "高加米拉战役",
+          "D": "扎马战役"
+        },
+        "explanation": "卡塔劳尼亚平原战役是阿提拉军队与埃提乌斯领导的联盟之间的一场重大冲突。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-019",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel empereur romain affronta les Goths lors de la bataille d'Andrinople en 378 ?",
+        "options": {
+          "A": "Constantin Ier",
+          "B": "Théodose Ier",
+          "C": "Valens",
+          "D": "Auguste"
+        },
+        "explanation": "L'empereur Valens mourut lors de la défaite romaine à Andrinople."
+      },
+      "en": {
+        "question": "Which Roman emperor faced the Goths at the Battle of Adrianople in 378?",
+        "options": {
+          "A": "Constantine I",
+          "B": "Theodosius I",
+          "C": "Valens",
+          "D": "Augustus"
+        },
+        "explanation": "Emperor Valens died during the Roman defeat at Adrianople."
+      },
+      "es": {
+        "question": "¿Qué emperador romano se enfrentó a los godos en la batalla de Adrianópolis en 378?",
+        "options": {
+          "A": "Constantino I",
+          "B": "Teodosio I",
+          "C": "Valente",
+          "D": "Augusto"
+        },
+        "explanation": "El emperador Valente murió durante la derrota romana en Adrianópolis."
+      },
+      "pt": {
+        "question": "Qual imperador romano enfrentou os godos na Batalha de Adrianópolis em 378?",
+        "options": {
+          "A": "Constantino I",
+          "B": "Teodósio I",
+          "C": "Valente",
+          "D": "Augusto"
+        },
+        "explanation": "O imperador Valente morreu durante a derrota romana em Adrianópolis."
+      },
+      "ht": {
+        "question": "Ki anperè women ki te fè fas ak Got yo nan batay Adrianòp la nan ane 378?",
+        "options": {
+          "A": "Konstanten I",
+          "B": "Teodoz I",
+          "C": "Valans",
+          "D": "Ogist"
+        },
+        "explanation": "Anperè Valans te mouri pandan defèt Women yo nan Adrianòp."
+      },
+      "de": {
+        "question": "Welcher römische Kaiser kämpfte 378 in der Schlacht von Adrianopel gegen die Goten?",
+        "options": {
+          "A": "Konstantin I.",
+          "B": "Theodosius I.",
+          "C": "Valens",
+          "D": "Augustus"
+        },
+        "explanation": "Kaiser Valens starb während der römischen Niederlage bei Adrianopel."
+      },
+      "ar": {
+        "question": "أي إمبراطور روماني واجه القوط في معركة أدرنة عام 378؟",
+        "options": {
+          "A": "قسطنطين الأول",
+          "B": "ثيودوسيوس الأول",
+          "C": "فالنس",
+          "D": "أغسطس"
+        },
+        "explanation": "مات الإمبراطور فالنس خلال الهزيمة الرومانية في أدرنة."
+      },
+      "zh-CN": {
+        "question": "公元378年的阿德里安堡战役中，哪位罗马皇帝与哥特人交战？",
+        "options": {
+          "A": "君士坦丁一世",
+          "B": "狄奥多西一世",
+          "C": "瓦伦斯",
+          "D": "奥古斯都"
+        },
+        "explanation": "罗马军队在阿德里安堡战败，皇帝瓦伦斯也在战役中丧生。"
+      }
+    }
+  },
+  {
+    "id": "HIS-009-020",
+    "categoryId": "history",
+    "seriesId": "HIS-009",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "En quelle année l'Empire romain d'Occident prit-il traditionnellement fin, après la déposition de Romulus Augustule ?",
+        "options": {
+          "A": "330",
+          "B": "410",
+          "C": "455",
+          "D": "476"
+        },
+        "explanation": "La date conventionnelle de la fin de l'Empire romain d'Occident est 476, lorsque Romulus Augustule fut déposé."
+      },
+      "en": {
+        "question": "In which year is the Western Roman Empire traditionally considered to have ended, after Romulus Augustulus was deposed?",
+        "options": {
+          "A": "330",
+          "B": "410",
+          "C": "455",
+          "D": "476"
+        },
+        "explanation": "The conventional date for the end of the Western Roman Empire is 476, when Romulus Augustulus was deposed."
+      },
+      "es": {
+        "question": "¿En qué año se considera tradicionalmente que terminó el Imperio romano de Occidente tras la deposición de Rómulo Augústulo?",
+        "options": {
+          "A": "330",
+          "B": "410",
+          "C": "455",
+          "D": "476"
+        },
+        "explanation": "La fecha tradicional del fin del Imperio romano de Occidente es 476, cuando Rómulo Augústulo fue depuesto."
+      },
+      "pt": {
+        "question": "Em que ano se considera tradicionalmente que terminou o Império Romano do Ocidente, após a deposição de Rômulo Augústulo?",
+        "options": {
+          "A": "330",
+          "B": "410",
+          "C": "455",
+          "D": "476"
+        },
+        "explanation": "A data convencional do fim do Império Romano do Ocidente é 476, quando Rômulo Augústulo foi deposto."
+      },
+      "ht": {
+        "question": "Nan ki ane yo konsidere Anpi Women Lwès la te fini, apre yo te retire Romil Ogistil sou pouvwa?",
+        "options": {
+          "A": "330",
+          "B": "410",
+          "C": "455",
+          "D": "476"
+        },
+        "explanation": "Ane 476 se dat yo itilize tradisyonèlman pou fen Anpi Women Lwès la, lè yo te retire Romil Ogistil sou pouvwa."
+      },
+      "de": {
+        "question": "In welchem Jahr endete traditionell das Weströmische Reich nach der Absetzung von Romulus Augustulus?",
+        "options": {
+          "A": "330",
+          "B": "410",
+          "C": "455",
+          "D": "476"
+        },
+        "explanation": "Das traditionelle Enddatum des Weströmischen Reiches ist 476, als Romulus Augustulus abgesetzt wurde."
+      },
+      "ar": {
+        "question": "في أي عام يُؤرخ تقليدياً لنهاية الإمبراطورية الرومانية الغربية بعد عزل رومولوس أوغستولوس؟",
+        "options": {
+          "A": "330",
+          "B": "410",
+          "C": "455",
+          "D": "476"
+        },
+        "explanation": "يُعد عام 476 التاريخ التقليدي لنهاية الإمبراطورية الرومانية الغربية، عندما عُزل رومولوس أوغستولوس."
+      },
+      "zh-CN": {
+        "question": "罗慕路斯·奥古斯都路斯被废黜后，西罗马帝国通常被认为在哪一年灭亡？",
+        "options": {
+          "A": "330年",
+          "B": "410年",
+          "C": "455年",
+          "D": "476年"
+        },
+        "explanation": "476年是西罗马帝国传统上的灭亡年份，罗慕路斯·奥古斯都路斯在这一年被废黜。"
+      }
+    }
+  }
+]

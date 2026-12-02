@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "HIS-010-001",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel dieu était considéré comme le roi des dieux dans la mythologie grecque ?",
+        "options": {
+          "A": "Zeus",
+          "B": "Apollon",
+          "C": "Hermès",
+          "D": "Arès"
+        },
+        "explanation": "Zeus était le roi des dieux grecs et régnait sur le mont Olympe."
+      },
+      "en": {
+        "question": "Which god was considered the king of the gods in Greek mythology?",
+        "options": {
+          "A": "Zeus",
+          "B": "Apollo",
+          "C": "Hermes",
+          "D": "Ares"
+        },
+        "explanation": "Zeus was the king of the Greek gods and ruled from Mount Olympus."
+      },
+      "es": {
+        "question": "¿Qué dios era considerado el rey de los dioses en la mitología griega?",
+        "options": {
+          "A": "Zeus",
+          "B": "Apolo",
+          "C": "Hermes",
+          "D": "Ares"
+        },
+        "explanation": "Zeus era el rey de los dioses griegos y gobernaba desde el monte Olimpo."
+      },
+      "pt": {
+        "question": "Qual deus era considerado o rei dos deuses na mitologia grega?",
+        "options": {
+          "A": "Zeus",
+          "B": "Apolo",
+          "C": "Hermes",
+          "D": "Ares"
+        },
+        "explanation": "Zeus era o rei dos deuses gregos e governava a partir do monte Olimpo."
+      },
+      "ht": {
+        "question": "Ki bondye yo te konsidere kòm wa bondye yo nan mitoloji grèk la?",
+        "options": {
+          "A": "Zeus",
+          "B": "Apolo",
+          "C": "Hermès",
+          "D": "Arès"
+        },
+        "explanation": "Zeus te wa bondye grèk yo epi li te dirije sou mòn Olimpis."
+      },
+      "de": {
+        "question": "Welcher Gott galt in der griechischen Mythologie als König der Götter?",
+        "options": {
+          "A": "Zeus",
+          "B": "Apollon",
+          "C": "Hermes",
+          "D": "Ares"
+        },
+        "explanation": "Zeus war der König der griechischen Götter und herrschte vom Olymp aus."
+      },
+      "ar": {
+        "question": "أي إله كان يُعتبر ملك الآلهة في الأساطير اليونانية؟",
+        "options": {
+          "A": "زيوس",
+          "B": "أبولو",
+          "C": "هرميس",
+          "D": "آريس"
+        },
+        "explanation": "كان زيوس ملك الآلهة اليونانية ويحكم من جبل الأولمب."
+      },
+      "zh-CN": {
+        "question": "在希腊神话中，哪位神被认为是众神之王？",
+        "options": {
+          "A": "宙斯",
+          "B": "阿波罗",
+          "C": "赫尔墨斯",
+          "D": "阿瑞斯"
+        },
+        "explanation": "宙斯是希腊众神之王，居住并统治于奥林匹斯山。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-002",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel dieu égyptien était associé au soleil et à la création ?",
+        "options": {
+          "A": "Anubis",
+          "B": "Rê",
+          "C": "Osiris",
+          "D": "Thot"
+        },
+        "explanation": "Rê était une importante divinité solaire de l'Égypte ancienne."
+      },
+      "en": {
+        "question": "Which Egyptian god was associated with the sun and creation?",
+        "options": {
+          "A": "Anubis",
+          "B": "Ra",
+          "C": "Osiris",
+          "D": "Thoth"
+        },
+        "explanation": "Ra was an important solar deity in ancient Egypt."
+      },
+      "es": {
+        "question": "¿Qué dios egipcio estaba asociado con el sol y la creación?",
+        "options": {
+          "A": "Anubis",
+          "B": "Ra",
+          "C": "Osiris",
+          "D": "Thot"
+        },
+        "explanation": "Ra era una importante divinidad solar del antiguo Egipto."
+      },
+      "pt": {
+        "question": "Qual deus egípcio estava associado ao sol e à criação?",
+        "options": {
+          "A": "Anúbis",
+          "B": "Rá",
+          "C": "Osíris",
+          "D": "Tot"
+        },
+        "explanation": "Rá era uma importante divindade solar do antigo Egito."
+      },
+      "ht": {
+        "question": "Ki bondye Ejipsyen ki te asosye ak solèy la ak kreyasyon an?",
+        "options": {
+          "A": "Anubis",
+          "B": "Rê",
+          "C": "Osiris",
+          "D": "Thot"
+        },
+        "explanation": "Rê te yon gwo divinite solèy nan ansyen Ejip."
+      },
+      "de": {
+        "question": "Welcher ägyptische Gott war mit der Sonne und der Schöpfung verbunden?",
+        "options": {
+          "A": "Anubis",
+          "B": "Re",
+          "C": "Osiris",
+          "D": "Thot"
+        },
+        "explanation": "Re war eine bedeutende Sonnengottheit im alten Ägypten."
+      },
+      "ar": {
+        "question": "أي إله مصري ارتبط بالشمس والخلق؟",
+        "options": {
+          "A": "أنوبيس",
+          "B": "رع",
+          "C": "أوزوريس",
+          "D": "تحوت"
+        },
+        "explanation": "كان رع من أهم آلهة الشمس في مصر القديمة."
+      },
+      "zh-CN": {
+        "question": "哪位埃及神祇与太阳和创造有关？",
+        "options": {
+          "A": "阿努比斯",
+          "B": "拉",
+          "C": "奥西里斯",
+          "D": "托特"
+        },
+        "explanation": "拉是古埃及重要的太阳神。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-003",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle divinité égyptienne était associée à l'embaumement et aux morts ?",
+        "options": {
+          "A": "Horus",
+          "B": "Rê",
+          "C": "Anubis",
+          "D": "Ptah"
+        },
+        "explanation": "Anubis était associé à l'embaumement et à la protection des défunts."
+      },
+      "en": {
+        "question": "Which Egyptian deity was associated with embalming and the dead?",
+        "options": {
+          "A": "Horus",
+          "B": "Ra",
+          "C": "Anubis",
+          "D": "Ptah"
+        },
+        "explanation": "Anubis was associated with embalming and the protection of the dead."
+      },
+      "es": {
+        "question": "¿Qué divinidad egipcia estaba asociada con el embalsamamiento y los muertos?",
+        "options": {
+          "A": "Horus",
+          "B": "Ra",
+          "C": "Anubis",
+          "D": "Ptah"
+        },
+        "explanation": "Anubis estaba asociado con el embalsamamiento y la protección de los difuntos."
+      },
+      "pt": {
+        "question": "Qual divindade egípcia estava associada à mumificação e aos mortos?",
+        "options": {
+          "A": "Hórus",
+          "B": "Rá",
+          "C": "Anúbis",
+          "D": "Ptah"
+        },
+        "explanation": "Anúbis estava associado à mumificação e à proteção dos mortos."
+      },
+      "ht": {
+        "question": "Ki divinite Ejipsyen ki te asosye ak anbalamman ak moun ki mouri yo?",
+        "options": {
+          "A": "Horus",
+          "B": "Rê",
+          "C": "Anubis",
+          "D": "Ptah"
+        },
+        "explanation": "Anubis te asosye ak anbalamman ak pwoteksyon moun ki mouri yo."
+      },
+      "de": {
+        "question": "Welche ägyptische Gottheit war mit der Einbalsamierung und den Toten verbunden?",
+        "options": {
+          "A": "Horus",
+          "B": "Re",
+          "C": "Anubis",
+          "D": "Ptah"
+        },
+        "explanation": "Anubis war mit der Einbalsamierung und dem Schutz der Toten verbunden."
+      },
+      "ar": {
+        "question": "أي إله مصري ارتبط بالتحنيط والموتى؟",
+        "options": {
+          "A": "حورس",
+          "B": "رع",
+          "C": "أنوبيس",
+          "D": "بتاح"
+        },
+        "explanation": "ارتبط أنوبيس بالتحنيط وحماية الموتى."
+      },
+      "zh-CN": {
+        "question": "哪位埃及神祇与防腐和死者有关？",
+        "options": {
+          "A": "荷鲁斯",
+          "B": "拉",
+          "C": "阿努比斯",
+          "D": "卜塔"
+        },
+        "explanation": "阿努比斯与防腐仪式以及保护死者有关。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-004",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Dans la mythologie romaine, quel dieu correspondait principalement au Zeus grec ?",
+        "options": {
+          "A": "Mars",
+          "B": "Neptune",
+          "C": "Mercure",
+          "D": "Jupiter"
+        },
+        "explanation": "Jupiter était le roi des dieux romains et correspondait à Zeus dans la mythologie grecque."
+      },
+      "en": {
+        "question": "In Roman mythology, which god mainly corresponded to the Greek Zeus?",
+        "options": {
+          "A": "Mars",
+          "B": "Neptune",
+          "C": "Mercury",
+          "D": "Jupiter"
+        },
+        "explanation": "Jupiter was king of the Roman gods and corresponded to Zeus in Greek mythology."
+      },
+      "es": {
+        "question": "En la mitología romana, ¿qué dios correspondía principalmente al Zeus griego?",
+        "options": {
+          "A": "Marte",
+          "B": "Neptuno",
+          "C": "Mercurio",
+          "D": "Júpiter"
+        },
+        "explanation": "Júpiter era el rey de los dioses romanos y correspondía a Zeus en la mitología griega."
+      },
+      "pt": {
+        "question": "Na mitologia romana, qual deus correspondia principalmente ao Zeus grego?",
+        "options": {
+          "A": "Marte",
+          "B": "Netuno",
+          "C": "Mercúrio",
+          "D": "Júpiter"
+        },
+        "explanation": "Júpiter era o rei dos deuses romanos e correspondia a Zeus na mitologia grega."
+      },
+      "ht": {
+        "question": "Nan mitoloji women an, ki bondye ki te koresponn sitou ak Zeus grèk la?",
+        "options": {
+          "A": "Mas",
+          "B": "Neptin",
+          "C": "Mèki",
+          "D": "Jipitè"
+        },
+        "explanation": "Jipitè te wa bondye women yo epi li te koresponn ak Zeus nan mitoloji grèk."
+      },
+      "de": {
+        "question": "Welcher Gott entsprach in der römischen Mythologie hauptsächlich dem griechischen Zeus?",
+        "options": {
+          "A": "Mars",
+          "B": "Neptun",
+          "C": "Merkur",
+          "D": "Jupiter"
+        },
+        "explanation": "Jupiter war der König der römischen Götter und entsprach dem griechischen Zeus."
+      },
+      "ar": {
+        "question": "في الأساطير الرومانية، أي إله كان يقابل زيوس اليوناني بشكل أساسي؟",
+        "options": {
+          "A": "مارس",
+          "B": "نبتون",
+          "C": "عطارد",
+          "D": "جوبيتر"
+        },
+        "explanation": "كان جوبيتر ملك الآلهة الرومانية ويقابل زيوس في الأساطير اليونانية."
+      },
+      "zh-CN": {
+        "question": "在罗马神话中，哪位神主要对应希腊神话中的宙斯？",
+        "options": {
+          "A": "玛尔斯",
+          "B": "尼普顿",
+          "C": "墨丘利",
+          "D": "朱庇特"
+        },
+        "explanation": "朱庇特是罗马众神之王，对应希腊神话中的宙斯。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-005",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel texte religieux ancien est associé à la tradition védique de l'Inde ?",
+        "options": {
+          "A": "Le Rig-Véda",
+          "B": "L'Iliade",
+          "C": "Le Livre des morts",
+          "D": "L'Épopée de Gilgamesh"
+        },
+        "explanation": "Le Rig-Véda est l'un des textes les plus anciens et les plus importants de la tradition védique."
+      },
+      "en": {
+        "question": "Which ancient religious text is associated with India's Vedic tradition?",
+        "options": {
+          "A": "The Rigveda",
+          "B": "The Iliad",
+          "C": "The Book of the Dead",
+          "D": "The Epic of Gilgamesh"
+        },
+        "explanation": "The Rigveda is one of the oldest and most important texts of the Vedic tradition."
+      },
+      "es": {
+        "question": "¿Qué antiguo texto religioso está asociado con la tradición védica de la India?",
+        "options": {
+          "A": "El Rigveda",
+          "B": "La Ilíada",
+          "C": "El Libro de los Muertos",
+          "D": "La Epopeya de Gilgamesh"
+        },
+        "explanation": "El Rigveda es uno de los textos más antiguos e importantes de la tradición védica."
+      },
+      "pt": {
+        "question": "Qual antigo texto religioso está associado à tradição védica da Índia?",
+        "options": {
+          "A": "Rigveda",
+          "B": "Ilíada",
+          "C": "Livro dos Mortos",
+          "D": "Epopeia de Gilgamesh"
+        },
+        "explanation": "O Rigveda é um dos textos mais antigos e importantes da tradição védica."
+      },
+      "ht": {
+        "question": "Ki ansyen tèks relijye ki asosye ak tradisyon vedik peyi End?",
+        "options": {
+          "A": "Rig-Veda",
+          "B": "Iliad la",
+          "C": "Liv Mò yo",
+          "D": "Epope Gilgamesh la"
+        },
+        "explanation": "Rig-Veda se youn nan tèks ki pi ansyen e ki pi enpòtan nan tradisyon vedik la."
+      },
+      "de": {
+        "question": "Welcher alte religiöse Text gehört zur vedischen Tradition Indiens?",
+        "options": {
+          "A": "Der Rigveda",
+          "B": "Die Ilias",
+          "C": "Das Totenbuch",
+          "D": "Das Gilgamesch-Epos"
+        },
+        "explanation": "Der Rigveda ist einer der ältesten und wichtigsten Texte der vedischen Tradition."
+      },
+      "ar": {
+        "question": "أي نص ديني قديم يرتبط بالتقاليد الفيدية في الهند؟",
+        "options": {
+          "A": "الريغ فيدا",
+          "B": "الإلياذة",
+          "C": "كتاب الموتى",
+          "D": "ملحمة جلجامش"
+        },
+        "explanation": "الريغ فيدا من أقدم النصوص وأهمها في التقاليد الفيدية."
+      },
+      "zh-CN": {
+        "question": "哪部古代宗教典籍与印度的吠陀传统有关？",
+        "options": {
+          "A": "《梨俱吠陀》",
+          "B": "《伊利亚特》",
+          "C": "《亡灵书》",
+          "D": "《吉尔伽美什史诗》"
+        },
+        "explanation": "《梨俱吠陀》是吠陀传统中最古老、最重要的典籍之一。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-006",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel dieu hindou est traditionnellement associé à la préservation de l'univers ?",
+        "options": {
+          "A": "Brahma",
+          "B": "Vishnou",
+          "C": "Shiva",
+          "D": "Indra"
+        },
+        "explanation": "Vishnou est traditionnellement considéré comme le dieu qui préserve et protège l'ordre cosmique."
+      },
+      "en": {
+        "question": "Which Hindu god is traditionally associated with preserving the universe?",
+        "options": {
+          "A": "Brahma",
+          "B": "Vishnu",
+          "C": "Shiva",
+          "D": "Indra"
+        },
+        "explanation": "Vishnu is traditionally regarded as the god who preserves and protects cosmic order."
+      },
+      "es": {
+        "question": "¿Qué dios hindú está tradicionalmente asociado con la preservación del universo?",
+        "options": {
+          "A": "Brahma",
+          "B": "Vishnu",
+          "C": "Shiva",
+          "D": "Indra"
+        },
+        "explanation": "Vishnu es considerado tradicionalmente el dios que preserva y protege el orden cósmico."
+      },
+      "pt": {
+        "question": "Qual deus hindu está tradicionalmente associado à preservação do universo?",
+        "options": {
+          "A": "Brahma",
+          "B": "Vishnu",
+          "C": "Shiva",
+          "D": "Indra"
+        },
+        "explanation": "Vishnu é tradicionalmente considerado o deus que preserva e protege a ordem cósmica."
+      },
+      "ht": {
+        "question": "Ki bondye endou ki asosye tradisyonèlman ak prezèvasyon linivè a?",
+        "options": {
+          "A": "Brahma",
+          "B": "Vishnou",
+          "C": "Shiva",
+          "D": "Indra"
+        },
+        "explanation": "Vishnou konsidere kòm bondye ki pwoteje epi konsève lòd linivè a."
+      },
+      "de": {
+        "question": "Welcher hinduistische Gott wird traditionell mit der Bewahrung des Universums verbunden?",
+        "options": {
+          "A": "Brahma",
+          "B": "Vishnu",
+          "C": "Shiva",
+          "D": "Indra"
+        },
+        "explanation": "Vishnu gilt traditionell als Gott, der das Universum und die kosmische Ordnung bewahrt."
+      },
+      "ar": {
+        "question": "أي إله هندوسي يرتبط تقليديًا بالحفاظ على الكون؟",
+        "options": {
+          "A": "براهما",
+          "B": "فيشنو",
+          "C": "شيفا",
+          "D": "إندرا"
+        },
+        "explanation": "يُعتبر فيشنو تقليديًا الإله الذي يحافظ على الكون والنظام الكوني."
+      },
+      "zh-CN": {
+        "question": "哪位印度教神祇传统上与维护宇宙有关？",
+        "options": {
+          "A": "梵天",
+          "B": "毗湿奴",
+          "C": "湿婆",
+          "D": "因陀罗"
+        },
+        "explanation": "毗湿奴传统上被认为是维护宇宙和宇宙秩序的神。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-007",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel dieu mésopotamien était particulièrement associé à la sagesse et à l'eau douce ?",
+        "options": {
+          "A": "Marduk",
+          "B": "Assur",
+          "C": "Enki",
+          "D": "Nergal"
+        },
+        "explanation": "Enki, appelé aussi Ea, était associé à l'eau douce, à la sagesse et aux savoirs."
+      },
+      "en": {
+        "question": "Which Mesopotamian god was especially associated with wisdom and fresh water?",
+        "options": {
+          "A": "Marduk",
+          "B": "Ashur",
+          "C": "Enki",
+          "D": "Nergal"
+        },
+        "explanation": "Enki, also known as Ea, was associated with fresh water, wisdom, and knowledge."
+      },
+      "es": {
+        "question": "¿Qué dios mesopotámico estaba especialmente asociado con la sabiduría y el agua dulce?",
+        "options": {
+          "A": "Marduk",
+          "B": "Asur",
+          "C": "Enki",
+          "D": "Nergal"
+        },
+        "explanation": "Enki, también conocido como Ea, estaba asociado con el agua dulce, la sabiduría y el conocimiento."
+      },
+      "pt": {
+        "question": "Qual deus mesopotâmico estava especialmente associado à sabedoria e à água doce?",
+        "options": {
+          "A": "Marduk",
+          "B": "Assur",
+          "C": "Enki",
+          "D": "Nergal"
+        },
+        "explanation": "Enki, também conhecido como Ea, estava associado à água doce, à sabedoria e ao conhecimento."
+      },
+      "ht": {
+        "question": "Ki bondye Mezopotami ki te asosye espesyalman ak sajès ak dlo dous?",
+        "options": {
+          "A": "Marduk",
+          "B": "Assur",
+          "C": "Enki",
+          "D": "Nergal"
+        },
+        "explanation": "Enki, yo te rele l Ea tou, te asosye ak dlo dous, sajès ak konesans."
+      },
+      "de": {
+        "question": "Welcher mesopotamische Gott war besonders mit Weisheit und Süßwasser verbunden?",
+        "options": {
+          "A": "Marduk",
+          "B": "Assur",
+          "C": "Enki",
+          "D": "Nergal"
+        },
+        "explanation": "Enki, auch Ea genannt, war mit Süßwasser, Weisheit und Wissen verbunden."
+      },
+      "ar": {
+        "question": "أي إله من بلاد الرافدين ارتبط بشكل خاص بالحكمة والمياه العذبة؟",
+        "options": {
+          "A": "مردوخ",
+          "B": "آشور",
+          "C": "إنكي",
+          "D": "نيرغال"
+        },
+        "explanation": "ارتبط إنكي، المعروف أيضًا باسم إيا، بالمياه العذبة والحكمة والمعرفة."
+      },
+      "zh-CN": {
+        "question": "哪位美索不达米亚神祇尤其与智慧和淡水有关？",
+        "options": {
+          "A": "马尔杜克",
+          "B": "亚述",
+          "C": "恩基",
+          "D": "涅尔伽勒"
+        },
+        "explanation": "恩基也被称为埃阿，与淡水、智慧和知识有关。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-008",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel était le nom du dieu principal de la cité de Babylone ?",
+        "options": {
+          "A": "Enlil",
+          "B": "Sin",
+          "C": "Ishtar",
+          "D": "Marduk"
+        },
+        "explanation": "Marduk devint la divinité principale de Babylone et occupa une place centrale dans sa mythologie."
+      },
+      "en": {
+        "question": "What was the name of the chief god of the city of Babylon?",
+        "options": {
+          "A": "Enlil",
+          "B": "Sin",
+          "C": "Ishtar",
+          "D": "Marduk"
+        },
+        "explanation": "Marduk became Babylon's chief deity and held a central place in its mythology."
+      },
+      "es": {
+        "question": "¿Cómo se llamaba el dios principal de la ciudad de Babilonia?",
+        "options": {
+          "A": "Enlil",
+          "B": "Sin",
+          "C": "Ishtar",
+          "D": "Marduk"
+        },
+        "explanation": "Marduk se convirtió en la principal divinidad de Babilonia y ocupó un lugar central en su mitología."
+      },
+      "pt": {
+        "question": "Qual era o nome do principal deus da cidade da Babilônia?",
+        "options": {
+          "A": "Enlil",
+          "B": "Sin",
+          "C": "Ishtar",
+          "D": "Marduk"
+        },
+        "explanation": "Marduk tornou-se a principal divindade da Babilônia e ocupou um lugar central em sua mitologia."
+      },
+      "ht": {
+        "question": "Ki non bondye prensipal vil Babilòn nan te genyen?",
+        "options": {
+          "A": "Enlil",
+          "B": "Sin",
+          "C": "Ishtar",
+          "D": "Marduk"
+        },
+        "explanation": "Marduk te vin prensipal divinite Babilòn nan epi li te gen yon gwo plas nan mitoloji li."
+      },
+      "de": {
+        "question": "Wie hieß der Hauptgott der Stadt Babylon?",
+        "options": {
+          "A": "Enlil",
+          "B": "Sin",
+          "C": "Ishtar",
+          "D": "Marduk"
+        },
+        "explanation": "Marduk wurde zur Hauptgottheit Babylons und nahm eine zentrale Stellung in dessen Mythologie ein."
+      },
+      "ar": {
+        "question": "ما اسم الإله الرئيسي لمدينة بابل؟",
+        "options": {
+          "A": "إنليل",
+          "B": "سين",
+          "C": "عشتار",
+          "D": "مردوخ"
+        },
+        "explanation": "أصبح مردوخ الإله الرئيسي لبابل واحتل مكانة مركزية في أساطيرها."
+      },
+      "zh-CN": {
+        "question": "巴比伦城的主要神祇叫什么？",
+        "options": {
+          "A": "恩利尔",
+          "B": "辛",
+          "C": "伊什塔尔",
+          "D": "马尔杜克"
+        },
+        "explanation": "马尔杜克成为巴比伦的主要神祇，并在其神话中占据核心地位。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-009",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle déesse grecque était associée à la sagesse et à la stratégie militaire ?",
+        "options": {
+          "A": "Athéna",
+          "B": "Aphrodite",
+          "C": "Déméter",
+          "D": "Héra"
+        },
+        "explanation": "Athéna était la déesse de la sagesse, de l'intelligence et de la stratégie militaire."
+      },
+      "en": {
+        "question": "Which Greek goddess was associated with wisdom and military strategy?",
+        "options": {
+          "A": "Athena",
+          "B": "Aphrodite",
+          "C": "Demeter",
+          "D": "Hera"
+        },
+        "explanation": "Athena was the goddess of wisdom, intelligence, and military strategy."
+      },
+      "es": {
+        "question": "¿Qué diosa griega estaba asociada con la sabiduría y la estrategia militar?",
+        "options": {
+          "A": "Atenea",
+          "B": "Afrodita",
+          "C": "Deméter",
+          "D": "Hera"
+        },
+        "explanation": "Atenea era la diosa de la sabiduría, la inteligencia y la estrategia militar."
+      },
+      "pt": {
+        "question": "Qual deusa grega estava associada à sabedoria e à estratégia militar?",
+        "options": {
+          "A": "Atena",
+          "B": "Afrodite",
+          "C": "Deméter",
+          "D": "Hera"
+        },
+        "explanation": "Atena era a deusa da sabedoria, da inteligência e da estratégia militar."
+      },
+      "ht": {
+        "question": "Ki deyès grèk ki te asosye ak sajès ak estrateji militè?",
+        "options": {
+          "A": "Athena",
+          "B": "Afwodit",
+          "C": "Demètè",
+          "D": "Hera"
+        },
+        "explanation": "Athena te deyès sajès, entèlijans ak estrateji militè."
+      },
+      "de": {
+        "question": "Welche griechische Göttin war mit Weisheit und militärischer Strategie verbunden?",
+        "options": {
+          "A": "Athene",
+          "B": "Aphrodite",
+          "C": "Demeter",
+          "D": "Hera"
+        },
+        "explanation": "Athene war die Göttin der Weisheit, Intelligenz und militärischen Strategie."
+      },
+      "ar": {
+        "question": "أي إلهة يونانية ارتبطت بالحكمة والاستراتيجية العسكرية؟",
+        "options": {
+          "A": "أثينا",
+          "B": "أفروديت",
+          "C": "ديميتر",
+          "D": "هيرا"
+        },
+        "explanation": "كانت أثينا إلهة الحكمة والذكاء والاستراتيجية العسكرية."
+      },
+      "zh-CN": {
+        "question": "哪位希腊女神与智慧和军事战略有关？",
+        "options": {
+          "A": "雅典娜",
+          "B": "阿佛洛狄忒",
+          "C": "得墨忒耳",
+          "D": "赫拉"
+        },
+        "explanation": "雅典娜是智慧、理性和军事战略之神。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-010",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel dieu grec était considéré comme le dieu de la mer ?",
+        "options": {
+          "A": "Hadès",
+          "B": "Poséidon",
+          "C": "Héphaïstos",
+          "D": "Dionysos"
+        },
+        "explanation": "Poséidon était le dieu grec de la mer, des tremblements de terre et des chevaux."
+      },
+      "en": {
+        "question": "Which Greek god was considered the god of the sea?",
+        "options": {
+          "A": "Hades",
+          "B": "Poseidon",
+          "C": "Hephaestus",
+          "D": "Dionysus"
+        },
+        "explanation": "Poseidon was the Greek god of the sea, earthquakes, and horses."
+      },
+      "es": {
+        "question": "¿Qué dios griego era considerado el dios del mar?",
+        "options": {
+          "A": "Hades",
+          "B": "Poseidón",
+          "C": "Hefesto",
+          "D": "Dioniso"
+        },
+        "explanation": "Poseidón era el dios griego del mar, los terremotos y los caballos."
+      },
+      "pt": {
+        "question": "Qual deus grego era considerado o deus do mar?",
+        "options": {
+          "A": "Hades",
+          "B": "Poseidon",
+          "C": "Hefesto",
+          "D": "Dionísio"
+        },
+        "explanation": "Poseidon era o deus grego do mar, dos terremotos e dos cavalos."
+      },
+      "ht": {
+        "question": "Ki bondye grèk yo te konsidere kòm bondye lanmè a?",
+        "options": {
+          "A": "Adès",
+          "B": "Poseidon",
+          "C": "Efestis",
+          "D": "Dionizòs"
+        },
+        "explanation": "Poseidon te bondye lanmè, tranblemanntè ak cheval nan mitoloji grèk."
+      },
+      "de": {
+        "question": "Welcher griechische Gott galt als Gott des Meeres?",
+        "options": {
+          "A": "Hades",
+          "B": "Poseidon",
+          "C": "Hephaistos",
+          "D": "Dionysos"
+        },
+        "explanation": "Poseidon war der griechische Gott des Meeres, der Erdbeben und der Pferde."
+      },
+      "ar": {
+        "question": "أي إله يوناني كان يُعتبر إله البحر؟",
+        "options": {
+          "A": "هاديس",
+          "B": "بوسيدون",
+          "C": "هيفايستوس",
+          "D": "ديونيسوس"
+        },
+        "explanation": "كان بوسيدون إله البحر والزلازل والخيول في الأساطير اليونانية."
+      },
+      "zh-CN": {
+        "question": "哪位希腊神祇被认为是海神？",
+        "options": {
+          "A": "哈迪斯",
+          "B": "波塞冬",
+          "C": "赫淮斯托斯",
+          "D": "狄俄尼索斯"
+        },
+        "explanation": "波塞冬是希腊神话中的海神，也与地震和马有关。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-011",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel dieu égyptien était souvent représenté avec une tête de faucon ?",
+        "options": {
+          "A": "Anubis",
+          "B": "Seth",
+          "C": "Horus",
+          "D": "Sobek"
+        },
+        "explanation": "Horus était fréquemment représenté avec une tête de faucon et associé à la royauté."
+      },
+      "en": {
+        "question": "Which Egyptian god was often depicted with a falcon's head?",
+        "options": {
+          "A": "Anubis",
+          "B": "Seth",
+          "C": "Horus",
+          "D": "Sobek"
+        },
+        "explanation": "Horus was often depicted with a falcon's head and was associated with kingship."
+      },
+      "es": {
+        "question": "¿Qué dios egipcio era representado a menudo con cabeza de halcón?",
+        "options": {
+          "A": "Anubis",
+          "B": "Seth",
+          "C": "Horus",
+          "D": "Sobek"
+        },
+        "explanation": "Horus era representado frecuentemente con cabeza de halcón y estaba asociado con la realeza."
+      },
+      "pt": {
+        "question": "Qual deus egípcio era frequentemente representado com cabeça de falcão?",
+        "options": {
+          "A": "Anúbis",
+          "B": "Seth",
+          "C": "Hórus",
+          "D": "Sobek"
+        },
+        "explanation": "Hórus era frequentemente representado com cabeça de falcão e estava associado à realeza."
+      },
+      "ht": {
+        "question": "Ki bondye Ejipsyen yo te konn reprezante souvan ak tèt yon falkon?",
+        "options": {
+          "A": "Anubis",
+          "B": "Seth",
+          "C": "Horus",
+          "D": "Sobek"
+        },
+        "explanation": "Yo te konn reprezante Horus ak tèt falkon, epi li te asosye ak wayote."
+      },
+      "de": {
+        "question": "Welcher ägyptische Gott wurde oft mit einem Falkenkopf dargestellt?",
+        "options": {
+          "A": "Anubis",
+          "B": "Seth",
+          "C": "Horus",
+          "D": "Sobek"
+        },
+        "explanation": "Horus wurde häufig mit einem Falkenkopf dargestellt und war mit dem Königtum verbunden."
+      },
+      "ar": {
+        "question": "أي إله مصري كان يُصوَّر غالبًا برأس صقر؟",
+        "options": {
+          "A": "أنوبيس",
+          "B": "ست",
+          "C": "حورس",
+          "D": "سوبك"
+        },
+        "explanation": "كان حورس يُصوَّر غالبًا برأس صقر ويرتبط بالملكية."
+      },
+      "zh-CN": {
+        "question": "哪位埃及神祇经常被描绘成鹰头人身？",
+        "options": {
+          "A": "阿努比斯",
+          "B": "赛特",
+          "C": "荷鲁斯",
+          "D": "索贝克"
+        },
+        "explanation": "荷鲁斯常被描绘为鹰头形象，并与王权有关。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-012",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple ancien est associé à la religion zoroastrienne ?",
+        "options": {
+          "A": "Les Phéniciens",
+          "B": "Les Grecs",
+          "C": "Les Étrusques",
+          "D": "Les anciens Perses"
+        },
+        "explanation": "Le zoroastrisme s'est développé dans l'ancien monde iranien et fut particulièrement important chez les Perses."
+      },
+      "en": {
+        "question": "Which ancient people is associated with Zoroastrianism?",
+        "options": {
+          "A": "The Phoenicians",
+          "B": "The Greeks",
+          "C": "The Etruscans",
+          "D": "The ancient Persians"
+        },
+        "explanation": "Zoroastrianism developed in the ancient Iranian world and was especially important among the Persians."
+      },
+      "es": {
+        "question": "¿Qué pueblo antiguo está asociado con el zoroastrismo?",
+        "options": {
+          "A": "Los fenicios",
+          "B": "Los griegos",
+          "C": "Los etruscos",
+          "D": "Los antiguos persas"
+        },
+        "explanation": "El zoroastrismo se desarrolló en el antiguo mundo iraní y fue especialmente importante entre los persas."
+      },
+      "pt": {
+        "question": "Qual povo antigo está associado ao zoroastrismo?",
+        "options": {
+          "A": "Os fenícios",
+          "B": "Os gregos",
+          "C": "Os etruscos",
+          "D": "Os antigos persas"
+        },
+        "explanation": "O zoroastrismo desenvolveu-se no antigo mundo iraniano e foi especialmente importante entre os persas."
+      },
+      "ht": {
+        "question": "Ki pèp nan tan lontan ki asosye ak relijyon zowowastryen an?",
+        "options": {
+          "A": "Fenisyen yo",
+          "B": "Grèk yo",
+          "C": "Etrisk yo",
+          "D": "Ansyen Pès yo"
+        },
+        "explanation": "Zowowastryen te devlope nan ansyen mond Iranyen an epi li te enpòtan anpil pami Pès yo."
+      },
+      "de": {
+        "question": "Welches antike Volk wird mit dem Zoroastrismus verbunden?",
+        "options": {
+          "A": "Die Phönizier",
+          "B": "Die Griechen",
+          "C": "Die Etrusker",
+          "D": "Die alten Perser"
+        },
+        "explanation": "Der Zoroastrismus entwickelte sich in der alten iranischen Welt und war besonders bei den Persern bedeutend."
+      },
+      "ar": {
+        "question": "أي شعب قديم يرتبط بالزرادشتية؟",
+        "options": {
+          "A": "الفينيقيون",
+          "B": "اليونانيون",
+          "C": "الإتروسكان",
+          "D": "الفرس القدماء"
+        },
+        "explanation": "تطورت الزرادشتية في العالم الإيراني القديم وكانت مهمة بشكل خاص لدى الفرس."
+      },
+      "zh-CN": {
+        "question": "哪个古代民族与琐罗亚斯德教有关？",
+        "options": {
+          "A": "腓尼基人",
+          "B": "希腊人",
+          "C": "伊特鲁里亚人",
+          "D": "古波斯人"
+        },
+        "explanation": "琐罗亚斯德教起源于古代伊朗地区，在波斯人中尤其重要。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-013",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel dieu romain était associé à la guerre ?",
+        "options": {
+          "A": "Mars",
+          "B": "Janus",
+          "C": "Vulcain",
+          "D": "Bacchus"
+        },
+        "explanation": "Mars était le dieu romain de la guerre et comptait parmi les principales divinités de Rome."
+      },
+      "en": {
+        "question": "Which Roman god was associated with war?",
+        "options": {
+          "A": "Mars",
+          "B": "Janus",
+          "C": "Vulcan",
+          "D": "Bacchus"
+        },
+        "explanation": "Mars was the Roman god of war and one of Rome's major deities."
+      },
+      "es": {
+        "question": "¿Qué dios romano estaba asociado con la guerra?",
+        "options": {
+          "A": "Marte",
+          "B": "Jano",
+          "C": "Vulcano",
+          "D": "Baco"
+        },
+        "explanation": "Marte era el dios romano de la guerra y una de las principales divinidades de Roma."
+      },
+      "pt": {
+        "question": "Qual deus romano estava associado à guerra?",
+        "options": {
+          "A": "Marte",
+          "B": "Jano",
+          "C": "Vulcano",
+          "D": "Baco"
+        },
+        "explanation": "Marte era o deus romano da guerra e uma das principais divindades de Roma."
+      },
+      "ht": {
+        "question": "Ki bondye women ki te asosye ak lagè?",
+        "options": {
+          "A": "Mas",
+          "B": "Janis",
+          "C": "Vilkèn",
+          "D": "Bakis"
+        },
+        "explanation": "Mas te bondye lagè nan relijyon women an e li te youn nan pi gwo divinite Wòm."
+      },
+      "de": {
+        "question": "Welcher römische Gott war mit dem Krieg verbunden?",
+        "options": {
+          "A": "Mars",
+          "B": "Janus",
+          "C": "Vulkan",
+          "D": "Bacchus"
+        },
+        "explanation": "Mars war der römische Kriegsgott und gehörte zu den wichtigsten Gottheiten Roms."
+      },
+      "ar": {
+        "question": "أي إله روماني ارتبط بالحرب؟",
+        "options": {
+          "A": "مارس",
+          "B": "يانوس",
+          "C": "فولكان",
+          "D": "باخوس"
+        },
+        "explanation": "كان مارس إله الحرب الروماني ومن أهم آلهة روما."
+      },
+      "zh-CN": {
+        "question": "哪位罗马神祇与战争有关？",
+        "options": {
+          "A": "玛尔斯",
+          "B": "雅努斯",
+          "C": "伏尔甘",
+          "D": "巴克斯"
+        },
+        "explanation": "玛尔斯是罗马的战神，也是罗马最重要的神祇之一。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-014",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple ancien honorait notamment la déesse Ishtar ?",
+        "options": {
+          "A": "Les Celtes",
+          "B": "Les Mésopotamiens",
+          "C": "Les Romains",
+          "D": "Les Vikings"
+        },
+        "explanation": "Ishtar était une importante déesse de la Mésopotamie, associée notamment à l'amour et à la guerre."
+      },
+      "en": {
+        "question": "Which ancient people notably worshipped the goddess Ishtar?",
+        "options": {
+          "A": "The Celts",
+          "B": "The Mesopotamians",
+          "C": "The Romans",
+          "D": "The Vikings"
+        },
+        "explanation": "Ishtar was an important Mesopotamian goddess associated with love and war."
+      },
+      "es": {
+        "question": "¿Qué pueblo antiguo veneraba especialmente a la diosa Ishtar?",
+        "options": {
+          "A": "Los celtas",
+          "B": "Los mesopotámicos",
+          "C": "Los romanos",
+          "D": "Los vikingos"
+        },
+        "explanation": "Ishtar era una importante diosa mesopotámica asociada con el amor y la guerra."
+      },
+      "pt": {
+        "question": "Qual povo antigo venerava especialmente a deusa Ishtar?",
+        "options": {
+          "A": "Os celtas",
+          "B": "Os mesopotâmicos",
+          "C": "Os romanos",
+          "D": "Os vikings"
+        },
+        "explanation": "Ishtar era uma importante deusa mesopotâmica associada ao amor e à guerra."
+      },
+      "ht": {
+        "question": "Ki pèp nan tan lontan ki te konn adore deyès Ishtar espesyalman?",
+        "options": {
+          "A": "Sèlt yo",
+          "B": "Moun Mezopotami yo",
+          "C": "Women yo",
+          "D": "Viking yo"
+        },
+        "explanation": "Ishtar te yon gwo deyès Mezopotami ki te asosye ak lanmou ak lagè."
+      },
+      "de": {
+        "question": "Welches antike Volk verehrte besonders die Göttin Ishtar?",
+        "options": {
+          "A": "Die Kelten",
+          "B": "Die Mesopotamier",
+          "C": "Die Römer",
+          "D": "Die Wikinger"
+        },
+        "explanation": "Ishtar war eine bedeutende mesopotamische Göttin, die unter anderem mit Liebe und Krieg verbunden war."
+      },
+      "ar": {
+        "question": "أي شعب قديم عبد الإلهة عشتار بشكل خاص؟",
+        "options": {
+          "A": "الكلت",
+          "B": "بلاد الرافدين",
+          "C": "الرومان",
+          "D": "الفايكنغ"
+        },
+        "explanation": "كانت عشتار إلهة مهمة في بلاد الرافدين وارتبطت بالحب والحرب."
+      },
+      "zh-CN": {
+        "question": "哪个古代民族特别崇拜女神伊什塔尔？",
+        "options": {
+          "A": "凯尔特人",
+          "B": "美索不达米亚人",
+          "C": "罗马人",
+          "D": "维京人"
+        },
+        "explanation": "伊什塔尔是美索不达米亚的重要女神，与爱情和战争有关。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-015",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel monument égyptien était associé aux pratiques funéraires et aux sépultures royales ?",
+        "options": {
+          "A": "Le théâtre",
+          "B": "L'amphithéâtre",
+          "C": "La pyramide",
+          "D": "L'aqueduc"
+        },
+        "explanation": "Les pyramides servaient notamment de tombeaux monumentaux pour certains souverains de l'Égypte ancienne."
+      },
+      "en": {
+        "question": "Which Egyptian monument was associated with funerary practices and royal burials?",
+        "options": {
+          "A": "The theater",
+          "B": "The amphitheater",
+          "C": "The pyramid",
+          "D": "The aqueduct"
+        },
+        "explanation": "Pyramids served as monumental tombs for certain rulers of ancient Egypt."
+      },
+      "es": {
+        "question": "¿Qué monumento egipcio estaba asociado con las prácticas funerarias y los entierros reales?",
+        "options": {
+          "A": "El teatro",
+          "B": "El anfiteatro",
+          "C": "La pirámide",
+          "D": "El acueducto"
+        },
+        "explanation": "Las pirámides servían como tumbas monumentales para ciertos gobernantes del antiguo Egipto."
+      },
+      "pt": {
+        "question": "Qual monumento egípcio estava associado às práticas funerárias e aos sepultamentos reais?",
+        "options": {
+          "A": "O teatro",
+          "B": "O anfiteatro",
+          "C": "A pirâmide",
+          "D": "O aqueduto"
+        },
+        "explanation": "As pirâmides serviam como túmulos monumentais para certos governantes do antigo Egito."
+      },
+      "ht": {
+        "question": "Ki moniman Ejipsyen ki te asosye ak seremoni antèman ak tonm wa yo?",
+        "options": {
+          "A": "Teyat la",
+          "B": "Anfiteyat la",
+          "C": "Piramid la",
+          "D": "Akidik la"
+        },
+        "explanation": "Piramid yo te sèvi kòm gwo tonm pou kèk chèf nan ansyen Ejip."
+      },
+      "de": {
+        "question": "Welches ägyptische Bauwerk war mit Bestattungspraktiken und königlichen Gräbern verbunden?",
+        "options": {
+          "A": "Das Theater",
+          "B": "Das Amphitheater",
+          "C": "Die Pyramide",
+          "D": "Das Aquädukt"
+        },
+        "explanation": "Pyramiden dienten bestimmten Herrschern des alten Ägyptens als monumentale Gräber."
+      },
+      "ar": {
+        "question": "أي معلم مصري ارتبط بممارسات الدفن والمقابر الملكية؟",
+        "options": {
+          "A": "المسرح",
+          "B": "المدرج",
+          "C": "الهرم",
+          "D": "القناة المائية"
+        },
+        "explanation": "استُخدمت الأهرامات مقابر ضخمة لبعض حكام مصر القديمة."
+      },
+      "zh-CN": {
+        "question": "哪种埃及建筑与葬礼习俗和王室墓葬有关？",
+        "options": {
+          "A": "剧院",
+          "B": "圆形剧场",
+          "C": "金字塔",
+          "D": "渡槽"
+        },
+        "explanation": "金字塔曾作为古埃及部分统治者的宏伟陵墓。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-016",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Dans la mythologie nordique, quel dieu était associé au tonnerre ?",
+        "options": {
+          "A": "Loki",
+          "B": "Baldr",
+          "C": "Tyr",
+          "D": "Thor"
+        },
+        "explanation": "Thor était le dieu nordique du tonnerre et était connu pour son marteau Mjöllnir."
+      },
+      "en": {
+        "question": "In Norse mythology, which god was associated with thunder?",
+        "options": {
+          "A": "Loki",
+          "B": "Baldr",
+          "C": "Tyr",
+          "D": "Thor"
+        },
+        "explanation": "Thor was the Norse god of thunder and was known for his hammer Mjölnir."
+      },
+      "es": {
+        "question": "En la mitología nórdica, ¿qué dios estaba asociado con el trueno?",
+        "options": {
+          "A": "Loki",
+          "B": "Balder",
+          "C": "Tyr",
+          "D": "Thor"
+        },
+        "explanation": "Thor era el dios nórdico del trueno y era conocido por su martillo Mjölnir."
+      },
+      "pt": {
+        "question": "Na mitologia nórdica, qual deus estava associado ao trovão?",
+        "options": {
+          "A": "Loki",
+          "B": "Balder",
+          "C": "Tyr",
+          "D": "Thor"
+        },
+        "explanation": "Thor era o deus nórdico do trovão e era conhecido por seu martelo Mjölnir."
+      },
+      "ht": {
+        "question": "Nan mitoloji nòdik la, ki bondye ki te asosye ak loraj?",
+        "options": {
+          "A": "Loki",
+          "B": "Baldr",
+          "C": "Tyr",
+          "D": "Thor"
+        },
+        "explanation": "Thor te bondye loraj nan mitoloji nòdik la, epi li te konnen pou mato li Mjöllnir."
+      },
+      "de": {
+        "question": "Welcher Gott war in der nordischen Mythologie mit dem Donner verbunden?",
+        "options": {
+          "A": "Loki",
+          "B": "Balder",
+          "C": "Tyr",
+          "D": "Thor"
+        },
+        "explanation": "Thor war der nordische Donnergott und für seinen Hammer Mjölnir bekannt."
+      },
+      "ar": {
+        "question": "في الأساطير الإسكندنافية، أي إله ارتبط بالرعد؟",
+        "options": {
+          "A": "لوكي",
+          "B": "بالدر",
+          "C": "تير",
+          "D": "ثور"
+        },
+        "explanation": "كان ثور إله الرعد في الأساطير الإسكندنافية واشتهر بمطرقته ميولنير."
+      },
+      "zh-CN": {
+        "question": "在北欧神话中，哪位神祇与雷霆有关？",
+        "options": {
+          "A": "洛基",
+          "B": "巴德尔",
+          "C": "提尔",
+          "D": "托尔"
+        },
+        "explanation": "托尔是北欧神话中的雷神，以他的锤子妙尔尼尔闻名。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-017",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel était le rôle principal des prêtres dans de nombreuses religions de l'Antiquité ?",
+        "options": {
+          "A": "Organiser les rites religieux",
+          "B": "Construire tous les navires",
+          "C": "Diriger uniquement les armées",
+          "D": "Fabriquer les monnaies"
+        },
+        "explanation": "Les prêtres accomplissaient souvent les cérémonies, les sacrifices et les autres rites religieux."
+      },
+      "en": {
+        "question": "What was the main role of priests in many ancient religions?",
+        "options": {
+          "A": "Organizing religious rituals",
+          "B": "Building all ships",
+          "C": "Leading only armies",
+          "D": "Making coins"
+        },
+        "explanation": "Priests often performed ceremonies, sacrifices, and other religious rites."
+      },
+      "es": {
+        "question": "¿Cuál era la función principal de los sacerdotes en muchas religiones antiguas?",
+        "options": {
+          "A": "Organizar los rituales religiosos",
+          "B": "Construir todos los barcos",
+          "C": "Dirigir únicamente los ejércitos",
+          "D": "Fabricar monedas"
+        },
+        "explanation": "Los sacerdotes solían realizar ceremonias, sacrificios y otros ritos religiosos."
+      },
+      "pt": {
+        "question": "Qual era a principal função dos sacerdotes em muitas religiões antigas?",
+        "options": {
+          "A": "Organizar rituais religiosos",
+          "B": "Construir todos os navios",
+          "C": "Comandar apenas os exércitos",
+          "D": "Fabricar moedas"
+        },
+        "explanation": "Os sacerdotes frequentemente realizavam cerimônias, sacrifícios e outros rituais religiosos."
+      },
+      "ht": {
+        "question": "Ki wòl prensipal prèt yo te genyen nan anpil relijyon nan tan lontan?",
+        "options": {
+          "A": "Òganize seremoni relijye",
+          "B": "Konstwi tout bato",
+          "C": "Dirije lame sèlman",
+          "D": "Fabrike pyès monnen"
+        },
+        "explanation": "Prèt yo te konn fè seremoni, sakrifis ak lòt rit relijye."
+      },
+      "de": {
+        "question": "Was war die Hauptaufgabe von Priestern in vielen Religionen der Antike?",
+        "options": {
+          "A": "Religiöse Rituale organisieren",
+          "B": "Alle Schiffe bauen",
+          "C": "Nur Armeen führen",
+          "D": "Münzen herstellen"
+        },
+        "explanation": "Priester führten häufig Zeremonien, Opferhandlungen und andere religiöse Rituale durch."
+      },
+      "ar": {
+        "question": "ما الدور الرئيسي للكهنة في كثير من ديانات العصور القديمة؟",
+        "options": {
+          "A": "تنظيم الطقوس الدينية",
+          "B": "بناء جميع السفن",
+          "C": "قيادة الجيوش فقط",
+          "D": "صناعة العملات"
+        },
+        "explanation": "كان الكهنة يؤدون غالبًا الاحتفالات والقرابين والطقوس الدينية الأخرى."
+      },
+      "zh-CN": {
+        "question": "在许多古代宗教中，祭司的主要职责是什么？",
+        "options": {
+          "A": "组织宗教仪式",
+          "B": "建造所有船只",
+          "C": "只负责指挥军队",
+          "D": "制造钱币"
+        },
+        "explanation": "祭司通常负责举行典礼、献祭和其他宗教仪式。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-018",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel lieu était considéré comme particulièrement sacré dans la religion grecque antique et accueillait l'oracle d'Apollon ?",
+        "options": {
+          "A": "Olympie",
+          "B": "Delphes",
+          "C": "Sparte",
+          "D": "Mycènes"
+        },
+        "explanation": "Delphes était célèbre pour son sanctuaire d'Apollon et son oracle, consulté dans le monde grec."
+      },
+      "en": {
+        "question": "Which place was considered especially sacred in ancient Greek religion and hosted Apollo's oracle?",
+        "options": {
+          "A": "Olympia",
+          "B": "Delphi",
+          "C": "Sparta",
+          "D": "Mycenae"
+        },
+        "explanation": "Delphi was famous for its sanctuary of Apollo and its oracle, consulted throughout the Greek world."
+      },
+      "es": {
+        "question": "¿Qué lugar era especialmente sagrado en la religión griega antigua y albergaba el oráculo de Apolo?",
+        "options": {
+          "A": "Olimpia",
+          "B": "Delfos",
+          "C": "Esparta",
+          "D": "Micenas"
+        },
+        "explanation": "Delfos era famoso por su santuario de Apolo y su oráculo, consultado en el mundo griego."
+      },
+      "pt": {
+        "question": "Qual lugar era especialmente sagrado na religião grega antiga e abrigava o oráculo de Apolo?",
+        "options": {
+          "A": "Olímpia",
+          "B": "Delfos",
+          "C": "Esparta",
+          "D": "Micenas"
+        },
+        "explanation": "Delfos era famoso pelo santuário de Apolo e por seu oráculo, consultado no mundo grego."
+      },
+      "ht": {
+        "question": "Ki kote ki te espesyalman sakre nan relijyon ansyen Grèk la epi ki te gen orak Apolon an?",
+        "options": {
+          "A": "Olimpi",
+          "B": "Delf",
+          "C": "Espat",
+          "D": "Mikèn"
+        },
+        "explanation": "Delf te renome pou tanp Apolon an ak orak li a, anpil moun nan mond grèk la te konn konsilte."
+      },
+      "de": {
+        "question": "Welcher Ort galt in der antiken griechischen Religion als besonders heilig und beherbergte das Orakel des Apollon?",
+        "options": {
+          "A": "Olympia",
+          "B": "Delphi",
+          "C": "Sparta",
+          "D": "Mykene"
+        },
+        "explanation": "Delphi war für sein Apollon-Heiligtum und sein Orakel bekannt, das in der griechischen Welt befragt wurde."
+      },
+      "ar": {
+        "question": "أي مكان عُدّ مقدسًا بشكل خاص في الديانة اليونانية القديمة وضمّ وحي أبولو؟",
+        "options": {
+          "A": "أولمبيا",
+          "B": "دلفي",
+          "C": "إسبرطة",
+          "D": "موكناي"
+        },
+        "explanation": "اشتهرت دلفي بمعبد أبولو وبوحيها الذي استشاره الناس في العالم اليوناني."
+      },
+      "zh-CN": {
+        "question": "在古希腊宗教中，哪个地方特别神圣，并设有阿波罗神谕？",
+        "options": {
+          "A": "奥林匹亚",
+          "B": "德尔斐",
+          "C": "斯巴达",
+          "D": "迈锡尼"
+        },
+        "explanation": "德尔斐以阿波罗圣殿和神谕闻名，希腊各地的人们都会前来咨询。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-019",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple de l'Antiquité est connu pour avoir construit de grands temples en l'honneur de ses dieux à Angkor ?",
+        "options": {
+          "A": "Les Perses",
+          "B": "Les Romains",
+          "C": "Les Khmers",
+          "D": "Les Phéniciens"
+        },
+        "explanation": "Les Khmers ont construit le complexe d'Angkor, qui comprend des temples liés à l'hindouisme et au bouddhisme."
+      },
+      "en": {
+        "question": "Which ancient people is known for building great temples honoring their gods at Angkor?",
+        "options": {
+          "A": "The Persians",
+          "B": "The Romans",
+          "C": "The Khmer",
+          "D": "The Phoenicians"
+        },
+        "explanation": "The Khmer built the Angkor complex, which includes temples associated with Hinduism and Buddhism."
+      },
+      "es": {
+        "question": "¿Qué pueblo antiguo es conocido por construir grandes templos en honor a sus dioses en Angkor?",
+        "options": {
+          "A": "Los persas",
+          "B": "Los romanos",
+          "C": "Los jemeres",
+          "D": "Los fenicios"
+        },
+        "explanation": "Los jemeres construyeron el complejo de Angkor, que incluye templos relacionados con el hinduismo y el budismo."
+      },
+      "pt": {
+        "question": "Qual povo antigo é conhecido por construir grandes templos em homenagem aos seus deuses em Angkor?",
+        "options": {
+          "A": "Os persas",
+          "B": "Os romanos",
+          "C": "Os khmer",
+          "D": "Os fenícios"
+        },
+        "explanation": "Os khmer construíram o complexo de Angkor, que inclui templos ligados ao hinduísmo e ao budismo."
+      },
+      "ht": {
+        "question": "Ki pèp nan tan lontan ki te bati gwo tanp pou onore bondye yo nan Angkor?",
+        "options": {
+          "A": "Pès yo",
+          "B": "Women yo",
+          "C": "Khmer yo",
+          "D": "Fenisyen yo"
+        },
+        "explanation": "Khmer yo te bati konplèks Angkor la, ki gen tanp ki gen rapò ak endouyis ak boudis."
+      },
+      "de": {
+        "question": "Welches antike Volk ist dafür bekannt, in Angkor große Tempel zu Ehren seiner Götter errichtet zu haben?",
+        "options": {
+          "A": "Die Perser",
+          "B": "Die Römer",
+          "C": "Die Khmer",
+          "D": "Die Phönizier"
+        },
+        "explanation": "Die Khmer errichteten die Tempelanlage von Angkor mit Bauwerken, die mit Hinduismus und Buddhismus verbunden sind."
+      },
+      "ar": {
+        "question": "أي شعب قديم اشتهر ببناء معابد كبيرة تكريمًا لآلهته في أنغكور؟",
+        "options": {
+          "A": "الفرس",
+          "B": "الرومان",
+          "C": "الخمير",
+          "D": "الفينيقيون"
+        },
+        "explanation": "بنى الخمير مجمع أنغكور الذي يضم معابد مرتبطة بالهندوسية والبوذية."
+      },
+      "zh-CN": {
+        "question": "哪个古代民族以在吴哥建造供奉神祇的大型寺庙而闻名？",
+        "options": {
+          "A": "波斯人",
+          "B": "罗马人",
+          "C": "高棉人",
+          "D": "腓尼基人"
+        },
+        "explanation": "高棉人建造了吴哥建筑群，其中包括与印度教和佛教有关的寺庙。"
+      }
+    }
+  },
+  {
+    "id": "HIS-010-020",
+    "categoryId": "history",
+    "seriesId": "HIS-010",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel philosophe indien est traditionnellement considéré comme le fondateur du bouddhisme ?",
+        "options": {
+          "A": "Confucius",
+          "B": "Mahavira",
+          "C": "Lao Tseu",
+          "D": "Siddhartha Gautama"
+        },
+        "explanation": "Siddhartha Gautama, connu sous le nom de Bouddha, est le fondateur historique du bouddhisme."
+      },
+      "en": {
+        "question": "Which Indian philosopher is traditionally considered the founder of Buddhism?",
+        "options": {
+          "A": "Confucius",
+          "B": "Mahavira",
+          "C": "Laozi",
+          "D": "Siddhartha Gautama"
+        },
+        "explanation": "Siddhartha Gautama, known as the Buddha, is the historical founder of Buddhism."
+      },
+      "es": {
+        "question": "¿Qué filósofo indio es considerado tradicionalmente el fundador del budismo?",
+        "options": {
+          "A": "Confucio",
+          "B": "Mahavira",
+          "C": "Lao-Tsé",
+          "D": "Siddhartha Gautama"
+        },
+        "explanation": "Siddhartha Gautama, conocido como Buda, es el fundador histórico del budismo."
+      },
+      "pt": {
+        "question": "Qual filósofo indiano é tradicionalmente considerado o fundador do budismo?",
+        "options": {
+          "A": "Confúcio",
+          "B": "Mahavira",
+          "C": "Lao Tsé",
+          "D": "Siddhartha Gautama"
+        },
+        "explanation": "Siddhartha Gautama, conhecido como Buda, é o fundador histórico do budismo."
+      },
+      "ht": {
+        "question": "Ki filozòf Endyen yo konsidere tradisyonèlman kòm fondatè boudis la?",
+        "options": {
+          "A": "Konfisiyis",
+          "B": "Mahavira",
+          "C": "Lao Tseu",
+          "D": "Siddhartha Gautama"
+        },
+        "explanation": "Siddhartha Gautama, yo konnen sou non Bouda, se fondatè istorik boudis la."
+      },
+      "de": {
+        "question": "Welcher indische Philosoph gilt traditionell als Begründer des Buddhismus?",
+        "options": {
+          "A": "Konfuzius",
+          "B": "Mahavira",
+          "C": "Laozi",
+          "D": "Siddhartha Gautama"
+        },
+        "explanation": "Siddhartha Gautama, bekannt als Buddha, gilt als historischer Begründer des Buddhismus."
+      },
+      "ar": {
+        "question": "أي فيلسوف هندي يُعتبر تقليديًا مؤسس البوذية؟",
+        "options": {
+          "A": "كونفوشيوس",
+          "B": "ماهافيرا",
+          "C": "لاو تسي",
+          "D": "سيدهارتا غوتاما"
+        },
+        "explanation": "سيدهارتا غوتاما، المعروف باسم بوذا، هو المؤسس التاريخي للبوذية."
+      },
+      "zh-CN": {
+        "question": "哪位印度哲学家传统上被认为是佛教的创始人？",
+        "options": {
+          "A": "孔子",
+          "B": "摩诃毗罗",
+          "C": "老子",
+          "D": "悉达多·乔达摩"
+        },
+        "explanation": "悉达多·乔达摩，也就是佛陀，是佛教的历史创始人。"
+      }
+    }
+  }
+]
