@@ -1,0 +1,1336 @@
+{
+  "id": "GEO-005",
+  "category": "world",
+  "title": {
+    "fr": "Les fleuves et les grands lacs",
+    "en": "Rivers and Great Lakes",
+    "es": "Los ríos y los grandes lagos",
+    "pt": "Os rios e os grandes lagos",
+    "ht": "Rivyè ak gwo lak yo",
+    "de": "Flüsse und große Seen",
+    "ar": "الأنهار والبحيرات الكبرى",
+    "zh-CN": "河流与大型湖泊"
+  },
+  "questions": [
+    {
+      "id": "GEO-005-001",
+      "question": {
+        "fr": "Quel fleuve est traditionnellement considéré comme le plus long du monde ?",
+        "en": "Which river is traditionally considered the longest in the world?",
+        "es": "¿Qué río se considera tradicionalmente el más largo del mundo?",
+        "pt": "Qual rio é tradicionalmente considerado o mais longo do mundo?",
+        "ht": "Ki rivyè yo tradisyonèlman konsidere kòm pi long nan mond lan?",
+        "de": "Welcher Fluss gilt traditionell als der längste der Welt?",
+        "ar": "أي نهر يُعد تقليديًا أطول نهر في العالم؟",
+        "zh-CN": "哪条河流传统上被认为是世界上最长的？"
+      },
+      "options": [
+        {
+          "fr": "L'Amazone",
+          "en": "The Amazon",
+          "es": "El Amazonas",
+          "pt": "O Amazonas",
+          "ht": "Amazon",
+          "de": "Der Amazonas",
+          "ar": "الأمازون",
+          "zh-CN": "亚马孙河"
+        },
+        {
+          "fr": "Le Nil",
+          "en": "The Nile",
+          "es": "El Nilo",
+          "pt": "O Nilo",
+          "ht": "Nil",
+          "de": "Der Nil",
+          "ar": "النيل",
+          "zh-CN": "尼罗河"
+        },
+        {
+          "fr": "Le Yangtsé",
+          "en": "The Yangtze",
+          "es": "El Yangtsé",
+          "pt": "O Yangtzé",
+          "ht": "Yangtsé",
+          "de": "Der Jangtse",
+          "ar": "نهر اليانغتسي",
+          "zh-CN": "长江"
+        },
+        {
+          "fr": "Le Mississippi",
+          "en": "The Mississippi",
+          "es": "El Misisipi",
+          "pt": "O Mississippi",
+          "ht": "Mississippi",
+          "de": "Der Mississippi",
+          "ar": "الميسيسيبي",
+          "zh-CN": "密西西比河"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Nil est traditionnellement présenté comme le plus long fleuve du monde. Certaines études donnent toutefois l'avantage à l'Amazone selon la méthode de mesure.",
+        "en": "The Nile is traditionally presented as the world's longest river. Some studies, however, rank the Amazon first depending on the measurement method.",
+        "es": "El Nilo se presenta tradicionalmente como el río más largo del mundo. Sin embargo, algunos estudios sitúan primero al Amazonas según el método de medición.",
+        "pt": "O Nilo é tradicionalmente apresentado como o rio mais longo do mundo. Porém, alguns estudos colocam o Amazonas em primeiro lugar, dependendo do método de medição.",
+        "ht": "Tradisyonèlman, yo prezante Nil la kòm rivyè ki pi long nan mond lan. Men kèk etid mete Amazon an premye selon fason yo mezire l.",
+        "de": "Der Nil wird traditionell als längster Fluss der Welt bezeichnet. Einige Studien sehen jedoch je nach Messmethode den Amazonas vorne.",
+        "ar": "يُقدَّم النيل تقليديًا باعتباره أطول أنهار العالم، لكن بعض الدراسات تضع الأمازون في المرتبة الأولى حسب طريقة القياس.",
+        "zh-CN": "尼罗河传统上被认为是世界最长的河流。不过，根据测量方法不同，一些研究认为亚马孙河更长。"
+      }
+    },
+    {
+      "id": "GEO-005-002",
+      "question": {
+        "fr": "Quel fleuve possède le plus grand débit d'eau au monde ?",
+        "en": "Which river has the greatest water flow in the world?",
+        "es": "¿Qué río tiene el mayor caudal de agua del mundo?",
+        "pt": "Qual rio possui a maior vazão de água do mundo?",
+        "ht": "Ki rivyè ki gen pi gwo debi dlo nan mond lan?",
+        "de": "Welcher Fluss hat weltweit die größte Wassermenge?",
+        "ar": "أي نهر يمتلك أكبر تدفق للمياه في العالم؟",
+        "zh-CN": "世界上水流量最大的河流是哪一条？"
+      },
+      "options": [
+        {
+          "fr": "Le Nil",
+          "en": "The Nile",
+          "es": "El Nilo",
+          "pt": "O Nilo",
+          "ht": "Nil",
+          "de": "Der Nil",
+          "ar": "النيل",
+          "zh-CN": "尼罗河"
+        },
+        {
+          "fr": "Le Congo",
+          "en": "The Congo",
+          "es": "El Congo",
+          "pt": "O Congo",
+          "ht": "Kongo",
+          "de": "Der Kongo",
+          "ar": "الكونغو",
+          "zh-CN": "刚果河"
+        },
+        {
+          "fr": "L'Amazone",
+          "en": "The Amazon",
+          "es": "El Amazonas",
+          "pt": "O Amazonas",
+          "ht": "Amazon",
+          "de": "Der Amazonas",
+          "ar": "الأمازون",
+          "zh-CN": "亚马孙河"
+        },
+        {
+          "fr": "Le Danube",
+          "en": "The Danube",
+          "es": "El Danubio",
+          "pt": "O Danúbio",
+          "ht": "Danib",
+          "de": "Die Donau",
+          "ar": "الدانوب",
+          "zh-CN": "多瑙河"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "L'Amazone possède le plus grand débit moyen de tous les fleuves du monde et transporte une immense quantité d'eau vers l'océan Atlantique.",
+        "en": "The Amazon has the greatest average flow of any river in the world and carries enormous amounts of water into the Atlantic Ocean.",
+        "es": "El Amazonas tiene el mayor caudal medio de todos los ríos del mundo y transporta enormes cantidades de agua al océano Atlántico.",
+        "pt": "O Amazonas possui a maior vazão média entre os rios do mundo e leva enormes quantidades de água ao oceano Atlântico.",
+        "ht": "Amazon gen pi gwo debi mwayèn pami tout rivyè nan mond lan epi li vide anpil dlo nan oseyan Atlantik la.",
+        "de": "Der Amazonas hat den größten durchschnittlichen Abfluss aller Flüsse der Welt und führt gewaltige Wassermengen in den Atlantik.",
+        "ar": "يمتلك نهر الأمازون أكبر متوسط تدفق بين أنهار العالم، ويصب كميات هائلة من المياه في المحيط الأطلسي.",
+        "zh-CN": "亚马孙河的平均流量居世界河流之首，并向大西洋输送大量水。"
+      }
+    },
+    {
+      "id": "GEO-005-003",
+      "question": {
+        "fr": "Quel fleuve traverse la ville de Londres ?",
+        "en": "Which river flows through the city of London?",
+        "es": "¿Qué río atraviesa la ciudad de Londres?",
+        "pt": "Qual rio atravessa a cidade de Londres?",
+        "ht": "Ki rivyè ki travèse vil Lond?",
+        "de": "Welcher Fluss fließt durch London?",
+        "ar": "أي نهر يمر عبر مدينة لندن؟",
+        "zh-CN": "哪条河流穿过伦敦市？"
+      },
+      "options": [
+        {
+          "fr": "La Seine",
+          "en": "The Seine",
+          "es": "El Sena",
+          "pt": "O Sena",
+          "ht": "Sèn",
+          "de": "Die Seine",
+          "ar": "السين",
+          "zh-CN": "塞纳河"
+        },
+        {
+          "fr": "La Tamise",
+          "en": "The Thames",
+          "es": "El Támesis",
+          "pt": "O Tâmisa",
+          "ht": "Tèmis",
+          "de": "Die Themse",
+          "ar": "التايمز",
+          "zh-CN": "泰晤士河"
+        },
+        {
+          "fr": "Le Rhin",
+          "en": "The Rhine",
+          "es": "El Rin",
+          "pt": "O Reno",
+          "ht": "Rin",
+          "de": "Der Rhein",
+          "ar": "الراين",
+          "zh-CN": "莱茵河"
+        },
+        {
+          "fr": "Le Tage",
+          "en": "The Tagus",
+          "es": "El Tajo",
+          "pt": "O Tejo",
+          "ht": "Tajo",
+          "de": "Der Tejo",
+          "ar": "نهر تاجه",
+          "zh-CN": "塔霍河"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La Tamise traverse Londres et joue un rôle important dans l'histoire et le développement de la capitale britannique.",
+        "en": "The Thames flows through London and has played an important role in the history and development of the British capital.",
+        "es": "El Támesis atraviesa Londres y ha desempeñado un papel importante en la historia y el desarrollo de la capital británica.",
+        "pt": "O Tâmisa atravessa Londres e desempenhou um papel importante na história e no desenvolvimento da capital britânica.",
+        "ht": "Tèmis travèse Lond epi li te jwe yon wòl enpòtan nan istwa ak devlopman kapital britanik la.",
+        "de": "Die Themse fließt durch London und spielte eine wichtige Rolle in der Geschichte und Entwicklung der britischen Hauptstadt.",
+        "ar": "يمر نهر التايمز عبر لندن، وقد أدى دورًا مهمًا في تاريخ العاصمة البريطانية وتطورها.",
+        "zh-CN": "泰晤士河流经伦敦，在英国首都的历史和发展中发挥了重要作用。"
+      }
+    },
+    {
+      "id": "GEO-005-004",
+      "question": {
+        "fr": "Quel fleuve traverse plusieurs grandes villes européennes, dont Vienne, Budapest et Belgrade ?",
+        "en": "Which river flows through several major European cities, including Vienna, Budapest and Belgrade?",
+        "es": "¿Qué río atraviesa varias grandes ciudades europeas, como Viena, Budapest y Belgrado?",
+        "pt": "Qual rio atravessa várias grandes cidades europeias, incluindo Viena, Budapeste e Belgrado?",
+        "ht": "Ki rivyè ki travèse plizyè gwo vil ann Ewòp, tankou Vyèn, Budapest ak Bèlgrad?",
+        "de": "Welcher Fluss fließt durch mehrere große europäische Städte, darunter Wien, Budapest und Belgrad?",
+        "ar": "أي نهر يمر عبر عدة مدن أوروبية كبرى، منها فيينا وبودابست وبلغراد؟",
+        "zh-CN": "哪条河流流经维也纳、布达佩斯和贝尔格莱德等欧洲大城市？"
+      },
+      "options": [
+        {
+          "fr": "Le Danube",
+          "en": "The Danube",
+          "es": "El Danubio",
+          "pt": "O Danúbio",
+          "ht": "Danib",
+          "de": "Die Donau",
+          "ar": "الدانوب",
+          "zh-CN": "多瑙河"
+        },
+        {
+          "fr": "Le Rhin",
+          "en": "The Rhine",
+          "es": "El Rin",
+          "pt": "O Reno",
+          "ht": "Rin",
+          "de": "Der Rhein",
+          "ar": "الراين",
+          "zh-CN": "莱茵河"
+        },
+        {
+          "fr": "La Volga",
+          "en": "The Volga",
+          "es": "El Volga",
+          "pt": "O Volga",
+          "ht": "Volga",
+          "de": "Die Wolga",
+          "ar": "الفولغا",
+          "zh-CN": "伏尔加河"
+        },
+        {
+          "fr": "L'Elbe",
+          "en": "The Elbe",
+          "es": "El Elba",
+          "pt": "O Elba",
+          "ht": "Elb",
+          "de": "Die Elbe",
+          "ar": "الإلبه",
+          "zh-CN": "易北河"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Danube traverse ou longe de nombreuses villes européennes et se jette dans la mer Noire.",
+        "en": "The Danube flows through or along many European cities and empties into the Black Sea.",
+        "es": "El Danubio atraviesa o bordea numerosas ciudades europeas y desemboca en el mar Negro.",
+        "pt": "O Danúbio atravessa ou passa por muitas cidades europeias e deságua no mar Negro.",
+        "ht": "Danib travèse oswa pase bò anpil vil ann Ewòp epi li debouche nan lanmè Nwa a.",
+        "de": "Die Donau fließt durch oder entlang zahlreicher europäischer Städte und mündet ins Schwarze Meer.",
+        "ar": "يمر نهر الدانوب عبر مدن أوروبية عديدة أو بمحاذاتها، ويصب في البحر الأسود.",
+        "zh-CN": "多瑙河流经或经过许多欧洲城市，最终注入黑海。"
+      }
+    },
+    {
+      "id": "GEO-005-005",
+      "question": {
+        "fr": "Quel fleuve traverse l'Égypte et a joué un rôle essentiel dans le développement de la civilisation égyptienne antique ?",
+        "en": "Which river flows through Egypt and played an essential role in the development of ancient Egyptian civilization?",
+        "es": "¿Qué río atraviesa Egipto y desempeñó un papel esencial en el desarrollo de la antigua civilización egipcia?",
+        "pt": "Qual rio atravessa o Egito e teve um papel essencial no desenvolvimento da antiga civilização egípcia?",
+        "ht": "Ki rivyè ki travèse Ejip epi ki te jwe yon wòl enpòtan nan devlopman ansyen sivilizasyon ejipsyen an?",
+        "de": "Welcher Fluss fließt durch Ägypten und spielte eine entscheidende Rolle bei der Entwicklung der altägyptischen Zivilisation?",
+        "ar": "أي نهر يمر عبر مصر وكان له دور أساسي في تطور الحضارة المصرية القديمة؟",
+        "zh-CN": "哪条河流穿过埃及，并对古埃及文明的发展起到了关键作用？"
+      },
+      "options": [
+        {
+          "fr": "Le Congo",
+          "en": "The Congo",
+          "es": "El Congo",
+          "pt": "O Congo",
+          "ht": "Kongo",
+          "de": "Der Kongo",
+          "ar": "الكونغو",
+          "zh-CN": "刚果河"
+        },
+        {
+          "fr": "Le Nil",
+          "en": "The Nile",
+          "es": "El Nilo",
+          "pt": "O Nilo",
+          "ht": "Nil",
+          "de": "Der Nil",
+          "ar": "النيل",
+          "zh-CN": "尼罗河"
+        },
+        {
+          "fr": "Le Niger",
+          "en": "The Niger",
+          "es": "El Níger",
+          "pt": "O Níger",
+          "ht": "Nijè",
+          "de": "Der Niger",
+          "ar": "النيجر",
+          "zh-CN": "尼日尔河"
+        },
+        {
+          "fr": "Le Zambèze",
+          "en": "The Zambezi",
+          "es": "El Zambeze",
+          "pt": "O Zambeze",
+          "ht": "Zambezi",
+          "de": "Der Sambesi",
+          "ar": "الزامبيزي",
+          "zh-CN": "赞比西河"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les crues du Nil ont longtemps fertilisé les terres agricoles d'Égypte et favorisé l'installation de populations le long de ses rives.",
+        "en": "For centuries, the Nile's floods enriched Egyptian farmland and supported settlements along its banks.",
+        "es": "Durante siglos, las crecidas del Nilo fertilizaron las tierras agrícolas de Egipto y favorecieron los asentamientos a lo largo de sus orillas.",
+        "pt": "Durante séculos, as cheias do Nilo fertilizaram as terras agrícolas do Egito e favoreceram os assentamentos ao longo de suas margens.",
+        "ht": "Pandan plizyè syèk, inondasyon Nil la te fè tè agrikòl Ejip yo vin pi fètil epi te favorize lavi sou bò rivyè a.",
+        "de": "Die Überschwemmungen des Nils machten Ägyptens Ackerland über Jahrhunderte fruchtbar und förderten Siedlungen an seinen Ufern.",
+        "ar": "خصبت فيضانات النيل الأراضي الزراعية في مصر لقرون، وساعدت على نشوء التجمعات السكانية على ضفافه.",
+        "zh-CN": "几个世纪以来，尼罗河的泛滥滋养了埃及农田，也促进了沿岸聚落的发展。"
+      }
+    },
+    {
+      "id": "GEO-005-006",
+      "question": {
+        "fr": "Quel fleuve traverse le nord de l'Inde et possède une grande importance religieuse dans l'hindouisme ?",
+        "en": "Which river flows through northern India and has great religious significance in Hinduism?",
+        "es": "¿Qué río atraviesa el norte de la India y tiene gran importancia religiosa en el hinduismo?",
+        "pt": "Qual rio atravessa o norte da Índia e tem grande importância religiosa no hinduísmo?",
+        "ht": "Ki rivyè ki travèse nò peyi End epi ki gen gwo enpòtans relijye nan endouyis?",
+        "de": "Welcher Fluss fließt durch Nordindien und hat im Hinduismus große religiöse Bedeutung?",
+        "ar": "أي نهر يمر عبر شمال الهند وله أهمية دينية كبيرة في الهندوسية؟",
+        "zh-CN": "哪条河流流经印度北部，并在印度教中具有重要宗教意义？"
+      },
+      "options": [
+        {
+          "fr": "Le Gange",
+          "en": "The Ganges",
+          "es": "El Ganges",
+          "pt": "O Ganges",
+          "ht": "Ganj",
+          "de": "Der Ganges",
+          "ar": "الغانج",
+          "zh-CN": "恒河"
+        },
+        {
+          "fr": "L'Indus",
+          "en": "The Indus",
+          "es": "El Indo",
+          "pt": "O Indo",
+          "ht": "Endis",
+          "de": "Der Indus",
+          "ar": "نهر السند",
+          "zh-CN": "印度河"
+        },
+        {
+          "fr": "Le Brahmapoutre",
+          "en": "The Brahmaputra",
+          "es": "El Brahmaputra",
+          "pt": "O Bramaputra",
+          "ht": "Brahmaputra",
+          "de": "Der Brahmaputra",
+          "ar": "براهمابوترا",
+          "zh-CN": "布拉马普特拉河"
+        },
+        {
+          "fr": "Le Mékong",
+          "en": "The Mekong",
+          "es": "El Mekong",
+          "pt": "O Mekong",
+          "ht": "Mekong",
+          "de": "Der Mekong",
+          "ar": "الميكونغ",
+          "zh-CN": "湄公河"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Gange est considéré comme sacré par de nombreux hindous et traverse une région très peuplée du sous-continent indien.",
+        "en": "The Ganges is considered sacred by many Hindus and flows through a densely populated region of the Indian subcontinent.",
+        "es": "El Ganges es considerado sagrado por muchos hindúes y atraviesa una región muy poblada del subcontinente indio.",
+        "pt": "O Ganges é considerado sagrado por muitos hindus e atravessa uma região densamente povoada do subcontinente indiano.",
+        "ht": "Anpil endou konsidere Ganj kòm yon rivyè sakre. Li travèse yon rejyon ki gen anpil moun nan soukontinan Endyen an.",
+        "de": "Der Ganges gilt vielen Hindus als heilig und fließt durch eine dicht besiedelte Region des indischen Subkontinents.",
+        "ar": "يعتبر كثير من الهندوس نهر الغانج مقدسًا، ويمر عبر منطقة كثيفة السكان في شبه القارة الهندية.",
+        "zh-CN": "恒河被许多印度教徒视为圣河，并流经印度次大陆人口稠密的地区。"
+      }
+    },
+    {
+      "id": "GEO-005-007",
+      "question": {
+        "fr": "Quel fleuve traverse une grande partie de la Chine et est aussi appelé Chang Jiang ?",
+        "en": "Which river flows through much of China and is also called Chang Jiang?",
+        "es": "¿Qué río atraviesa gran parte de China y también se llama Chang Jiang?",
+        "pt": "Qual rio atravessa grande parte da China e também é chamado de Chang Jiang?",
+        "ht": "Ki rivyè ki travèse yon gwo pati nan Lachin epi yo rele Chang Jiang tou?",
+        "de": "Welcher Fluss fließt durch große Teile Chinas und wird auch Chang Jiang genannt?",
+        "ar": "أي نهر يمر عبر جزء كبير من الصين ويُعرف أيضًا باسم تشانغ جيانغ؟",
+        "zh-CN": "哪条河流流经中国大部分地区，也被称为长江？"
+      },
+      "options": [
+        {
+          "fr": "Le fleuve Jaune",
+          "en": "The Yellow River",
+          "es": "El río Amarillo",
+          "pt": "O Rio Amarelo",
+          "ht": "Rivyè Jòn nan",
+          "de": "Der Gelbe Fluss",
+          "ar": "النهر الأصفر",
+          "zh-CN": "黄河"
+        },
+        {
+          "fr": "Le Yangtsé",
+          "en": "The Yangtze",
+          "es": "El Yangtsé",
+          "pt": "O Yangtzé",
+          "ht": "Yangtsé",
+          "de": "Der Jangtse",
+          "ar": "نهر اليانغتسي",
+          "zh-CN": "长江"
+        },
+        {
+          "fr": "Le Mékong",
+          "en": "The Mekong",
+          "es": "El Mekong",
+          "pt": "O Mekong",
+          "ht": "Mekong",
+          "de": "Der Mekong",
+          "ar": "الميكونغ",
+          "zh-CN": "湄公河"
+        },
+        {
+          "fr": "L'Amour",
+          "en": "The Amur",
+          "es": "El Amur",
+          "pt": "O Amur",
+          "ht": "Amour",
+          "de": "Der Amur",
+          "ar": "نهر آمور",
+          "zh-CN": "黑龙江"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Yangtsé est le plus long fleuve d'Asie. Il traverse la Chine d'ouest en est avant de se jeter dans la mer de Chine orientale.",
+        "en": "The Yangtze is the longest river in Asia. It crosses China from west to east before reaching the East China Sea.",
+        "es": "El Yangtsé es el río más largo de Asia. Atraviesa China de oeste a este antes de desembocar en el mar de China Oriental.",
+        "pt": "O Yangtzé é o rio mais longo da Ásia. Ele atravessa a China de oeste a leste antes de chegar ao mar da China Oriental.",
+        "ht": "Yangtsé se rivyè ki pi long ann Azi. Li travèse Lachin soti nan lwès pou rive nan lès anvan li debouche nan lanmè Lachin Lès la.",
+        "de": "Der Jangtse ist der längste Fluss Asiens. Er durchquert China von Westen nach Osten und mündet ins Ostchinesische Meer.",
+        "ar": "اليانغتسي هو أطول أنهار آسيا. يعبر الصين من الغرب إلى الشرق قبل أن يصب في بحر الصين الشرقي.",
+        "zh-CN": "长江是亚洲最长的河流。它自西向东横穿中国，最终注入东海。"
+      }
+    },
+    {
+      "id": "GEO-005-008",
+      "question": {
+        "fr": "Quel fleuve est le plus long d'Europe ?",
+        "en": "Which river is the longest in Europe?",
+        "es": "¿Qué río es el más largo de Europa?",
+        "pt": "Qual é o rio mais longo da Europa?",
+        "ht": "Ki rivyè ki pi long ann Ewòp?",
+        "de": "Welcher Fluss ist der längste Europas?",
+        "ar": "ما أطول نهر في أوروبا؟",
+        "zh-CN": "欧洲最长的河流是哪一条？"
+      },
+      "options": [
+        {
+          "fr": "Le Danube",
+          "en": "The Danube",
+          "es": "El Danubio",
+          "pt": "O Danúbio",
+          "ht": "Danib",
+          "de": "Die Donau",
+          "ar": "الدانوب",
+          "zh-CN": "多瑙河"
+        },
+        {
+          "fr": "Le Rhin",
+          "en": "The Rhine",
+          "es": "El Rin",
+          "pt": "O Reno",
+          "ht": "Rin",
+          "de": "Der Rhein",
+          "ar": "الراين",
+          "zh-CN": "莱茵河"
+        },
+        {
+          "fr": "La Volga",
+          "en": "The Volga",
+          "es": "El Volga",
+          "pt": "O Volga",
+          "ht": "Volga",
+          "de": "Die Wolga",
+          "ar": "الفولغا",
+          "zh-CN": "伏尔加河"
+        },
+        {
+          "fr": "La Loire",
+          "en": "The Loire",
+          "es": "El Loira",
+          "pt": "O Loire",
+          "ht": "Loire",
+          "de": "Die Loire",
+          "ar": "نهر اللوار",
+          "zh-CN": "卢瓦尔河"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "La Volga, située en Russie, est le plus long fleuve d'Europe. Elle se jette dans la mer Caspienne.",
+        "en": "The Volga, located in Russia, is Europe's longest river. It flows into the Caspian Sea.",
+        "es": "El Volga, situado en Rusia, es el río más largo de Europa. Desemboca en el mar Caspio.",
+        "pt": "O Volga, localizado na Rússia, é o rio mais longo da Europa. Deságua no mar Cáspio.",
+        "ht": "Volga, ki nan Larisi, se rivyè ki pi long ann Ewòp. Li debouche nan lanmè Kaspyèn nan.",
+        "de": "Die Wolga in Russland ist Europas längster Fluss. Sie mündet ins Kaspische Meer.",
+        "ar": "نهر الفولغا الواقع في روسيا هو أطول أنهار أوروبا، ويصب في بحر قزوين.",
+        "zh-CN": "位于俄罗斯的伏尔加河是欧洲最长的河流，最终注入里海。"
+      }
+    },
+    {
+      "id": "GEO-005-009",
+      "question": {
+        "fr": "Quel fleuve traverse la forêt tropicale du bassin du Congo ?",
+        "en": "Which river flows through the tropical rainforest of the Congo Basin?",
+        "es": "¿Qué río atraviesa la selva tropical de la cuenca del Congo?",
+        "pt": "Qual rio atravessa a floresta tropical da bacia do Congo?",
+        "ht": "Ki rivyè ki travèse forè twopikal basen Kongo a?",
+        "de": "Welcher Fluss fließt durch den tropischen Regenwald des Kongobeckens?",
+        "ar": "أي نهر يمر عبر الغابات المطيرة الاستوائية في حوض الكونغو؟",
+        "zh-CN": "哪条河流流经刚果盆地的热带雨林？"
+      },
+      "options": [
+        {
+          "fr": "Le Congo",
+          "en": "The Congo",
+          "es": "El Congo",
+          "pt": "O Congo",
+          "ht": "Kongo",
+          "de": "Der Kongo",
+          "ar": "الكونغو",
+          "zh-CN": "刚果河"
+        },
+        {
+          "fr": "Le Niger",
+          "en": "The Niger",
+          "es": "El Níger",
+          "pt": "O Níger",
+          "ht": "Nijè",
+          "de": "Der Niger",
+          "ar": "النيجر",
+          "zh-CN": "尼日尔河"
+        },
+        {
+          "fr": "Le Zambèze",
+          "en": "The Zambezi",
+          "es": "El Zambeze",
+          "pt": "O Zambeze",
+          "ht": "Zambezi",
+          "de": "Der Sambesi",
+          "ar": "الزامبيزي",
+          "zh-CN": "赞比西河"
+        },
+        {
+          "fr": "Le Nil",
+          "en": "The Nile",
+          "es": "El Nilo",
+          "pt": "O Nilo",
+          "ht": "Nil",
+          "de": "Der Nil",
+          "ar": "النيل",
+          "zh-CN": "尼罗河"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le fleuve Congo traverse une vaste région de forêts tropicales en Afrique centrale. Son bassin abrite une biodiversité remarquable.",
+        "en": "The Congo River flows through a vast area of tropical rainforest in Central Africa. Its basin supports remarkable biodiversity.",
+        "es": "El río Congo atraviesa una extensa región de selvas tropicales en África central. Su cuenca alberga una biodiversidad extraordinaria.",
+        "pt": "O rio Congo atravessa uma vasta região de florestas tropicais na África Central. Sua bacia abriga uma biodiversidade extraordinária.",
+        "ht": "Rivyè Kongo travèse yon gwo rejyon forè twopikal nan Afrik Santral. Basen li gen anpil divèsite biyolojik.",
+        "de": "Der Kongo fließt durch ein großes Gebiet tropischen Regenwaldes in Zentralafrika. Sein Becken beherbergt eine bemerkenswerte Artenvielfalt.",
+        "ar": "يمر نهر الكونغو عبر مساحة واسعة من الغابات المطيرة في وسط أفريقيا، ويضم حوضه تنوعًا بيولوجيًا كبيرًا.",
+        "zh-CN": "刚果河流经中非大片热带雨林，其流域拥有丰富的生物多样性。"
+      }
+    },
+    {
+      "id": "GEO-005-010",
+      "question": {
+        "fr": "Quel fleuve traverse le sud-ouest des États-Unis et le nord du Mexique avant de se jeter dans le golfe de Californie ?",
+        "en": "Which river flows through the southwestern United States and northern Mexico before reaching the Gulf of California?",
+        "es": "¿Qué río atraviesa el suroeste de Estados Unidos y el norte de México antes de desembocar en el golfo de California?",
+        "pt": "Qual rio atravessa o sudoeste dos Estados Unidos e o norte do México antes de chegar ao golfo da Califórnia?",
+        "ht": "Ki rivyè ki travèse sidwès Etazini ak nò Meksik anvan li rive nan Gòlf Kalifòni an?",
+        "de": "Welcher Fluss fließt durch den Südwesten der USA und den Norden Mexikos, bevor er den Golf von Kalifornien erreicht?",
+        "ar": "أي نهر يمر عبر جنوب غرب الولايات المتحدة وشمال المكسيك قبل أن يصل إلى خليج كاليفورنيا؟",
+        "zh-CN": "哪条河流流经美国西南部和墨西哥北部，最终流入加利福尼亚湾？"
+      },
+      "options": [
+        {
+          "fr": "Le Colorado",
+          "en": "The Colorado",
+          "es": "El Colorado",
+          "pt": "O Colorado",
+          "ht": "Colorado",
+          "de": "Der Colorado",
+          "ar": "نهر كولورادو",
+          "zh-CN": "科罗拉多河"
+        },
+        {
+          "fr": "Le Mississippi",
+          "en": "The Mississippi",
+          "es": "El Misisipi",
+          "pt": "O Mississippi",
+          "ht": "Mississippi",
+          "de": "Der Mississippi",
+          "ar": "الميسيسيبي",
+          "zh-CN": "密西西比河"
+        },
+        {
+          "fr": "Le Missouri",
+          "en": "The Missouri",
+          "es": "El Misuri",
+          "pt": "O Missouri",
+          "ht": "Missouri",
+          "de": "Der Missouri",
+          "ar": "ميزوري",
+          "zh-CN": "密苏里河"
+        },
+        {
+          "fr": "Le Saint-Laurent",
+          "en": "The Saint Lawrence",
+          "es": "El San Lorenzo",
+          "pt": "O São Lourenço",
+          "ht": "Sen Lorans",
+          "de": "Der Sankt-Lorenz-Strom",
+          "ar": "نهر سانت لورانس",
+          "zh-CN": "圣劳伦斯河"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Colorado a creusé le célèbre Grand Canyon et traverse plusieurs régions arides avant d'atteindre le golfe de Californie.",
+        "en": "The Colorado carved the famous Grand Canyon and crosses several dry regions before reaching the Gulf of California.",
+        "es": "El Colorado excavó el famoso Gran Cañón y atraviesa varias regiones áridas antes de llegar al golfo de California.",
+        "pt": "O Colorado esculpiu o famoso Grand Canyon e atravessa várias regiões áridas antes de chegar ao golfo da Califórnia.",
+        "ht": "Colorado te fòme Gran Kanyon ki popilè a epi li travèse plizyè rejyon sèk anvan li rive nan Gòlf Kalifòni an.",
+        "de": "Der Colorado hat den berühmten Grand Canyon geformt und durchquert mehrere trockene Regionen, bevor er den Golf von Kalifornien erreicht.",
+        "ar": "نحت نهر كولورادو الأخدود العظيم الشهير، ويمر عبر مناطق جافة عديدة قبل وصوله إلى خليج كاليفورنيا.",
+        "zh-CN": "科罗拉多河冲刷形成了著名的大峡谷，并穿过多个干旱地区后流入加利福尼亚湾。"
+      }
+    },
+    {
+      "id": "GEO-005-011",
+      "question": {
+        "fr": "Quel est le plus grand lac d'eau douce au monde en superficie ?",
+        "en": "What is the world's largest freshwater lake by surface area?",
+        "es": "¿Cuál es el lago de agua dulce más grande del mundo por superficie?",
+        "pt": "Qual é o maior lago de água doce do mundo em área de superfície?",
+        "ht": "Ki pi gwo lak dlo dous nan mond lan selon sipèfisi li?",
+        "de": "Welcher ist flächenmäßig der größte Süßwassersee der Welt?",
+        "ar": "ما أكبر بحيرة للمياه العذبة في العالم من حيث المساحة؟",
+        "zh-CN": "按面积计算，世界上最大的淡水湖是哪一个？"
+      },
+      "options": [
+        {
+          "fr": "Le lac Victoria",
+          "en": "Lake Victoria",
+          "es": "El lago Victoria",
+          "pt": "O lago Vitória",
+          "ht": "Lak Victoria",
+          "de": "Der Victoriasee",
+          "ar": "بحيرة فيكتوريا",
+          "zh-CN": "维多利亚湖"
+        },
+        {
+          "fr": "Le lac Supérieur",
+          "en": "Lake Superior",
+          "es": "El lago Superior",
+          "pt": "O lago Superior",
+          "ht": "Lak Siperyè",
+          "de": "Der Oberer See",
+          "ar": "بحيرة سوبيريور",
+          "zh-CN": "苏必利尔湖"
+        },
+        {
+          "fr": "Le lac Baïkal",
+          "en": "Lake Baikal",
+          "es": "El lago Baikal",
+          "pt": "O lago Baikal",
+          "ht": "Lak Baikal",
+          "de": "Der Baikalsee",
+          "ar": "بحيرة بايكال",
+          "zh-CN": "贝加尔湖"
+        },
+        {
+          "fr": "Le lac Tanganyika",
+          "en": "Lake Tanganyika",
+          "es": "El lago Tanganica",
+          "pt": "O lago Tanganica",
+          "ht": "Lak Tanganyika",
+          "de": "Der Tanganjikasee",
+          "ar": "بحيرة تنجانيقا",
+          "zh-CN": "坦噶尼喀湖"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le lac Supérieur, en Amérique du Nord, est le plus grand lac d'eau douce du monde par superficie.",
+        "en": "Lake Superior in North America is the world's largest freshwater lake by surface area.",
+        "es": "El lago Superior, en América del Norte, es el lago de agua dulce más grande del mundo por superficie.",
+        "pt": "O lago Superior, na América do Norte, é o maior lago de água doce do mundo em área de superfície.",
+        "ht": "Lak Siperyè, nan Amerik di Nò, se pi gwo lak dlo dous nan mond lan selon sipèfisi li.",
+        "de": "Der Obere See in Nordamerika ist flächenmäßig der größte Süßwassersee der Welt.",
+        "ar": "بحيرة سوبيريور في أمريكا الشمالية هي أكبر بحيرة مياه عذبة في العالم من حيث المساحة.",
+        "zh-CN": "北美洲的苏必利尔湖是世界上面积最大的淡水湖。"
+      }
+    },
+    {
+      "id": "GEO-005-012",
+      "question": {
+        "fr": "Quel lac est le plus profond du monde ?",
+        "en": "Which lake is the deepest in the world?",
+        "es": "¿Cuál es el lago más profundo del mundo?",
+        "pt": "Qual é o lago mais profundo do mundo?",
+        "ht": "Ki lak ki pi fon nan mond lan?",
+        "de": "Welcher See ist der tiefste der Welt?",
+        "ar": "ما أعمق بحيرة في العالم؟",
+        "zh-CN": "世界上最深的湖泊是哪一个？"
+      },
+      "options": [
+        {
+          "fr": "Le lac Victoria",
+          "en": "Lake Victoria",
+          "es": "El lago Victoria",
+          "pt": "O lago Vitória",
+          "ht": "Lak Victoria",
+          "de": "Der Victoriasee",
+          "ar": "بحيرة فيكتوريا",
+          "zh-CN": "维多利亚湖"
+        },
+        {
+          "fr": "Le lac Baïkal",
+          "en": "Lake Baikal",
+          "es": "El lago Baikal",
+          "pt": "O lago Baikal",
+          "ht": "Lak Baikal",
+          "de": "Der Baikalsee",
+          "ar": "بحيرة بايكال",
+          "zh-CN": "贝加尔湖"
+        },
+        {
+          "fr": "Le lac Ontario",
+          "en": "Lake Ontario",
+          "es": "El lago Ontario",
+          "pt": "O lago Ontário",
+          "ht": "Lak Ontario",
+          "de": "Der Ontariosee",
+          "ar": "بحيرة أونتاريو",
+          "zh-CN": "安大略湖"
+        },
+        {
+          "fr": "Le lac Titicaca",
+          "en": "Lake Titicaca",
+          "es": "El lago Titicaca",
+          "pt": "O lago Titicaca",
+          "ht": "Lak Titicaca",
+          "de": "Der Titicacasee",
+          "ar": "بحيرة تيتيكاكا",
+          "zh-CN": "的的喀喀湖"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le lac Baïkal, en Sibérie, atteint environ 1 642 mètres de profondeur. Il contient une grande réserve d'eau douce.",
+        "en": "Lake Baikal in Siberia reaches about 1,642 metres in depth. It holds a vast reserve of freshwater.",
+        "es": "El lago Baikal, en Siberia, alcanza unos 1.642 metros de profundidad. Contiene una enorme reserva de agua dulce.",
+        "pt": "O lago Baikal, na Sibéria, atinge cerca de 1.642 metros de profundidade. Ele contém uma enorme reserva de água doce.",
+        "ht": "Lak Baikal, nan Sibery, rive anviwon 1 642 mèt pwofondè. Li gen yon gwo rezèv dlo dous.",
+        "de": "Der Baikalsee in Sibirien ist etwa 1.642 Meter tief und enthält einen gewaltigen Süßwasservorrat.",
+        "ar": "يبلغ عمق بحيرة بايكال في سيبيريا نحو 1642 مترًا، وتحتوي على مخزون هائل من المياه العذبة.",
+        "zh-CN": "西伯利亚的贝加尔湖深约1642米，拥有巨大的淡水储量。"
+      }
+    },
+    {
+      "id": "GEO-005-013",
+      "question": {
+        "fr": "Quel est le plus grand lac d'Afrique en superficie ?",
+        "en": "What is the largest lake in Africa by surface area?",
+        "es": "¿Cuál es el lago más grande de África por superficie?",
+        "pt": "Qual é o maior lago da África em área de superfície?",
+        "ht": "Ki pi gwo lak ann Afrik selon sipèfisi li?",
+        "de": "Welcher ist flächenmäßig der größte See Afrikas?",
+        "ar": "ما أكبر بحيرة في أفريقيا من حيث المساحة؟",
+        "zh-CN": "按面积计算，非洲最大的湖泊是哪一个？"
+      },
+      "options": [
+        {
+          "fr": "Le lac Tanganyika",
+          "en": "Lake Tanganyika",
+          "es": "El lago Tanganica",
+          "pt": "O lago Tanganica",
+          "ht": "Lak Tanganyika",
+          "de": "Der Tanganjikasee",
+          "ar": "بحيرة تنجانيقا",
+          "zh-CN": "坦噶尼喀湖"
+        },
+        {
+          "fr": "Le lac Malawi",
+          "en": "Lake Malawi",
+          "es": "El lago Malaui",
+          "pt": "O lago Malawi",
+          "ht": "Lak Malawi",
+          "de": "Der Malawisee",
+          "ar": "بحيرة ملاوي",
+          "zh-CN": "马拉维湖"
+        },
+        {
+          "fr": "Le lac Victoria",
+          "en": "Lake Victoria",
+          "es": "El lago Victoria",
+          "pt": "O lago Vitória",
+          "ht": "Lak Victoria",
+          "de": "Der Victoriasee",
+          "ar": "بحيرة فيكتوريا",
+          "zh-CN": "维多利亚湖"
+        },
+        {
+          "fr": "Le lac Tchad",
+          "en": "Lake Chad",
+          "es": "El lago Chad",
+          "pt": "O lago Chade",
+          "ht": "Lak Chad",
+          "de": "Der Tschadsee",
+          "ar": "بحيرة تشاد",
+          "zh-CN": "乍得湖"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "Le lac Victoria est le plus grand lac d'Afrique par superficie. Il est partagé entre plusieurs pays d'Afrique de l'Est.",
+        "en": "Lake Victoria is Africa's largest lake by surface area. It is shared by several East African countries.",
+        "es": "El lago Victoria es el más grande de África por superficie. Está compartido por varios países de África oriental.",
+        "pt": "O lago Vitória é o maior da África em área de superfície. Ele é compartilhado por vários países da África Oriental.",
+        "ht": "Lak Victoria se pi gwo lak ann Afrik selon sipèfisi li. Plizyè peyi nan Afrik de Lès pataje lak sa a.",
+        "de": "Der Victoriasee ist flächenmäßig Afrikas größter See. Er liegt in mehreren Ländern Ostafrikas.",
+        "ar": "بحيرة فيكتوريا هي أكبر بحيرات أفريقيا من حيث المساحة، وتتقاسمها عدة دول في شرق القارة.",
+        "zh-CN": "维多利亚湖是非洲面积最大的湖泊，由东非多个国家共同拥有。"
+      }
+    },
+    {
+      "id": "GEO-005-014",
+      "question": {
+        "fr": "Quel lac est situé entre le Pérou et la Bolivie, dans la cordillère des Andes ?",
+        "en": "Which lake lies between Peru and Bolivia in the Andes Mountains?",
+        "es": "¿Qué lago se encuentra entre Perú y Bolivia, en la cordillera de los Andes?",
+        "pt": "Qual lago fica entre o Peru e a Bolívia, na cordilheira dos Andes?",
+        "ht": "Ki lak ki ant Pewou ak Bolivi, nan chenn mòn And yo?",
+        "de": "Welcher See liegt zwischen Peru und Bolivien in den Anden?",
+        "ar": "أي بحيرة تقع بين بيرو وبوليفيا في جبال الأنديز؟",
+        "zh-CN": "哪一个湖泊位于秘鲁和玻利维亚之间的安第斯山脉中？"
+      },
+      "options": [
+        {
+          "fr": "Le lac Titicaca",
+          "en": "Lake Titicaca",
+          "es": "El lago Titicaca",
+          "pt": "O lago Titicaca",
+          "ht": "Lak Titicaca",
+          "de": "Der Titicacasee",
+          "ar": "بحيرة تيتيكاكا",
+          "zh-CN": "的的喀喀湖"
+        },
+        {
+          "fr": "Le lac Nicaragua",
+          "en": "Lake Nicaragua",
+          "es": "El lago Nicaragua",
+          "pt": "O lago Nicarágua",
+          "ht": "Lak Nikaragwa",
+          "de": "Der Nicaraguasee",
+          "ar": "بحيرة نيكاراغوا",
+          "zh-CN": "尼加拉瓜湖"
+        },
+        {
+          "fr": "Le lac Maracaibo",
+          "en": "Lake Maracaibo",
+          "es": "El lago de Maracaibo",
+          "pt": "O lago Maracaibo",
+          "ht": "Lak Maracaibo",
+          "de": "Der Maracaibosee",
+          "ar": "بحيرة ماراكايبو",
+          "zh-CN": "马拉开波湖"
+        },
+        {
+          "fr": "Le lac Poopó",
+          "en": "Lake Poopó",
+          "es": "El lago Poopó",
+          "pt": "O lago Poopó",
+          "ht": "Lak Poopó",
+          "de": "Der Poopósee",
+          "ar": "بحيرة بوبو",
+          "zh-CN": "波波湖"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le lac Titicaca se trouve à environ 3 812 mètres d'altitude. C'est l'un des grands lacs navigables les plus élevés du monde.",
+        "en": "Lake Titicaca lies at about 3,812 metres above sea level. It is one of the world's highest large navigable lakes.",
+        "es": "El lago Titicaca se encuentra a unos 3.812 metros de altitud. Es uno de los grandes lagos navegables más altos del mundo.",
+        "pt": "O lago Titicaca fica a cerca de 3.812 metros de altitude. É um dos grandes lagos navegáveis mais altos do mundo.",
+        "ht": "Lak Titicaca sitiye anviwon 3 812 mèt anlè nivo lanmè. Se youn nan gwo lak navigab ki pi wo nan mond lan.",
+        "de": "Der Titicacasee liegt auf etwa 3.812 Metern Höhe. Er gehört zu den höchstgelegenen großen schiffbaren Seen der Welt.",
+        "ar": "تقع بحيرة تيتيكاكا على ارتفاع نحو 3812 مترًا، وهي من أعلى البحيرات الكبيرة الصالحة للملاحة في العالم.",
+        "zh-CN": "的的喀喀湖海拔约3812米，是世界上海拔最高的大型可通航湖泊之一。"
+      }
+    },
+    {
+      "id": "GEO-005-015",
+      "question": {
+        "fr": "Quel lac est le plus grand lac salé du monde ?",
+        "en": "What is the world's largest salt lake?",
+        "es": "¿Cuál es el lago salado más grande del mundo?",
+        "pt": "Qual é o maior lago salgado do mundo?",
+        "ht": "Ki pi gwo lak sale nan mond lan?",
+        "de": "Welcher ist der größte Salzsee der Welt?",
+        "ar": "ما أكبر بحيرة مالحة في العالم؟",
+        "zh-CN": "世界上最大的咸水湖是哪一个？"
+      },
+      "options": [
+        {
+          "fr": "La mer Caspienne",
+          "en": "The Caspian Sea",
+          "es": "El mar Caspio",
+          "pt": "O mar Cáspio",
+          "ht": "Lanmè Kaspyèn nan",
+          "de": "Das Kaspische Meer",
+          "ar": "بحر قزوين",
+          "zh-CN": "里海"
+        },
+        {
+          "fr": "La mer Morte",
+          "en": "The Dead Sea",
+          "es": "El mar Muerto",
+          "pt": "O mar Morto",
+          "ht": "Lanmè Mouri a",
+          "de": "Das Tote Meer",
+          "ar": "البحر الميت",
+          "zh-CN": "死海"
+        },
+        {
+          "fr": "Le lac Baïkal",
+          "en": "Lake Baikal",
+          "es": "El lago Baikal",
+          "pt": "O lago Baikal",
+          "ht": "Lak Baikal",
+          "de": "Der Baikalsee",
+          "ar": "بحيرة بايكال",
+          "zh-CN": "贝加尔湖"
+        },
+        {
+          "fr": "Le lac Victoria",
+          "en": "Lake Victoria",
+          "es": "El lago Victoria",
+          "pt": "O lago Vitória",
+          "ht": "Lak Victoria",
+          "de": "Der Victoriasee",
+          "ar": "بحيرة فيكتوريا",
+          "zh-CN": "维多利亚湖"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La mer Caspienne est une immense étendue d'eau salée fermée. Malgré son nom, elle est considérée comme le plus grand lac du monde.",
+        "en": "The Caspian Sea is an enormous enclosed body of salt water. Despite its name, it is considered the world's largest lake.",
+        "es": "El mar Caspio es una enorme masa cerrada de agua salada. A pesar de su nombre, se considera el lago más grande del mundo.",
+        "pt": "O mar Cáspio é uma enorme massa fechada de água salgada. Apesar do nome, é considerado o maior lago do mundo.",
+        "ht": "Lanmè Kaspyèn nan se yon gwo kò dlo sale ki fèmen. Malgre non li, yo konsidere l kòm pi gwo lak nan mond lan.",
+        "de": "Das Kaspische Meer ist ein riesiges abgeschlossenes Salzwassergewässer. Trotz seines Namens gilt es als größter See der Welt.",
+        "ar": "بحر قزوين مساحة هائلة مغلقة من المياه المالحة، ويُعد أكبر بحيرة في العالم رغم اسمه.",
+        "zh-CN": "里海是一片巨大的封闭咸水水域。尽管名称中有“海”，它仍被视为世界最大的湖泊。"
+      }
+    },
+    {
+      "id": "GEO-005-016",
+      "question": {
+        "fr": "Quel lac africain est connu pour être le deuxième lac le plus profond du monde ?",
+        "en": "Which African lake is known as the world's second-deepest lake?",
+        "es": "¿Qué lago africano es conocido por ser el segundo más profundo del mundo?",
+        "pt": "Qual lago africano é conhecido por ser o segundo mais profundo do mundo?",
+        "ht": "Ki lak ann Afrik yo konnen kòm dezyèm lak ki pi fon nan mond lan?",
+        "de": "Welcher afrikanische See gilt als der zweittiefste der Welt?",
+        "ar": "أي بحيرة أفريقية تُعرف بأنها ثاني أعمق بحيرة في العالم؟",
+        "zh-CN": "哪一个非洲湖泊被认为是世界第二深的湖泊？"
+      },
+      "options": [
+        {
+          "fr": "Le lac Victoria",
+          "en": "Lake Victoria",
+          "es": "El lago Victoria",
+          "pt": "O lago Vitória",
+          "ht": "Lak Victoria",
+          "de": "Der Victoriasee",
+          "ar": "بحيرة فيكتوريا",
+          "zh-CN": "维多利亚湖"
+        },
+        {
+          "fr": "Le lac Tanganyika",
+          "en": "Lake Tanganyika",
+          "es": "El lago Tanganica",
+          "pt": "O lago Tanganica",
+          "ht": "Lak Tanganyika",
+          "de": "Der Tanganjikasee",
+          "ar": "بحيرة تنجانيقا",
+          "zh-CN": "坦噶尼喀湖"
+        },
+        {
+          "fr": "Le lac Tchad",
+          "en": "Lake Chad",
+          "es": "El lago Chad",
+          "pt": "O lago Chade",
+          "ht": "Lak Chad",
+          "de": "Der Tschadsee",
+          "ar": "بحيرة تشاد",
+          "zh-CN": "乍得湖"
+        },
+        {
+          "fr": "Le lac Malawi",
+          "en": "Lake Malawi",
+          "es": "El lago Malaui",
+          "pt": "O lago Malawi",
+          "ht": "Lak Malawi",
+          "de": "Der Malawisee",
+          "ar": "بحيرة ملاوي",
+          "zh-CN": "马拉维湖"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le lac Tanganyika, en Afrique de l'Est, atteint plus de 1 400 mètres de profondeur. Seul le lac Baïkal est plus profond.",
+        "en": "Lake Tanganyika in East Africa reaches more than 1,400 metres in depth. Only Lake Baikal is deeper.",
+        "es": "El lago Tanganica, en África oriental, supera los 1.400 metros de profundidad. Solo el lago Baikal es más profundo.",
+        "pt": "O lago Tanganica, na África Oriental, ultrapassa 1.400 metros de profundidade. Apenas o lago Baikal é mais profundo.",
+        "ht": "Lak Tanganyika, nan Afrik de Lès, gen plis pase 1 400 mèt pwofondè. Se sèlman lak Baikal ki pi fon.",
+        "de": "Der Tanganjikasee in Ostafrika ist über 1.400 Meter tief. Nur der Baikalsee ist tiefer.",
+        "ar": "يتجاوز عمق بحيرة تنجانيقا في شرق أفريقيا 1400 متر، ولا يزيد عليها في العمق سوى بحيرة بايكال.",
+        "zh-CN": "东非的坦噶尼喀湖深度超过1400米，只有贝加尔湖比它更深。"
+      }
+    },
+    {
+      "id": "GEO-005-017",
+      "question": {
+        "fr": "Quel fleuve forme une partie de la frontière entre les États-Unis et le Mexique ?",
+        "en": "Which river forms part of the border between the United States and Mexico?",
+        "es": "¿Qué río forma parte de la frontera entre Estados Unidos y México?",
+        "pt": "Qual rio forma parte da fronteira entre os Estados Unidos e o México?",
+        "ht": "Ki rivyè ki fòme yon pati nan fwontyè ant Etazini ak Meksik?",
+        "de": "Welcher Fluss bildet einen Teil der Grenze zwischen den USA und Mexiko?",
+        "ar": "أي نهر يشكل جزءًا من الحدود بين الولايات المتحدة والمكسيك؟",
+        "zh-CN": "哪条河流构成了美国和墨西哥之间的一部分边界？"
+      },
+      "options": [
+        {
+          "fr": "Le Rio Grande",
+          "en": "The Rio Grande",
+          "es": "El Río Grande",
+          "pt": "O Rio Grande",
+          "ht": "Rio Grande",
+          "de": "Der Rio Grande",
+          "ar": "ريو غراندي",
+          "zh-CN": "格兰德河"
+        },
+        {
+          "fr": "Le Colorado",
+          "en": "The Colorado",
+          "es": "El Colorado",
+          "pt": "O Colorado",
+          "ht": "Colorado",
+          "de": "Der Colorado",
+          "ar": "نهر كولورادو",
+          "zh-CN": "科罗拉多河"
+        },
+        {
+          "fr": "Le Mississippi",
+          "en": "The Mississippi",
+          "es": "El Misisipi",
+          "pt": "O Mississippi",
+          "ht": "Mississippi",
+          "de": "Der Mississippi",
+          "ar": "الميسيسيبي",
+          "zh-CN": "密西西比河"
+        },
+        {
+          "fr": "Le Columbia",
+          "en": "The Columbia",
+          "es": "El Columbia",
+          "pt": "O Columbia",
+          "ht": "Columbia",
+          "de": "Der Columbia River",
+          "ar": "نهر كولومبيا",
+          "zh-CN": "哥伦比亚河"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Rio Grande, appelé Río Bravo au Mexique, constitue une longue partie de la frontière entre les deux pays.",
+        "en": "The Rio Grande, called Río Bravo in Mexico, forms a long section of the border between the two countries.",
+        "es": "El Río Grande, llamado Río Bravo en México, constituye una larga parte de la frontera entre ambos países.",
+        "pt": "O Rio Grande, chamado Río Bravo no México, forma uma longa parte da fronteira entre os dois países.",
+        "ht": "Rio Grande, yo rele Río Bravo nan Meksik, fòme yon gwo pati nan fwontyè ant de peyi yo.",
+        "de": "Der Rio Grande, in Mexiko Río Bravo genannt, bildet einen langen Abschnitt der Grenze zwischen beiden Ländern.",
+        "ar": "يشكل نهر ريو غراندي، المعروف في المكسيك باسم ريو برافو، جزءًا طويلًا من الحدود بين البلدين.",
+        "zh-CN": "格兰德河在墨西哥也称为布拉沃河，它构成了两国之间很长一段边界。"
+      }
+    },
+    {
+      "id": "GEO-005-018",
+      "question": {
+        "fr": "Quel fleuve traverse le Vietnam et plusieurs autres pays d'Asie du Sud-Est ?",
+        "en": "Which river flows through Vietnam and several other Southeast Asian countries?",
+        "es": "¿Qué río atraviesa Vietnam y varios otros países del sudeste asiático?",
+        "pt": "Qual rio atravessa o Vietnã e vários outros países do Sudeste Asiático?",
+        "ht": "Ki rivyè ki travèse Vyetnam ak plizyè lòt peyi nan Azi Sidès?",
+        "de": "Welcher Fluss fließt durch Vietnam und mehrere andere Länder Südostasiens?",
+        "ar": "أي نهر يمر عبر فيتنام وعدة دول أخرى في جنوب شرق آسيا؟",
+        "zh-CN": "哪条河流流经越南以及东南亚其他几个国家？"
+      },
+      "options": [
+        {
+          "fr": "Le Mékong",
+          "en": "The Mekong",
+          "es": "El Mekong",
+          "pt": "O Mekong",
+          "ht": "Mekong",
+          "de": "Der Mekong",
+          "ar": "الميكونغ",
+          "zh-CN": "湄公河"
+        },
+        {
+          "fr": "Le Gange",
+          "en": "The Ganges",
+          "es": "El Ganges",
+          "pt": "O Ganges",
+          "ht": "Ganj",
+          "de": "Der Ganges",
+          "ar": "الغانج",
+          "zh-CN": "恒河"
+        },
+        {
+          "fr": "Le Yangtsé",
+          "en": "The Yangtze",
+          "es": "El Yangtsé",
+          "pt": "O Yangtzé",
+          "ht": "Yangtsé",
+          "de": "Der Jangtse",
+          "ar": "نهر اليانغتسي",
+          "zh-CN": "长江"
+        },
+        {
+          "fr": "L'Indus",
+          "en": "The Indus",
+          "es": "El Indo",
+          "pt": "O Indo",
+          "ht": "Endis",
+          "de": "Der Indus",
+          "ar": "نهر السند",
+          "zh-CN": "印度河"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Mékong traverse ou borde plusieurs pays d'Asie du Sud-Est avant de former un vaste delta au Vietnam.",
+        "en": "The Mekong flows through or along several Southeast Asian countries before forming a large delta in Vietnam.",
+        "es": "El Mekong atraviesa o bordea varios países del sudeste asiático antes de formar un gran delta en Vietnam.",
+        "pt": "O Mekong atravessa ou acompanha vários países do Sudeste Asiático antes de formar um grande delta no Vietnã.",
+        "ht": "Mekong travèse oswa pase sou fwontyè plizyè peyi nan Azi Sidès anvan li fòme yon gwo delta nan Vyetnam.",
+        "de": "Der Mekong fließt durch oder entlang mehrerer Länder Südostasiens, bevor er in Vietnam ein großes Delta bildet.",
+        "ar": "يمر نهر الميكونغ عبر عدة دول في جنوب شرق آسيا أو بمحاذاتها، ثم يشكل دلتا واسعة في فيتنام.",
+        "zh-CN": "湄公河流经或沿着东南亚多个国家延伸，最后在越南形成广阔的三角洲。"
+      }
+    },
+    {
+      "id": "GEO-005-019",
+      "question": {
+        "fr": "Quel lac est célèbre pour sa très forte salinité et sa situation au point le plus bas de la surface terrestre émergée ?",
+        "en": "Which lake is famous for its very high salinity and its location at the lowest exposed land elevation on Earth?",
+        "es": "¿Qué lago es famoso por su elevada salinidad y por estar en el punto más bajo de la superficie terrestre emergida?",
+        "pt": "Qual lago é famoso por sua alta salinidade e por estar no ponto mais baixo da superfície terrestre emersa?",
+        "ht": "Ki lak ki popilè pou dlo li ki gen anpil sèl ak pozisyon li nan pwen ki pi ba sou tè ki pa kouvri ak dlo?",
+        "de": "Welcher See ist für seinen hohen Salzgehalt und seine Lage am tiefsten Punkt der Landoberfläche bekannt?",
+        "ar": "أي بحيرة تشتهر بملوحتها الشديدة وموقعها عند أخفض نقطة على سطح اليابسة؟",
+        "zh-CN": "哪一个湖泊以盐度极高和位于陆地表面最低点而闻名？"
+      },
+      "options": [
+        {
+          "fr": "Le lac Baïkal",
+          "en": "Lake Baikal",
+          "es": "El lago Baikal",
+          "pt": "O lago Baikal",
+          "ht": "Lak Baikal",
+          "de": "Der Baikalsee",
+          "ar": "بحيرة بايكال",
+          "zh-CN": "贝加尔湖"
+        },
+        {
+          "fr": "La mer Morte",
+          "en": "The Dead Sea",
+          "es": "El mar Muerto",
+          "pt": "O mar Morto",
+          "ht": "Lanmè Mouri a",
+          "de": "Das Tote Meer",
+          "ar": "البحر الميت",
+          "zh-CN": "死海"
+        },
+        {
+          "fr": "Le lac Supérieur",
+          "en": "Lake Superior",
+          "es": "El lago Superior",
+          "pt": "O lago Superior",
+          "ht": "Lak Siperyè",
+          "de": "Der Obere See",
+          "ar": "بحيرة سوبيريور",
+          "zh-CN": "苏必利尔湖"
+        },
+        {
+          "fr": "Le lac Victoria",
+          "en": "Lake Victoria",
+          "es": "El lago Victoria",
+          "pt": "O lago Vitória",
+          "ht": "Lak Victoria",
+          "de": "Der Victoriasee",
+          "ar": "بحيرة فيكتوريا",
+          "zh-CN": "维多利亚湖"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La mer Morte est un lac salé situé à une altitude très inférieure au niveau de la mer. Sa forte salinité rend la flottaison particulièrement facile.",
+        "en": "The Dead Sea is a salt lake located far below sea level. Its high salinity makes floating especially easy.",
+        "es": "El mar Muerto es un lago salado situado muy por debajo del nivel del mar. Su elevada salinidad facilita mucho la flotación.",
+        "pt": "O mar Morto é um lago salgado situado muito abaixo do nível do mar. Sua alta salinidade torna a flutuação especialmente fácil.",
+        "ht": "Lanmè Mouri a se yon lak sale ki pi ba anpil pase nivo lanmè. Gwo kantite sèl nan dlo a fè moun flote pi fasil.",
+        "de": "Das Tote Meer ist ein Salzsee weit unterhalb des Meeresspiegels. Sein hoher Salzgehalt erleichtert das Treiben an der Oberfläche.",
+        "ar": "البحر الميت بحيرة مالحة تقع على ارتفاع منخفض جدًا تحت مستوى سطح البحر، وتجعل ملوحته العالية الطفو سهلًا.",
+        "zh-CN": "死海是一座盐湖，湖面远低于海平面。由于盐度很高，人在水中更容易漂浮。"
+      }
+    },
+    {
+      "id": "GEO-005-020",
+      "question": {
+        "fr": "Quels sont les cinq lacs qui forment les Grands Lacs d'Amérique du Nord ?",
+        "en": "Which five lakes make up the Great Lakes of North America?",
+        "es": "¿Qué cinco lagos forman los Grandes Lagos de América del Norte?",
+        "pt": "Quais são os cinco lagos que formam os Grandes Lagos da América do Norte?",
+        "ht": "Ki senk lak ki fòme Gran Lak Amerik di Nò yo?",
+        "de": "Welche fünf Seen bilden die Großen Seen Nordamerikas?",
+        "ar": "ما البحيرات الخمس التي تشكل البحيرات العظمى في أمريكا الشمالية؟",
+        "zh-CN": "北美五大湖由哪五个湖组成？"
+      },
+      "options": [
+        {
+          "fr": "Supérieur, Michigan, Huron, Érié et Ontario",
+          "en": "Superior, Michigan, Huron, Erie and Ontario",
+          "es": "Superior, Michigan, Hurón, Erie y Ontario",
+          "pt": "Superior, Michigan, Huron, Erie e Ontário",
+          "ht": "Siperyè, Michigan, Huron, Erie ak Ontario",
+          "de": "Oberer See, Michigansee, Huronsee, Eriesee und Ontariosee",
+          "ar": "سوبيريور وميشيغان وهورون وإيري وأونتاريو",
+          "zh-CN": "苏必利尔湖、密歇根湖、休伦湖、伊利湖和安大略湖"
+        },
+        {
+          "fr": "Victoria, Tanganyika, Malawi, Tchad et Baïkal",
+          "en": "Victoria, Tanganyika, Malawi, Chad and Baikal",
+          "es": "Victoria, Tanganica, Malaui, Chad y Baikal",
+          "pt": "Vitória, Tanganica, Malawi, Chade e Baikal",
+          "ht": "Victoria, Tanganyika, Malawi, Chad ak Baikal",
+          "de": "Victoriasee, Tanganjikasee, Malawisee, Tschadsee und Baikalsee",
+          "ar": "فيكتوريا وتنجانيقا وملاوي وتشاد وبايكال",
+          "zh-CN": "维多利亚湖、坦噶尼喀湖、马拉维湖、乍得湖和贝加尔湖"
+        },
+        {
+          "fr": "Caspienne, Morte, Rouge, Noire et Baltique",
+          "en": "Caspian, Dead, Red, Black and Baltic",
+          "es": "Caspio, Muerto, Rojo, Negro y Báltico",
+          "pt": "Cáspio, Morto, Vermelho, Negro e Báltico",
+          "ht": "Kaspyèn, Mouri, Wouj, Nwa ak Baltik",
+          "de": "Kaspisches Meer, Totes Meer, Rotes Meer, Schwarzes Meer und Ostsee",
+          "ar": "قزوين والميت والأحمر والأسود والبلطيق",
+          "zh-CN": "里海、死海、红海、黑海和波罗的海"
+        },
+        {
+          "fr": "Ladoga, Onega, Léman, Constance et Balaton",
+          "en": "Ladoga, Onega, Geneva, Constance and Balaton",
+          "es": "Ládoga, Onega, Lemán, Constanza y Balatón",
+          "pt": "Ládoga, Onega, Léman, Constança e Balaton",
+          "ht": "Ladoga, Onega, Leman, Konstans ak Balaton",
+          "de": "Ladogasee, Onegasee, Genfersee, Bodensee und Balaton",
+          "ar": "لادوغا وأونيغا وجنيف وكونستانس وبالاتون",
+          "zh-CN": "拉多加湖、奥涅加湖、日内瓦湖、博登湖和巴拉顿湖"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les cinq Grands Lacs sont reliés entre eux par des détroits et des cours d'eau. Ils se trouvent à la frontière entre le Canada et les États-Unis, sauf le lac Michigan qui est entièrement aux États-Unis.",
+        "en": "The five Great Lakes are connected by straits and waterways. They lie along the Canada–United States border, except Lake Michigan, which is entirely within the United States.",
+        "es": "Los cinco Grandes Lagos están conectados por estrechos y cursos de agua. Se encuentran junto a la frontera entre Canadá y Estados Unidos, excepto el lago Michigan, que está totalmente en Estados Unidos.",
+        "pt": "Os cinco Grandes Lagos estão ligados por estreitos e cursos de água. Ficam junto à fronteira entre o Canadá e os Estados Unidos, exceto o lago Michigan, que está inteiramente nos Estados Unidos.",
+        "ht": "Senk Gran Lak yo konekte youn ak lòt atravè kanal ak kou dlo. Yo sou fwontyè Kanada ak Etazini, sof lak Michigan ki nèt nan Etazini.",
+        "de": "Die fünf Großen Seen sind durch Wasserstraßen miteinander verbunden. Sie liegen an der Grenze zwischen Kanada und den USA, außer dem vollständig in den USA gelegenen Michigansee.",
+        "ar": "ترتبط البحيرات العظمى الخمس بالممرات المائية. وتقع على حدود كندا والولايات المتحدة، باستثناء بحيرة ميشيغان الواقعة بالكامل داخل الولايات المتحدة.",
+        "zh-CN": "五大湖通过水道彼此相连。它们位于加拿大和美国边界附近，只有密歇根湖完全位于美国境内。"
+      }
+    }
+  ]
+}

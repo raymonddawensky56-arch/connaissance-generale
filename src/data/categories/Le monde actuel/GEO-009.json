@@ -1,0 +1,1336 @@
+{
+  "id": "GEO-009",
+  "category": "world",
+  "title": {
+    "fr": "Les climats et les paysages du monde",
+    "en": "World Climates and Landscapes",
+    "es": "Los climas y paisajes del mundo",
+    "pt": "Os climas e as paisagens do mundo",
+    "ht": "Klima ak peyizaj nan mond lan",
+    "de": "Klima und Landschaften der Welt",
+    "ar": "مناخات العالم ومناظره الطبيعية",
+    "zh-CN": "世界气候与自然景观"
+  },
+  "questions": [
+    {
+      "id": "GEO-009-001",
+      "question": {
+        "fr": "Quel climat se caractérise par des températures élevées et des pluies abondantes presque toute l'année ?",
+        "en": "Which climate is characterized by high temperatures and abundant rainfall almost all year?",
+        "es": "¿Qué clima se caracteriza por temperaturas altas y lluvias abundantes casi todo el año?",
+        "pt": "Qual clima se caracteriza por temperaturas elevadas e chuvas abundantes durante quase todo o ano?",
+        "ht": "Ki klima ki gen gwo chalè ak anpil lapli prèske tout ane a?",
+        "de": "Welches Klima ist durch hohe Temperaturen und reichlich Niederschlag fast das ganze Jahr über gekennzeichnet?",
+        "ar": "أي مناخ يتميز بدرجات حرارة مرتفعة وأمطار غزيرة طوال العام تقريبًا؟",
+        "zh-CN": "哪种气候全年大部分时间气温较高且降雨充沛？"
+      },
+      "options": [
+        {
+          "fr": "Climat polaire",
+          "en": "Polar climate",
+          "es": "Clima polar",
+          "pt": "Clima polar",
+          "ht": "Klima polè",
+          "de": "Polarklima",
+          "ar": "المناخ القطبي",
+          "zh-CN": "极地气候"
+        },
+        {
+          "fr": "Climat équatorial",
+          "en": "Equatorial climate",
+          "es": "Clima ecuatorial",
+          "pt": "Clima equatorial",
+          "ht": "Klima ekatoryal",
+          "de": "Äquatorialklima",
+          "ar": "المناخ الاستوائي",
+          "zh-CN": "赤道气候"
+        },
+        {
+          "fr": "Climat désertique",
+          "en": "Desert climate",
+          "es": "Clima desértico",
+          "pt": "Clima desértico",
+          "ht": "Klima dezè",
+          "de": "Wüstenklima",
+          "ar": "المناخ الصحراوي",
+          "zh-CN": "沙漠气候"
+        },
+        {
+          "fr": "Climat méditerranéen",
+          "en": "Mediterranean climate",
+          "es": "Clima mediterráneo",
+          "pt": "Clima mediterrâneo",
+          "ht": "Klima Mediteraneyen",
+          "de": "Mittelmeerklima",
+          "ar": "مناخ البحر المتوسط",
+          "zh-CN": "地中海气候"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le climat équatorial est chaud et humide toute l'année. Il favorise le développement de grandes forêts tropicales.",
+        "en": "The equatorial climate is hot and humid throughout the year, supporting large tropical forests.",
+        "es": "El clima ecuatorial es cálido y húmedo durante todo el año y favorece grandes bosques tropicales.",
+        "pt": "O clima equatorial é quente e úmido durante todo o ano e favorece grandes florestas tropicais.",
+        "ht": "Klima ekatoryal la cho epi imid pandan tout ane a. Li favorize gwo forè twopikal.",
+        "de": "Das Äquatorialklima ist ganzjährig heiß und feucht und begünstigt große tropische Wälder.",
+        "ar": "يتميز المناخ الاستوائي بالحرارة والرطوبة طوال العام، مما يساعد على نمو الغابات الاستوائية.",
+        "zh-CN": "赤道气候全年炎热潮湿，有利于大片热带雨林生长。"
+      }
+    },
+    {
+      "id": "GEO-009-002",
+      "question": {
+        "fr": "Quelle région du monde est principalement associée au climat méditerranéen ?",
+        "en": "Which region of the world is mainly associated with the Mediterranean climate?",
+        "es": "¿Qué región del mundo se asocia principalmente con el clima mediterráneo?",
+        "pt": "Qual região do mundo está principalmente associada ao clima mediterrâneo?",
+        "ht": "Ki rejyon nan mond lan ki pi asosye ak klima Mediteraneyen an?",
+        "de": "Welche Weltregion wird hauptsächlich mit dem Mittelmeerklima verbunden?",
+        "ar": "أي منطقة في العالم ترتبط أساسًا بمناخ البحر المتوسط؟",
+        "zh-CN": "世界上哪个地区主要与地中海气候相关？"
+      },
+      "options": [
+        {
+          "fr": "Le bassin méditerranéen",
+          "en": "The Mediterranean Basin",
+          "es": "La cuenca mediterránea",
+          "pt": "A região do Mediterrâneo",
+          "ht": "Rejyon Mediterane a",
+          "de": "Der Mittelmeerraum",
+          "ar": "حوض البحر المتوسط",
+          "zh-CN": "地中海沿岸地区"
+        },
+        {
+          "fr": "L'Antarctique",
+          "en": "Antarctica",
+          "es": "La Antártida",
+          "pt": "A Antártida",
+          "ht": "Antatik",
+          "de": "Die Antarktis",
+          "ar": "القارة القطبية الجنوبية",
+          "zh-CN": "南极洲"
+        },
+        {
+          "fr": "Le bassin amazonien",
+          "en": "The Amazon Basin",
+          "es": "La cuenca amazónica",
+          "pt": "A bacia amazônica",
+          "ht": "Basen Amazon nan",
+          "de": "Das Amazonasbecken",
+          "ar": "حوض الأمازون",
+          "zh-CN": "亚马孙盆地"
+        },
+        {
+          "fr": "Le nord de la Sibérie",
+          "en": "Northern Siberia",
+          "es": "El norte de Siberia",
+          "pt": "O norte da Sibéria",
+          "ht": "Nò Siberi",
+          "de": "Nordsibirien",
+          "ar": "شمال سيبيريا",
+          "zh-CN": "西伯利亚北部"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le bassin méditerranéen connaît généralement des étés chauds et secs ainsi que des hivers doux et plus humides.",
+        "en": "The Mediterranean Basin generally has hot, dry summers and mild, wetter winters.",
+        "es": "La cuenca mediterránea suele tener veranos calurosos y secos e inviernos suaves y más húmedos.",
+        "pt": "A região do Mediterrâneo geralmente tem verões quentes e secos e invernos amenos e mais úmidos.",
+        "ht": "Rejyon Mediterane a gen ete ki cho e sè, epi ivè ki dous e pi imid.",
+        "de": "Im Mittelmeerraum sind die Sommer meist heiß und trocken, die Winter mild und feuchter.",
+        "ar": "يتميز حوض البحر المتوسط عادة بصيف حار وجاف وشتاء معتدل وأكثر رطوبة.",
+        "zh-CN": "地中海沿岸通常夏季炎热干燥，冬季温和且较为湿润。"
+      }
+    },
+    {
+      "id": "GEO-009-003",
+      "question": {
+        "fr": "Quel type de paysage domine dans les régions où les précipitations sont extrêmement faibles ?",
+        "en": "Which type of landscape dominates in regions with extremely low rainfall?",
+        "es": "¿Qué tipo de paisaje predomina en las regiones donde las precipitaciones son extremadamente escasas?",
+        "pt": "Que tipo de paisagem predomina nas regiões onde as chuvas são extremamente escassas?",
+        "ht": "Ki kalite peyizaj ki domine nan zòn kote lapli prèske pa tonbe?",
+        "de": "Welche Landschaftsform dominiert in Regionen mit äußerst geringen Niederschlägen?",
+        "ar": "أي نوع من المناظر الطبيعية يسود في المناطق التي تشهد أمطارًا قليلة جدًا؟",
+        "zh-CN": "降水极少的地区主要呈现哪种自然景观？"
+      },
+      "options": [
+        {
+          "fr": "La forêt tropicale",
+          "en": "Tropical rainforest",
+          "es": "La selva tropical",
+          "pt": "A floresta tropical",
+          "ht": "Forè twopikal",
+          "de": "Tropischer Regenwald",
+          "ar": "الغابات الاستوائية",
+          "zh-CN": "热带雨林"
+        },
+        {
+          "fr": "Le désert",
+          "en": "Desert",
+          "es": "El desierto",
+          "pt": "O deserto",
+          "ht": "Dezè",
+          "de": "Wüste",
+          "ar": "الصحراء",
+          "zh-CN": "沙漠"
+        },
+        {
+          "fr": "La prairie humide",
+          "en": "Wet meadow",
+          "es": "La pradera húmeda",
+          "pt": "O campo úmido",
+          "ht": "Zèb imid",
+          "de": "Feuchtwiese",
+          "ar": "المروج الرطبة",
+          "zh-CN": "湿草地"
+        },
+        {
+          "fr": "La mangrove",
+          "en": "Mangrove",
+          "es": "El manglar",
+          "pt": "O manguezal",
+          "ht": "Mangwòv",
+          "de": "Mangrovenwald",
+          "ar": "غابات المانغروف",
+          "zh-CN": "红树林"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les déserts reçoivent très peu de précipitations. Leur végétation est généralement rare et adaptée au manque d'eau.",
+        "en": "Deserts receive very little rainfall. Their vegetation is generally sparse and adapted to water shortages.",
+        "es": "Los desiertos reciben muy pocas precipitaciones. Su vegetación suele ser escasa y está adaptada a la falta de agua.",
+        "pt": "Os desertos recebem pouquíssima chuva. Sua vegetação geralmente é escassa e adaptada à falta de água.",
+        "ht": "Dezè yo resevwa anpil ti lapli. Plant ki grandi ladan yo adapte ak mank dlo.",
+        "de": "Wüsten erhalten sehr wenig Niederschlag. Ihre Pflanzenwelt ist meist spärlich und an Wassermangel angepasst.",
+        "ar": "تتلقى الصحارى كميات قليلة جدًا من الأمطار، وتكون نباتاتها قليلة ومتكيفة مع نقص المياه.",
+        "zh-CN": "沙漠降水极少，植被通常稀疏，并适应缺水环境。"
+      }
+    },
+    {
+      "id": "GEO-009-004",
+      "question": {
+        "fr": "Quel climat est caractérisé par des hivers très froids et de longs étés frais ?",
+        "en": "Which climate is characterized by very cold winters and short, cool summers?",
+        "es": "¿Qué clima se caracteriza por inviernos muy fríos y veranos cortos y frescos?",
+        "pt": "Qual clima é caracterizado por invernos muito frios e verões curtos e frescos?",
+        "ht": "Ki klima ki gen ivè ki trè frèt ak ete ki kout e fre?",
+        "de": "Welches Klima ist durch sehr kalte Winter und kurze, kühle Sommer gekennzeichnet?",
+        "ar": "أي مناخ يتميز بشتاء شديد البرودة وصيف قصير ومعتدل البرودة؟",
+        "zh-CN": "哪种气候以严寒的冬季和短暂凉爽的夏季为特点？"
+      },
+      "options": [
+        {
+          "fr": "Climat tropical",
+          "en": "Tropical climate",
+          "es": "Clima tropical",
+          "pt": "Clima tropical",
+          "ht": "Klima twopikal",
+          "de": "Tropisches Klima",
+          "ar": "المناخ المداري",
+          "zh-CN": "热带气候"
+        },
+        {
+          "fr": "Climat méditerranéen",
+          "en": "Mediterranean climate",
+          "es": "Clima mediterráneo",
+          "pt": "Clima mediterrâneo",
+          "ht": "Klima Mediteraneyen",
+          "de": "Mittelmeerklima",
+          "ar": "مناخ البحر المتوسط",
+          "zh-CN": "地中海气候"
+        },
+        {
+          "fr": "Climat subarctique",
+          "en": "Subarctic climate",
+          "es": "Clima subártico",
+          "pt": "Clima subártico",
+          "ht": "Klima sibaktik",
+          "de": "Subarktisches Klima",
+          "ar": "المناخ شبه القطبي",
+          "zh-CN": "亚寒带气候"
+        },
+        {
+          "fr": "Climat équatorial",
+          "en": "Equatorial climate",
+          "es": "Clima ecuatorial",
+          "pt": "Clima equatorial",
+          "ht": "Klima ekatoryal",
+          "de": "Äquatorialklima",
+          "ar": "المناخ الاستوائي",
+          "zh-CN": "赤道气候"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "Le climat subarctique se rencontre notamment dans certaines parties du Canada, de la Russie et de la Scandinavie.",
+        "en": "The subarctic climate occurs in parts of Canada, Russia and Scandinavia.",
+        "es": "El clima subártico se encuentra en algunas zonas de Canadá, Rusia y Escandinavia.",
+        "pt": "O clima subártico ocorre em algumas regiões do Canadá, da Rússia e da Escandinávia.",
+        "ht": "Klima sibaktik la prezan nan kèk pati Kanada, Larisi ak Eskandinavi.",
+        "de": "Das subarktische Klima kommt unter anderem in Teilen Kanadas, Russlands und Skandinaviens vor.",
+        "ar": "يوجد المناخ شبه القطبي في أجزاء من كندا وروسيا والدول الاسكندنافية.",
+        "zh-CN": "亚寒带气候主要分布在加拿大、俄罗斯和斯堪的纳维亚的部分地区。"
+      }
+    },
+    {
+      "id": "GEO-009-005",
+      "question": {
+        "fr": "Comment appelle-t-on une vaste étendue de terrain couverte principalement d'herbes, avec peu d'arbres ?",
+        "en": "What do we call a vast area of land mainly covered with grasses and few trees?",
+        "es": "¿Cómo se llama una extensa zona de terreno cubierta principalmente de hierbas y con pocos árboles?",
+        "pt": "Como se chama uma vasta área de terreno coberta principalmente por gramíneas e com poucas árvores?",
+        "ht": "Ki non yo bay yon gwo tè ki kouvri sitou ak zèb epi ki gen kèk pye bwa?",
+        "de": "Wie nennt man eine weite Landschaft, die hauptsächlich mit Gras und wenigen Bäumen bedeckt ist?",
+        "ar": "ماذا تسمى المساحة الواسعة التي تغطيها الأعشاب أساسًا وتوجد فيها أشجار قليلة؟",
+        "zh-CN": "主要覆盖草本植物、树木较少的广阔地带叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Une prairie",
+          "en": "A grassland",
+          "es": "Una pradera",
+          "pt": "Uma pradaria",
+          "ht": "Yon savann zèb",
+          "de": "Eine Graslandschaft",
+          "ar": "الأراضي العشبية",
+          "zh-CN": "草原"
+        },
+        {
+          "fr": "Un glacier",
+          "en": "A glacier",
+          "es": "Un glaciar",
+          "pt": "Uma geleira",
+          "ht": "Yon glasye",
+          "de": "Ein Gletscher",
+          "ar": "نهر جليدي",
+          "zh-CN": "冰川"
+        },
+        {
+          "fr": "Une mangrove",
+          "en": "A mangrove",
+          "es": "Un manglar",
+          "pt": "Um manguezal",
+          "ht": "Yon mangwòv",
+          "de": "Ein Mangrovenwald",
+          "ar": "غابة مانغروف",
+          "zh-CN": "红树林"
+        },
+        {
+          "fr": "Une falaise",
+          "en": "A cliff",
+          "es": "Un acantilado",
+          "pt": "Uma falésia",
+          "ht": "Yon falèz",
+          "de": "Eine Klippe",
+          "ar": "جرف صخري",
+          "zh-CN": "悬崖"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les prairies sont des paysages dominés par les herbes. Elles peuvent apparaître dans différentes régions climatiques.",
+        "en": "Grasslands are landscapes dominated by grasses and can occur in different climate regions.",
+        "es": "Las praderas son paisajes dominados por hierbas y pueden aparecer en distintas regiones climáticas.",
+        "pt": "As pradarias são paisagens dominadas por gramíneas e podem existir em diferentes regiões climáticas.",
+        "ht": "Savann zèb yo se peyizaj kote zèb domine. Yo ka jwenn yo nan plizyè kalite klima.",
+        "de": "Graslandschaften werden von Gräsern geprägt und kommen in verschiedenen Klimazonen vor.",
+        "ar": "تتميز الأراضي العشبية بسيادة النباتات العشبية، ويمكن أن توجد في مناطق مناخية مختلفة.",
+        "zh-CN": "草原以草本植物为主，可以分布在不同的气候区域。"
+      }
+    },
+    {
+      "id": "GEO-009-006",
+      "question": {
+        "fr": "Quel type de végétation est typique des régions de savane ?",
+        "en": "Which type of vegetation is typical of savanna regions?",
+        "es": "¿Qué tipo de vegetación es típico de las regiones de sabana?",
+        "pt": "Que tipo de vegetação é típico das regiões de savana?",
+        "ht": "Ki kalite vejetasyon ki tipik nan rejyon savann yo?",
+        "de": "Welche Vegetation ist typisch für Savannenregionen?",
+        "ar": "ما نوع الغطاء النباتي الذي يميز مناطق السافانا؟",
+        "zh-CN": "哪种植被是热带稀树草原的典型特征？"
+      },
+      "options": [
+        {
+          "fr": "Des herbes avec des arbres dispersés",
+          "en": "Grasses with scattered trees",
+          "es": "Hierbas con árboles dispersos",
+          "pt": "Gramíneas com árvores espalhadas",
+          "ht": "Zèb ak kèk pye bwa ki gaye",
+          "de": "Gräser mit vereinzelten Bäumen",
+          "ar": "أعشاب مع أشجار متناثرة",
+          "zh-CN": "草地上分布着稀疏的树木"
+        },
+        {
+          "fr": "Une forêt dense de conifères",
+          "en": "A dense conifer forest",
+          "es": "Un bosque denso de coníferas",
+          "pt": "Uma floresta densa de coníferas",
+          "ht": "Yon forè dans ak pye bwa rezine",
+          "de": "Ein dichter Nadelwald",
+          "ar": "غابة كثيفة من الأشجار الصنوبرية",
+          "zh-CN": "茂密的针叶林"
+        },
+        {
+          "fr": "Une végétation entièrement glacée",
+          "en": "Entirely frozen vegetation",
+          "es": "Vegetación completamente congelada",
+          "pt": "Vegetação totalmente congelada",
+          "ht": "Vejetasyon ki jele nèt",
+          "de": "Vollständig gefrorene Vegetation",
+          "ar": "غطاء نباتي متجمد بالكامل",
+          "zh-CN": "完全冰冻的植被"
+        },
+        {
+          "fr": "Des plantes aquatiques uniquement",
+          "en": "Aquatic plants only",
+          "es": "Solo plantas acuáticas",
+          "pt": "Apenas plantas aquáticas",
+          "ht": "Plant dlo sèlman",
+          "de": "Nur Wasserpflanzen",
+          "ar": "نباتات مائية فقط",
+          "zh-CN": "只有水生植物"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La savane est généralement composée de hautes herbes et d'arbres espacés, comme les acacias.",
+        "en": "Savannas generally consist of tall grasses and scattered trees, such as acacias.",
+        "es": "La sabana suele estar formada por hierbas altas y árboles dispersos, como las acacias.",
+        "pt": "A savana geralmente é formada por gramíneas altas e árvores espaçadas, como as acácias.",
+        "ht": "Savann nan gen anpil gwo zèb ak kèk pye bwa ki gaye, tankou akasya.",
+        "de": "Savannen bestehen meist aus hohen Gräsern und vereinzelten Bäumen wie Akazien.",
+        "ar": "تتكون السافانا عادة من أعشاب طويلة وأشجار متفرقة مثل الأكاسيا.",
+        "zh-CN": "热带稀树草原通常由高草和稀疏分布的树木组成，例如金合欢树。"
+      }
+    },
+    {
+      "id": "GEO-009-007",
+      "question": {
+        "fr": "Quel climat est associé aux régions proches de l'équateur et se distingue par des saisons humides et sèches ?",
+        "en": "Which climate is associated with regions near the equator and has wet and dry seasons?",
+        "es": "¿Qué clima se asocia con las regiones cercanas al ecuador y presenta estaciones húmedas y secas?",
+        "pt": "Qual clima está associado às regiões próximas ao equador e apresenta estações úmidas e secas?",
+        "ht": "Ki klima ki asosye ak zòn toupre ekwatè a epi ki gen sezon lapli ak sezon sèk?",
+        "de": "Welches Klima kommt in Äquatornähe vor und weist eine Regen- und eine Trockenzeit auf?",
+        "ar": "أي مناخ يرتبط بالمناطق القريبة من خط الاستواء ويتميز بموسم ممطر وآخر جاف؟",
+        "zh-CN": "哪种气候常见于赤道附近，并具有雨季和旱季？"
+      },
+      "options": [
+        {
+          "fr": "Climat désertique",
+          "en": "Desert climate",
+          "es": "Clima desértico",
+          "pt": "Clima desértico",
+          "ht": "Klima dezè",
+          "de": "Wüstenklima",
+          "ar": "المناخ الصحراوي",
+          "zh-CN": "沙漠气候"
+        },
+        {
+          "fr": "Climat tropical",
+          "en": "Tropical climate",
+          "es": "Clima tropical",
+          "pt": "Clima tropical",
+          "ht": "Klima twopikal",
+          "de": "Tropisches Klima",
+          "ar": "المناخ المداري",
+          "zh-CN": "热带气候"
+        },
+        {
+          "fr": "Climat polaire",
+          "en": "Polar climate",
+          "es": "Clima polar",
+          "pt": "Clima polar",
+          "ht": "Klima polè",
+          "de": "Polarklima",
+          "ar": "المناخ القطبي",
+          "zh-CN": "极地气候"
+        },
+        {
+          "fr": "Climat montagnard",
+          "en": "Mountain climate",
+          "es": "Clima de montaña",
+          "pt": "Clima de montanha",
+          "ht": "Klima mòn",
+          "de": "Gebirgsklima",
+          "ar": "المناخ الجبلي",
+          "zh-CN": "山地气候"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Dans de nombreuses régions tropicales, l'année est marquée par une saison des pluies et une saison sèche.",
+        "en": "In many tropical regions, the year includes a rainy season and a dry season.",
+        "es": "En muchas regiones tropicales, el año incluye una estación lluviosa y otra seca.",
+        "pt": "Em muitas regiões tropicais, o ano inclui uma estação chuvosa e outra seca.",
+        "ht": "Nan anpil rejyon twopikal, gen yon sezon lapli ak yon sezon sèk chak ane.",
+        "de": "In vielen tropischen Regionen gibt es eine Regenzeit und eine Trockenzeit.",
+        "ar": "في كثير من المناطق المدارية، تتعاقب خلال العام فترة ممطرة وأخرى جافة.",
+        "zh-CN": "许多热带地区一年中有明显的雨季和旱季。"
+      }
+    },
+    {
+      "id": "GEO-009-008",
+      "question": {
+        "fr": "Comment appelle-t-on la limite naturelle permanente des arbres en haute montagne ?",
+        "en": "What is the natural permanent limit of tree growth at high altitude called?",
+        "es": "¿Cómo se llama el límite natural permanente del crecimiento de los árboles en alta montaña?",
+        "pt": "Como se chama o limite natural permanente do crescimento das árvores em grandes altitudes?",
+        "ht": "Ki non yo bay limit natirèl kote pyebwa pa grandi ankò nan gwo altitid?",
+        "de": "Wie nennt man die natürliche Grenze, oberhalb derer in hohen Gebirgen keine Bäume mehr wachsen?",
+        "ar": "ماذا يسمى الحد الطبيعي الذي لا تنمو الأشجار فوقه في الجبال العالية؟",
+        "zh-CN": "高山上树木无法继续生长的自然界线叫什么？"
+      },
+      "options": [
+        {
+          "fr": "La ligne des neiges",
+          "en": "Snow line",
+          "es": "La línea de nieve",
+          "pt": "A linha das neves",
+          "ht": "Liy nèj la",
+          "de": "Schneegrenze",
+          "ar": "خط الثلوج",
+          "zh-CN": "雪线"
+        },
+        {
+          "fr": "La limite des arbres",
+          "en": "Tree line",
+          "es": "El límite arbóreo",
+          "pt": "O limite das árvores",
+          "ht": "Limit pyebwa yo",
+          "de": "Baumgrenze",
+          "ar": "خط الأشجار",
+          "zh-CN": "树线"
+        },
+        {
+          "fr": "La ligne côtière",
+          "en": "Coastline",
+          "es": "La línea costera",
+          "pt": "A linha costeira",
+          "ht": "Liy kòt la",
+          "de": "Küstenlinie",
+          "ar": "الخط الساحلي",
+          "zh-CN": "海岸线"
+        },
+        {
+          "fr": "La ligne de l'équateur",
+          "en": "Equator line",
+          "es": "La línea del ecuador",
+          "pt": "A linha do equador",
+          "ht": "Liy ekwatè a",
+          "de": "Äquatorlinie",
+          "ar": "خط الاستواء",
+          "zh-CN": "赤道线"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La limite des arbres marque l'altitude au-dessus de laquelle les conditions deviennent trop difficiles pour la croissance des arbres.",
+        "en": "The tree line marks the altitude above which conditions become too harsh for trees to grow.",
+        "es": "El límite arbóreo marca la altitud por encima de la cual las condiciones son demasiado difíciles para que crezcan los árboles.",
+        "pt": "O limite das árvores marca a altitude acima da qual as condições são difíceis demais para o crescimento das árvores.",
+        "ht": "Limit pyebwa yo montre wotè kote kondisyon yo vin twò difisil pou pyebwa grandi.",
+        "de": "Die Baumgrenze markiert die Höhe, oberhalb derer die Bedingungen für das Baumwachstum zu schwierig werden.",
+        "ar": "يمثل خط الأشجار الارتفاع الذي تصبح الظروف فوقه قاسية جدًا لنمو الأشجار.",
+        "zh-CN": "树线标志着超过这一海拔后，环境条件不再适合树木生长。"
+      }
+    },
+    {
+      "id": "GEO-009-009",
+      "question": {
+        "fr": "Quel paysage est principalement formé par l'accumulation de sable transporté par le vent ?",
+        "en": "Which landscape is mainly formed by the accumulation of sand carried by wind?",
+        "es": "¿Qué paisaje se forma principalmente por la acumulación de arena transportada por el viento?",
+        "pt": "Que paisagem é formada principalmente pelo acúmulo de areia transportada pelo vento?",
+        "ht": "Ki peyizaj ki fòme sitou lè van an rasanble sab?",
+        "de": "Welche Landschaft entsteht hauptsächlich durch die Ablagerung von vom Wind transportiertem Sand?",
+        "ar": "أي منظر طبيعي يتشكل أساسًا من تراكم الرمال التي تنقلها الرياح؟",
+        "zh-CN": "哪种地貌主要由风搬运的沙子堆积形成？"
+      },
+      "options": [
+        {
+          "fr": "Les dunes",
+          "en": "Sand dunes",
+          "es": "Las dunas",
+          "pt": "As dunas",
+          "ht": "Dun sab yo",
+          "de": "Sanddünen",
+          "ar": "الكثبان الرملية",
+          "zh-CN": "沙丘"
+        },
+        {
+          "fr": "Les fjords",
+          "en": "Fjords",
+          "es": "Los fiordos",
+          "pt": "Os fiordes",
+          "ht": "Fyòd yo",
+          "de": "Fjorde",
+          "ar": "المضايق البحرية",
+          "zh-CN": "峡湾"
+        },
+        {
+          "fr": "Les deltas",
+          "en": "Deltas",
+          "es": "Los deltas",
+          "pt": "Os deltas",
+          "ht": "Dèlta yo",
+          "de": "Deltas",
+          "ar": "الدلتاوات",
+          "zh-CN": "三角洲"
+        },
+        {
+          "fr": "Les glaciers",
+          "en": "Glaciers",
+          "es": "Los glaciares",
+          "pt": "As geleiras",
+          "ht": "Glasye yo",
+          "de": "Gletscher",
+          "ar": "الأنهار الجليدية",
+          "zh-CN": "冰川"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les dunes sont des accumulations de sable façonnées et déplacées par le vent, notamment dans les déserts.",
+        "en": "Dunes are accumulations of sand shaped and moved by wind, especially in deserts.",
+        "es": "Las dunas son acumulaciones de arena moldeadas y desplazadas por el viento, especialmente en los desiertos.",
+        "pt": "As dunas são acúmulos de areia moldados e transportados pelo vento, especialmente nos desertos.",
+        "ht": "Dun sab yo se pil sab van fòme epi deplase, sitou nan dezè yo.",
+        "de": "Dünen sind Sandansammlungen, die vom Wind geformt und bewegt werden, besonders in Wüsten.",
+        "ar": "الكثبان الرملية هي تجمعات من الرمال يشكلها الهواء وينقلها، خاصة في الصحارى.",
+        "zh-CN": "沙丘是由风塑造和搬运的沙子堆积而成，常见于沙漠地区。"
+      }
+    },
+    {
+      "id": "GEO-009-010",
+      "question": {
+        "fr": "Quel type de climat caractérise généralement les régions situées au-delà des cercles polaires ?",
+        "en": "Which type of climate generally characterizes regions beyond the polar circles?",
+        "es": "¿Qué tipo de clima caracteriza generalmente las regiones situadas más allá de los círculos polares?",
+        "pt": "Que tipo de clima geralmente caracteriza as regiões além dos círculos polares?",
+        "ht": "Ki kalite klima ki karakterize zòn ki depase sèk polè yo?",
+        "de": "Welcher Klimatyp kennzeichnet im Allgemeinen Gebiete jenseits der Polarkreise?",
+        "ar": "ما نوع المناخ الذي يميز عادة المناطق الواقعة وراء الدائرتين القطبيتين؟",
+        "zh-CN": "极圈以外的地区通常属于哪种气候？"
+      },
+      "options": [
+        {
+          "fr": "Climat équatorial",
+          "en": "Equatorial climate",
+          "es": "Clima ecuatorial",
+          "pt": "Clima equatorial",
+          "ht": "Klima ekatoryal",
+          "de": "Äquatorialklima",
+          "ar": "المناخ الاستوائي",
+          "zh-CN": "赤道气候"
+        },
+        {
+          "fr": "Climat polaire",
+          "en": "Polar climate",
+          "es": "Clima polar",
+          "pt": "Clima polar",
+          "ht": "Klima polè",
+          "de": "Polarklima",
+          "ar": "المناخ القطبي",
+          "zh-CN": "极地气候"
+        },
+        {
+          "fr": "Climat tropical",
+          "en": "Tropical climate",
+          "es": "Clima tropical",
+          "pt": "Clima tropical",
+          "ht": "Klima twopikal",
+          "de": "Tropisches Klima",
+          "ar": "المناخ المداري",
+          "zh-CN": "热带气候"
+        },
+        {
+          "fr": "Climat méditerranéen",
+          "en": "Mediterranean climate",
+          "es": "Clima mediterráneo",
+          "pt": "Clima mediterrâneo",
+          "ht": "Klima Mediteraneyen",
+          "de": "Mittelmeerklima",
+          "ar": "مناخ البحر المتوسط",
+          "zh-CN": "地中海气候"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les régions polaires connaissent des températures très basses et des périodes prolongées de lumière ou d'obscurité.",
+        "en": "Polar regions experience very low temperatures and long periods of daylight or darkness.",
+        "es": "Las regiones polares experimentan temperaturas muy bajas y largos períodos de luz u oscuridad.",
+        "pt": "As regiões polares apresentam temperaturas muito baixas e longos períodos de luz ou escuridão.",
+        "ht": "Rejyon polè yo gen tanperati ki ba anpil ak peryòd long kote gen limyè oswa fènwa.",
+        "de": "In Polarregionen herrschen sehr niedrige Temperaturen und lange Zeiträume mit Tageslicht oder Dunkelheit.",
+        "ar": "تشهد المناطق القطبية درجات حرارة منخفضة جدًا وفترات طويلة من الضوء أو الظلام.",
+        "zh-CN": "极地地区气温极低，并会经历持续较长时间的白昼或黑夜。"
+      }
+    },
+    {
+      "id": "GEO-009-011",
+      "question": {
+        "fr": "Comment appelle-t-on une région de végétation basse située dans les zones froides, où le sol reste souvent gelé en profondeur ?",
+        "en": "What is the low-vegetation region in cold areas, where the ground often remains frozen at depth, called?",
+        "es": "¿Cómo se llama la región de vegetación baja de zonas frías donde el suelo suele permanecer congelado en profundidad?",
+        "pt": "Como se chama a região de vegetação baixa em áreas frias onde o solo costuma permanecer congelado em profundidade?",
+        "ht": "Ki non yo bay rejyon frèt ki gen ti plant epi kote tè a souvan rete jele an pwofondè?",
+        "de": "Wie nennt man eine Landschaft mit niedriger Vegetation in kalten Gebieten, in denen der Boden oft dauerhaft gefroren bleibt?",
+        "ar": "ماذا تسمى المنطقة الباردة ذات النباتات القصيرة حيث تبقى التربة متجمدة في الأعماق غالبًا؟",
+        "zh-CN": "寒冷地区植被低矮、深层土壤常年冻结的地带叫什么？"
+      },
+      "options": [
+        {
+          "fr": "La toundra",
+          "en": "Tundra",
+          "es": "La tundra",
+          "pt": "A tundra",
+          "ht": "Toundra",
+          "de": "Tundra",
+          "ar": "التندرا",
+          "zh-CN": "苔原"
+        },
+        {
+          "fr": "La savane",
+          "en": "Savanna",
+          "es": "La sabana",
+          "pt": "A savana",
+          "ht": "Savann",
+          "de": "Savanne",
+          "ar": "السافانا",
+          "zh-CN": "热带稀树草原"
+        },
+        {
+          "fr": "La mangrove",
+          "en": "Mangrove",
+          "es": "El manglar",
+          "pt": "O manguezal",
+          "ht": "Mangwòv",
+          "de": "Mangrovenwald",
+          "ar": "المانغروف",
+          "zh-CN": "红树林"
+        },
+        {
+          "fr": "La forêt tropicale",
+          "en": "Tropical rainforest",
+          "es": "La selva tropical",
+          "pt": "A floresta tropical",
+          "ht": "Forè twopikal",
+          "de": "Tropischer Regenwald",
+          "ar": "الغابة الاستوائية",
+          "zh-CN": "热带雨林"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La toundra est caractérisée par des mousses, des lichens et de petits arbustes. Le pergélisol y est fréquent.",
+        "en": "Tundra is characterized by mosses, lichens and small shrubs. Permafrost is common there.",
+        "es": "La tundra se caracteriza por musgos, líquenes y pequeños arbustos. El permafrost es frecuente.",
+        "pt": "A tundra é caracterizada por musgos, líquens e pequenos arbustos. O permafrost é comum nessa região.",
+        "ht": "Toundra a gen mous, likèn ak ti touf bwa. Tè ki toujou jele a komen nan rejyon sa a.",
+        "de": "Die Tundra ist durch Moose, Flechten und kleine Sträucher geprägt. Permafrost ist dort häufig.",
+        "ar": "تتميز التندرا بالطحالب والأشنات والشجيرات الصغيرة، وتنتشر فيها التربة الصقيعية.",
+        "zh-CN": "苔原以苔藓、地衣和矮灌木为主，永久冻土十分常见。"
+      }
+    },
+    {
+      "id": "GEO-009-012",
+      "question": {
+        "fr": "Quel facteur explique principalement la baisse des températures lorsque l'on monte en altitude ?",
+        "en": "Which factor mainly explains the decrease in temperature as altitude increases?",
+        "es": "¿Qué factor explica principalmente la disminución de la temperatura al aumentar la altitud?",
+        "pt": "Qual fator explica principalmente a diminuição da temperatura com o aumento da altitude?",
+        "ht": "Ki faktè ki sitou esplike poukisa tanperati a bese lè w monte pi wo?",
+        "de": "Welcher Faktor erklärt hauptsächlich den Temperaturabfall mit zunehmender Höhe?",
+        "ar": "ما العامل الذي يفسر أساسًا انخفاض درجة الحرارة كلما زاد الارتفاع؟",
+        "zh-CN": "随着海拔升高，气温下降的主要原因是什么？"
+      },
+      "options": [
+        {
+          "fr": "La diminution de la pression atmosphérique",
+          "en": "The decrease in atmospheric pressure",
+          "es": "La disminución de la presión atmosférica",
+          "pt": "A diminuição da pressão atmosférica",
+          "ht": "Bès presyon atmosferik la",
+          "de": "Der Rückgang des Luftdrucks",
+          "ar": "انخفاض الضغط الجوي",
+          "zh-CN": "大气压降低"
+        },
+        {
+          "fr": "L'augmentation de la salinité",
+          "en": "The increase in salinity",
+          "es": "El aumento de la salinidad",
+          "pt": "O aumento da salinidade",
+          "ht": "Ogmantasyon kantite sèl la",
+          "de": "Die Zunahme des Salzgehalts",
+          "ar": "زيادة الملوحة",
+          "zh-CN": "盐度增加"
+        },
+        {
+          "fr": "La proximité des océans",
+          "en": "Proximity to oceans",
+          "es": "La cercanía de los océanos",
+          "pt": "A proximidade dos oceanos",
+          "ht": "Pwoksimite ak oseyan yo",
+          "de": "Die Nähe zu den Ozeanen",
+          "ar": "القرب من المحيطات",
+          "zh-CN": "靠近海洋"
+        },
+        {
+          "fr": "La présence de sable",
+          "en": "The presence of sand",
+          "es": "La presencia de arena",
+          "pt": "A presença de areia",
+          "ht": "Prezans sab",
+          "de": "Das Vorhandensein von Sand",
+          "ar": "وجود الرمال",
+          "zh-CN": "沙子的存在"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "En altitude, la pression atmosphérique diminue. L'air qui s'élève se détend et se refroidit, ce qui contribue à la baisse de température.",
+        "en": "At higher altitudes, atmospheric pressure decreases. Rising air expands and cools, contributing to lower temperatures.",
+        "es": "A mayor altitud, la presión atmosférica disminuye. El aire ascendente se expande y se enfría.",
+        "pt": "Em maiores altitudes, a pressão atmosférica diminui. O ar que sobe se expande e esfria.",
+        "ht": "Lè w pi wo, presyon lè a bese. Lè k ap monte a elaji epi li refwadi.",
+        "de": "Mit zunehmender Höhe sinkt der Luftdruck. Aufsteigende Luft dehnt sich aus und kühlt ab.",
+        "ar": "مع زيادة الارتفاع ينخفض الضغط الجوي، ويتمدد الهواء الصاعد ويبرد.",
+        "zh-CN": "海拔升高时气压降低，上升的空气膨胀并冷却，从而使气温下降。"
+      }
+    },
+    {
+      "id": "GEO-009-013",
+      "question": {
+        "fr": "Quel paysage est typique des régions où les arbres perdent leurs feuilles pendant une partie de l'année ?",
+        "en": "Which landscape is typical of regions where trees lose their leaves during part of the year?",
+        "es": "¿Qué paisaje es típico de las regiones donde los árboles pierden sus hojas durante parte del año?",
+        "pt": "Que paisagem é típica das regiões onde as árvores perdem suas folhas durante parte do ano?",
+        "ht": "Ki peyizaj ki tipik nan zòn kote pyebwa pèdi fèy yo pandan yon pati nan ane a?",
+        "de": "Welche Landschaft ist typisch für Regionen, in denen Bäume einen Teil des Jahres ihre Blätter verlieren?",
+        "ar": "أي منظر طبيعي يميز المناطق التي تفقد فيها الأشجار أوراقها خلال جزء من العام؟",
+        "zh-CN": "哪种景观常见于树木每年有一段时间会落叶的地区？"
+      },
+      "options": [
+        {
+          "fr": "La forêt de feuillus caducs",
+          "en": "Deciduous broadleaf forest",
+          "es": "El bosque caducifolio",
+          "pt": "A floresta de árvores caducifólias",
+          "ht": "Forè pyebwa ki pèdi fèy",
+          "de": "Laubwald",
+          "ar": "الغابة النفضية",
+          "zh-CN": "落叶阔叶林"
+        },
+        {
+          "fr": "La forêt de mangroves",
+          "en": "Mangrove forest",
+          "es": "El bosque de manglares",
+          "pt": "A floresta de manguezais",
+          "ht": "Forè mangwòv",
+          "de": "Mangrovenwald",
+          "ar": "غابات المانغروف",
+          "zh-CN": "红树林"
+        },
+        {
+          "fr": "La toundra",
+          "en": "Tundra",
+          "es": "La tundra",
+          "pt": "A tundra",
+          "ht": "Toundra",
+          "de": "Tundra",
+          "ar": "التندرا",
+          "zh-CN": "苔原"
+        },
+        {
+          "fr": "Le désert de sable",
+          "en": "Sand desert",
+          "es": "El desierto de arena",
+          "pt": "O deserto de areia",
+          "ht": "Dezè sab",
+          "de": "Sandwüste",
+          "ar": "الصحراء الرملية",
+          "zh-CN": "沙漠"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les arbres des forêts de feuillus caducs perdent leurs feuilles à une saison particulière, souvent en automne dans les régions tempérées.",
+        "en": "Trees in deciduous forests lose their leaves during a particular season, often autumn in temperate regions.",
+        "es": "Los árboles de los bosques caducifolios pierden sus hojas en una estación determinada, a menudo en otoño.",
+        "pt": "As árvores das florestas caducifólias perdem suas folhas em uma estação específica, geralmente no outono.",
+        "ht": "Pyebwa nan forè kadikifò yo pèdi fèy yo pandan yon sezon, souvan nan otòn nan zòn tanpere yo.",
+        "de": "Bäume in Laubwäldern verlieren ihre Blätter zu einer bestimmten Jahreszeit, in gemäßigten Gebieten oft im Herbst.",
+        "ar": "تفقد أشجار الغابات النفضية أوراقها في فصل معين، وغالبًا في الخريف بالمناطق المعتدلة.",
+        "zh-CN": "落叶林中的树木会在特定季节落叶，在温带地区通常发生于秋季。"
+      }
+    },
+    {
+      "id": "GEO-009-014",
+      "question": {
+        "fr": "Quel phénomène météorologique est responsable de la formation des cyclones tropicaux au-dessus des océans chauds ?",
+        "en": "Which meteorological phenomenon is responsible for tropical cyclones forming over warm oceans?",
+        "es": "¿Qué fenómeno meteorológico es responsable de la formación de ciclones tropicales sobre océanos cálidos?",
+        "pt": "Que fenômeno meteorológico é responsável pela formação de ciclones tropicais sobre oceanos quentes?",
+        "ht": "Ki fenomèn meteyowolojik ki lakòz siklòn twopikal fòme sou oseyan cho yo?",
+        "de": "Welches meteorologische Phänomen ist für die Entstehung tropischer Wirbelstürme über warmen Ozeanen verantwortlich?",
+        "ar": "ما الظاهرة الجوية المسؤولة عن تشكل الأعاصير المدارية فوق المحيطات الدافئة؟",
+        "zh-CN": "热带气旋在温暖海洋上形成，主要属于哪种气象现象？"
+      },
+      "options": [
+        {
+          "fr": "La convection de l'air chaud et humide",
+          "en": "Convection of warm, moist air",
+          "es": "La convección del aire cálido y húmedo",
+          "pt": "A convecção do ar quente e úmido",
+          "ht": "Lè cho ak imid k ap monte",
+          "de": "Konvektion warmer, feuchter Luft",
+          "ar": "الحمل الحراري للهواء الدافئ والرطب",
+          "zh-CN": "暖湿空气的对流"
+        },
+        {
+          "fr": "La formation de neige",
+          "en": "Snow formation",
+          "es": "La formación de nieve",
+          "pt": "A formação de neve",
+          "ht": "Fòmasyon nèj",
+          "de": "Schneebildung",
+          "ar": "تكون الثلوج",
+          "zh-CN": "降雪形成"
+        },
+        {
+          "fr": "Le gel des océans",
+          "en": "Freezing of oceans",
+          "es": "La congelación de los océanos",
+          "pt": "O congelamento dos oceanos",
+          "ht": "Lè oseyan yo jele",
+          "de": "Das Gefrieren der Ozeane",
+          "ar": "تجمد المحيطات",
+          "zh-CN": "海洋结冰"
+        },
+        {
+          "fr": "L'érosion des montagnes",
+          "en": "Mountain erosion",
+          "es": "La erosión de las montañas",
+          "pt": "A erosão das montanhas",
+          "ht": "Ewozyon mòn yo",
+          "de": "Gebirgserosion",
+          "ar": "تعرية الجبال",
+          "zh-CN": "山地侵蚀"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les cyclones tropicaux tirent leur énergie de l'eau chaude des océans et de la condensation de l'air humide qui s'élève.",
+        "en": "Tropical cyclones draw energy from warm ocean water and the condensation of rising moist air.",
+        "es": "Los ciclones tropicales obtienen energía del agua cálida del océano y de la condensación del aire húmedo ascendente.",
+        "pt": "Os ciclones tropicais obtêm energia da água quente do oceano e da condensação do ar úmido ascendente.",
+        "ht": "Siklòn twopikal yo pran enèji nan dlo oseyan ki cho ak nan vapè dlo ki kondanse lè lè imid la monte.",
+        "de": "Tropische Wirbelstürme beziehen ihre Energie aus warmem Meerwasser und der Kondensation aufsteigender feuchter Luft.",
+        "ar": "تستمد الأعاصير المدارية طاقتها من مياه المحيط الدافئة وتكاثف الهواء الرطب الصاعد.",
+        "zh-CN": "热带气旋从温暖的海水以及上升湿空气凝结释放的能量中获得动力。"
+      }
+    },
+    {
+      "id": "GEO-009-015",
+      "question": {
+        "fr": "Quel type de paysage se forme souvent à l'embouchure d'un fleuve lorsque les sédiments s'accumulent ?",
+        "en": "Which type of landscape often forms at a river mouth when sediments accumulate?",
+        "es": "¿Qué tipo de paisaje suele formarse en la desembocadura de un río cuando se acumulan sedimentos?",
+        "pt": "Que tipo de paisagem costuma se formar na foz de um rio quando os sedimentos se acumulam?",
+        "ht": "Ki kalite peyizaj ki souvan fòme nan bouch yon rivyè lè sediman yo akimile?",
+        "de": "Welche Landschaftsform entsteht häufig an einer Flussmündung, wenn sich Sedimente ablagern?",
+        "ar": "أي نوع من المناظر الطبيعية يتشكل غالبًا عند مصب النهر عندما تتراكم الرواسب؟",
+        "zh-CN": "河流入海口沉积物不断堆积时，通常会形成哪种地貌？"
+      },
+      "options": [
+        {
+          "fr": "Un delta",
+          "en": "A delta",
+          "es": "Un delta",
+          "pt": "Um delta",
+          "ht": "Yon dèlta",
+          "de": "Ein Delta",
+          "ar": "دلتا",
+          "zh-CN": "三角洲"
+        },
+        {
+          "fr": "Un volcan",
+          "en": "A volcano",
+          "es": "Un volcán",
+          "pt": "Um vulcão",
+          "ht": "Yon vòlkan",
+          "de": "Ein Vulkan",
+          "ar": "بركان",
+          "zh-CN": "火山"
+        },
+        {
+          "fr": "Un glacier",
+          "en": "A glacier",
+          "es": "Un glaciar",
+          "pt": "Uma geleira",
+          "ht": "Yon glasye",
+          "de": "Ein Gletscher",
+          "ar": "نهر جليدي",
+          "zh-CN": "冰川"
+        },
+        {
+          "fr": "Une dune",
+          "en": "A dune",
+          "es": "Una duna",
+          "pt": "Uma duna",
+          "ht": "Yon dun",
+          "de": "Eine Düne",
+          "ar": "كثيب رملي",
+          "zh-CN": "沙丘"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un delta se forme lorsque les sédiments transportés par un fleuve s'accumulent à son embouchure, souvent en plusieurs bras.",
+        "en": "A delta forms when sediments carried by a river accumulate at its mouth, often creating several channels.",
+        "es": "Un delta se forma cuando los sedimentos transportados por un río se acumulan en su desembocadura.",
+        "pt": "Um delta se forma quando os sedimentos transportados por um rio se acumulam em sua foz.",
+        "ht": "Yon dèlta fòme lè sediman yon rivyè pote yo akimile nan bouch rivyè a.",
+        "de": "Ein Delta entsteht, wenn sich die von einem Fluss transportierten Sedimente an seiner Mündung ablagern.",
+        "ar": "تتشكل الدلتا عندما تتراكم الرواسب التي يحملها النهر عند مصبه، وغالبًا ما تتفرع إلى قنوات.",
+        "zh-CN": "河流携带的沉积物在入海口堆积，常形成分汊水道和三角洲。"
+      }
+    },
+    {
+      "id": "GEO-009-016",
+      "question": {
+        "fr": "Quel climat est généralement caractérisé par quatre saisons bien distinctes ?",
+        "en": "Which climate is generally characterized by four distinct seasons?",
+        "es": "¿Qué clima se caracteriza generalmente por cuatro estaciones bien diferenciadas?",
+        "pt": "Qual clima geralmente se caracteriza por quatro estações bem definidas?",
+        "ht": "Ki klima ki jeneralman gen kat sezon ki byen diferan?",
+        "de": "Welches Klima ist im Allgemeinen durch vier deutlich ausgeprägte Jahreszeiten gekennzeichnet?",
+        "ar": "أي مناخ يتميز عادة بأربعة فصول واضحة ومتميزة؟",
+        "zh-CN": "哪种气候通常具有明显的四季变化？"
+      },
+      "options": [
+        {
+          "fr": "Climat tempéré",
+          "en": "Temperate climate",
+          "es": "Clima templado",
+          "pt": "Clima temperado",
+          "ht": "Klima tanpere",
+          "de": "Gemäßigtes Klima",
+          "ar": "المناخ المعتدل",
+          "zh-CN": "温带气候"
+        },
+        {
+          "fr": "Climat équatorial",
+          "en": "Equatorial climate",
+          "es": "Clima ecuatorial",
+          "pt": "Clima equatorial",
+          "ht": "Klima ekatoryal",
+          "de": "Äquatorialklima",
+          "ar": "المناخ الاستوائي",
+          "zh-CN": "赤道气候"
+        },
+        {
+          "fr": "Climat désertique",
+          "en": "Desert climate",
+          "es": "Clima desértico",
+          "pt": "Clima desértico",
+          "ht": "Klima dezè",
+          "de": "Wüstenklima",
+          "ar": "المناخ الصحراوي",
+          "zh-CN": "沙漠气候"
+        },
+        {
+          "fr": "Climat polaire",
+          "en": "Polar climate",
+          "es": "Clima polar",
+          "pt": "Clima polar",
+          "ht": "Klima polè",
+          "de": "Polarklima",
+          "ar": "المناخ القطبي",
+          "zh-CN": "极地气候"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Dans de nombreuses régions tempérées, le printemps, l'été, l'automne et l'hiver sont bien différenciés.",
+        "en": "In many temperate regions, spring, summer, autumn and winter are clearly distinct.",
+        "es": "En muchas regiones templadas, la primavera, el verano, el otoño y el invierno están bien diferenciados.",
+        "pt": "Em muitas regiões temperadas, primavera, verão, outono e inverno são bem distintos.",
+        "ht": "Nan anpil rejyon tanpere, prentan, ete, otòn ak ivè byen diferan youn ak lòt.",
+        "de": "In vielen gemäßigten Regionen sind Frühling, Sommer, Herbst und Winter deutlich voneinander unterschieden.",
+        "ar": "في كثير من المناطق المعتدلة، يكون الربيع والصيف والخريف والشتاء فصولًا واضحة.",
+        "zh-CN": "许多温带地区的春、夏、秋、冬四季特征十分明显。"
+      }
+    },
+    {
+      "id": "GEO-009-017",
+      "question": {
+        "fr": "Quel paysage naturel est principalement composé de terres humides, d'herbes et d'arbres adaptés à l'eau salée ?",
+        "en": "Which natural landscape mainly consists of wetlands, grasses and trees adapted to salt water?",
+        "es": "¿Qué paisaje natural está compuesto principalmente por humedales, hierbas y árboles adaptados al agua salada?",
+        "pt": "Que paisagem natural é composta principalmente por áreas alagadas, gramíneas e árvores adaptadas à água salgada?",
+        "ht": "Ki peyizaj natirèl ki gen tè marekaj, zèb ak pyebwa ki adapte ak dlo sale?",
+        "de": "Welche Naturlandschaft besteht hauptsächlich aus Feuchtgebieten und Pflanzen, die an Salzwasser angepasst sind?",
+        "ar": "أي منظر طبيعي يتكون أساسًا من أراضٍ رطبة وأعشاب وأشجار متكيفة مع المياه المالحة؟",
+        "zh-CN": "哪种自然景观主要由湿地、草本植物和适应盐水的树木组成？"
+      },
+      "options": [
+        {
+          "fr": "La mangrove",
+          "en": "Mangrove",
+          "es": "El manglar",
+          "pt": "O manguezal",
+          "ht": "Mangwòv",
+          "de": "Mangrovenwald",
+          "ar": "غابات المانغروف",
+          "zh-CN": "红树林"
+        },
+        {
+          "fr": "La toundra",
+          "en": "Tundra",
+          "es": "La tundra",
+          "pt": "A tundra",
+          "ht": "Toundra",
+          "de": "Tundra",
+          "ar": "التندرا",
+          "zh-CN": "苔原"
+        },
+        {
+          "fr": "La steppe",
+          "en": "Steppe",
+          "es": "La estepa",
+          "pt": "A estepe",
+          "ht": "Step",
+          "de": "Steppe",
+          "ar": "السهوب",
+          "zh-CN": "草原"
+        },
+        {
+          "fr": "La forêt boréale",
+          "en": "Boreal forest",
+          "es": "El bosque boreal",
+          "pt": "A floresta boreal",
+          "ht": "Forè boreyal",
+          "de": "Borealer Wald",
+          "ar": "الغابة الشمالية",
+          "zh-CN": "北方针叶林"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les mangroves se développent dans les zones côtières tropicales et abritent des espèces adaptées aux eaux salées ou saumâtres.",
+        "en": "Mangroves grow in tropical coastal areas and support species adapted to salty or brackish water.",
+        "es": "Los manglares crecen en zonas costeras tropicales y albergan especies adaptadas al agua salada o salobre.",
+        "pt": "Os manguezais crescem em áreas costeiras tropicais e abrigam espécies adaptadas à água salgada ou salobra.",
+        "ht": "Mangwòv yo grandi bò lanmè nan zòn twopikal epi yo gen espès ki adapte ak dlo sale oswa dlo melanje.",
+        "de": "Mangroven wachsen in tropischen Küstengebieten und beherbergen Arten, die an salziges oder brackiges Wasser angepasst sind.",
+        "ar": "تنمو غابات المانغروف في المناطق الساحلية المدارية وتضم أنواعًا تتكيف مع المياه المالحة أو قليلة الملوحة.",
+        "zh-CN": "红树林生长在热带海岸地区，生活着适应咸水或半咸水环境的物种。"
+      }
+    },
+    {
+      "id": "GEO-009-018",
+      "question": {
+        "fr": "Quel est le principal facteur qui influence les différences de climat entre les régions du monde ?",
+        "en": "What is the main factor influencing climate differences between regions of the world?",
+        "es": "¿Cuál es el principal factor que influye en las diferencias climáticas entre las regiones del mundo?",
+        "pt": "Qual é o principal fator que influencia as diferenças climáticas entre as regiões do mundo?",
+        "ht": "Ki prensipal faktè ki enfliyanse diferans klima ant rejyon nan mond lan?",
+        "de": "Welcher Hauptfaktor beeinflusst die Klimaunterschiede zwischen den Weltregionen?",
+        "ar": "ما العامل الرئيسي الذي يؤثر في اختلاف المناخ بين مناطق العالم؟",
+        "zh-CN": "影响世界各地区气候差异的主要因素是什么？"
+      },
+      "options": [
+        {
+          "fr": "La latitude",
+          "en": "Latitude",
+          "es": "La latitud",
+          "pt": "A latitude",
+          "ht": "Latitid",
+          "de": "Der Breitengrad",
+          "ar": "خط العرض",
+          "zh-CN": "纬度"
+        },
+        {
+          "fr": "La couleur des roches",
+          "en": "The color of rocks",
+          "es": "El color de las rocas",
+          "pt": "A cor das rochas",
+          "ht": "Koulè wòch yo",
+          "de": "Die Farbe der Gesteine",
+          "ar": "لون الصخور",
+          "zh-CN": "岩石的颜色"
+        },
+        {
+          "fr": "La langue parlée",
+          "en": "The language spoken",
+          "es": "El idioma hablado",
+          "pt": "O idioma falado",
+          "ht": "Lang moun pale",
+          "de": "Die gesprochene Sprache",
+          "ar": "اللغة المستخدمة",
+          "zh-CN": "使用的语言"
+        },
+        {
+          "fr": "La forme des bâtiments",
+          "en": "The shape of buildings",
+          "es": "La forma de los edificios",
+          "pt": "A forma dos edifícios",
+          "ht": "Fòm bilding yo",
+          "de": "Die Form der Gebäude",
+          "ar": "شكل المباني",
+          "zh-CN": "建筑物的形状"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La latitude influence l'angle et la durée de l'ensoleillement reçu. D'autres facteurs, comme l'altitude et les courants océaniques, jouent aussi un rôle important.",
+        "en": "Latitude affects the angle and duration of sunlight received. Other factors, such as altitude and ocean currents, also matter.",
+        "es": "La latitud influye en el ángulo y la duración de la luz solar recibida. También influyen la altitud y las corrientes oceánicas.",
+        "pt": "A latitude influencia o ângulo e a duração da luz solar recebida. A altitude e as correntes oceânicas também são importantes.",
+        "ht": "Latitid enfliyanse ang ak dire limyè solèy la. Altitid ak kouran oseyan yo gen enpòtans tou.",
+        "de": "Der Breitengrad beeinflusst Einfallswinkel und Dauer der Sonneneinstrahlung. Auch Höhe und Meeresströmungen spielen eine Rolle.",
+        "ar": "يؤثر خط العرض في زاوية أشعة الشمس ومدة سطوعها، كما تؤثر عوامل أخرى مثل الارتفاع والتيارات البحرية.",
+        "zh-CN": "纬度影响太阳光照射的角度和时长，海拔和洋流等因素也会影响气候。"
+      }
+    },
+    {
+      "id": "GEO-009-019",
+      "question": {
+        "fr": "Quel type de paysage est caractérisé par de vastes plaines herbeuses et un climat souvent semi-aride en Eurasie ?",
+        "en": "Which type of landscape is characterized by vast grassy plains and often semi-arid conditions in Eurasia?",
+        "es": "¿Qué tipo de paisaje se caracteriza por grandes llanuras cubiertas de hierba y condiciones a menudo semiáridas en Eurasia?",
+        "pt": "Que tipo de paisagem é caracterizado por vastas planícies cobertas de gramíneas e condições frequentemente semiáridas na Eurásia?",
+        "ht": "Ki kalite peyizaj ki gen gwo plenn zèb ak klima souvan semi-arid nan Ewazy?",
+        "de": "Welche Landschaft ist in Eurasien durch weite Grasflächen und oft halbtrockene Bedingungen gekennzeichnet?",
+        "ar": "أي نوع من المناظر الطبيعية يتميز بسهول عشبية واسعة ومناخ شبه جاف غالبًا في أوراسيا؟",
+        "zh-CN": "欧亚大陆上以广阔草原和半干旱气候为特征的地貌叫什么？"
+      },
+      "options": [
+        {
+          "fr": "La steppe",
+          "en": "The steppe",
+          "es": "La estepa",
+          "pt": "A estepe",
+          "ht": "Step",
+          "de": "Die Steppe",
+          "ar": "السهوب",
+          "zh-CN": "草原"
+        },
+        {
+          "fr": "La mangrove",
+          "en": "The mangrove",
+          "es": "El manglar",
+          "pt": "O manguezal",
+          "ht": "Mangwòv",
+          "de": "Der Mangrovenwald",
+          "ar": "المانغروف",
+          "zh-CN": "红树林"
+        },
+        {
+          "fr": "Le récif corallien",
+          "en": "The coral reef",
+          "es": "El arrecife de coral",
+          "pt": "O recife de coral",
+          "ht": "Resif koray",
+          "de": "Das Korallenriff",
+          "ar": "الشعاب المرجانية",
+          "zh-CN": "珊瑚礁"
+        },
+        {
+          "fr": "La forêt équatoriale",
+          "en": "The equatorial forest",
+          "es": "El bosque ecuatorial",
+          "pt": "A floresta equatorial",
+          "ht": "Forè ekatoryal",
+          "de": "Der Äquatorialwald",
+          "ar": "الغابة الاستوائية",
+          "zh-CN": "赤道雨林"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les steppes sont de vastes prairies naturelles, souvent présentes dans les régions intérieures de l'Eurasie où les précipitations sont limitées.",
+        "en": "Steppes are vast natural grasslands, often found in inland Eurasian regions with limited rainfall.",
+        "es": "Las estepas son extensas praderas naturales, frecuentes en zonas interiores de Eurasia con precipitaciones limitadas.",
+        "pt": "As estepes são vastas pradarias naturais, comuns em regiões interiores da Eurásia com chuvas limitadas.",
+        "ht": "Step yo se gwo plenn natirèl ki gen zèb, yo souvan jwenn yo nan zòn andedan Ewazy kote lapli limite.",
+        "de": "Steppen sind weite natürliche Graslandschaften, die häufig in niederschlagsarmen Binnenregionen Eurasiens vorkommen.",
+        "ar": "السهوب أراضٍ عشبية طبيعية واسعة توجد غالبًا في المناطق الداخلية من أوراسيا ذات الأمطار المحدودة.",
+        "zh-CN": "草原是广阔的天然草地，常见于降水有限的欧亚大陆内陆地区。"
+      }
+    },
+    {
+      "id": "GEO-009-020",
+      "question": {
+        "fr": "Quel phénomène naturel contribue à la formation des vallées en forme de U dans les régions montagneuses ?",
+        "en": "Which natural process contributes to the formation of U-shaped valleys in mountainous regions?",
+        "es": "¿Qué fenómeno natural contribuye a la formación de valles en forma de U en regiones montañosas?",
+        "pt": "Que fenômeno natural contribui para a formação de vales em forma de U nas regiões montanhosas?",
+        "ht": "Ki fenomèn natirèl ki kontribye nan fòmasyon vale ki gen fòm U nan zòn mòn yo?",
+        "de": "Welcher natürliche Prozess trägt zur Entstehung U-förmiger Täler in Gebirgsregionen bei?",
+        "ar": "أي عملية طبيعية تساهم في تكوين الأودية على شكل حرف U في المناطق الجبلية؟",
+        "zh-CN": "哪种自然过程有助于形成山区的U形山谷？"
+      },
+      "options": [
+        {
+          "fr": "L'érosion glaciaire",
+          "en": "Glacial erosion",
+          "es": "La erosión glaciar",
+          "pt": "A erosão glacial",
+          "ht": "Ewozyon glasye",
+          "de": "Gletschererosion",
+          "ar": "التعرية الجليدية",
+          "zh-CN": "冰川侵蚀"
+        },
+        {
+          "fr": "L'action des marées",
+          "en": "Tidal action",
+          "es": "La acción de las mareas",
+          "pt": "A ação das marés",
+          "ht": "Aksyon mare yo",
+          "de": "Die Wirkung der Gezeiten",
+          "ar": "تأثير المد والجزر",
+          "zh-CN": "潮汐作用"
+        },
+        {
+          "fr": "L'accumulation de sable",
+          "en": "Sand accumulation",
+          "es": "La acumulación de arena",
+          "pt": "O acúmulo de areia",
+          "ht": "Akimilasyon sab",
+          "de": "Sandablagerung",
+          "ar": "تراكم الرمال",
+          "zh-CN": "沙子堆积"
+        },
+        {
+          "fr": "La croissance des coraux",
+          "en": "Coral growth",
+          "es": "El crecimiento de los corales",
+          "pt": "O crescimento dos corais",
+          "ht": "Kwasans koray yo",
+          "de": "Das Wachstum von Korallen",
+          "ar": "نمو الشعاب المرجانية",
+          "zh-CN": "珊瑚生长"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les glaciers érodent les vallées en élargissant et en approfondissant leur fond, ce qui leur donne souvent une forme de U.",
+        "en": "Glaciers erode valleys by widening and deepening their floors, often giving them a U shape.",
+        "es": "Los glaciares erosionan los valles al ensanchar y profundizar su fondo, dándoles a menudo forma de U.",
+        "pt": "As geleiras erodem os vales, alargando e aprofundando seu fundo, o que frequentemente lhes dá forma de U.",
+        "ht": "Glasye yo elaji epi fouye fon vale yo, sa ki souvan ba yo fòm U.",
+        "de": "Gletscher erodieren Täler, indem sie deren Boden verbreitern und vertiefen, wodurch oft eine U-Form entsteht.",
+        "ar": "تعمل الأنهار الجليدية على توسيع قيعان الأودية وتعميقها، مما يمنحها غالبًا شكل حرف U.",
+        "zh-CN": "冰川侵蚀会拓宽并加深山谷底部，使山谷常呈现U形。"
+      }
+    }
+  ]
+}

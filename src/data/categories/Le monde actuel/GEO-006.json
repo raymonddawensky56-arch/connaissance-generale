@@ -1,0 +1,1336 @@
+{
+  "id": "GEO-006",
+  "category": "world",
+  "title": {
+    "fr": "Les déserts et les régions arides",
+    "en": "Deserts and Arid Regions",
+    "es": "Los desiertos y las regiones áridas",
+    "pt": "Os desertos e as regiões áridas",
+    "ht": "Dezè ak rejyon ki sèk yo",
+    "de": "Wüsten und aride Regionen",
+    "ar": "الصحاري والمناطق القاحلة",
+    "zh-CN": "沙漠与干旱地区"
+  },
+  "questions": [
+    {
+      "id": "GEO-006-001",
+      "question": {
+        "fr": "Quel est le plus grand désert chaud du monde ?",
+        "en": "What is the largest hot desert in the world?",
+        "es": "¿Cuál es el desierto cálido más grande del mundo?",
+        "pt": "Qual é o maior deserto quente do mundo?",
+        "ht": "Ki pi gwo dezè cho nan mond lan?",
+        "de": "Welche ist die größte heiße Wüste der Welt?",
+        "ar": "ما أكبر صحراء حارة في العالم؟",
+        "zh-CN": "世界上最大的热沙漠是哪一个？"
+      },
+      "options": [
+        {
+          "fr": "Le désert du Gobi",
+          "en": "The Gobi Desert",
+          "es": "El desierto del Gobi",
+          "pt": "O deserto de Gobi",
+          "ht": "Dezè Gobi a",
+          "de": "Die Wüste Gobi",
+          "ar": "صحراء غوبي",
+          "zh-CN": "戈壁沙漠"
+        },
+        {
+          "fr": "Le Sahara",
+          "en": "The Sahara",
+          "es": "El Sahara",
+          "pt": "O Saara",
+          "ht": "Sahara a",
+          "de": "Die Sahara",
+          "ar": "الصحراء الكبرى",
+          "zh-CN": "撒哈拉沙漠"
+        },
+        {
+          "fr": "Le désert d'Arabie",
+          "en": "The Arabian Desert",
+          "es": "El desierto de Arabia",
+          "pt": "O deserto da Arábia",
+          "ht": "Dezè Arabi a",
+          "de": "Die Arabische Wüste",
+          "ar": "الصحراء العربية",
+          "zh-CN": "阿拉伯沙漠"
+        },
+        {
+          "fr": "Le désert du Kalahari",
+          "en": "The Kalahari Desert",
+          "es": "El desierto del Kalahari",
+          "pt": "O deserto do Kalahari",
+          "ht": "Dezè Kalahari a",
+          "de": "Die Kalahari-Wüste",
+          "ar": "صحراء كالاهاري",
+          "zh-CN": "卡拉哈里沙漠"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Sahara couvre une immense partie de l'Afrique du Nord. C'est le plus grand désert chaud de la planète.",
+        "en": "The Sahara covers a vast part of North Africa. It is the largest hot desert on the planet.",
+        "es": "El Sahara ocupa una enorme parte del norte de África. Es el desierto cálido más grande del planeta.",
+        "pt": "O Saara ocupa uma enorme parte do norte da África. É o maior deserto quente do planeta.",
+        "ht": "Sahara a kouvri yon gwo pati nan nò Afrik. Se pi gwo dezè cho sou planèt la.",
+        "de": "Die Sahara bedeckt einen großen Teil Nordafrikas. Sie ist die größte heiße Wüste der Erde.",
+        "ar": "تغطي الصحراء الكبرى مساحة شاسعة من شمال أفريقيا، وهي أكبر صحراء حارة على كوكب الأرض.",
+        "zh-CN": "撒哈拉沙漠覆盖了北非的广大地区，是地球上最大的热沙漠。"
+      }
+    },
+    {
+      "id": "GEO-006-002",
+      "question": {
+        "fr": "Quel est le plus grand désert du monde, en incluant les déserts froids ?",
+        "en": "What is the largest desert in the world, including cold deserts?",
+        "es": "¿Cuál es el desierto más grande del mundo, incluidos los desiertos fríos?",
+        "pt": "Qual é o maior deserto do mundo, incluindo os desertos frios?",
+        "ht": "Ki pi gwo dezè nan mond lan si nou konte dezè frèt yo tou?",
+        "de": "Welche ist die größte Wüste der Welt, wenn auch kalte Wüsten berücksichtigt werden?",
+        "ar": "ما أكبر صحراء في العالم عند احتساب الصحاري الباردة أيضًا؟",
+        "zh-CN": "如果包括寒冷沙漠，世界上最大的沙漠是哪一个？"
+      },
+      "options": [
+        {
+          "fr": "Le Sahara",
+          "en": "The Sahara",
+          "es": "El Sahara",
+          "pt": "O Saara",
+          "ht": "Sahara a",
+          "de": "Die Sahara",
+          "ar": "الصحراء الكبرى",
+          "zh-CN": "撒哈拉沙漠"
+        },
+        {
+          "fr": "L'Antarctique",
+          "en": "Antarctica",
+          "es": "La Antártida",
+          "pt": "A Antártida",
+          "ht": "Antatik la",
+          "de": "Die Antarktis",
+          "ar": "القارة القطبية الجنوبية",
+          "zh-CN": "南极洲"
+        },
+        {
+          "fr": "Le désert d'Arabie",
+          "en": "The Arabian Desert",
+          "es": "El desierto de Arabia",
+          "pt": "O deserto da Arábia",
+          "ht": "Dezè Arabi a",
+          "de": "Die Arabische Wüste",
+          "ar": "الصحراء العربية",
+          "zh-CN": "阿拉伯沙漠"
+        },
+        {
+          "fr": "Le désert du Gobi",
+          "en": "The Gobi Desert",
+          "es": "El desierto del Gobi",
+          "pt": "O deserto de Gobi",
+          "ht": "Dezè Gobi a",
+          "de": "Die Wüste Gobi",
+          "ar": "صحراء غوبي",
+          "zh-CN": "戈壁沙漠"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'Antarctique est un désert polaire. Ses précipitations sont très faibles, même si une grande partie de sa surface est recouverte de glace.",
+        "en": "Antarctica is a polar desert. It receives very little precipitation, even though much of its surface is covered with ice.",
+        "es": "La Antártida es un desierto polar. Recibe muy pocas precipitaciones, aunque gran parte de su superficie está cubierta de hielo.",
+        "pt": "A Antártida é um deserto polar. Recebe pouquíssima precipitação, embora grande parte de sua superfície esteja coberta de gelo.",
+        "ht": "Antatik la se yon dezè polè. Li resevwa anpil ti presipitasyon, menm si glas kouvri yon gwo pati nan sifas li.",
+        "de": "Die Antarktis ist eine Polarwüste. Dort fällt sehr wenig Niederschlag, obwohl ein großer Teil der Fläche mit Eis bedeckt ist.",
+        "ar": "القارة القطبية الجنوبية صحراء قطبية؛ إذ تتلقى كميات قليلة جدًا من الأمطار والثلوج رغم أن الجليد يغطي معظم سطحها.",
+        "zh-CN": "南极洲是一片极地沙漠。尽管大部分地表被冰覆盖，但降水量非常少。"
+      }
+    },
+    {
+      "id": "GEO-006-003",
+      "question": {
+        "fr": "Dans quelles régions du monde se trouve principalement le désert du Gobi ?",
+        "en": "In which regions of the world is the Gobi Desert mainly located?",
+        "es": "¿En qué regiones del mundo se encuentra principalmente el desierto del Gobi?",
+        "pt": "Em quais regiões do mundo está localizado principalmente o deserto de Gobi?",
+        "ht": "Nan ki rejyon nan mond lan dezè Gobi a sitiye sitou?",
+        "de": "In welchen Regionen der Welt liegt hauptsächlich die Wüste Gobi?",
+        "ar": "في أي مناطق من العالم تقع صحراء غوبي بشكل رئيسي؟",
+        "zh-CN": "戈壁沙漠主要位于世界上的哪些地区？"
+      },
+      "options": [
+        {
+          "fr": "En Mongolie et en Chine",
+          "en": "In Mongolia and China",
+          "es": "En Mongolia y China",
+          "pt": "Na Mongólia e na China",
+          "ht": "Nan Mongoli ak Lachin",
+          "de": "In der Mongolei und in China",
+          "ar": "في منغوليا والصين",
+          "zh-CN": "蒙古和中国"
+        },
+        {
+          "fr": "En Égypte et au Soudan",
+          "en": "In Egypt and Sudan",
+          "es": "En Egipto y Sudán",
+          "pt": "No Egito e no Sudão",
+          "ht": "Nan Ejip ak Soudan",
+          "de": "In Ägypten und Sudan",
+          "ar": "في مصر والسودان",
+          "zh-CN": "埃及和苏丹"
+        },
+        {
+          "fr": "En Australie et en Nouvelle-Zélande",
+          "en": "In Australia and New Zealand",
+          "es": "En Australia y Nueva Zelanda",
+          "pt": "Na Austrália e na Nova Zelândia",
+          "ht": "Nan Ostrali ak Nouvèl Zelann",
+          "de": "In Australien und Neuseeland",
+          "ar": "في أستراليا ونيوزيلندا",
+          "zh-CN": "澳大利亚和新西兰"
+        },
+        {
+          "fr": "Au Pérou et au Chili",
+          "en": "In Peru and Chile",
+          "es": "En Perú y Chile",
+          "pt": "No Peru e no Chile",
+          "ht": "Nan Pewou ak Chili",
+          "de": "In Peru und Chile",
+          "ar": "في بيرو وتشيلي",
+          "zh-CN": "秘鲁和智利"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le désert du Gobi s'étend sur le sud de la Mongolie et le nord de la Chine. Il est connu pour ses températures très contrastées.",
+        "en": "The Gobi Desert stretches across southern Mongolia and northern China. It is known for its extreme temperature variations.",
+        "es": "El desierto del Gobi se extiende por el sur de Mongolia y el norte de China. Es conocido por sus grandes variaciones de temperatura.",
+        "pt": "O deserto de Gobi estende-se pelo sul da Mongólia e pelo norte da China. É conhecido por suas grandes variações de temperatura.",
+        "ht": "Dezè Gobi a kouvri sid Mongoli ak nò Lachin. Li konnen pou gwo diferans tanperati li yo.",
+        "de": "Die Wüste Gobi erstreckt sich über die Südmongolei und Nordchina. Sie ist für ihre starken Temperaturschwankungen bekannt.",
+        "ar": "تمتد صحراء غوبي عبر جنوب منغوليا وشمال الصين، وتشتهر بالتباين الكبير في درجات الحرارة.",
+        "zh-CN": "戈壁沙漠横跨蒙古南部和中国北部，以气温变化剧烈而闻名。"
+      }
+    },
+    {
+      "id": "GEO-006-004",
+      "question": {
+        "fr": "Quel désert côtier d'Amérique du Sud est réputé pour son extrême aridité ?",
+        "en": "Which coastal desert in South America is famous for its extreme dryness?",
+        "es": "¿Qué desierto costero de América del Sur es famoso por su extrema aridez?",
+        "pt": "Qual deserto costeiro da América do Sul é conhecido por sua extrema aridez?",
+        "ht": "Ki dezè bò lanmè nan Amerik di Sid ki renome pou sechrès ekstrèm li?",
+        "de": "Welche Küstenwüste Südamerikas ist für ihre extreme Trockenheit bekannt?",
+        "ar": "أي صحراء ساحلية في أمريكا الجنوبية تشتهر بجفافها الشديد؟",
+        "zh-CN": "南美洲哪一个沿海沙漠以极端干旱而闻名？"
+      },
+      "options": [
+        {
+          "fr": "Le désert de Namib",
+          "en": "The Namib Desert",
+          "es": "El desierto del Namib",
+          "pt": "O deserto do Namibe",
+          "ht": "Dezè Namib la",
+          "de": "Die Namib-Wüste",
+          "ar": "صحراء ناميب",
+          "zh-CN": "纳米布沙漠"
+        },
+        {
+          "fr": "Le désert d'Atacama",
+          "en": "The Atacama Desert",
+          "es": "El desierto de Atacama",
+          "pt": "O deserto do Atacama",
+          "ht": "Dezè Atacama a",
+          "de": "Die Atacama-Wüste",
+          "ar": "صحراء أتاكاما",
+          "zh-CN": "阿塔卡马沙漠"
+        },
+        {
+          "fr": "Le désert du Kalahari",
+          "en": "The Kalahari Desert",
+          "es": "El desierto del Kalahari",
+          "pt": "O deserto do Kalahari",
+          "ht": "Dezè Kalahari a",
+          "de": "Die Kalahari-Wüste",
+          "ar": "صحراء كالاهاري",
+          "zh-CN": "卡拉哈里沙漠"
+        },
+        {
+          "fr": "Le désert de Sonora",
+          "en": "The Sonoran Desert",
+          "es": "El desierto de Sonora",
+          "pt": "O deserto de Sonora",
+          "ht": "Dezè Sonora a",
+          "de": "Die Sonora-Wüste",
+          "ar": "صحراء سونورا",
+          "zh-CN": "索诺兰沙漠"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le désert d'Atacama, situé principalement au Chili, est l'un des endroits les plus secs de la planète.",
+        "en": "The Atacama Desert, located mainly in Chile, is one of the driest places on the planet.",
+        "es": "El desierto de Atacama, situado principalmente en Chile, es uno de los lugares más secos del planeta.",
+        "pt": "O deserto do Atacama, localizado principalmente no Chile, é um dos lugares mais secos do planeta.",
+        "ht": "Dezè Atacama a, ki sitiye sitou nan Chili, se youn nan kote ki pi sèk sou planèt la.",
+        "de": "Die Atacama-Wüste liegt hauptsächlich in Chile und gehört zu den trockensten Orten der Erde.",
+        "ar": "تقع صحراء أتاكاما بشكل رئيسي في تشيلي، وهي من أكثر الأماكن جفافًا على كوكب الأرض.",
+        "zh-CN": "阿塔卡马沙漠主要位于智利，是地球上最干燥的地区之一。"
+      }
+    },
+    {
+      "id": "GEO-006-005",
+      "question": {
+        "fr": "Quel phénomène naturel contribue fortement à la sécheresse du désert d'Atacama ?",
+        "en": "Which natural phenomenon strongly contributes to the dryness of the Atacama Desert?",
+        "es": "¿Qué fenómeno natural contribuye mucho a la sequedad del desierto de Atacama?",
+        "pt": "Qual fenômeno natural contribui fortemente para a aridez do deserto do Atacama?",
+        "ht": "Ki fenomèn natirèl ki kontribye anpil nan sechrès dezè Atacama a?",
+        "de": "Welches Naturphänomen trägt stark zur Trockenheit der Atacama-Wüste bei?",
+        "ar": "أي ظاهرة طبيعية تسهم بشكل كبير في جفاف صحراء أتاكاما؟",
+        "zh-CN": "哪一种自然现象在很大程度上造成了阿塔卡马沙漠的干旱？"
+      },
+      "options": [
+        {
+          "fr": "Les courants marins froids et l'ombre pluviométrique des Andes",
+          "en": "Cold ocean currents and the rain shadow of the Andes",
+          "es": "Las corrientes marinas frías y la sombra pluviométrica de los Andes",
+          "pt": "As correntes oceânicas frias e a sombra de chuva dos Andes",
+          "ht": "Kouran lanmè frèt ak efè lonbraj lapli mòn And yo",
+          "de": "Kalte Meeresströmungen und der Regenschatten der Anden",
+          "ar": "التيارات البحرية الباردة وظل المطر الناتج عن جبال الأنديز",
+          "zh-CN": "寒冷洋流和安第斯山脉的雨影效应"
+        },
+        {
+          "fr": "Les éruptions volcaniques quotidiennes",
+          "en": "Daily volcanic eruptions",
+          "es": "Las erupciones volcánicas diarias",
+          "pt": "As erupções vulcânicas diárias",
+          "ht": "Eruptions vòlkanik chak jou",
+          "de": "Tägliche Vulkanausbrüche",
+          "ar": "الثورات البركانية اليومية",
+          "zh-CN": "每天发生的火山喷发"
+        },
+        {
+          "fr": "La fonte permanente des glaciers",
+          "en": "The constant melting of glaciers",
+          "es": "El deshielo permanente de los glaciares",
+          "pt": "O derretimento constante das geleiras",
+          "ht": "Glasye k ap fonn san rete",
+          "de": "Das ständige Schmelzen der Gletscher",
+          "ar": "الذوبان المستمر للأنهار الجليدية",
+          "zh-CN": "冰川持续融化"
+        },
+        {
+          "fr": "Les fortes pluies tropicales",
+          "en": "Heavy tropical rainfall",
+          "es": "Las fuertes lluvias tropicales",
+          "pt": "As fortes chuvas tropicais",
+          "ht": "Gwo lapli twopikal",
+          "de": "Starke tropische Regenfälle",
+          "ar": "الأمطار الاستوائية الغزيرة",
+          "zh-CN": "强烈的热带降雨"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le courant froid de Humboldt limite l'humidité de l'air, tandis que les Andes empêchent une partie de l'humidité venue de l'est d'atteindre la région.",
+        "en": "The cold Humboldt Current limits atmospheric moisture, while the Andes block some moisture coming from the east.",
+        "es": "La fría corriente de Humboldt limita la humedad del aire, mientras que los Andes bloquean parte de la humedad procedente del este.",
+        "pt": "A fria corrente de Humboldt limita a umidade do ar, enquanto os Andes bloqueiam parte da umidade que vem do leste.",
+        "ht": "Kouran frèt Humboldt la limite imidite nan lè a, pandan mòn And yo bloke yon pati nan imidite ki soti nan lès.",
+        "de": "Der kalte Humboldtstrom begrenzt die Luftfeuchtigkeit, während die Anden einen Teil der Feuchtigkeit aus dem Osten abhalten.",
+        "ar": "يحد تيار همبولت البارد من رطوبة الهواء، بينما تمنع جبال الأنديز وصول جزء من الرطوبة القادمة من الشرق.",
+        "zh-CN": "寒冷的洪堡洋流减少了空气湿度，而安第斯山脉阻挡了部分来自东部的水汽。"
+      }
+    },
+    {
+      "id": "GEO-006-006",
+      "question": {
+        "fr": "Quel désert se trouve principalement dans le sud-ouest de l'Afrique, le long de la côte atlantique ?",
+        "en": "Which desert is located mainly in southwestern Africa, along the Atlantic coast?",
+        "es": "¿Qué desierto se encuentra principalmente en el suroeste de África, junto a la costa atlántica?",
+        "pt": "Qual deserto está localizado principalmente no sudoeste da África, ao longo da costa atlântica?",
+        "ht": "Ki dezè ki sitiye sitou nan sidwès Afrik, sou kòt Atlantik la?",
+        "de": "Welche Wüste liegt hauptsächlich im Südwesten Afrikas entlang der Atlantikküste?",
+        "ar": "أي صحراء تقع بشكل رئيسي في جنوب غرب أفريقيا على طول ساحل المحيط الأطلسي؟",
+        "zh-CN": "哪一个沙漠主要位于非洲西南部的大西洋沿岸？"
+      },
+      "options": [
+        {
+          "fr": "Le désert du Namib",
+          "en": "The Namib Desert",
+          "es": "El desierto del Namib",
+          "pt": "O deserto do Namibe",
+          "ht": "Dezè Namib la",
+          "de": "Die Namib-Wüste",
+          "ar": "صحراء ناميب",
+          "zh-CN": "纳米布沙漠"
+        },
+        {
+          "fr": "Le désert du Gobi",
+          "en": "The Gobi Desert",
+          "es": "El desierto del Gobi",
+          "pt": "O deserto de Gobi",
+          "ht": "Dezè Gobi a",
+          "de": "Die Wüste Gobi",
+          "ar": "صحراء غوبي",
+          "zh-CN": "戈壁沙漠"
+        },
+        {
+          "fr": "Le désert de Mojave",
+          "en": "The Mojave Desert",
+          "es": "El desierto de Mojave",
+          "pt": "O deserto de Mojave",
+          "ht": "Dezè Mojave a",
+          "de": "Die Mojave-Wüste",
+          "ar": "صحراء موهافي",
+          "zh-CN": "莫哈韦沙漠"
+        },
+        {
+          "fr": "Le désert du Thar",
+          "en": "The Thar Desert",
+          "es": "El desierto del Thar",
+          "pt": "O deserto de Thar",
+          "ht": "Dezè Thar la",
+          "de": "Die Thar-Wüste",
+          "ar": "صحراء ثار",
+          "zh-CN": "塔尔沙漠"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Namib longe la côte atlantique de la Namibie et s'étend également vers des régions voisines. Il est considéré comme l'un des plus anciens déserts du monde.",
+        "en": "The Namib runs along Namibia's Atlantic coast and extends into neighboring areas. It is considered one of the oldest deserts in the world.",
+        "es": "El Namib se extiende a lo largo de la costa atlántica de Namibia y llega a zonas vecinas. Se considera uno de los desiertos más antiguos del mundo.",
+        "pt": "O Namibe acompanha a costa atlântica da Namíbia e se estende por áreas vizinhas. É considerado um dos desertos mais antigos do mundo.",
+        "ht": "Namib la suiv kòt Atlantik Namibi a epi li antre nan kèk rejyon vwazen. Yo konsidere l kòm youn nan pi ansyen dezè nan mond lan.",
+        "de": "Die Namib erstreckt sich entlang der Atlantikküste Namibias und reicht in benachbarte Gebiete. Sie gilt als eine der ältesten Wüsten der Welt.",
+        "ar": "تمتد صحراء ناميب بمحاذاة ساحل ناميبيا الأطلسي وإلى مناطق مجاورة، وتُعد من أقدم صحاري العالم.",
+        "zh-CN": "纳米布沙漠沿着纳米比亚的大西洋海岸延伸，并进入邻近地区，被认为是世界上最古老的沙漠之一。"
+      }
+    },
+    {
+      "id": "GEO-006-007",
+      "question": {
+        "fr": "Quel désert couvre une grande partie de la péninsule Arabique ?",
+        "en": "Which desert covers a large part of the Arabian Peninsula?",
+        "es": "¿Qué desierto cubre gran parte de la península arábiga?",
+        "pt": "Qual deserto cobre grande parte da Península Arábica?",
+        "ht": "Ki dezè ki kouvri yon gwo pati nan penensil Arabi a?",
+        "de": "Welche Wüste bedeckt einen großen Teil der Arabischen Halbinsel?",
+        "ar": "أي صحراء تغطي جزءًا كبيرًا من شبه الجزيرة العربية؟",
+        "zh-CN": "哪一个沙漠覆盖了阿拉伯半岛的大片地区？"
+      },
+      "options": [
+        {
+          "fr": "Le désert de Sonora",
+          "en": "The Sonoran Desert",
+          "es": "El desierto de Sonora",
+          "pt": "O deserto de Sonora",
+          "ht": "Dezè Sonora a",
+          "de": "Die Sonora-Wüste",
+          "ar": "صحراء سونورا",
+          "zh-CN": "索诺兰沙漠"
+        },
+        {
+          "fr": "Le désert d'Arabie",
+          "en": "The Arabian Desert",
+          "es": "El desierto de Arabia",
+          "pt": "O deserto da Arábia",
+          "ht": "Dezè Arabi a",
+          "de": "Die Arabische Wüste",
+          "ar": "الصحراء العربية",
+          "zh-CN": "阿拉伯沙漠"
+        },
+        {
+          "fr": "Le désert de Patagonie",
+          "en": "The Patagonian Desert",
+          "es": "El desierto patagónico",
+          "pt": "O deserto da Patagônia",
+          "ht": "Dezè Patagoni a",
+          "de": "Die Patagonische Wüste",
+          "ar": "صحراء باتاغونيا",
+          "zh-CN": "巴塔哥尼亚沙漠"
+        },
+        {
+          "fr": "Le désert de Gibson",
+          "en": "The Gibson Desert",
+          "es": "El desierto de Gibson",
+          "pt": "O deserto de Gibson",
+          "ht": "Dezè Gibson nan",
+          "de": "Die Gibsonwüste",
+          "ar": "صحراء جيبسون",
+          "zh-CN": "吉布森沙漠"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le désert d'Arabie occupe une grande partie de la péninsule Arabique. Le Rub al-Khali en constitue une vaste région de dunes.",
+        "en": "The Arabian Desert occupies much of the Arabian Peninsula. The Rub' al Khali is a vast dune region within it.",
+        "es": "El desierto de Arabia ocupa gran parte de la península arábiga. El Rub al-Jali es una extensa región de dunas dentro de él.",
+        "pt": "O deserto da Arábia ocupa grande parte da Península Arábica. O Rub al-Khali é uma vasta região de dunas dentro dele.",
+        "ht": "Dezè Arabi a kouvri yon gwo pati nan penensil Arabi a. Rub al-Khali se yon gwo rejyon ki gen anpil dun ladan l.",
+        "de": "Die Arabische Wüste bedeckt einen großen Teil der Arabischen Halbinsel. Das Rub al-Chali ist ein riesiges Dünengebiet darin.",
+        "ar": "تشغل الصحراء العربية جزءًا كبيرًا من شبه الجزيرة العربية، وتضم منطقة الربع الخالي الواسعة ذات الكثبان الرملية.",
+        "zh-CN": "阿拉伯沙漠覆盖了阿拉伯半岛的大部分地区，其中包括广阔的鲁卜哈利沙丘区。"
+      }
+    },
+    {
+      "id": "GEO-006-008",
+      "question": {
+        "fr": "Quel désert se situe entre le Botswana, la Namibie et l'Afrique du Sud ?",
+        "en": "Which desert lies across Botswana, Namibia and South Africa?",
+        "es": "¿Qué desierto se encuentra entre Botsuana, Namibia y Sudáfrica?",
+        "pt": "Qual deserto se estende por Botsuana, Namíbia e África do Sul?",
+        "ht": "Ki dezè ki etann nan Botswana, Namibi ak Afrik di Sid?",
+        "de": "Welche Wüste erstreckt sich über Botswana, Namibia und Südafrika?",
+        "ar": "أي صحراء تمتد عبر بوتسوانا وناميبيا وجنوب أفريقيا؟",
+        "zh-CN": "哪一个沙漠横跨博茨瓦纳、纳米比亚和南非？"
+      },
+      "options": [
+        {
+          "fr": "Le Sahara",
+          "en": "The Sahara",
+          "es": "El Sahara",
+          "pt": "O Saara",
+          "ht": "Sahara a",
+          "de": "Die Sahara",
+          "ar": "الصحراء الكبرى",
+          "zh-CN": "撒哈拉沙漠"
+        },
+        {
+          "fr": "Le Kalahari",
+          "en": "The Kalahari",
+          "es": "El Kalahari",
+          "pt": "O Kalahari",
+          "ht": "Kalahari a",
+          "de": "Die Kalahari",
+          "ar": "كالاهاري",
+          "zh-CN": "卡拉哈里沙漠"
+        },
+        {
+          "fr": "Le Namib",
+          "en": "The Namib",
+          "es": "El Namib",
+          "pt": "O Namibe",
+          "ht": "Namib la",
+          "de": "Die Namib",
+          "ar": "ناميب",
+          "zh-CN": "纳米布沙漠"
+        },
+        {
+          "fr": "Le Gobi",
+          "en": "The Gobi",
+          "es": "El Gobi",
+          "pt": "O Gobi",
+          "ht": "Gobi a",
+          "de": "Die Gobi",
+          "ar": "غوبي",
+          "zh-CN": "戈壁沙漠"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Kalahari est une vaste région semi-aride d'Afrique australe. Il n'est pas entièrement constitué de dunes de sable.",
+        "en": "The Kalahari is a vast semi-arid region in southern Africa. It is not entirely made up of sand dunes.",
+        "es": "El Kalahari es una extensa región semiárida del sur de África. No está formado únicamente por dunas de arena.",
+        "pt": "O Kalahari é uma vasta região semiárida da África Austral. Não é formado inteiramente por dunas de areia.",
+        "ht": "Kalahari a se yon gwo rejyon semi-arid nan sid Afrik. Se pa sab ak dun sèlman ki fòme l.",
+        "de": "Die Kalahari ist eine große halbtrockene Region im südlichen Afrika. Sie besteht nicht ausschließlich aus Sanddünen.",
+        "ar": "كالاهاري منطقة شبه قاحلة واسعة في جنوب أفريقيا، ولا تتكون بالكامل من الكثبان الرملية.",
+        "zh-CN": "卡拉哈里是非洲南部一片广阔的半干旱地区，并非全部由沙丘组成。"
+      }
+    },
+    {
+      "id": "GEO-006-009",
+      "question": {
+        "fr": "Quel désert se trouve principalement en Inde et au Pakistan ?",
+        "en": "Which desert is located mainly in India and Pakistan?",
+        "es": "¿Qué desierto se encuentra principalmente en India y Pakistán?",
+        "pt": "Qual deserto está localizado principalmente na Índia e no Paquistão?",
+        "ht": "Ki dezè ki sitiye sitou nan peyi End ak Pakistan?",
+        "de": "Welche Wüste liegt hauptsächlich in Indien und Pakistan?",
+        "ar": "أي صحراء تقع بشكل رئيسي في الهند وباكستان؟",
+        "zh-CN": "哪一个沙漠主要位于印度和巴基斯坦？"
+      },
+      "options": [
+        {
+          "fr": "Le désert du Thar",
+          "en": "The Thar Desert",
+          "es": "El desierto del Thar",
+          "pt": "O deserto de Thar",
+          "ht": "Dezè Thar la",
+          "de": "Die Thar-Wüste",
+          "ar": "صحراء ثار",
+          "zh-CN": "塔尔沙漠"
+        },
+        {
+          "fr": "Le désert de Namib",
+          "en": "The Namib Desert",
+          "es": "El desierto del Namib",
+          "pt": "O deserto do Namibe",
+          "ht": "Dezè Namib la",
+          "de": "Die Namib-Wüste",
+          "ar": "صحراء ناميب",
+          "zh-CN": "纳米布沙漠"
+        },
+        {
+          "fr": "Le désert de Mojave",
+          "en": "The Mojave Desert",
+          "es": "El desierto de Mojave",
+          "pt": "O deserto de Mojave",
+          "ht": "Dezè Mojave a",
+          "de": "Die Mojave-Wüste",
+          "ar": "صحراء موهافي",
+          "zh-CN": "莫哈韦沙漠"
+        },
+        {
+          "fr": "Le désert de Simpson",
+          "en": "The Simpson Desert",
+          "es": "El desierto de Simpson",
+          "pt": "O deserto de Simpson",
+          "ht": "Dezè Simpson nan",
+          "de": "Die Simpsonwüste",
+          "ar": "صحراء سيمبسون",
+          "zh-CN": "辛普森沙漠"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le désert du Thar, aussi appelé Grand Désert indien, s'étend principalement dans le nord-ouest de l'Inde et une partie du Pakistan.",
+        "en": "The Thar Desert, also called the Great Indian Desert, lies mainly in northwestern India and part of Pakistan.",
+        "es": "El desierto del Thar, también llamado Gran Desierto Indio, se extiende principalmente por el noroeste de India y parte de Pakistán.",
+        "pt": "O deserto de Thar, também chamado de Grande Deserto Indiano, estende-se principalmente pelo noroeste da Índia e por parte do Paquistão.",
+        "ht": "Dezè Thar la, yo rele l tou Gran Dezè Endyen an, sitiye sitou nan nòdwès End ak nan yon pati Pakistan.",
+        "de": "Die Thar-Wüste, auch Große Indische Wüste genannt, liegt hauptsächlich im Nordwesten Indiens und teilweise in Pakistan.",
+        "ar": "تقع صحراء ثار، المعروفة أيضًا بالصحراء الهندية الكبرى، بشكل رئيسي في شمال غرب الهند وجزء من باكستان.",
+        "zh-CN": "塔尔沙漠又称印度大沙漠，主要位于印度西北部和巴基斯坦部分地区。"
+      }
+    },
+    {
+      "id": "GEO-006-010",
+      "question": {
+        "fr": "Quel désert s'étend sur une partie de l'État américain de Californie et du Nevada ?",
+        "en": "Which desert extends across parts of the US states of California and Nevada?",
+        "es": "¿Qué desierto se extiende por partes de los estados estadounidenses de California y Nevada?",
+        "pt": "Qual deserto se estende por partes dos estados americanos da Califórnia e de Nevada?",
+        "ht": "Ki dezè ki kouvri yon pati nan eta Kalifòni ak Nevada Ozetazini?",
+        "de": "Welche Wüste erstreckt sich über Teile der US-Bundesstaaten Kalifornien und Nevada?",
+        "ar": "أي صحراء تمتد عبر أجزاء من ولايتي كاليفورنيا ونيفادا الأمريكيتين؟",
+        "zh-CN": "哪一个沙漠延伸到美国加利福尼亚州和内华达州的部分地区？"
+      },
+      "options": [
+        {
+          "fr": "Le désert du Taklamakan",
+          "en": "The Taklamakan Desert",
+          "es": "El desierto de Taklamakán",
+          "pt": "O deserto de Taklamakan",
+          "ht": "Dezè Taklamakan an",
+          "de": "Die Taklamakan-Wüste",
+          "ar": "صحراء تكلامكان",
+          "zh-CN": "塔克拉玛干沙漠"
+        },
+        {
+          "fr": "Le désert de Mojave",
+          "en": "The Mojave Desert",
+          "es": "El desierto de Mojave",
+          "pt": "O deserto de Mojave",
+          "ht": "Dezè Mojave a",
+          "de": "Die Mojave-Wüste",
+          "ar": "صحراء موهافي",
+          "zh-CN": "莫哈韦沙漠"
+        },
+        {
+          "fr": "Le désert de Namib",
+          "en": "The Namib Desert",
+          "es": "El desierto del Namib",
+          "pt": "O deserto do Namibe",
+          "ht": "Dezè Namib la",
+          "de": "Die Namib-Wüste",
+          "ar": "صحراء ناميب",
+          "zh-CN": "纳米布沙漠"
+        },
+        {
+          "fr": "Le désert du Thar",
+          "en": "The Thar Desert",
+          "es": "El desierto del Thar",
+          "pt": "O deserto de Thar",
+          "ht": "Dezè Thar la",
+          "de": "Die Thar-Wüste",
+          "ar": "صحراء ثار",
+          "zh-CN": "塔尔沙漠"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le désert de Mojave se trouve dans le sud-ouest des États-Unis. Il comprend la célèbre vallée de la Mort.",
+        "en": "The Mojave Desert is in the southwestern United States. It includes the famous Death Valley.",
+        "es": "El desierto de Mojave se encuentra en el suroeste de Estados Unidos. Incluye el famoso Valle de la Muerte.",
+        "pt": "O deserto de Mojave fica no sudoeste dos Estados Unidos. Ele inclui o famoso Vale da Morte.",
+        "ht": "Dezè Mojave a nan sidwès Etazini. Li gen ladan l Vale Lanmò a ki popilè anpil.",
+        "de": "Die Mojave-Wüste liegt im Südwesten der USA. Zu ihr gehört das berühmte Death Valley.",
+        "ar": "تقع صحراء موهافي في جنوب غرب الولايات المتحدة، وتضم وادي الموت الشهير.",
+        "zh-CN": "莫哈韦沙漠位于美国西南部，其中包括著名的死亡谷。"
+      }
+    },
+    {
+      "id": "GEO-006-011",
+      "question": {
+        "fr": "Quel désert australien est l'un des plus grands de ce pays et porte le nom d'une reine britannique ?",
+        "en": "Which Australian desert is one of the country's largest and is named after a British queen?",
+        "es": "¿Qué desierto australiano es uno de los más grandes del país y lleva el nombre de una reina británica?",
+        "pt": "Qual deserto australiano é um dos maiores do país e recebeu o nome de uma rainha britânica?",
+        "ht": "Ki dezè Ostralyen ki youn nan pi gwo nan peyi a epi ki pote non yon rèn britanik?",
+        "de": "Welche australische Wüste gehört zu den größten des Landes und ist nach einer britischen Königin benannt?",
+        "ar": "أي صحراء أسترالية تُعد من أكبر صحاري البلاد وسُمّيت باسم ملكة بريطانية؟",
+        "zh-CN": "澳大利亚哪一个沙漠是该国最大的沙漠之一，并以一位英国女王命名？"
+      },
+      "options": [
+        {
+          "fr": "Le Grand Désert de Victoria",
+          "en": "The Great Victoria Desert",
+          "es": "El Gran Desierto de Victoria",
+          "pt": "O Grande Deserto de Vitória",
+          "ht": "Gran Dezè Victoria a",
+          "de": "Die Große Victoria-Wüste",
+          "ar": "صحراء فكتوريا الكبرى",
+          "zh-CN": "大维多利亚沙漠"
+        },
+        {
+          "fr": "Le désert de Simpson",
+          "en": "The Simpson Desert",
+          "es": "El desierto de Simpson",
+          "pt": "O deserto de Simpson",
+          "ht": "Dezè Simpson nan",
+          "de": "Die Simpsonwüste",
+          "ar": "صحراء سيمبسون",
+          "zh-CN": "辛普森沙漠"
+        },
+        {
+          "fr": "Le désert de Gibson",
+          "en": "The Gibson Desert",
+          "es": "El desierto de Gibson",
+          "pt": "O deserto de Gibson",
+          "ht": "Dezè Gibson nan",
+          "de": "Die Gibsonwüste",
+          "ar": "صحراء جيبسون",
+          "zh-CN": "吉布森沙漠"
+        },
+        {
+          "fr": "Le désert de Tanami",
+          "en": "The Tanami Desert",
+          "es": "El desierto de Tanami",
+          "pt": "O deserto de Tanami",
+          "ht": "Dezè Tanami a",
+          "de": "Die Tanamiwüste",
+          "ar": "صحراء تانامي",
+          "zh-CN": "塔纳米沙漠"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Grand Désert de Victoria se trouve dans l'ouest et le sud de l'Australie. Son nom fait référence à la reine Victoria.",
+        "en": "The Great Victoria Desert lies in western and southern Australia. Its name refers to Queen Victoria.",
+        "es": "El Gran Desierto de Victoria se encuentra en el oeste y el sur de Australia. Su nombre hace referencia a la reina Victoria.",
+        "pt": "O Grande Deserto de Vitória fica no oeste e no sul da Austrália. Seu nome faz referência à rainha Vitória.",
+        "ht": "Gran Dezè Victoria a sitiye nan lwès ak nan sid Ostrali. Non li soti nan non Rèn Victoria.",
+        "de": "Die Große Victoria-Wüste liegt im Westen und Süden Australiens. Ihr Name bezieht sich auf Königin Victoria.",
+        "ar": "تقع صحراء فكتوريا الكبرى في غرب وجنوب أستراليا، ويشير اسمها إلى الملكة فكتوريا.",
+        "zh-CN": "大维多利亚沙漠位于澳大利亚西部和南部，其名称来自维多利亚女王。"
+      }
+    },
+    {
+      "id": "GEO-006-012",
+      "question": {
+        "fr": "Quel désert se trouve dans le nord-ouest de la Chine, dans le bassin du Tarim ?",
+        "en": "Which desert is located in northwestern China, in the Tarim Basin?",
+        "es": "¿Qué desierto se encuentra en el noroeste de China, en la cuenca del Tarim?",
+        "pt": "Qual deserto está localizado no noroeste da China, na bacia do Tarim?",
+        "ht": "Ki dezè ki nan nòdwès Lachin, nan basen Tarim nan?",
+        "de": "Welche Wüste liegt im Nordwesten Chinas im Tarimbecken?",
+        "ar": "أي صحراء تقع في شمال غرب الصين ضمن حوض تاريم؟",
+        "zh-CN": "哪一个沙漠位于中国西北部的塔里木盆地？"
+      },
+      "options": [
+        {
+          "fr": "Le désert du Taklamakan",
+          "en": "The Taklamakan Desert",
+          "es": "El desierto de Taklamakán",
+          "pt": "O deserto de Taklamakan",
+          "ht": "Dezè Taklamakan an",
+          "de": "Die Taklamakan-Wüste",
+          "ar": "صحراء تكلامكان",
+          "zh-CN": "塔克拉玛干沙漠"
+        },
+        {
+          "fr": "Le désert du Sahara",
+          "en": "The Sahara Desert",
+          "es": "El desierto del Sahara",
+          "pt": "O deserto do Saara",
+          "ht": "Dezè Sahara a",
+          "de": "Die Sahara",
+          "ar": "الصحراء الكبرى",
+          "zh-CN": "撒哈拉沙漠"
+        },
+        {
+          "fr": "Le désert du Kalahari",
+          "en": "The Kalahari Desert",
+          "es": "El desierto del Kalahari",
+          "pt": "O deserto do Kalahari",
+          "ht": "Dezè Kalahari a",
+          "de": "Die Kalahari-Wüste",
+          "ar": "صحراء كالاهاري",
+          "zh-CN": "卡拉哈里沙漠"
+        },
+        {
+          "fr": "Le désert de Sonora",
+          "en": "The Sonoran Desert",
+          "es": "El desierto de Sonora",
+          "pt": "O deserto de Sonora",
+          "ht": "Dezè Sonora a",
+          "de": "Die Sonora-Wüste",
+          "ar": "صحراء سونورا",
+          "zh-CN": "索诺兰沙漠"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Taklamakan est un vaste désert de sable situé dans la région autonome du Xinjiang, en Chine.",
+        "en": "The Taklamakan is a vast sandy desert located in China's Xinjiang region.",
+        "es": "El Taklamakán es un extenso desierto arenoso situado en la región china de Xinjiang.",
+        "pt": "O Taklamakan é um vasto deserto arenoso localizado na região chinesa de Xinjiang.",
+        "ht": "Taklamakan an se yon gwo dezè sab ki sitiye nan rejyon Xinjiang nan peyi Lachin.",
+        "de": "Die Taklamakan ist eine große Sandwüste in der chinesischen Region Xinjiang.",
+        "ar": "تكلامكان صحراء رملية واسعة تقع في منطقة شينجيانغ الصينية.",
+        "zh-CN": "塔克拉玛干沙漠是一片广阔的沙漠，位于中国新疆地区。"
+      }
+    },
+    {
+      "id": "GEO-006-013",
+      "question": {
+        "fr": "Quel désert occupe une grande partie de la Patagonie, en Argentine ?",
+        "en": "Which desert covers a large part of Patagonia in Argentina?",
+        "es": "¿Qué desierto ocupa gran parte de la Patagonia, en Argentina?",
+        "pt": "Qual deserto ocupa grande parte da Patagônia, na Argentina?",
+        "ht": "Ki dezè ki kouvri yon gwo pati nan Patagoni nan Ajantin?",
+        "de": "Welche Wüste bedeckt einen großen Teil Patagoniens in Argentinien?",
+        "ar": "أي صحراء تغطي جزءًا كبيرًا من باتاغونيا في الأرجنتين؟",
+        "zh-CN": "哪一个沙漠覆盖了阿根廷巴塔哥尼亚的大部分地区？"
+      },
+      "options": [
+        {
+          "fr": "Le désert de Patagonie",
+          "en": "The Patagonian Desert",
+          "es": "El desierto patagónico",
+          "pt": "O deserto da Patagônia",
+          "ht": "Dezè Patagoni a",
+          "de": "Die Patagonische Wüste",
+          "ar": "صحراء باتاغونيا",
+          "zh-CN": "巴塔哥尼亚沙漠"
+        },
+        {
+          "fr": "Le désert d'Atacama",
+          "en": "The Atacama Desert",
+          "es": "El desierto de Atacama",
+          "pt": "O deserto do Atacama",
+          "ht": "Dezè Atacama a",
+          "de": "Die Atacama-Wüste",
+          "ar": "صحراء أتاكاما",
+          "zh-CN": "阿塔卡马沙漠"
+        },
+        {
+          "fr": "Le désert de Sonora",
+          "en": "The Sonoran Desert",
+          "es": "El desierto de Sonora",
+          "pt": "O deserto de Sonora",
+          "ht": "Dezè Sonora a",
+          "de": "Die Sonora-Wüste",
+          "ar": "صحراء سونورا",
+          "zh-CN": "索诺兰沙漠"
+        },
+        {
+          "fr": "Le désert du Namib",
+          "en": "The Namib Desert",
+          "es": "El desierto del Namib",
+          "pt": "O deserto do Namibe",
+          "ht": "Dezè Namib la",
+          "de": "Die Namib-Wüste",
+          "ar": "صحراء ناميب",
+          "zh-CN": "纳米布沙漠"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le désert de Patagonie, aussi appelé désert patagonien, est une région froide et sèche située principalement en Argentine.",
+        "en": "The Patagonian Desert is a cold, dry region located mainly in Argentina.",
+        "es": "El desierto patagónico es una región fría y seca situada principalmente en Argentina.",
+        "pt": "O deserto da Patagônia é uma região fria e seca localizada principalmente na Argentina.",
+        "ht": "Dezè Patagoni a se yon rejyon frèt ak sèk ki sitiye sitou nan Ajantin.",
+        "de": "Die Patagonische Wüste ist eine kalte, trockene Region, die hauptsächlich in Argentinien liegt.",
+        "ar": "صحراء باتاغونيا منطقة باردة وجافة تقع بشكل رئيسي في الأرجنتين.",
+        "zh-CN": "巴塔哥尼亚沙漠是一片寒冷干燥的地区，主要位于阿根廷。"
+      }
+    },
+    {
+      "id": "GEO-006-014",
+      "question": {
+        "fr": "Comment appelle-t-on une zone fertile située au milieu d'un désert et disposant d'eau ?",
+        "en": "What do we call a fertile area with water located in the middle of a desert?",
+        "es": "¿Cómo se llama una zona fértil con agua situada en medio de un desierto?",
+        "pt": "Como se chama uma área fértil com água localizada no meio de um deserto?",
+        "ht": "Kijan yo rele yon zòn ki gen tè fètil ak dlo nan mitan yon dezè?",
+        "de": "Wie nennt man ein fruchtbares Gebiet mit Wasser mitten in einer Wüste?",
+        "ar": "ماذا تسمى المنطقة الخصبة التي تتوفر فيها المياه وسط الصحراء؟",
+        "zh-CN": "沙漠中有水且土地肥沃的地区叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Une oasis",
+          "en": "An oasis",
+          "es": "Un oasis",
+          "pt": "Um oásis",
+          "ht": "Yon oazis",
+          "de": "Eine Oase",
+          "ar": "واحة",
+          "zh-CN": "绿洲"
+        },
+        {
+          "fr": "Un glacier",
+          "en": "A glacier",
+          "es": "Un glaciar",
+          "pt": "Uma geleira",
+          "ht": "Yon glasye",
+          "de": "Ein Gletscher",
+          "ar": "نهر جليدي",
+          "zh-CN": "冰川"
+        },
+        {
+          "fr": "Un fjord",
+          "en": "A fjord",
+          "es": "Un fiordo",
+          "pt": "Um fiorde",
+          "ht": "Yon fyòd",
+          "de": "Ein Fjord",
+          "ar": "مضيق بحري",
+          "zh-CN": "峡湾"
+        },
+        {
+          "fr": "Un volcan",
+          "en": "A volcano",
+          "es": "Un volcán",
+          "pt": "Um vulcão",
+          "ht": "Yon vòlkan",
+          "de": "Ein Vulkan",
+          "ar": "بركان",
+          "zh-CN": "火山"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Une oasis est un endroit du désert où la présence d'eau permet à la végétation de pousser et peut favoriser l'installation humaine.",
+        "en": "An oasis is a place in a desert where water allows vegetation to grow and can support human settlement.",
+        "es": "Un oasis es un lugar del desierto donde el agua permite que crezca la vegetación y puede favorecer los asentamientos humanos.",
+        "pt": "Um oásis é um local no deserto onde a água permite o crescimento da vegetação e pode favorecer a ocupação humana.",
+        "ht": "Yon oazis se yon kote nan dezè a kote dlo pèmèt plant grandi epi li ka pèmèt moun viv.",
+        "de": "Eine Oase ist ein Ort in der Wüste, an dem Wasser Pflanzenwachstum ermöglicht und menschliche Siedlungen begünstigen kann.",
+        "ar": "الواحة مكان في الصحراء تتوفر فيه المياه، مما يسمح بنمو النباتات وقد يساعد على استقرار السكان.",
+        "zh-CN": "绿洲是沙漠中有水的地方，水源使植物得以生长，也可能支持人类居住。"
+      }
+    },
+    {
+      "id": "GEO-006-015",
+      "question": {
+        "fr": "Comment appelle-t-on les cours d'eau temporaires qui apparaissent après de fortes pluies dans les régions désertiques ?",
+        "en": "What are temporary waterways that appear after heavy rain in desert regions called?",
+        "es": "¿Cómo se llaman los cursos de agua temporales que aparecen después de fuertes lluvias en regiones desérticas?",
+        "pt": "Como são chamados os cursos de água temporários que aparecem após chuvas fortes em regiões desérticas?",
+        "ht": "Kijan yo rele kou dlo tanporè ki parèt apre gwo lapli nan rejyon dezè yo?",
+        "de": "Wie nennt man zeitweilige Wasserläufe, die nach starken Regenfällen in Wüstenregionen entstehen?",
+        "ar": "ماذا تسمى مجاري المياه المؤقتة التي تظهر بعد الأمطار الغزيرة في المناطق الصحراوية؟",
+        "zh-CN": "沙漠地区暴雨后出现的临时水道叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Des oueds",
+          "en": "Wadis",
+          "es": "Uadis",
+          "pt": "Uádis",
+          "ht": "Wadi",
+          "de": "Wadis",
+          "ar": "أودية",
+          "zh-CN": "干谷"
+        },
+        {
+          "fr": "Des glaciers",
+          "en": "Glaciers",
+          "es": "Glaciares",
+          "pt": "Geleiras",
+          "ht": "Glasye",
+          "de": "Gletscher",
+          "ar": "أنهار جليدية",
+          "zh-CN": "冰川"
+        },
+        {
+          "fr": "Des deltas",
+          "en": "Deltas",
+          "es": "Deltas",
+          "pt": "Deltas",
+          "ht": "Delta",
+          "de": "Deltas",
+          "ar": "دلتا",
+          "zh-CN": "三角洲"
+        },
+        {
+          "fr": "Des récifs",
+          "en": "Reefs",
+          "es": "Arrecifes",
+          "pt": "Recifes",
+          "ht": "Resif",
+          "de": "Riffe",
+          "ar": "شعاب",
+          "zh-CN": "礁石"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les oueds sont des lits de cours d'eau souvent secs qui peuvent être parcourus par des eaux temporaires après des pluies.",
+        "en": "Wadis are often dry riverbeds that can carry temporary flows of water after rainfall.",
+        "es": "Los uadis son cauces que suelen estar secos y que pueden transportar agua temporalmente después de las lluvias.",
+        "pt": "Os uádis são leitos de rios geralmente secos que podem transportar água temporariamente após as chuvas.",
+        "ht": "Wadi yo se kanal rivyè ki souvan sèk, men dlo ka koule ladan yo pandan yon ti tan apre lapli.",
+        "de": "Wadis sind häufig trockene Flussbetten, die nach Regenfällen zeitweise Wasser führen können.",
+        "ar": "الأودية مجاري أنهار تكون جافة غالبًا، وقد تجري فيها المياه مؤقتًا بعد هطول الأمطار.",
+        "zh-CN": "干谷通常是干涸的河床，降雨后可能会暂时有水流经过。"
+      }
+    },
+    {
+      "id": "GEO-006-016",
+      "question": {
+        "fr": "Quel phénomène décrit l'avancée ou l'extension de conditions désertiques sur des terres auparavant moins arides ?",
+        "en": "Which phenomenon describes the spread of desert-like conditions into land that was previously less arid?",
+        "es": "¿Qué fenómeno describe la expansión de condiciones desérticas sobre tierras que antes eran menos áridas?",
+        "pt": "Qual fenômeno descreve a expansão de condições desérticas sobre terras que antes eram menos áridas?",
+        "ht": "Ki fenomèn ki dekri lè kondisyon dezè yo gaye sou tè ki te mwens sèk anvan?",
+        "de": "Welches Phänomen beschreibt die Ausbreitung wüstenähnlicher Bedingungen auf zuvor weniger trockene Gebiete?",
+        "ar": "أي ظاهرة تصف انتشار الظروف الصحراوية إلى أراضٍ كانت أقل جفافًا من قبل؟",
+        "zh-CN": "哪一种现象描述了沙漠化条件向原本较不干旱的土地扩展？"
+      },
+      "options": [
+        {
+          "fr": "La désertification",
+          "en": "Desertification",
+          "es": "La desertificación",
+          "pt": "A desertificação",
+          "ht": "Dezètifikasyon",
+          "de": "Die Wüstenbildung",
+          "ar": "التصحر",
+          "zh-CN": "荒漠化"
+        },
+        {
+          "fr": "La glaciation",
+          "en": "Glaciation",
+          "es": "La glaciación",
+          "pt": "A glaciação",
+          "ht": "Glasyasyon",
+          "de": "Die Vergletscherung",
+          "ar": "التجلد",
+          "zh-CN": "冰川作用"
+        },
+        {
+          "fr": "La sédimentation",
+          "en": "Sedimentation",
+          "es": "La sedimentación",
+          "pt": "A sedimentação",
+          "ht": "Sedimantasyon",
+          "de": "Die Sedimentation",
+          "ar": "الترسيب",
+          "zh-CN": "沉积作用"
+        },
+        {
+          "fr": "La déforestation marine",
+          "en": "Marine deforestation",
+          "es": "La deforestación marina",
+          "pt": "O desmatamento marinho",
+          "ht": "Debwazman maren",
+          "de": "Marine Entwaldung",
+          "ar": "إزالة الغابات البحرية",
+          "zh-CN": "海洋森林砍伐"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La désertification est la dégradation des terres dans les zones arides, semi-arides et subhumides sèches. Elle peut être aggravée par les activités humaines et les variations climatiques.",
+        "en": "Desertification is land degradation in dry, semi-arid and dry subhumid areas. It can be worsened by human activities and climate variations.",
+        "es": "La desertificación es la degradación de las tierras en zonas áridas, semiáridas y subhúmedas secas. Puede agravarse por las actividades humanas y las variaciones climáticas.",
+        "pt": "A desertificação é a degradação das terras em zonas áridas, semiáridas e subúmidas secas. Pode ser agravada pelas atividades humanas e pelas variações climáticas.",
+        "ht": "Dezètifikasyon se degradasyon tè nan zòn sèk, semi-arid ak zòn ki gen ti imidite. Aktivite moun ak chanjman klima ka fè l vin pi grav.",
+        "de": "Wüstenbildung ist die Bodendegradation in trockenen, halbtrockenen und trocken-subhumiden Gebieten. Menschliche Aktivitäten und Klimaschwankungen können sie verstärken.",
+        "ar": "التصحر هو تدهور الأراضي في المناطق الجافة وشبه الجافة وشبه الرطبة الجافة، وقد تزيد الأنشطة البشرية والتغيرات المناخية من حدته.",
+        "zh-CN": "荒漠化是干旱、半干旱和干燥半湿润地区的土地退化，可能受到人类活动和气候变化的加剧。"
+      }
+    },
+    {
+      "id": "GEO-006-017",
+      "question": {
+        "fr": "Quelle région semi-aride se situe au sud du Sahara et forme une zone de transition vers les savanes ?",
+        "en": "Which semi-arid region lies south of the Sahara and forms a transition zone toward the savannas?",
+        "es": "¿Qué región semiárida se encuentra al sur del Sahara y forma una zona de transición hacia las sabanas?",
+        "pt": "Qual região semiárida fica ao sul do Saara e forma uma zona de transição para as savanas?",
+        "ht": "Ki rejyon semi-arid ki nan sid Sahara a epi ki fòme yon zòn tranzisyon pou savann yo?",
+        "de": "Welche halbtrockene Region liegt südlich der Sahara und bildet eine Übergangszone zu den Savannen?",
+        "ar": "أي منطقة شبه قاحلة تقع جنوب الصحراء الكبرى وتشكل منطقة انتقالية نحو السافانا؟",
+        "zh-CN": "哪一个半干旱地区位于撒哈拉以南，并形成通往稀树草原的过渡地带？"
+      },
+      "options": [
+        {
+          "fr": "Le Sahel",
+          "en": "The Sahel",
+          "es": "El Sahel",
+          "pt": "O Sahel",
+          "ht": "Sahel la",
+          "de": "Die Sahelzone",
+          "ar": "منطقة الساحل",
+          "zh-CN": "萨赫勒地区"
+        },
+        {
+          "fr": "La Sibérie",
+          "en": "Siberia",
+          "es": "Siberia",
+          "pt": "A Sibéria",
+          "ht": "Sibery",
+          "de": "Sibirien",
+          "ar": "سيبيريا",
+          "zh-CN": "西伯利亚"
+        },
+        {
+          "fr": "La Patagonie",
+          "en": "Patagonia",
+          "es": "La Patagonia",
+          "pt": "A Patagônia",
+          "ht": "Patagoni",
+          "de": "Patagonien",
+          "ar": "باتاغونيا",
+          "zh-CN": "巴塔哥尼亚"
+        },
+        {
+          "fr": "La Scandinavie",
+          "en": "Scandinavia",
+          "es": "Escandinavia",
+          "pt": "A Escandinávia",
+          "ht": "Eskandinavi",
+          "de": "Skandinavien",
+          "ar": "إسكندنافيا",
+          "zh-CN": "斯堪的纳维亚"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Sahel est une large bande de terres semi-arides qui s'étend à travers l'Afrique, au sud du Sahara.",
+        "en": "The Sahel is a broad belt of semi-arid land stretching across Africa south of the Sahara.",
+        "es": "El Sahel es una amplia franja de tierras semiáridas que se extiende por África, al sur del Sahara.",
+        "pt": "O Sahel é uma ampla faixa de terras semiáridas que se estende pela África, ao sul do Saara.",
+        "ht": "Sahel la se yon gwo bann tè semi-arid ki travèse Afrik, nan sid Sahara a.",
+        "de": "Die Sahelzone ist ein breiter Streifen halbtrockenen Landes südlich der Sahara, der sich quer durch Afrika erstreckt.",
+        "ar": "الساحل حزام واسع من الأراضي شبه القاحلة يمتد عبر أفريقيا جنوب الصحراء الكبرى.",
+        "zh-CN": "萨赫勒地区是撒哈拉以南横贯非洲的一条广阔半干旱地带。"
+      }
+    },
+    {
+      "id": "GEO-006-018",
+      "question": {
+        "fr": "Comment appelle-t-on les collines ou les amas de sable formés et déplacés par le vent dans les déserts ?",
+        "en": "What are the hills or mounds of sand formed and moved by wind in deserts called?",
+        "es": "¿Cómo se llaman las colinas o acumulaciones de arena formadas y desplazadas por el viento en los desiertos?",
+        "pt": "Como são chamadas as colinas ou acumulações de areia formadas e deslocadas pelo vento nos desertos?",
+        "ht": "Kijan yo rele ti mòn oswa pil sab van fòme epi deplase nan dezè yo?",
+        "de": "Wie nennt man die Hügel oder Sandansammlungen, die in Wüsten vom Wind geformt und bewegt werden?",
+        "ar": "ماذا تسمى التلال أو تجمعات الرمال التي تشكلها الرياح وتحركها في الصحاري؟",
+        "zh-CN": "沙漠中由风形成并移动的沙丘叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Des dunes",
+          "en": "Dunes",
+          "es": "Dunas",
+          "pt": "Dunas",
+          "ht": "Dun",
+          "de": "Dünen",
+          "ar": "كثبان رملية",
+          "zh-CN": "沙丘"
+        },
+        {
+          "fr": "Des falaises",
+          "en": "Cliffs",
+          "es": "Acantilados",
+          "pt": "Falésias",
+          "ht": "Falèz",
+          "de": "Klippen",
+          "ar": "منحدرات صخرية",
+          "zh-CN": "悬崖"
+        },
+        {
+          "fr": "Des deltas",
+          "en": "Deltas",
+          "es": "Deltas",
+          "pt": "Deltas",
+          "ht": "Delta",
+          "de": "Deltas",
+          "ar": "دلتا",
+          "zh-CN": "三角洲"
+        },
+        {
+          "fr": "Des lagunes",
+          "en": "Lagoons",
+          "es": "Lagunas",
+          "pt": "Lagoas",
+          "ht": "Lagòn",
+          "de": "Lagunen",
+          "ar": "بحيرات ساحلية",
+          "zh-CN": "潟湖"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les dunes se forment lorsque le vent transporte puis dépose du sable. Leur forme et leur taille varient selon le vent et la quantité de sable disponible.",
+        "en": "Dunes form when wind carries and deposits sand. Their shape and size vary according to wind patterns and the amount of available sand.",
+        "es": "Las dunas se forman cuando el viento transporta y deposita arena. Su forma y tamaño dependen del viento y de la cantidad de arena disponible.",
+        "pt": "As dunas se formam quando o vento transporta e deposita areia. Sua forma e tamanho variam conforme o vento e a quantidade de areia disponível.",
+        "ht": "Dun yo fòme lè van pote sab epi depoze l. Fòm ak gwosè yo depann de van an ak kantite sab ki disponib.",
+        "de": "Dünen entstehen, wenn Wind Sand transportiert und ablagert. Form und Größe hängen von den Windverhältnissen und der verfügbaren Sandmenge ab.",
+        "ar": "تتشكل الكثبان عندما تنقل الرياح الرمال وتترسب. ويختلف شكلها وحجمها حسب الرياح وكمية الرمال المتاحة.",
+        "zh-CN": "当风搬运并堆积沙子时，就会形成沙丘。沙丘的形状和大小取决于风况和沙源。"
+      }
+    },
+    {
+      "id": "GEO-006-019",
+      "question": {
+        "fr": "Pourquoi certaines régions situées derrière de hautes montagnes reçoivent-elles peu de précipitations ?",
+        "en": "Why do some regions located behind high mountains receive little rainfall?",
+        "es": "¿Por qué algunas regiones situadas detrás de altas montañas reciben pocas precipitaciones?",
+        "pt": "Por que algumas regiões localizadas atrás de altas montanhas recebem pouca chuva?",
+        "ht": "Poukisa kèk rejyon ki dèyè gwo mòn resevwa ti lapli?",
+        "de": "Warum erhalten manche Gebiete hinter hohen Bergen nur wenig Niederschlag?",
+        "ar": "لماذا تتلقى بعض المناطق الواقعة خلف الجبال العالية كميات قليلة من الأمطار؟",
+        "zh-CN": "为什么一些位于高山背风面的地区降水很少？"
+      },
+      "options": [
+        {
+          "fr": "À cause de l'effet d'ombre pluviométrique",
+          "en": "Because of the rain shadow effect",
+          "es": "Debido al efecto de sombra pluviométrica",
+          "pt": "Por causa do efeito de sombra de chuva",
+          "ht": "Akoz efè lonbraj lapli a",
+          "de": "Wegen des Regenschattens",
+          "ar": "بسبب تأثير ظل المطر",
+          "zh-CN": "因为雨影效应"
+        },
+        {
+          "fr": "À cause des marées océaniques",
+          "en": "Because of ocean tides",
+          "es": "Debido a las mareas oceánicas",
+          "pt": "Por causa das marés oceânicas",
+          "ht": "Akoz mare lanmè yo",
+          "de": "Wegen der Meeresgezeiten",
+          "ar": "بسبب المد والجزر",
+          "zh-CN": "因为海洋潮汐"
+        },
+        {
+          "fr": "À cause des séismes",
+          "en": "Because of earthquakes",
+          "es": "Debido a los terremotos",
+          "pt": "Por causa dos terremotos",
+          "ht": "Akoz tranblemanntè yo",
+          "de": "Wegen Erdbeben",
+          "ar": "بسبب الزلازل",
+          "zh-CN": "因为地震"
+        },
+        {
+          "fr": "À cause des éclipses solaires",
+          "en": "Because of solar eclipses",
+          "es": "Debido a los eclipses solares",
+          "pt": "Por causa dos eclipses solares",
+          "ht": "Akoz eklips solè yo",
+          "de": "Wegen Sonnenfinsternissen",
+          "ar": "بسبب كسوف الشمس",
+          "zh-CN": "因为日食"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les montagnes forcent l'air humide à s'élever et à perdre une partie de son humidité sur leur versant exposé. L'air qui redescend de l'autre côté est plus sec.",
+        "en": "Mountains force moist air to rise and release moisture on the windward side. Air descending on the other side is drier.",
+        "es": "Las montañas obligan al aire húmedo a elevarse y liberar humedad en la ladera expuesta. El aire que desciende al otro lado es más seco.",
+        "pt": "As montanhas forçam o ar úmido a subir e liberar umidade na encosta exposta. O ar que desce do outro lado é mais seco.",
+        "ht": "Mòn yo fòse lè imid la monte epi lage yon pati nan imidite li sou bò ki resevwa van an. Lè ki desann lòt bò a pi sèk.",
+        "de": "Gebirge zwingen feuchte Luft zum Aufsteigen, wobei sie auf der windzugewandten Seite Feuchtigkeit abgibt. Die Luft auf der anderen Seite ist trockener.",
+        "ar": "تجبر الجبال الهواء الرطب على الارتفاع وفقدان جزء من رطوبته على الجانب المواجه للرياح، ثم يهبط الهواء أكثر جفافًا على الجانب الآخر.",
+        "zh-CN": "山脉迫使湿润空气上升，并在迎风坡释放水分。空气在另一侧下沉时就会变得更加干燥。"
+      }
+    },
+    {
+      "id": "GEO-006-020",
+      "question": {
+        "fr": "Quelle caractéristique permet de définir principalement un désert ?",
+        "en": "Which characteristic is mainly used to define a desert?",
+        "es": "¿Qué característica se utiliza principalmente para definir un desierto?",
+        "pt": "Qual característica é usada principalmente para definir um deserto?",
+        "ht": "Ki karakteristik yo itilize sitou pou defini yon dezè?",
+        "de": "Welches Merkmal wird hauptsächlich zur Definition einer Wüste verwendet?",
+        "ar": "ما الخاصية الأساسية المستخدمة لتعريف الصحراء؟",
+        "zh-CN": "定义沙漠时主要依据哪一种特征？"
+      },
+      "options": [
+        {
+          "fr": "La très faible quantité de précipitations",
+          "en": "The very low amount of precipitation",
+          "es": "La cantidad muy baja de precipitaciones",
+          "pt": "A quantidade muito baixa de precipitação",
+          "ht": "Trè piti kantite lapli ak lòt presipitasyon",
+          "de": "Die sehr geringe Niederschlagsmenge",
+          "ar": "قلة الهطول المطري بشكل كبير",
+          "zh-CN": "降水量非常少"
+        },
+        {
+          "fr": "La présence obligatoire de dunes de sable",
+          "en": "The required presence of sand dunes",
+          "es": "La presencia obligatoria de dunas de arena",
+          "pt": "A presença obrigatória de dunas de areia",
+          "ht": "Obligasyon pou gen dun sab",
+          "de": "Das zwingende Vorhandensein von Sanddünen",
+          "ar": "وجود الكثبان الرملية بالضرورة",
+          "zh-CN": "必须有沙丘"
+        },
+        {
+          "fr": "Une température toujours élevée",
+          "en": "Always high temperatures",
+          "es": "Temperaturas siempre elevadas",
+          "pt": "Temperaturas sempre altas",
+          "ht": "Tanperati ki toujou wo",
+          "de": "Immer hohe Temperaturen",
+          "ar": "ارتفاع درجات الحرارة دائمًا",
+          "zh-CN": "气温始终很高"
+        },
+        {
+          "fr": "L'absence totale de toute forme de vie",
+          "en": "The complete absence of all life",
+          "es": "La ausencia total de cualquier forma de vida",
+          "pt": "A ausência total de qualquer forma de vida",
+          "ht": "Pa gen okenn fòm lavi ditou",
+          "de": "Das völlige Fehlen jeglichen Lebens",
+          "ar": "الغياب التام لجميع أشكال الحياة",
+          "zh-CN": "完全没有任何生命"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un désert est défini principalement par le manque de précipitations. Il peut être chaud ou froid, et certains déserts abritent des plantes et des animaux adaptés à ces conditions.",
+        "en": "A desert is mainly defined by a lack of precipitation. It can be hot or cold, and some deserts support plants and animals adapted to these conditions.",
+        "es": "Un desierto se define principalmente por la escasez de precipitaciones. Puede ser cálido o frío, y algunos albergan plantas y animales adaptados a esas condições.",
+        "pt": "Um deserto é definido principalmente pela escassez de precipitação. Pode ser quente ou frio, e alguns abrigam plantas e animais adaptados a essas condições.",
+        "ht": "Yo defini yon dezè sitou dapre mank presipitasyon. Li ka cho oswa frèt, epi gen plant ak bèt ki adapte ak kondisyon sa yo.",
+        "de": "Eine Wüste wird hauptsächlich durch den Mangel an Niederschlag definiert. Sie kann heiß oder kalt sein und beherbergt teilweise angepasste Pflanzen und Tiere.",
+        "ar": "تُعرّف الصحراء أساسًا بقلة الهطول. وقد تكون حارة أو باردة، وتعيش في بعضها نباتات وحيوانات متكيفة مع هذه الظروف.",
+        "zh-CN": "沙漠主要根据降水稀少来定义。沙漠可以是炎热的，也可以是寒冷的，其中一些还生活着适应干旱环境的动植物。"
+      }
+    }
+  ]
+}

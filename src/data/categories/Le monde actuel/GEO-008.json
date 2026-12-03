@@ -1,0 +1,1336 @@
+{
+  "id": "GEO-008",
+  "category": "world",
+  "title": {
+    "fr": "Les merveilles naturelles du monde",
+    "en": "The Natural Wonders of the World",
+    "es": "Las maravillas naturales del mundo",
+    "pt": "As maravilhas naturais do mundo",
+    "ht": "Mèvèy natirèl nan mond lan",
+    "de": "Die Naturwunder der Welt",
+    "ar": "عجائب الطبيعة في العالم",
+    "zh-CN": "世界自然奇观"
+  },
+  "questions": [
+    {
+      "id": "GEO-008-001",
+      "question": {
+        "fr": "Dans quel pays se trouve la Grande Barrière de corail ?",
+        "en": "In which country is the Great Barrier Reef located?",
+        "es": "¿En qué país se encuentra la Gran Barrera de Coral?",
+        "pt": "Em que país fica a Grande Barreira de Corais?",
+        "ht": "Nan ki peyi Gran Baryè Resif la ye?",
+        "de": "In welchem Land liegt das Great Barrier Reef?",
+        "ar": "في أي دولة تقع الحاجز المرجاني العظيم؟",
+        "zh-CN": "大堡礁位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Australie",
+          "en": "Australia",
+          "es": "Australia",
+          "pt": "Austrália",
+          "ht": "Ostrali",
+          "de": "Australien",
+          "ar": "أستراليا",
+          "zh-CN": "澳大利亚"
+        },
+        {
+          "fr": "Indonésie",
+          "en": "Indonesia",
+          "es": "Indonesia",
+          "pt": "Indonésia",
+          "ht": "Endonezi",
+          "de": "Indonesien",
+          "ar": "إندونيسيا",
+          "zh-CN": "印度尼西亚"
+        },
+        {
+          "fr": "Afrique du Sud",
+          "en": "South Africa",
+          "es": "Sudáfrica",
+          "pt": "África do Sul",
+          "ht": "Afrik di Sid",
+          "de": "Südafrika",
+          "ar": "جنوب أفريقيا",
+          "zh-CN": "南非"
+        },
+        {
+          "fr": "Mexique",
+          "en": "Mexico",
+          "es": "México",
+          "pt": "México",
+          "ht": "Meksik",
+          "de": "Mexiko",
+          "ar": "المكسيك",
+          "zh-CN": "墨西哥"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La Grande Barrière de corail se trouve au large du Queensland, sur la côte nord-est de l'Australie.",
+        "en": "The Great Barrier Reef lies off Queensland, on Australia's northeast coast.",
+        "es": "La Gran Barrera de Coral se encuentra frente a Queensland, en la costa noreste de Australia.",
+        "pt": "A Grande Barreira de Corais fica ao largo de Queensland, na costa nordeste da Austrália.",
+        "ht": "Gran Baryè Resif la sitiye nan lanmè bò Queensland, sou kòt nòdès Ostrali.",
+        "de": "Das Great Barrier Reef liegt vor Queensland an der Nordostküste Australiens.",
+        "ar": "يقع الحاجز المرجاني العظيم قبالة ولاية كوينزلاند على الساحل الشمالي الشرقي لأستراليا.",
+        "zh-CN": "大堡礁位于澳大利亚东北海岸昆士兰州外海。"
+      }
+    },
+    {
+      "id": "GEO-008-002",
+      "question": {
+        "fr": "Quel fleuve a creusé le Grand Canyon aux États-Unis ?",
+        "en": "Which river carved the Grand Canyon in the United States?",
+        "es": "¿Qué río excavó el Gran Cañón en Estados Unidos?",
+        "pt": "Qual rio escavou o Grand Canyon nos Estados Unidos?",
+        "ht": "Ki rivyè ki te fòme Gran Kanyon an Ozetazini?",
+        "de": "Welcher Fluss hat den Grand Canyon in den USA geformt?",
+        "ar": "أي نهر نحت الأخدود العظيم في الولايات المتحدة؟",
+        "zh-CN": "美国大峡谷是由哪条河流切割形成的？"
+      },
+      "options": [
+        {
+          "fr": "Le Mississippi",
+          "en": "The Mississippi",
+          "es": "El Misisipi",
+          "pt": "O Mississippi",
+          "ht": "Mississippi",
+          "de": "Der Mississippi",
+          "ar": "نهر المسيسيبي",
+          "zh-CN": "密西西比河"
+        },
+        {
+          "fr": "Le Colorado",
+          "en": "The Colorado",
+          "es": "El Colorado",
+          "pt": "O Colorado",
+          "ht": "Colorado",
+          "de": "Der Colorado",
+          "ar": "نهر كولورادو",
+          "zh-CN": "科罗拉多河"
+        },
+        {
+          "fr": "Le Missouri",
+          "en": "The Missouri",
+          "es": "El Misuri",
+          "pt": "O Missouri",
+          "ht": "Missouri",
+          "de": "Der Missouri",
+          "ar": "نهر ميزوري",
+          "zh-CN": "密苏里河"
+        },
+        {
+          "fr": "Le Rio Grande",
+          "en": "The Rio Grande",
+          "es": "El Río Grande",
+          "pt": "O Rio Grande",
+          "ht": "Rio Grande",
+          "de": "Der Rio Grande",
+          "ar": "نهر ريو غراندي",
+          "zh-CN": "格兰德河"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le fleuve Colorado a creusé le Grand Canyon pendant des millions d'années grâce à l'érosion.",
+        "en": "The Colorado River carved the Grand Canyon over millions of years through erosion.",
+        "es": "El río Colorado excavó el Gran Cañón durante millones de años mediante la erosión.",
+        "pt": "O rio Colorado escavou o Grand Canyon ao longo de milhões de anos por meio da erosão.",
+        "ht": "Rivyè Colorado te fouye Gran Kanyon an pandan plizyè milyon ane ak fòs ewozyon.",
+        "de": "Der Colorado formte den Grand Canyon über Millionen von Jahren durch Erosion.",
+        "ar": "نحت نهر كولورادو الأخدود العظيم على مدى ملايين السنين بفعل التعرية.",
+        "zh-CN": "科罗拉多河经过数百万年的侵蚀作用，形成了大峡谷。"
+      }
+    },
+    {
+      "id": "GEO-008-003",
+      "question": {
+        "fr": "Dans quels deux pays se trouvent les chutes d'Iguazú ?",
+        "en": "In which two countries are Iguazu Falls located?",
+        "es": "¿En qué dos países se encuentran las cataratas del Iguazú?",
+        "pt": "Em quais dois países ficam as Cataratas do Iguaçu?",
+        "ht": "Nan ki de peyi kaskad Iguazú yo ye?",
+        "de": "In welchen zwei Ländern liegen die Iguazú-Wasserfälle?",
+        "ar": "في أي دولتين تقع شلالات إجوازو؟",
+        "zh-CN": "伊瓜苏瀑布位于哪两个国家之间？"
+      },
+      "options": [
+        {
+          "fr": "Brésil et Argentine",
+          "en": "Brazil and Argentina",
+          "es": "Brasil y Argentina",
+          "pt": "Brasil e Argentina",
+          "ht": "Brezil ak Ajantin",
+          "de": "Brasilien und Argentinien",
+          "ar": "البرازيل والأرجنتين",
+          "zh-CN": "巴西和阿根廷"
+        },
+        {
+          "fr": "Chili et Pérou",
+          "en": "Chile and Peru",
+          "es": "Chile y Perú",
+          "pt": "Chile e Peru",
+          "ht": "Chili ak Pewou",
+          "de": "Chile und Peru",
+          "ar": "تشيلي وبيرو",
+          "zh-CN": "智利和秘鲁"
+        },
+        {
+          "fr": "Bolivie et Paraguay",
+          "en": "Bolivia and Paraguay",
+          "es": "Bolivia y Paraguay",
+          "pt": "Bolívia e Paraguai",
+          "ht": "Bolivi ak Paragwe",
+          "de": "Bolivien und Paraguay",
+          "ar": "بوليفيا وباراغواي",
+          "zh-CN": "玻利维亚和巴拉圭"
+        },
+        {
+          "fr": "Colombie et Venezuela",
+          "en": "Colombia and Venezuela",
+          "es": "Colombia y Venezuela",
+          "pt": "Colômbia e Venezuela",
+          "ht": "Kolonbi ak Venezyela",
+          "de": "Kolumbien und Venezuela",
+          "ar": "كولومبيا وفنزويلا",
+          "zh-CN": "哥伦比亚和委内瑞拉"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les chutes d'Iguazú se trouvent à la frontière entre le Brésil et l'Argentine.",
+        "en": "Iguazu Falls are located on the border between Brazil and Argentina.",
+        "es": "Las cataratas del Iguazú se encuentran en la frontera entre Brasil y Argentina.",
+        "pt": "As Cataratas do Iguaçu ficam na fronteira entre o Brasil e a Argentina.",
+        "ht": "Kaskad Iguazú yo sitiye sou fwontyè ant Brezil ak Ajantin.",
+        "de": "Die Iguazú-Wasserfälle liegen an der Grenze zwischen Brasilien und Argentinien.",
+        "ar": "تقع شلالات إجوازو على الحدود بين البرازيل والأرجنتين.",
+        "zh-CN": "伊瓜苏瀑布位于巴西和阿根廷的边境。"
+      }
+    },
+    {
+      "id": "GEO-008-004",
+      "question": {
+        "fr": "Quel est le plus haut sommet du monde au-dessus du niveau de la mer ?",
+        "en": "What is the world's highest mountain above sea level?",
+        "es": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+        "pt": "Qual é a montanha mais alta do mundo acima do nível do mar?",
+        "ht": "Ki mòn ki pi wo nan mond lan parapò ak nivo lanmè a?",
+        "de": "Welcher Berg ist der höchste der Welt über dem Meeresspiegel?",
+        "ar": "ما أعلى جبل في العالم فوق مستوى سطح البحر؟",
+        "zh-CN": "世界上海拔最高的山峰是哪一座？"
+      },
+      "options": [
+        {
+          "fr": "Le K2",
+          "en": "K2",
+          "es": "El K2",
+          "pt": "K2",
+          "ht": "K2",
+          "de": "Der K2",
+          "ar": "كي 2",
+          "zh-CN": "乔戈里峰"
+        },
+        {
+          "fr": "Le Kilimandjaro",
+          "en": "Kilimanjaro",
+          "es": "Kilimanjaro",
+          "pt": "Kilimanjaro",
+          "ht": "Kilimanjaro",
+          "de": "Kilimandscharo",
+          "ar": "كليمنجارو",
+          "zh-CN": "乞力马扎罗山"
+        },
+        {
+          "fr": "L'Everest",
+          "en": "Mount Everest",
+          "es": "El Everest",
+          "pt": "Monte Everest",
+          "ht": "Everest",
+          "de": "Mount Everest",
+          "ar": "جبل إيفرست",
+          "zh-CN": "珠穆朗玛峰"
+        },
+        {
+          "fr": "Le Mont Blanc",
+          "en": "Mont Blanc",
+          "es": "El Mont Blanc",
+          "pt": "Monte Branco",
+          "ht": "Mont Blanc",
+          "de": "Mont Blanc",
+          "ar": "مون بلان",
+          "zh-CN": "勃朗峰"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "L'Everest culmine à environ 8 849 mètres et se situe dans l'Himalaya, à la frontière du Népal et de la Chine.",
+        "en": "Everest rises to about 8,849 metres in the Himalayas, on the Nepal-China border.",
+        "es": "El Everest alcanza unos 8.849 metros y está en el Himalaya, entre Nepal y China.",
+        "pt": "O Everest tem cerca de 8.849 metros e fica no Himalaia, entre o Nepal e a China.",
+        "ht": "Everest gen anviwon 8 849 mèt wotè. Li nan Himalaya, sou fwontyè Nepal ak Lachin.",
+        "de": "Der Everest ist etwa 8.849 Meter hoch und liegt im Himalaya an der Grenze zwischen Nepal und China.",
+        "ar": "يبلغ ارتفاع إيفرست نحو 8849 مترًا، ويقع في الهيمالايا على حدود نيبال والصين.",
+        "zh-CN": "珠穆朗玛峰高约8849米，位于尼泊尔与中国边境的喜马拉雅山脉。"
+      }
+    },
+    {
+      "id": "GEO-008-005",
+      "question": {
+        "fr": "Dans quel pays se trouve le Salar d'Uyuni, le plus grand désert de sel du monde ?",
+        "en": "In which country is Salar de Uyuni, the world's largest salt flat?",
+        "es": "¿En qué país se encuentra el Salar de Uyuni, el mayor salar del mundo?",
+        "pt": "Em que país fica o Salar de Uyuni, o maior deserto de sal do mundo?",
+        "ht": "Nan ki peyi Salar de Uyuni, pi gwo dezè sèl nan mond lan, ye?",
+        "de": "In welchem Land liegt der Salar de Uyuni, die größte Salzwüste der Welt?",
+        "ar": "في أي دولة تقع أويوني، أكبر مسطح ملحي في العالم؟",
+        "zh-CN": "世界最大的盐沼乌尤尼盐沼位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Pérou",
+          "en": "Peru",
+          "es": "Perú",
+          "pt": "Peru",
+          "ht": "Pewou",
+          "de": "Peru",
+          "ar": "بيرو",
+          "zh-CN": "秘鲁"
+        },
+        {
+          "fr": "Bolivie",
+          "en": "Bolivia",
+          "es": "Bolivia",
+          "pt": "Bolívia",
+          "ht": "Bolivi",
+          "de": "Bolivien",
+          "ar": "بوليفيا",
+          "zh-CN": "玻利维亚"
+        },
+        {
+          "fr": "Chili",
+          "en": "Chile",
+          "es": "Chile",
+          "pt": "Chile",
+          "ht": "Chili",
+          "de": "Chile",
+          "ar": "تشيلي",
+          "zh-CN": "智利"
+        },
+        {
+          "fr": "Argentine",
+          "en": "Argentina",
+          "es": "Argentina",
+          "pt": "Argentina",
+          "ht": "Ajantin",
+          "de": "Argentinien",
+          "ar": "الأرجنتين",
+          "zh-CN": "阿根廷"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Salar d'Uyuni se trouve dans le sud-ouest de la Bolivie, sur l'Altiplano.",
+        "en": "Salar de Uyuni is located in southwestern Bolivia, on the Altiplano.",
+        "es": "El Salar de Uyuni se encuentra en el suroeste de Bolivia, en el Altiplano.",
+        "pt": "O Salar de Uyuni fica no sudoeste da Bolívia, no Altiplano.",
+        "ht": "Salar de Uyuni sitiye nan sidwès Bolivi, sou plato Altiplano a.",
+        "de": "Der Salar de Uyuni liegt im Südwesten Boliviens auf dem Altiplano.",
+        "ar": "تقع أويوني في جنوب غرب بوليفيا على هضبة ألتيبلانو.",
+        "zh-CN": "乌尤尼盐沼位于玻利维亚西南部的高原地区。"
+      }
+    },
+    {
+      "id": "GEO-008-006",
+      "question": {
+        "fr": "Quel phénomène lumineux peut être observé dans les régions proches des pôles ?",
+        "en": "Which luminous phenomenon can be seen in regions near the poles?",
+        "es": "¿Qué fenómeno luminoso puede observarse en las regiones cercanas a los polos?",
+        "pt": "Que fenômeno luminoso pode ser observado nas regiões próximas aos polos?",
+        "ht": "Ki fenomèn limyè moun ka wè nan zòn ki toupre poto yo?",
+        "de": "Welches Leuchtphänomen kann man in Regionen nahe den Polen beobachten?",
+        "ar": "ما الظاهرة الضوئية التي يمكن مشاهدتها في المناطق القريبة من القطبين؟",
+        "zh-CN": "在靠近两极的地区可以看到哪种发光现象？"
+      },
+      "options": [
+        {
+          "fr": "Les arcs-en-ciel",
+          "en": "Rainbows",
+          "es": "Los arcoíris",
+          "pt": "Arco-íris",
+          "ht": "Lakansyèl",
+          "de": "Regenbögen",
+          "ar": "أقواس قزح",
+          "zh-CN": "彩虹"
+        },
+        {
+          "fr": "Les aurores polaires",
+          "en": "Polar auroras",
+          "es": "Las auroras polares",
+          "pt": "Auroras polares",
+          "ht": "Aurò polè",
+          "de": "Polarlichter",
+          "ar": "الشفق القطبي",
+          "zh-CN": "极光"
+        },
+        {
+          "fr": "Les mirages",
+          "en": "Mirages",
+          "es": "Los espejismos",
+          "pt": "Miragens",
+          "ht": "Miraj",
+          "de": "Luftspiegelungen",
+          "ar": "السراب",
+          "zh-CN": "海市蜃楼"
+        },
+        {
+          "fr": "Les éclipses",
+          "en": "Eclipses",
+          "es": "Los eclipses",
+          "pt": "Eclipses",
+          "ht": "Eklips",
+          "de": "Finsternisse",
+          "ar": "الكسوف والخسوف",
+          "zh-CN": "日食和月食"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les aurores polaires apparaissent lorsque des particules chargées du Soleil interagissent avec l'atmosphère terrestre.",
+        "en": "Polar auroras occur when charged particles from the Sun interact with Earth's atmosphere.",
+        "es": "Las auroras polares aparecen cuando partículas cargadas del Sol interactúan con la atmósfera terrestre.",
+        "pt": "As auroras polares surgem quando partículas carregadas do Sol interagem com a atmosfera terrestre.",
+        "ht": "Aurò polè yo parèt lè patikil ki soti nan Solèy la reyaji ak atmosfè Latè a.",
+        "de": "Polarlichter entstehen, wenn geladene Teilchen der Sonne mit der Erdatmosphäre wechselwirken.",
+        "ar": "يظهر الشفق القطبي عندما تتفاعل جسيمات مشحونة قادمة من الشمس مع الغلاف الجوي للأرض.",
+        "zh-CN": "太阳带电粒子与地球大气层相互作用时，会形成极光。"
+      }
+    },
+    {
+      "id": "GEO-008-007",
+      "question": {
+        "fr": "Dans quel pays se trouve le mont Fuji ?",
+        "en": "In which country is Mount Fuji located?",
+        "es": "¿En qué país se encuentra el monte Fuji?",
+        "pt": "Em que país fica o Monte Fuji?",
+        "ht": "Nan ki peyi mòn Fuji a ye?",
+        "de": "In welchem Land liegt der Berg Fuji?",
+        "ar": "في أي دولة يقع جبل فوجي؟",
+        "zh-CN": "富士山位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Chine",
+          "en": "China",
+          "es": "China",
+          "pt": "China",
+          "ht": "Lachin",
+          "de": "China",
+          "ar": "الصين",
+          "zh-CN": "中国"
+        },
+        {
+          "fr": "Corée du Sud",
+          "en": "South Korea",
+          "es": "Corea del Sur",
+          "pt": "Coreia do Sul",
+          "ht": "Kore di Sid",
+          "de": "Südkorea",
+          "ar": "كوريا الجنوبية",
+          "zh-CN": "韩国"
+        },
+        {
+          "fr": "Japon",
+          "en": "Japan",
+          "es": "Japón",
+          "pt": "Japão",
+          "ht": "Japon",
+          "de": "Japan",
+          "ar": "اليابان",
+          "zh-CN": "日本"
+        },
+        {
+          "fr": "Thaïlande",
+          "en": "Thailand",
+          "es": "Tailandia",
+          "pt": "Tailândia",
+          "ht": "Tayilann",
+          "de": "Thailand",
+          "ar": "تايلاند",
+          "zh-CN": "泰国"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "Le mont Fuji est un volcan emblématique du Japon, situé sur l'île de Honshu.",
+        "en": "Mount Fuji is an iconic volcano in Japan, located on the island of Honshu.",
+        "es": "El monte Fuji es un volcán emblemático de Japón, situado en la isla de Honshu.",
+        "pt": "O Monte Fuji é um vulcão emblemático do Japão, situado na ilha de Honshu.",
+        "ht": "Mòn Fuji se yon vòlkan ki byen koni nan Japon, sou zile Honshu a.",
+        "de": "Der Fuji ist ein berühmter Vulkan Japans und liegt auf der Insel Honshu.",
+        "ar": "جبل فوجي بركان شهير في اليابان، يقع في جزيرة هونشو.",
+        "zh-CN": "富士山是日本著名的火山，位于本州岛。"
+      }
+    },
+    {
+      "id": "GEO-008-008",
+      "question": {
+        "fr": "Quel est le nom de la célèbre baie vietnamienne parsemée de milliers d'îlots calcaires ?",
+        "en": "What is the name of the famous Vietnamese bay dotted with thousands of limestone islets?",
+        "es": "¿Cómo se llama la famosa bahía vietnamita salpicada de miles de islotes de piedra caliza?",
+        "pt": "Qual é o nome da famosa baía vietnamita repleta de milhares de ilhotas calcárias?",
+        "ht": "Ki non bè ki popilè nan Vyetnam ki gen plizyè milye ti zile kalkè?",
+        "de": "Wie heißt die berühmte vietnamesische Bucht mit Tausenden Kalksteininseln?",
+        "ar": "ما اسم الخليج الفيتنامي الشهير المليء بآلاف الجزر الجيرية الصغيرة؟",
+        "zh-CN": "越南哪座著名海湾遍布数千座石灰岩小岛？"
+      },
+      "options": [
+        {
+          "fr": "La baie d'Along",
+          "en": "Ha Long Bay",
+          "es": "La bahía de Ha Long",
+          "pt": "Baía de Ha Long",
+          "ht": "Bè Ha Long",
+          "de": "Die Ha-Long-Bucht",
+          "ar": "خليج ها لونغ",
+          "zh-CN": "下龙湾"
+        },
+        {
+          "fr": "La baie de Manille",
+          "en": "Manila Bay",
+          "es": "La bahía de Manila",
+          "pt": "Baía de Manila",
+          "ht": "Bè Manila",
+          "de": "Die Bucht von Manila",
+          "ar": "خليج مانيلا",
+          "zh-CN": "马尼拉湾"
+        },
+        {
+          "fr": "La baie de Tokyo",
+          "en": "Tokyo Bay",
+          "es": "La bahía de Tokio",
+          "pt": "Baía de Tóquio",
+          "ht": "Bè Tokyo",
+          "de": "Die Bucht von Tokio",
+          "ar": "خليج طوكيو",
+          "zh-CN": "东京湾"
+        },
+        {
+          "fr": "La baie de Biscaye",
+          "en": "Bay of Biscay",
+          "es": "El golfo de Vizcaya",
+          "pt": "Baía de Biscaia",
+          "ht": "Bè Biscay",
+          "de": "Der Golf von Biskaya",
+          "ar": "خليج بسكاي",
+          "zh-CN": "比斯开湾"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La baie d'Along, dans le nord du Vietnam, est célèbre pour ses paysages de pitons calcaires émergeant de la mer.",
+        "en": "Ha Long Bay in northern Vietnam is famous for limestone formations rising from the sea.",
+        "es": "La bahía de Ha Long, en el norte de Vietnam, es famosa por sus formaciones calizas que emergen del mar.",
+        "pt": "A Baía de Ha Long, no norte do Vietnã, é famosa por suas formações calcárias que emergem do mar.",
+        "ht": "Bè Ha Long nan nò Vyetnam lan popilè pou gwo wòch kalkè ki soti nan lanmè a.",
+        "de": "Die Ha-Long-Bucht im Norden Vietnams ist für ihre Kalksteinfelsen im Meer bekannt.",
+        "ar": "يشتهر خليج ها لونغ في شمال فيتنام بتكويناته الجيرية التي ترتفع من البحر.",
+        "zh-CN": "越南北部的下龙湾以海面上耸立的石灰岩地貌而闻名。"
+      }
+    },
+    {
+      "id": "GEO-008-009",
+      "question": {
+        "fr": "Dans quel pays se trouve le parc national de Yellowstone ?",
+        "en": "In which country is Yellowstone National Park located?",
+        "es": "¿En qué país se encuentra el parque nacional de Yellowstone?",
+        "pt": "Em que país fica o Parque Nacional de Yellowstone?",
+        "ht": "Nan ki peyi Pak Nasyonal Yellowstone nan ye?",
+        "de": "In welchem Land liegt der Yellowstone-Nationalpark?",
+        "ar": "في أي دولة تقع حديقة يلوستون الوطنية؟",
+        "zh-CN": "黄石国家公园位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Canada",
+          "en": "Canada",
+          "es": "Canadá",
+          "pt": "Canadá",
+          "ht": "Kanada",
+          "de": "Kanada",
+          "ar": "كندا",
+          "zh-CN": "加拿大"
+        },
+        {
+          "fr": "États-Unis",
+          "en": "United States",
+          "es": "Estados Unidos",
+          "pt": "Estados Unidos",
+          "ht": "Etazini",
+          "de": "Vereinigte Staaten",
+          "ar": "الولايات المتحدة",
+          "zh-CN": "美国"
+        },
+        {
+          "fr": "Nouvelle-Zélande",
+          "en": "New Zealand",
+          "es": "Nueva Zelanda",
+          "pt": "Nova Zelândia",
+          "ht": "Nouvèl Zeland",
+          "de": "Neuseeland",
+          "ar": "نيوزيلندا",
+          "zh-CN": "新西兰"
+        },
+        {
+          "fr": "Islande",
+          "en": "Iceland",
+          "es": "Islandia",
+          "pt": "Islândia",
+          "ht": "Islann",
+          "de": "Island",
+          "ar": "آيسلندا",
+          "zh-CN": "冰岛"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Yellowstone se trouve principalement dans l'État du Wyoming, aux États-Unis. Il est célèbre pour ses geysers et ses sources chaudes.",
+        "en": "Yellowstone is mainly in Wyoming, USA. It is famous for its geysers and hot springs.",
+        "es": "Yellowstone se encuentra principalmente en Wyoming, Estados Unidos. Es famoso por sus géiseres y aguas termales.",
+        "pt": "Yellowstone fica principalmente no Wyoming, nos Estados Unidos. É famoso por seus gêiseres e fontes termais.",
+        "ht": "Yellowstone sitiye sitou nan eta Wyoming, Ozetazini. Li popilè pou geyzè ak sous dlo cho li yo.",
+        "de": "Yellowstone liegt hauptsächlich im US-Bundesstaat Wyoming und ist für Geysire und heiße Quellen bekannt.",
+        "ar": "تقع يلوستون أساسًا في ولاية وايومنغ الأمريكية، وتشتهر بنوافيرها الحارة وينابيعها الساخنة.",
+        "zh-CN": "黄石公园主要位于美国怀俄明州，以间歇泉和温泉闻名。"
+      }
+    },
+    {
+      "id": "GEO-008-010",
+      "question": {
+        "fr": "Quel désert est célèbre pour ses immenses dunes de sable rouge en Namibie ?",
+        "en": "Which desert is famous for its enormous red sand dunes in Namibia?",
+        "es": "¿Qué desierto es famoso por sus enormes dunas de arena roja en Namibia?",
+        "pt": "Qual deserto é famoso por suas enormes dunas de areia vermelha na Namíbia?",
+        "ht": "Ki dezè ki popilè pou gwo dun sab wouj li yo nan Namibi?",
+        "de": "Welche Wüste ist in Namibia für ihre riesigen roten Sanddünen bekannt?",
+        "ar": "أي صحراء تشتهر بكثبانها الرملية الحمراء الضخمة في ناميبيا؟",
+        "zh-CN": "纳米比亚哪座沙漠以巨大的红色沙丘闻名？"
+      },
+      "options": [
+        {
+          "fr": "Le Sahara",
+          "en": "The Sahara",
+          "es": "El Sahara",
+          "pt": "O Saara",
+          "ht": "Sahara",
+          "de": "Die Sahara",
+          "ar": "الصحراء الكبرى",
+          "zh-CN": "撒哈拉沙漠"
+        },
+        {
+          "fr": "Le désert de Gobi",
+          "en": "The Gobi Desert",
+          "es": "El desierto del Gobi",
+          "pt": "Deserto de Gobi",
+          "ht": "Dezè Gobi",
+          "de": "Die Wüste Gobi",
+          "ar": "صحراء غوبي",
+          "zh-CN": "戈壁沙漠"
+        },
+        {
+          "fr": "Le Namib",
+          "en": "The Namib",
+          "es": "El Namib",
+          "pt": "Deserto do Namibe",
+          "ht": "Namib",
+          "de": "Die Namib",
+          "ar": "صحراء ناميب",
+          "zh-CN": "纳米布沙漠"
+        },
+        {
+          "fr": "Le désert d'Atacama",
+          "en": "The Atacama Desert",
+          "es": "El desierto de Atacama",
+          "pt": "Deserto do Atacama",
+          "ht": "Dezè Atacama",
+          "de": "Die Atacama-Wüste",
+          "ar": "صحراء أتاكاما",
+          "zh-CN": "阿塔卡马沙漠"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "Le désert du Namib longe la côte atlantique de la Namibie et abrite les célèbres dunes rouges de Sossusvlei.",
+        "en": "The Namib Desert runs along Namibia's Atlantic coast and contains the famous red dunes of Sossusvlei.",
+        "es": "El desierto del Namib se extiende por la costa atlántica de Namibia y alberga las famosas dunas rojas de Sossusvlei.",
+        "pt": "O deserto do Namibe acompanha a costa atlântica da Namíbia e abriga as famosas dunas vermelhas de Sossusvlei.",
+        "ht": "Dezè Namib la suiv kòt Atlantik Namibi epi li gen gwo dun wouj Sossusvlei yo.",
+        "de": "Die Namib erstreckt sich entlang der Atlantikküste Namibias und umfasst die berühmten roten Dünen von Sossusvlei.",
+        "ar": "يمتد صحراء ناميب على ساحل ناميبيا الأطلسي، وتضم كثبان سوسوسفلي الحمراء الشهيرة.",
+        "zh-CN": "纳米布沙漠沿纳米比亚大西洋海岸延伸，拥有著名的索苏斯弗雷红色沙丘。"
+      }
+    },
+    {
+      "id": "GEO-008-011",
+      "question": {
+        "fr": "Quel est le nom de la grande chute d'eau située à la frontière entre la Zambie et le Zimbabwe ?",
+        "en": "What is the name of the large waterfall on the border between Zambia and Zimbabwe?",
+        "es": "¿Cómo se llama la gran cascada situada en la frontera entre Zambia y Zimbabue?",
+        "pt": "Qual é o nome da grande cachoeira situada na fronteira entre Zâmbia e Zimbábue?",
+        "ht": "Ki non gwo kaskad ki sou fwontyè Zanbi ak Zimbabwe a?",
+        "de": "Wie heißt der große Wasserfall an der Grenze zwischen Sambia und Simbabwe?",
+        "ar": "ما اسم الشلال الكبير الواقع على الحدود بين زامبيا وزيمبابوي؟",
+        "zh-CN": "位于赞比亚和津巴布韦边境的大瀑布叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Les chutes du Niagara",
+          "en": "Niagara Falls",
+          "es": "Las cataratas del Niágara",
+          "pt": "Cataratas do Niágara",
+          "ht": "Kaskad Niagara",
+          "de": "Die Niagarafälle",
+          "ar": "شلالات نياجرا",
+          "zh-CN": "尼亚加拉瀑布"
+        },
+        {
+          "fr": "Les chutes Victoria",
+          "en": "Victoria Falls",
+          "es": "Las cataratas Victoria",
+          "pt": "Cataratas Vitória",
+          "ht": "Kaskad Victoria",
+          "de": "Die Victoriafälle",
+          "ar": "شلالات فيكتوريا",
+          "zh-CN": "维多利亚瀑布"
+        },
+        {
+          "fr": "Les chutes du Rhin",
+          "en": "Rhine Falls",
+          "es": "Las cataratas del Rin",
+          "pt": "Cataratas do Reno",
+          "ht": "Kaskad Rhin",
+          "de": "Der Rheinfall",
+          "ar": "شلالات الراين",
+          "zh-CN": "莱茵瀑布"
+        },
+        {
+          "fr": "Les chutes d'Iguazú",
+          "en": "Iguazu Falls",
+          "es": "Las cataratas del Iguazú",
+          "pt": "Cataratas do Iguaçu",
+          "ht": "Kaskad Iguazú",
+          "de": "Die Iguazú-Wasserfälle",
+          "ar": "شلالات إجوازو",
+          "zh-CN": "伊瓜苏瀑布"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les chutes Victoria se trouvent sur le fleuve Zambèze, à la frontière de la Zambie et du Zimbabwe.",
+        "en": "Victoria Falls are on the Zambezi River, on the border of Zambia and Zimbabwe.",
+        "es": "Las cataratas Victoria están en el río Zambeze, en la frontera entre Zambia y Zimbabue.",
+        "pt": "As Cataratas Vitória ficam no rio Zambeze, na fronteira entre a Zâmbia e o Zimbábue.",
+        "ht": "Kaskad Victoria yo sou rivyè Zambezi a, sou fwontyè Zanbi ak Zimbabwe.",
+        "de": "Die Victoriafälle liegen am Sambesi an der Grenze zwischen Sambia und Simbabwe.",
+        "ar": "تقع شلالات فيكتوريا على نهر زامبيزي عند حدود زامبيا وزيمبابوي.",
+        "zh-CN": "维多利亚瀑布位于赞比西河上，处在赞比亚和津巴布韦边境。"
+      }
+    },
+    {
+      "id": "GEO-008-012",
+      "question": {
+        "fr": "Dans quel pays se trouve le célèbre parc national des lacs de Plitvice ?",
+        "en": "In which country is the famous Plitvice Lakes National Park?",
+        "es": "¿En qué país se encuentra el famoso parque nacional de los lagos de Plitvice?",
+        "pt": "Em que país fica o famoso Parque Nacional dos Lagos de Plitvice?",
+        "ht": "Nan ki peyi Pak Nasyonal Lak Plitvice la ye?",
+        "de": "In welchem Land liegt der berühmte Nationalpark Plitvicer Seen?",
+        "ar": "في أي دولة تقع حديقة بحيرات بليتفيتسه الوطنية الشهيرة؟",
+        "zh-CN": "著名的十六湖国家公园位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Croatie",
+          "en": "Croatia",
+          "es": "Croacia",
+          "pt": "Croácia",
+          "ht": "Kwoasi",
+          "de": "Kroatien",
+          "ar": "كرواتيا",
+          "zh-CN": "克罗地亚"
+        },
+        {
+          "fr": "Grèce",
+          "en": "Greece",
+          "es": "Grecia",
+          "pt": "Grécia",
+          "ht": "Grès",
+          "de": "Griechenland",
+          "ar": "اليونان",
+          "zh-CN": "希腊"
+        },
+        {
+          "fr": "Autriche",
+          "en": "Austria",
+          "es": "Austria",
+          "pt": "Áustria",
+          "ht": "Otrich",
+          "de": "Österreich",
+          "ar": "النمسا",
+          "zh-CN": "奥地利"
+        },
+        {
+          "fr": "Roumanie",
+          "en": "Romania",
+          "es": "Rumanía",
+          "pt": "Romênia",
+          "ht": "Woumani",
+          "de": "Rumänien",
+          "ar": "رومانيا",
+          "zh-CN": "罗马尼亚"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le parc national des lacs de Plitvice, en Croatie, est connu pour ses lacs reliés par des cascades.",
+        "en": "Plitvice Lakes National Park in Croatia is known for lakes connected by waterfalls.",
+        "es": "El parque nacional de Plitvice, en Croacia, es conocido por sus lagos conectados por cascadas.",
+        "pt": "O Parque Nacional dos Lagos de Plitvice, na Croácia, é conhecido por seus lagos ligados por cachoeiras.",
+        "ht": "Pak Plitvice la nan Kwoasi popilè pou lak li yo ki konekte youn ak lòt atravè kaskad.",
+        "de": "Der Nationalpark Plitvicer Seen in Kroatien ist für seine durch Wasserfälle verbundenen Seen bekannt.",
+        "ar": "تشتهر حديقة بليتفيتسه في كرواتيا ببحيراتها المتصلة بالشلالات.",
+        "zh-CN": "克罗地亚的十六湖国家公园以由瀑布连接的湖泊群而闻名。"
+      }
+    },
+    {
+      "id": "GEO-008-013",
+      "question": {
+        "fr": "Quel lac africain est célèbre pour être l'un des plus profonds du monde ?",
+        "en": "Which African lake is famous for being one of the deepest in the world?",
+        "es": "¿Qué lago africano es famoso por ser uno de los más profundos del mundo?",
+        "pt": "Qual lago africano é famoso por ser um dos mais profundos do mundo?",
+        "ht": "Ki lak ann Afrik ki popilè paske li se youn nan lak ki pi fon nan mond lan?",
+        "de": "Welcher afrikanische See ist dafür bekannt, einer der tiefsten der Welt zu sein?",
+        "ar": "أي بحيرة أفريقية تشتهر بأنها من أعمق البحيرات في العالم؟",
+        "zh-CN": "哪座非洲湖泊以世界上最深的湖泊之一而闻名？"
+      },
+      "options": [
+        {
+          "fr": "Le lac Tchad",
+          "en": "Lake Chad",
+          "es": "Lago Chad",
+          "pt": "Lago Chade",
+          "ht": "Lak Chad",
+          "de": "Tschadsee",
+          "ar": "بحيرة تشاد",
+          "zh-CN": "乍得湖"
+        },
+        {
+          "fr": "Le lac Tanganyika",
+          "en": "Lake Tanganyika",
+          "es": "Lago Tanganica",
+          "pt": "Lago Tanganica",
+          "ht": "Lak Tanganyika",
+          "de": "Tanganjikasee",
+          "ar": "بحيرة تنجانيقا",
+          "zh-CN": "坦噶尼喀湖"
+        },
+        {
+          "fr": "Le lac Victoria",
+          "en": "Lake Victoria",
+          "es": "Lago Victoria",
+          "pt": "Lago Vitória",
+          "ht": "Lak Victoria",
+          "de": "Victoriasee",
+          "ar": "بحيرة فيكتوريا",
+          "zh-CN": "维多利亚湖"
+        },
+        {
+          "fr": "Le lac Turkana",
+          "en": "Lake Turkana",
+          "es": "Lago Turkana",
+          "pt": "Lago Turkana",
+          "ht": "Lak Turkana",
+          "de": "Turkanasee",
+          "ar": "بحيرة توركانا",
+          "zh-CN": "图尔卡纳湖"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le lac Tanganyika, en Afrique de l'Est, atteint environ 1 470 mètres de profondeur.",
+        "en": "Lake Tanganyika in East Africa reaches a depth of about 1,470 metres.",
+        "es": "El lago Tanganica, en África oriental, alcanza unos 1.470 metros de profundidad.",
+        "pt": "O lago Tanganica, na África Oriental, chega a cerca de 1.470 metros de profundidade.",
+        "ht": "Lak Tanganyika, nan Afrik de Lès, gen anviwon 1 470 mèt pwofondè.",
+        "de": "Der Tanganjikasee in Ostafrika erreicht eine Tiefe von etwa 1.470 Metern.",
+        "ar": "يبلغ عمق بحيرة تنجانيقا في شرق أفريقيا نحو 1470 مترًا.",
+        "zh-CN": "东非的坦噶尼喀湖深约1470米。"
+      }
+    },
+    {
+      "id": "GEO-008-014",
+      "question": {
+        "fr": "Quel phénomène géologique forme des colonnes de lave refroidie, comme celles de la Chaussée des Géants ?",
+        "en": "Which geological process forms cooled lava columns like those at the Giant's Causeway?",
+        "es": "¿Qué proceso geológico forma columnas de lava enfriada como las de la Calzada del Gigante?",
+        "pt": "Que processo geológico forma colunas de lava resfriada como as da Calçada dos Gigantes?",
+        "ht": "Ki pwosesis jewolojik ki fòme kolòn lav ki refwadi tankou sa yo nan Giant's Causeway?",
+        "de": "Welcher geologische Prozess bildet abgekühlte Lavasäulen wie am Giant's Causeway?",
+        "ar": "أي عملية جيولوجية تكوّن أعمدة من الحمم البركانية المتجمدة مثل أعمدة ممر العمالقة؟",
+        "zh-CN": "巨人堤道那样的冷却熔岩柱是由什么地质过程形成的？"
+      },
+      "options": [
+        {
+          "fr": "L'érosion glaciaire",
+          "en": "Glacial erosion",
+          "es": "La erosión glaciar",
+          "pt": "Erosão glacial",
+          "ht": "Ewozyon glasye",
+          "de": "Gletschererosion",
+          "ar": "التعرية الجليدية",
+          "zh-CN": "冰川侵蚀"
+        },
+        {
+          "fr": "Le refroidissement et la contraction de la lave",
+          "en": "Cooling and contraction of lava",
+          "es": "El enfriamiento y la contracción de la lava",
+          "pt": "O resfriamento e a contração da lava",
+          "ht": "Refwadisman ak kontraksyon lav la",
+          "de": "Abkühlung und Schrumpfung von Lava",
+          "ar": "تبريد الحمم وانكماشها",
+          "zh-CN": "熔岩冷却和收缩"
+        },
+        {
+          "fr": "Le déplacement des dunes",
+          "en": "Movement of sand dunes",
+          "es": "El movimiento de las dunas",
+          "pt": "O movimento das dunas",
+          "ht": "Deplasman dun sab yo",
+          "de": "Die Bewegung von Sanddünen",
+          "ar": "حركة الكثبان الرملية",
+          "zh-CN": "沙丘移动"
+        },
+        {
+          "fr": "La dissolution du calcaire",
+          "en": "Limestone dissolution",
+          "es": "La disolución de la piedra caliza",
+          "pt": "A dissolução do calcário",
+          "ht": "Fonn kalkè a",
+          "de": "Die Auflösung von Kalkstein",
+          "ar": "ذوبان الحجر الجيري",
+          "zh-CN": "石灰岩溶解"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "En refroidissant, certaines coulées de lave se contractent et se fissurent, créant des colonnes polygonales.",
+        "en": "As some lava flows cool, they contract and crack, forming polygonal columns.",
+        "es": "Al enfriarse, algunas coladas de lava se contraen y se agrietan, formando columnas poligonales.",
+        "pt": "Ao esfriar, alguns fluxos de lava se contraem e racham, formando colunas poligonais.",
+        "ht": "Lè kèk kouran lav refwadi, yo retresi epi yo fann, sa ki fòme kolòn ki gen plizyè kote.",
+        "de": "Beim Abkühlen zieht sich manche Lava zusammen und reißt, wodurch vieleckige Säulen entstehen.",
+        "ar": "عندما تبرد بعض تدفقات الحمم تنكمش وتتشقق، فتتشكل أعمدة متعددة الأضلاع.",
+        "zh-CN": "某些熔岩流冷却时会收缩并开裂，从而形成多边形柱体。"
+      }
+    },
+    {
+      "id": "GEO-008-015",
+      "question": {
+        "fr": "Dans quel pays se trouve le parc national de Komodo, connu pour ses grands lézards ?",
+        "en": "In which country is Komodo National Park, known for its large lizards?",
+        "es": "¿En qué país se encuentra el parque nacional de Komodo, conocido por sus grandes lagartos?",
+        "pt": "Em que país fica o Parque Nacional de Komodo, conhecido por seus grandes lagartos?",
+        "ht": "Nan ki peyi Pak Nasyonal Komodo a ye, kote gwo zandolit yo rete?",
+        "de": "In welchem Land liegt der Komodo-Nationalpark, der für seine großen Echsen bekannt ist?",
+        "ar": "في أي دولة تقع حديقة كومودو الوطنية المشهورة بسحاليها الكبيرة؟",
+        "zh-CN": "以大型蜥蜴闻名的科莫多国家公园位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Philippines",
+          "en": "Philippines",
+          "es": "Filipinas",
+          "pt": "Filipinas",
+          "ht": "Filipin",
+          "de": "Philippinen",
+          "ar": "الفلبين",
+          "zh-CN": "菲律宾"
+        },
+        {
+          "fr": "Indonésie",
+          "en": "Indonesia",
+          "es": "Indonesia",
+          "pt": "Indonésia",
+          "ht": "Endonezi",
+          "de": "Indonesien",
+          "ar": "إندونيسيا",
+          "zh-CN": "印度尼西亚"
+        },
+        {
+          "fr": "Malaisie",
+          "en": "Malaysia",
+          "es": "Malasia",
+          "pt": "Malásia",
+          "ht": "Malezi",
+          "de": "Malaysia",
+          "ar": "ماليزيا",
+          "zh-CN": "马来西亚"
+        },
+        {
+          "fr": "Papouasie-Nouvelle-Guinée",
+          "en": "Papua New Guinea",
+          "es": "Papúa Nueva Guinea",
+          "pt": "Papua-Nova Guiné",
+          "ht": "Papwazi Nouvèl Gine",
+          "de": "Papua-Neuguinea",
+          "ar": "بابوا غينيا الجديدة",
+          "zh-CN": "巴布亚新几内亚"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le parc national de Komodo se trouve en Indonésie. Il protège notamment le dragon de Komodo, le plus grand lézard vivant.",
+        "en": "Komodo National Park is in Indonesia. It protects the Komodo dragon, the largest living lizard.",
+        "es": "El parque nacional de Komodo está en Indonesia. Protege al dragón de Komodo, el lagarto vivo más grande.",
+        "pt": "O Parque Nacional de Komodo fica na Indonésia. Ele protege o dragão-de-komodo, o maior lagarto vivo.",
+        "ht": "Pak Komodo a nan Endonezi. Li pwoteje dragon Komodo a, pi gwo zandolit ki vivan an.",
+        "de": "Der Komodo-Nationalpark liegt in Indonesien. Er schützt unter anderem den Komodowaran, die größte lebende Echse.",
+        "ar": "تقع حديقة كومودو في إندونيسيا، وتحمي تنين كومودو، أكبر سحلية حية.",
+        "zh-CN": "科莫多国家公园位于印度尼西亚，保护着现存体型最大的蜥蜴科莫多巨蜥。"
+      }
+    },
+    {
+      "id": "GEO-008-016",
+      "question": {
+        "fr": "Quel est le nom du célèbre ensemble de formations rocheuses situé dans le désert australien près d'Alice Springs ?",
+        "en": "What is the name of the famous rock formation in the Australian desert near Alice Springs?",
+        "es": "¿Cómo se llama la famosa formación rocosa del desierto australiano cerca de Alice Springs?",
+        "pt": "Qual é o nome da famosa formação rochosa no deserto australiano perto de Alice Springs?",
+        "ht": "Ki non fòmasyon wòch ki popilè nan dezè Ostrali a, toupre Alice Springs?",
+        "de": "Wie heißt die berühmte Felsformation in der australischen Wüste nahe Alice Springs?",
+        "ar": "ما اسم التكوين الصخري الشهير في الصحراء الأسترالية قرب أليس سبرينغز؟",
+        "zh-CN": "澳大利亚沙漠中、爱丽斯泉附近的著名岩石地貌叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Uluru",
+          "en": "Uluru",
+          "es": "Uluru",
+          "pt": "Uluru",
+          "ht": "Uluru",
+          "de": "Uluru",
+          "ar": "أولورو",
+          "zh-CN": "乌鲁鲁"
+        },
+        {
+          "fr": "Le mont Fuji",
+          "en": "Mount Fuji",
+          "es": "Monte Fuji",
+          "pt": "Monte Fuji",
+          "ht": "Mòn Fuji",
+          "de": "Berg Fuji",
+          "ar": "جبل فوجي",
+          "zh-CN": "富士山"
+        },
+        {
+          "fr": "Le mont Kenya",
+          "en": "Mount Kenya",
+          "es": "Monte Kenia",
+          "pt": "Monte Quênia",
+          "ht": "Mòn Kenya",
+          "de": "Mount Kenya",
+          "ar": "جبل كينيا",
+          "zh-CN": "肯尼亚山"
+        },
+        {
+          "fr": "Le Kilimandjaro",
+          "en": "Kilimanjaro",
+          "es": "Kilimanjaro",
+          "pt": "Kilimanjaro",
+          "ht": "Kilimanjaro",
+          "de": "Kilimandscharo",
+          "ar": "كليمنجارو",
+          "zh-CN": "乞力马扎罗山"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Uluru est un immense monolithe de grès situé dans le Territoire du Nord, en Australie.",
+        "en": "Uluru is a huge sandstone monolith in Australia's Northern Territory.",
+        "es": "Uluru es un enorme monolito de arenisca situado en el Territorio del Norte de Australia.",
+        "pt": "Uluru é um enorme monólito de arenito localizado no Território do Norte da Austrália.",
+        "ht": "Uluru se yon gwo wòch grè ki sitiye nan Teritwa Nò Ostrali a.",
+        "de": "Uluru ist ein riesiger Sandsteinmonolith im Northern Territory Australiens.",
+        "ar": "أولورو كتلة ضخمة من الحجر الرملي تقع في الإقليم الشمالي بأستراليا.",
+        "zh-CN": "乌鲁鲁是位于澳大利亚北领地的一座巨大砂岩独石。"
+      }
+    },
+    {
+      "id": "GEO-008-017",
+      "question": {
+        "fr": "Quel phénomène naturel est responsable des grandes marées dans la baie de Fundy, au Canada ?",
+        "en": "Which natural phenomenon causes the huge tides in Canada's Bay of Fundy?",
+        "es": "¿Qué fenómeno natural provoca las enormes mareas en la bahía de Fundy, en Canadá?",
+        "pt": "Que fenômeno natural provoca as enormes marés na Baía de Fundy, no Canadá?",
+        "ht": "Ki fenomèn natirèl ki lakòz gwo mare nan bè Fundy, Kanada?",
+        "de": "Welches Naturphänomen verursacht die starken Gezeiten in der kanadischen Bay of Fundy?",
+        "ar": "ما الظاهرة الطبيعية التي تسبب المد والجزر الكبيرين في خليج فندي بكندا؟",
+        "zh-CN": "加拿大芬迪湾出现巨大潮汐的自然现象是什么？"
+      },
+      "options": [
+        {
+          "fr": "Les marées dues à l'attraction de la Lune et du Soleil",
+          "en": "Tides caused by the Moon's and Sun's gravity",
+          "es": "Las mareas causadas por la gravedad de la Luna y el Sol",
+          "pt": "As marés causadas pela gravidade da Lua e do Sol",
+          "ht": "Mare ki soti nan fòs gravite Lalin ak Solèy la",
+          "de": "Gezeiten durch die Anziehungskraft von Mond und Sonne",
+          "ar": "المد والجزر الناتجان عن جاذبية القمر والشمس",
+          "zh-CN": "月球和太阳引力造成的潮汐"
+        },
+        {
+          "fr": "Les éruptions volcaniques",
+          "en": "Volcanic eruptions",
+          "es": "Las erupciones volcánicas",
+          "pt": "Erupções vulcânicas",
+          "ht": "Eripsyon vòlkanik",
+          "de": "Vulkanausbrüche",
+          "ar": "الثورات البركانية",
+          "zh-CN": "火山喷发"
+        },
+        {
+          "fr": "Les vents du désert",
+          "en": "Desert winds",
+          "es": "Los vientos del desierto",
+          "pt": "Ventos do deserto",
+          "ht": "Van dezè",
+          "de": "Wüstenwinde",
+          "ar": "رياح الصحراء",
+          "zh-CN": "沙漠风"
+        },
+        {
+          "fr": "Les tremblements de terre",
+          "en": "Earthquakes",
+          "es": "Los terremotos",
+          "pt": "Terremotos",
+          "ht": "Tranblemanntè",
+          "de": "Erdbeben",
+          "ar": "الزلازل",
+          "zh-CN": "地震"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La forme de l'entonnoir de la baie amplifie les marées provoquées par l'attraction gravitationnelle de la Lune et du Soleil.",
+        "en": "The bay's funnel shape amplifies tides driven by the gravitational pull of the Moon and Sun.",
+        "es": "La forma de embudo de la bahía amplifica las mareas provocadas por la atracción gravitatoria de la Luna y el Sol.",
+        "pt": "O formato de funil da baía amplia as marés provocadas pela atração gravitacional da Lua e do Sol.",
+        "ht": "Fòm bè a ki sanble ak yon antonwa fè mare Lalin ak Solèy la lakòz yo vin pi fò.",
+        "de": "Die Trichterform der Bucht verstärkt die durch Mond und Sonne verursachten Gezeiten.",
+        "ar": "يعزز شكل الخليج القمعي المد والجزر الناتجين عن جاذبية القمر والشمس.",
+        "zh-CN": "芬迪湾的漏斗形状放大了月球和太阳引力所产生的潮汐。"
+      }
+    },
+    {
+      "id": "GEO-008-018",
+      "question": {
+        "fr": "Dans quel pays peut-on visiter les grottes de Waitomo, célèbres pour leurs vers luisants ?",
+        "en": "In which country can visitors explore the Waitomo Caves, famous for their glowworms?",
+        "es": "¿En qué país se pueden visitar las cuevas de Waitomo, famosas por sus gusanos luminosos?",
+        "pt": "Em que país é possível visitar as cavernas de Waitomo, famosas por seus vermes luminosos?",
+        "ht": "Nan ki peyi moun ka vizite gwòt Waitomo yo, ki popilè pou ti bèt ki klere yo?",
+        "de": "In welchem Land kann man die Waitomo-Höhlen mit ihren berühmten Glühwürmchen besuchen?",
+        "ar": "في أي دولة يمكن زيارة كهوف وايتومو المشهورة باليراعات المضيئة؟",
+        "zh-CN": "以发光虫闻名的怀托摩萤火虫洞位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Australie",
+          "en": "Australia",
+          "es": "Australia",
+          "pt": "Austrália",
+          "ht": "Ostrali",
+          "de": "Australien",
+          "ar": "أستراليا",
+          "zh-CN": "澳大利亚"
+        },
+        {
+          "fr": "Nouvelle-Zélande",
+          "en": "New Zealand",
+          "es": "Nueva Zelanda",
+          "pt": "Nova Zelândia",
+          "ht": "Nouvèl Zeland",
+          "de": "Neuseeland",
+          "ar": "نيوزيلندا",
+          "zh-CN": "新西兰"
+        },
+        {
+          "fr": "Irlande",
+          "en": "Ireland",
+          "es": "Irlanda",
+          "pt": "Irlanda",
+          "ht": "Iland",
+          "de": "Irland",
+          "ar": "أيرلندا",
+          "zh-CN": "爱尔兰"
+        },
+        {
+          "fr": "Japon",
+          "en": "Japan",
+          "es": "Japón",
+          "pt": "Japão",
+          "ht": "Japon",
+          "de": "Japan",
+          "ar": "اليابان",
+          "zh-CN": "日本"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les grottes de Waitomo se trouvent sur l'île du Nord de la Nouvelle-Zélande. Elles sont connues pour leurs larves bioluminescentes.",
+        "en": "Waitomo Caves are on New Zealand's North Island and are known for their bioluminescent larvae.",
+        "es": "Las cuevas de Waitomo están en la Isla Norte de Nueva Zelanda y son conocidas por sus larvas bioluminiscentes.",
+        "pt": "As cavernas de Waitomo ficam na Ilha Norte da Nova Zelândia e são conhecidas por suas larvas bioluminescentes.",
+        "ht": "Gwòt Waitomo yo sou zile Nò Nouvèl Zeland. Yo popilè pou lav ki pwodui limyè pa yo.",
+        "de": "Die Waitomo-Höhlen liegen auf der Nordinsel Neuseelands und sind für ihre biolumineszierenden Larven bekannt.",
+        "ar": "تقع كهوف وايتومو في الجزيرة الشمالية لنيوزيلندا، وتشتهر بيرقاتها المضيئة حيويًا.",
+        "zh-CN": "怀托摩洞穴位于新西兰北岛，以能够发出生物光的幼虫闻名。"
+      }
+    },
+    {
+      "id": "GEO-008-019",
+      "question": {
+        "fr": "Quel est le nom de la célèbre forêt tropicale qui s'étend sur plusieurs pays d'Amérique du Sud ?",
+        "en": "What is the name of the famous rainforest that stretches across several South American countries?",
+        "es": "¿Cómo se llama la famosa selva tropical que se extiende por varios países de Sudamérica?",
+        "pt": "Qual é o nome da famosa floresta tropical que se estende por vários países da América do Sul?",
+        "ht": "Ki non gwo forè twopikal ki travèse plizyè peyi nan Amerik di Sid la?",
+        "de": "Wie heißt der berühmte Regenwald, der sich über mehrere Länder Südamerikas erstreckt?",
+        "ar": "ما اسم الغابة المطيرة الشهيرة التي تمتد عبر عدة دول في أمريكا الجنوبية؟",
+        "zh-CN": "横跨南美洲多个国家的著名热带雨林叫什么？"
+      },
+      "options": [
+        {
+          "fr": "La forêt de Bornéo",
+          "en": "The Borneo rainforest",
+          "es": "La selva de Borneo",
+          "pt": "A floresta de Bornéu",
+          "ht": "Forè Borneo a",
+          "de": "Der Regenwald Borneos",
+          "ar": "غابات بورنيو المطيرة",
+          "zh-CN": "婆罗洲雨林"
+        },
+        {
+          "fr": "La forêt amazonienne",
+          "en": "The Amazon rainforest",
+          "es": "La selva amazónica",
+          "pt": "A Floresta Amazônica",
+          "ht": "Forè Amazon nan",
+          "de": "Der Amazonas-Regenwald",
+          "ar": "غابات الأمازون المطيرة",
+          "zh-CN": "亚马孙雨林"
+        },
+        {
+          "fr": "La forêt du Congo",
+          "en": "The Congo rainforest",
+          "es": "La selva del Congo",
+          "pt": "A floresta do Congo",
+          "ht": "Forè Kongo a",
+          "de": "Der Kongobecken-Regenwald",
+          "ar": "غابات الكونغو المطيرة",
+          "zh-CN": "刚果雨林"
+        },
+        {
+          "fr": "La forêt de Daintree",
+          "en": "The Daintree rainforest",
+          "es": "La selva de Daintree",
+          "pt": "A floresta de Daintree",
+          "ht": "Forè Daintree a",
+          "de": "Der Daintree-Regenwald",
+          "ar": "غابة داينتري المطيرة",
+          "zh-CN": "丹翠雨林"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La forêt amazonienne couvre une vaste partie de l'Amérique du Sud et s'étend sur plusieurs pays, notamment le Brésil.",
+        "en": "The Amazon rainforest covers a vast area of South America and extends across several countries, including Brazil.",
+        "es": "La selva amazónica cubre una gran parte de Sudamérica y se extiende por varios países, incluido Brasil.",
+        "pt": "A Floresta Amazônica cobre uma vasta área da América do Sul e se estende por vários países, incluindo o Brasil.",
+        "ht": "Forè Amazon nan kouvri yon gwo pati Amerik di Sid epi li travèse plizyè peyi, tankou Brezil.",
+        "de": "Der Amazonas-Regenwald bedeckt große Teile Südamerikas und erstreckt sich über mehrere Länder, darunter Brasilien.",
+        "ar": "تغطي غابات الأمازون مساحة واسعة من أمريكا الجنوبية وتمتد عبر عدة دول، منها البرازيل.",
+        "zh-CN": "亚马孙雨林覆盖南美洲大片地区，横跨多个国家，包括巴西。"
+      }
+    },
+    {
+      "id": "GEO-008-020",
+      "question": {
+        "fr": "Quel phénomène naturel a créé les fjords, ces longues vallées marines aux falaises abruptes ?",
+        "en": "Which natural process created fjords, the long sea inlets surrounded by steep cliffs?",
+        "es": "¿Qué fenómeno natural creó los fiordos, esas largas entradas de mar rodeadas de acantilados escarpados?",
+        "pt": "Que fenômeno natural criou os fiordes, longas entradas de mar cercadas por falésias íngremes?",
+        "ht": "Ki fenomèn natirèl ki te fòme fyòd yo, ki se long antre lanmè ant gwo falèz?",
+        "de": "Welcher natürliche Prozess schuf Fjorde, die langen Meeresarme zwischen steilen Felswänden?",
+        "ar": "ما الظاهرة الطبيعية التي شكلت المضايق البحرية، وهي مداخل بحرية طويلة تحيط بها منحدرات شديدة؟",
+        "zh-CN": "峡湾这种两侧有陡峭悬崖的狭长海湾是由什么自然过程形成的？"
+      },
+      "options": [
+        {
+          "fr": "L'activité des glaciers",
+          "en": "Glacial activity",
+          "es": "La actividad de los glaciares",
+          "pt": "A atividade das geleiras",
+          "ht": "Aktivite glasye yo",
+          "de": "Die Tätigkeit der Gletscher",
+          "ar": "نشاط الأنهار الجليدية",
+          "zh-CN": "冰川活动"
+        },
+        {
+          "fr": "Les éruptions volcaniques",
+          "en": "Volcanic eruptions",
+          "es": "Las erupciones volcánicas",
+          "pt": "Erupções vulcânicas",
+          "ht": "Eripsyon vòlkanik",
+          "de": "Vulkanausbrüche",
+          "ar": "الثورات البركانية",
+          "zh-CN": "火山喷发"
+        },
+        {
+          "fr": "Les vents tropicaux",
+          "en": "Tropical winds",
+          "es": "Los vientos tropicales",
+          "pt": "Ventos tropicais",
+          "ht": "Van twopikal",
+          "de": "Tropische Winde",
+          "ar": "الرياح الاستوائية",
+          "zh-CN": "热带风"
+        },
+        {
+          "fr": "Les récifs coralliens",
+          "en": "Coral reefs",
+          "es": "Los arrecifes de coral",
+          "pt": "Recifes de coral",
+          "ht": "Resif koray",
+          "de": "Korallenriffe",
+          "ar": "الشعاب المرجانية",
+          "zh-CN": "珊瑚礁"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les glaciers ont creusé de profondes vallées en forme de U. Lorsque la glace a fondu, la mer a envahi ces vallées.",
+        "en": "Glaciers carved deep U-shaped valleys. After the ice melted, seawater flooded these valleys.",
+        "es": "Los glaciares excavaron valles profundos en forma de U. Cuando el hielo se derritió, el mar los inundó.",
+        "pt": "As geleiras escavaram vales profundos em forma de U. Quando o gelo derreteu, o mar ocupou esses vales.",
+        "ht": "Glasye yo te fouye fon vale ki gen fòm U. Lè glas la fonn, dlo lanmè te antre ladan yo.",
+        "de": "Gletscher formten tiefe U-förmige Täler. Nach dem Abschmelzen des Eises drang Meerwasser in diese Täler ein.",
+        "ar": "حفرت الأنهار الجليدية أودية عميقة على شكل حرف U، ثم غمرتها مياه البحر بعد ذوبان الجليد.",
+        "zh-CN": "冰川刻蚀出深深的U形山谷，冰川融化后，海水进入这些山谷，形成峡湾。"
+      }
+    }
+  ]
+}

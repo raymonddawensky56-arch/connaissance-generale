@@ -1,0 +1,1727 @@
+{
+  "id": "GEO-010",
+  "title": "Les régions géographiques du monde",
+  "category": "world",
+  "questions": [
+    {
+      "id": "GEO-010-001",
+      "translations": {
+        "fr": {
+          "question": "Dans quelle partie de l'Afrique se trouve principalement la région du Sahel ?",
+          "options": [
+            "Afrique du Nord",
+            "Afrique subsaharienne",
+            "Afrique australe",
+            "Afrique centrale"
+          ],
+          "explanation": "Le Sahel est une vaste bande de transition semi-aride située au sud du Sahara, en Afrique."
+        },
+        "en": {
+          "question": "In which part of Africa is the Sahel region mainly located?",
+          "options": [
+            "North Africa",
+            "Sub-Saharan Africa",
+            "Southern Africa",
+            "Central Africa"
+          ],
+          "explanation": "The Sahel is a vast semi-arid transition belt south of the Sahara Desert."
+        },
+        "es": {
+          "question": "¿En qué parte de África se encuentra principalmente la región del Sahel?",
+          "options": [
+            "África del Norte",
+            "África subsahariana",
+            "África austral",
+            "África central"
+          ],
+          "explanation": "El Sahel es una extensa franja de transición semiárida situada al sur del Sahara."
+        },
+        "pt": {
+          "question": "Em que parte da África se encontra principalmente a região do Sahel?",
+          "options": [
+            "Norte da África",
+            "África Subsaariana",
+            "África Austral",
+            "África Central"
+          ],
+          "explanation": "O Sahel é uma extensa faixa de transição semiárida situada ao sul do Saara."
+        },
+        "ht": {
+          "question": "Nan ki pati Afrik rejyon Sahel la ye sitou?",
+          "options": [
+            "Afrik Dinò",
+            "Afrik ki anba Sahara",
+            "Afrik Sid",
+            "Afrik Santral"
+          ],
+          "explanation": "Sahel la se yon gwo bann tè semi-arid ki nan sid dezè Sahara a."
+        },
+        "de": {
+          "question": "In welchem Teil Afrikas liegt die Sahelzone hauptsächlich?",
+          "options": [
+            "Nordafrika",
+            "Subsahara-Afrika",
+            "Südliches Afrika",
+            "Zentralafrika"
+          ],
+          "explanation": "Die Sahelzone ist ein breiter, halbtrockener Übergangsstreifen südlich der Sahara."
+        },
+        "ar": {
+          "question": "في أي جزء من أفريقيا تقع منطقة الساحل بشكل رئيسي؟",
+          "options": [
+            "شمال أفريقيا",
+            "أفريقيا جنوب الصحراء",
+            "جنوب أفريقيا",
+            "وسط أفريقيا"
+          ],
+          "explanation": "الساحل نطاق انتقالي واسع شبه جاف يقع جنوب الصحراء الكبرى."
+        },
+        "zh-CN": {
+          "question": "萨赫勒地区主要位于非洲的哪个部分？",
+          "options": [
+            "北非",
+            "撒哈拉以南非洲",
+            "非洲南部",
+            "中非"
+          ],
+          "explanation": "萨赫勒是位于撒哈拉沙漠以南的一条广阔半干旱过渡地带。"
+        }
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "GEO-010-002",
+      "translations": {
+        "fr": {
+          "question": "Le Maghreb désigne principalement quelle région ?",
+          "options": [
+            "L'ouest de l'Afrique du Nord",
+            "L'est de l'Afrique australe",
+            "Le centre de l'Asie",
+            "Le nord de l'Europe"
+          ],
+          "explanation": "Le Maghreb désigne la partie occidentale de l'Afrique du Nord, notamment autour du Maroc, de l'Algérie et de la Tunisie."
+        },
+        "en": {
+          "question": "Which region does the Maghreb mainly refer to?",
+          "options": [
+            "Western North Africa",
+            "Eastern Southern Africa",
+            "Central Asia",
+            "Northern Europe"
+          ],
+          "explanation": "The Maghreb refers to western North Africa, especially the area around Morocco, Algeria and Tunisia."
+        },
+        "es": {
+          "question": "¿A qué región se refiere principalmente el Magreb?",
+          "options": [
+            "África del Norte occidental",
+            "África austral oriental",
+            "Asia central",
+            "Europa del norte"
+          ],
+          "explanation": "El Magreb se refiere al oeste de África del Norte, especialmente a la zona de Marruecos, Argelia y Túnez."
+        },
+        "pt": {
+          "question": "A que região o Magrebe se refere principalmente?",
+          "options": [
+            "Oeste do Norte da África",
+            "Leste da África Austral",
+            "Ásia Central",
+            "Norte da Europa"
+          ],
+          "explanation": "O Magrebe refere-se ao oeste do Norte da África, especialmente à região de Marrocos, Argélia e Tunísia."
+        },
+        "ht": {
+          "question": "Ki rejyon Magrèb la reprezante sitou?",
+          "options": [
+            "Lwès Afrik Dinò",
+            "Lès Afrik Sid",
+            "Azi Santral",
+            "Nò Ewòp"
+          ],
+          "explanation": "Magrèb la se pati lwès Afrik Dinò, sitou zòn Maròk, Aljeri ak Tinizi."
+        },
+        "de": {
+          "question": "Welche Region bezeichnet der Maghreb hauptsächlich?",
+          "options": [
+            "Westliches Nordafrika",
+            "Östliches südliches Afrika",
+            "Zentralasien",
+            "Nordeuropa"
+          ],
+          "explanation": "Der Maghreb bezeichnet den westlichen Teil Nordafrikas, insbesondere die Region um Marokko, Algerien und Tunesien."
+        },
+        "ar": {
+          "question": "إلى أي منطقة يشير المغرب العربي بشكل رئيسي؟",
+          "options": [
+            "غرب شمال أفريقيا",
+            "شرق جنوب أفريقيا",
+            "آسيا الوسطى",
+            "شمال أوروبا"
+          ],
+          "explanation": "يشير المغرب العربي إلى الجزء الغربي من شمال أفريقيا، وخاصة منطقة المغرب والجزائر وتونس."
+        },
+        "zh-CN": {
+          "question": "马格里布主要指哪个地区？",
+          "options": [
+            "北非西部",
+            "非洲南部东部",
+            "中亚",
+            "北欧"
+          ],
+          "explanation": "马格里布指北非西部，主要包括摩洛哥、阿尔及利亚和突尼斯一带。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-003",
+      "translations": {
+        "fr": {
+          "question": "La Scandinavie est une région située dans quelle partie de l'Europe ?",
+          "options": [
+            "Europe du Sud",
+            "Europe du Nord",
+            "Europe de l'Est",
+            "Europe de l'Ouest"
+          ],
+          "explanation": "La Scandinavie se trouve en Europe du Nord et comprend généralement la Norvège, la Suède et le Danemark."
+        },
+        "en": {
+          "question": "In which part of Europe is Scandinavia located?",
+          "options": [
+            "Southern Europe",
+            "Northern Europe",
+            "Eastern Europe",
+            "Western Europe"
+          ],
+          "explanation": "Scandinavia is in Northern Europe and generally includes Norway, Sweden and Denmark."
+        },
+        "es": {
+          "question": "¿En qué parte de Europa se encuentra Escandinavia?",
+          "options": [
+            "Europa del Sur",
+            "Europa del Norte",
+            "Europa del Este",
+            "Europa occidental"
+          ],
+          "explanation": "Escandinavia se encuentra en el norte de Europa e incluye generalmente Noruega, Suecia y Dinamarca."
+        },
+        "pt": {
+          "question": "Em que parte da Europa está localizada a Escandinávia?",
+          "options": [
+            "Europa Meridional",
+            "Europa Setentrional",
+            "Europa Oriental",
+            "Europa Ocidental"
+          ],
+          "explanation": "A Escandinávia fica no norte da Europa e geralmente inclui Noruega, Suécia e Dinamarca."
+        },
+        "ht": {
+          "question": "Nan ki pati Ewòp rejyon Eskandinavi a ye?",
+          "options": [
+            "Sid Ewòp",
+            "Nò Ewòp",
+            "Lès Ewòp",
+            "Lwès Ewòp"
+          ],
+          "explanation": "Eskandinavi a nan nò Ewòp; an jeneral, li gen ladan Nòvèj, Syèd ak Danmak."
+        },
+        "de": {
+          "question": "In welchem Teil Europas liegt Skandinavien?",
+          "options": [
+            "Südeuropa",
+            "Nordeuropa",
+            "Osteuropa",
+            "Westeuropa"
+          ],
+          "explanation": "Skandinavien liegt in Nordeuropa und umfasst im Allgemeinen Norwegen, Schweden und Dänemark."
+        },
+        "ar": {
+          "question": "في أي جزء من أوروبا تقع إسكندنافيا؟",
+          "options": [
+            "جنوب أوروبا",
+            "شمال أوروبا",
+            "شرق أوروبا",
+            "غرب أوروبا"
+          ],
+          "explanation": "تقع إسكندنافيا في شمال أوروبا وتشمل عادة النرويج والسويد والدنمارك."
+        },
+        "zh-CN": {
+          "question": "斯堪的纳维亚位于欧洲的哪个部分？",
+          "options": [
+            "南欧",
+            "北欧",
+            "东欧",
+            "西欧"
+          ],
+          "explanation": "斯堪的纳维亚位于北欧，通常包括挪威、瑞典和丹麦。"
+        }
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "GEO-010-004",
+      "translations": {
+        "fr": {
+          "question": "Les Balkans se trouvent principalement dans quelle région européenne ?",
+          "options": [
+            "Europe du Sud-Est",
+            "Europe du Nord-Ouest",
+            "Europe centrale",
+            "Europe du Nord"
+          ],
+          "explanation": "Les Balkans correspondent à une péninsule et à une région historique et géographique du sud-est de l'Europe."
+        },
+        "en": {
+          "question": "Where are the Balkans mainly located in Europe?",
+          "options": [
+            "Southeastern Europe",
+            "Northwestern Europe",
+            "Central Europe",
+            "Northern Europe"
+          ],
+          "explanation": "The Balkans are a peninsula and a historical and geographical region in southeastern Europe."
+        },
+        "es": {
+          "question": "¿Dónde se encuentran principalmente los Balcanes en Europa?",
+          "options": [
+            "Europa sudoriental",
+            "Europa noroccidental",
+            "Europa central",
+            "Europa del norte"
+          ],
+          "explanation": "Los Balcanes son una península y una región histórica y geográfica del sureste de Europa."
+        },
+        "pt": {
+          "question": "Onde os Bálcãs estão localizados principalmente na Europa?",
+          "options": [
+            "Sudeste da Europa",
+            "Noroeste da Europa",
+            "Europa Central",
+            "Norte da Europa"
+          ],
+          "explanation": "Os Bálcãs são uma península e uma região histórica e geográfica do sudeste europeu."
+        },
+        "ht": {
+          "question": "Nan ki pati Ewòp rejyon Balkan yo ye sitou?",
+          "options": [
+            "Sidès Ewòp",
+            "Nòdwès Ewòp",
+            "Ewòp Santral",
+            "Nò Ewòp"
+          ],
+          "explanation": "Balkan yo se yon penensil ak yon rejyon istorik ak jewografik nan sidès Ewòp."
+        },
+        "de": {
+          "question": "Wo liegen die Balkanstaaten hauptsächlich in Europa?",
+          "options": [
+            "Südosteuropa",
+            "Nordwesteuropa",
+            "Mitteleuropa",
+            "Nordeuropa"
+          ],
+          "explanation": "Der Balkan ist eine Halbinsel und eine historische sowie geografische Region in Südosteuropa."
+        },
+        "ar": {
+          "question": "أين تقع منطقة البلقان بشكل رئيسي في أوروبا؟",
+          "options": [
+            "جنوب شرق أوروبا",
+            "شمال غرب أوروبا",
+            "وسط أوروبا",
+            "شمال أوروبا"
+          ],
+          "explanation": "البلقان شبه جزيرة ومنطقة تاريخية وجغرافية تقع في جنوب شرق أوروبا."
+        },
+        "zh-CN": {
+          "question": "巴尔干地区主要位于欧洲的哪里？",
+          "options": [
+            "东南欧",
+            "西北欧",
+            "中欧",
+            "北欧"
+          ],
+          "explanation": "巴尔干是位于东南欧的一个半岛，也是一个历史和地理区域。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-005",
+      "translations": {
+        "fr": {
+          "question": "La Sibérie occupe une grande partie de quel territoire ?",
+          "options": [
+            "Le Canada",
+            "La Russie",
+            "La Chine",
+            "La Mongolie"
+          ],
+          "explanation": "La Sibérie est une immense région géographique qui couvre une grande partie du nord de l'Asie et appartient à la Russie."
+        },
+        "en": {
+          "question": "Siberia occupies a large part of which territory?",
+          "options": [
+            "Canada",
+            "Russia",
+            "China",
+            "Mongolia"
+          ],
+          "explanation": "Siberia is a vast geographical region covering much of northern Asia and belonging to Russia."
+        },
+        "es": {
+          "question": "¿Qué territorio ocupa gran parte de Siberia?",
+          "options": [
+            "Canadá",
+            "Rusia",
+            "China",
+            "Mongolia"
+          ],
+          "explanation": "Siberia es una enorme región geográfica que cubre gran parte del norte de Asia y pertenece a Rusia."
+        },
+        "pt": {
+          "question": "A Sibéria ocupa grande parte de qual território?",
+          "options": [
+            "Canadá",
+            "Rússia",
+            "China",
+            "Mongólia"
+          ],
+          "explanation": "A Sibéria é uma enorme região geográfica que cobre grande parte do norte da Ásia e pertence à Rússia."
+        },
+        "ht": {
+          "question": "Nan ki teritwa Siberya okipe yon gwo pati?",
+          "options": [
+            "Kanada",
+            "Larisi",
+            "Lachin",
+            "Mongoli"
+          ],
+          "explanation": "Siberya se yon gwo rejyon jewografik ki kouvri anpil nan nò Azi epi ki fè pati Larisi."
+        },
+        "de": {
+          "question": "Einen großen Teil welches Staatsgebiets nimmt Sibirien ein?",
+          "options": [
+            "Kanada",
+            "Russland",
+            "China",
+            "Mongolei"
+          ],
+          "explanation": "Sibirien ist eine riesige geografische Region im Norden Asiens und gehört zu Russland."
+        },
+        "ar": {
+          "question": "أي إقليم تحتل سيبيريا جزءًا كبيرًا منه؟",
+          "options": [
+            "كندا",
+            "روسيا",
+            "الصين",
+            "منغوليا"
+          ],
+          "explanation": "سيبيريا منطقة جغرافية شاسعة تغطي جزءًا كبيرًا من شمال آسيا وتتبع روسيا."
+        },
+        "zh-CN": {
+          "question": "西伯利亚占据了哪个国家的大片领土？",
+          "options": [
+            "加拿大",
+            "俄罗斯",
+            "中国",
+            "蒙古"
+          ],
+          "explanation": "西伯利亚是亚洲北部的广阔地理区域，属于俄罗斯。"
+        }
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "GEO-010-006",
+      "translations": {
+        "fr": {
+          "question": "La Patagonie se situe à l'extrémité sud de quelle région du monde ?",
+          "options": [
+            "L'Afrique",
+            "L'Amérique du Sud",
+            "L'Asie",
+            "L'Amérique du Nord"
+          ],
+          "explanation": "La Patagonie est une vaste région située dans le sud de l'Argentine et du Chili, en Amérique du Sud."
+        },
+        "en": {
+          "question": "Patagonia is located at the southern end of which world region?",
+          "options": [
+            "Africa",
+            "South America",
+            "Asia",
+            "North America"
+          ],
+          "explanation": "Patagonia is a vast region in southern Argentina and Chile, in South America."
+        },
+        "es": {
+          "question": "¿En qué región del mundo se encuentra el extremo sur de la Patagonia?",
+          "options": [
+            "África",
+            "América del Sur",
+            "Asia",
+            "América del Norte"
+          ],
+          "explanation": "La Patagonia es una extensa región situada en el sur de Argentina y Chile, en América del Sur."
+        },
+        "pt": {
+          "question": "A Patagônia está localizada no extremo sul de qual região do mundo?",
+          "options": [
+            "África",
+            "América do Sul",
+            "Ásia",
+            "América do Norte"
+          ],
+          "explanation": "A Patagônia é uma vasta região situada no sul da Argentina e do Chile, na América do Sul."
+        },
+        "ht": {
+          "question": "Nan ki rejyon nan mond lan Patagoni ye nan pati ki pi sid la?",
+          "options": [
+            "Afrik",
+            "Amerik di Sid",
+            "Azi",
+            "Amerik di Nò"
+          ],
+          "explanation": "Patagoni se yon gwo rejyon ki nan sid Ajantin ak Chili, nan Amerik di Sid."
+        },
+        "de": {
+          "question": "Am südlichen Ende welcher Weltregion liegt Patagonien?",
+          "options": [
+            "Afrika",
+            "Südamerika",
+            "Asien",
+            "Nordamerika"
+          ],
+          "explanation": "Patagonien ist eine große Region im Süden Argentiniens und Chiles in Südamerika."
+        },
+        "ar": {
+          "question": "تقع باتاغونيا في الطرف الجنوبي من أي منطقة في العالم؟",
+          "options": [
+            "أفريقيا",
+            "أمريكا الجنوبية",
+            "آسيا",
+            "أمريكا الشمالية"
+          ],
+          "explanation": "باتاغونيا منطقة واسعة تقع في جنوب الأرجنتين وتشيلي في أمريكا الجنوبية."
+        },
+        "zh-CN": {
+          "question": "巴塔哥尼亚位于世界哪个地区的南端？",
+          "options": [
+            "非洲",
+            "南美洲",
+            "亚洲",
+            "北美洲"
+          ],
+          "explanation": "巴塔哥尼亚是位于南美洲阿根廷和智利南部的广阔地区。"
+        }
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "GEO-010-007",
+      "translations": {
+        "fr": {
+          "question": "L'Amazonie est surtout connue pour quel type de milieu naturel ?",
+          "options": [
+            "Une forêt tropicale humide",
+            "Une toundra glacée",
+            "Un désert de sable",
+            "Une prairie alpine"
+          ],
+          "explanation": "L'Amazonie abrite la plus grande forêt tropicale humide du monde, traversée par le fleuve Amazone et ses affluents."
+        },
+        "en": {
+          "question": "What type of natural environment is the Amazon region best known for?",
+          "options": [
+            "Tropical rainforest",
+            "Frozen tundra",
+            "Sand desert",
+            "Alpine grassland"
+          ],
+          "explanation": "The Amazon is home to the world's largest tropical rainforest, crossed by the Amazon River and its tributaries."
+        },
+        "es": {
+          "question": "¿Por qué tipo de entorno natural es más conocida la Amazonía?",
+          "options": [
+            "Selva tropical húmeda",
+            "Tundra helada",
+            "Desierto de arena",
+            "Pradera alpina"
+          ],
+          "explanation": "La Amazonía alberga la mayor selva tropical húmeda del mundo, atravesada por el río Amazonas y sus afluentes."
+        },
+        "pt": {
+          "question": "Por qual tipo de ambiente natural a Amazônia é mais conhecida?",
+          "options": [
+            "Floresta tropical úmida",
+            "Tundra congelada",
+            "Deserto de areia",
+            "Pradaria alpina"
+          ],
+          "explanation": "A Amazônia abriga a maior floresta tropical úmida do mundo, atravessada pelo rio Amazonas e seus afluentes."
+        },
+        "ht": {
+          "question": "Pou ki kalite anviwònman natirèl Amazon an pi popilè?",
+          "options": [
+            "Forè twopikal imid",
+            "Toundra ki gen glas",
+            "Dezè sab",
+            "Zèb nan mòn wo"
+          ],
+          "explanation": "Amazon an gen pi gwo forè twopikal imid sou Latè, epi rivyè Amazòn nan ak afliyan li yo travèse l."
+        },
+        "de": {
+          "question": "Für welche natürliche Landschaft ist das Amazonasgebiet besonders bekannt?",
+          "options": [
+            "Tropischer Regenwald",
+            "Gefrorene Tundra",
+            "Sandwüste",
+            "Alpine Graslandschaft"
+          ],
+          "explanation": "Das Amazonasgebiet beherbergt den größten tropischen Regenwald der Welt, durch den der Amazonas und seine Nebenflüsse fließen."
+        },
+        "ar": {
+          "question": "بأي نوع من البيئات الطبيعية تشتهر منطقة الأمازون؟",
+          "options": [
+            "غابة مطيرة استوائية",
+            "تندرا متجمدة",
+            "صحراء رملية",
+            "مروج جبلية"
+          ],
+          "explanation": "تضم الأمازون أكبر غابة مطيرة استوائية في العالم، ويعبرها نهر الأمازون وروافده."
+        },
+        "zh-CN": {
+          "question": "亚马孙地区最以哪种自然环境而闻名？",
+          "options": [
+            "热带雨林",
+            "冰冻苔原",
+            "沙漠",
+            "高山草甸"
+          ],
+          "explanation": "亚马孙地区拥有世界上最大的热带雨林，亚马孙河及其支流流经这里。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-008",
+      "translations": {
+        "fr": {
+          "question": "Le Caucase se trouve entre quelles deux grandes étendues d'eau ?",
+          "options": [
+            "La mer Noire et la mer Caspienne",
+            "La mer Rouge et la mer d'Arabie",
+            "La mer Baltique et la mer du Nord",
+            "La mer Méditerranée et la mer Égée"
+          ],
+          "explanation": "La région du Caucase se situe entre la mer Noire à l'ouest et la mer Caspienne à l'est."
+        },
+        "en": {
+          "question": "Between which two major bodies of water is the Caucasus located?",
+          "options": [
+            "The Black Sea and the Caspian Sea",
+            "The Red Sea and the Arabian Sea",
+            "The Baltic Sea and the North Sea",
+            "The Mediterranean Sea and the Aegean Sea"
+          ],
+          "explanation": "The Caucasus region lies between the Black Sea to the west and the Caspian Sea to the east."
+        },
+        "es": {
+          "question": "¿Entre qué dos grandes masas de agua se encuentra el Cáucaso?",
+          "options": [
+            "El mar Negro y el mar Caspio",
+            "El mar Rojo y el mar Arábigo",
+            "El mar Báltico y el mar del Norte",
+            "El mar Mediterráneo y el mar Egeo"
+          ],
+          "explanation": "La región del Cáucaso se encuentra entre el mar Negro al oeste y el mar Caspio al este."
+        },
+        "pt": {
+          "question": "Entre quais duas grandes massas de água está localizado o Cáucaso?",
+          "options": [
+            "Mar Negro e Mar Cáspio",
+            "Mar Vermelho e Mar Arábico",
+            "Mar Báltico e Mar do Norte",
+            "Mar Mediterrâneo e Mar Egeu"
+          ],
+          "explanation": "A região do Cáucaso fica entre o Mar Negro, a oeste, e o Mar Cáspio, a leste."
+        },
+        "ht": {
+          "question": "Ant ki de gwo kò dlo rejyon Kokas la ye?",
+          "options": [
+            "Lanmè Nwa ak lanmè Kaspyèn",
+            "Lanmè Wouj ak lanmè Arabi",
+            "Lanmè Baltik ak lanmè Nò",
+            "Lanmè Mediterane ak lanmè Eje"
+          ],
+          "explanation": "Rejyon Kokas la chita ant lanmè Nwa nan lwès ak lanmè Kaspyèn nan lès."
+        },
+        "de": {
+          "question": "Zwischen welchen zwei großen Gewässern liegt der Kaukasus?",
+          "options": [
+            "Schwarzes Meer und Kaspisches Meer",
+            "Rotes Meer und Arabisches Meer",
+            "Ostsee und Nordsee",
+            "Mittelmeer und Ägäis"
+          ],
+          "explanation": "Die Kaukasusregion liegt zwischen dem Schwarzen Meer im Westen und dem Kaspischen Meer im Osten."
+        },
+        "ar": {
+          "question": "بين أي مسطحين مائيين كبيرين تقع منطقة القوقاز؟",
+          "options": [
+            "البحر الأسود وبحر قزوين",
+            "البحر الأحمر وبحر العرب",
+            "بحر البلطيق وبحر الشمال",
+            "البحر المتوسط وبحر إيجة"
+          ],
+          "explanation": "تقع منطقة القوقاز بين البحر الأسود غربًا وبحر قزوين شرقًا."
+        },
+        "zh-CN": {
+          "question": "高加索地区位于哪两个大型水域之间？",
+          "options": [
+            "黑海和里海",
+            "红海和阿拉伯海",
+            "波罗的海和北海",
+            "地中海和爱琴海"
+          ],
+          "explanation": "高加索地区位于西边的黑海和东边的里海之间。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-009",
+      "translations": {
+        "fr": {
+          "question": "La péninsule Arabique est principalement caractérisée par quel environnement ?",
+          "options": [
+            "Des forêts équatoriales",
+            "Des régions désertiques et arides",
+            "Des glaciers permanents",
+            "Des forêts boréales"
+          ],
+          "explanation": "La péninsule Arabique possède de vastes espaces désertiques et un climat généralement chaud et aride."
+        },
+        "en": {
+          "question": "Which environment mainly characterizes the Arabian Peninsula?",
+          "options": [
+            "Equatorial forests",
+            "Desert and arid regions",
+            "Permanent glaciers",
+            "Boreal forests"
+          ],
+          "explanation": "The Arabian Peninsula has extensive desert areas and a generally hot, arid climate."
+        },
+        "es": {
+          "question": "¿Qué entorno caracteriza principalmente a la península arábiga?",
+          "options": [
+            "Bosques ecuatoriales",
+            "Regiones desérticas y áridas",
+            "Glaciares permanentes",
+            "Bosques boreales"
+          ],
+          "explanation": "La península arábiga tiene extensas zonas desérticas y un clima generalmente cálido y árido."
+        },
+        "pt": {
+          "question": "Qual ambiente caracteriza principalmente a Península Arábica?",
+          "options": [
+            "Florestas equatoriais",
+            "Regiões desérticas e áridas",
+            "Geleiras permanentes",
+            "Florestas boreais"
+          ],
+          "explanation": "A Península Arábica possui vastas áreas desérticas e um clima geralmente quente e árido."
+        },
+        "ht": {
+          "question": "Ki kalite anviwònman ki karakterize Penensil Arabi a sitou?",
+          "options": [
+            "Forè ekwatoryal",
+            "Rejyon dezè ak tè sèk",
+            "Glasye ki pa janm fonn",
+            "Forè boreyal"
+          ],
+          "explanation": "Penensil Arabi a gen anpil zòn dezè ak yon klima ki jeneralman cho epi sèk."
+        },
+        "de": {
+          "question": "Welche Landschaft prägt die Arabische Halbinsel hauptsächlich?",
+          "options": [
+            "Äquatoriale Wälder",
+            "Wüsten und Trockengebiete",
+            "Dauerhafte Gletscher",
+            "Boreale Wälder"
+          ],
+          "explanation": "Die Arabische Halbinsel besitzt ausgedehnte Wüstengebiete und ein überwiegend heißes, trockenes Klima."
+        },
+        "ar": {
+          "question": "ما البيئة التي تميز شبه الجزيرة العربية بشكل رئيسي؟",
+          "options": [
+            "الغابات الاستوائية",
+            "المناطق الصحراوية والجافة",
+            "الأنهار الجليدية الدائمة",
+            "الغابات الشمالية"
+          ],
+          "explanation": "تضم شبه الجزيرة العربية مساحات صحراوية واسعة ومناخًا حارًا وجافًا عمومًا."
+        },
+        "zh-CN": {
+          "question": "阿拉伯半岛主要以哪种自然环境为特征？",
+          "options": [
+            "赤道森林",
+            "沙漠和干旱地区",
+            "永久冰川",
+            "北方针叶林"
+          ],
+          "explanation": "阿拉伯半岛拥有广阔的沙漠地区，气候通常炎热干燥。"
+        }
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "GEO-010-010",
+      "translations": {
+        "fr": {
+          "question": "La région des Grands Lacs africains se situe principalement dans quelle partie du continent ?",
+          "options": [
+            "L'Afrique de l'Est",
+            "L'Afrique de l'Ouest",
+            "L'Afrique du Nord",
+            "L'Afrique australe"
+          ],
+          "explanation": "La région des Grands Lacs se trouve dans l'est de l'Afrique, autour de grands lacs comme le Victoria, le Tanganyika et le Malawi."
+        },
+        "en": {
+          "question": "In which part of the continent is the African Great Lakes region mainly located?",
+          "options": [
+            "East Africa",
+            "West Africa",
+            "North Africa",
+            "Southern Africa"
+          ],
+          "explanation": "The Great Lakes region is in eastern Africa, around major lakes such as Victoria, Tanganyika and Malawi."
+        },
+        "es": {
+          "question": "¿En qué parte del continente se encuentra principalmente la región de los Grandes Lagos africanos?",
+          "options": [
+            "África oriental",
+            "África occidental",
+            "África del Norte",
+            "África austral"
+          ],
+          "explanation": "La región de los Grandes Lagos está en África oriental, alrededor de lagos como Victoria, Tanganica y Malaui."
+        },
+        "pt": {
+          "question": "Em que parte do continente está localizada principalmente a região dos Grandes Lagos africanos?",
+          "options": [
+            "África Oriental",
+            "África Ocidental",
+            "Norte da África",
+            "África Austral"
+          ],
+          "explanation": "A região dos Grandes Lagos fica na África Oriental, em torno de lagos como Vitória, Tanganica e Malawi."
+        },
+        "ht": {
+          "question": "Nan ki pati kontinan an rejyon Gran Lak Afriken an ye sitou?",
+          "options": [
+            "Afrik Lès",
+            "Afrik Lwès",
+            "Afrik Dinò",
+            "Afrik Sid"
+          ],
+          "explanation": "Rejyon Gran Lak yo nan lès Afrik, bò gwo lak tankou Viktorya, Tanganika ak Malawi."
+        },
+        "de": {
+          "question": "In welchem Teil des Kontinents liegt die afrikanische Große-Seen-Region hauptsächlich?",
+          "options": [
+            "Ostafrika",
+            "Westafrika",
+            "Nordafrika",
+            "Südliches Afrika"
+          ],
+          "explanation": "Die Große-Seen-Region liegt in Ostafrika, rund um große Seen wie den Victoriasee, den Tanganjikasee und den Malawisee."
+        },
+        "ar": {
+          "question": "في أي جزء من القارة تقع منطقة البحيرات العظمى الأفريقية بشكل رئيسي؟",
+          "options": [
+            "شرق أفريقيا",
+            "غرب أفريقيا",
+            "شمال أفريقيا",
+            "جنوب أفريقيا"
+          ],
+          "explanation": "تقع منطقة البحيرات العظمى في شرق أفريقيا حول بحيرات كبيرة مثل فيكتوريا وتنجانيقا وملاوي."
+        },
+        "zh-CN": {
+          "question": "非洲大湖地区主要位于非洲大陆的哪个部分？",
+          "options": [
+            "东非",
+            "西非",
+            "北非",
+            "非洲南部"
+          ],
+          "explanation": "大湖地区位于东非，环绕维多利亚湖、坦噶尼喀湖和马拉维湖等大型湖泊。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-011",
+      "translations": {
+        "fr": {
+          "question": "Le Levant correspond à une région située dans quelle partie du monde ?",
+          "options": [
+            "Le Proche-Orient",
+            "L'Afrique centrale",
+            "L'Europe du Nord",
+            "L'Asie du Sud-Est"
+          ],
+          "explanation": "Le Levant désigne une région historique du Proche-Orient, sur la côte orientale de la Méditerranée."
+        },
+        "en": {
+          "question": "In which part of the world is the Levant located?",
+          "options": [
+            "The Near East",
+            "Central Africa",
+            "Northern Europe",
+            "Southeast Asia"
+          ],
+          "explanation": "The Levant is a historical region of the Near East along the eastern Mediterranean coast."
+        },
+        "es": {
+          "question": "¿En qué parte del mundo se encuentra el Levante?",
+          "options": [
+            "Oriente Próximo",
+            "África central",
+            "Europa del norte",
+            "Sudeste asiático"
+          ],
+          "explanation": "El Levante es una región histórica de Oriente Próximo situada en la costa oriental del Mediterráneo."
+        },
+        "pt": {
+          "question": "Em que parte do mundo está localizado o Levante?",
+          "options": [
+            "Oriente Próximo",
+            "África Central",
+            "Norte da Europa",
+            "Sudeste Asiático"
+          ],
+          "explanation": "O Levante é uma região histórica do Oriente Próximo, na costa oriental do Mediterrâneo."
+        },
+        "ht": {
+          "question": "Nan ki pati nan mond lan rejyon Levant lan ye?",
+          "options": [
+            "Mwayen Oryan",
+            "Afrik Santral",
+            "Nò Ewòp",
+            "Sidès Azi"
+          ],
+          "explanation": "Levant lan se yon rejyon istorik nan Mwayen Oryan, sou kòt lès lanmè Mediterane a."
+        },
+        "de": {
+          "question": "In welchem Teil der Welt liegt die Levante?",
+          "options": [
+            "Naher Osten",
+            "Zentralafrika",
+            "Nordeuropa",
+            "Südostasien"
+          ],
+          "explanation": "Die Levante ist eine historische Region des Nahen Ostens an der östlichen Mittelmeerküste."
+        },
+        "ar": {
+          "question": "في أي جزء من العالم تقع منطقة بلاد الشام أو المشرق؟",
+          "options": [
+            "الشرق الأدنى",
+            "وسط أفريقيا",
+            "شمال أوروبا",
+            "جنوب شرق آسيا"
+          ],
+          "explanation": "بلاد الشام منطقة تاريخية في الشرق الأدنى تقع على الساحل الشرقي للبحر المتوسط."
+        },
+        "zh-CN": {
+          "question": "黎凡特地区位于世界的哪个部分？",
+          "options": [
+            "近东地区",
+            "中非",
+            "北欧",
+            "东南亚"
+          ],
+          "explanation": "黎凡特是近东的一个历史地区，位于地中海东岸。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-012",
+      "translations": {
+        "fr": {
+          "question": "La Corne de l'Afrique se trouve à quelle extrémité du continent africain ?",
+          "options": [
+            "Au nord-ouest",
+            "Au nord-est",
+            "Au sud-ouest",
+            "Au sud-est"
+          ],
+          "explanation": "La Corne de l'Afrique est une péninsule située à l'extrémité nord-est du continent, autour de la Somalie et des régions voisines."
+        },
+        "en": {
+          "question": "At which end of the African continent is the Horn of Africa located?",
+          "options": [
+            "Northwest",
+            "Northeast",
+            "Southwest",
+            "Southeast"
+          ],
+          "explanation": "The Horn of Africa is a peninsula at the northeastern end of the continent, around Somalia and neighboring areas."
+        },
+        "es": {
+          "question": "¿En qué extremo del continente africano se encuentra el Cuerno de África?",
+          "options": [
+            "Noroeste",
+            "Noreste",
+            "Suroeste",
+            "Sureste"
+          ],
+          "explanation": "El Cuerno de África es una península situada en el extremo noreste del continente, alrededor de Somalia y regiones vecinas."
+        },
+        "pt": {
+          "question": "Em que extremidade do continente africano está localizado o Chifre da África?",
+          "options": [
+            "Noroeste",
+            "Nordeste",
+            "Sudoeste",
+            "Sudeste"
+          ],
+          "explanation": "O Chifre da África é uma península situada no extremo nordeste do continente, em torno da Somália e de regiões vizinhas."
+        },
+        "ht": {
+          "question": "Nan ki pwent kontinan Afrik la Kòn Afrik la ye?",
+          "options": [
+            "Nòdwès",
+            "Nòdès",
+            "Sidwès",
+            "Sidès"
+          ],
+          "explanation": "Kòn Afrik la se yon penensil nan pwent nòdès kontinan an, bò Somali ak rejyon ki toupre li yo."
+        },
+        "de": {
+          "question": "An welchem Ende des afrikanischen Kontinents liegt das Horn von Afrika?",
+          "options": [
+            "Nordwesten",
+            "Nordosten",
+            "Südwesten",
+            "Südosten"
+          ],
+          "explanation": "Das Horn von Afrika ist eine Halbinsel am nordöstlichen Ende des Kontinents, rund um Somalia und benachbarte Gebiete."
+        },
+        "ar": {
+          "question": "في أي طرف من القارة الأفريقية يقع القرن الأفريقي؟",
+          "options": [
+            "الشمال الغربي",
+            "الشمال الشرقي",
+            "الجنوب الغربي",
+            "الجنوب الشرقي"
+          ],
+          "explanation": "القرن الأفريقي شبه جزيرة تقع في الطرف الشمالي الشرقي من القارة، حول الصومال والمناطق المجاورة."
+        },
+        "zh-CN": {
+          "question": "非洲之角位于非洲大陆的哪个端部？",
+          "options": [
+            "西北部",
+            "东北部",
+            "西南部",
+            "东南部"
+          ],
+          "explanation": "非洲之角是位于非洲大陆东北端的半岛，主要围绕索马里及其邻近地区。"
+        }
+      },
+      "correctIndex": 1
+    },
+    {
+      "id": "GEO-010-013",
+      "translations": {
+        "fr": {
+          "question": "La Mésoamérique est une région culturelle et géographique située principalement entre quelles zones ?",
+          "options": [
+            "Le Mexique et l'Amérique centrale",
+            "Le Canada et l'Alaska",
+            "Le Brésil et l'Argentine",
+            "L'Europe et l'Asie"
+          ],
+          "explanation": "La Mésoamérique couvre une partie du Mexique et de l'Amérique centrale, où se sont développées plusieurs grandes civilisations précolombiennes."
+        },
+        "en": {
+          "question": "Mesoamerica is a cultural and geographical region located mainly between which areas?",
+          "options": [
+            "Mexico and Central America",
+            "Canada and Alaska",
+            "Brazil and Argentina",
+            "Europe and Asia"
+          ],
+          "explanation": "Mesoamerica covers parts of Mexico and Central America, where several major pre-Columbian civilizations developed."
+        },
+        "es": {
+          "question": "¿Entre qué zonas se encuentra principalmente Mesoamérica?",
+          "options": [
+            "México y América Central",
+            "Canadá y Alaska",
+            "Brasil y Argentina",
+            "Europa y Asia"
+          ],
+          "explanation": "Mesoamérica abarca partes de México y América Central, donde se desarrollaron varias grandes civilizaciones precolombinas."
+        },
+        "pt": {
+          "question": "Entre quais áreas está localizada principalmente a Mesoamérica?",
+          "options": [
+            "México e América Central",
+            "Canadá e Alasca",
+            "Brasil e Argentina",
+            "Europa e Ásia"
+          ],
+          "explanation": "A Mesoamérica abrange partes do México e da América Central, onde se desenvolveram várias grandes civilizações pré-colombianas."
+        },
+        "ht": {
+          "question": "Ant ki zòn Mesoamerik la ye sitou?",
+          "options": [
+            "Meksik ak Amerik Santral",
+            "Kanada ak Alaska",
+            "Brezil ak Ajantin",
+            "Ewòp ak Azi"
+          ],
+          "explanation": "Mesoamerik kouvri kèk pati nan Meksik ak Amerik Santral, kote plizyè gwo sivilizasyon te devlope anvan konkèt Ewopeyen an."
+        },
+        "de": {
+          "question": "Zwischen welchen Gebieten liegt Mesoamerika hauptsächlich?",
+          "options": [
+            "Mexiko und Mittelamerika",
+            "Kanada und Alaska",
+            "Brasilien und Argentinien",
+            "Europa und Asien"
+          ],
+          "explanation": "Mesoamerika umfasst Teile Mexikos und Mittelamerikas, in denen mehrere große präkolumbische Zivilisationen entstanden."
+        },
+        "ar": {
+          "question": "بين أي منطقتين تقع أمريكا الوسطى القديمة بشكل رئيسي؟",
+          "options": [
+            "المكسيك وأمريكا الوسطى",
+            "كندا وألاسكا",
+            "البرازيل والأرجنتين",
+            "أوروبا وآسيا"
+          ],
+          "explanation": "تشمل أمريكا الوسطى القديمة أجزاء من المكسيك وأمريكا الوسطى، حيث نشأت عدة حضارات كبرى قبل وصول الأوروبيين."
+        },
+        "zh-CN": {
+          "question": "中美洲文化地理区主要位于哪两个区域之间？",
+          "options": [
+            "墨西哥和中美洲",
+            "加拿大和阿拉斯加",
+            "巴西和阿根廷",
+            "欧洲和亚洲"
+          ],
+          "explanation": "中美洲文化地理区涵盖墨西哥和中美洲的部分地区，曾孕育多个重要的前哥伦布时期文明。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-014",
+      "translations": {
+        "fr": {
+          "question": "L'Asie centrale est une région généralement située entre quelles grandes zones ?",
+          "options": [
+            "L'Europe orientale et l'Asie orientale",
+            "L'Afrique du Nord et l'Afrique australe",
+            "L'Amérique du Nord et l'Amérique du Sud",
+            "L'Europe occidentale et l'Afrique de l'Ouest"
+          ],
+          "explanation": "L'Asie centrale se trouve au cœur du continent asiatique, entre notamment la mer Caspienne, la Chine, la Russie et l'Asie du Sud."
+        },
+        "en": {
+          "question": "Central Asia is generally located between which major regions?",
+          "options": [
+            "Eastern Europe and East Asia",
+            "North Africa and Southern Africa",
+            "North America and South America",
+            "Western Europe and West Africa"
+          ],
+          "explanation": "Central Asia lies in the heart of the Asian continent, between areas including the Caspian Sea, China, Russia and South Asia."
+        },
+        "es": {
+          "question": "¿Entre qué grandes regiones se encuentra generalmente Asia Central?",
+          "options": [
+            "Europa oriental y Asia oriental",
+            "África del Norte y África austral",
+            "América del Norte y América del Sur",
+            "Europa occidental y África occidental"
+          ],
+          "explanation": "Asia Central se encuentra en el corazón del continente asiático, entre zonas como el mar Caspio, China, Rusia y Asia meridional."
+        },
+        "pt": {
+          "question": "Entre quais grandes regiões a Ásia Central está geralmente localizada?",
+          "options": [
+            "Europa Oriental e Ásia Oriental",
+            "Norte da África e África Austral",
+            "América do Norte e América do Sul",
+            "Europa Ocidental e África Ocidental"
+          ],
+          "explanation": "A Ásia Central fica no coração do continente asiático, entre áreas como o Mar Cáspio, a China, a Rússia e o Sul da Ásia."
+        },
+        "ht": {
+          "question": "Ant ki gwo rejyon Azi Santral la ye an jeneral?",
+          "options": [
+            "Lès Ewòp ak Lès Azi",
+            "Afrik Dinò ak Afrik Sid",
+            "Amerik di Nò ak Amerik di Sid",
+            "Lwès Ewòp ak Lwès Afrik"
+          ],
+          "explanation": "Azi Santral chita nan mitan kontinan Azi a, ant zòn tankou lanmè Kaspyèn, Lachin, Larisi ak Azi Sid."
+        },
+        "de": {
+          "question": "Zwischen welchen großen Regionen liegt Zentralasien im Allgemeinen?",
+          "options": [
+            "Osteuropa und Ostasien",
+            "Nordafrika und südliches Afrika",
+            "Nordamerika und Südamerika",
+            "Westeuropa und Westafrika"
+          ],
+          "explanation": "Zentralasien liegt im Herzen des asiatischen Kontinents, zwischen Gebieten wie dem Kaspischen Meer, China, Russland und Südasien."
+        },
+        "ar": {
+          "question": "بين أي مناطق كبرى تقع آسيا الوسطى عمومًا؟",
+          "options": [
+            "شرق أوروبا وشرق آسيا",
+            "شمال أفريقيا وجنوب أفريقيا",
+            "أمريكا الشمالية وأمريكا الجنوبية",
+            "غرب أوروبا وغرب أفريقيا"
+          ],
+          "explanation": "تقع آسيا الوسطى في قلب القارة الآسيوية، بين مناطق تشمل بحر قزوين والصين وروسيا وجنوب آسيا."
+        },
+        "zh-CN": {
+          "question": "中亚通常位于哪几个主要区域之间？",
+          "options": [
+            "东欧和东亚",
+            "北非和非洲南部",
+            "北美洲和南美洲",
+            "西欧和西非"
+          ],
+          "explanation": "中亚位于亚洲大陆腹地，周边包括里海、中国、俄罗斯和南亚等地区。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-015",
+      "translations": {
+        "fr": {
+          "question": "L'Asie du Sud-Est continentale comprend notamment quelle péninsule ?",
+          "options": [
+            "La péninsule Indochinoise",
+            "La péninsule Ibérique",
+            "La péninsule Arabique",
+            "La péninsule Scandinave"
+          ],
+          "explanation": "La partie continentale de l'Asie du Sud-Est comprend la péninsule Indochinoise, tandis que sa partie insulaire regroupe de nombreux archipels."
+        },
+        "en": {
+          "question": "Which peninsula is part of mainland Southeast Asia?",
+          "options": [
+            "The Indochinese Peninsula",
+            "The Iberian Peninsula",
+            "The Arabian Peninsula",
+            "The Scandinavian Peninsula"
+          ],
+          "explanation": "Mainland Southeast Asia includes the Indochinese Peninsula, while its island region contains many archipelagos."
+        },
+        "es": {
+          "question": "¿Qué península forma parte del Sudeste Asiático continental?",
+          "options": [
+            "La península de Indochina",
+            "La península ibérica",
+            "La península arábiga",
+            "La península escandinava"
+          ],
+          "explanation": "El Sudeste Asiático continental incluye la península de Indochina, mientras que su parte insular reúne numerosos archipiélagos."
+        },
+        "pt": {
+          "question": "Qual península faz parte do Sudeste Asiático continental?",
+          "options": [
+            "Península da Indochina",
+            "Península Ibérica",
+            "Península Arábica",
+            "Península Escandinava"
+          ],
+          "explanation": "O Sudeste Asiático continental inclui a Península da Indochina, enquanto a parte insular reúne muitos arquipélagos."
+        },
+        "ht": {
+          "question": "Ki penensil ki fè pati Azi Sidès kontinantal la?",
+          "options": [
+            "Penensil Endochin",
+            "Penensil Ibèrik",
+            "Penensil Arabi",
+            "Penensil Eskandinavi"
+          ],
+          "explanation": "Azi Sidès kontinantal la gen Penensil Endochin ladan l, tandiske pati zile a gen anpil achipèl."
+        },
+        "de": {
+          "question": "Welche Halbinsel gehört zum kontinentalen Südostasien?",
+          "options": [
+            "Indochinesische Halbinsel",
+            "Iberische Halbinsel",
+            "Arabische Halbinsel",
+            "Skandinavische Halbinsel"
+          ],
+          "explanation": "Zum kontinentalen Südostasien gehört die Indochinesische Halbinsel; der Inselteil umfasst zahlreiche Archipele."
+        },
+        "ar": {
+          "question": "أي شبه جزيرة تقع ضمن جنوب شرق آسيا القاري؟",
+          "options": [
+            "شبه جزيرة الهند الصينية",
+            "شبه الجزيرة الأيبيرية",
+            "شبه الجزيرة العربية",
+            "شبه الجزيرة الإسكندنافية"
+          ],
+          "explanation": "يشمل جنوب شرق آسيا القاري شبه جزيرة الهند الصينية، بينما يضم الجزء الجزري العديد من الأرخبيلات."
+        },
+        "zh-CN": {
+          "question": "东南亚大陆部分包括哪一个半岛？",
+          "options": [
+            "中南半岛",
+            "伊比利亚半岛",
+            "阿拉伯半岛",
+            "斯堪的纳维亚半岛"
+          ],
+          "explanation": "东南亚大陆部分包括中南半岛，而岛屿部分则由众多群岛组成。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-016",
+      "translations": {
+        "fr": {
+          "question": "La Micronésie, la Mélanésie et la Polynésie sont trois grandes subdivisions de quelle région océanique ?",
+          "options": [
+            "L'océan Atlantique",
+            "L'océan Indien",
+            "L'Océanie insulaire",
+            "La mer Méditerranée"
+          ],
+          "explanation": "La Micronésie, la Mélanésie et la Polynésie sont trois grandes régions insulaires qui composent une grande partie de l'Océanie dans le Pacifique."
+        },
+        "en": {
+          "question": "Micronesia, Melanesia and Polynesia are three major subdivisions of which oceanic region?",
+          "options": [
+            "The Atlantic Ocean",
+            "The Indian Ocean",
+            "Island Oceania",
+            "The Mediterranean Sea"
+          ],
+          "explanation": "Micronesia, Melanesia and Polynesia are three major island regions forming much of Oceania in the Pacific."
+        },
+        "es": {
+          "question": "¿Qué región oceánica se divide principalmente en Micronesia, Melanesia y Polinesia?",
+          "options": [
+            "Océano Atlántico",
+            "Océano Índico",
+            "Oceanía insular",
+            "Mar Mediterráneo"
+          ],
+          "explanation": "Micronesia, Melanesia y Polinesia son tres grandes regiones insulares que forman gran parte de Oceanía en el Pacífico."
+        },
+        "pt": {
+          "question": "Micronésia, Melanésia e Polinésia são três grandes subdivisões de qual região oceânica?",
+          "options": [
+            "Oceano Atlântico",
+            "Oceano Índico",
+            "Oceania insular",
+            "Mar Mediterrâneo"
+          ],
+          "explanation": "Micronésia, Melanésia e Polinésia são três grandes regiões insulares que formam boa parte da Oceania no Pacífico."
+        },
+        "ht": {
+          "question": "Mikwonezi, Melanezi ak Polinezi se twa gwo sou-rejyon nan ki rejyon oseyanik?",
+          "options": [
+            "Oseyan Atlantik",
+            "Oseyan Endyen",
+            "Oseyani zile",
+            "Lanmè Mediterane"
+          ],
+          "explanation": "Mikwonezi, Melanezi ak Polinezi se twa gwo rejyon zile ki fòme yon gwo pati Oseyani nan Pasifik la."
+        },
+        "de": {
+          "question": "Mikronesien, Melanesien und Polynesien sind drei große Unterregionen welcher Meeresregion?",
+          "options": [
+            "Atlantischer Ozean",
+            "Indischer Ozean",
+            "Insel-Ozeanien",
+            "Mittelmeer"
+          ],
+          "explanation": "Mikronesien, Melanesien und Polynesien sind drei große Inselregionen, die einen großen Teil Ozeaniens im Pazifik bilden."
+        },
+        "ar": {
+          "question": "ميكرونيزيا وميلانيزيا وبولينيزيا هي ثلاثة أقسام كبرى من أي منطقة محيطية؟",
+          "options": [
+            "المحيط الأطلسي",
+            "المحيط الهندي",
+            "أوقيانوسيا الجزرية",
+            "البحر المتوسط"
+          ],
+          "explanation": "ميكرونيزيا وميلانيزيا وبولينيزيا ثلاث مناطق جزرية كبرى تشكل جزءًا كبيرًا من أوقيانوسيا في المحيط الهادئ."
+        },
+        "zh-CN": {
+          "question": "密克罗尼西亚、美拉尼西亚和波利尼西亚是哪个海洋区域的三大分区？",
+          "options": [
+            "大西洋",
+            "印度洋",
+            "岛屿大洋洲",
+            "地中海"
+          ],
+          "explanation": "密克罗尼西亚、美拉尼西亚和波利尼西亚是太平洋中构成大洋洲很大一部分的三大岛屿区域。"
+        }
+      },
+      "correctIndex": 2
+    },
+    {
+      "id": "GEO-010-017",
+      "translations": {
+        "fr": {
+          "question": "La région des Grands Plaines se trouve principalement dans quelle partie de l'Amérique du Nord ?",
+          "options": [
+            "L'intérieur du continent",
+            "Les îles des Caraïbes",
+            "La côte pacifique",
+            "L'extrême nord arctique"
+          ],
+          "explanation": "Les Grandes Plaines forment une vaste région de prairies et de plaines à l'intérieur de l'Amérique du Nord, à l'est des montagnes Rocheuses."
+        },
+        "en": {
+          "question": "Where are the Great Plains mainly located in North America?",
+          "options": [
+            "In the continent's interior",
+            "In the Caribbean islands",
+            "On the Pacific coast",
+            "In the far northern Arctic"
+          ],
+          "explanation": "The Great Plains are a vast region of grasslands and plains in the interior of North America, east of the Rocky Mountains."
+        },
+        "es": {
+          "question": "¿Dónde se encuentran principalmente las Grandes Llanuras de América del Norte?",
+          "options": [
+            "En el interior del continente",
+            "En las islas del Caribe",
+            "En la costa del Pacífico",
+            "En el extremo norte ártico"
+          ],
+          "explanation": "Las Grandes Llanuras forman una extensa región de praderas y llanuras en el interior de América del Norte, al este de las Montañas Rocosas."
+        },
+        "pt": {
+          "question": "Onde estão localizadas principalmente as Grandes Planícies da América do Norte?",
+          "options": [
+            "No interior do continente",
+            "Nas ilhas do Caribe",
+            "Na costa do Pacífico",
+            "No extremo norte ártico"
+          ],
+          "explanation": "As Grandes Planícies formam uma vasta região de pradarias e planícies no interior da América do Norte, a leste das Montanhas Rochosas."
+        },
+        "ht": {
+          "question": "Nan ki pati Amerik di Nò Gran Plèn yo ye sitou?",
+          "options": [
+            "Nan mitan kontinan an",
+            "Nan zile Karayib yo",
+            "Sou kòt Pasifik la",
+            "Nan byen lwen nò Aktik la"
+          ],
+          "explanation": "Gran Plèn yo se yon gwo rejyon plèn ak savann nan mitan Amerik di Nò, sou bò lès mòn Rokiz yo."
+        },
+        "de": {
+          "question": "Wo liegen die Great Plains hauptsächlich in Nordamerika?",
+          "options": [
+            "Im Inneren des Kontinents",
+            "Auf den Karibikinseln",
+            "An der Pazifikküste",
+            "Im äußersten arktischen Norden"
+          ],
+          "explanation": "Die Great Plains sind eine große Grasland- und Ebenenregion im Inneren Nordamerikas, östlich der Rocky Mountains."
+        },
+        "ar": {
+          "question": "أين تقع السهول الكبرى بشكل رئيسي في أمريكا الشمالية؟",
+          "options": [
+            "داخل القارة",
+            "في جزر الكاريبي",
+            "على ساحل المحيط الهادئ",
+            "في أقصى الشمال القطبي"
+          ],
+          "explanation": "السهول الكبرى منطقة واسعة من المراعي والسهول في داخل أمريكا الشمالية، شرق جبال روكي."
+        },
+        "zh-CN": {
+          "question": "北美大平原主要位于北美洲的哪个部分？",
+          "options": [
+            "大陆内陆",
+            "加勒比海岛屿",
+            "太平洋沿岸",
+            "最北部的北极地区"
+          ],
+          "explanation": "大平原是北美洲内陆的一大片草原和平原地区，位于落基山脉以东。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-018",
+      "translations": {
+        "fr": {
+          "question": "Le bassin du Congo est une vaste région naturelle située principalement en quelle partie de l'Afrique ?",
+          "options": [
+            "Afrique centrale",
+            "Afrique du Nord",
+            "Afrique australe",
+            "Afrique de l'Ouest"
+          ],
+          "explanation": "Le bassin du Congo se trouve principalement en Afrique centrale et comprend le fleuve Congo ainsi qu'un vaste ensemble de forêts tropicales."
+        },
+        "en": {
+          "question": "In which part of Africa is the Congo Basin mainly located?",
+          "options": [
+            "Central Africa",
+            "North Africa",
+            "Southern Africa",
+            "West Africa"
+          ],
+          "explanation": "The Congo Basin is mainly in Central Africa and includes the Congo River and a vast area of tropical forests."
+        },
+        "es": {
+          "question": "¿En qué parte de África se encuentra principalmente la cuenca del Congo?",
+          "options": [
+            "África central",
+            "África del Norte",
+            "África austral",
+            "África occidental"
+          ],
+          "explanation": "La cuenca del Congo se encuentra principalmente en África central e incluye el río Congo y una extensa zona de bosques tropicales."
+        },
+        "pt": {
+          "question": "Em que parte da África está localizada principalmente a Bacia do Congo?",
+          "options": [
+            "África Central",
+            "Norte da África",
+            "África Austral",
+            "África Ocidental"
+          ],
+          "explanation": "A Bacia do Congo fica principalmente na África Central e inclui o rio Congo e uma vasta área de florestas tropicais."
+        },
+        "ht": {
+          "question": "Nan ki pati Afrik Basen Kongo a ye sitou?",
+          "options": [
+            "Afrik Santral",
+            "Afrik Dinò",
+            "Afrik Sid",
+            "Afrik Lwès"
+          ],
+          "explanation": "Basen Kongo a sitou nan Afrik Santral; li gen ladan rivyè Kongo a ak yon gwo zòn forè twopikal."
+        },
+        "de": {
+          "question": "In welchem Teil Afrikas liegt das Kongobecken hauptsächlich?",
+          "options": [
+            "Zentralafrika",
+            "Nordafrika",
+            "Südliches Afrika",
+            "Westafrika"
+          ],
+          "explanation": "Das Kongobecken liegt hauptsächlich in Zentralafrika und umfasst den Kongo sowie ein großes Gebiet tropischer Wälder."
+        },
+        "ar": {
+          "question": "في أي جزء من أفريقيا يقع حوض الكونغو بشكل رئيسي؟",
+          "options": [
+            "وسط أفريقيا",
+            "شمال أفريقيا",
+            "جنوب أفريقيا",
+            "غرب أفريقيا"
+          ],
+          "explanation": "يقع حوض الكونغو بشكل رئيسي في وسط أفريقيا، ويضم نهر الكونغو ومساحة واسعة من الغابات الاستوائية."
+        },
+        "zh-CN": {
+          "question": "刚果盆地主要位于非洲的哪个部分？",
+          "options": [
+            "中非",
+            "北非",
+            "非洲南部",
+            "西非"
+          ],
+          "explanation": "刚果盆地主要位于中非，包括刚果河及大片热带森林。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-019",
+      "translations": {
+        "fr": {
+          "question": "La région du Pantanal est surtout connue pour quel type de paysage ?",
+          "options": [
+            "Une vaste zone humide",
+            "Un désert polaire",
+            "Une chaîne de volcans actifs",
+            "Une forêt de conifères arctique"
+          ],
+          "explanation": "Le Pantanal, situé principalement au Brésil et s'étendant aussi vers la Bolivie et le Paraguay, est l'une des plus grandes zones humides tropicales du monde."
+        },
+        "en": {
+          "question": "What type of landscape is the Pantanal region best known for?",
+          "options": [
+            "A vast wetland",
+            "A polar desert",
+            "A chain of active volcanoes",
+            "An Arctic conifer forest"
+          ],
+          "explanation": "The Pantanal, located mainly in Brazil and extending into Bolivia and Paraguay, is one of the world's largest tropical wetlands."
+        },
+        "es": {
+          "question": "¿Por qué tipo de paisaje es más conocida la región del Pantanal?",
+          "options": [
+            "Una extensa zona húmeda",
+            "Un desierto polar",
+            "Una cadena de volcanes activos",
+            "Un bosque de coníferas ártico"
+          ],
+          "explanation": "El Pantanal, situado principalmente en Brasil y extendido también por Bolivia y Paraguay, es uno de los mayores humedales tropicales del mundo."
+        },
+        "pt": {
+          "question": "Por qual tipo de paisagem a região do Pantanal é mais conhecida?",
+          "options": [
+            "Uma vasta área úmida",
+            "Um deserto polar",
+            "Uma cadeia de vulcões ativos",
+            "Uma floresta de coníferas ártica"
+          ],
+          "explanation": "O Pantanal, localizado principalmente no Brasil e estendendo-se também pela Bolívia e pelo Paraguai, é uma das maiores áreas úmidas tropicais do mundo."
+        },
+        "ht": {
+          "question": "Pou ki kalite peyizaj rejyon Pantanal la pi popilè?",
+          "options": [
+            "Yon gwo zòn marekaj",
+            "Yon dezè polè",
+            "Yon chèn vòlkan aktif",
+            "Yon forè pye rezine Aktik"
+          ],
+          "explanation": "Pantanal la, ki sitou nan Brezil epi ki rive tou nan Bolivi ak Paragwe, se youn nan pi gwo zòn marekaj twopikal sou Latè."
+        },
+        "de": {
+          "question": "Für welche Landschaft ist die Pantanal-Region besonders bekannt?",
+          "options": [
+            "Ein großes Feuchtgebiet",
+            "Eine Polarwüste",
+            "Eine Kette aktiver Vulkane",
+            "Ein arktischer Nadelwald"
+          ],
+          "explanation": "Das Pantanal liegt hauptsächlich in Brasilien und reicht auch nach Bolivien und Paraguay. Es ist eines der größten tropischen Feuchtgebiete der Welt."
+        },
+        "ar": {
+          "question": "بأي نوع من المناظر الطبيعية تشتهر منطقة بانتانال؟",
+          "options": [
+            "أرض رطبة واسعة",
+            "صحراء قطبية",
+            "سلسلة من البراكين النشطة",
+            "غابة صنوبر قطبية"
+          ],
+          "explanation": "تقع بانتانال بشكل رئيسي في البرازيل وتمتد إلى بوليفيا وباراغواي، وهي واحدة من أكبر الأراضي الرطبة الاستوائية في العالم."
+        },
+        "zh-CN": {
+          "question": "潘塔纳尔地区最以哪种地貌而闻名？",
+          "options": [
+            "广阔的湿地",
+            "极地沙漠",
+            "活火山山脉",
+            "北极针叶林"
+          ],
+          "explanation": "潘塔纳尔主要位于巴西，也延伸至玻利维亚和巴拉圭，是世界上最大的热带湿地之一。"
+        }
+      },
+      "correctIndex": 0
+    },
+    {
+      "id": "GEO-010-020",
+      "translations": {
+        "fr": {
+          "question": "Le plateau du Tibet est souvent surnommé comment en raison de son altitude ?",
+          "options": [
+            "Le toit du monde",
+            "Le jardin de l'Afrique",
+            "Le berceau des océans",
+            "Le pays des mille lacs"
+          ],
+          "explanation": "Le plateau du Tibet est souvent appelé le toit du monde car il possède une altitude moyenne très élevée."
+        },
+        "en": {
+          "question": "What is the Tibetan Plateau often called because of its elevation?",
+          "options": [
+            "The Roof of the World",
+            "The Garden of Africa",
+            "The Cradle of the Oceans",
+            "The Land of a Thousand Lakes"
+          ],
+          "explanation": "The Tibetan Plateau is often called the Roof of the World because of its very high average elevation."
+        },
+        "es": {
+          "question": "¿Cómo se conoce a menudo la meseta tibetana debido a su altitud?",
+          "options": [
+            "El techo del mundo",
+            "El jardín de África",
+            "La cuna de los océanos",
+            "La tierra de los mil lagos"
+          ],
+          "explanation": "La meseta tibetana suele llamarse el techo del mundo debido a su elevada altitud media."
+        },
+        "pt": {
+          "question": "Como o Planalto do Tibete é frequentemente chamado devido à sua altitude?",
+          "options": [
+            "O teto do mundo",
+            "O jardim da África",
+            "O berço dos oceanos",
+            "A terra dos mil lagos"
+          ],
+          "explanation": "O Planalto do Tibete é frequentemente chamado de teto do mundo por causa de sua altitude média muito elevada."
+        },
+        "ht": {
+          "question": "Ki non yo souvan bay Plato Tibeten an poutèt wotè li?",
+          "options": [
+            "Do kay mond lan",
+            "Jaden Afrik la",
+            "Bèso oseyan yo",
+            "Peyi mil lak yo"
+          ],
+          "explanation": "Yo souvan rele Plato Tibeten an do kay mond lan paske wotè mwayèn li trè wo."
+        },
+        "de": {
+          "question": "Wie wird das Tibetische Plateau wegen seiner Höhe oft genannt?",
+          "options": [
+            "Dach der Welt",
+            "Garten Afrikas",
+            "Wiege der Ozeane",
+            "Land der tausend Seen"
+          ],
+          "explanation": "Das Tibetische Plateau wird wegen seiner sehr großen durchschnittlichen Höhe oft als Dach der Welt bezeichnet."
+        },
+        "ar": {
+          "question": "بماذا تُلقب هضبة التبت غالبًا بسبب ارتفاعها؟",
+          "options": [
+            "سقف العالم",
+            "حديقة أفريقيا",
+            "مهد المحيطات",
+            "أرض البحيرات الألف"
+          ],
+          "explanation": "تُسمى هضبة التبت غالبًا سقف العالم بسبب ارتفاعها المتوسط الكبير جدًا."
+        },
+        "zh-CN": {
+          "question": "由于海拔很高，青藏高原常被称为什么？",
+          "options": [
+            "世界屋脊",
+            "非洲花园",
+            "海洋的摇篮",
+            "千湖之国"
+          ],
+          "explanation": "青藏高原平均海拔非常高，因此常被称为世界屋脊。"
+        }
+      },
+      "correctIndex": 0
+    }
+  ]
+}

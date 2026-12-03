@@ -1,0 +1,1336 @@
+{
+  "id": "GEO-007",
+  "category": "world",
+  "title": {
+    "fr": "Les îles et les archipels",
+    "en": "Islands and Archipelagos",
+    "es": "Las islas y los archipiélagos",
+    "pt": "As ilhas e os arquipélagos",
+    "ht": "Zile ak achipèl yo",
+    "de": "Inseln und Archipele",
+    "ar": "الجزر والأرخبيلات",
+    "zh-CN": "岛屿与群岛"
+  },
+  "questions": [
+    {
+      "id": "GEO-007-001",
+      "question": {
+        "fr": "Quelle est la plus grande île du monde, en excluant les continents ?",
+        "en": "What is the largest island in the world, excluding continents?",
+        "es": "¿Cuál es la isla más grande del mundo, excluyendo los continentes?",
+        "pt": "Qual é a maior ilha do mundo, excluindo os continentes?",
+        "ht": "Ki pi gwo zile nan mond lan, san nou pa konte kontinan yo?",
+        "de": "Was ist die größte Insel der Welt, wenn Kontinente ausgeschlossen werden?",
+        "ar": "ما أكبر جزيرة في العالم باستثناء القارات؟",
+        "zh-CN": "不包括大陆，世界上最大的岛屿是哪一个？"
+      },
+      "options": [
+        {
+          "fr": "Madagascar",
+          "en": "Madagascar",
+          "es": "Madagascar",
+          "pt": "Madagascar",
+          "ht": "Madagaska",
+          "de": "Madagaskar",
+          "ar": "مدغشقر",
+          "zh-CN": "马达加斯加"
+        },
+        {
+          "fr": "Bornéo",
+          "en": "Borneo",
+          "es": "Borneo",
+          "pt": "Bornéu",
+          "ht": "Bòneyo",
+          "de": "Borneo",
+          "ar": "بورنيو",
+          "zh-CN": "婆罗洲"
+        },
+        {
+          "fr": "Le Groenland",
+          "en": "Greenland",
+          "es": "Groenlandia",
+          "pt": "Groenlândia",
+          "ht": "Grinlann",
+          "de": "Grönland",
+          "ar": "غرينلاند",
+          "zh-CN": "格陵兰岛"
+        },
+        {
+          "fr": "La Nouvelle-Guinée",
+          "en": "New Guinea",
+          "es": "Nueva Guinea",
+          "pt": "Nova Guiné",
+          "ht": "Nouvèl Gine",
+          "de": "Neuguinea",
+          "ar": "غينيا الجديدة",
+          "zh-CN": "新几内亚岛"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "Le Groenland est la plus grande île du monde. Il est souvent considéré séparément de l'Australie, qui est classée comme un continent.",
+        "en": "Greenland is the world's largest island. Australia is classified as a continent rather than an island.",
+        "es": "Groenlandia es la isla más grande del mundo. Australia se clasifica como continente y no como isla.",
+        "pt": "A Groenlândia é a maior ilha do mundo. A Austrália é classificada como continente, não como ilha.",
+        "ht": "Grinlann se pi gwo zile nan mond lan. Yo klase Ostrali kòm yon kontinan, pa kòm yon zile.",
+        "de": "Grönland ist die größte Insel der Welt. Australien wird als Kontinent und nicht als Insel eingestuft.",
+        "ar": "غرينلاند هي أكبر جزيرة في العالم. أما أستراليا فتُصنّف قارة وليست جزيرة.",
+        "zh-CN": "格陵兰岛是世界上最大的岛屿。澳大利亚被归类为大陆，而不是岛屿。"
+      }
+    },
+    {
+      "id": "GEO-007-002",
+      "question": {
+        "fr": "Quel pays possède la grande île de Madagascar ?",
+        "en": "Which country includes the large island of Madagascar?",
+        "es": "¿Qué país incluye la gran isla de Madagascar?",
+        "pt": "Qual país inclui a grande ilha de Madagascar?",
+        "ht": "Nan ki peyi gwo zile Madagaska a ye?",
+        "de": "Zu welchem Land gehört die große Insel Madagaskar?",
+        "ar": "إلى أي دولة تنتمي جزيرة مدغشقر الكبيرة؟",
+        "zh-CN": "马达加斯加岛属于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Le Mozambique",
+          "en": "Mozambique",
+          "es": "Mozambique",
+          "pt": "Moçambique",
+          "ht": "Mozanbik",
+          "de": "Mosambik",
+          "ar": "موزمبيق",
+          "zh-CN": "莫桑比克"
+        },
+        {
+          "fr": "Madagascar",
+          "en": "Madagascar",
+          "es": "Madagascar",
+          "pt": "Madagascar",
+          "ht": "Madagaska",
+          "de": "Madagaskar",
+          "ar": "مدغشقر",
+          "zh-CN": "马达加斯加"
+        },
+        {
+          "fr": "La Tanzanie",
+          "en": "Tanzania",
+          "es": "Tanzania",
+          "pt": "Tanzânia",
+          "ht": "Tanzani",
+          "de": "Tansania",
+          "ar": "تنزانيا",
+          "zh-CN": "坦桑尼亚"
+        },
+        {
+          "fr": "Les Comores",
+          "en": "Comoros",
+          "es": "Comoras",
+          "pt": "Comores",
+          "ht": "Komò",
+          "de": "Komoren",
+          "ar": "جزر القمر",
+          "zh-CN": "科摩罗"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Madagascar est à la fois le nom du pays et celui de sa grande île principale, située dans l'océan Indien.",
+        "en": "Madagascar is both the country's name and the name of its main large island, located in the Indian Ocean.",
+        "es": "Madagascar es tanto el nombre del país como el de su gran isla principal, situada en el océano Índico.",
+        "pt": "Madagascar é tanto o nome do país quanto o de sua grande ilha principal, situada no oceano Índico.",
+        "ht": "Madagaska se non peyi a ak non gwo zile prensipal li a, ki nan oseyan Endyen an.",
+        "de": "Madagaskar ist sowohl der Name des Landes als auch seiner großen Hauptinsel im Indischen Ozean.",
+        "ar": "مدغشقر هو اسم الدولة واسم جزيرتها الرئيسية الكبيرة الواقعة في المحيط الهندي.",
+        "zh-CN": "马达加斯加既是国家的名称，也是其位于印度洋的主要大岛的名称。"
+      }
+    },
+    {
+      "id": "GEO-007-003",
+      "question": {
+        "fr": "Quel océan entoure principalement l'île de Madagascar ?",
+        "en": "Which ocean mainly surrounds the island of Madagascar?",
+        "es": "¿Qué océano rodea principalmente la isla de Madagascar?",
+        "pt": "Qual oceano rodeia principalmente a ilha de Madagascar?",
+        "ht": "Ki oseyan ki antoure zile Madagaska a?",
+        "de": "Welcher Ozean umgibt hauptsächlich die Insel Madagaskar?",
+        "ar": "أي محيط يحيط بجزيرة مدغشقر بشكل رئيسي؟",
+        "zh-CN": "马达加斯加岛主要被哪个大洋环绕？"
+      },
+      "options": [
+        {
+          "fr": "L'océan Atlantique",
+          "en": "The Atlantic Ocean",
+          "es": "El océano Atlántico",
+          "pt": "O oceano Atlântico",
+          "ht": "Oseyan Atlantik la",
+          "de": "Der Atlantische Ozean",
+          "ar": "المحيط الأطلسي",
+          "zh-CN": "大西洋"
+        },
+        {
+          "fr": "L'océan Pacifique",
+          "en": "The Pacific Ocean",
+          "es": "El océano Pacífico",
+          "pt": "O oceano Pacífico",
+          "ht": "Oseyan Pasifik la",
+          "de": "Der Pazifische Ozean",
+          "ar": "المحيط الهادئ",
+          "zh-CN": "太平洋"
+        },
+        {
+          "fr": "L'océan Indien",
+          "en": "The Indian Ocean",
+          "es": "El océano Índico",
+          "pt": "O oceano Índico",
+          "ht": "Oseyan Endyen an",
+          "de": "Der Indische Ozean",
+          "ar": "المحيط الهندي",
+          "zh-CN": "印度洋"
+        },
+        {
+          "fr": "L'océan Arctique",
+          "en": "The Arctic Ocean",
+          "es": "El océano Ártico",
+          "pt": "O oceano Ártico",
+          "ht": "Oseyan Aktik la",
+          "de": "Der Arktische Ozean",
+          "ar": "المحيط المتجمد الشمالي",
+          "zh-CN": "北冰洋"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "Madagascar se trouve dans l'océan Indien, au large de la côte sud-est de l'Afrique.",
+        "en": "Madagascar is in the Indian Ocean, off the southeastern coast of Africa.",
+        "es": "Madagascar se encuentra en el océano Índico, frente a la costa sureste de África.",
+        "pt": "Madagascar fica no oceano Índico, ao largo da costa sudeste da África.",
+        "ht": "Madagaska sitiye nan oseyan Endyen an, toupre kòt sidès Afrik la.",
+        "de": "Madagaskar liegt im Indischen Ozean vor der Südostküste Afrikas.",
+        "ar": "تقع مدغشقر في المحيط الهندي قبالة الساحل الجنوبي الشرقي لأفريقيا.",
+        "zh-CN": "马达加斯加位于印度洋，靠近非洲东南海岸。"
+      }
+    },
+    {
+      "id": "GEO-007-004",
+      "question": {
+        "fr": "Comment appelle-t-on un ensemble de plusieurs îles situées à proximité les unes des autres ?",
+        "en": "What is a group of several islands located near one another called?",
+        "es": "¿Cómo se llama un conjunto de varias islas situadas cerca unas de otras?",
+        "pt": "Como se chama um conjunto de várias ilhas próximas umas das outras?",
+        "ht": "Kijan yo rele yon gwoup plizyè zile ki toupre youn lòt?",
+        "de": "Wie nennt man eine Gruppe mehrerer nahe beieinanderliegender Inseln?",
+        "ar": "ماذا تسمى مجموعة من الجزر المتقاربة؟",
+        "zh-CN": "彼此相邻的一组岛屿叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Une péninsule",
+          "en": "A peninsula",
+          "es": "Una península",
+          "pt": "Uma península",
+          "ht": "Yon penensil",
+          "de": "Eine Halbinsel",
+          "ar": "شبه جزيرة",
+          "zh-CN": "半岛"
+        },
+        {
+          "fr": "Un archipel",
+          "en": "An archipelago",
+          "es": "Un archipiélago",
+          "pt": "Um arquipélago",
+          "ht": "Yon achipèl",
+          "de": "Ein Archipel",
+          "ar": "أرخبيل",
+          "zh-CN": "群岛"
+        },
+        {
+          "fr": "Un plateau",
+          "en": "A plateau",
+          "es": "Una meseta",
+          "pt": "Um planalto",
+          "ht": "Yon plato",
+          "de": "Ein Plateau",
+          "ar": "هضبة",
+          "zh-CN": "高原"
+        },
+        {
+          "fr": "Un détroit",
+          "en": "A strait",
+          "es": "Un estrecho",
+          "pt": "Um estreito",
+          "ht": "Yon kanal lanmè",
+          "de": "Eine Meerenge",
+          "ar": "مضيق",
+          "zh-CN": "海峡"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Un archipel est un groupe d'îles proches les unes des autres, souvent situées dans une même région maritime.",
+        "en": "An archipelago is a group of islands close to one another, often located in the same maritime region.",
+        "es": "Un archipiélago es un conjunto de islas cercanas entre sí, a menudo situadas en una misma región marítima.",
+        "pt": "Um arquipélago é um conjunto de ilhas próximas umas das outras, geralmente situadas na mesma região marítima.",
+        "ht": "Yon achipèl se yon gwoup zile ki toupre youn lòt, souvan nan menm rejyon lanmè a.",
+        "de": "Ein Archipel ist eine Gruppe nahe beieinanderliegender Inseln, die sich häufig in derselben Meeresregion befinden.",
+        "ar": "الأرخبيل مجموعة من الجزر المتقاربة، وغالبًا ما تقع في المنطقة البحرية نفسها.",
+        "zh-CN": "群岛是彼此靠近的一组岛屿，通常位于同一海域。"
+      }
+    },
+    {
+      "id": "GEO-007-005",
+      "question": {
+        "fr": "Quel archipel est constitué de plusieurs milliers d'îles et appartient principalement à la Suède et à la Finlande dans la mer Baltique ?",
+        "en": "Which archipelago consists of thousands of islands and is associated mainly with Sweden and Finland in the Baltic Sea?",
+        "es": "¿Qué archipiélago está formado por miles de islas y se encuentra principalmente entre Suecia y Finlandia en el mar Báltico?",
+        "pt": "Qual arquipélago é formado por milhares de ilhas e está associado principalmente à Suécia e à Finlândia no mar Báltico?",
+        "ht": "Ki achipèl ki gen plizyè milye zile epi ki asosye sitou ak Syèd ak Fenlann nan lanmè Baltik la?",
+        "de": "Welcher Archipel besteht aus Tausenden Inseln und liegt hauptsächlich bei Schweden und Finnland in der Ostsee?",
+        "ar": "أي أرخبيل يتكون من آلاف الجزر ويرتبط أساسًا بالسويد وفنلندا في بحر البلطيق؟",
+        "zh-CN": "哪个群岛由数千座岛屿组成，主要位于波罗的海的瑞典和芬兰附近？"
+      },
+      "options": [
+        {
+          "fr": "L'archipel de Stockholm",
+          "en": "The Stockholm Archipelago",
+          "es": "El archipiélago de Estocolmo",
+          "pt": "O arquipélago de Estocolmo",
+          "ht": "Achipèl Stockholm nan",
+          "de": "Der Stockholmer Schärengarten",
+          "ar": "أرخبيل ستوكهولم",
+          "zh-CN": "斯德哥尔摩群岛"
+        },
+        {
+          "fr": "Les îles Galápagos",
+          "en": "The Galápagos Islands",
+          "es": "Las islas Galápagos",
+          "pt": "As ilhas Galápagos",
+          "ht": "Zile Galapagos yo",
+          "de": "Die Galápagos-Inseln",
+          "ar": "جزر غالاباغوس",
+          "zh-CN": "加拉帕戈斯群岛"
+        },
+        {
+          "fr": "Les îles Canaries",
+          "en": "The Canary Islands",
+          "es": "Las islas Canarias",
+          "pt": "As ilhas Canárias",
+          "ht": "Zile Kanari yo",
+          "de": "Die Kanarischen Inseln",
+          "ar": "جزر الكناري",
+          "zh-CN": "加那利群岛"
+        },
+        {
+          "fr": "Les îles Hawaï",
+          "en": "The Hawaiian Islands",
+          "es": "Las islas Hawái",
+          "pt": "As ilhas do Havaí",
+          "ht": "Zile Awayi yo",
+          "de": "Die Hawaii-Inseln",
+          "ar": "جزر هاواي",
+          "zh-CN": "夏威夷群岛"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'archipel de Stockholm compte des milliers d'îles et d'îlots dans la mer Baltique, près de la capitale suédoise.",
+        "en": "The Stockholm Archipelago contains thousands of islands and islets in the Baltic Sea, near Sweden's capital.",
+        "es": "El archipiélago de Estocolmo cuenta con miles de islas e islotes en el mar Báltico, cerca de la capital sueca.",
+        "pt": "O arquipélago de Estocolmo possui milhares de ilhas e ilhotas no mar Báltico, perto da capital sueca.",
+        "ht": "Achipèl Stockholm nan gen plizyè milye zile ak ti zile nan lanmè Baltik la, toupre kapital Syèd la.",
+        "de": "Der Stockholmer Schärengarten umfasst Tausende Inseln und Inselchen in der Ostsee nahe der schwedischen Hauptstadt.",
+        "ar": "يضم أرخبيل ستوكهولم آلاف الجزر والجزر الصغيرة في بحر البلطيق بالقرب من العاصمة السويدية.",
+        "zh-CN": "斯德哥尔摩群岛位于波罗的海，靠近瑞典首都，由数千座岛屿和小岛组成。"
+      }
+    },
+    {
+      "id": "GEO-007-006",
+      "question": {
+        "fr": "À quel pays appartiennent les îles Galápagos ?",
+        "en": "Which country do the Galápagos Islands belong to?",
+        "es": "¿A qué país pertenecen las islas Galápagos?",
+        "pt": "A qual país pertencem as ilhas Galápagos?",
+        "ht": "Nan ki peyi zile Galapagos yo ye?",
+        "de": "Zu welchem Land gehören die Galápagos-Inseln?",
+        "ar": "إلى أي دولة تتبع جزر غالاباغوس؟",
+        "zh-CN": "加拉帕戈斯群岛属于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Le Pérou",
+          "en": "Peru",
+          "es": "Perú",
+          "pt": "Peru",
+          "ht": "Pewou",
+          "de": "Peru",
+          "ar": "بيرو",
+          "zh-CN": "秘鲁"
+        },
+        {
+          "fr": "L'Équateur",
+          "en": "Ecuador",
+          "es": "Ecuador",
+          "pt": "Equador",
+          "ht": "Ekwatè",
+          "de": "Ecuador",
+          "ar": "الإكوادور",
+          "zh-CN": "厄瓜多尔"
+        },
+        {
+          "fr": "Le Chili",
+          "en": "Chile",
+          "es": "Chile",
+          "pt": "Chile",
+          "ht": "Chili",
+          "de": "Chile",
+          "ar": "تشيلي",
+          "zh-CN": "智利"
+        },
+        {
+          "fr": "La Colombie",
+          "en": "Colombia",
+          "es": "Colombia",
+          "pt": "Colômbia",
+          "ht": "Kolonbi",
+          "de": "Kolumbien",
+          "ar": "كولومبيا",
+          "zh-CN": "哥伦比亚"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les Galápagos sont un archipel de l'Équateur, situé dans l'océan Pacifique. Elles sont célèbres pour leur biodiversité.",
+        "en": "The Galápagos are an Ecuadorian archipelago in the Pacific Ocean. They are famous for their biodiversity.",
+        "es": "Las Galápagos son un archipiélago de Ecuador, situado en el océano Pacífico. Son famosas por su biodiversidad.",
+        "pt": "As Galápagos são um arquipélago do Equador, situado no oceano Pacífico. São famosas por sua biodiversidade.",
+        "ht": "Galapagos yo se yon achipèl Ekwatè ki nan oseyan Pasifik la. Yo renome pou divèsite biyolojik yo.",
+        "de": "Die Galápagos-Inseln gehören zu Ecuador und liegen im Pazifischen Ozean. Sie sind für ihre Artenvielfalt bekannt.",
+        "ar": "جزر غالاباغوس أرخبيل تابع للإكوادور ويقع في المحيط الهادئ، ويشتهر بتنوعه الحيوي.",
+        "zh-CN": "加拉帕戈斯群岛属于厄瓜多尔，位于太平洋，以丰富的生物多样性而闻名。"
+      }
+    },
+    {
+      "id": "GEO-007-007",
+      "question": {
+        "fr": "Quel pays est composé de milliers d'îles et possède notamment les îles de Java, Sumatra et Bali ?",
+        "en": "Which country consists of thousands of islands, including Java, Sumatra and Bali?",
+        "es": "¿Qué país está formado por miles de islas, entre ellas Java, Sumatra y Bali?",
+        "pt": "Qual país é formado por milhares de ilhas, incluindo Java, Sumatra e Bali?",
+        "ht": "Ki peyi ki gen plizyè milye zile, tankou Java, Sumatra ak Bali?",
+        "de": "Welches Land besteht aus Tausenden Inseln, darunter Java, Sumatra und Bali?",
+        "ar": "أي دولة تتكون من آلاف الجزر، ومنها جاوة وسومطرة وبالي؟",
+        "zh-CN": "哪个国家由数千座岛屿组成，其中包括爪哇岛、苏门答腊岛和巴厘岛？"
+      },
+      "options": [
+        {
+          "fr": "Les Philippines",
+          "en": "The Philippines",
+          "es": "Filipinas",
+          "pt": "As Filipinas",
+          "ht": "Filipin yo",
+          "de": "Die Philippinen",
+          "ar": "الفلبين",
+          "zh-CN": "菲律宾"
+        },
+        {
+          "fr": "L'Indonésie",
+          "en": "Indonesia",
+          "es": "Indonesia",
+          "pt": "A Indonésia",
+          "ht": "Endonezi",
+          "de": "Indonesien",
+          "ar": "إندونيسيا",
+          "zh-CN": "印度尼西亚"
+        },
+        {
+          "fr": "Le Japon",
+          "en": "Japan",
+          "es": "Japón",
+          "pt": "O Japão",
+          "ht": "Japon",
+          "de": "Japan",
+          "ar": "اليابان",
+          "zh-CN": "日本"
+        },
+        {
+          "fr": "La Nouvelle-Zélande",
+          "en": "New Zealand",
+          "es": "Nueva Zelanda",
+          "pt": "A Nova Zelândia",
+          "ht": "Nouvèl Zelann",
+          "de": "Neuseeland",
+          "ar": "نيوزيلندا",
+          "zh-CN": "新西兰"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'Indonésie est un vaste pays-archipel d'Asie du Sud-Est. Java, Sumatra et Bali font partie de ses îles les plus connues.",
+        "en": "Indonesia is a large island country in Southeast Asia. Java, Sumatra and Bali are among its best-known islands.",
+        "es": "Indonesia es un extenso país archipelágico del sudeste asiático. Java, Sumatra y Bali están entre sus islas más conocidas.",
+        "pt": "A Indonésia é um grande país-arquipélago do Sudeste Asiático. Java, Sumatra e Bali estão entre suas ilhas mais conhecidas.",
+        "ht": "Endonezi se yon gwo peyi-achipèl nan Azi Sidès. Java, Sumatra ak Bali se kèk nan zile li yo ki pi popilè.",
+        "de": "Indonesien ist ein großer Inselstaat in Südostasien. Java, Sumatra und Bali gehören zu seinen bekanntesten Inseln.",
+        "ar": "إندونيسيا دولة أرخبيلية كبيرة في جنوب شرق آسيا، ومن أشهر جزرها جاوة وسومطرة وبالي.",
+        "zh-CN": "印度尼西亚是东南亚的一个大型群岛国家，爪哇岛、苏门答腊岛和巴厘岛都是其著名岛屿。"
+      }
+    },
+    {
+      "id": "GEO-007-008",
+      "question": {
+        "fr": "Quel archipel de l'océan Pacifique est célèbre pour ses volcans et ses plages tropicales ?",
+        "en": "Which Pacific Ocean archipelago is famous for its volcanoes and tropical beaches?",
+        "es": "¿Qué archipiélago del océano Pacífico es famoso por sus volcanes y playas tropicales?",
+        "pt": "Qual arquipélago do oceano Pacífico é famoso por seus vulcões e praias tropicais?",
+        "ht": "Ki achipèl nan oseyan Pasifik la ki renome pou vòlkan ak plaj twopikal li yo?",
+        "de": "Welcher Archipel im Pazifischen Ozean ist für seine Vulkane und tropischen Strände bekannt?",
+        "ar": "أي أرخبيل في المحيط الهادئ يشتهر ببراكينه وشواطئه الاستوائية؟",
+        "zh-CN": "太平洋上的哪个群岛以火山和热带海滩闻名？"
+      },
+      "options": [
+        {
+          "fr": "Les îles Hawaï",
+          "en": "The Hawaiian Islands",
+          "es": "Las islas Hawái",
+          "pt": "As ilhas do Havaí",
+          "ht": "Zile Awayi yo",
+          "de": "Die Hawaii-Inseln",
+          "ar": "جزر هاواي",
+          "zh-CN": "夏威夷群岛"
+        },
+        {
+          "fr": "Les îles Féroé",
+          "en": "The Faroe Islands",
+          "es": "Las islas Feroe",
+          "pt": "As ilhas Faroé",
+          "ht": "Zile Faroe yo",
+          "de": "Die Färöer",
+          "ar": "جزر فارو",
+          "zh-CN": "法罗群岛"
+        },
+        {
+          "fr": "Les îles Aléoutiennes",
+          "en": "The Aleutian Islands",
+          "es": "Las islas Aleutianas",
+          "pt": "As ilhas Aleutas",
+          "ht": "Zile Aleutyèn yo",
+          "de": "Die Aleuten",
+          "ar": "جزر ألوتيان",
+          "zh-CN": "阿留申群岛"
+        },
+        {
+          "fr": "Les îles Orcades",
+          "en": "The Orkney Islands",
+          "es": "Las islas Orcadas",
+          "pt": "As ilhas Órcades",
+          "ht": "Zile Òkad yo",
+          "de": "Die Orkney-Inseln",
+          "ar": "جزر أوركني",
+          "zh-CN": "奥克尼群岛"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Hawaï est un archipel volcanique du Pacifique central, connu pour ses paysages volcaniques et ses plages.",
+        "en": "Hawaii is a volcanic archipelago in the central Pacific, known for its volcanic landscapes and beaches.",
+        "es": "Hawái es un archipiélago volcánico del Pacífico central, conocido por sus paisajes volcánicos y sus playas.",
+        "pt": "O Havaí é um arquipélago vulcânico no Pacífico central, conhecido por suas paisagens vulcânicas e praias.",
+        "ht": "Awayi se yon achipèl vòlkanik nan mitan Pasifik la, ki renome pou peyizaj vòlkanik ak plaj li yo.",
+        "de": "Hawaii ist ein vulkanischer Archipel im zentralen Pazifik, bekannt für seine Vulkanlandschaften und Strände.",
+        "ar": "هاواي أرخبيل بركاني في وسط المحيط الهادئ، ويشتهر بمناظره البركانية وشواطئه.",
+        "zh-CN": "夏威夷是位于太平洋中部的火山群岛，以火山景观和海滩闻名。"
+      }
+    },
+    {
+      "id": "GEO-007-009",
+      "question": {
+        "fr": "Quelle île est partagée entre Haïti et la République dominicaine ?",
+        "en": "Which island is shared by Haiti and the Dominican Republic?",
+        "es": "¿Qué isla comparten Haití y la República Dominicana?",
+        "pt": "Qual ilha é compartilhada pelo Haiti e pela República Dominicana?",
+        "ht": "Ki zile Ayiti ak Repiblik Dominikèn pataje?",
+        "de": "Welche Insel teilen sich Haiti und die Dominikanische Republik?",
+        "ar": "ما الجزيرة التي تتقاسمها هايتي وجمهورية الدومينيكان؟",
+        "zh-CN": "海地和多米尼加共和国共同位于哪座岛屿上？"
+      },
+      "options": [
+        {
+          "fr": "Cuba",
+          "en": "Cuba",
+          "es": "Cuba",
+          "pt": "Cuba",
+          "ht": "Kiba",
+          "de": "Kuba",
+          "ar": "كوبا",
+          "zh-CN": "古巴"
+        },
+        {
+          "fr": "La Jamaïque",
+          "en": "Jamaica",
+          "es": "Jamaica",
+          "pt": "A Jamaica",
+          "ht": "Jamayik",
+          "de": "Jamaika",
+          "ar": "جامايكا",
+          "zh-CN": "牙买加"
+        },
+        {
+          "fr": "Hispaniola (Haïti)",
+          "en": "Hispaniola",
+          "es": "La Española",
+          "pt": "Hispaniola",
+          "ht": "Ispanyola",
+          "de": "Hispaniola",
+          "ar": "هيسبانيولا",
+          "zh-CN": "伊斯帕尼奥拉岛"
+        },
+        {
+          "fr": "Porto Rico",
+          "en": "Puerto Rico",
+          "es": "Puerto Rico",
+          "pt": "Porto Rico",
+          "ht": "Pòtoriko",
+          "de": "Puerto Rico",
+          "ar": "بورتوريكو",
+          "zh-CN": "波多黎各"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "L'île d'Hispaniola, appelée aussi Haïti dans certains contextes historiques, est partagée entre Haïti à l'ouest et la République dominicaine à l'est.",
+        "en": "The island of Hispaniola is shared by Haiti in the west and the Dominican Republic in the east.",
+        "es": "La isla La Española está compartida por Haití al oeste y la República Dominicana al este.",
+        "pt": "A ilha de Hispaniola é compartilhada pelo Haiti, a oeste, e pela República Dominicana, a leste.",
+        "ht": "Zile Ispanyola a separe ant Ayiti nan lwès ak Repiblik Dominikèn nan lès.",
+        "de": "Die Insel Hispaniola wird im Westen von Haiti und im Osten von der Dominikanischen Republik geteilt.",
+        "ar": "تتقاسم جزيرة هيسبانيولا هايتي في الغرب وجمهورية الدومينيكان في الشرق.",
+        "zh-CN": "伊斯帕尼奥拉岛西部属于海地，东部属于多米尼加共和国。"
+      }
+    },
+    {
+      "id": "GEO-007-010",
+      "question": {
+        "fr": "Quel détroit sépare principalement l'île de Cuba de la Floride ?",
+        "en": "Which strait mainly separates Cuba from Florida?",
+        "es": "¿Qué estrecho separa principalmente la isla de Cuba de Florida?",
+        "pt": "Qual estreito separa principalmente a ilha de Cuba da Flórida?",
+        "ht": "Ki kanal lanmè ki separe zile Kiba ak Florid?",
+        "de": "Welche Meerenge trennt Kuba hauptsächlich von Florida?",
+        "ar": "أي مضيق يفصل جزيرة كوبا عن فلوريدا بشكل رئيسي؟",
+        "zh-CN": "哪个海峡主要将古巴岛与佛罗里达州分隔开？"
+      },
+      "options": [
+        {
+          "fr": "Le détroit de Béring",
+          "en": "The Bering Strait",
+          "es": "El estrecho de Bering",
+          "pt": "O estreito de Bering",
+          "ht": "Kanal Bering nan",
+          "de": "Die Beringstraße",
+          "ar": "مضيق بيرينغ",
+          "zh-CN": "白令海峡"
+        },
+        {
+          "fr": "Le détroit de Floride",
+          "en": "The Straits of Florida",
+          "es": "El estrecho de Florida",
+          "pt": "O estreito da Flórida",
+          "ht": "Kanal Florid la",
+          "de": "Die Floridastraße",
+          "ar": "مضيق فلوريدا",
+          "zh-CN": "佛罗里达海峡"
+        },
+        {
+          "fr": "Le détroit de Gibraltar",
+          "en": "The Strait of Gibraltar",
+          "es": "El estrecho de Gibraltar",
+          "pt": "O estreito de Gibraltar",
+          "ht": "Kanal Gibraltar la",
+          "de": "Die Straße von Gibraltar",
+          "ar": "مضيق جبل طارق",
+          "zh-CN": "直布罗陀海峡"
+        },
+        {
+          "fr": "Le détroit de Malacca",
+          "en": "The Strait of Malacca",
+          "es": "El estrecho de Malaca",
+          "pt": "O estreito de Malaca",
+          "ht": "Kanal Malaka a",
+          "de": "Die Straße von Malakka",
+          "ar": "مضيق ملقا",
+          "zh-CN": "马六甲海峡"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le détroit de Floride se trouve entre la Floride et Cuba, reliant le golfe du Mexique à l'océan Atlantique.",
+        "en": "The Straits of Florida lie between Florida and Cuba, connecting the Gulf of Mexico to the Atlantic Ocean.",
+        "es": "El estrecho de Florida se encuentra entre Florida y Cuba y conecta el golfo de México con el océano Atlántico.",
+        "pt": "O estreito da Flórida fica entre a Flórida e Cuba e liga o golfo do México ao oceano Atlântico.",
+        "ht": "Kanal Florid la sitiye ant Florid ak Kiba, epi li konekte Gòlf Meksik la ak oseyan Atlantik la.",
+        "de": "Die Floridastraße liegt zwischen Florida und Kuba und verbindet den Golf von Mexiko mit dem Atlantik.",
+        "ar": "يقع مضيق فلوريدا بين فلوريدا وكوبا، ويربط خليج المكسيك بالمحيط الأطلسي.",
+        "zh-CN": "佛罗里达海峡位于佛罗里达州和古巴之间，连接墨西哥湾与大西洋。"
+      }
+    },
+    {
+      "id": "GEO-007-011",
+      "question": {
+        "fr": "Quel archipel japonais se trouve dans l'océan Pacifique, à l'est du continent asiatique ?",
+        "en": "Which Japanese archipelago lies in the Pacific Ocean, east of mainland Asia?",
+        "es": "¿Qué archipiélago japonés se encuentra en el océano Pacífico, al este del continente asiático?",
+        "pt": "Qual arquipélago japonês fica no oceano Pacífico, a leste do continente asiático?",
+        "ht": "Ki achipèl Japonè ki nan oseyan Pasifik la, nan lès kontinan Azi a?",
+        "de": "Welcher japanische Archipel liegt im Pazifischen Ozean östlich des asiatischen Festlands?",
+        "ar": "أي أرخبيل ياباني يقع في المحيط الهادئ شرق البر الآسيوي؟",
+        "zh-CN": "哪个日本群岛位于太平洋，处于亚洲大陆以东？"
+      },
+      "options": [
+        {
+          "fr": "L'archipel japonais",
+          "en": "The Japanese Archipelago",
+          "es": "El archipiélago japonés",
+          "pt": "O arquipélago japonês",
+          "ht": "Achipèl Japonè a",
+          "de": "Der Japanische Archipel",
+          "ar": "الأرخبيل الياباني",
+          "zh-CN": "日本群岛"
+        },
+        {
+          "fr": "Les Antilles",
+          "en": "The Antilles",
+          "es": "Las Antillas",
+          "pt": "As Antilhas",
+          "ht": "Antiy yo",
+          "de": "Die Antillen",
+          "ar": "جزر الأنتيل",
+          "zh-CN": "安的列斯群岛"
+        },
+        {
+          "fr": "Les Maldives",
+          "en": "The Maldives",
+          "es": "Las Maldivas",
+          "pt": "As Maldivas",
+          "ht": "Maldiv yo",
+          "de": "Die Malediven",
+          "ar": "المالديف",
+          "zh-CN": "马尔代夫"
+        },
+        {
+          "fr": "Les Açores",
+          "en": "The Azores",
+          "es": "Las Azores",
+          "pt": "Os Açores",
+          "ht": "Azò yo",
+          "de": "Die Azoren",
+          "ar": "جزر الأزور",
+          "zh-CN": "亚速尔群岛"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Japon est un archipel d'Asie de l'Est composé de plusieurs milliers d'îles, dont Honshū, Hokkaidō, Kyūshū et Shikoku.",
+        "en": "Japan is an East Asian archipelago made up of thousands of islands, including Honshu, Hokkaido, Kyushu and Shikoku.",
+        "es": "Japón es un archipiélago de Asia oriental formado por miles de islas, entre ellas Honshu, Hokkaido, Kyushu y Shikoku.",
+        "pt": "O Japão é um arquipélago do leste da Ásia formado por milhares de ilhas, incluindo Honshu, Hokkaido, Kyushu e Shikoku.",
+        "ht": "Japon se yon achipèl nan Azi de Lès ki gen plizyè milye zile, tankou Honshu, Hokkaido, Kyushu ak Shikoku.",
+        "de": "Japan ist ein ostasiatischer Archipel aus Tausenden Inseln, darunter Honshu, Hokkaido, Kyushu und Shikoku.",
+        "ar": "اليابان أرخبيل في شرق آسيا يتكون من آلاف الجزر، ومنها هونشو وهوكايدو وكيوشو وشيكوكو.",
+        "zh-CN": "日本是东亚的群岛国家，由数千座岛屿组成，包括本州、北海道、九州和四国。"
+      }
+    },
+    {
+      "id": "GEO-007-012",
+      "question": {
+        "fr": "Quel archipel de l'océan Indien est célèbre pour ses atolls et ses plages ?",
+        "en": "Which Indian Ocean archipelago is famous for its atolls and beaches?",
+        "es": "¿Qué archipiélago del océano Índico es famoso por sus atolones y playas?",
+        "pt": "Qual arquipélago do oceano Índico é famoso por seus atóis e praias?",
+        "ht": "Ki achipèl nan oseyan Endyen an ki renome pou atol ak plaj li yo?",
+        "de": "Welcher Archipel im Indischen Ozean ist für seine Atolle und Strände bekannt?",
+        "ar": "أي أرخبيل في المحيط الهندي يشتهر بجزره المرجانية وشواطئه؟",
+        "zh-CN": "印度洋上的哪个群岛以环礁和海滩闻名？"
+      },
+      "options": [
+        {
+          "fr": "Les Maldives",
+          "en": "The Maldives",
+          "es": "Las Maldivas",
+          "pt": "As Maldivas",
+          "ht": "Maldiv yo",
+          "de": "Die Malediven",
+          "ar": "جزر المالديف",
+          "zh-CN": "马尔代夫"
+        },
+        {
+          "fr": "Les îles Féroé",
+          "en": "The Faroe Islands",
+          "es": "Las islas Feroe",
+          "pt": "As ilhas Faroé",
+          "ht": "Zile Faroe yo",
+          "de": "Die Färöer",
+          "ar": "جزر فارو",
+          "zh-CN": "法罗群岛"
+        },
+        {
+          "fr": "Les îles Aléoutiennes",
+          "en": "The Aleutian Islands",
+          "es": "Las islas Aleutianas",
+          "pt": "As ilhas Aleutas",
+          "ht": "Zile Aleutyèn yo",
+          "de": "Die Aleuten",
+          "ar": "جزر ألوتيان",
+          "zh-CN": "阿留申群岛"
+        },
+        {
+          "fr": "Les îles Shetland",
+          "en": "The Shetland Islands",
+          "es": "Las islas Shetland",
+          "pt": "As ilhas Shetland",
+          "ht": "Zile Shetland yo",
+          "de": "Die Shetlandinseln",
+          "ar": "جزر شتلاند",
+          "zh-CN": "设得兰群岛"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les Maldives forment un pays insulaire composé de nombreux atolls dans l'océan Indien, au sud-ouest de l'Inde.",
+        "en": "The Maldives are an island country made up of many atolls in the Indian Ocean, southwest of India.",
+        "es": "Las Maldivas son un país insular formado por numerosos atolones en el océano Índico, al suroeste de India.",
+        "pt": "As Maldivas são um país insular formado por numerosos atóis no oceano Índico, a sudoeste da Índia.",
+        "ht": "Maldiv yo se yon peyi zile ki gen anpil atol nan oseyan Endyen an, nan sidwès peyi End.",
+        "de": "Die Malediven sind ein Inselstaat mit zahlreichen Atollen im Indischen Ozean südwestlich von Indien.",
+        "ar": "المالديف دولة جزرية تتكون من العديد من الجزر المرجانية في المحيط الهندي جنوب غرب الهند.",
+        "zh-CN": "马尔代夫是印度洋上的岛国，由许多环礁组成，位于印度西南方向。"
+      }
+    },
+    {
+      "id": "GEO-007-013",
+      "question": {
+        "fr": "Quelle île méditerranéenne est partagée entre la France et l'Italie ?",
+        "en": "Which Mediterranean island is shared by France and Italy?",
+        "es": "¿Qué isla mediterránea comparten Francia e Italia?",
+        "pt": "Qual ilha do Mediterrâneo é compartilhada pela França e pela Itália?",
+        "ht": "Ki zile nan lanmè Mediterane a ki gen lyen ak Lafrans ak Itali?",
+        "de": "Welche Mittelmeerinsel ist zwischen Frankreich und Italien geteilt?",
+        "ar": "أي جزيرة في البحر المتوسط ترتبط بفرنسا وإيطاليا؟",
+        "zh-CN": "哪座地中海岛屿与法国和意大利有关？"
+      },
+      "options": [
+        {
+          "fr": "La Corse",
+          "en": "Corsica",
+          "es": "Córcega",
+          "pt": "Córsega",
+          "ht": "Kòrs",
+          "de": "Korsika",
+          "ar": "كورسيكا",
+          "zh-CN": "科西嘉岛"
+        },
+        {
+          "fr": "La Sardaigne",
+          "en": "Sardinia",
+          "es": "Cerdeña",
+          "pt": "Sardenha",
+          "ht": "Sadin",
+          "de": "Sardinien",
+          "ar": "سردينيا",
+          "zh-CN": "撒丁岛"
+        },
+        {
+          "fr": "La Sicile",
+          "en": "Sicily",
+          "es": "Sicilia",
+          "pt": "Sicília",
+          "ht": "Sisili",
+          "de": "Sizilien",
+          "ar": "صقلية",
+          "zh-CN": "西西里岛"
+        },
+        {
+          "fr": "Malte",
+          "en": "Malta",
+          "es": "Malta",
+          "pt": "Malta",
+          "ht": "Malta",
+          "de": "Malta",
+          "ar": "مالطا",
+          "zh-CN": "马耳他"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La Sardaigne appartient à l'Italie. La Corse appartient à la France ; la question ne doit donc pas confondre ces deux îles voisines.",
+        "en": "Sardinia belongs to Italy. Corsica belongs to France, so these two neighboring islands should not be confused.",
+        "es": "Cerdeña pertenece a Italia. Córcega pertenece a Francia, por lo que no deben confundirse estas dos islas vecinas.",
+        "pt": "A Sardenha pertence à Itália. A Córsega pertence à França, por isso essas duas ilhas vizinhas não devem ser confundidas.",
+        "ht": "Sadin fè pati Itali. Kòrs fè pati Lafrans; se poutèt sa, nou pa dwe konfonn de zile vwazen sa yo.",
+        "de": "Sardinien gehört zu Italien. Korsika gehört zu Frankreich; diese beiden benachbarten Inseln dürfen nicht verwechselt werden.",
+        "ar": "سردينيا تتبع إيطاليا، أما كورسيكا فتتبع فرنسا؛ لذلك يجب عدم الخلط بين هاتين الجزيرتين المتجاورتين.",
+        "zh-CN": "撒丁岛属于意大利，科西嘉岛属于法国，因此不能混淆这两座相邻岛屿。"
+      }
+    },
+    {
+      "id": "GEO-007-014",
+      "question": {
+        "fr": "Quel archipel espagnol se trouve dans l'océan Atlantique, au large de la côte nord-ouest de l'Afrique ?",
+        "en": "Which Spanish archipelago lies in the Atlantic Ocean off the northwest coast of Africa?",
+        "es": "¿Qué archipiélago español se encuentra en el océano Atlántico, frente a la costa noroeste de África?",
+        "pt": "Qual arquipélago espanhol fica no oceano Atlântico, próximo à costa noroeste da África?",
+        "ht": "Ki achipèl panyòl ki nan oseyan Atlantik la, toupre kòt nòdwès Afrik la?",
+        "de": "Welcher spanische Archipel liegt im Atlantik vor der Nordwestküste Afrikas?",
+        "ar": "أي أرخبيل إسباني يقع في المحيط الأطلسي قبالة الساحل الشمالي الغربي لأفريقيا؟",
+        "zh-CN": "哪个西班牙群岛位于大西洋，靠近非洲西北海岸？"
+      },
+      "options": [
+        {
+          "fr": "Les îles Canaries",
+          "en": "The Canary Islands",
+          "es": "Las islas Canarias",
+          "pt": "As ilhas Canárias",
+          "ht": "Zile Kanari yo",
+          "de": "Die Kanarischen Inseln",
+          "ar": "جزر الكناري",
+          "zh-CN": "加那利群岛"
+        },
+        {
+          "fr": "Les îles Maldives",
+          "en": "The Maldives",
+          "es": "Las Maldivas",
+          "pt": "As Maldivas",
+          "ht": "Maldiv yo",
+          "de": "Die Malediven",
+          "ar": "جزر المالديف",
+          "zh-CN": "马尔代夫"
+        },
+        {
+          "fr": "Les îles Galápagos",
+          "en": "The Galápagos Islands",
+          "es": "Las islas Galápagos",
+          "pt": "As ilhas Galápagos",
+          "ht": "Zile Galapagos yo",
+          "de": "Die Galápagos-Inseln",
+          "ar": "جزر غالاباغوس",
+          "zh-CN": "加拉帕戈斯群岛"
+        },
+        {
+          "fr": "Les îles Fidji",
+          "en": "The Fiji Islands",
+          "es": "Las islas Fiyi",
+          "pt": "As ilhas Fiji",
+          "ht": "Zile Fidji yo",
+          "de": "Die Fidschi-Inseln",
+          "ar": "جزر فيجي",
+          "zh-CN": "斐济群岛"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les Canaries sont un archipel espagnol de l'Atlantique, situé au large du nord-ouest de l'Afrique.",
+        "en": "The Canary Islands are a Spanish Atlantic archipelago located off the northwest coast of Africa.",
+        "es": "Las Canarias son un archipiélago español del Atlántico situado frente al noroeste de África.",
+        "pt": "As Canárias são um arquipélago espanhol no Atlântico, situado próximo ao noroeste da África.",
+        "ht": "Zile Kanari yo se yon achipèl panyòl nan Atlantik la, toupre nòdwès Afrik.",
+        "de": "Die Kanarischen Inseln sind ein spanischer Archipel im Atlantik vor der Nordwestküste Afrikas.",
+        "ar": "جزر الكناري أرخبيل إسباني في المحيط الأطلسي قبالة الساحل الشمالي الغربي لأفريقيا.",
+        "zh-CN": "加那利群岛是西班牙在大西洋上的群岛，位于非洲西北海岸附近。"
+      }
+    },
+    {
+      "id": "GEO-007-015",
+      "question": {
+        "fr": "Quel pays insulaire est situé au sud-est de l'Australie et comprend deux grandes îles principales ?",
+        "en": "Which island country lies southeast of Australia and includes two main large islands?",
+        "es": "¿Qué país insular está situado al sureste de Australia y comprende dos grandes islas principales?",
+        "pt": "Qual país insular fica a sudeste da Austrália e inclui duas grandes ilhas principais?",
+        "ht": "Ki peyi zile ki nan sidès Ostrali epi ki gen de gwo zile prensipal?",
+        "de": "Welcher Inselstaat liegt südöstlich von Australien und besteht hauptsächlich aus zwei großen Inseln?",
+        "ar": "ما الدولة الجزرية الواقعة جنوب شرق أستراليا والتي تضم جزيرتين رئيسيتين كبيرتين؟",
+        "zh-CN": "哪个岛国位于澳大利亚东南方，主要由两座大岛组成？"
+      },
+      "options": [
+        {
+          "fr": "La Nouvelle-Zélande",
+          "en": "New Zealand",
+          "es": "Nueva Zelanda",
+          "pt": "A Nova Zelândia",
+          "ht": "Nouvèl Zelann",
+          "de": "Neuseeland",
+          "ar": "نيوزيلندا",
+          "zh-CN": "新西兰"
+        },
+        {
+          "fr": "L'Islande",
+          "en": "Iceland",
+          "es": "Islandia",
+          "pt": "A Islândia",
+          "ht": "Islann",
+          "de": "Island",
+          "ar": "آيسلندا",
+          "zh-CN": "冰岛"
+        },
+        {
+          "fr": "Cuba",
+          "en": "Cuba",
+          "es": "Cuba",
+          "pt": "Cuba",
+          "ht": "Kiba",
+          "de": "Kuba",
+          "ar": "كوبا",
+          "zh-CN": "古巴"
+        },
+        {
+          "fr": "Sri Lanka",
+          "en": "Sri Lanka",
+          "es": "Sri Lanka",
+          "pt": "Sri Lanka",
+          "ht": "Sri Lanka",
+          "de": "Sri Lanka",
+          "ar": "سريلانكا",
+          "zh-CN": "斯里兰卡"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La Nouvelle-Zélande est principalement composée de l'île du Nord et de l'île du Sud, ainsi que de nombreuses îles plus petites.",
+        "en": "New Zealand is mainly made up of the North Island and South Island, along with many smaller islands.",
+        "es": "Nueva Zelanda está formada principalmente por la Isla Norte y la Isla Sur, además de muchas islas más pequeñas.",
+        "pt": "A Nova Zelândia é formada principalmente pela Ilha do Norte e pela Ilha do Sul, além de muitas ilhas menores.",
+        "ht": "Nouvèl Zelann gen de gwo zile prensipal: Zile Nò a ak Zile Sid la, ansanm ak anpil lòt ti zile.",
+        "de": "Neuseeland besteht hauptsächlich aus der Nordinsel und der Südinsel sowie zahlreichen kleineren Inseln.",
+        "ar": "تتكون نيوزيلندا أساسًا من الجزيرة الشمالية والجزيرة الجنوبية، إضافة إلى العديد من الجزر الأصغر.",
+        "zh-CN": "新西兰主要由北岛和南岛组成，此外还有许多较小的岛屿。"
+      }
+    },
+    {
+      "id": "GEO-007-016",
+      "question": {
+        "fr": "Quel archipel de l'océan Pacifique est constitué de nombreuses îles volcaniques et coralliennes au nord-est de l'Australie ?",
+        "en": "Which Pacific archipelago consists of many volcanic and coral islands northeast of Australia?",
+        "es": "¿Qué archipiélago del Pacífico está formado por numerosas islas volcánicas y coralinas al noreste de Australia?",
+        "pt": "Qual arquipélago do Pacífico é formado por muitas ilhas vulcânicas e de coral a nordeste da Austrália?",
+        "ht": "Ki achipèl nan Pasifik la ki gen anpil zile vòlkanik ak zile koray nan nòdwès Ostrali?",
+        "de": "Welcher Archipel im Pazifik besteht aus vielen Vulkan- und Koralleninseln nordöstlich von Australien?",
+        "ar": "أي أرخبيل في المحيط الهادئ يتكون من جزر بركانية ومرجانية كثيرة شمال شرق أستراليا؟",
+        "zh-CN": "太平洋上哪个群岛由许多火山岛和珊瑚岛组成，位于澳大利亚东北方？"
+      },
+      "options": [
+        {
+          "fr": "Les îles Salomon",
+          "en": "The Solomon Islands",
+          "es": "Las islas Salomón",
+          "pt": "As ilhas Salomão",
+          "ht": "Zile Salomon yo",
+          "de": "Die Salomonen",
+          "ar": "جزر سليمان",
+          "zh-CN": "所罗门群岛"
+        },
+        {
+          "fr": "Les îles Féroé",
+          "en": "The Faroe Islands",
+          "es": "Las islas Feroe",
+          "pt": "As ilhas Faroé",
+          "ht": "Zile Faroe yo",
+          "de": "Die Färöer",
+          "ar": "جزر فارو",
+          "zh-CN": "法罗群岛"
+        },
+        {
+          "fr": "Les îles Canaries",
+          "en": "The Canary Islands",
+          "es": "Las islas Canarias",
+          "pt": "As ilhas Canárias",
+          "ht": "Zile Kanari yo",
+          "de": "Die Kanarischen Inseln",
+          "ar": "جزر الكناري",
+          "zh-CN": "加那利群岛"
+        },
+        {
+          "fr": "Les îles Orcades",
+          "en": "The Orkney Islands",
+          "es": "Las islas Orcadas",
+          "pt": "As ilhas Órcades",
+          "ht": "Zile Òkad yo",
+          "de": "Die Orkney-Inseln",
+          "ar": "جزر أوركني",
+          "zh-CN": "奥克尼群岛"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les îles Salomon forment un pays-archipel du Pacifique Sud, au nord-est de l'Australie.",
+        "en": "The Solomon Islands form an island country in the South Pacific, northeast of Australia.",
+        "es": "Las islas Salomón forman un país archipiélago del Pacífico Sur, al noreste de Australia.",
+        "pt": "As ilhas Salomão formam um país-arquipélago no Pacífico Sul, a nordeste da Austrália.",
+        "ht": "Zile Salomon yo fòme yon peyi-achipèl nan sid Pasifik la, nan nòdwès Ostrali.",
+        "de": "Die Salomonen bilden einen Inselstaat im Südpazifik nordöstlich von Australien.",
+        "ar": "تشكل جزر سليمان دولة أرخبيلية في جنوب المحيط الهادئ شمال شرق أستراليا.",
+        "zh-CN": "所罗门群岛是位于南太平洋、澳大利亚东北方的群岛国家。"
+      }
+    },
+    {
+      "id": "GEO-007-017",
+      "question": {
+        "fr": "Quel archipel se trouve au large de la côte sud-ouest de l'Équateur et a inspiré des observations importantes sur l'évolution des espèces ?",
+        "en": "Which archipelago lies off Ecuador's coast and inspired important observations about the evolution of species?",
+        "es": "¿Qué archipiélago está frente a la costa de Ecuador e inspiró importantes observaciones sobre la evolución de las especies?",
+        "pt": "Qual arquipélago fica ao largo da costa do Equador e inspirou observações importantes sobre a evolução das espécies?",
+        "ht": "Ki achipèl ki toupre kòt Ekwatè epi ki te enspire obsèvasyon enpòtan sou evolisyon espès yo?",
+        "de": "Welcher Archipel liegt vor der Küste Ecuadors und inspirierte wichtige Beobachtungen zur Evolution der Arten?",
+        "ar": "أي أرخبيل يقع قبالة ساحل الإكوادور وألهم ملاحظات مهمة حول تطور الأنواع؟",
+        "zh-CN": "哪个群岛位于厄瓜多尔海岸附近，并启发了关于物种进化的重要观察？"
+      },
+      "options": [
+        {
+          "fr": "Les îles Galápagos",
+          "en": "The Galápagos Islands",
+          "es": "Las islas Galápagos",
+          "pt": "As ilhas Galápagos",
+          "ht": "Zile Galapagos yo",
+          "de": "Die Galápagos-Inseln",
+          "ar": "جزر غالاباغوس",
+          "zh-CN": "加拉帕戈斯群岛"
+        },
+        {
+          "fr": "Les îles Maldives",
+          "en": "The Maldives",
+          "es": "Las Maldivas",
+          "pt": "As Maldivas",
+          "ht": "Maldiv yo",
+          "de": "Die Malediven",
+          "ar": "جزر المالديف",
+          "zh-CN": "马尔代夫"
+        },
+        {
+          "fr": "Les îles Canaries",
+          "en": "The Canary Islands",
+          "es": "Las islas Canarias",
+          "pt": "As ilhas Canárias",
+          "ht": "Zile Kanari yo",
+          "de": "Die Kanarischen Inseln",
+          "ar": "جزر الكناري",
+          "zh-CN": "加那利群岛"
+        },
+        {
+          "fr": "Les îles Fidji",
+          "en": "The Fiji Islands",
+          "es": "Las islas Fiyi",
+          "pt": "As ilhas Fiji",
+          "ht": "Zile Fidji yo",
+          "de": "Die Fidschi-Inseln",
+          "ar": "جزر فيجي",
+          "zh-CN": "斐济群岛"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Charles Darwin a étudié les espèces des Galápagos au XIXe siècle. Ses observations ont contribué au développement de sa théorie de l'évolution.",
+        "en": "Charles Darwin studied species in the Galápagos in the 19th century. His observations contributed to the development of his theory of evolution.",
+        "es": "Charles Darwin estudió las especies de las Galápagos en el siglo XIX. Sus observaciones contribuyeron al desarrollo de su teoría de la evolución.",
+        "pt": "Charles Darwin estudou espécies das Galápagos no século XIX. Suas observações contribuíram para o desenvolvimento de sua teoria da evolução.",
+        "ht": "Charles Darwin te etidye espès Galapagos yo nan 19yèm syèk la. Obsèvasyon li yo te kontribye nan devlopman teyori evolisyon li.",
+        "de": "Charles Darwin untersuchte im 19. Jahrhundert Arten auf den Galápagos-Inseln. Seine Beobachtungen trugen zur Entwicklung seiner Evolutionstheorie bei.",
+        "ar": "درس تشارلز داروين الأنواع في جزر غالاباغوس في القرن التاسع عشر، وأسهمت ملاحظاته في تطوير نظريته عن التطور.",
+        "zh-CN": "查尔斯·达尔文在19世纪研究了加拉帕戈斯群岛的物种，他的观察促进了进化理论的发展。"
+      }
+    },
+    {
+      "id": "GEO-007-018",
+      "question": {
+        "fr": "Quel archipel est situé dans la mer des Caraïbes et comprend notamment Cuba, la Jamaïque et Hispaniola ?",
+        "en": "Which archipelago is located in the Caribbean Sea and includes Cuba, Jamaica and Hispaniola?",
+        "es": "¿Qué archipiélago está situado en el mar Caribe e incluye Cuba, Jamaica y La Española?",
+        "pt": "Qual arquipélago está situado no mar do Caribe e inclui Cuba, Jamaica e Hispaniola?",
+        "ht": "Ki achipèl ki nan lanmè Karayib la epi ki gen ladan l Kiba, Jamayik ak Ispanyola?",
+        "de": "Welcher Archipel liegt in der Karibik und umfasst unter anderem Kuba, Jamaika und Hispaniola?",
+        "ar": "أي أرخبيل يقع في البحر الكاريبي ويضم كوبا وجامايكا وهيسبانيولا؟",
+        "zh-CN": "哪个群岛位于加勒比海，包括古巴、牙买加和伊斯帕尼奥拉岛？"
+      },
+      "options": [
+        {
+          "fr": "Les Antilles",
+          "en": "The Antilles",
+          "es": "Las Antillas",
+          "pt": "As Antilhas",
+          "ht": "Antiy yo",
+          "de": "Die Antillen",
+          "ar": "جزر الأنتيل",
+          "zh-CN": "安的列斯群岛"
+        },
+        {
+          "fr": "Les Açores",
+          "en": "The Azores",
+          "es": "Las Azores",
+          "pt": "Os Açores",
+          "ht": "Azò yo",
+          "de": "Die Azoren",
+          "ar": "جزر الأزور",
+          "zh-CN": "亚速尔群岛"
+        },
+        {
+          "fr": "Les Maldives",
+          "en": "The Maldives",
+          "es": "Las Maldivas",
+          "pt": "As Maldivas",
+          "ht": "Maldiv yo",
+          "de": "Die Malediven",
+          "ar": "جزر المالديف",
+          "zh-CN": "马尔代夫"
+        },
+        {
+          "fr": "Les îles Aléoutiennes",
+          "en": "The Aleutian Islands",
+          "es": "Las islas Aleutianas",
+          "pt": "As ilhas Aleutas",
+          "ht": "Zile Aleutyèn yo",
+          "de": "Die Aleuten",
+          "ar": "جزر ألوتيان",
+          "zh-CN": "阿留申群岛"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les Antilles forment un vaste ensemble d'îles des Caraïbes. Elles comprennent les Grandes Antilles et les Petites Antilles.",
+        "en": "The Antilles form a large group of Caribbean islands. They include the Greater Antilles and the Lesser Antilles.",
+        "es": "Las Antillas forman un amplio conjunto de islas del Caribe. Incluyen las Antillas Mayores y las Antillas Menores.",
+        "pt": "As Antilhas formam um grande conjunto de ilhas do Caribe. Incluem as Grandes Antilhas e as Pequenas Antilhas.",
+        "ht": "Antiy yo fòme yon gwo gwoup zile nan Karayib la. Yo gen ladan yo Gwo Antiy yo ak Ti Antiy yo.",
+        "de": "Die Antillen bilden eine große Inselgruppe in der Karibik. Sie umfassen die Großen und die Kleinen Antillen.",
+        "ar": "تشكل جزر الأنتيل مجموعة كبيرة من جزر البحر الكاريبي، وتشمل الأنتيل الكبرى والأنتيل الصغرى.",
+        "zh-CN": "安的列斯群岛是加勒比海的一大片岛屿群，包括大安的列斯群岛和小安的列斯群岛。"
+      }
+    },
+    {
+      "id": "GEO-007-019",
+      "question": {
+        "fr": "Quel type d'île se forme généralement autour d'un récif corallien en forme d'anneau, entourant un lagon ?",
+        "en": "What type of island usually forms around a ring-shaped coral reef surrounding a lagoon?",
+        "es": "¿Qué tipo de isla suele formarse alrededor de un arrecife de coral en forma de anillo que rodea una laguna?",
+        "pt": "Que tipo de ilha geralmente se forma ao redor de um recife de coral em forma de anel que envolve uma lagoa?",
+        "ht": "Ki kalite zile ki fòme souvan bò yon resif koray ki gen fòm bag epi ki antoure yon lagon?",
+        "de": "Welche Inselart bildet sich normalerweise um ein ringförmiges Korallenriff, das eine Lagune umschließt?",
+        "ar": "ما نوع الجزيرة التي تتكون عادة حول شعاب مرجانية حلقية تحيط ببحيرة ضحلة؟",
+        "zh-CN": "通常围绕环形珊瑚礁形成、并包围潟湖的岛屿叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Un atoll",
+          "en": "An atoll",
+          "es": "Un atolón",
+          "pt": "Um atol",
+          "ht": "Yon atol",
+          "de": "Ein Atoll",
+          "ar": "جزيرة مرجانية حلقية",
+          "zh-CN": "环礁"
+        },
+        {
+          "fr": "Une péninsule",
+          "en": "A peninsula",
+          "es": "Una península",
+          "pt": "Uma península",
+          "ht": "Yon penensil",
+          "de": "Eine Halbinsel",
+          "ar": "شبه جزيرة",
+          "zh-CN": "半岛"
+        },
+        {
+          "fr": "Un fjord",
+          "en": "A fjord",
+          "es": "Un fiordo",
+          "pt": "Um fiorde",
+          "ht": "Yon fyòd",
+          "de": "Ein Fjord",
+          "ar": "مضيق بحري",
+          "zh-CN": "峡湾"
+        },
+        {
+          "fr": "Un delta",
+          "en": "A delta",
+          "es": "Un delta",
+          "pt": "Um delta",
+          "ht": "Yon delta",
+          "de": "Ein Delta",
+          "ar": "دلتا",
+          "zh-CN": "三角洲"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un atoll est un récif corallien généralement circulaire ou en forme d'anneau, qui entoure un lagon. Il se développe souvent autour d'une ancienne île volcanique.",
+        "en": "An atoll is a usually circular or ring-shaped coral reef surrounding a lagoon. It often develops around a former volcanic island.",
+        "es": "Un atolón es un arrecife de coral generalmente circular o en forma de anillo que rodea una laguna. A menudo se desarrolla alrededor de una antigua isla volcánica.",
+        "pt": "Um atol é um recife de coral geralmente circular ou em forma de anel que envolve uma lagoa. Muitas vezes se desenvolve ao redor de uma antiga ilha vulcânica.",
+        "ht": "Yon atol se yon resif koray ki souvan gen fòm sèk oswa bag epi ki antoure yon lagon. Li ka devlope bò yon ansyen zile vòlkanik.",
+        "de": "Ein Atoll ist ein meist kreisförmiges oder ringförmiges Korallenriff, das eine Lagune umschließt. Es entsteht häufig um eine ehemalige Vulkaninsel.",
+        "ar": "الجزيرة المرجانية الحلقية هي شعاب مرجانية غالبًا ما تكون دائرية أو على شكل حلقة وتحيط ببحيرة ضحلة، وقد تتكون حول جزيرة بركانية قديمة.",
+        "zh-CN": "环礁通常是环形或近圆形的珊瑚礁，围绕着一个潟湖，常形成于古老的火山岛周围。"
+      }
+    },
+    {
+      "id": "GEO-007-020",
+      "question": {
+        "fr": "Quel processus peut créer une nouvelle île volcanique au milieu de l'océan ?",
+        "en": "Which process can create a new volcanic island in the middle of an ocean?",
+        "es": "¿Qué proceso puede crear una nueva isla volcánica en medio del océano?",
+        "pt": "Qual processo pode criar uma nova ilha vulcânica no meio do oceano?",
+        "ht": "Ki pwosesis ki ka kreye yon nouvo zile vòlkanik nan mitan oseyan an?",
+        "de": "Welcher Prozess kann eine neue Vulkaninsel mitten im Ozean entstehen lassen?",
+        "ar": "أي عملية يمكن أن تنشئ جزيرة بركانية جديدة في وسط المحيط؟",
+        "zh-CN": "哪一种过程可以在海洋中央形成新的火山岛？"
+      },
+      "options": [
+        {
+          "fr": "L'accumulation de lave issue d'éruptions volcaniques sous-marines",
+          "en": "The accumulation of lava from underwater volcanic eruptions",
+          "es": "La acumulación de lava procedente de erupciones volcánicas submarinas",
+          "pt": "O acúmulo de lava proveniente de erupções vulcânicas submarinas",
+          "ht": "Lè lav ki soti nan eripsyon vòlkan anba lanmè akimile",
+          "de": "Die Ansammlung von Lava aus unterseeischen Vulkanausbrüchen",
+          "ar": "تراكم الحمم الناتجة عن الثورات البركانية تحت الماء",
+          "zh-CN": "海底火山喷发产生的熔岩不断堆积"
+        },
+        {
+          "fr": "La fonte des glaciers",
+          "en": "The melting of glaciers",
+          "es": "El deshielo de los glaciares",
+          "pt": "O derretimento das geleiras",
+          "ht": "Lè glasye yo fonn",
+          "de": "Das Schmelzen von Gletschern",
+          "ar": "ذوبان الأنهار الجليدية",
+          "zh-CN": "冰川融化"
+        },
+        {
+          "fr": "La formation des dunes de sable",
+          "en": "The formation of sand dunes",
+          "es": "La formación de dunas de arena",
+          "pt": "A formação de dunas de areia",
+          "ht": "Fòmasyon dun sab",
+          "de": "Die Bildung von Sanddünen",
+          "ar": "تكوّن الكثبان الرملية",
+          "zh-CN": "沙丘形成"
+        },
+        {
+          "fr": "L'érosion des montagnes continentales",
+          "en": "The erosion of continental mountains",
+          "es": "La erosión de las montañas continentales",
+          "pt": "A erosão das montanhas continentais",
+          "ht": "Ewozyon mòn ki sou kontinan yo",
+          "de": "Die Erosion kontinentaler Gebirge",
+          "ar": "تعرية الجبال القارية",
+          "zh-CN": "大陆山脉侵蚀"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Des éruptions volcaniques sous-marines peuvent accumuler de la lave jusqu'à ce qu'elle dépasse la surface de l'eau et forme une île.",
+        "en": "Underwater volcanic eruptions can build up lava until it rises above sea level and forms an island.",
+        "es": "Las erupciones volcánicas submarinas pueden acumular lava hasta que esta supera el nivel del mar y forma una isla.",
+        "pt": "Erupções vulcânicas submarinas podem acumular lava até que ela ultrapasse o nível do mar e forme uma ilha.",
+        "ht": "Eripsyon vòlkan anba lanmè ka fè lav akimile jiskaske li depase sifas dlo a epi fòme yon zile.",
+        "de": "Unterseeische Vulkanausbrüche können Lava aufschichten, bis sie über den Meeresspiegel hinausragt und eine Insel bildet.",
+        "ar": "يمكن للثورات البركانية تحت الماء أن تراكم الحمم حتى ترتفع فوق سطح البحر وتشكل جزيرة.",
+        "zh-CN": "海底火山喷发可以不断堆积熔岩，直到熔岩高出海面并形成岛屿。"
+      }
+    }
+  ]
+}
