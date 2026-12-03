@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ART-001-001",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle civilisation antique est célèbre pour ses pyramides et ses peintures funéraires ?",
+        "options": {
+          "A": "Les Phéniciens",
+          "B": "Les Égyptiens",
+          "C": "Les Perses",
+          "D": "Les Romains"
+        },
+        "explanation": "Les Égyptiens ont construit de grandes pyramides et décoré les tombeaux de peintures et de scènes religieuses."
+      },
+      "en": {
+        "question": "Which ancient civilization is famous for its pyramids and tomb paintings?",
+        "options": {
+          "A": "The Phoenicians",
+          "B": "The Egyptians",
+          "C": "The Persians",
+          "D": "The Romans"
+        },
+        "explanation": "The Egyptians built great pyramids and decorated tombs with paintings and religious scenes."
+      },
+      "es": {
+        "question": "¿Qué civilización antigua es famosa por sus pirámides y pinturas funerarias?",
+        "options": {
+          "A": "Los fenicios",
+          "B": "Los egipcios",
+          "C": "Los persas",
+          "D": "Los romanos"
+        },
+        "explanation": "Los egipcios construyeron grandes pirámides y decoraron las tumbas con pinturas y escenas religiosas."
+      },
+      "pt": {
+        "question": "Qual civilização antiga é famosa pelas suas pirâmides e pinturas funerárias?",
+        "options": {
+          "A": "Os fenícios",
+          "B": "Os egípcios",
+          "C": "Os persas",
+          "D": "Os romanos"
+        },
+        "explanation": "Os egípcios construíram grandes pirâmides e decoraram túmulos com pinturas e cenas religiosas."
+      },
+      "ht": {
+        "question": "Ki ansyen sivilizasyon ki pi popilè pou piramid li yo ak penti nan tonm yo?",
+        "options": {
+          "A": "Fenisyen yo",
+          "B": "Ejipsyen yo",
+          "C": "Pès yo",
+          "D": "Women yo"
+        },
+        "explanation": "Ejipsyen yo te bati gwo piramid epi yo te dekore tonm yo ak penti ak sèn relijye."
+      },
+      "de": {
+        "question": "Welche antike Zivilisation ist für ihre Pyramiden und Grabmalereien bekannt?",
+        "options": {
+          "A": "Die Phönizier",
+          "B": "Die Ägypter",
+          "C": "Die Perser",
+          "D": "Die Römer"
+        },
+        "explanation": "Die Ägypter bauten große Pyramiden und schmückten Gräber mit Malereien und religiösen Szenen."
+      },
+      "ar": {
+        "question": "أي حضارة قديمة اشتهرت بأهراماتها ورسومها الجنائزية؟",
+        "options": {
+          "A": "الفينيقيون",
+          "B": "المصريون",
+          "C": "الفرس",
+          "D": "الرومان"
+        },
+        "explanation": "بنى المصريون الأهرامات الكبيرة وزينوا المقابر بالرسوم والمشاهد الدينية."
+      },
+      "zh-CN": {
+        "question": "哪个古代文明以金字塔和墓葬壁画闻名？",
+        "options": {
+          "A": "腓尼基人",
+          "B": "古埃及人",
+          "C": "波斯人",
+          "D": "罗马人"
+        },
+        "explanation": "古埃及人建造了宏伟的金字塔，并用绘画和宗教场景装饰墓室。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-002",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle civilisation a développé l'art de la fresque dans les palais de Cnossos ?",
+        "options": {
+          "A": "Les Assyriens",
+          "B": "Les Mayas",
+          "C": "Les Minoens",
+          "D": "Les Celtes"
+        },
+        "explanation": "Les Minoens, en Crète, ont décoré notamment le palais de Cnossos avec des fresques colorées."
+      },
+      "en": {
+        "question": "Which civilization developed fresco art in the palaces of Knossos?",
+        "options": {
+          "A": "The Assyrians",
+          "B": "The Maya",
+          "C": "The Minoans",
+          "D": "The Celts"
+        },
+        "explanation": "The Minoans of Crete decorated places such as the Palace of Knossos with colorful frescoes."
+      },
+      "es": {
+        "question": "¿Qué civilización desarrolló el arte del fresco en los palacios de Cnosos?",
+        "options": {
+          "A": "Los asirios",
+          "B": "Los mayas",
+          "C": "Los minoicos",
+          "D": "Los celtas"
+        },
+        "explanation": "Los minoicos de Creta decoraron lugares como el palacio de Cnosos con frescos coloridos."
+      },
+      "pt": {
+        "question": "Qual civilização desenvolveu a arte do afresco nos palácios de Cnossos?",
+        "options": {
+          "A": "Os assírios",
+          "B": "Os maias",
+          "C": "Os minoicos",
+          "D": "Os celtas"
+        },
+        "explanation": "Os minoicos de Creta decoraram locais como o palácio de Cnossos com afrescos coloridos."
+      },
+      "ht": {
+        "question": "Ki sivilizasyon ki te devlope atizay fresk nan palè Knossos la?",
+        "options": {
+          "A": "Asiryen yo",
+          "B": "Maya yo",
+          "C": "Minoen yo",
+          "D": "Sèlt yo"
+        },
+        "explanation": "Minoen yo nan zile Krèt te dekore kote tankou palè Knossos la ak fresk ki gen anpil koulè."
+      },
+      "de": {
+        "question": "Welche Zivilisation entwickelte die Freskenkunst in den Palästen von Knossos?",
+        "options": {
+          "A": "Die Assyrer",
+          "B": "Die Maya",
+          "C": "Die Minoer",
+          "D": "Die Kelten"
+        },
+        "explanation": "Die Minoer auf Kreta schmückten unter anderem den Palast von Knossos mit farbenfrohen Fresken."
+      },
+      "ar": {
+        "question": "أي حضارة طورت فن الرسم الجداري في قصور كنوسوس؟",
+        "options": {
+          "A": "الآشوريون",
+          "B": "المايا",
+          "C": "المينويون",
+          "D": "الكلت"
+        },
+        "explanation": "زين المينويون في جزيرة كريت أماكن مثل قصر كنوسوس باللوحات الجدارية الملونة."
+      },
+      "zh-CN": {
+        "question": "哪个文明在克诺索斯宫殿中发展了壁画艺术？",
+        "options": {
+          "A": "亚述人",
+          "B": "玛雅人",
+          "C": "米诺斯人",
+          "D": "凯尔特人"
+        },
+        "explanation": "克里特岛的米诺斯人在克诺索斯宫殿等建筑中绘制了色彩丰富的壁画。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-003",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel matériau était particulièrement utilisé dans la sculpture grecque classique ?",
+        "options": {
+          "A": "Le marbre",
+          "B": "Le plastique",
+          "C": "Le béton armé",
+          "D": "L'aluminium"
+        },
+        "explanation": "Les sculpteurs grecs ont largement travaillé le marbre pour réaliser des statues et des reliefs."
+      },
+      "en": {
+        "question": "Which material was especially used in classical Greek sculpture?",
+        "options": {
+          "A": "Marble",
+          "B": "Plastic",
+          "C": "Reinforced concrete",
+          "D": "Aluminum"
+        },
+        "explanation": "Greek sculptors widely used marble to create statues and reliefs."
+      },
+      "es": {
+        "question": "¿Qué material se utilizaba especialmente en la escultura griega clásica?",
+        "options": {
+          "A": "El mármol",
+          "B": "El plástico",
+          "C": "El hormigón armado",
+          "D": "El aluminio"
+        },
+        "explanation": "Los escultores griegos utilizaron ampliamente el mármol para crear estatuas y relieves."
+      },
+      "pt": {
+        "question": "Que material era especialmente utilizado na escultura grega clássica?",
+        "options": {
+          "A": "O mármore",
+          "B": "O plástico",
+          "C": "O concreto armado",
+          "D": "O alumínio"
+        },
+        "explanation": "Os escultores gregos utilizaram amplamente o mármore para criar estátuas e relevos."
+      },
+      "ht": {
+        "question": "Ki materyèl yo te itilize anpil nan eskilti grèk klasik?",
+        "options": {
+          "A": "Mab",
+          "B": "Plastik",
+          "C": "Beton ame",
+          "D": "Aliminyòm"
+        },
+        "explanation": "Eskiltè grèk yo te sèvi anpil ak mab pou fè estati ak relèf."
+      },
+      "de": {
+        "question": "Welches Material wurde in der klassischen griechischen Bildhauerei besonders häufig verwendet?",
+        "options": {
+          "A": "Marmor",
+          "B": "Kunststoff",
+          "C": "Stahlbeton",
+          "D": "Aluminium"
+        },
+        "explanation": "Griechische Bildhauer verwendeten häufig Marmor für Statuen und Reliefs."
+      },
+      "ar": {
+        "question": "ما المادة التي استُخدمت بشكل خاص في النحت اليوناني الكلاسيكي؟",
+        "options": {
+          "A": "الرخام",
+          "B": "البلاستيك",
+          "C": "الخرسانة المسلحة",
+          "D": "الألومنيوم"
+        },
+        "explanation": "استخدم النحاتون اليونانيون الرخام على نطاق واسع لصنع التماثيل والنقوش البارزة."
+      },
+      "zh-CN": {
+        "question": "古典希腊雕塑特别常用哪种材料？",
+        "options": {
+          "A": "大理石",
+          "B": "塑料",
+          "C": "钢筋混凝土",
+          "D": "铝"
+        },
+        "explanation": "希腊雕塑家广泛使用大理石制作雕像和浮雕。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-004",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple antique est connu pour ses sculptures monumentales gardant les palais de Persépolis ?",
+        "options": {
+          "A": "Les Étrusques",
+          "B": "Les Hittites",
+          "C": "Les Phéniciens",
+          "D": "Les Perses achéménides"
+        },
+        "explanation": "Les Perses achéménides ont décoré Persépolis de reliefs monumentaux représentant notamment des délégations et des animaux."
+      },
+      "en": {
+        "question": "Which ancient people are known for monumental sculptures decorating the palaces of Persepolis?",
+        "options": {
+          "A": "The Etruscans",
+          "B": "The Hittites",
+          "C": "The Phoenicians",
+          "D": "The Achaemenid Persians"
+        },
+        "explanation": "The Achaemenid Persians decorated Persepolis with monumental reliefs showing, among other things, delegations and animals."
+      },
+      "es": {
+        "question": "¿Qué pueblo antiguo es conocido por las esculturas monumentales de los palacios de Persépolis?",
+        "options": {
+          "A": "Los etruscos",
+          "B": "Los hititas",
+          "C": "Los fenicios",
+          "D": "Los persas aqueménidas"
+        },
+        "explanation": "Los persas aqueménidas decoraron Persépolis con relieves monumentales que representan, entre otras cosas, delegaciones y animales."
+      },
+      "pt": {
+        "question": "Que povo antigo é conhecido pelas esculturas monumentais dos palácios de Persépolis?",
+        "options": {
+          "A": "Os etruscos",
+          "B": "Os hititas",
+          "C": "Os fenícios",
+          "D": "Os persas aquemênidas"
+        },
+        "explanation": "Os persas aquemênidas decoraram Persépolis com relevos monumentais que representam, entre outras coisas, delegações e animais."
+      },
+      "ht": {
+        "question": "Ki pèp nan tan lontan ki te fè gwo eskilti pou dekore palè Pèsèpolis yo?",
+        "options": {
+          "A": "Etrisk yo",
+          "B": "Itit yo",
+          "C": "Fenisyen yo",
+          "D": "Pès akemenid yo"
+        },
+        "explanation": "Pès akemenid yo te dekore Pèsèpolis ak gwo relèf ki montre delegasyon ak bèt, pami lòt bagay."
+      },
+      "de": {
+        "question": "Welches antike Volk ist für die monumentalen Skulpturen an den Palästen von Persepolis bekannt?",
+        "options": {
+          "A": "Die Etrusker",
+          "B": "Die Hethiter",
+          "C": "Die Phönizier",
+          "D": "Die Achämeniden-Perser"
+        },
+        "explanation": "Die Achämeniden schmückten Persepolis mit monumentalen Reliefs, die unter anderem Delegationen und Tiere zeigen."
+      },
+      "ar": {
+        "question": "أي شعب قديم اشتهر بالمنحوتات الضخمة التي زينت قصور برسبوليس؟",
+        "options": {
+          "A": "الإتروسكان",
+          "B": "الحيثيون",
+          "C": "الفينيقيون",
+          "D": "الفرس الأخمينيون"
+        },
+        "explanation": "زين الفرس الأخمينيون برسبوليس بنقوش ضخمة تصور، من بين أمور أخرى، الوفود والحيوانات."
+      },
+      "zh-CN": {
+        "question": "哪个古代民族以装饰波斯波利斯宫殿的巨型雕刻闻名？",
+        "options": {
+          "A": "伊特鲁里亚人",
+          "B": "赫梯人",
+          "C": "腓尼基人",
+          "D": "阿契美尼德波斯人"
+        },
+        "explanation": "阿契美尼德波斯人用大型浮雕装饰波斯波利斯，描绘了使团和动物等场景。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-005",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle civilisation a créé les célèbres statues de l'île de Pâques, appelées moai ?",
+        "options": {
+          "A": "Les Incas",
+          "B": "Les Rapa Nui",
+          "C": "Les Aztèques",
+          "D": "Les Olmèques"
+        },
+        "explanation": "Le peuple Rapa Nui a sculpté les moai, grandes statues de pierre de l'île de Pâques."
+      },
+      "en": {
+        "question": "Which civilization created the famous statues of Easter Island called moai?",
+        "options": {
+          "A": "The Incas",
+          "B": "The Rapa Nui",
+          "C": "The Aztecs",
+          "D": "The Olmecs"
+        },
+        "explanation": "The Rapa Nui people carved the moai, large stone statues on Easter Island."
+      },
+      "es": {
+        "question": "¿Qué civilización creó las famosas estatuas de la isla de Pascua llamadas moáis?",
+        "options": {
+          "A": "Los incas",
+          "B": "Los rapanui",
+          "C": "Los aztecas",
+          "D": "Los olmecas"
+        },
+        "explanation": "El pueblo rapanui esculpió los moáis, grandes estatuas de piedra de la isla de Pascua."
+      },
+      "pt": {
+        "question": "Qual civilização criou as famosas estátuas da Ilha de Páscoa chamadas moais?",
+        "options": {
+          "A": "Os incas",
+          "B": "Os rapanui",
+          "C": "Os astecas",
+          "D": "Os olmecas"
+        },
+        "explanation": "O povo rapanui esculpiu os moais, grandes estátuas de pedra da Ilha de Páscoa."
+      },
+      "ht": {
+        "question": "Ki sivilizasyon ki te kreye pi popilè estati moai yo nan zile Pak la?",
+        "options": {
+          "A": "Enka yo",
+          "B": "Rapa Nui yo",
+          "C": "Aztèk yo",
+          "D": "Olmèk yo"
+        },
+        "explanation": "Pèp Rapa Nui a te skulte moai yo, gwo estati an wòch ki nan zile Pak la."
+      },
+      "de": {
+        "question": "Welche Zivilisation schuf die berühmten Moai-Statuen der Osterinsel?",
+        "options": {
+          "A": "Die Inka",
+          "B": "Die Rapa Nui",
+          "C": "Die Azteken",
+          "D": "Die Olmeken"
+        },
+        "explanation": "Das Volk der Rapa Nui schuf die großen steinernen Moai-Statuen auf der Osterinsel."
+      },
+      "ar": {
+        "question": "أي حضارة صنعت تماثيل المواي الشهيرة في جزيرة القيامة؟",
+        "options": {
+          "A": "الإنكا",
+          "B": "الرابا نوي",
+          "C": "الأزتك",
+          "D": "الأولمك"
+        },
+        "explanation": "نحت شعب الرابا نوي تماثيل المواي الحجرية الكبيرة في جزيرة القيامة."
+      },
+      "zh-CN": {
+        "question": "哪个文明创造了复活节岛著名的摩艾石像？",
+        "options": {
+          "A": "印加人",
+          "B": "拉帕努伊人",
+          "C": "阿兹特克人",
+          "D": "奥尔梅克人"
+        },
+        "explanation": "拉帕努伊人雕刻了复活节岛上大型的摩艾石像。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-006",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel art était particulièrement développé dans la civilisation maya ?",
+        "options": {
+          "A": "Les stèles sculptées et les temples décorés",
+          "B": "Les vitraux gothiques",
+          "C": "Les mosaïques byzantines",
+          "D": "Les estampes japonaises"
+        },
+        "explanation": "Les Mayas ont réalisé des stèles sculptées, des reliefs et des temples richement décorés."
+      },
+      "en": {
+        "question": "Which art form was particularly developed in Maya civilization?",
+        "options": {
+          "A": "Carved stelae and decorated temples",
+          "B": "Gothic stained glass",
+          "C": "Byzantine mosaics",
+          "D": "Japanese prints"
+        },
+        "explanation": "The Maya created carved stelae, reliefs, and richly decorated temples."
+      },
+      "es": {
+        "question": "¿Qué forma artística se desarrolló especialmente en la civilización maya?",
+        "options": {
+          "A": "Estelas talladas y templos decorados",
+          "B": "Vitrales góticos",
+          "C": "Mosaicos bizantinos",
+          "D": "Estampas japonesas"
+        },
+        "explanation": "Los mayas crearon estelas talladas, relieves y templos ricamente decorados."
+      },
+      "pt": {
+        "question": "Que forma de arte se desenvolveu especialmente na civilização maia?",
+        "options": {
+          "A": "Estelas esculpidas e templos decorados",
+          "B": "Vitral gótico",
+          "C": "Mosaicos bizantinos",
+          "D": "Gravuras japonesas"
+        },
+        "explanation": "Os maias criaram estelas esculpidas, relevos e templos ricamente decorados."
+      },
+      "ht": {
+        "question": "Ki kalite atizay ki te devlope anpil nan sivilizasyon Maya a?",
+        "options": {
+          "A": "Estèl ki skulte ak tanp dekore",
+          "B": "Vitraj gotik",
+          "C": "Mozayik bizanten",
+          "D": "Gravur japonè"
+        },
+        "explanation": "Maya yo te kreye estèl ki skulte, relèf ak tanp ki te gen anpil dekorasyon."
+      },
+      "de": {
+        "question": "Welche Kunstform war in der Maya-Zivilisation besonders entwickelt?",
+        "options": {
+          "A": "Behauene Stelen und verzierte Tempel",
+          "B": "Gotische Glasfenster",
+          "C": "Byzantinische Mosaike",
+          "D": "Japanische Drucke"
+        },
+        "explanation": "Die Maya schufen behauene Stelen, Reliefs und reich verzierte Tempel."
+      },
+      "ar": {
+        "question": "أي شكل فني ازدهر بشكل خاص في حضارة المايا؟",
+        "options": {
+          "A": "النصب الحجرية المنحوتة والمعابد المزخرفة",
+          "B": "الزجاج المعشق القوطي",
+          "C": "الفسيفساء البيزنطية",
+          "D": "المطبوعات اليابانية"
+        },
+        "explanation": "أنشأ المايا أنصابًا حجرية منحوتة ونقوشًا بارزة ومعابد مزخرفة."
+      },
+      "zh-CN": {
+        "question": "玛雅文明特别发达的艺术形式是什么？",
+        "options": {
+          "A": "雕刻石碑和装饰精美的神庙",
+          "B": "哥特式彩色玻璃",
+          "C": "拜占庭马赛克",
+          "D": "日本版画"
+        },
+        "explanation": "玛雅人制作了雕刻石碑、浮雕，并建造了装饰华丽的神庙。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-007",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel élément caractérise de nombreuses mosaïques byzantines ?",
+        "options": {
+          "A": "Des paysages uniquement réalistes",
+          "B": "Des motifs en bois",
+          "C": "Des sculptures en glace",
+          "D": "Des figures religieuses sur des fonds dorés"
+        },
+        "explanation": "Les mosaïques byzantines représentent souvent des personnages religieux sur des fonds dorés."
+      },
+      "en": {
+        "question": "Which feature characterizes many Byzantine mosaics?",
+        "options": {
+          "A": "Only realistic landscapes",
+          "B": "Wooden patterns",
+          "C": "Ice sculptures",
+          "D": "Religious figures on gold backgrounds"
+        },
+        "explanation": "Byzantine mosaics often depict religious figures against gold backgrounds."
+      },
+      "es": {
+        "question": "¿Qué elemento caracteriza a muchos mosaicos bizantinos?",
+        "options": {
+          "A": "Solo paisajes realistas",
+          "B": "Diseños de madera",
+          "C": "Esculturas de hielo",
+          "D": "Figuras religiosas sobre fondos dorados"
+        },
+        "explanation": "Los mosaicos bizantinos suelen representar figuras religiosas sobre fondos dorados."
+      },
+      "pt": {
+        "question": "Que elemento caracteriza muitos mosaicos bizantinos?",
+        "options": {
+          "A": "Apenas paisagens realistas",
+          "B": "Padrões de madeira",
+          "C": "Esculturas de gelo",
+          "D": "Figuras religiosas sobre fundos dourados"
+        },
+        "explanation": "Os mosaicos bizantinos frequentemente representam figuras religiosas sobre fundos dourados."
+      },
+      "ht": {
+        "question": "Ki eleman ki parèt nan anpil mozayik bizanten?",
+        "options": {
+          "A": "Peyizaj ki sanble ak reyalite sèlman",
+          "B": "Desen an bwa",
+          "C": "Eskilti an glas",
+          "D": "Pèsonaj relijye sou fon dore"
+        },
+        "explanation": "Anpil mozayik bizanten montre pèsonaj relijye sou yon fon ki gen koulè lò."
+      },
+      "de": {
+        "question": "Welches Merkmal kennzeichnet viele byzantinische Mosaike?",
+        "options": {
+          "A": "Nur realistische Landschaften",
+          "B": "Holzmuster",
+          "C": "Eisskulpturen",
+          "D": "Religiöse Figuren vor goldenem Hintergrund"
+        },
+        "explanation": "Byzantinische Mosaike zeigen häufig religiöse Figuren vor goldenem Hintergrund."
+      },
+      "ar": {
+        "question": "ما السمة التي تميز كثيرًا من الفسيفساء البيزنطية؟",
+        "options": {
+          "A": "مناظر طبيعية واقعية فقط",
+          "B": "زخارف خشبية",
+          "C": "منحوتات جليدية",
+          "D": "شخصيات دينية على خلفيات ذهبية"
+        },
+        "explanation": "غالبًا ما تصور الفسيفساء البيزنطية شخصيات دينية على خلفيات ذهبية."
+      },
+      "zh-CN": {
+        "question": "许多拜占庭马赛克艺术有什么典型特征？",
+        "options": {
+          "A": "只有写实风景",
+          "B": "木质图案",
+          "C": "冰雕",
+          "D": "金色背景上的宗教人物"
+        },
+        "explanation": "拜占庭马赛克常描绘以金色为背景的宗教人物。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-008",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel art était au cœur de la décoration des mosquées de l'art islamique traditionnel ?",
+        "options": {
+          "A": "Les portraits photographiques",
+          "B": "Les vitraux modernes",
+          "C": "La calligraphie et les motifs géométriques",
+          "D": "Les statues de dieux"
+        },
+        "explanation": "La calligraphie, les motifs géométriques et les arabesques occupent une place importante dans de nombreuses traditions artistiques islamiques."
+      },
+      "en": {
+        "question": "Which art form was central to the decoration of mosques in traditional Islamic art?",
+        "options": {
+          "A": "Photographic portraits",
+          "B": "Modern stained glass",
+          "C": "Calligraphy and geometric patterns",
+          "D": "Statues of gods"
+        },
+        "explanation": "Calligraphy, geometric patterns, and arabesques play an important role in many Islamic artistic traditions."
+      },
+      "es": {
+        "question": "¿Qué arte fue central en la decoración de las mezquitas del arte islámico tradicional?",
+        "options": {
+          "A": "Retratos fotográficos",
+          "B": "Vitrales modernos",
+          "C": "Caligrafía y motivos geométricos",
+          "D": "Estatuas de dioses"
+        },
+        "explanation": "La caligrafía, los motivos geométricos y los arabescos ocupan un lugar importante en muchas tradiciones artísticas islámicas."
+      },
+      "pt": {
+        "question": "Que arte foi central na decoração das mesquitas na arte islâmica tradicional?",
+        "options": {
+          "A": "Retratos fotográficos",
+          "B": "Vitral moderno",
+          "C": "Caligrafia e padrões geométricos",
+          "D": "Estátuas de deuses"
+        },
+        "explanation": "A caligrafia, os padrões geométricos e os arabescos ocupam um lugar importante em muitas tradições artísticas islâmicas."
+      },
+      "ht": {
+        "question": "Ki kalite atizay ki te enpòtan nan dekorasyon moske nan atizay islamik tradisyonèl?",
+        "options": {
+          "A": "Pòtrè fotografik",
+          "B": "Vitraj modèn",
+          "C": "Kaligrafi ak desen jewometrik",
+          "D": "Estati dye"
+        },
+        "explanation": "Kaligrafi, desen jewometrik ak arabesk gen yon gwo plas nan anpil tradisyon atistik islamik."
+      },
+      "de": {
+        "question": "Welche Kunstform war für die Dekoration von Moscheen in der traditionellen islamischen Kunst zentral?",
+        "options": {
+          "A": "Fotografische Porträts",
+          "B": "Moderne Glasfenster",
+          "C": "Kalligrafie und geometrische Muster",
+          "D": "Götterstatuen"
+        },
+        "explanation": "Kalligrafie, geometrische Muster und Arabesken spielen in vielen islamischen Kunsttraditionen eine wichtige Rolle."
+      },
+      "ar": {
+        "question": "أي فن كان أساسيًا في تزيين المساجد في الفن الإسلامي التقليدي؟",
+        "options": {
+          "A": "الصور الفوتوغرافية الشخصية",
+          "B": "الزجاج المعشق الحديث",
+          "C": "الخط والزخارف الهندسية",
+          "D": "تماثيل الآلهة"
+        },
+        "explanation": "يحتل الخط والزخارف الهندسية والأرابيسك مكانة مهمة في كثير من التقاليد الفنية الإسلامية."
+      },
+      "zh-CN": {
+        "question": "传统伊斯兰艺术中，清真寺装饰的核心艺术是什么？",
+        "options": {
+          "A": "摄影肖像",
+          "B": "现代彩色玻璃",
+          "C": "书法和几何图案",
+          "D": "神像"
+        },
+        "explanation": "书法、几何图案和阿拉伯式蔓藤纹在许多伊斯兰艺术传统中占有重要地位。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-009",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel matériau les artisans chinois utilisaient-ils pour fabriquer la porcelaine ?",
+        "options": {
+          "A": "Le charbon",
+          "B": "Le kaolin",
+          "C": "Le cuivre pur",
+          "D": "Le verre volcanique"
+        },
+        "explanation": "Le kaolin, une argile blanche, est une matière essentielle dans la fabrication de nombreuses porcelaines chinoises."
+      },
+      "en": {
+        "question": "Which material did Chinese artisans use to make porcelain?",
+        "options": {
+          "A": "Coal",
+          "B": "Kaolin",
+          "C": "Pure copper",
+          "D": "Volcanic glass"
+        },
+        "explanation": "Kaolin, a white clay, is an essential material in making many types of Chinese porcelain."
+      },
+      "es": {
+        "question": "¿Qué material utilizaban los artesanos chinos para fabricar porcelana?",
+        "options": {
+          "A": "Carbón",
+          "B": "Caolín",
+          "C": "Cobre puro",
+          "D": "Vidrio volcánico"
+        },
+        "explanation": "El caolín, una arcilla blanca, es un material esencial para fabricar muchos tipos de porcelana china."
+      },
+      "pt": {
+        "question": "Que material os artesãos chineses utilizavam para fabricar porcelana?",
+        "options": {
+          "A": "Carvão",
+          "B": "Caulim",
+          "C": "Cobre puro",
+          "D": "Vidro vulcânico"
+        },
+        "explanation": "O caulim, uma argila branca, é um material essencial na fabricação de muitos tipos de porcelana chinesa."
+      },
+      "ht": {
+        "question": "Ki materyèl atizan chinwa yo te itilize pou fè pòslèn?",
+        "options": {
+          "A": "Chabon",
+          "B": "Kaolin",
+          "C": "Kwiv pi",
+          "D": "Vè vòlkanik"
+        },
+        "explanation": "Kaolin, yon ajil blan, se yon materyèl enpòtan pou fabrike anpil kalite pòslèn chinwa."
+      },
+      "de": {
+        "question": "Welches Material verwendeten chinesische Handwerker zur Herstellung von Porzellan?",
+        "options": {
+          "A": "Kohle",
+          "B": "Kaolin",
+          "C": "Reines Kupfer",
+          "D": "Vulkanglas"
+        },
+        "explanation": "Kaolin, ein weißer Ton, ist ein wichtiger Rohstoff für viele Arten chinesischen Porzellans."
+      },
+      "ar": {
+        "question": "ما المادة التي استخدمها الحرفيون الصينيون لصناعة الخزف الصيني؟",
+        "options": {
+          "A": "الفحم",
+          "B": "الكاولين",
+          "C": "النحاس النقي",
+          "D": "الزجاج البركاني"
+        },
+        "explanation": "الكاولين، وهو طين أبيض، مادة أساسية في صناعة أنواع كثيرة من الخزف الصيني."
+      },
+      "zh-CN": {
+        "question": "中国工匠制作瓷器使用的主要材料是什么？",
+        "options": {
+          "A": "煤",
+          "B": "高岭土",
+          "C": "纯铜",
+          "D": "火山玻璃"
+        },
+        "explanation": "高岭土是一种白色黏土，是许多中国瓷器制作的重要原料。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-010",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle civilisation est célèbre pour ses bronzes rituels, notamment les vases ding ?",
+        "options": {
+          "A": "La civilisation romaine",
+          "B": "La civilisation grecque",
+          "C": "La civilisation minoenne",
+          "D": "La civilisation chinoise ancienne"
+        },
+        "explanation": "Les dynasties chinoises anciennes ont produit des bronzes rituels remarquables, dont les vases ding."
+      },
+      "en": {
+        "question": "Which civilization is famous for its ritual bronzes, including ding vessels?",
+        "options": {
+          "A": "Roman civilization",
+          "B": "Greek civilization",
+          "C": "Minoan civilization",
+          "D": "Ancient Chinese civilization"
+        },
+        "explanation": "Ancient Chinese dynasties produced remarkable ritual bronzes, including ding vessels."
+      },
+      "es": {
+        "question": "¿Qué civilización es famosa por sus bronces rituales, incluidos los recipientes ding?",
+        "options": {
+          "A": "La civilización romana",
+          "B": "La civilización griega",
+          "C": "La civilización minoica",
+          "D": "La antigua civilización china"
+        },
+        "explanation": "Las antiguas dinastías chinas produjeron notables bronces rituales, incluidos los recipientes ding."
+      },
+      "pt": {
+        "question": "Qual civilização é famosa pelos seus bronzes rituais, incluindo os vasos ding?",
+        "options": {
+          "A": "A civilização romana",
+          "B": "A civilização grega",
+          "C": "A civilização minoica",
+          "D": "A antiga civilização chinesa"
+        },
+        "explanation": "As antigas dinastias chinesas produziram bronzes rituais notáveis, incluindo os vasos ding."
+      },
+      "ht": {
+        "question": "Ki sivilizasyon ki pi popilè pou bwonz seremoni li yo, tankou veso ding yo?",
+        "options": {
+          "A": "Sivilizasyon women an",
+          "B": "Sivilizasyon grèk la",
+          "C": "Sivilizasyon minoen an",
+          "D": "Ansyen sivilizasyon chinwa a"
+        },
+        "explanation": "Ansyen dinasti chinwa yo te pwodui bèl bwonz seremoni, tankou veso ding yo."
+      },
+      "de": {
+        "question": "Welche Zivilisation ist für ihre Ritualbronzen, darunter Ding-Gefäße, bekannt?",
+        "options": {
+          "A": "Die römische Zivilisation",
+          "B": "Die griechische Zivilisation",
+          "C": "Die minoische Zivilisation",
+          "D": "Die alte chinesische Zivilisation"
+        },
+        "explanation": "Alte chinesische Dynastien stellten bemerkenswerte Ritualbronzen her, darunter Ding-Gefäße."
+      },
+      "ar": {
+        "question": "أي حضارة اشتهرت بالبرونز الطقسي، بما في ذلك أواني دينغ؟",
+        "options": {
+          "A": "الحضارة الرومانية",
+          "B": "الحضارة اليونانية",
+          "C": "الحضارة المينوية",
+          "D": "الحضارة الصينية القديمة"
+        },
+        "explanation": "أنتجت السلالات الصينية القديمة قطعًا برونزية طقسية مميزة، منها أواني دينغ."
+      },
+      "zh-CN": {
+        "question": "哪个文明以礼仪青铜器闻名，其中包括鼎？",
+        "options": {
+          "A": "罗马文明",
+          "B": "希腊文明",
+          "C": "米诺斯文明",
+          "D": "中国古代文明"
+        },
+        "explanation": "中国古代王朝制作了许多精美的礼仪青铜器，其中包括鼎。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-011",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel monument de la civilisation romaine est célèbre pour ses combats de gladiateurs ?",
+        "options": {
+          "A": "Le Colisée",
+          "B": "Le Parthénon",
+          "C": "Le temple de Karnak",
+          "D": "La porte d'Ishtar"
+        },
+        "explanation": "Le Colisée de Rome accueillait notamment des spectacles publics et des combats de gladiateurs."
+      },
+      "en": {
+        "question": "Which monument of Roman civilization is famous for gladiator contests?",
+        "options": {
+          "A": "The Colosseum",
+          "B": "The Parthenon",
+          "C": "The Karnak Temple",
+          "D": "The Ishtar Gate"
+        },
+        "explanation": "Rome's Colosseum hosted public spectacles, including gladiator contests."
+      },
+      "es": {
+        "question": "¿Qué monumento de la civilización romana es famoso por los combates de gladiadores?",
+        "options": {
+          "A": "El Coliseo",
+          "B": "El Partenón",
+          "C": "El templo de Karnak",
+          "D": "La puerta de Ishtar"
+        },
+        "explanation": "El Coliseo de Roma acogía espectáculos públicos, incluidos combates de gladiadores."
+      },
+      "pt": {
+        "question": "Que monumento da civilização romana é famoso pelos combates de gladiadores?",
+        "options": {
+          "A": "O Coliseu",
+          "B": "O Partenon",
+          "C": "O templo de Karnak",
+          "D": "A Porta de Ishtar"
+        },
+        "explanation": "O Coliseu de Roma recebia espetáculos públicos, incluindo combates de gladiadores."
+      },
+      "ht": {
+        "question": "Ki moniman nan sivilizasyon women an ki pi popilè pou konba gladyatè yo?",
+        "options": {
+          "A": "Kolize a",
+          "B": "Patènòn nan",
+          "C": "Tanp Karnak la",
+          "D": "Pòtay Ishtar la"
+        },
+        "explanation": "Kolize Wòm nan te òganize espektak piblik, tankou konba gladyatè."
+      },
+      "de": {
+        "question": "Welches Bauwerk der römischen Zivilisation ist für Gladiatorenkämpfe bekannt?",
+        "options": {
+          "A": "Das Kolosseum",
+          "B": "Der Parthenon",
+          "C": "Der Karnak-Tempel",
+          "D": "Das Ischtar-Tor"
+        },
+        "explanation": "Im Kolosseum in Rom fanden öffentliche Veranstaltungen statt, darunter Gladiatorenkämpfe."
+      },
+      "ar": {
+        "question": "أي معلم من الحضارة الرومانية اشتهر بمصارعات المصارعين؟",
+        "options": {
+          "A": "الكولوسيوم",
+          "B": "البارثينون",
+          "C": "معبد الكرنك",
+          "D": "بوابة عشتار"
+        },
+        "explanation": "استضاف الكولوسيوم في روما عروضًا عامة، منها مصارعات المصارعين."
+      },
+      "zh-CN": {
+        "question": "罗马文明的哪座建筑以角斗士比赛闻名？",
+        "options": {
+          "A": "罗马斗兽场",
+          "B": "帕特农神庙",
+          "C": "卡纳克神庙",
+          "D": "伊什塔尔门"
+        },
+        "explanation": "罗马斗兽场曾举办公共表演，其中包括角斗士比赛。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-012",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel art les Phéniciens ont-ils contribué à diffuser dans le monde méditerranéen ?",
+        "options": {
+          "A": "La peinture à l'huile",
+          "B": "La sculpture baroque",
+          "C": "La fabrication du verre et la teinture pourpre",
+          "D": "L'impression photographique"
+        },
+        "explanation": "Les Phéniciens sont notamment connus pour leur commerce du verre et leur production de teinture pourpre."
+      },
+      "en": {
+        "question": "Which crafts did the Phoenicians help spread around the Mediterranean?",
+        "options": {
+          "A": "Oil painting",
+          "B": "Baroque sculpture",
+          "C": "Glassmaking and purple dye production",
+          "D": "Photographic printing"
+        },
+        "explanation": "The Phoenicians were notably known for trading glass and producing purple dye."
+      },
+      "es": {
+        "question": "¿Qué artesanías contribuyeron a difundir los fenicios por el Mediterráneo?",
+        "options": {
+          "A": "La pintura al óleo",
+          "B": "La escultura barroca",
+          "C": "La fabricación de vidrio y el tinte púrpura",
+          "D": "La impresión fotográfica"
+        },
+        "explanation": "Los fenicios fueron conocidos, entre otras cosas, por el comercio del vidrio y la producción de tinte púrpura."
+      },
+      "pt": {
+        "question": "Que artesanato os fenícios ajudaram a difundir pelo Mediterrâneo?",
+        "options": {
+          "A": "A pintura a óleo",
+          "B": "A escultura barroca",
+          "C": "A fabricação de vidro e o corante púrpura",
+          "D": "A impressão fotográfica"
+        },
+        "explanation": "Os fenícios eram conhecidos, entre outras coisas, pelo comércio de vidro e pela produção de corante púrpura."
+      },
+      "ht": {
+        "question": "Ki metye atizanal Fenisyen yo te ede gaye nan rejyon Mediterane a?",
+        "options": {
+          "A": "Penti ak lwil",
+          "B": "Eskilti barok",
+          "C": "Fabrikasyon vè ak lank koulè mov",
+          "D": "Enpresyon fotografik"
+        },
+        "explanation": "Fenisyen yo te konnen sitou pou komès vè ak pwodiksyon lank koulè mov."
+      },
+      "de": {
+        "question": "Welche Handwerkskünste verbreiteten die Phönizier im Mittelmeerraum?",
+        "options": {
+          "A": "Ölmalerei",
+          "B": "Barocke Bildhauerei",
+          "C": "Glasherstellung und Purpurfärbung",
+          "D": "Fotodruck"
+        },
+        "explanation": "Die Phönizier waren unter anderem für den Handel mit Glas und die Herstellung von Purpurfarbstoff bekannt."
+      },
+      "ar": {
+        "question": "أي حرف ساهم الفينيقيون في نشرها حول البحر المتوسط؟",
+        "options": {
+          "A": "الرسم الزيتي",
+          "B": "النحت الباروكي",
+          "C": "صناعة الزجاج والصبغة الأرجوانية",
+          "D": "الطباعة الفوتوغرافية"
+        },
+        "explanation": "اشتهر الفينيقيون، من بين أمور أخرى، بتجارة الزجاج وإنتاج الصبغة الأرجوانية."
+      },
+      "zh-CN": {
+        "question": "腓尼基人帮助在地中海地区传播了哪些工艺？",
+        "options": {
+          "A": "油画",
+          "B": "巴洛克雕塑",
+          "C": "玻璃制造和紫色染料制作",
+          "D": "照片印刷"
+        },
+        "explanation": "腓尼基人以玻璃贸易和紫色染料生产等活动闻名。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-013",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple ancien est connu pour ses objets en or finement travaillés dans les Andes ?",
+        "options": {
+          "A": "Les Vikings",
+          "B": "Les Huns",
+          "C": "Les Phéniciens",
+          "D": "Les Muiscas"
+        },
+        "explanation": "Les Muiscas, dans les Andes colombiennes, ont produit des objets en or remarquables, dont ceux associés à la tradition d'El Dorado."
+      },
+      "en": {
+        "question": "Which ancient people are known for finely crafted gold objects in the Andes?",
+        "options": {
+          "A": "The Vikings",
+          "B": "The Huns",
+          "C": "The Phoenicians",
+          "D": "The Muisca"
+        },
+        "explanation": "The Muisca of the Colombian Andes made remarkable gold objects, including pieces associated with the El Dorado tradition."
+      },
+      "es": {
+        "question": "¿Qué pueblo antiguo es conocido por sus objetos de oro finamente elaborados en los Andes?",
+        "options": {
+          "A": "Los vikingos",
+          "B": "Los hunos",
+          "C": "Los fenicios",
+          "D": "Los muiscas"
+        },
+        "explanation": "Los muiscas de los Andes colombianos elaboraron notables objetos de oro, algunos relacionados con la tradición de El Dorado."
+      },
+      "pt": {
+        "question": "Que povo antigo é conhecido pelos objetos de ouro finamente trabalhados nos Andes?",
+        "options": {
+          "A": "Os vikings",
+          "B": "Os hunos",
+          "C": "Os fenícios",
+          "D": "Os muíscas"
+        },
+        "explanation": "Os muíscas dos Andes colombianos produziram notáveis objetos de ouro, alguns associados à tradição de El Dorado."
+      },
+      "ht": {
+        "question": "Ki pèp nan tan lontan ki te konnen pou bèl objè an lò yo nan mòn Andes yo?",
+        "options": {
+          "A": "Viking yo",
+          "B": "Ioun yo",
+          "C": "Fenisyen yo",
+          "D": "Muiska yo"
+        },
+        "explanation": "Muiska yo nan Andes Kolonbi te fè bèl objè an lò, tankou kèk objè ki asosye ak tradisyon El Dorado."
+      },
+      "de": {
+        "question": "Welches antike Volk ist für kunstvoll gearbeitete Goldobjekte in den Anden bekannt?",
+        "options": {
+          "A": "Die Wikinger",
+          "B": "Die Hunnen",
+          "C": "Die Phönizier",
+          "D": "Die Muisca"
+        },
+        "explanation": "Die Muisca in den kolumbianischen Anden fertigten bemerkenswerte Goldobjekte, darunter Stücke aus dem Umfeld der El-Dorado-Tradition."
+      },
+      "ar": {
+        "question": "أي شعب قديم اشتهر بالمشغولات الذهبية الدقيقة في جبال الأنديز؟",
+        "options": {
+          "A": "الفايكنغ",
+          "B": "الهون",
+          "C": "الفينيقيون",
+          "D": "المويسكا"
+        },
+        "explanation": "صنع شعب المويسكا في جبال الأنديز الكولومبية قطعًا ذهبية مميزة، ارتبط بعضها بتقاليد إلدورادو."
+      },
+      "zh-CN": {
+        "question": "哪个古代民族以安第斯地区精美的黄金制品闻名？",
+        "options": {
+          "A": "维京人",
+          "B": "匈人",
+          "C": "腓尼基人",
+          "D": "穆伊斯卡人"
+        },
+        "explanation": "哥伦比亚安第斯地区的穆伊斯卡人制作了精美的黄金制品，其中一些与黄金国传说有关。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-014",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel art décoratif était particulièrement développé dans les palais de l'empire ottoman ?",
+        "options": {
+          "A": "Les sculptures de glace",
+          "B": "Les carreaux de céramique décorés",
+          "C": "Les peintures rupestres",
+          "D": "Les vitraux gothiques"
+        },
+        "explanation": "Les palais ottomans sont notamment connus pour leurs carreaux de céramique décorés, souvent ornés de motifs floraux."
+      },
+      "en": {
+        "question": "Which decorative art was especially developed in the palaces of the Ottoman Empire?",
+        "options": {
+          "A": "Ice sculptures",
+          "B": "Decorated ceramic tiles",
+          "C": "Cave paintings",
+          "D": "Gothic stained glass"
+        },
+        "explanation": "Ottoman palaces are known for decorated ceramic tiles, often featuring floral patterns."
+      },
+      "es": {
+        "question": "¿Qué arte decorativo se desarrolló especialmente en los palacios del Imperio otomano?",
+        "options": {
+          "A": "Esculturas de hielo",
+          "B": "Azulejos de cerámica decorados",
+          "C": "Pinturas rupestres",
+          "D": "Vitrales góticos"
+        },
+        "explanation": "Los palacios otomanos son conocidos por sus azulejos decorados, a menudo con motivos florales."
+      },
+      "pt": {
+        "question": "Que arte decorativa se desenvolveu especialmente nos palácios do Império Otomano?",
+        "options": {
+          "A": "Esculturas de gelo",
+          "B": "Azulejos de cerâmica decorados",
+          "C": "Pinturas rupestres",
+          "D": "Vitral gótico"
+        },
+        "explanation": "Os palácios otomanos são conhecidos pelos azulejos decorados, muitas vezes com motivos florales."
+      },
+      "ht": {
+        "question": "Ki atizay dekoratif ki te devlope anpil nan palè Anpi Otoman an?",
+        "options": {
+          "A": "Eskilti an glas",
+          "B": "Mozayik seramik dekore",
+          "C": "Penti sou wòch nan gwòt",
+          "D": "Vitraj gotik"
+        },
+        "explanation": "Palè otoman yo konnen pou mozayik seramik dekore, souvan ak desen flè."
+      },
+      "de": {
+        "question": "Welche dekorative Kunst war in den Palästen des Osmanischen Reiches besonders verbreitet?",
+        "options": {
+          "A": "Eisskulpturen",
+          "B": "Verzierte Keramikfliesen",
+          "C": "Höhlenmalereien",
+          "D": "Gotische Glasfenster"
+        },
+        "explanation": "Osmanische Paläste sind für verzierte Keramikfliesen bekannt, die oft florale Muster zeigen."
+      },
+      "ar": {
+        "question": "أي فن زخرفي ازدهر بشكل خاص في قصور الدولة العثمانية؟",
+        "options": {
+          "A": "المنحوتات الجليدية",
+          "B": "بلاط السيراميك المزخرف",
+          "C": "الرسوم الصخرية",
+          "D": "الزجاج المعشق القوطي"
+        },
+        "explanation": "اشتهرت القصور العثمانية ببلاط السيراميك المزخرف، الذي يحمل غالبًا نقوشًا نباتية."
+      },
+      "zh-CN": {
+        "question": "奥斯曼帝国宫殿中特别发达的装饰艺术是什么？",
+        "options": {
+          "A": "冰雕",
+          "B": "装饰陶瓷砖",
+          "C": "洞穴壁画",
+          "D": "哥特式彩色玻璃"
+        },
+        "explanation": "奥斯曼宫殿以装饰陶瓷砖闻名，砖面常带有花卉图案。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-015",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel style architectural caractérise de nombreuses cathédrales médiévales européennes ?",
+        "options": {
+          "A": "Le style gothique",
+          "B": "Le style brutaliste",
+          "C": "Le style futuriste",
+          "D": "Le style Art déco"
+        },
+        "explanation": "L'architecture gothique se reconnaît notamment à ses arcs brisés, ses voûtes élevées et ses grandes fenêtres."
+      },
+      "en": {
+        "question": "Which architectural style characterizes many medieval European cathedrals?",
+        "options": {
+          "A": "Gothic style",
+          "B": "Brutalist style",
+          "C": "Futurist style",
+          "D": "Art Deco style"
+        },
+        "explanation": "Gothic architecture is recognized by pointed arches, high vaults, and large windows."
+      },
+      "es": {
+        "question": "¿Qué estilo arquitectónico caracteriza a muchas catedrales medievales europeas?",
+        "options": {
+          "A": "El estilo gótico",
+          "B": "El estilo brutalista",
+          "C": "El estilo futurista",
+          "D": "El estilo art déco"
+        },
+        "explanation": "La arquitectura gótica se reconoce por sus arcos apuntados, bóvedas elevadas y grandes ventanas."
+      },
+      "pt": {
+        "question": "Que estilo arquitetónico caracteriza muitas catedrais medievais europeias?",
+        "options": {
+          "A": "O estilo gótico",
+          "B": "O estilo brutalista",
+          "C": "O estilo futurista",
+          "D": "O estilo art déco"
+        },
+        "explanation": "A arquitetura gótica é reconhecida pelos arcos ogivais, abóbadas altas e grandes janelas."
+      },
+      "ht": {
+        "question": "Ki estil achitekti ki karakterize anpil katedral medyeval ann Ewòp?",
+        "options": {
+          "A": "Estil gotik",
+          "B": "Estil britalis",
+          "C": "Estil futuris",
+          "D": "Estil Art déco"
+        },
+        "explanation": "Achitekti gotik la gen ladan l ark pwenti, vout ki wo ak gwo fenèt."
+      },
+      "de": {
+        "question": "Welcher Baustil prägt viele mittelalterliche Kathedralen Europas?",
+        "options": {
+          "A": "Die Gotik",
+          "B": "Der Brutalismus",
+          "C": "Der Futurismus",
+          "D": "Das Art déco"
+        },
+        "explanation": "Die Gotik erkennt man unter anderem an Spitzbögen, hohen Gewölben und großen Fenstern."
+      },
+      "ar": {
+        "question": "أي طراز معماري يميز كثيرًا من الكاتدرائيات الأوروبية في العصور الوسطى؟",
+        "options": {
+          "A": "الطراز القوطي",
+          "B": "الطراز الوحشي",
+          "C": "الطراز المستقبلي",
+          "D": "طراز آرت ديكو"
+        },
+        "explanation": "تتميز العمارة القوطية بالأقواس المدببة والقبوات العالية والنوافذ الكبيرة."
+      },
+      "zh-CN": {
+        "question": "欧洲许多中世纪大教堂具有哪种建筑风格？",
+        "options": {
+          "A": "哥特式",
+          "B": "粗野主义",
+          "C": "未来主义",
+          "D": "装饰艺术风格"
+        },
+        "explanation": "哥特式建筑常以尖拱、高耸的拱顶和大型窗户为特点。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-016",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple est à l'origine des célèbres tapis persans ?",
+        "options": {
+          "A": "Les Vikings",
+          "B": "Les Aztèques",
+          "C": "Les artisans de Perse",
+          "D": "Les Romains"
+        },
+        "explanation": "Les tapis persans sont issus d'une longue tradition artisanale développée dans les régions historiques de Perse, correspondant en grande partie à l'Iran actuel."
+      },
+      "en": {
+        "question": "Which people are associated with the famous Persian carpets?",
+        "options": {
+          "A": "The Vikings",
+          "B": "The Aztecs",
+          "C": "Persian artisans",
+          "D": "The Romans"
+        },
+        "explanation": "Persian carpets come from a long craft tradition developed in the historical regions of Persia, largely corresponding to present-day Iran."
+      },
+      "es": {
+        "question": "¿Qué pueblo está asociado con las famosas alfombras persas?",
+        "options": {
+          "A": "Los vikingos",
+          "B": "Los aztecas",
+          "C": "Los artesanos persas",
+          "D": "Los romanos"
+        },
+        "explanation": "Las alfombras persas proceden de una larga tradición artesanal desarrollada en las regiones históricas de Persia, que corresponden en gran parte al actual Irán."
+      },
+      "pt": {
+        "question": "Que povo está associado aos famosos tapetes persas?",
+        "options": {
+          "A": "Os vikings",
+          "B": "Os astecas",
+          "C": "Os artesãos persas",
+          "D": "Os romanos"
+        },
+        "explanation": "Os tapetes persas fazem parte de uma longa tradição artesanal desenvolvida nas regiões históricas da Pérsia, em grande parte correspondentes ao atual Irã."
+      },
+      "ht": {
+        "question": "Ki pèp ki asosye ak pi popilè tapi pès yo?",
+        "options": {
+          "A": "Viking yo",
+          "B": "Aztèk yo",
+          "C": "Atizan pès yo",
+          "D": "Women yo"
+        },
+        "explanation": "Tapi pès yo soti nan yon long tradisyon atizanal ki te devlope nan ansyen rejyon Pès la, ki koresponn anpil ak Iran jodi a."
+      },
+      "de": {
+        "question": "Welches Volk ist mit den berühmten Perserteppichen verbunden?",
+        "options": {
+          "A": "Die Wikinger",
+          "B": "Die Azteken",
+          "C": "Persische Handwerker",
+          "D": "Die Römer"
+        },
+        "explanation": "Perserteppiche stammen aus einer langen Handwerkstradition der historischen Regionen Persiens, die größtenteils dem heutigen Iran entsprechen."
+      },
+      "ar": {
+        "question": "أي شعب يرتبط بصناعة السجاد الفارسي الشهير؟",
+        "options": {
+          "A": "الفايكنغ",
+          "B": "الأزتك",
+          "C": "الحرفيون الفرس",
+          "D": "الرومان"
+        },
+        "explanation": "ينتمي السجاد الفارسي إلى تقليد حرفي طويل تطور في مناطق فارس التاريخية، التي تتوافق إلى حد كبير مع إيران الحالية."
+      },
+      "zh-CN": {
+        "question": "著名的波斯地毯与哪个民族的工艺传统有关？",
+        "options": {
+          "A": "维京人",
+          "B": "阿兹特克人",
+          "C": "波斯工匠",
+          "D": "罗马人"
+        },
+        "explanation": "波斯地毯源于波斯历史地区悠久的手工艺传统，这些地区大部分位于今天的伊朗。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-017",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel art japonais traditionnel consiste à plier du papier pour créer des formes ?",
+        "options": {
+          "A": "L'ikebana",
+          "B": "L'origami",
+          "C": "Le kabuki",
+          "D": "Le bonsaï"
+        },
+        "explanation": "L'origami est l'art japonais du pliage du papier pour créer des figures et des formes."
+      },
+      "en": {
+        "question": "Which traditional Japanese art involves folding paper to create shapes?",
+        "options": {
+          "A": "Ikebana",
+          "B": "Origami",
+          "C": "Kabuki",
+          "D": "Bonsai"
+        },
+        "explanation": "Origami is the Japanese art of folding paper to create figures and shapes."
+      },
+      "es": {
+        "question": "¿Qué arte tradicional japonés consiste en doblar papel para crear figuras?",
+        "options": {
+          "A": "Ikebana",
+          "B": "Origami",
+          "C": "Kabuki",
+          "D": "Bonsái"
+        },
+        "explanation": "El origami es el arte japonés de doblar papel para crear figuras y formas."
+      },
+      "pt": {
+        "question": "Que arte tradicional japonês consiste em dobrar papel para criar formas?",
+        "options": {
+          "A": "Ikebana",
+          "B": "Origami",
+          "C": "Kabuki",
+          "D": "Bonsai"
+        },
+        "explanation": "Origami é a arte japonesa de dobrar papel para criar figuras e formas."
+      },
+      "ht": {
+        "question": "Ki atizay tradisyonèl japonè ki sèvi ak pliye papye pou kreye fòm?",
+        "options": {
+          "A": "Ikebana",
+          "B": "Origami",
+          "C": "Kabuki",
+          "D": "Bonsai"
+        },
+        "explanation": "Origami se atizay japonè ki konsiste nan pliye papye pou kreye figi ak lòt fòm."
+      },
+      "de": {
+        "question": "Welche traditionelle japanische Kunst besteht darin, Papier zu Formen zu falten?",
+        "options": {
+          "A": "Ikebana",
+          "B": "Origami",
+          "C": "Kabuki",
+          "D": "Bonsai"
+        },
+        "explanation": "Origami ist die japanische Kunst, Papier zu Figuren und Formen zu falten."
+      },
+      "ar": {
+        "question": "أي فن ياباني تقليدي يقوم على طي الورق لصنع الأشكال؟",
+        "options": {
+          "A": "إيكيبانا",
+          "B": "أوريغامي",
+          "C": "كابوكي",
+          "D": "بونساي"
+        },
+        "explanation": "الأوريغامي هو فن ياباني يعتمد على طي الورق لصنع الأشكال والمجسمات."
+      },
+      "zh-CN": {
+        "question": "哪种日本传统艺术通过折叠纸张来制作各种形状？",
+        "options": {
+          "A": "花道",
+          "B": "折纸",
+          "C": "歌舞伎",
+          "D": "盆景"
+        },
+        "explanation": "折纸是日本的一种艺术，通过折叠纸张制作各种形状和造型。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-018",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel peuple ancien a réalisé les célèbres peintures rupestres de Lascaux ?",
+        "options": {
+          "A": "Les Romains",
+          "B": "Les Grecs",
+          "C": "Les Égyptiens",
+          "D": "Des humains du Paléolithique"
+        },
+        "explanation": "Les peintures de Lascaux ont été réalisées par des humains préhistoriques du Paléolithique supérieur."
+      },
+      "en": {
+        "question": "Which ancient people created the famous cave paintings of Lascaux?",
+        "options": {
+          "A": "The Romans",
+          "B": "The Greeks",
+          "C": "The Egyptians",
+          "D": "Paleolithic humans"
+        },
+        "explanation": "The Lascaux paintings were created by prehistoric humans during the Upper Paleolithic."
+      },
+      "es": {
+        "question": "¿Quién realizó las famosas pinturas rupestres de Lascaux?",
+        "options": {
+          "A": "Los romanos",
+          "B": "Los griegos",
+          "C": "Los egipcios",
+          "D": "Humanos del Paleolítico"
+        },
+        "explanation": "Las pinturas de Lascaux fueron realizadas por seres humanos prehistóricos durante el Paleolítico superior."
+      },
+      "pt": {
+        "question": "Quem realizou as famosas pinturas rupestres de Lascaux?",
+        "options": {
+          "A": "Os romanos",
+          "B": "Os gregos",
+          "C": "Os egípcios",
+          "D": "Humanos do Paleolítico"
+        },
+        "explanation": "As pinturas de Lascaux foram feitas por seres humanos pré-históricos durante o Paleolítico Superior."
+      },
+      "ht": {
+        "question": "Ki moun ki te fè pi popilè penti sou miray gwòt Lascaux yo?",
+        "options": {
+          "A": "Women yo",
+          "B": "Grèk yo",
+          "C": "Ejipsyen yo",
+          "D": "Moun nan epòk Paleyolitik la"
+        },
+        "explanation": "Moun pre-istorik nan Paleyolitik siperyè a te fè penti Lascaux yo."
+      },
+      "de": {
+        "question": "Wer schuf die berühmten Höhlenmalereien von Lascaux?",
+        "options": {
+          "A": "Die Römer",
+          "B": "Die Griechen",
+          "C": "Die Ägypter",
+          "D": "Menschen der Altsteinzeit"
+        },
+        "explanation": "Die Malereien von Lascaux wurden von prähistorischen Menschen im Jungpaläolithikum geschaffen."
+      },
+      "ar": {
+        "question": "من الذي أنشأ الرسوم الكهفية الشهيرة في لاسكو؟",
+        "options": {
+          "A": "الرومان",
+          "B": "اليونانيون",
+          "C": "المصريون",
+          "D": "إنسان العصر الحجري القديم"
+        },
+        "explanation": "أنشأ البشر في عصور ما قبل التاريخ خلال العصر الحجري القديم الأعلى رسوم لاسكو."
+      },
+      "zh-CN": {
+        "question": "拉斯科洞穴著名的壁画是谁创作的？",
+        "options": {
+          "A": "罗马人",
+          "B": "希腊人",
+          "C": "古埃及人",
+          "D": "旧石器时代的人类"
+        },
+        "explanation": "拉斯科洞穴壁画由旧石器时代晚期的史前人类创作。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-019",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle civilisation a construit la cité de Pétra, célèbre pour ses monuments taillés dans la roche ?",
+        "options": {
+          "A": "Les Nabatéens",
+          "B": "Les Minoens",
+          "C": "Les Étrusques",
+          "D": "Les Hittites"
+        },
+        "explanation": "Les Nabatéens ont développé Pétra, en Jordanie, et y ont creusé des tombeaux et des façades monumentales dans la roche."
+      },
+      "en": {
+        "question": "Which civilization built Petra, famous for monuments carved into rock?",
+        "options": {
+          "A": "The Nabataeans",
+          "B": "The Minoans",
+          "C": "The Etruscans",
+          "D": "The Hittites"
+        },
+        "explanation": "The Nabataeans developed Petra in Jordan and carved tombs and monumental façades into the rock."
+      },
+      "es": {
+        "question": "¿Qué civilización construyó Petra, famosa por sus monumentos excavados en la roca?",
+        "options": {
+          "A": "Los nabateos",
+          "B": "Los minoicos",
+          "C": "Los etruscos",
+          "D": "Los hititas"
+        },
+        "explanation": "Los nabateos desarrollaron Petra, en Jordania, y excavaron tumbas y fachadas monumentales en la roca."
+      },
+      "pt": {
+        "question": "Que civilização construiu Petra, famosa pelos monumentos esculpidos na rocha?",
+        "options": {
+          "A": "Os nabateus",
+          "B": "Os minoicos",
+          "C": "Os etruscos",
+          "D": "Os hititas"
+        },
+        "explanation": "Os nabateus desenvolveram Petra, na Jordânia, e escavaram túmulos e fachadas monumentais na rocha."
+      },
+      "ht": {
+        "question": "Ki sivilizasyon ki te bati vil Pètra a, ki pi popilè pou moniman yo fouye nan wòch?",
+        "options": {
+          "A": "Nabateyen yo",
+          "B": "Minoen yo",
+          "C": "Etrisk yo",
+          "D": "Itit yo"
+        },
+        "explanation": "Nabateyen yo te devlope Pètra nan peyi Jòdani, kote yo te fouye tonm ak gwo fasad nan wòch."
+      },
+      "de": {
+        "question": "Welche Zivilisation errichtete Petra, das für seine in Fels gehauenen Bauwerke bekannt ist?",
+        "options": {
+          "A": "Die Nabatäer",
+          "B": "Die Minoer",
+          "C": "Die Etrusker",
+          "D": "Die Hethiter"
+        },
+        "explanation": "Die Nabatäer entwickelten Petra in Jordanien und meißelten Gräber und monumentale Fassaden in den Fels."
+      },
+      "ar": {
+        "question": "أي حضارة بنت مدينة البتراء المشهورة بمعالمها المنحوتة في الصخر؟",
+        "options": {
+          "A": "الأنباط",
+          "B": "المينويون",
+          "C": "الإتروسكان",
+          "D": "الحيثيون"
+        },
+        "explanation": "طور الأنباط مدينة البتراء في الأردن ونحتوا في الصخور المقابر والواجهات الضخمة."
+      },
+      "zh-CN": {
+        "question": "哪个文明建造了以岩石雕刻建筑闻名的佩特拉古城？",
+        "options": {
+          "A": "纳巴泰人",
+          "B": "米诺斯人",
+          "C": "伊特鲁里亚人",
+          "D": "赫梯人"
+        },
+        "explanation": "纳巴泰人在约旦发展了佩特拉，并在岩石中开凿陵墓和宏伟立面。"
+      }
+    }
+  },
+  {
+    "id": "ART-001-020",
+    "categoryId": "arts",
+    "seriesId": "ART-001",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel rôle jouait l'art dans de nombreuses civilisations anciennes ?",
+        "options": {
+          "A": "Il servait uniquement au divertissement",
+          "B": "Il remplaçait toutes les activités commerciales",
+          "C": "Il exprimait souvent les croyances, le pouvoir et la vie quotidienne",
+          "D": "Il était réservé exclusivement aux enfants"
+        },
+        "explanation": "Dans de nombreuses sociétés anciennes, l'art servait à exprimer les croyances religieuses, à célébrer les dirigeants et à représenter la vie quotidienne."
+      },
+      "en": {
+        "question": "What role did art play in many ancient civilizations?",
+        "options": {
+          "A": "It was used only for entertainment",
+          "B": "It replaced all commercial activities",
+          "C": "It often expressed beliefs, power, and daily life",
+          "D": "It was reserved exclusively for children"
+        },
+        "explanation": "In many ancient societies, art expressed religious beliefs, celebrated rulers, and represented everyday life."
+      },
+      "es": {
+        "question": "¿Qué función desempeñaba el arte en muchas civilizaciones antiguas?",
+        "options": {
+          "A": "Servía únicamente para entretener",
+          "B": "Sustituía todas las actividades comerciales",
+          "C": "A menudo expresaba creencias, poder y vida cotidiana",
+          "D": "Estaba reservado exclusivamente a los niños"
+        },
+        "explanation": "En muchas sociedades antiguas, el arte expresaba creencias religiosas, celebraba a los gobernantes y representaba la vida cotidiana."
+      },
+      "pt": {
+        "question": "Que papel a arte desempenhava em muitas civilizações antigas?",
+        "options": {
+          "A": "Servia apenas para entretenimento",
+          "B": "Substituía todas as atividades comerciais",
+          "C": "Frequentemente expressava crenças, poder e vida quotidiana",
+          "D": "Era reservada exclusivamente às crianças"
+        },
+        "explanation": "Em muitas sociedades antigas, a arte expressava crenças religiosas, celebrava governantes e representava a vida quotidiana."
+      },
+      "ht": {
+        "question": "Ki wòl atizay te jwe nan anpil ansyen sivilizasyon?",
+        "options": {
+          "A": "Li te sèvi sèlman pou amizman",
+          "B": "Li te ranplase tout aktivite komèsyal",
+          "C": "Li te souvan eksprime kwayans, pouvwa ak lavi chak jou",
+          "D": "Se sèlman timoun ki te gen dwa sèvi avè l"
+        },
+        "explanation": "Nan anpil ansyen sosyete, atizay te sèvi pou eksprime kwayans relijye, onore chèf yo epi montre lavi chak jou."
+      },
+      "de": {
+        "question": "Welche Rolle spielte Kunst in vielen antiken Zivilisationen?",
+        "options": {
+          "A": "Sie diente ausschließlich der Unterhaltung",
+          "B": "Sie ersetzte alle Handelsaktivitäten",
+          "C": "Sie drückte oft Glauben, Macht und Alltag aus",
+          "D": "Sie war ausschließlich Kindern vorbehalten"
+        },
+        "explanation": "In vielen antiken Gesellschaften drückte Kunst religiöse Überzeugungen aus, ehrte Herrscher und stellte den Alltag dar."
+      },
+      "ar": {
+        "question": "ما الدور الذي أداه الفن في كثير من الحضارات القديمة؟",
+        "options": {
+          "A": "كان للترفيه فقط",
+          "B": "حل محل جميع الأنشطة التجارية",
+          "C": "عبّر غالبًا عن المعتقدات والسلطة والحياة اليومية",
+          "D": "كان مخصصًا للأطفال فقط"
+        },
+        "explanation": "في كثير من المجتمعات القديمة، عبّر الفن عن المعتقدات الدينية ومجّد الحكام وصوّر الحياة اليومية."
+      },
+      "zh-CN": {
+        "question": "艺术在许多古代文明中发挥了什么作用？",
+        "options": {
+          "A": "只用于娱乐",
+          "B": "取代所有商业活动",
+          "C": "常用来表达信仰、权力和日常生活",
+          "D": "只供儿童使用"
+        },
+        "explanation": "在许多古代社会中，艺术用于表达宗教信仰、颂扬统治者以及描绘日常生活。"
+      }
+    }
+  }
+]
