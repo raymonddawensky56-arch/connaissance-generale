@@ -1,0 +1,1336 @@
+{
+  "id": "GEO-001",
+  "category": "geography",
+  "title": {
+    "fr": "Les continents et les océans",
+    "en": "Continents and Oceans",
+    "es": "Los continentes y los océanos",
+    "pt": "Os continentes e os oceanos",
+    "ht": "Kontinan yo ak oseyan yo",
+    "de": "Die Kontinente und Ozeane",
+    "ar": "القارات والمحيطات",
+    "zh-CN": "大陆与海洋"
+  },
+  "questions": [
+    {
+      "id": "GEO-001-001",
+      "question": {
+        "fr": "Combien de continents compte généralement le modèle géographique à sept continents ?",
+        "en": "How many continents are generally recognized in the seven-continent model?",
+        "es": "¿Cuántos continentes reconoce generalmente el modelo de siete continentes?",
+        "pt": "Quantos continentes são geralmente reconhecidos no modelo de sete continentes?",
+        "ht": "Konbyen kontinan modèl sèt kontinan an rekonèt an jeneral?",
+        "de": "Wie viele Kontinente umfasst das Sieben-Kontinente-Modell?",
+        "ar": "كم عدد القارات في نموذج القارات السبع الشائع؟",
+        "zh-CN": "通常所说的七大洲模式包括多少个大洲？"
+      },
+      "options": [
+        {
+          "fr": "5",
+          "en": "5",
+          "es": "5",
+          "pt": "5",
+          "ht": "5",
+          "de": "5",
+          "ar": "5",
+          "zh-CN": "5"
+        },
+        {
+          "fr": "6",
+          "en": "6",
+          "es": "6",
+          "pt": "6",
+          "ht": "6",
+          "de": "6",
+          "ar": "6",
+          "zh-CN": "6"
+        },
+        {
+          "fr": "7",
+          "en": "7",
+          "es": "7",
+          "pt": "7",
+          "ht": "7",
+          "de": "7",
+          "ar": "7",
+          "zh-CN": "7"
+        },
+        {
+          "fr": "8",
+          "en": "8",
+          "es": "8",
+          "pt": "8",
+          "ht": "8",
+          "de": "8",
+          "ar": "8",
+          "zh-CN": "8"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "Le modèle à sept continents distingue l'Afrique, l'Antarctique, l'Asie, l'Europe, l'Amérique du Nord, l'Amérique du Sud et l'Océanie.",
+        "en": "The seven-continent model distinguishes Africa, Antarctica, Asia, Europe, North America, South America, and Oceania.",
+        "es": "El modelo de siete continentes distingue África, Antártida, Asia, Europa, América del Norte, América del Sur y Oceanía.",
+        "pt": "O modelo de sete continentes distingue África, Antártida, Ásia, Europa, América do Norte, América do Sul e Oceania.",
+        "ht": "Modèl sèt kontinan an separe Afrik, Antatik, Azi, Ewòp, Amerik di Nò, Amerik di Sid ak Oseyani.",
+        "de": "Das Sieben-Kontinente-Modell unterscheidet Afrika, Antarktika, Asien, Europa, Nordamerika, Südamerika und Ozeanien.",
+        "ar": "يميز نموذج القارات السبع بين أفريقيا والقارة القطبية الجنوبية وآسيا وأوروبا وأمريكا الشمالية وأمريكا الجنوبية وأوقيانوسيا.",
+        "zh-CN": "七大洲模式将非洲、南极洲、亚洲、欧洲、北美洲、南美洲和大洋洲分别视为一个大洲。"
+      }
+    },
+    {
+      "id": "GEO-001-002",
+      "question": {
+        "fr": "Quel est le plus grand continent en superficie ?",
+        "en": "Which is the largest continent by area?",
+        "es": "¿Cuál es el continente más grande por superficie?",
+        "pt": "Qual é o maior continente em área?",
+        "ht": "Ki kontinan ki pi gwo selon sipèfisi li?",
+        "de": "Welcher Kontinent ist flächenmäßig der größte?",
+        "ar": "ما أكبر قارة من حيث المساحة؟",
+        "zh-CN": "哪个大洲的面积最大？"
+      },
+      "options": [
+        {
+          "fr": "L'Afrique",
+          "en": "Africa",
+          "es": "África",
+          "pt": "África",
+          "ht": "Afrik",
+          "de": "Afrika",
+          "ar": "أفريقيا",
+          "zh-CN": "非洲"
+        },
+        {
+          "fr": "L'Asie",
+          "en": "Asia",
+          "es": "Asia",
+          "pt": "Ásia",
+          "ht": "Azi",
+          "de": "Asien",
+          "ar": "آسيا",
+          "zh-CN": "亚洲"
+        },
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        },
+        {
+          "fr": "L'Amérique du Sud",
+          "en": "South America",
+          "es": "América del Sur",
+          "pt": "América do Sul",
+          "ht": "Amerik di Sid",
+          "de": "Südamerika",
+          "ar": "أمريكا الجنوبية",
+          "zh-CN": "南美洲"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'Asie est le plus vaste continent. Elle couvre environ 30 % des terres émergées de la planète.",
+        "en": "Asia is the largest continent. It covers about 30% of Earth's land area.",
+        "es": "Asia es el continente más extenso y cubre aproximadamente el 30 % de las tierras emergidas del planeta.",
+        "pt": "A Ásia é o maior continente e cobre cerca de 30% das terras emersas do planeta.",
+        "ht": "Azi se pi gwo kontinan an. Li kouvri anviwon 30% tè ki parèt sou sifas planèt la.",
+        "de": "Asien ist der größte Kontinent und umfasst etwa 30 % der Landfläche der Erde.",
+        "ar": "آسيا هي أكبر قارة، وتغطي نحو 30٪ من مساحة اليابسة على الأرض.",
+        "zh-CN": "亚洲是面积最大的大洲，约占地球陆地面积的30%。"
+      }
+    },
+    {
+      "id": "GEO-001-003",
+      "question": {
+        "fr": "Quel est le plus petit continent selon le modèle à sept continents ?",
+        "en": "Which is the smallest continent in the seven-continent model?",
+        "es": "¿Cuál es el continente más pequeño según el modelo de siete continentes?",
+        "pt": "Qual é o menor continente no modelo de sete continentes?",
+        "ht": "Ki kontinan ki pi piti nan modèl sèt kontinan an?",
+        "de": "Welcher Kontinent ist im Sieben-Kontinente-Modell der kleinste?",
+        "ar": "ما أصغر قارة في نموذج القارات السبع؟",
+        "zh-CN": "在七大洲模式中，哪个大洲最小？"
+      },
+      "options": [
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        },
+        {
+          "fr": "L'Antarctique",
+          "en": "Antarctica",
+          "es": "Antártida",
+          "pt": "Antártida",
+          "ht": "Antatik",
+          "de": "Antarktika",
+          "ar": "القارة القطبية الجنوبية",
+          "zh-CN": "南极洲"
+        },
+        {
+          "fr": "L'Océanie",
+          "en": "Oceania",
+          "es": "Oceanía",
+          "pt": "Oceania",
+          "ht": "Oseyani",
+          "de": "Ozeanien",
+          "ar": "أوقيانوسيا",
+          "zh-CN": "大洋洲"
+        },
+        {
+          "fr": "L'Amérique du Sud",
+          "en": "South America",
+          "es": "América del Sur",
+          "pt": "América do Sul",
+          "ht": "Amerik di Sid",
+          "de": "Südamerika",
+          "ar": "أمريكا الجنوبية",
+          "zh-CN": "南美洲"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "L'Océanie est généralement considérée comme le plus petit continent dans le modèle à sept continents.",
+        "en": "Oceania is generally considered the smallest continent in the seven-continent model.",
+        "es": "Oceanía suele considerarse el continente más pequeño en el modelo de siete continentes.",
+        "pt": "A Oceania é geralmente considerada o menor continente no modelo de sete continentes.",
+        "ht": "An jeneral, yo konsidere Oseyani kòm pi piti kontinan an nan modèl sèt kontinan an.",
+        "de": "Ozeanien gilt im Sieben-Kontinente-Modell allgemein als der kleinste Kontinent.",
+        "ar": "تُعد أوقيانوسيا عمومًا أصغر قارة في نموذج القارات السبع.",
+        "zh-CN": "在七大洲模式中，大洋洲通常被认为是面积最小的大洲。"
+      }
+    },
+    {
+      "id": "GEO-001-004",
+      "question": {
+        "fr": "Quel continent est traversé par l'équateur et le méridien de Greenwich ?",
+        "en": "Which continent is crossed by both the Equator and the Greenwich Meridian?",
+        "es": "¿Qué continente está atravesado por el ecuador y el meridiano de Greenwich?",
+        "pt": "Qual continente é atravessado pelo Equador e pelo meridiano de Greenwich?",
+        "ht": "Ki kontinan ekwatè a ak meridyen Greenwich la travèse?",
+        "de": "Welcher Kontinent wird sowohl vom Äquator als auch vom Nullmeridian durchquert?",
+        "ar": "أي قارة يمر بها خط الاستواء وخط غرينتش؟",
+        "zh-CN": "哪个大洲同时被赤道和格林尼治本初子午线穿过？"
+      },
+      "options": [
+        {
+          "fr": "L'Afrique",
+          "en": "Africa",
+          "es": "África",
+          "pt": "África",
+          "ht": "Afrik",
+          "de": "Afrika",
+          "ar": "أفريقيا",
+          "zh-CN": "非洲"
+        },
+        {
+          "fr": "L'Asie",
+          "en": "Asia",
+          "es": "Asia",
+          "pt": "Ásia",
+          "ht": "Azi",
+          "de": "Asien",
+          "ar": "آسيا",
+          "zh-CN": "亚洲"
+        },
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        },
+        {
+          "fr": "L'Amérique du Nord",
+          "en": "North America",
+          "es": "América del Norte",
+          "pt": "América do Norte",
+          "ht": "Amerik di Nò",
+          "de": "Nordamerika",
+          "ar": "أمريكا الشمالية",
+          "zh-CN": "北美洲"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'équateur traverse l'Afrique d'ouest en est et le méridien de Greenwich la traverse du nord au sud.",
+        "en": "The Equator crosses Africa from west to east, while the Greenwich Meridian crosses it from north to south.",
+        "es": "El ecuador atraviesa África de oeste a este y el meridiano de Greenwich de norte a sur.",
+        "pt": "O Equador atravessa a África de oeste a leste, e o meridiano de Greenwich de norte a sul.",
+        "ht": "Ekwatè a travèse Afrik soti nan lwès pou rive nan lès, epi meridyen Greenwich la travèse l soti nan nò pou rive nan sid.",
+        "de": "Der Äquator verläuft durch Afrika von West nach Ost, der Nullmeridian von Nord nach Süd.",
+        "ar": "يمر خط الاستواء عبر أفريقيا من الغرب إلى الشرق، ويمر خط غرينتش عبرها من الشمال إلى الجنوب.",
+        "zh-CN": "赤道从西向东穿过非洲，格林尼治本初子午线则从北向南穿过非洲。"
+      }
+    },
+    {
+      "id": "GEO-001-005",
+      "question": {
+        "fr": "Quel est le plus grand océan de la Terre ?",
+        "en": "Which is the largest ocean on Earth?",
+        "es": "¿Cuál es el océano más grande de la Tierra?",
+        "pt": "Qual é o maior oceano da Terra?",
+        "ht": "Ki oseyan ki pi gwo sou Latè?",
+        "de": "Welcher Ozean ist der größte der Erde?",
+        "ar": "ما أكبر محيط على الأرض؟",
+        "zh-CN": "地球上面积最大的海洋是什么？"
+      },
+      "options": [
+        {
+          "fr": "L'océan Atlantique",
+          "en": "The Atlantic Ocean",
+          "es": "El océano Atlántico",
+          "pt": "O oceano Atlântico",
+          "ht": "Oseyan Atlantik la",
+          "de": "Der Atlantische Ozean",
+          "ar": "المحيط الأطلسي",
+          "zh-CN": "大西洋"
+        },
+        {
+          "fr": "L'océan Indien",
+          "en": "The Indian Ocean",
+          "es": "El océano Índico",
+          "pt": "O oceano Índico",
+          "ht": "Oseyan Endyen an",
+          "de": "Der Indische Ozean",
+          "ar": "المحيط الهندي",
+          "zh-CN": "印度洋"
+        },
+        {
+          "fr": "L'océan Pacifique",
+          "en": "The Pacific Ocean",
+          "es": "El océano Pacífico",
+          "pt": "O oceano Pacífico",
+          "ht": "Oseyan Pasifik la",
+          "de": "Der Pazifische Ozean",
+          "ar": "المحيط الهادئ",
+          "zh-CN": "太平洋"
+        },
+        {
+          "fr": "L'océan Arctique",
+          "en": "The Arctic Ocean",
+          "es": "El océano Ártico",
+          "pt": "O oceano Ártico",
+          "ht": "Oseyan Aktik la",
+          "de": "Der Arktische Ozean",
+          "ar": "المحيط المتجمد الشمالي",
+          "zh-CN": "北冰洋"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "L'océan Pacifique est le plus vaste et le plus profond des océans de la planète.",
+        "en": "The Pacific Ocean is the largest and deepest ocean on the planet.",
+        "es": "El océano Pacífico es el más extenso y profundo del planeta.",
+        "pt": "O oceano Pacífico é o maior e mais profundo do planeta.",
+        "ht": "Oseyan Pasifik la se pi gwo oseyan an epi se li ki pi fon sou planèt la.",
+        "de": "Der Pazifische Ozean ist der größte und tiefste Ozean der Erde.",
+        "ar": "المحيط الهادئ هو أكبر محيط على كوكب الأرض وأعمقها.",
+        "zh-CN": "太平洋是地球上面积最大、深度最深的海洋。"
+      }
+    },
+    {
+      "id": "GEO-001-006",
+      "question": {
+        "fr": "Quel océan sépare principalement l'Afrique et l'Australie ?",
+        "en": "Which ocean lies mainly between Africa and Australia?",
+        "es": "¿Qué océano se encuentra principalmente entre África y Australia?",
+        "pt": "Qual oceano fica principalmente entre a África e a Austrália?",
+        "ht": "Ki oseyan ki sitiye sitou ant Afrik ak Ostrali?",
+        "de": "Welcher Ozean liegt hauptsächlich zwischen Afrika und Australien?",
+        "ar": "أي محيط يقع أساسًا بين أفريقيا وأستراليا؟",
+        "zh-CN": "非洲和澳大利亚之间主要是哪一个海洋？"
+      },
+      "options": [
+        {
+          "fr": "L'océan Indien",
+          "en": "The Indian Ocean",
+          "es": "El océano Índico",
+          "pt": "O oceano Índico",
+          "ht": "Oseyan Endyen an",
+          "de": "Der Indische Ozean",
+          "ar": "المحيط الهندي",
+          "zh-CN": "印度洋"
+        },
+        {
+          "fr": "L'océan Pacifique",
+          "en": "The Pacific Ocean",
+          "es": "El océano Pacífico",
+          "pt": "O oceano Pacífico",
+          "ht": "Oseyan Pasifik la",
+          "de": "Der Pazifische Ozean",
+          "ar": "المحيط الهادئ",
+          "zh-CN": "太平洋"
+        },
+        {
+          "fr": "L'océan Arctique",
+          "en": "The Arctic Ocean",
+          "es": "El océano Ártico",
+          "pt": "O oceano Ártico",
+          "ht": "Oseyan Aktik la",
+          "de": "Der Arktische Ozean",
+          "ar": "المحيط المتجمد الشمالي",
+          "zh-CN": "北冰洋"
+        },
+        {
+          "fr": "L'océan Austral",
+          "en": "The Southern Ocean",
+          "es": "El océano Antártico",
+          "pt": "O oceano Antártico",
+          "ht": "Oseyan Sid la",
+          "de": "Der Südliche Ozean",
+          "ar": "المحيط الجنوبي",
+          "zh-CN": "南大洋"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'océan Indien s'étend entre l'Afrique à l'ouest, l'Asie au nord et l'Australie à l'est.",
+        "en": "The Indian Ocean lies between Africa to the west, Asia to the north, and Australia to the east.",
+        "es": "El océano Índico se extiende entre África al oeste, Asia al norte y Australia al este.",
+        "pt": "O oceano Índico fica entre a África a oeste, a Ásia ao norte e a Austrália a leste.",
+        "ht": "Oseyan Endyen an chita ant Afrik nan lwès, Azi nan nò ak Ostrali nan lès.",
+        "de": "Der Indische Ozean liegt zwischen Afrika im Westen, Asien im Norden und Australien im Osten.",
+        "ar": "يمتد المحيط الهندي بين أفريقيا غربًا وآسيا شمالًا وأستراليا شرقًا.",
+        "zh-CN": "印度洋位于非洲以东、亚洲以南和澳大利亚以西之间。"
+      }
+    },
+    {
+      "id": "GEO-001-007",
+      "question": {
+        "fr": "Quel océan borde la côte est de l'Amérique du Nord ?",
+        "en": "Which ocean borders the east coast of North America?",
+        "es": "¿Qué océano baña la costa este de América del Norte?",
+        "pt": "Qual oceano banha a costa leste da América do Norte?",
+        "ht": "Ki oseyan ki bò kòt lès Amerik di Nò?",
+        "de": "Welcher Ozean grenzt an die Ostküste Nordamerikas?",
+        "ar": "أي محيط يحد الساحل الشرقي لأمريكا الشمالية؟",
+        "zh-CN": "哪个海洋濒临北美洲东海岸？"
+      },
+      "options": [
+        {
+          "fr": "L'océan Pacifique",
+          "en": "The Pacific Ocean",
+          "es": "El océano Pacífico",
+          "pt": "O oceano Pacífico",
+          "ht": "Oseyan Pasifik la",
+          "de": "Der Pazifische Ozean",
+          "ar": "المحيط الهادئ",
+          "zh-CN": "太平洋"
+        },
+        {
+          "fr": "L'océan Atlantique",
+          "en": "The Atlantic Ocean",
+          "es": "El océano Atlántico",
+          "pt": "O oceano Atlântico",
+          "ht": "Oseyan Atlantik la",
+          "de": "Der Atlantische Ozean",
+          "ar": "المحيط الأطلسي",
+          "zh-CN": "大西洋"
+        },
+        {
+          "fr": "L'océan Indien",
+          "en": "The Indian Ocean",
+          "es": "El océano Índico",
+          "pt": "O oceano Índico",
+          "ht": "Oseyan Endyen an",
+          "de": "Der Indische Ozean",
+          "ar": "المحيط الهندي",
+          "zh-CN": "印度洋"
+        },
+        {
+          "fr": "L'océan Austral",
+          "en": "The Southern Ocean",
+          "es": "El océano Antártico",
+          "pt": "O oceano Antártico",
+          "ht": "Oseyan Sid la",
+          "de": "Der Südliche Ozean",
+          "ar": "المحيط الجنوبي",
+          "zh-CN": "南大洋"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'océan Atlantique longe la côte est de l'Amérique du Nord et sépare les Amériques de l'Europe et de l'Afrique.",
+        "en": "The Atlantic Ocean borders eastern North America and separates the Americas from Europe and Africa.",
+        "es": "El océano Atlántico bordea el este de América del Norte y separa las Américas de Europa y África.",
+        "pt": "O oceano Atlântico banha o leste da América do Norte e separa as Américas da Europa e da África.",
+        "ht": "Oseyan Atlantik la bò kòt lès Amerik di Nò epi li separe Amerik yo ak Ewòp ak Afrik.",
+        "de": "Der Atlantische Ozean grenzt an die Ostküste Nordamerikas und trennt Amerika von Europa und Afrika.",
+        "ar": "يحد المحيط الأطلسي الساحل الشرقي لأمريكا الشمالية ويفصل الأمريكتين عن أوروبا وأفريقيا.",
+        "zh-CN": "大西洋濒临北美洲东海岸，并将美洲与欧洲、非洲分隔开来。"
+      }
+    },
+    {
+      "id": "GEO-001-008",
+      "question": {
+        "fr": "Quel océan entoure le continent antarctique ?",
+        "en": "Which ocean surrounds the Antarctic continent?",
+        "es": "¿Qué océano rodea el continente antártico?",
+        "pt": "Qual oceano circunda o continente antártico?",
+        "ht": "Ki oseyan ki antoure kontinan Antatik la?",
+        "de": "Welcher Ozean umgibt den Kontinent Antarktika?",
+        "ar": "أي محيط يحيط بقارة أنتاركتيكا؟",
+        "zh-CN": "哪个海洋环绕南极洲大陆？"
+      },
+      "options": [
+        {
+          "fr": "L'océan Arctique",
+          "en": "The Arctic Ocean",
+          "es": "El océano Ártico",
+          "pt": "O oceano Ártico",
+          "ht": "Oseyan Aktik la",
+          "de": "Der Arktische Ozean",
+          "ar": "المحيط المتجمد الشمالي",
+          "zh-CN": "北冰洋"
+        },
+        {
+          "fr": "L'océan Austral",
+          "en": "The Southern Ocean",
+          "es": "El océano Antártico",
+          "pt": "O oceano Antártico",
+          "ht": "Oseyan Sid la",
+          "de": "Der Südliche Ozean",
+          "ar": "المحيط الجنوبي",
+          "zh-CN": "南大洋"
+        },
+        {
+          "fr": "L'océan Atlantique",
+          "en": "The Atlantic Ocean",
+          "es": "El océano Atlántico",
+          "pt": "O oceano Atlântico",
+          "ht": "Oseyan Atlantik la",
+          "de": "Der Atlantische Ozean",
+          "ar": "المحيط الأطلسي",
+          "zh-CN": "大西洋"
+        },
+        {
+          "fr": "L'océan Indien",
+          "en": "The Indian Ocean",
+          "es": "El océano Índico",
+          "pt": "O oceano Índico",
+          "ht": "Oseyan Endyen an",
+          "de": "Der Indische Ozean",
+          "ar": "المحيط الهندي",
+          "zh-CN": "印度洋"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'océan Austral entoure l'Antarctique et relie les parties méridionales des océans Atlantique, Indien et Pacifique.",
+        "en": "The Southern Ocean surrounds Antarctica and connects the southern parts of the Atlantic, Indian, and Pacific Oceans.",
+        "es": "El océano Antártico rodea la Antártida y conecta las partes meridionales de los océanos Atlántico, Índico y Pacífico.",
+        "pt": "O oceano Antártico circunda a Antártida e conecta as partes meridionais dos oceanos Atlântico, Índico e Pacífico.",
+        "ht": "Oseyan Sid la antoure Antatik epi li konekte pati sid oseyan Atlantik, Endyen ak Pasifik yo.",
+        "de": "Der Südliche Ozean umgibt die Antarktis und verbindet die südlichen Teile des Atlantischen, Indischen und Pazifischen Ozeans.",
+        "ar": "يحيط المحيط الجنوبي بأنتاركتيكا ويربط الأجزاء الجنوبية من المحيطات الأطلسي والهندي والهادئ.",
+        "zh-CN": "南大洋环绕南极洲，并连接大西洋、印度洋和太平洋的南部海域。"
+      }
+    },
+    {
+      "id": "GEO-001-009",
+      "question": {
+        "fr": "Quel continent est situé entièrement dans l'hémisphère nord ?",
+        "en": "Which continent lies entirely in the Northern Hemisphere?",
+        "es": "¿Qué continente se encuentra completamente en el hemisferio norte?",
+        "pt": "Qual continente está inteiramente no Hemisfério Norte?",
+        "ht": "Ki kontinan ki chita nèt nan emisfè nò a?",
+        "de": "Welcher Kontinent liegt vollständig auf der Nordhalbkugel?",
+        "ar": "أي قارة تقع بالكامل في نصف الكرة الشمالي؟",
+        "zh-CN": "哪个大洲完全位于北半球？"
+      },
+      "options": [
+        {
+          "fr": "L'Antarctique",
+          "en": "Antarctica",
+          "es": "Antártida",
+          "pt": "Antártida",
+          "ht": "Antatik",
+          "de": "Antarktika",
+          "ar": "القارة القطبية الجنوبية",
+          "zh-CN": "南极洲"
+        },
+        {
+          "fr": "L'Australie",
+          "en": "Australia",
+          "es": "Australia",
+          "pt": "Austrália",
+          "ht": "Ostrali",
+          "de": "Australien",
+          "ar": "أستراليا",
+          "zh-CN": "澳大利亚"
+        },
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        },
+        {
+          "fr": "L'Amérique du Sud",
+          "en": "South America",
+          "es": "América del Sur",
+          "pt": "América do Sul",
+          "ht": "Amerik di Sid",
+          "de": "Südamerika",
+          "ar": "أمريكا الجنوبية",
+          "zh-CN": "南美洲"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "L'Europe se trouve entièrement au nord de l'équateur. Les autres continents proposés sont situés au sud ou traversés par l'équateur.",
+        "en": "Europe lies entirely north of the Equator. The other listed continents are south of it or crossed by it.",
+        "es": "Europa se encuentra completamente al norte del ecuador. Los otros continentes mencionados están al sur o son atravesados por él.",
+        "pt": "A Europa fica inteiramente ao norte do Equador. Os outros continentes citados ficam ao sul ou são atravessados por ele.",
+        "ht": "Ewòp chita nèt nan nò ekwatè a. Lòt kontinan yo swa nan sid li oswa ekwatè a travèse yo.",
+        "de": "Europa liegt vollständig nördlich des Äquators. Die anderen genannten Kontinente liegen südlich davon oder werden vom Äquator durchquert.",
+        "ar": "تقع أوروبا بالكامل شمال خط الاستواء، بينما تقع القارات الأخرى المذكورة جنوبه أو يمر الخط عبرها.",
+        "zh-CN": "欧洲完全位于赤道以北。其他选项中的大洲位于赤道以南或被赤道穿过。"
+      }
+    },
+    {
+      "id": "GEO-001-010",
+      "question": {
+        "fr": "Quel continent est recouvert presque entièrement de glace ?",
+        "en": "Which continent is almost entirely covered by ice?",
+        "es": "¿Qué continente está cubierto casi por completo de hielo?",
+        "pt": "Qual continente é quase inteiramente coberto por gelo?",
+        "ht": "Ki kontinan ki prèske nèt kouvri ak glas?",
+        "de": "Welcher Kontinent ist fast vollständig von Eis bedeckt?",
+        "ar": "أي قارة تغطيها الثلوج والجليد تقريبًا بالكامل؟",
+        "zh-CN": "哪个大洲几乎完全被冰层覆盖？"
+      },
+      "options": [
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        },
+        {
+          "fr": "L'Antarctique",
+          "en": "Antarctica",
+          "es": "Antártida",
+          "pt": "Antártida",
+          "ht": "Antatik",
+          "de": "Antarktika",
+          "ar": "القارة القطبية الجنوبية",
+          "zh-CN": "南极洲"
+        },
+        {
+          "fr": "L'Asie",
+          "en": "Asia",
+          "es": "Asia",
+          "pt": "Ásia",
+          "ht": "Azi",
+          "de": "Asien",
+          "ar": "آسيا",
+          "zh-CN": "亚洲"
+        },
+        {
+          "fr": "L'Afrique",
+          "en": "Africa",
+          "es": "África",
+          "pt": "África",
+          "ht": "Afrik",
+          "de": "Afrika",
+          "ar": "أفريقيا",
+          "zh-CN": "非洲"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'Antarctique est recouvert d'une immense calotte glaciaire qui contient la majeure partie de la glace terrestre.",
+        "en": "Antarctica is covered by an enormous ice sheet that contains most of Earth's land ice.",
+        "es": "La Antártida está cubierta por una enorme capa de hielo que contiene la mayor parte del hielo terrestre del planeta.",
+        "pt": "A Antártida é coberta por uma enorme camada de gelo que contém a maior parte do gelo continental da Terra.",
+        "ht": "Antatik kouvri ak yon gwo kouch glas ki gen pi fò glas ki sou tè planèt la.",
+        "de": "Die Antarktis ist von einem gewaltigen Eisschild bedeckt, der den größten Teil des Landeises der Erde enthält.",
+        "ar": "تغطي أنتاركتيكا طبقة جليدية هائلة تحتوي على معظم الجليد الموجود فوق اليابسة على الأرض.",
+        "zh-CN": "南极洲覆盖着巨大的冰盖，储存了地球上大部分陆地冰。"
+      }
+    },
+    {
+      "id": "GEO-001-011",
+      "question": {
+        "fr": "Quel océan se trouve entre l'Europe et l'Amérique du Nord ?",
+        "en": "Which ocean lies between Europe and North America?",
+        "es": "¿Qué océano se encuentra entre Europa y América del Norte?",
+        "pt": "Qual oceano fica entre a Europa e a América do Norte?",
+        "ht": "Ki oseyan ki ant Ewòp ak Amerik di Nò?",
+        "de": "Welcher Ozean liegt zwischen Europa und Nordamerika?",
+        "ar": "أي محيط يقع بين أوروبا وأمريكا الشمالية؟",
+        "zh-CN": "欧洲和北美洲之间是哪一个海洋？"
+      },
+      "options": [
+        {
+          "fr": "L'océan Indien",
+          "en": "The Indian Ocean",
+          "es": "El océano Índico",
+          "pt": "O oceano Índico",
+          "ht": "Oseyan Endyen an",
+          "de": "Der Indische Ozean",
+          "ar": "المحيط الهندي",
+          "zh-CN": "印度洋"
+        },
+        {
+          "fr": "L'océan Atlantique",
+          "en": "The Atlantic Ocean",
+          "es": "El océano Atlántico",
+          "pt": "O oceano Atlântico",
+          "ht": "Oseyan Atlantik la",
+          "de": "Der Atlantische Ozean",
+          "ar": "المحيط الأطلسي",
+          "zh-CN": "大西洋"
+        },
+        {
+          "fr": "L'océan Pacifique",
+          "en": "The Pacific Ocean",
+          "es": "El océano Pacífico",
+          "pt": "O oceano Pacífico",
+          "ht": "Oseyan Pasifik la",
+          "de": "Der Pazifische Ozean",
+          "ar": "المحيط الهادئ",
+          "zh-CN": "太平洋"
+        },
+        {
+          "fr": "L'océan Austral",
+          "en": "The Southern Ocean",
+          "es": "El océano Antártico",
+          "pt": "O oceano Antártico",
+          "ht": "Oseyan Sid la",
+          "de": "Der Südliche Ozean",
+          "ar": "المحيط الجنوبي",
+          "zh-CN": "南大洋"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'océan Atlantique Nord sépare l'Europe de l'Amérique du Nord.",
+        "en": "The North Atlantic Ocean separates Europe from North America.",
+        "es": "El océano Atlántico Norte separa Europa de América del Norte.",
+        "pt": "O oceano Atlântico Norte separa a Europa da América do Norte.",
+        "ht": "Oseyan Atlantik Nò a separe Ewòp ak Amerik di Nò.",
+        "de": "Der Nordatlantik trennt Europa von Nordamerika.",
+        "ar": "يفصل شمال المحيط الأطلسي بين أوروبا وأمريكا الشمالية.",
+        "zh-CN": "北大西洋将欧洲与北美洲分隔开来。"
+      }
+    },
+    {
+      "id": "GEO-001-012",
+      "question": {
+        "fr": "Quel continent est traversé par le tropique du Capricorne et le tropique du Cancer ?",
+        "en": "Which continent is crossed by both the Tropic of Cancer and the Tropic of Capricorn?",
+        "es": "¿Qué continente es atravesado por el trópico de Cáncer y el trópico de Capricornio?",
+        "pt": "Qual continente é atravessado pelo Trópico de Câncer e pelo Trópico de Capricórnio?",
+        "ht": "Ki kontinan twopik Kansè a ak twopik Kaprikòn nan travèse?",
+        "de": "Welcher Kontinent wird vom nördlichen und südlichen Wendekreis durchquert?",
+        "ar": "أي قارة يمر بها مدار السرطان ومدار الجدي؟",
+        "zh-CN": "哪个大洲同时被北回归线和南回归线穿过？"
+      },
+      "options": [
+        {
+          "fr": "L'Afrique",
+          "en": "Africa",
+          "es": "África",
+          "pt": "África",
+          "ht": "Afrik",
+          "de": "Afrika",
+          "ar": "أفريقيا",
+          "zh-CN": "非洲"
+        },
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        },
+        {
+          "fr": "L'Antarctique",
+          "en": "Antarctica",
+          "es": "Antártida",
+          "pt": "Antártida",
+          "ht": "Antatik",
+          "de": "Antarktika",
+          "ar": "القارة القطبية الجنوبية",
+          "zh-CN": "南极洲"
+        },
+        {
+          "fr": "L'Amérique du Nord",
+          "en": "North America",
+          "es": "América del Norte",
+          "pt": "América do Norte",
+          "ht": "Amerik di Nò",
+          "de": "Nordamerika",
+          "ar": "أمريكا الشمالية",
+          "zh-CN": "北美洲"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les deux tropiques traversent l'Afrique. Le continent s'étend donc à la fois dans les zones tropicales nord et sud.",
+        "en": "Both tropics cross Africa, placing parts of the continent in the northern and southern tropical zones.",
+        "es": "Ambos trópicos atraviesan África, por lo que el continente se extiende por las zonas tropicales norte y sur.",
+        "pt": "Os dois trópicos atravessam a África, que se estende pelas zonas tropicais norte e sul.",
+        "ht": "Tou de twopik yo travèse Afrik, sa ki fè kontinan an gen pati nan zòn twopikal nò ak sid yo.",
+        "de": "Beide Wendekreise verlaufen durch Afrika. Der Kontinent liegt somit in der nördlichen und südlichen tropischen Zone.",
+        "ar": "يمر المداران عبر أفريقيا، ولذلك تمتد القارة في المنطقتين المداريتين الشمالية والجنوبية.",
+        "zh-CN": "北回归线和南回归线都穿过非洲，因此非洲横跨南北两个热带区域。"
+      }
+    },
+    {
+      "id": "GEO-001-013",
+      "question": {
+        "fr": "Quel est le nom de l'océan situé au nord de l'Europe, de l'Asie et de l'Amérique du Nord ?",
+        "en": "What is the ocean north of Europe, Asia, and North America?",
+        "es": "¿Cómo se llama el océano situado al norte de Europa, Asia y América del Norte?",
+        "pt": "Qual é o nome do oceano situado ao norte da Europa, Ásia e América do Norte?",
+        "ht": "Ki non oseyan ki nan nò Ewòp, Azi ak Amerik di Nò?",
+        "de": "Wie heißt der Ozean nördlich von Europa, Asien und Nordamerika?",
+        "ar": "ما اسم المحيط الواقع شمال أوروبا وآسيا وأمريكا الشمالية؟",
+        "zh-CN": "位于欧洲、亚洲和北美洲以北的海洋叫什么？"
+      },
+      "options": [
+        {
+          "fr": "L'océan Austral",
+          "en": "The Southern Ocean",
+          "es": "El océano Antártico",
+          "pt": "O oceano Antártico",
+          "ht": "Oseyan Sid la",
+          "de": "Der Südliche Ozean",
+          "ar": "المحيط الجنوبي",
+          "zh-CN": "南大洋"
+        },
+        {
+          "fr": "L'océan Arctique",
+          "en": "The Arctic Ocean",
+          "es": "El océano Ártico",
+          "pt": "O oceano Ártico",
+          "ht": "Oseyan Aktik la",
+          "de": "Der Arktische Ozean",
+          "ar": "المحيط المتجمد الشمالي",
+          "zh-CN": "北冰洋"
+        },
+        {
+          "fr": "L'océan Indien",
+          "en": "The Indian Ocean",
+          "es": "El océano Índico",
+          "pt": "O oceano Índico",
+          "ht": "Oseyan Endyen an",
+          "de": "Der Indische Ozean",
+          "ar": "المحيط الهندي",
+          "zh-CN": "印度洋"
+        },
+        {
+          "fr": "L'océan Pacifique",
+          "en": "The Pacific Ocean",
+          "es": "El océano Pacífico",
+          "pt": "O oceano Pacífico",
+          "ht": "Oseyan Pasifik la",
+          "de": "Der Pazifische Ozean",
+          "ar": "المحيط الهادئ",
+          "zh-CN": "太平洋"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'océan Arctique est situé autour du pôle Nord et borde les régions septentrionales de ces trois continents.",
+        "en": "The Arctic Ocean surrounds the North Pole and borders the northern regions of these three continents.",
+        "es": "El océano Ártico rodea el Polo Norte y bordea las regiones septentrionales de estos tres continentes.",
+        "pt": "O oceano Ártico fica ao redor do Polo Norte e banha as regiões setentrionais desses três continentes.",
+        "ht": "Oseyan Aktik la antoure Pòl Nò a epi li bò rejyon nò twa kontinan sa yo.",
+        "de": "Der Arktische Ozean liegt um den Nordpol und grenzt an die nördlichen Regionen dieser drei Kontinente.",
+        "ar": "يقع المحيط المتجمد الشمالي حول القطب الشمالي ويحد المناطق الشمالية لهذه القارات الثلاث.",
+        "zh-CN": "北冰洋环绕北极，并濒临这三个大洲的北部地区。"
+      }
+    },
+    {
+      "id": "GEO-001-014",
+      "question": {
+        "fr": "Quel continent est situé à la fois dans les hémisphères nord, sud, est et ouest ?",
+        "en": "Which continent lies in all four hemispheres: Northern, Southern, Eastern, and Western?",
+        "es": "¿Qué continente se encuentra en los cuatro hemisferios: norte, sur, este y oeste?",
+        "pt": "Qual continente está nos quatro hemisférios: Norte, Sul, Oriental e Ocidental?",
+        "ht": "Ki kontinan ki gen pati nan kat emisfè yo: nò, sid, lès ak lwès?",
+        "de": "Welcher Kontinent liegt in allen vier Hemisphären: Nord, Süd, Ost und West?",
+        "ar": "أي قارة تقع في أنصاف الكرة الأربعة: الشمالي والجنوبي والشرقي والغربي؟",
+        "zh-CN": "哪个大洲同时跨越北半球、南半球、东半球和西半球？"
+      },
+      "options": [
+        {
+          "fr": "L'Afrique",
+          "en": "Africa",
+          "es": "África",
+          "pt": "África",
+          "ht": "Afrik",
+          "de": "Afrika",
+          "ar": "أفريقيا",
+          "zh-CN": "非洲"
+        },
+        {
+          "fr": "L'Asie",
+          "en": "Asia",
+          "es": "Asia",
+          "pt": "Ásia",
+          "ht": "Azi",
+          "de": "Asien",
+          "ar": "آسيا",
+          "zh-CN": "亚洲"
+        },
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        },
+        {
+          "fr": "L'Antarctique",
+          "en": "Antarctica",
+          "es": "Antártida",
+          "pt": "Antártida",
+          "ht": "Antatik",
+          "de": "Antarktika",
+          "ar": "القارة القطبية الجنوبية",
+          "zh-CN": "南极洲"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'Afrique est traversée par l'équateur et le méridien de Greenwich, ce qui la place dans les quatre hémisphères.",
+        "en": "Africa is crossed by both the Equator and the Greenwich Meridian, placing it in all four hemispheres.",
+        "es": "África está atravesada por el ecuador y el meridiano de Greenwich, por lo que se encuentra en los cuatro hemisferios.",
+        "pt": "A África é atravessada pelo Equador e pelo meridiano de Greenwich, ficando nos quatro hemisférios.",
+        "ht": "Ekwatè a ak meridyen Greenwich la travèse Afrik, sa ki mete l nan kat emisfè yo.",
+        "de": "Afrika wird vom Äquator und vom Nullmeridian durchquert und liegt dadurch in allen vier Hemisphären.",
+        "ar": "يمر خط الاستواء وخط غرينتش عبر أفريقيا، ولذلك تقع في أنصاف الكرة الأربعة.",
+        "zh-CN": "赤道和格林尼治本初子午线都穿过非洲，因此非洲横跨四个半球。"
+      }
+    },
+    {
+      "id": "GEO-001-015",
+      "question": {
+        "fr": "Quel continent est séparé de l'Asie par le détroit de Béring ?",
+        "en": "Which continent is separated from Asia by the Bering Strait?",
+        "es": "¿Qué continente está separado de Asia por el estrecho de Bering?",
+        "pt": "Qual continente é separado da Ásia pelo estreito de Bering?",
+        "ht": "Ki kontinan ki separe ak Azi pa kanal Bering lan?",
+        "de": "Welcher Kontinent ist durch die Beringstraße von Asien getrennt?",
+        "ar": "أي قارة يفصلها عن آسيا مضيق بيرينغ؟",
+        "zh-CN": "白令海峡将亚洲与哪个大洲分隔开？"
+      },
+      "options": [
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        },
+        {
+          "fr": "L'Amérique du Nord",
+          "en": "North America",
+          "es": "América del Norte",
+          "pt": "América do Norte",
+          "ht": "Amerik di Nò",
+          "de": "Nordamerika",
+          "ar": "أمريكا الشمالية",
+          "zh-CN": "北美洲"
+        },
+        {
+          "fr": "L'Amérique du Sud",
+          "en": "South America",
+          "es": "América del Sur",
+          "pt": "América do Sul",
+          "ht": "Amerik di Sid",
+          "de": "Südamerika",
+          "ar": "أمريكا الجنوبية",
+          "zh-CN": "南美洲"
+        },
+        {
+          "fr": "L'Afrique",
+          "en": "Africa",
+          "es": "África",
+          "pt": "África",
+          "ht": "Afrik",
+          "de": "Afrika",
+          "ar": "أفريقيا",
+          "zh-CN": "非洲"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le détroit de Béring se trouve entre la Sibérie, en Asie, et l'Alaska, en Amérique du Nord.",
+        "en": "The Bering Strait lies between Siberia in Asia and Alaska in North America.",
+        "es": "El estrecho de Bering se encuentra entre Siberia, en Asia, y Alaska, en América del Norte.",
+        "pt": "O estreito de Bering fica entre a Sibéria, na Ásia, e o Alasca, na América do Norte.",
+        "ht": "Kanal Bering lan chita ant Siberi nan Azi ak Alaska nan Amerik di Nò.",
+        "de": "Die Beringstraße liegt zwischen Sibirien in Asien und Alaska in Nordamerika.",
+        "ar": "يقع مضيق بيرينغ بين سيبيريا في آسيا وألاسكا في أمريكا الشمالية.",
+        "zh-CN": "白令海峡位于亚洲的西伯利亚与北美洲的阿拉斯加之间。"
+      }
+    },
+    {
+      "id": "GEO-001-016",
+      "question": {
+        "fr": "Quel océan est bordé par l'Afrique à l'ouest et l'Amérique du Sud à l'est ?",
+        "en": "Which ocean is bordered by Africa to the west and South America to the east?",
+        "es": "¿Qué océano está limitado por África al oeste y América del Sur al este?",
+        "pt": "Qual oceano é limitado pela África a oeste e pela América do Sul a leste?",
+        "ht": "Ki oseyan ki gen Afrik sou bò lwès li ak Amerik di Sid sou bò lès li?",
+        "de": "Welcher Ozean wird im Westen von Afrika und im Osten von Südamerika begrenzt?",
+        "ar": "أي محيط تحده أفريقيا من الغرب وأمريكا الجنوبية من الشرق؟",
+        "zh-CN": "哪个海洋西侧是非洲，东侧是南美洲？"
+      },
+      "options": [
+        {
+          "fr": "L'océan Pacifique",
+          "en": "The Pacific Ocean",
+          "es": "El océano Pacífico",
+          "pt": "O oceano Pacífico",
+          "ht": "Oseyan Pasifik la",
+          "de": "Der Pazifische Ozean",
+          "ar": "المحيط الهادئ",
+          "zh-CN": "太平洋"
+        },
+        {
+          "fr": "L'océan Indien",
+          "en": "The Indian Ocean",
+          "es": "El océano Índico",
+          "pt": "O oceano Índico",
+          "ht": "Oseyan Endyen an",
+          "de": "Der Indische Ozean",
+          "ar": "المحيط الهندي",
+          "zh-CN": "印度洋"
+        },
+        {
+          "fr": "L'océan Atlantique",
+          "en": "The Atlantic Ocean",
+          "es": "El océano Atlántico",
+          "pt": "O oceano Atlântico",
+          "ht": "Oseyan Atlantik la",
+          "de": "Der Atlantische Ozean",
+          "ar": "المحيط الأطلسي",
+          "zh-CN": "大西洋"
+        },
+        {
+          "fr": "L'océan Arctique",
+          "en": "The Arctic Ocean",
+          "es": "El océano Ártico",
+          "pt": "O oceano Ártico",
+          "ht": "Oseyan Aktik la",
+          "de": "Der Arktische Ozean",
+          "ar": "المحيط المتجمد الشمالي",
+          "zh-CN": "北冰洋"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "L'océan Atlantique se situe entre l'Afrique et l'Europe à l'est et les Amériques à l'ouest.",
+        "en": "The Atlantic Ocean lies between Africa and Europe to the east and the Americas to the west.",
+        "es": "El océano Atlántico se encuentra entre África y Europa al este y las Américas al oeste.",
+        "pt": "O oceano Atlântico fica entre a África e a Europa a leste e as Américas a oeste.",
+        "ht": "Oseyan Atlantik la chita ant Afrik ak Ewòp nan lès, epi Amerik yo nan lwès.",
+        "de": "Der Atlantische Ozean liegt zwischen Afrika und Europa im Osten sowie den Amerikas im Westen.",
+        "ar": "يقع المحيط الأطلسي بين أفريقيا وأوروبا شرقًا والأمريكتين غربًا.",
+        "zh-CN": "大西洋位于东侧的非洲、欧洲与西侧的美洲之间。"
+      }
+    },
+    {
+      "id": "GEO-001-017",
+      "question": {
+        "fr": "Quel continent est traversé par le fleuve Amazone ?",
+        "en": "Which continent is crossed by the Amazon River?",
+        "es": "¿Por qué continente fluye el río Amazonas?",
+        "pt": "Em qual continente corre o rio Amazonas?",
+        "ht": "Nan ki kontinan rivyè Amazòn nan koule?",
+        "de": "Durch welchen Kontinent fließt der Amazonas?",
+        "ar": "في أي قارة يجري نهر الأمازون؟",
+        "zh-CN": "亚马孙河流经哪个大洲？"
+      },
+      "options": [
+        {
+          "fr": "L'Afrique",
+          "en": "Africa",
+          "es": "África",
+          "pt": "África",
+          "ht": "Afrik",
+          "de": "Afrika",
+          "ar": "أفريقيا",
+          "zh-CN": "非洲"
+        },
+        {
+          "fr": "L'Amérique du Sud",
+          "en": "South America",
+          "es": "América del Sur",
+          "pt": "América do Sul",
+          "ht": "Amerik di Sid",
+          "de": "Südamerika",
+          "ar": "أمريكا الجنوبية",
+          "zh-CN": "南美洲"
+        },
+        {
+          "fr": "L'Asie",
+          "en": "Asia",
+          "es": "Asia",
+          "pt": "Ásia",
+          "ht": "Azi",
+          "de": "Asien",
+          "ar": "آسيا",
+          "zh-CN": "亚洲"
+        },
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'Amazone traverse une vaste partie de l'Amérique du Sud, notamment le Brésil, avant de se jeter dans l'océan Atlantique.",
+        "en": "The Amazon flows across a large part of South America, including Brazil, before reaching the Atlantic Ocean.",
+        "es": "El Amazonas atraviesa gran parte de América del Sur, incluido Brasil, antes de desembocar en el océano Atlántico.",
+        "pt": "O Amazonas atravessa grande parte da América do Sul, incluindo o Brasil, antes de desaguar no oceano Atlântico.",
+        "ht": "Amazòn nan travèse yon gwo pati nan Amerik di Sid, tankou Brezil, anvan li rive nan Oseyan Atlantik la.",
+        "de": "Der Amazonas fließt durch einen großen Teil Südamerikas, darunter Brasilien, bevor er in den Atlantik mündet.",
+        "ar": "يجري نهر الأمازون عبر مساحة واسعة من أمريكا الجنوبية، ومنها البرازيل، قبل أن يصب في المحيط الأطلسي.",
+        "zh-CN": "亚马孙河流经南美洲广大地区，包括巴西，最后注入大西洋。"
+      }
+    },
+    {
+      "id": "GEO-001-018",
+      "question": {
+        "fr": "Quel est le nom de la grande masse terrestre qui comprend l'Europe et l'Asie ?",
+        "en": "What is the name of the large landmass that includes Europe and Asia?",
+        "es": "¿Cómo se llama la gran masa terrestre que incluye Europa y Asia?",
+        "pt": "Como se chama a grande massa terrestre que inclui a Europa e a Ásia?",
+        "ht": "Ki non gwo mas tè ki gen Ewòp ak Azi ladan l?",
+        "de": "Wie heißt die große Landmasse, zu der Europa und Asien gehören?",
+        "ar": "ما اسم الكتلة الأرضية الكبيرة التي تضم أوروبا وآسيا؟",
+        "zh-CN": "包含欧洲和亚洲的巨大陆地板块叫什么？"
+      },
+      "options": [
+        {
+          "fr": "L'Afro-Eurasie",
+          "en": "Afro-Eurasia",
+          "es": "Afroeurasia",
+          "pt": "Afro-Eurásia",
+          "ht": "Afwo-Ewazi",
+          "de": "Afro-Eurasien",
+          "ar": "أفروأوراسيا",
+          "zh-CN": "亚欧非大陆"
+        },
+        {
+          "fr": "L'Eurasie",
+          "en": "Eurasia",
+          "es": "Eurasia",
+          "pt": "Eurásia",
+          "ht": "Ewazi",
+          "de": "Eurasien",
+          "ar": "أوراسيا",
+          "zh-CN": "欧亚大陆"
+        },
+        {
+          "fr": "L'Océanie",
+          "en": "Oceania",
+          "es": "Oceanía",
+          "pt": "Oceania",
+          "ht": "Oseyani",
+          "de": "Ozeanien",
+          "ar": "أوقيانوسيا",
+          "zh-CN": "大洋洲"
+        },
+        {
+          "fr": "La Gondwana",
+          "en": "Gondwana",
+          "es": "Gondwana",
+          "pt": "Gondwana",
+          "ht": "Gondwana",
+          "de": "Gondwana",
+          "ar": "غوندوانا",
+          "zh-CN": "冈瓦纳大陆"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'Eurasie est la vaste masse terrestre continue formée par l'Europe et l'Asie.",
+        "en": "Eurasia is the continuous landmass formed by Europe and Asia.",
+        "es": "Eurasia es la gran masa terrestre continua formada por Europa y Asia.",
+        "pt": "A Eurásia é a grande massa terrestre contínua formada pela Europa e pela Ásia.",
+        "ht": "Ewazi se gwo mas tè ki kontinye san separasyon lanmè ant Ewòp ak Azi.",
+        "de": "Eurasien ist die zusammenhängende Landmasse aus Europa und Asien.",
+        "ar": "أوراسيا هي الكتلة الأرضية المتصلة التي تتكون من أوروبا وآسيا.",
+        "zh-CN": "欧亚大陆是由欧洲和亚洲组成的连续陆地。"
+      }
+    },
+    {
+      "id": "GEO-001-019",
+      "question": {
+        "fr": "Quel océan est le plus petit des cinq océans généralement reconnus ?",
+        "en": "Which is the smallest of the five commonly recognized oceans?",
+        "es": "¿Cuál es el más pequeño de los cinco océanos generalmente reconocidos?",
+        "pt": "Qual é o menor dos cinco oceanos geralmente reconhecidos?",
+        "ht": "Ki pi piti nan senk oseyan yo rekonèt an jeneral?",
+        "de": "Welcher der fünf allgemein anerkannten Ozeane ist der kleinste?",
+        "ar": "ما أصغر المحيطات الخمسة المعترف بها عمومًا؟",
+        "zh-CN": "通常公认的五大洋中，面积最小的是哪一个？"
+      },
+      "options": [
+        {
+          "fr": "L'océan Indien",
+          "en": "The Indian Ocean",
+          "es": "El océano Índico",
+          "pt": "O oceano Índico",
+          "ht": "Oseyan Endyen an",
+          "de": "Der Indische Ozean",
+          "ar": "المحيط الهندي",
+          "zh-CN": "印度洋"
+        },
+        {
+          "fr": "L'océan Arctique",
+          "en": "The Arctic Ocean",
+          "es": "El océano Ártico",
+          "pt": "O oceano Ártico",
+          "ht": "Oseyan Aktik la",
+          "de": "Der Arktische Ozean",
+          "ar": "المحيط المتجمد الشمالي",
+          "zh-CN": "北冰洋"
+        },
+        {
+          "fr": "L'océan Atlantique",
+          "en": "The Atlantic Ocean",
+          "es": "El océano Atlántico",
+          "pt": "O oceano Atlântico",
+          "ht": "Oseyan Atlantik la",
+          "de": "Der Atlantische Ozean",
+          "ar": "المحيط الأطلسي",
+          "zh-CN": "大西洋"
+        },
+        {
+          "fr": "L'océan Austral",
+          "en": "The Southern Ocean",
+          "es": "El océano Antártico",
+          "pt": "O oceano Antártico",
+          "ht": "Oseyan Sid la",
+          "de": "Der Südliche Ozean",
+          "ar": "المحيط الجنوبي",
+          "zh-CN": "南大洋"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'océan Arctique est le plus petit des cinq océans généralement reconnus.",
+        "en": "The Arctic Ocean is the smallest of the five commonly recognized oceans.",
+        "es": "El océano Ártico es el más pequeño de los cinco océanos generalmente reconocidos.",
+        "pt": "O oceano Ártico é o menor dos cinco oceanos geralmente reconhecidos.",
+        "ht": "Oseyan Aktik la se pi piti nan senk oseyan yo rekonèt an jeneral.",
+        "de": "Der Arktische Ozean ist der kleinste der fünf allgemein anerkannten Ozeane.",
+        "ar": "المحيط المتجمد الشمالي هو أصغر المحيطات الخمسة المعترف بها عمومًا.",
+        "zh-CN": "北冰洋是通常公认的五大洋中面积最小的一个。"
+      }
+    },
+    {
+      "id": "GEO-001-020",
+      "question": {
+        "fr": "Quel continent se trouve principalement dans l'hémisphère sud et est entouré par les océans Indien et Pacifique ?",
+        "en": "Which continent lies mainly in the Southern Hemisphere and is surrounded by the Indian and Pacific Oceans?",
+        "es": "¿Qué continente se encuentra principalmente en el hemisferio sur y está rodeado por los océanos Índico y Pacífico?",
+        "pt": "Qual continente fica principalmente no Hemisfério Sul e é banhado pelos oceanos Índico e Pacífico?",
+        "ht": "Ki kontinan ki sitiye sitou nan emisfè sid la, ant Oseyan Endyen ak Oseyan Pasifik?",
+        "de": "Welcher Kontinent liegt hauptsächlich auf der Südhalbkugel und wird vom Indischen und Pazifischen Ozean umgeben?",
+        "ar": "أي قارة تقع أساسًا في نصف الكرة الجنوبي ويحيط بها المحيطان الهندي والهادئ؟",
+        "zh-CN": "哪个大洲主要位于南半球，并濒临印度洋和太平洋？"
+      },
+      "options": [
+        {
+          "fr": "L'Europe",
+          "en": "Europe",
+          "es": "Europa",
+          "pt": "Europa",
+          "ht": "Ewòp",
+          "de": "Europa",
+          "ar": "أوروبا",
+          "zh-CN": "欧洲"
+        },
+        {
+          "fr": "L'Asie",
+          "en": "Asia",
+          "es": "Asia",
+          "pt": "Ásia",
+          "ht": "Azi",
+          "de": "Asien",
+          "ar": "آسيا",
+          "zh-CN": "亚洲"
+        },
+        {
+          "fr": "L'Australie",
+          "en": "Australia",
+          "es": "Australia",
+          "pt": "Austrália",
+          "ht": "Ostrali",
+          "de": "Australien",
+          "ar": "أستراليا",
+          "zh-CN": "澳大利亚"
+        },
+        {
+          "fr": "L'Amérique du Nord",
+          "en": "North America",
+          "es": "América del Norte",
+          "pt": "América do Norte",
+          "ht": "Amerik di Nò",
+          "de": "Nordamerika",
+          "ar": "أمريكا الشمالية",
+          "zh-CN": "北美洲"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "L'Australie se trouve entièrement dans l'hémisphère sud et entre l'océan Indien et l'océan Pacifique.",
+        "en": "Australia lies entirely in the Southern Hemisphere, between the Indian and Pacific Oceans.",
+        "es": "Australia se encuentra completamente en el hemisferio sur, entre los océanos Índico y Pacífico.",
+        "pt": "A Austrália fica inteiramente no Hemisfério Sul, entre os oceanos Índico e Pacífico.",
+        "ht": "Ostrali chita nèt nan emisfè sid la, ant Oseyan Endyen ak Oseyan Pasifik.",
+        "de": "Australien liegt vollständig auf der Südhalbkugel zwischen dem Indischen und dem Pazifischen Ozean.",
+        "ar": "تقع أستراليا بالكامل في نصف الكرة الجنوبي بين المحيط الهندي والمحيط الهادئ.",
+        "zh-CN": "澳大利亚完全位于南半球，处于印度洋和太平洋之间。"
+      }
+    }
+  ]
+}
