@@ -1,0 +1,1336 @@
+{
+  "id": "GEO-003",
+  "category": "world",
+  "title": {
+    "fr": "Les frontières et les territoires",
+    "en": "Borders and Territories",
+    "es": "Las fronteras y los territorios",
+    "pt": "As fronteiras e os territórios",
+    "ht": "Fwontyè ak teritwa yo",
+    "de": "Grenzen und Gebiete",
+    "ar": "الحدود والأقاليم",
+    "zh-CN": "边界与领土"
+  },
+  "questions": [
+    {
+      "id": "GEO-003-001",
+      "question": {
+        "fr": "Quel pays possède la plus longue frontière terrestre internationale avec le Canada ?",
+        "en": "Which country shares the longest international land border with Canada?",
+        "es": "¿Qué país comparte la frontera terrestre internacional más larga con Canadá?",
+        "pt": "Qual país compartilha a maior fronteira terrestre internacional com o Canadá?",
+        "ht": "Ki peyi ki gen pi long fwontyè tè entènasyonal ak Kanada?",
+        "de": "Welches Land hat die längste internationale Landgrenze mit Kanada?",
+        "ar": "أي دولة تشترك مع كندا في أطول حدود برية دولية؟",
+        "zh-CN": "哪个国家与加拿大拥有最长的国际陆地边界？"
+      },
+      "options": [
+        {
+          "fr": "États-Unis",
+          "en": "United States",
+          "es": "Estados Unidos",
+          "pt": "Estados Unidos",
+          "ht": "Etazini",
+          "de": "Vereinigte Staaten",
+          "ar": "الولايات المتحدة",
+          "zh-CN": "美国"
+        },
+        {
+          "fr": "Mexique",
+          "en": "Mexico",
+          "es": "México",
+          "pt": "México",
+          "ht": "Meksik",
+          "de": "Mexiko",
+          "ar": "المكسيك",
+          "zh-CN": "墨西哥"
+        },
+        {
+          "fr": "Russie",
+          "en": "Russia",
+          "es": "Rusia",
+          "pt": "Rússia",
+          "ht": "Larisi",
+          "de": "Russland",
+          "ar": "روسيا",
+          "zh-CN": "俄罗斯"
+        },
+        {
+          "fr": "Danemark",
+          "en": "Denmark",
+          "es": "Dinamarca",
+          "pt": "Dinamarca",
+          "ht": "Dànmak",
+          "de": "Dänemark",
+          "ar": "الدنمارك",
+          "zh-CN": "丹麦"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Canada partage une très longue frontière terrestre avec les États-Unis, y compris celle de l'Alaska.",
+        "en": "Canada shares a very long land border with the United States, including the Alaska boundary.",
+        "es": "Canadá comparte una frontera terrestre muy larga con Estados Unidos, incluida la de Alaska.",
+        "pt": "O Canadá compartilha uma fronteira terrestre muito extensa com os Estados Unidos, incluindo a do Alasca.",
+        "ht": "Kanada gen yon fwontyè tè ki trè long ak Etazini, ansanm ak fwontyè Alaska a.",
+        "de": "Kanada teilt eine sehr lange Landgrenze mit den Vereinigten Staaten, einschließlich der Grenze zu Alaska.",
+        "ar": "تشترك كندا مع الولايات المتحدة في حدود برية طويلة جدًا، بما في ذلك حدود ألاسكا.",
+        "zh-CN": "加拿大与美国拥有很长的陆地边界，其中也包括阿拉斯加边界。"
+      }
+    },
+    {
+      "id": "GEO-003-002",
+      "question": {
+        "fr": "Quel petit État est entièrement entouré par l'Italie ?",
+        "en": "Which small state is entirely surrounded by Italy?",
+        "es": "¿Qué pequeño Estado está completamente rodeado por Italia?",
+        "pt": "Qual pequeno Estado é totalmente cercado pela Itália?",
+        "ht": "Ki ti peyi ki antoure nèt ak Itali?",
+        "de": "Welcher kleine Staat ist vollständig von Italien umgeben?",
+        "ar": "ما الدولة الصغيرة المحاطة بالكامل بإيطاليا؟",
+        "zh-CN": "哪个小国完全被意大利包围？"
+      },
+      "options": [
+        {
+          "fr": "Monaco",
+          "en": "Monaco",
+          "es": "Mónaco",
+          "pt": "Mônaco",
+          "ht": "Monako",
+          "de": "Monaco",
+          "ar": "موناكو",
+          "zh-CN": "摩纳哥"
+        },
+        {
+          "fr": "Saint-Marin",
+          "en": "San Marino",
+          "es": "San Marino",
+          "pt": "San Marino",
+          "ht": "Sen-Maren",
+          "de": "San Marino",
+          "ar": "سان مارينو",
+          "zh-CN": "圣马力诺"
+        },
+        {
+          "fr": "Andorre",
+          "en": "Andorra",
+          "es": "Andorra",
+          "pt": "Andorra",
+          "ht": "Andò",
+          "de": "Andorra",
+          "ar": "أندورا",
+          "zh-CN": "安道尔"
+        },
+        {
+          "fr": "Malte",
+          "en": "Malta",
+          "es": "Malta",
+          "pt": "Malta",
+          "ht": "Malta",
+          "de": "Malta",
+          "ar": "مالطا",
+          "zh-CN": "马耳他"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Saint-Marin est un micro-État enclavé dans le territoire italien.",
+        "en": "San Marino is a microstate enclosed within Italian territory.",
+        "es": "San Marino es un microestado enclavado dentro del territorio italiano.",
+        "pt": "San Marino é um micropaís inteiramente cercado pelo território italiano.",
+        "ht": "Sen-Maren se yon ti peyi ki antoure nèt ak teritwa Itali.",
+        "de": "San Marino ist ein Mikrostaat, der vollständig von italienischem Gebiet umgeben ist.",
+        "ar": "سان مارينو دولة صغيرة محاطة بالكامل بالأراضي الإيطالية.",
+        "zh-CN": "圣马力诺是一个完全被意大利领土包围的微型国家。"
+      }
+    },
+    {
+      "id": "GEO-003-003",
+      "question": {
+        "fr": "Quel pays est enclavé entre l'Afrique du Sud ?",
+        "en": "Which country is enclaved within South Africa?",
+        "es": "¿Qué país está enclavado dentro de Sudáfrica?",
+        "pt": "Qual país está completamente cercado pela África do Sul?",
+        "ht": "Ki peyi ki antoure nèt ak Lafrik di Sid?",
+        "de": "Welches Land ist vollständig von Südafrika umgeben?",
+        "ar": "أي دولة تقع بالكامل داخل حدود جنوب أفريقيا؟",
+        "zh-CN": "哪个国家完全被南非包围？"
+      },
+      "options": [
+        {
+          "fr": "Botswana",
+          "en": "Botswana",
+          "es": "Botsuana",
+          "pt": "Botsuana",
+          "ht": "Botswana",
+          "de": "Botswana",
+          "ar": "بوتسوانا",
+          "zh-CN": "博茨瓦纳"
+        },
+        {
+          "fr": "Lesotho",
+          "en": "Lesotho",
+          "es": "Lesoto",
+          "pt": "Lesoto",
+          "ht": "Lesoto",
+          "de": "Lesotho",
+          "ar": "ليسوتو",
+          "zh-CN": "莱索托"
+        },
+        {
+          "fr": "Namibie",
+          "en": "Namibia",
+          "es": "Namibia",
+          "pt": "Namíbia",
+          "ht": "Namibi",
+          "de": "Namibia",
+          "ar": "ناميبيا",
+          "zh-CN": "纳米比亚"
+        },
+        {
+          "fr": "Zimbabwe",
+          "en": "Zimbabwe",
+          "es": "Zimbabue",
+          "pt": "Zimbábue",
+          "ht": "Zimbabwe",
+          "de": "Simbabwe",
+          "ar": "زيمبابوي",
+          "zh-CN": "津巴布韦"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Lesotho est un État indépendant entièrement entouré par l'Afrique du Sud.",
+        "en": "Lesotho is an independent country completely surrounded by South Africa.",
+        "es": "Lesoto es un país independiente completamente rodeado por Sudáfrica.",
+        "pt": "Lesoto é um país independente totalmente cercado pela África do Sul.",
+        "ht": "Lesoto se yon peyi endepandan ki antoure nèt ak Lafrik di Sid.",
+        "de": "Lesotho ist ein unabhängiger Staat, der vollständig von Südafrika umgeben ist.",
+        "ar": "ليسوتو دولة مستقلة محاطة بالكامل بجنوب أفريقيا.",
+        "zh-CN": "莱索托是一个完全被南非包围的独立国家。"
+      }
+    },
+    {
+      "id": "GEO-003-004",
+      "question": {
+        "fr": "Comment appelle-t-on un territoire entièrement entouré par un autre État ?",
+        "en": "What is a territory completely surrounded by another state called?",
+        "es": "¿Cómo se llama un territorio completamente rodeado por otro Estado?",
+        "pt": "Como se chama um território totalmente cercado por outro Estado?",
+        "ht": "Ki non yo bay yon teritwa yon lòt peyi antoure nèt?",
+        "de": "Wie nennt man ein Gebiet, das vollständig von einem anderen Staat umgeben ist?",
+        "ar": "ماذا يسمى الإقليم المحاط بالكامل بدولة أخرى؟",
+        "zh-CN": "完全被另一个国家包围的领土叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Une péninsule",
+          "en": "A peninsula",
+          "es": "Una península",
+          "pt": "Uma península",
+          "ht": "Yon penensil",
+          "de": "Eine Halbinsel",
+          "ar": "شبه جزيرة",
+          "zh-CN": "半岛"
+        },
+        {
+          "fr": "Une enclave",
+          "en": "An enclave",
+          "es": "Un enclave",
+          "pt": "Um enclave",
+          "ht": "Yon anklav",
+          "de": "Eine Enklave",
+          "ar": "جيب",
+          "zh-CN": "飞地"
+        },
+        {
+          "fr": "Un archipel",
+          "en": "An archipelago",
+          "es": "Un archipiélago",
+          "pt": "Um arquipélago",
+          "ht": "Yon achipèl",
+          "de": "Ein Archipel",
+          "ar": "أرخبيل",
+          "zh-CN": "群岛"
+        },
+        {
+          "fr": "Un isthme",
+          "en": "An isthmus",
+          "es": "Un istmo",
+          "pt": "Um istmo",
+          "ht": "Yon istm",
+          "de": "Eine Landenge",
+          "ar": "برزخ",
+          "zh-CN": "地峡"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Une enclave est un territoire entièrement entouré par le territoire d'un autre État.",
+        "en": "An enclave is a territory completely surrounded by the territory of another state.",
+        "es": "Un enclave es un territorio completamente rodeado por el territorio de otro Estado.",
+        "pt": "Um enclave é um território totalmente cercado pelo território de outro Estado.",
+        "ht": "Yon anklav se yon teritwa yon lòt peyi antoure nèt.",
+        "de": "Eine Enklave ist ein Gebiet, das vollständig vom Gebiet eines anderen Staates umgeben ist.",
+        "ar": "الجيب هو إقليم محاط بالكامل بأراضي دولة أخرى.",
+        "zh-CN": "飞地是指完全被另一个国家领土包围的地区。"
+      }
+    },
+    {
+      "id": "GEO-003-005",
+      "question": {
+        "fr": "Quel pays possède une frontière terrestre avec le Portugal ?",
+        "en": "Which country shares a land border with Portugal?",
+        "es": "¿Qué país comparte una frontera terrestre con Portugal?",
+        "pt": "Qual país faz fronteira terrestre com Portugal?",
+        "ht": "Ki peyi ki gen fwontyè tè ak Pòtigal?",
+        "de": "Welches Land hat eine Landgrenze mit Portugal?",
+        "ar": "أي دولة لها حدود برية مع البرتغال؟",
+        "zh-CN": "哪个国家与葡萄牙接壤？"
+      },
+      "options": [
+        {
+          "fr": "France",
+          "en": "France",
+          "es": "Francia",
+          "pt": "França",
+          "ht": "Lafrans",
+          "de": "Frankreich",
+          "ar": "فرنسا",
+          "zh-CN": "法国"
+        },
+        {
+          "fr": "Espagne",
+          "en": "Spain",
+          "es": "España",
+          "pt": "Espanha",
+          "ht": "Espay",
+          "de": "Spanien",
+          "ar": "إسبانيا",
+          "zh-CN": "西班牙"
+        },
+        {
+          "fr": "Italie",
+          "en": "Italy",
+          "es": "Italia",
+          "pt": "Itália",
+          "ht": "Itali",
+          "de": "Italien",
+          "ar": "إيطاليا",
+          "zh-CN": "意大利"
+        },
+        {
+          "fr": "Maroc",
+          "en": "Morocco",
+          "es": "Marruecos",
+          "pt": "Marrocos",
+          "ht": "Mawòk",
+          "de": "Marokko",
+          "ar": "المغرب",
+          "zh-CN": "摩洛哥"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'Espagne est le seul pays avec lequel le Portugal partage une frontière terrestre.",
+        "en": "Spain is the only country with which Portugal shares a land border.",
+        "es": "España es el único país con el que Portugal comparte una frontera terrestre.",
+        "pt": "A Espanha é o único país com o qual Portugal compartilha uma fronteira terrestre.",
+        "ht": "Espay se sèl peyi Pòtigal gen fwontyè tè ak li.",
+        "de": "Spanien ist das einzige Land, mit dem Portugal eine Landgrenze teilt.",
+        "ar": "إسبانيا هي الدولة الوحيدة التي تشترك مع البرتغال في حدود برية.",
+        "zh-CN": "西班牙是唯一与葡萄牙接壤的国家。"
+      }
+    },
+    {
+      "id": "GEO-003-006",
+      "question": {
+        "fr": "Quel territoire est partagé entre la France et l'Espagne dans les Pyrénées ?",
+        "en": "Which territory lies between France and Spain in the Pyrenees?",
+        "es": "¿Qué territorio se encuentra entre Francia y España en los Pirineos?",
+        "pt": "Qual território fica entre a França e a Espanha nos Pireneus?",
+        "ht": "Ki teritwa ki nan mòn Pirene yo ant Lafrans ak Espay?",
+        "de": "Welches Gebiet liegt in den Pyrenäen zwischen Frankreich und Spanien?",
+        "ar": "أي إقليم يقع بين فرنسا وإسبانيا في جبال البرانس؟",
+        "zh-CN": "比利牛斯山脉中位于法国和西班牙之间的是哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Andorre",
+          "en": "Andorra",
+          "es": "Andorra",
+          "pt": "Andorra",
+          "ht": "Andò",
+          "de": "Andorra",
+          "ar": "أندورا",
+          "zh-CN": "安道尔"
+        },
+        {
+          "fr": "Luxembourg",
+          "en": "Luxembourg",
+          "es": "Luxemburgo",
+          "pt": "Luxemburgo",
+          "ht": "Liksanbou",
+          "de": "Luxemburg",
+          "ar": "لوكسمبورغ",
+          "zh-CN": "卢森堡"
+        },
+        {
+          "fr": "Liechtenstein",
+          "en": "Liechtenstein",
+          "es": "Liechtenstein",
+          "pt": "Liechtenstein",
+          "ht": "Liechtenstein",
+          "de": "Liechtenstein",
+          "ar": "ليختنشتاين",
+          "zh-CN": "列支敦士登"
+        },
+        {
+          "fr": "Monaco",
+          "en": "Monaco",
+          "es": "Mónaco",
+          "pt": "Mônaco",
+          "ht": "Monako",
+          "de": "Monaco",
+          "ar": "موناكو",
+          "zh-CN": "摩纳哥"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Andorre est un petit État souverain situé dans les Pyrénées, entre la France et l'Espagne.",
+        "en": "Andorra is a small sovereign state in the Pyrenees between France and Spain.",
+        "es": "Andorra es un pequeño Estado soberano situado en los Pirineos, entre Francia y España.",
+        "pt": "Andorra é um pequeno Estado soberano nos Pireneus, entre a França e a Espanha.",
+        "ht": "Andò se yon ti peyi endepandan nan mòn Pirene yo, ant Lafrans ak Espay.",
+        "de": "Andorra ist ein kleiner souveräner Staat in den Pyrenäen zwischen Frankreich und Spanien.",
+        "ar": "أندورا دولة صغيرة ذات سيادة تقع في جبال البرانس بين فرنسا وإسبانيا.",
+        "zh-CN": "安道尔是位于比利牛斯山脉、法国和西班牙之间的主权小国。"
+      }
+    },
+    {
+      "id": "GEO-003-007",
+      "question": {
+        "fr": "Quel pays possède le territoire du Kaliningrad, séparé du reste du pays ?",
+        "en": "Which country owns the Kaliningrad territory, separated from the rest of the country?",
+        "es": "¿Qué país posee el territorio de Kaliningrado, separado del resto del país?",
+        "pt": "Qual país possui o território de Kaliningrado, separado do restante do país?",
+        "ht": "Ki peyi ki posede teritwa Kaliningrad la, ki separe ak rès peyi a?",
+        "de": "Zu welchem Land gehört das vom übrigen Staatsgebiet getrennte Kaliningrad?",
+        "ar": "أي دولة تملك إقليم كالينينغراد المنفصل عن بقية أراضيها؟",
+        "zh-CN": "加里宁格勒地区属于哪个国家，且与该国主体领土分离？"
+      },
+      "options": [
+        {
+          "fr": "Pologne",
+          "en": "Poland",
+          "es": "Polonia",
+          "pt": "Polônia",
+          "ht": "Polòy",
+          "de": "Polen",
+          "ar": "بولندا",
+          "zh-CN": "波兰"
+        },
+        {
+          "fr": "Russie",
+          "en": "Russia",
+          "es": "Rusia",
+          "pt": "Rússia",
+          "ht": "Larisi",
+          "de": "Russland",
+          "ar": "روسيا",
+          "zh-CN": "俄罗斯"
+        },
+        {
+          "fr": "Lituanie",
+          "en": "Lithuania",
+          "es": "Lituania",
+          "pt": "Lituânia",
+          "ht": "Lityani",
+          "de": "Litauen",
+          "ar": "ليتوانيا",
+          "zh-CN": "立陶宛"
+        },
+        {
+          "fr": "Biélorussie",
+          "en": "Belarus",
+          "es": "Bielorrusia",
+          "pt": "Bielorrússia",
+          "ht": "Belaris",
+          "de": "Belarus",
+          "ar": "بيلاروس",
+          "zh-CN": "白俄罗斯"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Kaliningrad est un territoire russe situé sur la mer Baltique, entre la Pologne et la Lituanie.",
+        "en": "Kaliningrad is a Russian territory on the Baltic Sea, between Poland and Lithuania.",
+        "es": "Kaliningrado es un territorio ruso en el mar Báltico, entre Polonia y Lituania.",
+        "pt": "Kaliningrado é um território russo no mar Báltico, entre a Polônia e a Lituânia.",
+        "ht": "Kaliningrad se yon teritwa Ris bò lanmè Baltik la, ant Polòy ak Lityani.",
+        "de": "Kaliningrad ist ein russisches Gebiet an der Ostsee zwischen Polen und Litauen.",
+        "ar": "كالينينغراد إقليم روسي على بحر البلطيق بين بولندا وليتوانيا.",
+        "zh-CN": "加里宁格勒是俄罗斯在波罗的海沿岸的一块领土，位于波兰和立陶宛之间。"
+      }
+    },
+    {
+      "id": "GEO-003-008",
+      "question": {
+        "fr": "Quel pays est séparé en deux parties par la Malaisie péninsulaire et l'île de Bornéo ?",
+        "en": "Which country has territory on both the Malay Peninsula and the island of Borneo?",
+        "es": "¿Qué país tiene territorio tanto en la península malaya como en la isla de Borneo?",
+        "pt": "Qual país possui território tanto na Península Malaia quanto na ilha de Bornéu?",
+        "ht": "Ki peyi ki gen teritwa ni sou penensil Malay la ni sou zile Borneo a?",
+        "de": "Welches Land besitzt Gebiete auf der Malaiischen Halbinsel und auf Borneo?",
+        "ar": "أي دولة لها أراضٍ في شبه جزيرة الملايو وجزيرة بورنيو؟",
+        "zh-CN": "哪个国家在马来半岛和婆罗洲岛上都拥有领土？"
+      },
+      "options": [
+        {
+          "fr": "Indonésie",
+          "en": "Indonesia",
+          "es": "Indonesia",
+          "pt": "Indonésia",
+          "ht": "Endonezi",
+          "de": "Indonesien",
+          "ar": "إندونيسيا",
+          "zh-CN": "印度尼西亚"
+        },
+        {
+          "fr": "Malaisie",
+          "en": "Malaysia",
+          "es": "Malasia",
+          "pt": "Malásia",
+          "ht": "Malezi",
+          "de": "Malaysia",
+          "ar": "ماليزيا",
+          "zh-CN": "马来西亚"
+        },
+        {
+          "fr": "Singapour",
+          "en": "Singapore",
+          "es": "Singapur",
+          "pt": "Singapura",
+          "ht": "Singapou",
+          "de": "Singapur",
+          "ar": "سنغافورة",
+          "zh-CN": "新加坡"
+        },
+        {
+          "fr": "Brunei",
+          "en": "Brunei",
+          "es": "Brunéi",
+          "pt": "Brunei",
+          "ht": "Brunei",
+          "de": "Brunei",
+          "ar": "بروناي",
+          "zh-CN": "文莱"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La Malaisie comprend une partie située sur la péninsule malaise et une autre sur l'île de Bornéo.",
+        "en": "Malaysia has one part on the Malay Peninsula and another on the island of Borneo.",
+        "es": "Malasia tiene una parte en la península malaya y otra en la isla de Borneo.",
+        "pt": "A Malásia tem uma parte na Península Malaia e outra na ilha de Bornéu.",
+        "ht": "Malezi gen yon pati sou penensil Malay la ak yon lòt pati sou zile Borneo a.",
+        "de": "Malaysia besteht aus einem Teil auf der Malaiischen Halbinsel und einem weiteren auf Borneo.",
+        "ar": "تتكون ماليزيا من جزء في شبه جزيرة الملايو وجزء آخر في جزيرة بورنيو.",
+        "zh-CN": "马来西亚的一部分位于马来半岛，另一部分位于婆罗洲岛。"
+      }
+    },
+    {
+      "id": "GEO-003-009",
+      "question": {
+        "fr": "Quel pays est entièrement entouré par le territoire du Sénégal ?",
+        "en": "Which country is almost entirely surrounded by Senegal?",
+        "es": "¿Qué país está casi completamente rodeado por Senegal?",
+        "pt": "Qual país é quase totalmente cercado pelo Senegal?",
+        "ht": "Ki peyi ki prèske antoure nèt ak Senegal?",
+        "de": "Welches Land ist fast vollständig von Senegal umgeben?",
+        "ar": "أي دولة محاطة تقريبًا بالكامل بالسنغال؟",
+        "zh-CN": "哪个国家几乎完全被塞内加尔包围？"
+      },
+      "options": [
+        {
+          "fr": "Gambie",
+          "en": "The Gambia",
+          "es": "Gambia",
+          "pt": "Gâmbia",
+          "ht": "Gambi",
+          "de": "Gambia",
+          "ar": "غامبيا",
+          "zh-CN": "冈比亚"
+        },
+        {
+          "fr": "Guinée-Bissau",
+          "en": "Guinea-Bissau",
+          "es": "Guinea-Bisáu",
+          "pt": "Guiné-Bissau",
+          "ht": "Gine-Bisao",
+          "de": "Guinea-Bissau",
+          "ar": "غينيا بيساو",
+          "zh-CN": "几内亚比绍"
+        },
+        {
+          "fr": "Guinée",
+          "en": "Guinea",
+          "es": "Guinea",
+          "pt": "Guiné",
+          "ht": "Gine",
+          "de": "Guinea",
+          "ar": "غينيا",
+          "zh-CN": "几内亚"
+        },
+        {
+          "fr": "Mauritanie",
+          "en": "Mauritania",
+          "es": "Mauritania",
+          "pt": "Mauritânia",
+          "ht": "Moritani",
+          "de": "Mauretanien",
+          "ar": "موريتانيا",
+          "zh-CN": "毛里塔尼亚"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La Gambie est presque entièrement entourée par le Sénégal, à l'exception de son littoral atlantique.",
+        "en": "The Gambia is almost entirely surrounded by Senegal, except for its Atlantic coastline.",
+        "es": "Gambia está casi completamente rodeada por Senegal, excepto por su costa atlántica.",
+        "pt": "A Gâmbia é quase totalmente cercada pelo Senegal, exceto por sua costa atlântica.",
+        "ht": "Gambi prèske antoure nèt ak Senegal, eksepte bò lanmè Atlantik li a.",
+        "de": "Gambia ist fast vollständig von Senegal umgeben, abgesehen von seiner Atlantikküste.",
+        "ar": "غامبيا محاطة تقريبًا بالكامل بالسنغال، باستثناء ساحلها الأطلسي.",
+        "zh-CN": "冈比亚几乎完全被塞内加尔包围，只有大西洋海岸线不属于这一情况。"
+      }
+    },
+    {
+      "id": "GEO-003-010",
+      "question": {
+        "fr": "Quel détroit sépare l'Espagne du Maroc ?",
+        "en": "Which strait separates Spain from Morocco?",
+        "es": "¿Qué estrecho separa España de Marruecos?",
+        "pt": "Qual estreito separa a Espanha do Marrocos?",
+        "ht": "Ki kanal lanmè ki separe Espay ak Mawòk?",
+        "de": "Welche Meerenge trennt Spanien von Marokko?",
+        "ar": "ما المضيق الذي يفصل إسبانيا عن المغرب؟",
+        "zh-CN": "哪个海峡将西班牙和摩洛哥分隔开？"
+      },
+      "options": [
+        {
+          "fr": "Détroit de Béring",
+          "en": "Bering Strait",
+          "es": "Estrecho de Bering",
+          "pt": "Estreito de Bering",
+          "ht": "Detwa Bering",
+          "de": "Beringstraße",
+          "ar": "مضيق بيرينغ",
+          "zh-CN": "白令海峡"
+        },
+        {
+          "fr": "Détroit de Gibraltar",
+          "en": "Strait of Gibraltar",
+          "es": "Estrecho de Gibraltar",
+          "pt": "Estreito de Gibraltar",
+          "ht": "Detwa Gibraltar",
+          "de": "Straße von Gibraltar",
+          "ar": "مضيق جبل طارق",
+          "zh-CN": "直布罗陀海峡"
+        },
+        {
+          "fr": "Détroit d'Ormuz",
+          "en": "Strait of Hormuz",
+          "es": "Estrecho de Ormuz",
+          "pt": "Estreito de Ormuz",
+          "ht": "Detwa Ormuz",
+          "de": "Straße von Hormus",
+          "ar": "مضيق هرمز",
+          "zh-CN": "霍尔木兹海峡"
+        },
+        {
+          "fr": "Détroit de Malacca",
+          "en": "Strait of Malacca",
+          "es": "Estrecho de Malaca",
+          "pt": "Estreito de Malaca",
+          "ht": "Detwa Malaka",
+          "de": "Straße von Malakka",
+          "ar": "مضيق ملقا",
+          "zh-CN": "马六甲海峡"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le détroit de Gibraltar sépare le sud de l'Espagne du nord du Maroc et relie l'Atlantique à la Méditerranée.",
+        "en": "The Strait of Gibraltar separates southern Spain from northern Morocco and connects the Atlantic to the Mediterranean.",
+        "es": "El estrecho de Gibraltar separa el sur de España del norte de Marruecos y conecta el Atlántico con el Mediterráneo.",
+        "pt": "O Estreito de Gibraltar separa o sul da Espanha do norte do Marrocos e liga o Atlântico ao Mediterrâneo.",
+        "ht": "Detwa Gibraltar separe sid Espay ak nò Mawòk, epi li konekte Atlantik ak Mediterane.",
+        "de": "Die Straße von Gibraltar trennt Südspanien von Nordmarokko und verbindet Atlantik und Mittelmeer.",
+        "ar": "يفصل مضيق جبل طارق جنوب إسبانيا عن شمال المغرب ويربط الأطلسي بالمتوسط.",
+        "zh-CN": "直布罗陀海峡将西班牙南部与摩洛哥北部分隔开，并连接大西洋和地中海。"
+      }
+    },
+    {
+      "id": "GEO-003-011",
+      "question": {
+        "fr": "Quel territoire britannique est situé sur la péninsule ibérique ?",
+        "en": "Which British territory is located on the Iberian Peninsula?",
+        "es": "¿Qué territorio británico está situado en la península ibérica?",
+        "pt": "Qual território britânico está localizado na Península Ibérica?",
+        "ht": "Ki teritwa britanik ki sou penensil Iberik la?",
+        "de": "Welches britische Gebiet liegt auf der Iberischen Halbinsel?",
+        "ar": "أي إقليم بريطاني يقع في شبه الجزيرة الأيبيرية؟",
+        "zh-CN": "哪个英国海外领土位于伊比利亚半岛？"
+      },
+      "options": [
+        {
+          "fr": "Malte",
+          "en": "Malta",
+          "es": "Malta",
+          "pt": "Malta",
+          "ht": "Malta",
+          "de": "Malta",
+          "ar": "مالطا",
+          "zh-CN": "马耳他"
+        },
+        {
+          "fr": "Gibraltar",
+          "en": "Gibraltar",
+          "es": "Gibraltar",
+          "pt": "Gibraltar",
+          "ht": "Gibraltar",
+          "de": "Gibraltar",
+          "ar": "جبل طارق",
+          "zh-CN": "直布罗陀"
+        },
+        {
+          "fr": "Chypre",
+          "en": "Cyprus",
+          "es": "Chipre",
+          "pt": "Chipre",
+          "ht": "Chip",
+          "de": "Zypern",
+          "ar": "قبرص",
+          "zh-CN": "塞浦路斯"
+        },
+        {
+          "fr": "Jersey",
+          "en": "Jersey",
+          "es": "Jersey",
+          "pt": "Jersey",
+          "ht": "Jersey",
+          "de": "Jersey",
+          "ar": "جيرسي",
+          "zh-CN": "泽西岛"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Gibraltar est un territoire britannique d'outre-mer situé à l'extrémité sud de la péninsule ibérique.",
+        "en": "Gibraltar is a British Overseas Territory at the southern tip of the Iberian Peninsula.",
+        "es": "Gibraltar es un territorio británico de ultramar situado en el extremo sur de la península ibérica.",
+        "pt": "Gibraltar é um território britânico ultramarino situado no extremo sul da Península Ibérica.",
+        "ht": "Gibraltar se yon teritwa britanik lòt bò dlo nan pwent sid penensil Iberik la.",
+        "de": "Gibraltar ist ein britisches Überseegebiet an der Südspitze der Iberischen Halbinsel.",
+        "ar": "جبل طارق إقليم بريطاني ما وراء البحار يقع في الطرف الجنوبي لشبه الجزيرة الأيبيرية.",
+        "zh-CN": "直布罗陀是位于伊比利亚半岛南端的英国海外领土。"
+      }
+    },
+    {
+      "id": "GEO-003-012",
+      "question": {
+        "fr": "Quel pays possède deux parties principales séparées par la mer du Japon et la Russie ?",
+        "en": "Which country has two main parts separated by the Sea of Japan and Russia?",
+        "es": "¿Qué país tiene dos partes principales separadas por el mar de Japón y Rusia?",
+        "pt": "Qual país possui duas partes principais separadas pelo Mar do Japão e pela Rússia?",
+        "ht": "Ki peyi ki gen de gwo pati separe pa lanmè Japon an ak Larisi?",
+        "de": "Welches Land hat zwei Hauptteile, die durch das Japanische Meer und Russland getrennt sind?",
+        "ar": "أي دولة لها جزآن رئيسيان تفصل بينهما مياه بحر اليابان وروسيا؟",
+        "zh-CN": "哪个国家的两个主要部分被日本海和俄罗斯分隔？"
+      },
+      "options": [
+        {
+          "fr": "Indonésie",
+          "en": "Indonesia",
+          "es": "Indonesia",
+          "pt": "Indonésia",
+          "ht": "Endonezi",
+          "de": "Indonesien",
+          "ar": "إندونيسيا",
+          "zh-CN": "印度尼西亚"
+        },
+        {
+          "fr": "Corée du Sud",
+          "en": "South Korea",
+          "es": "Corea del Sur",
+          "pt": "Coreia do Sul",
+          "ht": "Kore di Sid",
+          "de": "Südkorea",
+          "ar": "كوريا الجنوبية",
+          "zh-CN": "韩国"
+        },
+        {
+          "fr": "Japon",
+          "en": "Japan",
+          "es": "Japón",
+          "pt": "Japão",
+          "ht": "Japon",
+          "de": "Japan",
+          "ar": "اليابان",
+          "zh-CN": "日本"
+        },
+        {
+          "fr": "Philippines",
+          "en": "Philippines",
+          "es": "Filipinas",
+          "pt": "Filipinas",
+          "ht": "Filipin",
+          "de": "Philippinen",
+          "ar": "الفلبين",
+          "zh-CN": "菲律宾"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "Le Japon est un archipel composé de plusieurs îles principales, dont Honshū, Hokkaidō, Kyūshū et Shikoku.",
+        "en": "Japan is an archipelago made up of several main islands, including Honshu, Hokkaido, Kyushu, and Shikoku.",
+        "es": "Japón es un archipiélago formado por varias islas principales, entre ellas Honshu, Hokkaido, Kyushu y Shikoku.",
+        "pt": "O Japão é um arquipélago formado por várias ilhas principais, incluindo Honshu, Hokkaido, Kyushu e Shikoku.",
+        "ht": "Japon se yon achipèl ki gen plizyè gwo zile, tankou Honshu, Hokkaido, Kyushu ak Shikoku.",
+        "de": "Japan ist ein Archipel mit mehreren Hauptinseln, darunter Honshu, Hokkaido, Kyushu und Shikoku.",
+        "ar": "اليابان أرخبيل يتكون من عدة جزر رئيسية، منها هونشو وهوكايدو وكيوشو وشيكوكو.",
+        "zh-CN": "日本是一个群岛国家，主要岛屿包括本州、北海道、九州和四国。"
+      }
+    },
+    {
+      "id": "GEO-003-013",
+      "question": {
+        "fr": "Quel pays est constitué de quatre nations : Angleterre, Écosse, pays de Galles et Irlande du Nord ?",
+        "en": "Which country is made up of England, Scotland, Wales, and Northern Ireland?",
+        "es": "¿Qué país está formado por Inglaterra, Escocia, Gales e Irlanda del Norte?",
+        "pt": "Qual país é formado por Inglaterra, Escócia, País de Gales e Irlanda do Norte?",
+        "ht": "Ki peyi ki fòme ak Angletè, Ekòs, Wales ak Iland di Nò?",
+        "de": "Welches Land besteht aus England, Schottland, Wales und Nordirland?",
+        "ar": "ما الدولة التي تتكون من إنجلترا واسكتلندا وويلز وأيرلندا الشمالية؟",
+        "zh-CN": "哪个国家由英格兰、苏格兰、威尔士和北爱尔兰组成？"
+      },
+      "options": [
+        {
+          "fr": "République d'Irlande",
+          "en": "Republic of Ireland",
+          "es": "República de Irlanda",
+          "pt": "República da Irlanda",
+          "ht": "Repiblik Iland",
+          "de": "Republik Irland",
+          "ar": "جمهورية أيرلندا",
+          "zh-CN": "爱尔兰共和国"
+        },
+        {
+          "fr": "Royaume-Uni",
+          "en": "United Kingdom",
+          "es": "Reino Unido",
+          "pt": "Reino Unido",
+          "ht": "Wayòm Ini",
+          "de": "Vereinigtes Königreich",
+          "ar": "المملكة المتحدة",
+          "zh-CN": "英国"
+        },
+        {
+          "fr": "France",
+          "en": "France",
+          "es": "Francia",
+          "pt": "França",
+          "ht": "Lafrans",
+          "de": "Frankreich",
+          "ar": "فرنسا",
+          "zh-CN": "法国"
+        },
+        {
+          "fr": "Commonwealth",
+          "en": "Commonwealth",
+          "es": "Mancomunidad",
+          "pt": "Comunidade",
+          "ht": "Kominote",
+          "de": "Commonwealth",
+          "ar": "الكومنولث",
+          "zh-CN": "英联邦"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Royaume-Uni comprend quatre nations constitutives : l'Angleterre, l'Écosse, le pays de Galles et l'Irlande du Nord.",
+        "en": "The United Kingdom comprises four constituent countries: England, Scotland, Wales, and Northern Ireland.",
+        "es": "El Reino Unido comprende cuatro naciones constitutivas: Inglaterra, Escocia, Gales e Irlanda del Norte.",
+        "pt": "O Reino Unido é composto por quatro nações constituintes: Inglaterra, Escócia, País de Gales e Irlanda do Norte.",
+        "ht": "Wayòm Ini a gen kat nasyon: Angletè, Ekòs, Wales ak Iland di Nò.",
+        "de": "Das Vereinigte Königreich besteht aus vier Landesteilen: England, Schottland, Wales und Nordirland.",
+        "ar": "تتكون المملكة المتحدة من أربع دول مكوّنة: إنجلترا واسكتلندا وويلز وأيرلندا الشمالية.",
+        "zh-CN": "英国由四个构成国组成：英格兰、苏格兰、威尔士和北爱尔兰。"
+      }
+    },
+    {
+      "id": "GEO-003-014",
+      "question": {
+        "fr": "Quel pays possède une région appelée Transnistrie, dont le statut est contesté ?",
+        "en": "Which country contains the region called Transnistria, whose status is disputed?",
+        "es": "¿Qué país contiene la región llamada Transnistria, cuyo estatus es disputado?",
+        "pt": "Qual país contém a região chamada Transnístria, cujo status é contestado?",
+        "ht": "Nan ki peyi rejyon yo rele Transnistria a ye, kote estati li konteste?",
+        "de": "In welchem Land liegt die Region Transnistrien, deren Status umstritten ist?",
+        "ar": "في أي دولة تقع منطقة ترانسنيستريا ذات الوضع المتنازع عليه؟",
+        "zh-CN": "德涅斯特河沿岸地区位于哪个国家，其地位存在争议？"
+      },
+      "options": [
+        {
+          "fr": "Ukraine",
+          "en": "Ukraine",
+          "es": "Ucrania",
+          "pt": "Ucrânia",
+          "ht": "Ikrèn",
+          "de": "Ukraine",
+          "ar": "أوكرانيا",
+          "zh-CN": "乌克兰"
+        },
+        {
+          "fr": "Moldavie",
+          "en": "Moldova",
+          "es": "Moldavia",
+          "pt": "Moldávia",
+          "ht": "Moldavi",
+          "de": "Moldau",
+          "ar": "مولدوفا",
+          "zh-CN": "摩尔多瓦"
+        },
+        {
+          "fr": "Roumanie",
+          "en": "Romania",
+          "es": "Rumanía",
+          "pt": "Romênia",
+          "ht": "Woumani",
+          "de": "Rumänien",
+          "ar": "رومانيا",
+          "zh-CN": "罗马尼亚"
+        },
+        {
+          "fr": "Bulgarie",
+          "en": "Bulgaria",
+          "es": "Bulgaria",
+          "pt": "Bulgária",
+          "ht": "Bilgari",
+          "de": "Bulgarien",
+          "ar": "بلغاريا",
+          "zh-CN": "保加利亚"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La Transnistrie se situe dans les frontières internationalement reconnues de la Moldavie, mais fonctionne de facto séparément.",
+        "en": "Transnistria lies within Moldova's internationally recognized borders but operates separately in practice.",
+        "es": "Transnistria se encuentra dentro de las fronteras internacionalmente reconocidas de Moldavia, pero funciona de facto por separado.",
+        "pt": "A Transnístria fica dentro das fronteiras internacionalmente reconhecidas da Moldávia, mas funciona de fato separadamente.",
+        "ht": "Transnistria nan fwontyè Moldavi yo dapre rekonesans entènasyonal, men li fonksyone apa an reyalite.",
+        "de": "Transnistrien liegt innerhalb der international anerkannten Grenzen Moldaus, funktioniert aber faktisch getrennt.",
+        "ar": "تقع ترانسنيستريا ضمن الحدود المعترف بها دوليًا لمولدوفا، لكنها تعمل فعليًا بشكل منفصل.",
+        "zh-CN": "德涅斯特河沿岸地区位于国际公认的摩尔多瓦边界内，但事实上独立运作。"
+      }
+    },
+    {
+      "id": "GEO-003-015",
+      "question": {
+        "fr": "Quel pays est composé de deux grandes parties, l'une en Europe et l'autre en Asie ?",
+        "en": "Which country has major territories in both Europe and Asia?",
+        "es": "¿Qué país tiene grandes territorios tanto en Europa como en Asia?",
+        "pt": "Qual país possui grandes territórios tanto na Europa quanto na Ásia?",
+        "ht": "Ki peyi ki gen gwo teritwa ni ann Ewòp ni ann Azi?",
+        "de": "Welches Land besitzt große Gebiete sowohl in Europa als auch in Asien?",
+        "ar": "أي دولة تمتلك أراضي واسعة في كل من أوروبا وآسيا؟",
+        "zh-CN": "哪个国家在欧洲和亚洲都拥有大片领土？"
+      },
+      "options": [
+        {
+          "fr": "Turquie",
+          "en": "Turkey",
+          "es": "Turquía",
+          "pt": "Turquia",
+          "ht": "Latiki",
+          "de": "Türkei",
+          "ar": "تركيا",
+          "zh-CN": "土耳其"
+        },
+        {
+          "fr": "Maroc",
+          "en": "Morocco",
+          "es": "Marruecos",
+          "pt": "Marrocos",
+          "ht": "Mawòk",
+          "de": "Marokko",
+          "ar": "المغرب",
+          "zh-CN": "摩洛哥"
+        },
+        {
+          "fr": "Égypte",
+          "en": "Egypt",
+          "es": "Egipto",
+          "pt": "Egito",
+          "ht": "Ejip",
+          "de": "Ägypten",
+          "ar": "مصر",
+          "zh-CN": "埃及"
+        },
+        {
+          "fr": "Portugal",
+          "en": "Portugal",
+          "es": "Portugal",
+          "pt": "Portugal",
+          "ht": "Pòtigal",
+          "de": "Portugal",
+          "ar": "البرتغال",
+          "zh-CN": "葡萄牙"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La Turquie est un pays transcontinental : la majeure partie se trouve en Asie, tandis qu'une partie est en Europe.",
+        "en": "Turkey is a transcontinental country: most of it is in Asia, while part lies in Europe.",
+        "es": "Turquía es un país transcontinental: la mayor parte está en Asia y una parte en Europa.",
+        "pt": "A Turquia é um país transcontinental: a maior parte fica na Ásia e uma parte na Europa.",
+        "ht": "Latiki se yon peyi ki sou de kontinan: pi fò nan li ann Azi, epi yon pati ann Ewòp.",
+        "de": "Die Türkei ist ein transkontinentales Land: Der größte Teil liegt in Asien, ein Teil in Europa.",
+        "ar": "تركيا دولة عابرة للقارات؛ يقع معظمها في آسيا وجزء منها في أوروبا.",
+        "zh-CN": "土耳其是一个横跨欧亚两洲的国家，大部分位于亚洲，部分位于欧洲。"
+      }
+    },
+    {
+      "id": "GEO-003-016",
+      "question": {
+        "fr": "Quel pays possède l'enclave de Nakhitchevan, séparée de son territoire principal ?",
+        "en": "Which country has the Nakhchivan exclave, separated from its main territory?",
+        "es": "¿Qué país posee el exclave de Najicheván, separado de su territorio principal?",
+        "pt": "Qual país possui o exclave de Naquichevão, separado de seu território principal?",
+        "ht": "Ki peyi ki gen eksklav Nakchivan an, ki separe ak tè prensipal li?",
+        "de": "Welches Land besitzt die Exklave Nachitschewan, die vom Hauptgebiet getrennt ist?",
+        "ar": "أي دولة تملك إقليم نخجوان المنفصل عن أراضيها الرئيسية؟",
+        "zh-CN": "哪个国家拥有与主体领土分离的纳希切万飞地？"
+      },
+      "options": [
+        {
+          "fr": "Arménie",
+          "en": "Armenia",
+          "es": "Armenia",
+          "pt": "Armênia",
+          "ht": "Amenni",
+          "de": "Armenien",
+          "ar": "أرمينيا",
+          "zh-CN": "亚美尼亚"
+        },
+        {
+          "fr": "Azerbaïdjan",
+          "en": "Azerbaijan",
+          "es": "Azerbaiyán",
+          "pt": "Azerbaijão",
+          "ht": "Azerbaydjan",
+          "de": "Aserbaidschan",
+          "ar": "أذربيجان",
+          "zh-CN": "阿塞拜疆"
+        },
+        {
+          "fr": "Géorgie",
+          "en": "Georgia",
+          "es": "Georgia",
+          "pt": "Geórgia",
+          "ht": "Jòji",
+          "de": "Georgien",
+          "ar": "جورجيا",
+          "zh-CN": "格鲁吉亚"
+        },
+        {
+          "fr": "Iran",
+          "en": "Iran",
+          "es": "Irán",
+          "pt": "Irã",
+          "ht": "Iran",
+          "de": "Iran",
+          "ar": "إيران",
+          "zh-CN": "伊朗"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Nakhitchevan est une république autonome appartenant à l'Azerbaïdjan, séparée du reste du pays par l'Arménie.",
+        "en": "Nakhchivan is an autonomous republic belonging to Azerbaijan, separated from the rest of the country by Armenia.",
+        "es": "Najicheván es una república autónoma de Azerbaiyán, separada del resto del país por Armenia.",
+        "pt": "Naquichevão é uma república autônoma do Azerbaijão, separada do restante do país pela Armênia.",
+        "ht": "Nakchivan se yon repiblik otonòm ki fè pati Azerbaydjan, epi Amenni separe li ak rès peyi a.",
+        "de": "Nachitschewan ist eine autonome Republik Aserbaidschans, die durch Armenien vom übrigen Land getrennt ist.",
+        "ar": "نخجوان جمهورية ذاتية الحكم تابعة لأذربيجان، تفصلها أرمينيا عن بقية البلاد.",
+        "zh-CN": "纳希切万是阿塞拜疆的一个自治共和国，被亚美尼亚与阿塞拜疆主体领土隔开。"
+      }
+    },
+    {
+      "id": "GEO-003-017",
+      "question": {
+        "fr": "Quel pays partage l'île d'Haïti avec la République dominicaine ?",
+        "en": "Which country shares the island of Hispaniola with the Dominican Republic?",
+        "es": "¿Qué país comparte la isla de La Española con la República Dominicana?",
+        "pt": "Qual país compartilha a ilha de Hispaniola com a República Dominicana?",
+        "ht": "Ki peyi ki pataje zile Ispanyola ak Repiblik Dominikèn?",
+        "de": "Welches Land teilt sich die Insel Hispaniola mit der Dominikanischen Republik?",
+        "ar": "أي دولة تشترك مع جمهورية الدومينيكان في جزيرة هيسبانيولا؟",
+        "zh-CN": "哪个国家与多米尼加共和国共同拥有伊斯帕尼奥拉岛？"
+      },
+      "options": [
+        {
+          "fr": "Jamaïque",
+          "en": "Jamaica",
+          "es": "Jamaica",
+          "pt": "Jamaica",
+          "ht": "Jamayik",
+          "de": "Jamaika",
+          "ar": "جامايكا",
+          "zh-CN": "牙买加"
+        },
+        {
+          "fr": "Haïti",
+          "en": "Haiti",
+          "es": "Haití",
+          "pt": "Haiti",
+          "ht": "Ayiti",
+          "de": "Haiti",
+          "ar": "هايتي",
+          "zh-CN": "海地"
+        },
+        {
+          "fr": "Cuba",
+          "en": "Cuba",
+          "es": "Cuba",
+          "pt": "Cuba",
+          "ht": "Kiba",
+          "de": "Kuba",
+          "ar": "كوبا",
+          "zh-CN": "古巴"
+        },
+        {
+          "fr": "Porto Rico",
+          "en": "Puerto Rico",
+          "es": "Puerto Rico",
+          "pt": "Porto Rico",
+          "ht": "Pòtoriko",
+          "de": "Puerto Rico",
+          "ar": "بورتوريكو",
+          "zh-CN": "波多黎各"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Haïti occupe la partie occidentale de l'île d'Hispaniola, tandis que la République dominicaine occupe la partie orientale.",
+        "en": "Haiti occupies the western part of Hispaniola, while the Dominican Republic occupies the eastern part.",
+        "es": "Haití ocupa la parte occidental de La Española, mientras que la República Dominicana ocupa la parte oriental.",
+        "pt": "O Haiti ocupa a parte ocidental de Hispaniola, enquanto a República Dominicana ocupa a parte oriental.",
+        "ht": "Ayiti nan pati lwès zile Ispanyola, tandiske Repiblik Dominikèn nan pati lès la.",
+        "de": "Haiti liegt im westlichen Teil Hispaniolas, die Dominikanische Republik im östlichen Teil.",
+        "ar": "تقع هايتي في الجزء الغربي من جزيرة هيسبانيولا، بينما تقع جمهورية الدومينيكان في الجزء الشرقي.",
+        "zh-CN": "海地位于伊斯帕尼奥拉岛西部，多米尼加共和国位于东部。"
+      }
+    },
+    {
+      "id": "GEO-003-018",
+      "question": {
+        "fr": "Quel pays possède une frontière terrestre avec le plus grand nombre de pays en Amérique du Sud ?",
+        "en": "Which country shares land borders with the largest number of countries in South America?",
+        "es": "¿Qué país comparte fronteras terrestres con el mayor número de países de América del Sur?",
+        "pt": "Qual país faz fronteira terrestre com o maior número de países da América do Sul?",
+        "ht": "Ki peyi ki gen fwontyè tè ak plis peyi nan Amerik di Sid?",
+        "de": "Welches Land hat in Südamerika Landgrenzen zu den meisten Ländern?",
+        "ar": "أي دولة لها حدود برية مع أكبر عدد من الدول في أمريكا الجنوبية؟",
+        "zh-CN": "南美洲哪个国家与最多国家接壤？"
+      },
+      "options": [
+        {
+          "fr": "Chili",
+          "en": "Chile",
+          "es": "Chile",
+          "pt": "Chile",
+          "ht": "Chili",
+          "de": "Chile",
+          "ar": "تشيلي",
+          "zh-CN": "智利"
+        },
+        {
+          "fr": "Brésil",
+          "en": "Brazil",
+          "es": "Brasil",
+          "pt": "Brasil",
+          "ht": "Brezil",
+          "de": "Brasilien",
+          "ar": "البرازيل",
+          "zh-CN": "巴西"
+        },
+        {
+          "fr": "Argentine",
+          "en": "Argentina",
+          "es": "Argentina",
+          "pt": "Argentina",
+          "ht": "Ajantin",
+          "de": "Argentinien",
+          "ar": "الأرجنتين",
+          "zh-CN": "阿根廷"
+        },
+        {
+          "fr": "Pérou",
+          "en": "Peru",
+          "es": "Perú",
+          "pt": "Peru",
+          "ht": "Pewou",
+          "de": "Peru",
+          "ar": "بيرو",
+          "zh-CN": "秘鲁"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Brésil partage des frontières avec dix pays d'Amérique du Sud, plus que tout autre pays du continent.",
+        "en": "Brazil borders ten South American countries, more than any other country on the continent.",
+        "es": "Brasil limita con diez países sudamericanos, más que cualquier otro país del continente.",
+        "pt": "O Brasil faz fronteira com dez países sul-americanos, mais do que qualquer outro país do continente.",
+        "ht": "Brezil gen fwontyè ak dis peyi nan Amerik di Sid, plis pase nenpòt lòt peyi sou kontinan an.",
+        "de": "Brasilien grenzt an zehn südamerikanische Länder und damit an mehr als jedes andere Land des Kontinents.",
+        "ar": "تشترك البرازيل في حدود مع عشر دول في أمريكا الجنوبية، أكثر من أي دولة أخرى في القارة.",
+        "zh-CN": "巴西与南美洲的十个国家接壤，比该大陆其他国家都多。"
+      }
+    },
+    {
+      "id": "GEO-003-019",
+      "question": {
+        "fr": "Quel pays possède le territoire autonome du Groenland ?",
+        "en": "Which country has the autonomous territory of Greenland?",
+        "es": "¿Qué país tiene el territorio autónomo de Groenlandia?",
+        "pt": "Qual país possui o território autônomo da Groenlândia?",
+        "ht": "Ki peyi ki gen teritwa otonòm Groenland la?",
+        "de": "Zu welchem Land gehört das autonome Gebiet Grönland?",
+        "ar": "أي دولة يتبع لها إقليم غرينلاند المتمتع بالحكم الذاتي؟",
+        "zh-CN": "格陵兰自治领土属于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Norvège",
+          "en": "Norway",
+          "es": "Noruega",
+          "pt": "Noruega",
+          "ht": "Nòvèj",
+          "de": "Norwegen",
+          "ar": "النرويج",
+          "zh-CN": "挪威"
+        },
+        {
+          "fr": "Danemark",
+          "en": "Denmark",
+          "es": "Dinamarca",
+          "pt": "Dinamarca",
+          "ht": "Dànmak",
+          "de": "Dänemark",
+          "ar": "الدنمارك",
+          "zh-CN": "丹麦"
+        },
+        {
+          "fr": "Islande",
+          "en": "Iceland",
+          "es": "Islandia",
+          "pt": "Islândia",
+          "ht": "Islann",
+          "de": "Island",
+          "ar": "آيسلندا",
+          "zh-CN": "冰岛"
+        },
+        {
+          "fr": "Canada",
+          "en": "Canada",
+          "es": "Canadá",
+          "pt": "Canadá",
+          "ht": "Kanada",
+          "de": "Kanada",
+          "ar": "كندا",
+          "zh-CN": "加拿大"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Groenland est un territoire autonome au sein du Royaume du Danemark.",
+        "en": "Greenland is an autonomous territory within the Kingdom of Denmark.",
+        "es": "Groenlandia es un territorio autónomo dentro del Reino de Dinamarca.",
+        "pt": "A Groenlândia é um território autônomo dentro do Reino da Dinamarca.",
+        "ht": "Groenland se yon teritwa otonòm nan Wayòm Dànmak.",
+        "de": "Grönland ist ein autonomes Gebiet innerhalb des Königreichs Dänemark.",
+        "ar": "غرينلاند إقليم يتمتع بالحكم الذاتي ضمن مملكة الدنمارك.",
+        "zh-CN": "格陵兰是丹麦王国内的一个自治领土。"
+      }
+    },
+    {
+      "id": "GEO-003-020",
+      "question": {
+        "fr": "Comment appelle-t-on une frontière qui suit un élément naturel comme une rivière ou une chaîne de montagnes ?",
+        "en": "What is a border that follows a natural feature such as a river or mountain range called?",
+        "es": "¿Cómo se llama una frontera que sigue un elemento natural como un río o una cordillera?",
+        "pt": "Como se chama uma fronteira que acompanha um elemento natural, como um rio ou uma cadeia de montanhas?",
+        "ht": "Ki non yo bay yon fwontyè ki swiv yon eleman natirèl tankou yon rivyè oswa yon chenn mòn?",
+        "de": "Wie nennt man eine Grenze, die einem natürlichen Merkmal wie einem Fluss oder Gebirge folgt?",
+        "ar": "ماذا تسمى الحدود التي تتبع معلمًا طبيعيًا مثل نهر أو سلسلة جبال؟",
+        "zh-CN": "沿着河流或山脉等自然地形划定的边界叫什么？"
+      },
+      "options": [
+        {
+          "fr": "Frontière artificielle",
+          "en": "Artificial border",
+          "es": "Frontera artificial",
+          "pt": "Fronteira artificial",
+          "ht": "Fwontyè atifisyèl",
+          "de": "Künstliche Grenze",
+          "ar": "حدود اصطناعية",
+          "zh-CN": "人工边界"
+        },
+        {
+          "fr": "Frontière naturelle",
+          "en": "Natural border",
+          "es": "Frontera natural",
+          "pt": "Fronteira natural",
+          "ht": "Fwontyè natirèl",
+          "de": "Natürliche Grenze",
+          "ar": "حدود طبيعية",
+          "zh-CN": "自然边界"
+        },
+        {
+          "fr": "Frontière maritime",
+          "en": "Maritime border",
+          "es": "Frontera marítima",
+          "pt": "Fronteira marítima",
+          "ht": "Fwontyè maritim",
+          "de": "Seegrenze",
+          "ar": "حدود بحرية",
+          "zh-CN": "海上边界"
+        },
+        {
+          "fr": "Frontière administrative",
+          "en": "Administrative border",
+          "es": "Frontera administrativa",
+          "pt": "Fronteira administrativa",
+          "ht": "Fwontyè administratif",
+          "de": "Verwaltungsgrenze",
+          "ar": "حدود إدارية",
+          "zh-CN": "行政边界"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Une frontière naturelle utilise un élément du paysage, comme un fleuve, un lac ou une chaîne de montagnes, pour délimiter des territoires.",
+        "en": "A natural border uses a landscape feature, such as a river, lake, or mountain range, to separate territories.",
+        "es": "Una frontera natural utiliza un elemento del paisaje, como un río, un lago o una cordillera, para separar territorios.",
+        "pt": "Uma fronteira natural utiliza um elemento da paisagem, como um rio, lago ou cadeia de montanhas, para separar territórios.",
+        "ht": "Yon fwontyè natirèl sèvi ak yon eleman nan peyizaj la, tankou rivyè, lak oswa chenn mòn, pou separe teritwa.",
+        "de": "Eine natürliche Grenze nutzt ein Landschaftsmerkmal wie einen Fluss, See oder Gebirgszug zur Trennung von Gebieten.",
+        "ar": "تستخدم الحدود الطبيعية معلمًا من معالم الطبيعة، مثل نهر أو بحيرة أو سلسلة جبال، للفصل بين الأقاليم.",
+        "zh-CN": "自然边界利用河流、湖泊或山脉等自然地形来划分领土。"
+      }
+    }
+  ]
+}

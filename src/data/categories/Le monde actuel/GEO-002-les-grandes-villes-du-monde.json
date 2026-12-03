@@ -1,0 +1,1336 @@
+{
+  "id": "GEO-002",
+  "category": "world",
+  "title": {
+    "fr": "Les grandes villes du monde",
+    "en": "Major Cities of the World",
+    "es": "Las grandes ciudades del mundo",
+    "pt": "As grandes cidades do mundo",
+    "ht": "Gwo vil nan mond lan",
+    "de": "Die großen Städte der Welt",
+    "ar": "المدن الكبرى في العالم",
+    "zh-CN": "世界主要城市"
+  },
+  "questions": [
+    {
+      "id": "GEO-002-001",
+      "question": {
+        "fr": "Dans quel pays se trouve Tokyo ?",
+        "en": "In which country is Tokyo located?",
+        "es": "¿En qué país se encuentra Tokio?",
+        "pt": "Em que país fica Tóquio?",
+        "ht": "Nan ki peyi Tokyo ye?",
+        "de": "In welchem Land liegt Tokio?",
+        "ar": "في أي دولة تقع طوكيو؟",
+        "zh-CN": "东京位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Chine",
+          "en": "China",
+          "es": "China",
+          "pt": "China",
+          "ht": "Lachin",
+          "de": "China",
+          "ar": "الصين",
+          "zh-CN": "中国"
+        },
+        {
+          "fr": "Japon",
+          "en": "Japan",
+          "es": "Japón",
+          "pt": "Japão",
+          "ht": "Japon",
+          "de": "Japan",
+          "ar": "اليابان",
+          "zh-CN": "日本"
+        },
+        {
+          "fr": "Corée du Sud",
+          "en": "South Korea",
+          "es": "Corea del Sur",
+          "pt": "Coreia do Sul",
+          "ht": "Kore di Sid",
+          "de": "Südkorea",
+          "ar": "كوريا الجنوبية",
+          "zh-CN": "韩国"
+        },
+        {
+          "fr": "Thaïlande",
+          "en": "Thailand",
+          "es": "Tailandia",
+          "pt": "Tailândia",
+          "ht": "Tayilann",
+          "de": "Thailand",
+          "ar": "تايلاند",
+          "zh-CN": "泰国"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Tokyo est la capitale du Japon et l'une des plus grandes métropoles du monde.",
+        "en": "Tokyo is the capital of Japan and one of the world's largest metropolitan areas.",
+        "es": "Tokio es la capital de Japón y una de las mayores áreas metropolitanas del mundo.",
+        "pt": "Tóquio é a capital do Japão e uma das maiores áreas metropolitanas do mundo.",
+        "ht": "Tokyo se kapital Japon epi li se youn nan pi gwo zòn metwopoliten nan mond lan.",
+        "de": "Tokio ist die Hauptstadt Japans und eine der größten Metropolregionen der Welt.",
+        "ar": "طوكيو هي عاصمة اليابان وإحدى أكبر المناطق الحضرية في العالم.",
+        "zh-CN": "东京是日本的首都，也是世界上最大的都市圈之一。"
+      }
+    },
+    {
+      "id": "GEO-002-002",
+      "question": {
+        "fr": "Quelle ville est célèbre pour la tour Eiffel ?",
+        "en": "Which city is famous for the Eiffel Tower?",
+        "es": "¿Qué ciudad es famosa por la Torre Eiffel?",
+        "pt": "Qual cidade é famosa pela Torre Eiffel?",
+        "ht": "Ki vil ki pi popilè pou Tou Eiffel la?",
+        "de": "Welche Stadt ist für den Eiffelturm berühmt?",
+        "ar": "أي مدينة تشتهر ببرج إيفل؟",
+        "zh-CN": "哪座城市以埃菲尔铁塔闻名？"
+      },
+      "options": [
+        {
+          "fr": "Rome",
+          "en": "Rome",
+          "es": "Roma",
+          "pt": "Roma",
+          "ht": "Wòm",
+          "de": "Rom",
+          "ar": "روما",
+          "zh-CN": "罗马"
+        },
+        {
+          "fr": "Madrid",
+          "en": "Madrid",
+          "es": "Madrid",
+          "pt": "Madri",
+          "ht": "Madrid",
+          "de": "Madrid",
+          "ar": "مدريد",
+          "zh-CN": "马德里"
+        },
+        {
+          "fr": "Paris",
+          "en": "Paris",
+          "es": "París",
+          "pt": "Paris",
+          "ht": "Pari",
+          "de": "Paris",
+          "ar": "باريس",
+          "zh-CN": "巴黎"
+        },
+        {
+          "fr": "Lisbonne",
+          "en": "Lisbon",
+          "es": "Lisboa",
+          "pt": "Lisboa",
+          "ht": "Lisbon",
+          "de": "Lissabon",
+          "ar": "لشبونة",
+          "zh-CN": "里斯本"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "La tour Eiffel est un monument emblématique de Paris, en France.",
+        "en": "The Eiffel Tower is an iconic landmark in Paris, France.",
+        "es": "La Torre Eiffel es un monumento emblemático de París, Francia.",
+        "pt": "A Torre Eiffel é um monumento emblemático de Paris, na França.",
+        "ht": "Tou Eiffel la se yon moniman ki reprezante Pari, an Frans.",
+        "de": "Der Eiffelturm ist ein Wahrzeichen von Paris in Frankreich.",
+        "ar": "برج إيفل معلم شهير في باريس بفرنسا.",
+        "zh-CN": "埃菲尔铁塔是法国巴黎的标志性建筑。"
+      }
+    },
+    {
+      "id": "GEO-002-003",
+      "question": {
+        "fr": "Quelle ville est construite autour du fleuve Tamise ?",
+        "en": "Which city is built along the River Thames?",
+        "es": "¿Qué ciudad está situada junto al río Támesis?",
+        "pt": "Qual cidade está situada às margens do rio Tâmisa?",
+        "ht": "Ki vil ki bò larivyè Thames la?",
+        "de": "Welche Stadt liegt an der Themse?",
+        "ar": "أي مدينة تقع على ضفاف نهر التايمز؟",
+        "zh-CN": "哪座城市坐落在泰晤士河畔？"
+      },
+      "options": [
+        {
+          "fr": "Londres",
+          "en": "London",
+          "es": "Londres",
+          "pt": "Londres",
+          "ht": "Lonn",
+          "de": "London",
+          "ar": "لندن",
+          "zh-CN": "伦敦"
+        },
+        {
+          "fr": "Berlin",
+          "en": "Berlin",
+          "es": "Berlín",
+          "pt": "Berlim",
+          "ht": "Bèlen",
+          "de": "Berlin",
+          "ar": "برلين",
+          "zh-CN": "柏林"
+        },
+        {
+          "fr": "Athènes",
+          "en": "Athens",
+          "es": "Atenas",
+          "pt": "Atenas",
+          "ht": "Atèn",
+          "de": "Athen",
+          "ar": "أثينا",
+          "zh-CN": "雅典"
+        },
+        {
+          "fr": "Prague",
+          "en": "Prague",
+          "es": "Praga",
+          "pt": "Praga",
+          "ht": "Prag",
+          "de": "Prag",
+          "ar": "براغ",
+          "zh-CN": "布拉格"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Londres, capitale du Royaume-Uni, est traversée par la Tamise.",
+        "en": "London, the capital of the United Kingdom, is crossed by the Thames.",
+        "es": "Londres, capital del Reino Unido, está atravesada por el Támesis.",
+        "pt": "Londres, capital do Reino Unido, é atravessada pelo Tâmisa.",
+        "ht": "Lonn, kapital Wayòm Ini a, bò larivyè Thames la.",
+        "de": "London, die Hauptstadt des Vereinigten Königreichs, liegt an der Themse.",
+        "ar": "تقع لندن، عاصمة المملكة المتحدة، على نهر التايمز.",
+        "zh-CN": "伦敦是英国首都，泰晤士河流经这座城市。"
+      }
+    },
+    {
+      "id": "GEO-002-004",
+      "question": {
+        "fr": "Dans quelle ville se trouve le Colisée ?",
+        "en": "In which city is the Colosseum located?",
+        "es": "¿En qué ciudad se encuentra el Coliseo?",
+        "pt": "Em que cidade fica o Coliseu?",
+        "ht": "Nan ki vil Kolize a ye?",
+        "de": "In welcher Stadt befindet sich das Kolosseum?",
+        "ar": "في أي مدينة يقع الكولوسيوم؟",
+        "zh-CN": "罗马斗兽场位于哪座城市？"
+      },
+      "options": [
+        {
+          "fr": "Milan",
+          "en": "Milan",
+          "es": "Milán",
+          "pt": "Milão",
+          "ht": "Milan",
+          "de": "Mailand",
+          "ar": "ميلانو",
+          "zh-CN": "米兰"
+        },
+        {
+          "fr": "Rome",
+          "en": "Rome",
+          "es": "Roma",
+          "pt": "Roma",
+          "ht": "Wòm",
+          "de": "Rom",
+          "ar": "روما",
+          "zh-CN": "罗马"
+        },
+        {
+          "fr": "Naples",
+          "en": "Naples",
+          "es": "Nápoles",
+          "pt": "Nápoles",
+          "ht": "Nap",
+          "de": "Neapel",
+          "ar": "نابولي",
+          "zh-CN": "那不勒斯"
+        },
+        {
+          "fr": "Venise",
+          "en": "Venice",
+          "es": "Venecia",
+          "pt": "Veneza",
+          "ht": "Veniz",
+          "de": "Venedig",
+          "ar": "البندقية",
+          "zh-CN": "威尼斯"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Colisée est un ancien amphithéâtre romain situé dans la capitale italienne.",
+        "en": "The Colosseum is an ancient Roman amphitheatre located in Italy's capital.",
+        "es": "El Coliseo es un antiguo anfiteatro romano situado en la capital italiana.",
+        "pt": "O Coliseu é um antigo anfiteatro romano localizado na capital italiana.",
+        "ht": "Kolize a se yon ansyen anfiteyat Women ki nan kapital Itali a.",
+        "de": "Das Kolosseum ist ein antikes römisches Amphitheater in der italienischen Hauptstadt.",
+        "ar": "الكولوسيوم مدرج روماني قديم يقع في العاصمة الإيطالية.",
+        "zh-CN": "罗马斗兽场是一座古罗马圆形竞技场，位于意大利首都。"
+      }
+    },
+    {
+      "id": "GEO-002-005",
+      "question": {
+        "fr": "Quelle ville est connue pour ses canaux et ses gondoles ?",
+        "en": "Which city is known for its canals and gondolas?",
+        "es": "¿Qué ciudad es conocida por sus canales y góndolas?",
+        "pt": "Qual cidade é conhecida por seus canais e gôndolas?",
+        "ht": "Ki vil ki renome pou kanal li yo ak gondòl li yo?",
+        "de": "Welche Stadt ist für ihre Kanäle und Gondeln bekannt?",
+        "ar": "أي مدينة تشتهر بقنواتها وقوارب الجندول؟",
+        "zh-CN": "哪座城市以运河和贡多拉闻名？"
+      },
+      "options": [
+        {
+          "fr": "Venise",
+          "en": "Venice",
+          "es": "Venecia",
+          "pt": "Veneza",
+          "ht": "Veniz",
+          "de": "Venedig",
+          "ar": "البندقية",
+          "zh-CN": "威尼斯"
+        },
+        {
+          "fr": "Oslo",
+          "en": "Oslo",
+          "es": "Oslo",
+          "pt": "Oslo",
+          "ht": "Oslo",
+          "de": "Oslo",
+          "ar": "أوسلو",
+          "zh-CN": "奥斯陆"
+        },
+        {
+          "fr": "Dublin",
+          "en": "Dublin",
+          "es": "Dublín",
+          "pt": "Dublin",
+          "ht": "Diblen",
+          "de": "Dublin",
+          "ar": "دبلن",
+          "zh-CN": "都柏林"
+        },
+        {
+          "fr": "Varsovie",
+          "en": "Warsaw",
+          "es": "Varsovia",
+          "pt": "Varsóvia",
+          "ht": "Varsòvi",
+          "de": "Warschau",
+          "ar": "وارسو",
+          "zh-CN": "华沙"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Venise, en Italie, est célèbre pour son réseau de canaux et ses gondoles.",
+        "en": "Venice, in Italy, is famous for its network of canals and gondolas.",
+        "es": "Venecia, en Italia, es famosa por su red de canales y góndolas.",
+        "pt": "Veneza, na Itália, é famosa por sua rede de canais e gôndolas.",
+        "ht": "Veniz, nan Itali, renome pou rezo kanal li yo ak gondòl li yo.",
+        "de": "Venedig in Italien ist für sein Netz aus Kanälen und Gondeln bekannt.",
+        "ar": "تشتهر البندقية في إيطاليا بشبكة قنواتها وقوارب الجندول.",
+        "zh-CN": "意大利威尼斯以其运河网络和贡多拉船而闻名。"
+      }
+    },
+    {
+      "id": "GEO-002-006",
+      "question": {
+        "fr": "Quelle ville est la capitale de l'Égypte et abrite les pyramides de Gizeh à proximité ?",
+        "en": "Which city is Egypt's capital and is near the Pyramids of Giza?",
+        "es": "¿Qué ciudad es la capital de Egipto y está cerca de las pirámides de Guiza?",
+        "pt": "Qual cidade é a capital do Egito e fica perto das pirâmides de Gizé?",
+        "ht": "Ki vil ki kapital Ejip epi ki toupre piramid Giza yo?",
+        "de": "Welche Stadt ist Ägyptens Hauptstadt und liegt nahe den Pyramiden von Gizeh?",
+        "ar": "ما المدينة التي تعد عاصمة مصر وتقع بالقرب من أهرامات الجيزة؟",
+        "zh-CN": "哪座城市是埃及首都，并靠近吉萨金字塔？"
+      },
+      "options": [
+        {
+          "fr": "Alexandrie",
+          "en": "Alexandria",
+          "es": "Alejandría",
+          "pt": "Alexandria",
+          "ht": "Aleksandri",
+          "de": "Alexandria",
+          "ar": "الإسكندرية",
+          "zh-CN": "亚历山大"
+        },
+        {
+          "fr": "Le Caire",
+          "en": "Cairo",
+          "es": "El Cairo",
+          "pt": "Cairo",
+          "ht": "Cairo",
+          "de": "Kairo",
+          "ar": "القاهرة",
+          "zh-CN": "开罗"
+        },
+        {
+          "fr": "Louxor",
+          "en": "Luxor",
+          "es": "Lúxor",
+          "pt": "Luxor",
+          "ht": "Louksò",
+          "de": "Luxor",
+          "ar": "الأقصر",
+          "zh-CN": "卢克索"
+        },
+        {
+          "fr": "Assouan",
+          "en": "Aswan",
+          "es": "Asuán",
+          "pt": "Assuão",
+          "ht": "Aswan",
+          "de": "Assuan",
+          "ar": "أسوان",
+          "zh-CN": "阿斯旺"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Caire est la capitale de l'Égypte. Les pyramides de Gizeh se trouvent dans sa périphérie.",
+        "en": "Cairo is Egypt's capital. The Pyramids of Giza are located on its outskirts.",
+        "es": "El Cairo es la capital de Egipto. Las pirámides de Guiza están en sus alrededores.",
+        "pt": "Cairo é a capital do Egito. As pirâmides de Gizé ficam em sua região metropolitana.",
+        "ht": "Cairo se kapital Ejip. Piramid Giza yo nan zòn ki toupre vil la.",
+        "de": "Kairo ist die Hauptstadt Ägyptens. Die Pyramiden von Gizeh liegen am Stadtrand.",
+        "ar": "القاهرة هي عاصمة مصر، وتقع أهرامات الجيزة في ضواحيها.",
+        "zh-CN": "开罗是埃及首都，吉萨金字塔位于其附近。"
+      }
+    },
+    {
+      "id": "GEO-002-007",
+      "question": {
+        "fr": "Quelle ville américaine est célèbre pour la Statue de la Liberté ?",
+        "en": "Which American city is famous for the Statue of Liberty?",
+        "es": "¿Qué ciudad estadounidense es famosa por la Estatua de la Libertad?",
+        "pt": "Qual cidade americana é famosa pela Estátua da Liberdade?",
+        "ht": "Ki vil ameriken ki renome pou Estati Libète a?",
+        "de": "Welche amerikanische Stadt ist für die Freiheitsstatue bekannt?",
+        "ar": "أي مدينة أمريكية تشتهر بتمثال الحرية؟",
+        "zh-CN": "哪座美国城市以自由女神像闻名？"
+      },
+      "options": [
+        {
+          "fr": "Los Angeles",
+          "en": "Los Angeles",
+          "es": "Los Ángeles",
+          "pt": "Los Angeles",
+          "ht": "Los Angeles",
+          "de": "Los Angeles",
+          "ar": "لوس أنجلوس",
+          "zh-CN": "洛杉矶"
+        },
+        {
+          "fr": "Chicago",
+          "en": "Chicago",
+          "es": "Chicago",
+          "pt": "Chicago",
+          "ht": "Chicago",
+          "de": "Chicago",
+          "ar": "شيكاغو",
+          "zh-CN": "芝加哥"
+        },
+        {
+          "fr": "New York",
+          "en": "New York",
+          "es": "Nueva York",
+          "pt": "Nova York",
+          "ht": "Nouyòk",
+          "de": "New York",
+          "ar": "نيويورك",
+          "zh-CN": "纽约"
+        },
+        {
+          "fr": "Miami",
+          "en": "Miami",
+          "es": "Miami",
+          "pt": "Miami",
+          "ht": "Miami",
+          "de": "Miami",
+          "ar": "ميامي",
+          "zh-CN": "迈阿密"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "La Statue de la Liberté se trouve sur Liberty Island, dans le port de New York.",
+        "en": "The Statue of Liberty stands on Liberty Island in New York Harbor.",
+        "es": "La Estatua de la Libertad se encuentra en Liberty Island, en el puerto de Nueva York.",
+        "pt": "A Estátua da Liberdade fica na Liberty Island, no porto de Nova York.",
+        "ht": "Estati Libète a sou Liberty Island, nan pò Nouyòk la.",
+        "de": "Die Freiheitsstatue steht auf Liberty Island im Hafen von New York.",
+        "ar": "يقع تمثال الحرية في جزيرة ليبرتي بميناء نيويورك.",
+        "zh-CN": "自由女神像位于纽约港的自由岛上。"
+      }
+    },
+    {
+      "id": "GEO-002-008",
+      "question": {
+        "fr": "Quelle ville est connue pour l'opéra de Sydney ?",
+        "en": "Which city is known for the Sydney Opera House?",
+        "es": "¿Qué ciudad es conocida por la Ópera de Sídney?",
+        "pt": "Qual cidade é conhecida pela Ópera de Sydney?",
+        "ht": "Ki vil ki renome pou Opera Sydney a?",
+        "de": "Welche Stadt ist für das Opernhaus von Sydney bekannt?",
+        "ar": "أي مدينة تشتهر بدار أوبرا سيدني؟",
+        "zh-CN": "哪座城市以悉尼歌剧院闻名？"
+      },
+      "options": [
+        {
+          "fr": "Melbourne",
+          "en": "Melbourne",
+          "es": "Melbourne",
+          "pt": "Melbourne",
+          "ht": "Melbourne",
+          "de": "Melbourne",
+          "ar": "ملبورن",
+          "zh-CN": "墨尔本"
+        },
+        {
+          "fr": "Sydney",
+          "en": "Sydney",
+          "es": "Sídney",
+          "pt": "Sydney",
+          "ht": "Sydney",
+          "de": "Sydney",
+          "ar": "سيدني",
+          "zh-CN": "悉尼"
+        },
+        {
+          "fr": "Perth",
+          "en": "Perth",
+          "es": "Perth",
+          "pt": "Perth",
+          "ht": "Perth",
+          "de": "Perth",
+          "ar": "بيرث",
+          "zh-CN": "珀斯"
+        },
+        {
+          "fr": "Brisbane",
+          "en": "Brisbane",
+          "es": "Brisbane",
+          "pt": "Brisbane",
+          "ht": "Brisbane",
+          "de": "Brisbane",
+          "ar": "بريزبن",
+          "zh-CN": "布里斯班"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'opéra de Sydney est un bâtiment emblématique situé dans le port de Sydney, en Australie.",
+        "en": "The Sydney Opera House is an iconic building located in Sydney Harbour, Australia.",
+        "es": "La Ópera de Sídney es un edificio emblemático situado en el puerto de Sídney, Australia.",
+        "pt": "A Ópera de Sydney é um edifício emblemático localizado no porto de Sydney, na Austrália.",
+        "ht": "Opera Sydney a se yon bilding senbolik ki nan pò Sydney, nan Ostrali.",
+        "de": "Das Opernhaus von Sydney ist ein Wahrzeichen im Hafen von Sydney in Australien.",
+        "ar": "دار أوبرا سيدني مبنى بارز يقع في ميناء سيدني بأستراليا.",
+        "zh-CN": "悉尼歌剧院是澳大利亚悉尼港的一座标志性建筑。"
+      }
+    },
+    {
+      "id": "GEO-002-009",
+      "question": {
+        "fr": "Quelle ville est célèbre pour le Christ Rédempteur ?",
+        "en": "Which city is famous for the Christ the Redeemer statue?",
+        "es": "¿Qué ciudad es famosa por la estatua del Cristo Redentor?",
+        "pt": "Qual cidade é famosa pela estátua do Cristo Redentor?",
+        "ht": "Ki vil ki renome pou estati Kris Redanmtè a?",
+        "de": "Welche Stadt ist für die Christusstatue Cristo Redentor bekannt?",
+        "ar": "أي مدينة تشتهر بتمثال المسيح الفادي؟",
+        "zh-CN": "哪座城市以救世基督像闻名？"
+      },
+      "options": [
+        {
+          "fr": "São Paulo",
+          "en": "São Paulo",
+          "es": "São Paulo",
+          "pt": "São Paulo",
+          "ht": "São Paulo",
+          "de": "São Paulo",
+          "ar": "ساو باولو",
+          "zh-CN": "圣保罗"
+        },
+        {
+          "fr": "Rio de Janeiro",
+          "en": "Rio de Janeiro",
+          "es": "Río de Janeiro",
+          "pt": "Rio de Janeiro",
+          "ht": "Rio de Janeiro",
+          "de": "Rio de Janeiro",
+          "ar": "ريو دي جانيرو",
+          "zh-CN": "里约热内卢"
+        },
+        {
+          "fr": "Brasília",
+          "en": "Brasília",
+          "es": "Brasilia",
+          "pt": "Brasília",
+          "ht": "Brasília",
+          "de": "Brasília",
+          "ar": "برازيليا",
+          "zh-CN": "巴西利亚"
+        },
+        {
+          "fr": "Salvador",
+          "en": "Salvador",
+          "es": "Salvador",
+          "pt": "Salvador",
+          "ht": "Salvador",
+          "de": "Salvador",
+          "ar": "سلفادور",
+          "zh-CN": "萨尔瓦多"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Christ Rédempteur domine la ville de Rio de Janeiro depuis le mont Corcovado.",
+        "en": "Christ the Redeemer overlooks Rio de Janeiro from Mount Corcovado.",
+        "es": "El Cristo Redentor domina Río de Janeiro desde el monte Corcovado.",
+        "pt": "O Cristo Redentor domina a cidade do Rio de Janeiro a partir do Corcovado.",
+        "ht": "Kris Redanmtè a ap gade vil Rio de Janeiro depi mòn Corcovado.",
+        "de": "Cristo Redentor überblickt Rio de Janeiro vom Berg Corcovado aus.",
+        "ar": "يشرف تمثال المسيح الفادي على مدينة ريو دي جانيرو من جبل كوركوفادو.",
+        "zh-CN": "救世基督像位于科尔科瓦多山上，俯瞰里约热内卢。"
+      }
+    },
+    {
+      "id": "GEO-002-010",
+      "question": {
+        "fr": "Dans quelle ville se trouve la célèbre place Rouge ?",
+        "en": "In which city is the famous Red Square located?",
+        "es": "¿En qué ciudad se encuentra la famosa Plaza Roja?",
+        "pt": "Em que cidade fica a famosa Praça Vermelha?",
+        "ht": "Nan ki vil plas Wouj la ye?",
+        "de": "In welcher Stadt befindet sich der berühmte Rote Platz?",
+        "ar": "في أي مدينة تقع الساحة الحمراء الشهيرة؟",
+        "zh-CN": "著名的红场位于哪座城市？"
+      },
+      "options": [
+        {
+          "fr": "Saint-Pétersbourg",
+          "en": "Saint Petersburg",
+          "es": "San Petersburgo",
+          "pt": "São Petersburgo",
+          "ht": "Sen-Petèsbou",
+          "de": "Sankt Petersburg",
+          "ar": "سانت بطرسبرغ",
+          "zh-CN": "圣彼得堡"
+        },
+        {
+          "fr": "Moscou",
+          "en": "Moscow",
+          "es": "Moscú",
+          "pt": "Moscou",
+          "ht": "Moskou",
+          "de": "Moskau",
+          "ar": "موسكو",
+          "zh-CN": "莫斯科"
+        },
+        {
+          "fr": "Kiev",
+          "en": "Kyiv",
+          "es": "Kiev",
+          "pt": "Kiev",
+          "ht": "Kyiv",
+          "de": "Kyjiw",
+          "ar": "كييف",
+          "zh-CN": "基辅"
+        },
+        {
+          "fr": "Minsk",
+          "en": "Minsk",
+          "es": "Minsk",
+          "pt": "Minsk",
+          "ht": "Minsk",
+          "de": "Minsk",
+          "ar": "مينسك",
+          "zh-CN": "明斯克"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La place Rouge est une place historique située au cœur de Moscou, en Russie.",
+        "en": "Red Square is a historic square in the heart of Moscow, Russia.",
+        "es": "La Plaza Roja es una plaza histórica situada en el corazón de Moscú, Rusia.",
+        "pt": "A Praça Vermelha é uma praça histórica no coração de Moscou, na Rússia.",
+        "ht": "Plas Wouj la se yon plas istorik nan sant Moskou, nan Larisi.",
+        "de": "Der Rote Platz ist ein historischer Platz im Herzen Moskaus in Russland.",
+        "ar": "الساحة الحمراء ساحة تاريخية تقع في قلب موسكو بروسيا.",
+        "zh-CN": "红场是俄罗斯莫斯科市中心的一座历史广场。"
+      }
+    },
+    {
+      "id": "GEO-002-011",
+      "question": {
+        "fr": "Quelle ville est surnommée la Grosse Pomme ?",
+        "en": "Which city is nicknamed the Big Apple?",
+        "es": "¿Qué ciudad recibe el apodo de la Gran Manzana?",
+        "pt": "Qual cidade é apelidada de Grande Maçã?",
+        "ht": "Ki vil yo rele Big Apple la?",
+        "de": "Welche Stadt trägt den Spitznamen Big Apple?",
+        "ar": "أي مدينة تُلقب بالتفاحة الكبيرة؟",
+        "zh-CN": "哪座城市被称为“大苹果”？"
+      },
+      "options": [
+        {
+          "fr": "Boston",
+          "en": "Boston",
+          "es": "Boston",
+          "pt": "Boston",
+          "ht": "Boston",
+          "de": "Boston",
+          "ar": "بوسطن",
+          "zh-CN": "波士顿"
+        },
+        {
+          "fr": "New York",
+          "en": "New York",
+          "es": "Nueva York",
+          "pt": "Nova York",
+          "ht": "Nouyòk",
+          "de": "New York",
+          "ar": "نيويورك",
+          "zh-CN": "纽约"
+        },
+        {
+          "fr": "Seattle",
+          "en": "Seattle",
+          "es": "Seattle",
+          "pt": "Seattle",
+          "ht": "Seattle",
+          "de": "Seattle",
+          "ar": "سياتل",
+          "zh-CN": "西雅图"
+        },
+        {
+          "fr": "Houston",
+          "en": "Houston",
+          "es": "Houston",
+          "pt": "Houston",
+          "ht": "Houston",
+          "de": "Houston",
+          "ar": "休斯敦",
+          "zh-CN": "休斯敦"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La Grosse Pomme est un surnom célèbre de New York, aux États-Unis.",
+        "en": "The Big Apple is a famous nickname for New York City in the United States.",
+        "es": "La Gran Manzana es un apodo famoso de Nueva York, en Estados Unidos.",
+        "pt": "Grande Maçã é um apelido famoso de Nova York, nos Estados Unidos.",
+        "ht": "Big Apple se yon ti non popilè yo bay Nouyòk, Ozetazini.",
+        "de": "Big Apple ist ein bekannter Spitzname für New York City in den USA.",
+        "ar": "التفاحة الكبيرة لقب مشهور لمدينة نيويورك في الولايات المتحدة.",
+        "zh-CN": "“大苹果”是美国纽约市的一个著名昵称。"
+      }
+    },
+    {
+      "id": "GEO-002-012",
+      "question": {
+        "fr": "Quelle ville indienne est célèbre pour le Taj Mahal situé à proximité ?",
+        "en": "Which Indian city is famous for the nearby Taj Mahal?",
+        "es": "¿Qué ciudad india es famosa por tener cerca el Taj Mahal?",
+        "pt": "Qual cidade indiana é famosa pelo Taj Mahal nas proximidades?",
+        "ht": "Ki vil nan peyi End ki renome pou Taj Mahal ki toupre li a?",
+        "de": "Welche indische Stadt ist für das nahegelegene Taj Mahal bekannt?",
+        "ar": "أي مدينة هندية تشتهر بقربها من تاج محل؟",
+        "zh-CN": "印度哪座城市因附近的泰姬陵而闻名？"
+      },
+      "options": [
+        {
+          "fr": "Mumbai",
+          "en": "Mumbai",
+          "es": "Bombay",
+          "pt": "Mumbai",
+          "ht": "Mumbai",
+          "de": "Mumbai",
+          "ar": "مومباي",
+          "zh-CN": "孟买"
+        },
+        {
+          "fr": "Agra",
+          "en": "Agra",
+          "es": "Agra",
+          "pt": "Agra",
+          "ht": "Agra",
+          "de": "Agra",
+          "ar": "أغرا",
+          "zh-CN": "阿格拉"
+        },
+        {
+          "fr": "Jaipur",
+          "en": "Jaipur",
+          "es": "Jaipur",
+          "pt": "Jaipur",
+          "ht": "Jaipur",
+          "de": "Jaipur",
+          "ar": "جايبور",
+          "zh-CN": "斋浦尔"
+        },
+        {
+          "fr": "Chennai",
+          "en": "Chennai",
+          "es": "Chennai",
+          "pt": "Chennai",
+          "ht": "Chennai",
+          "de": "Chennai",
+          "ar": "تشيناي",
+          "zh-CN": "金奈"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Taj Mahal se trouve à Agra, dans l'État indien de l'Uttar Pradesh.",
+        "en": "The Taj Mahal is located in Agra, in the Indian state of Uttar Pradesh.",
+        "es": "El Taj Mahal se encuentra en Agra, en el estado indio de Uttar Pradesh.",
+        "pt": "O Taj Mahal fica em Agra, no estado indiano de Uttar Pradesh.",
+        "ht": "Taj Mahal la sitiye Agra, nan eta Uttar Pradesh nan peyi End.",
+        "de": "Das Taj Mahal befindet sich in Agra im indischen Bundesstaat Uttar Pradesh.",
+        "ar": "يقع تاج محل في مدينة أغرا بولاية أوتار براديش الهندية.",
+        "zh-CN": "泰姬陵位于印度北方邦的阿格拉市。"
+      }
+    },
+    {
+      "id": "GEO-002-013",
+      "question": {
+        "fr": "Quelle ville est célèbre pour ses gratte-ciel et son quartier de Manhattan ?",
+        "en": "Which city is famous for its skyscrapers and Manhattan district?",
+        "es": "¿Qué ciudad es famosa por sus rascacielos y el distrito de Manhattan?",
+        "pt": "Qual cidade é famosa por seus arranha-céus e pelo distrito de Manhattan?",
+        "ht": "Ki vil ki renome pou gwo bilding li yo ak katye Manhattan?",
+        "de": "Welche Stadt ist für ihre Wolkenkratzer und den Stadtteil Manhattan bekannt?",
+        "ar": "أي مدينة تشتهر بناطحات السحاب ومنطقة مانهاتن؟",
+        "zh-CN": "哪座城市以摩天大楼和曼哈顿区闻名？"
+      },
+      "options": [
+        {
+          "fr": "New York",
+          "en": "New York",
+          "es": "Nueva York",
+          "pt": "Nova York",
+          "ht": "Nouyòk",
+          "de": "New York",
+          "ar": "نيويورك",
+          "zh-CN": "纽约"
+        },
+        {
+          "fr": "San Francisco",
+          "en": "San Francisco",
+          "es": "San Francisco",
+          "pt": "São Francisco",
+          "ht": "San Francisco",
+          "de": "San Francisco",
+          "ar": "سان فرانسيسكو",
+          "zh-CN": "旧金山"
+        },
+        {
+          "fr": "Dallas",
+          "en": "Dallas",
+          "es": "Dallas",
+          "pt": "Dallas",
+          "ht": "Dallas",
+          "de": "Dallas",
+          "ar": "دالاس",
+          "zh-CN": "达拉斯"
+        },
+        {
+          "fr": "Atlanta",
+          "en": "Atlanta",
+          "es": "Atlanta",
+          "pt": "Atlanta",
+          "ht": "Atlanta",
+          "de": "Atlanta",
+          "ar": "أتلانتا",
+          "zh-CN": "亚特兰大"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Manhattan est l'un des cinq arrondissements de New York et possède une célèbre silhouette urbaine.",
+        "en": "Manhattan is one of New York City's five boroughs and has a famous skyline.",
+        "es": "Manhattan es uno de los cinco distritos de Nueva York y tiene un horizonte urbano famoso.",
+        "pt": "Manhattan é um dos cinco distritos de Nova York e possui um horizonte urbano famoso.",
+        "ht": "Manhattan se youn nan senk awondisman Nouyòk yo, epi li gen yon silwèt vil ki renome.",
+        "de": "Manhattan ist einer der fünf Stadtbezirke New Yorks und besitzt eine berühmte Skyline.",
+        "ar": "مانهاتن أحد الأحياء الخمسة في نيويورك، وتشتهر بأفقها العمراني.",
+        "zh-CN": "曼哈顿是纽约市五个行政区之一，以著名的城市天际线闻名。"
+      }
+    },
+    {
+      "id": "GEO-002-014",
+      "question": {
+        "fr": "Quelle ville est le principal centre urbain de la région de la Ruhr en Allemagne ?",
+        "en": "Which city is a major urban center in Germany's Ruhr region?",
+        "es": "¿Qué ciudad es un importante centro urbano de la región del Ruhr en Alemania?",
+        "pt": "Qual cidade é um importante centro urbano da região do Ruhr, na Alemanha?",
+        "ht": "Ki vil ki se yon gwo sant iben nan rejyon Ruhr la, nan Almay?",
+        "de": "Welche Stadt ist ein bedeutendes urbanes Zentrum im Ruhrgebiet?",
+        "ar": "أي مدينة تعد مركزًا حضريًا مهمًا في منطقة الرور بألمانيا؟",
+        "zh-CN": "德国鲁尔区的重要城市中心是哪座城市？"
+      },
+      "options": [
+        {
+          "fr": "Dortmund",
+          "en": "Dortmund",
+          "es": "Dortmund",
+          "pt": "Dortmund",
+          "ht": "Dortmund",
+          "de": "Dortmund",
+          "ar": "دورتموند",
+          "zh-CN": "多特蒙德"
+        },
+        {
+          "fr": "Dresde",
+          "en": "Dresden",
+          "es": "Dresde",
+          "pt": "Dresden",
+          "ht": "Dresden",
+          "de": "Dresden",
+          "ar": "دريسدن",
+          "zh-CN": "德累斯顿"
+        },
+        {
+          "fr": "Leipzig",
+          "en": "Leipzig",
+          "es": "Leipzig",
+          "pt": "Leipzig",
+          "ht": "Leipzig",
+          "de": "Leipzig",
+          "ar": "لايبزيغ",
+          "zh-CN": "莱比锡"
+        },
+        {
+          "fr": "Fribourg",
+          "en": "Freiburg",
+          "es": "Friburgo",
+          "pt": "Friburgo",
+          "ht": "Friboug",
+          "de": "Freiburg",
+          "ar": "فرايبورغ",
+          "zh-CN": "弗赖堡"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Dortmund est une grande ville de la région de la Ruhr, connue pour son histoire industrielle.",
+        "en": "Dortmund is a major city in the Ruhr region, known for its industrial history.",
+        "es": "Dortmund es una gran ciudad de la región del Ruhr, conocida por su historia industrial.",
+        "pt": "Dortmund é uma grande cidade da região do Ruhr, conhecida por sua história industrial.",
+        "ht": "Dortmund se yon gwo vil nan rejyon Ruhr la, ki gen yon istwa endistriyèl enpòtan.",
+        "de": "Dortmund ist eine große Stadt im Ruhrgebiet, bekannt für ihre Industriegeschichte.",
+        "ar": "دورتموند مدينة كبيرة في منطقة الرور، وتشتهر بتاريخها الصناعي.",
+        "zh-CN": "多特蒙德是鲁尔区的一座大城市，以工业历史闻名。"
+      }
+    },
+    {
+      "id": "GEO-002-015",
+      "question": {
+        "fr": "Quelle ville est célèbre pour son carnaval et sa plage de Copacabana ?",
+        "en": "Which city is famous for its carnival and Copacabana Beach?",
+        "es": "¿Qué ciudad es famosa por su carnaval y la playa de Copacabana?",
+        "pt": "Qual cidade é famosa por seu carnaval e pela praia de Copacabana?",
+        "ht": "Ki vil ki renome pou kanaval li ak plaj Copacabana?",
+        "de": "Welche Stadt ist für ihren Karneval und den Strand Copacabana bekannt?",
+        "ar": "أي مدينة تشتهر بكرنفالها وشاطئ كوباكابانا؟",
+        "zh-CN": "哪座城市以狂欢节和科帕卡巴纳海滩闻名？"
+      },
+      "options": [
+        {
+          "fr": "Lima",
+          "en": "Lima",
+          "es": "Lima",
+          "pt": "Lima",
+          "ht": "Lima",
+          "de": "Lima",
+          "ar": "ليما",
+          "zh-CN": "利马"
+        },
+        {
+          "fr": "Rio de Janeiro",
+          "en": "Rio de Janeiro",
+          "es": "Río de Janeiro",
+          "pt": "Rio de Janeiro",
+          "ht": "Rio de Janeiro",
+          "de": "Rio de Janeiro",
+          "ar": "ريو دي جانيرو",
+          "zh-CN": "里约热内卢"
+        },
+        {
+          "fr": "Bogotá",
+          "en": "Bogotá",
+          "es": "Bogotá",
+          "pt": "Bogotá",
+          "ht": "Bogota",
+          "de": "Bogotá",
+          "ar": "بوغوتا",
+          "zh-CN": "波哥大"
+        },
+        {
+          "fr": "Quito",
+          "en": "Quito",
+          "es": "Quito",
+          "pt": "Quito",
+          "ht": "Kito",
+          "de": "Quito",
+          "ar": "كيتو",
+          "zh-CN": "基多"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Rio de Janeiro est connue pour son carnaval et sa célèbre plage de Copacabana.",
+        "en": "Rio de Janeiro is known for its carnival and its famous Copacabana Beach.",
+        "es": "Río de Janeiro es conocida por su carnaval y su famosa playa de Copacabana.",
+        "pt": "Rio de Janeiro é conhecida por seu carnaval e pela famosa praia de Copacabana.",
+        "ht": "Rio de Janeiro renome pou kanaval li ak plaj Copacabana li a.",
+        "de": "Rio de Janeiro ist für seinen Karneval und den berühmten Strand Copacabana bekannt.",
+        "ar": "تشتهر ريو دي جانيرو بكرنفالها وشاطئ كوباكابانا الشهير.",
+        "zh-CN": "里约热内卢以狂欢节和著名的科帕卡巴纳海滩闻名。"
+      }
+    },
+    {
+      "id": "GEO-002-016",
+      "question": {
+        "fr": "Quelle ville est connue comme un grand centre financier et commercial de Chine ?",
+        "en": "Which city is known as a major financial and commercial center in China?",
+        "es": "¿Qué ciudad es conocida como un gran centro financiero y comercial de China?",
+        "pt": "Qual cidade é conhecida como um grande centro financeiro e comercial da China?",
+        "ht": "Ki vil ki renome kòm yon gwo sant finansye ak komèsyal nan Lachin?",
+        "de": "Welche Stadt gilt als bedeutendes Finanz- und Handelszentrum Chinas?",
+        "ar": "أي مدينة تُعرف بأنها مركز مالي وتجاري كبير في الصين؟",
+        "zh-CN": "中国哪座城市是重要的金融和商业中心？"
+      },
+      "options": [
+        {
+          "fr": "Shanghai",
+          "en": "Shanghai",
+          "es": "Shanghái",
+          "pt": "Xangai",
+          "ht": "Shanghai",
+          "de": "Shanghai",
+          "ar": "شنغهاي",
+          "zh-CN": "上海"
+        },
+        {
+          "fr": "Chengdu",
+          "en": "Chengdu",
+          "es": "Chengdu",
+          "pt": "Chengdu",
+          "ht": "Chengdu",
+          "de": "Chengdu",
+          "ar": "تشنغدو",
+          "zh-CN": "成都"
+        },
+        {
+          "fr": "Wuhan",
+          "en": "Wuhan",
+          "es": "Wuhan",
+          "pt": "Wuhan",
+          "ht": "Wuhan",
+          "de": "Wuhan",
+          "ar": "ووهان",
+          "zh-CN": "武汉"
+        },
+        {
+          "fr": "Xi'an",
+          "en": "Xi'an",
+          "es": "Xi'an",
+          "pt": "Xi'an",
+          "ht": "Xi'an",
+          "de": "Xi'an",
+          "ar": "شيآن",
+          "zh-CN": "西安"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Shanghai est l'un des principaux centres financiers et commerciaux de Chine.",
+        "en": "Shanghai is one of China's leading financial and commercial centers.",
+        "es": "Shanghái es uno de los principales centros financieros y comerciales de China.",
+        "pt": "Xangai é um dos principais centros financeiros e comerciais da China.",
+        "ht": "Shanghai se youn nan pi gwo sant finansye ak komèsyal nan Lachin.",
+        "de": "Shanghai ist eines der wichtigsten Finanz- und Handelszentren Chinas.",
+        "ar": "شنغهاي واحدة من أبرز المراكز المالية والتجارية في الصين.",
+        "zh-CN": "上海是中国主要的金融和商业中心之一。"
+      }
+    },
+    {
+      "id": "GEO-002-017",
+      "question": {
+        "fr": "Quelle ville est célèbre pour ses temples et son quartier historique de Kyoto ?",
+        "en": "Which city is famous for its temples and historic districts in Kyoto?",
+        "es": "¿Qué ciudad es famosa por sus templos y barrios históricos de Kioto?",
+        "pt": "Qual cidade é famosa por seus templos e bairros históricos de Kyoto?",
+        "ht": "Ki vil Japonè ki renome pou tanp li yo ak ansyen katye li yo?",
+        "de": "Welche japanische Stadt ist für ihre Tempel und historischen Viertel bekannt?",
+        "ar": "أي مدينة يابانية تشتهر بمعابدها وأحيائها التاريخية؟",
+        "zh-CN": "日本哪座城市以寺庙和历史街区闻名？"
+      },
+      "options": [
+        {
+          "fr": "Sapporo",
+          "en": "Sapporo",
+          "es": "Sapporo",
+          "pt": "Sapporo",
+          "ht": "Sapporo",
+          "de": "Sapporo",
+          "ar": "سابورو",
+          "zh-CN": "札幌"
+        },
+        {
+          "fr": "Kyoto",
+          "en": "Kyoto",
+          "es": "Kioto",
+          "pt": "Quioto",
+          "ht": "Kyoto",
+          "de": "Kyoto",
+          "ar": "كيوتو",
+          "zh-CN": "京都"
+        },
+        {
+          "fr": "Nagoya",
+          "en": "Nagoya",
+          "es": "Nagoya",
+          "pt": "Nagoia",
+          "ht": "Nagoya",
+          "de": "Nagoya",
+          "ar": "ناغويا",
+          "zh-CN": "名古屋"
+        },
+        {
+          "fr": "Kobe",
+          "en": "Kobe",
+          "es": "Kobe",
+          "pt": "Kobe",
+          "ht": "Kobe",
+          "de": "Kobe",
+          "ar": "كوبي",
+          "zh-CN": "神户"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Kyoto fut la capitale du Japon pendant plus de mille ans et conserve de nombreux sites historiques.",
+        "en": "Kyoto was Japan's capital for over a thousand years and preserves many historic sites.",
+        "es": "Kioto fue la capital de Japón durante más de mil años y conserva numerosos lugares históricos.",
+        "pt": "Quioto foi a capital do Japão por mais de mil anos e preserva muitos locais históricos.",
+        "ht": "Kyoto te kapital Japon pandan plis pase mil ane, epi li toujou gen anpil kote istorik.",
+        "de": "Kyoto war über tausend Jahre lang Japans Hauptstadt und bewahrt viele historische Orte.",
+        "ar": "كانت كيوتو عاصمة اليابان لأكثر من ألف عام، وتضم العديد من المواقع التاريخية.",
+        "zh-CN": "京都曾是日本一千多年的首都，至今保留着许多历史遗迹。"
+      }
+    },
+    {
+      "id": "GEO-002-018",
+      "question": {
+        "fr": "Quelle ville est le centre culturel et économique majeur de la Catalogne ?",
+        "en": "Which city is a major cultural and economic center of Catalonia?",
+        "es": "¿Qué ciudad es un importante centro cultural y económico de Cataluña?",
+        "pt": "Qual cidade é um importante centro cultural e econômico da Catalunha?",
+        "ht": "Ki vil ki yon gwo sant kiltirèl ak ekonomik nan Katalòy?",
+        "de": "Welche Stadt ist ein bedeutendes Kultur- und Wirtschaftszentrum Kataloniens?",
+        "ar": "أي مدينة تعد مركزًا ثقافيًا واقتصاديًا رئيسيًا في كتالونيا؟",
+        "zh-CN": "哪座城市是加泰罗尼亚重要的文化和经济中心？"
+      },
+      "options": [
+        {
+          "fr": "Séville",
+          "en": "Seville",
+          "es": "Sevilla",
+          "pt": "Sevilha",
+          "ht": "Sevil",
+          "de": "Sevilla",
+          "ar": "إشبيلية",
+          "zh-CN": "塞维利亚"
+        },
+        {
+          "fr": "Barcelone",
+          "en": "Barcelona",
+          "es": "Barcelona",
+          "pt": "Barcelona",
+          "ht": "Barselòn",
+          "de": "Barcelona",
+          "ar": "برشلونة",
+          "zh-CN": "巴塞罗那"
+        },
+        {
+          "fr": "Valence",
+          "en": "Valencia",
+          "es": "Valencia",
+          "pt": "Valência",
+          "ht": "Valans",
+          "de": "Valencia",
+          "ar": "فالنسيا",
+          "zh-CN": "瓦伦西亚"
+        },
+        {
+          "fr": "Bilbao",
+          "en": "Bilbao",
+          "es": "Bilbao",
+          "pt": "Bilbau",
+          "ht": "Bilbao",
+          "de": "Bilbao",
+          "ar": "بلباو",
+          "zh-CN": "毕尔巴鄂"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Barcelone est la capitale de la Catalogne et l'un de ses principaux centres économiques et culturels.",
+        "en": "Barcelona is Catalonia's capital and one of its main economic and cultural centers.",
+        "es": "Barcelona es la capital de Cataluña y uno de sus principales centros económicos y culturales.",
+        "pt": "Barcelona é a capital da Catalunha e um de seus principais centros econômicos e culturais.",
+        "ht": "Barselòn se kapital Katalòy epi youn nan pi gwo sant ekonomik ak kiltirèl li yo.",
+        "de": "Barcelona ist die Hauptstadt Kataloniens und eines seiner wichtigsten Wirtschafts- und Kulturzentren.",
+        "ar": "برشلونة عاصمة كتالونيا وإحدى أهم مراكزها الاقتصادية والثقافية.",
+        "zh-CN": "巴塞罗那是加泰罗尼亚首府，也是该地区主要的经济和文化中心之一。"
+      }
+    },
+    {
+      "id": "GEO-002-019",
+      "question": {
+        "fr": "Quelle ville est connue pour ses gratte-ciel et son rôle commercial aux Émirats arabes unis ?",
+        "en": "Which city is known for its skyscrapers and commercial role in the United Arab Emirates?",
+        "es": "¿Qué ciudad es conocida por sus rascacielos y su papel comercial en los Emiratos Árabes Unidos?",
+        "pt": "Qual cidade é conhecida por seus arranha-céus e seu papel comercial nos Emirados Árabes Unidos?",
+        "ht": "Ki vil ki renome pou gwo bilding li yo ak wòl komèsyal li nan Emira Arab Ini yo?",
+        "de": "Welche Stadt ist für ihre Wolkenkratzer und ihre Handelsrolle in den Vereinigten Arabischen Emiraten bekannt?",
+        "ar": "أي مدينة تشتهر بناطحات السحاب ودورها التجاري في الإمارات العربية المتحدة؟",
+        "zh-CN": "阿拉伯联合酋长国哪座城市以摩天大楼和商业活动闻名？"
+      },
+      "options": [
+        {
+          "fr": "Abou Dhabi",
+          "en": "Abu Dhabi",
+          "es": "Abu Dabi",
+          "pt": "Abu Dhabi",
+          "ht": "Abou Dhabi",
+          "de": "Abu Dhabi",
+          "ar": "أبوظبي",
+          "zh-CN": "阿布扎比"
+        },
+        {
+          "fr": "Dubaï",
+          "en": "Dubai",
+          "es": "Dubái",
+          "pt": "Dubai",
+          "ht": "Doubay",
+          "de": "Dubai",
+          "ar": "دبي",
+          "zh-CN": "迪拜"
+        },
+        {
+          "fr": "Doha",
+          "en": "Doha",
+          "es": "Doha",
+          "pt": "Doha",
+          "ht": "Doha",
+          "de": "Doha",
+          "ar": "الدوحة",
+          "zh-CN": "多哈"
+        },
+        {
+          "fr": "Mascate",
+          "en": "Muscat",
+          "es": "Mascate",
+          "pt": "Mascate",
+          "ht": "Mascate",
+          "de": "Maskat",
+          "ar": "مسقط",
+          "zh-CN": "马斯喀特"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Dubaï est un grand centre commercial et touristique des Émirats arabes unis.",
+        "en": "Dubai is a major commercial and tourism center in the United Arab Emirates.",
+        "es": "Dubái es un importante centro comercial y turístico de los Emiratos Árabes Unidos.",
+        "pt": "Dubai é um importante centro comercial e turístico dos Emirados Árabes Unidos.",
+        "ht": "Doubay se yon gwo sant komèsyal ak touris nan Emira Arab Ini yo.",
+        "de": "Dubai ist ein bedeutendes Handels- und Tourismuszentrum der Vereinigten Arabischen Emirate.",
+        "ar": "دبي مركز تجاري وسياحي رئيسي في الإمارات العربية المتحدة.",
+        "zh-CN": "迪拜是阿联酋重要的商业和旅游中心。"
+      }
+    },
+    {
+      "id": "GEO-002-020",
+      "question": {
+        "fr": "Quelle ville est célèbre pour son canal reliant l'océan Atlantique à l'océan Pacifique à proximité ?",
+        "en": "Which city is famous for being near the canal connecting the Atlantic and Pacific Oceans?",
+        "es": "¿Qué ciudad es famosa por estar cerca del canal que conecta los océanos Atlántico y Pacífico?",
+        "pt": "Qual cidade é famosa por ficar perto do canal que liga os oceanos Atlântico e Pacífico?",
+        "ht": "Ki vil ki renome paske li toupre kanal ki konekte oseyan Atlantik ak oseyan Pasifik la?",
+        "de": "Welche Stadt ist dafür bekannt, nahe dem Kanal zu liegen, der Atlantik und Pazifik verbindet?",
+        "ar": "أي مدينة تشتهر بقربها من القناة التي تربط المحيط الأطلسي بالمحيط الهادئ؟",
+        "zh-CN": "哪座城市因靠近连接大西洋和太平洋的运河而闻名？"
+      },
+      "options": [
+        {
+          "fr": "Panama",
+          "en": "Panama City",
+          "es": "Ciudad de Panamá",
+          "pt": "Cidade do Panamá",
+          "ht": "Vil Panama",
+          "de": "Panama-Stadt",
+          "ar": "مدينة بنما",
+          "zh-CN": "巴拿马城"
+        },
+        {
+          "fr": "San José",
+          "en": "San José",
+          "es": "San José",
+          "pt": "San José",
+          "ht": "San José",
+          "de": "San José",
+          "ar": "سان خوسيه",
+          "zh-CN": "圣何塞"
+        },
+        {
+          "fr": "Managua",
+          "en": "Managua",
+          "es": "Managua",
+          "pt": "Manágua",
+          "ht": "Managua",
+          "de": "Managua",
+          "ar": "ماناغوا",
+          "zh-CN": "马那瓜"
+        },
+        {
+          "fr": "San Salvador",
+          "en": "San Salvador",
+          "es": "San Salvador",
+          "pt": "San Salvador",
+          "ht": "San Salvador",
+          "de": "San Salvador",
+          "ar": "سان سلفادور",
+          "zh-CN": "圣萨尔瓦多"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La ville de Panama est située près du canal de Panama, une voie maritime reliant l'Atlantique au Pacifique.",
+        "en": "Panama City is near the Panama Canal, a waterway connecting the Atlantic and Pacific.",
+        "es": "La Ciudad de Panamá está cerca del canal de Panamá, una vía que conecta el Atlántico y el Pacífico.",
+        "pt": "A Cidade do Panamá fica perto do Canal do Panamá, uma via que liga o Atlântico ao Pacífico.",
+        "ht": "Vil Panama toupre Kanal Panama a, yon wout maritim ki konekte Atlantik ak Pasifik.",
+        "de": "Panama-Stadt liegt nahe dem Panamakanal, einer Wasserstraße zwischen Atlantik und Pazifik.",
+        "ar": "تقع مدينة بنما بالقرب من قناة بنما التي تربط بين المحيط الأطلسي والهادئ.",
+        "zh-CN": "巴拿马城靠近巴拿马运河，这条水道连接大西洋和太平洋。"
+      }
+    }
+  ]
+}
