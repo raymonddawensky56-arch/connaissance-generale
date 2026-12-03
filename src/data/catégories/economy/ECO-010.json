@@ -1,0 +1,1496 @@
+{
+  "id": "ECO-010",
+  "category": "economy",
+  "title": {
+    "fr": "Les grandes théories économiques",
+    "en": "Major Economic Theories",
+    "es": "Las grandes teorías económicas",
+    "pt": "As grandes teorias económicas",
+    "ht": "Gwo teyori ekonomik yo",
+    "de": "Die großen Wirtschaftstheorien",
+    "ar": "النظريات الاقتصادية الكبرى",
+    "zh-CN": "主要经济学理论"
+  },
+  "questions": [
+    {
+      "id": "ECO-010-001",
+      "question": {
+        "fr": "Quel économiste est généralement associé à la théorie de la main invisible ?",
+        "en": "Which economist is commonly associated with the theory of the invisible hand?",
+        "es": "¿Qué economista se asocia generalmente con la teoría de la mano invisible?",
+        "pt": "Que economista é geralmente associado à teoria da mão invisível?",
+        "ht": "Ki ekonomis yo souvan asosye ak teyori men envizib la?",
+        "de": "Welcher Ökonom wird üblicherweise mit der Theorie der unsichtbaren Hand verbunden?",
+        "ar": "أي اقتصادي يرتبط عادة بنظرية اليد الخفية؟",
+        "zh-CN": "哪位经济学家通常与“看不见的手”理论联系在一起？"
+      },
+      "options": {
+        "fr": [
+          "Karl Marx",
+          "Adam Smith",
+          "John Maynard Keynes",
+          "Milton Friedman"
+        ],
+        "en": [
+          "Karl Marx",
+          "Adam Smith",
+          "John Maynard Keynes",
+          "Milton Friedman"
+        ],
+        "es": [
+          "Karl Marx",
+          "Adam Smith",
+          "John Maynard Keynes",
+          "Milton Friedman"
+        ],
+        "pt": [
+          "Karl Marx",
+          "Adam Smith",
+          "John Maynard Keynes",
+          "Milton Friedman"
+        ],
+        "ht": [
+          "Karl Marx",
+          "Adam Smith",
+          "John Maynard Keynes",
+          "Milton Friedman"
+        ],
+        "de": [
+          "Karl Marx",
+          "Adam Smith",
+          "John Maynard Keynes",
+          "Milton Friedman"
+        ],
+        "ar": [
+          "كارل ماركس",
+          "آدم سميث",
+          "جون مينارد كينز",
+          "ميلتون فريدمان"
+        ],
+        "zh-CN": [
+          "卡尔·马克思",
+          "亚当·斯密",
+          "约翰·梅纳德·凯恩斯",
+          "米尔顿·弗里德曼"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Adam Smith a développé l'idée selon laquelle les décisions individuelles sur un marché peuvent contribuer à coordonner l'activité économique.",
+        "en": "Adam Smith developed the idea that individual decisions in a market can help coordinate economic activity.",
+        "es": "Adam Smith desarrolló la idea de que las decisiones individuales en un mercado pueden contribuir a coordinar la actividad económica.",
+        "pt": "Adam Smith desenvolveu a ideia de que as decisões individuais num mercado podem ajudar a coordenar a atividade económica.",
+        "ht": "Adam Smith te devlope lide ki montre desizyon chak moun pran sou mache a ka ede òganize aktivite ekonomik.",
+        "de": "Adam Smith entwickelte die Vorstellung, dass individuelle Entscheidungen auf einem Markt zur Koordination wirtschaftlicher Aktivitäten beitragen können.",
+        "ar": "طور آدم سميث فكرة أن القرارات الفردية في السوق يمكن أن تساعد في تنسيق النشاط الاقتصادي.",
+        "zh-CN": "亚当·斯密提出，市场中的个人决策可以帮助协调经济活动。"
+      }
+    },
+    {
+      "id": "ECO-010-002",
+      "question": {
+        "fr": "Quel ouvrage célèbre Adam Smith a-t-il publié en 1776 ?",
+        "en": "Which famous work did Adam Smith publish in 1776?",
+        "es": "¿Qué obra famosa publicó Adam Smith en 1776?",
+        "pt": "Que obra famosa Adam Smith publicou em 1776?",
+        "ht": "Ki liv ki pi popilè Adam Smith te pibliye an 1776?",
+        "de": "Welches berühmte Werk veröffentlichte Adam Smith 1776?",
+        "ar": "ما الكتاب الشهير الذي نشره آدم سميث عام 1776؟",
+        "zh-CN": "亚当·斯密于1776年出版了哪部著名著作？"
+      },
+      "options": {
+        "fr": [
+          "Le Capital",
+          "La Richesse des nations",
+          "La Théorie générale",
+          "Le Manifeste du parti communiste"
+        ],
+        "en": [
+          "Capital",
+          "The Wealth of Nations",
+          "The General Theory",
+          "The Communist Manifesto"
+        ],
+        "es": [
+          "El capital",
+          "La riqueza de las naciones",
+          "La teoría general",
+          "El manifiesto comunista"
+        ],
+        "pt": [
+          "O Capital",
+          "A Riqueza das Nações",
+          "A Teoria Geral",
+          "O Manifesto Comunista"
+        ],
+        "ht": [
+          "Kapital la",
+          "Richès Nasyon yo",
+          "Teyori Jeneral la",
+          "Manifès Pati Kominis la"
+        ],
+        "de": [
+          "Das Kapital",
+          "Der Wohlstand der Nationen",
+          "Die Allgemeine Theorie",
+          "Das Kommunistische Manifest"
+        ],
+        "ar": [
+          "رأس المال",
+          "ثروة الأمم",
+          "النظرية العامة",
+          "البيان الشيوعي"
+        ],
+        "zh-CN": [
+          "《资本论》",
+          "《国富论》",
+          "《通论》",
+          "《共产党宣言》"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Dans La Richesse des nations, Adam Smith analyse notamment la division du travail, les marchés et les sources de la prospérité.",
+        "en": "In The Wealth of Nations, Adam Smith examines the division of labor, markets, and the sources of prosperity.",
+        "es": "En La riqueza de las naciones, Adam Smith analiza la división del trabajo, los mercados y las fuentes de la prosperidad.",
+        "pt": "Em A Riqueza das Nações, Adam Smith analisa a divisão do trabalho, os mercados e as fontes da prosperidade.",
+        "ht": "Nan liv sa a, Adam Smith analize divizyon travay, mache yo ak sous pwosperite.",
+        "de": "In diesem Werk untersucht Adam Smith unter anderem Arbeitsteilung, Märkte und die Quellen des Wohlstands.",
+        "ar": "يحلل آدم سميث في هذا الكتاب تقسيم العمل والأسواق ومصادر الازدهار.",
+        "zh-CN": "亚当·斯密在这部著作中分析了劳动分工、市场以及繁荣的来源。"
+      }
+    },
+    {
+      "id": "ECO-010-003",
+      "question": {
+        "fr": "Quelle est l'idée centrale de l'économie keynésienne ?",
+        "en": "What is the central idea of Keynesian economics?",
+        "es": "¿Cuál es la idea central de la economía keynesiana?",
+        "pt": "Qual é a ideia central da economia keynesiana?",
+        "ht": "Ki lide prensipal ekonomi keynesyen an ye?",
+        "de": "Was ist die zentrale Idee der keynesianischen Wirtschaftslehre?",
+        "ar": "ما الفكرة الأساسية للاقتصاد الكينزي؟",
+        "zh-CN": "凯恩斯主义经济学的核心思想是什么？"
+      },
+      "options": {
+        "fr": [
+          "L'État ne doit jamais intervenir dans l'économie",
+          "La demande globale influence fortement la production et l'emploi",
+          "La monnaie n'a aucune importance",
+          "Le commerce doit être totalement supprimé"
+        ],
+        "en": [
+          "The state must never intervene in the economy",
+          "Aggregate demand strongly influences output and employment",
+          "Money has no importance",
+          "Trade must be completely abolished"
+        ],
+        "es": [
+          "El Estado nunca debe intervenir en la economía",
+          "La demanda agregada influye mucho en la producción y el empleo",
+          "El dinero no tiene importancia",
+          "El comercio debe eliminarse por completo"
+        ],
+        "pt": [
+          "O Estado nunca deve intervir na economia",
+          "A procura agregada influencia fortemente a produção e o emprego",
+          "A moeda não tem importância",
+          "O comércio deve ser completamente eliminado"
+        ],
+        "ht": [
+          "Leta pa dwe janm entèvni nan ekonomi an",
+          "Demann total la gen gwo enfliyans sou pwodiksyon ak travay",
+          "Lajan pa gen okenn enpòtans",
+          "Fòk yo elimine komès nèt"
+        ],
+        "de": [
+          "Der Staat darf niemals in die Wirtschaft eingreifen",
+          "Die gesamtwirtschaftliche Nachfrage beeinflusst Produktion und Beschäftigung stark",
+          "Geld hat keine Bedeutung",
+          "Handel muss vollständig abgeschafft werden"
+        ],
+        "ar": [
+          "يجب ألا تتدخل الدولة أبدًا في الاقتصاد",
+          "يؤثر الطلب الكلي بقوة في الإنتاج والتوظيف",
+          "النقود ليس لها أي أهمية",
+          "يجب إلغاء التجارة بالكامل"
+        ],
+        "zh-CN": [
+          "国家绝不能干预经济",
+          "总需求会显著影响产出和就业",
+          "货币毫无重要性",
+          "必须彻底取消贸易"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "John Maynard Keynes considère que la demande globale joue un rôle essentiel dans l'activité économique et que l'État peut intervenir pour stabiliser l'économie.",
+        "en": "John Maynard Keynes argued that aggregate demand is essential to economic activity and that governments can intervene to stabilize the economy.",
+        "es": "John Maynard Keynes consideraba que la demanda agregada es esencial para la actividad económica y que el Estado puede intervenir para estabilizar la economía.",
+        "pt": "John Maynard Keynes defendia que a procura agregada é essencial para a atividade económica e que o Estado pode intervir para estabilizar a economia.",
+        "ht": "John Maynard Keynes te konsidere demann total la kòm yon eleman enpòtan nan ekonomi an epi li te soutni entèvansyon leta pou estabilize li.",
+        "de": "John Maynard Keynes betonte die Bedeutung der gesamtwirtschaftlichen Nachfrage und die Möglichkeit staatlicher Stabilisierungspolitik.",
+        "ar": "رأى جون مينارد كينز أن الطلب الكلي أساسي للنشاط الاقتصادي وأن تدخل الدولة يمكن أن يساعد في استقرار الاقتصاد.",
+        "zh-CN": "约翰·梅纳德·凯恩斯认为总需求对经济活动至关重要，政府可以通过干预稳定经济。"
+      }
+    },
+    {
+      "id": "ECO-010-004",
+      "question": {
+        "fr": "Quel économiste est principalement associé au marxisme ?",
+        "en": "Which economist is primarily associated with Marxism?",
+        "es": "¿Qué economista está principalmente asociado con el marxismo?",
+        "pt": "Que economista está principalmente associado ao marxismo?",
+        "ht": "Ki ekonomis ki pi asosye ak maksis?",
+        "de": "Welcher Ökonom wird hauptsächlich mit dem Marxismus verbunden?",
+        "ar": "أي اقتصادي يرتبط أساسًا بالماركسية؟",
+        "zh-CN": "哪位经济学家主要与马克思主义联系在一起？"
+      },
+      "options": {
+        "fr": [
+          "Adam Smith",
+          "Karl Marx",
+          "David Ricardo",
+          "John Locke"
+        ],
+        "en": [
+          "Adam Smith",
+          "Karl Marx",
+          "David Ricardo",
+          "John Locke"
+        ],
+        "es": [
+          "Adam Smith",
+          "Karl Marx",
+          "David Ricardo",
+          "John Locke"
+        ],
+        "pt": [
+          "Adam Smith",
+          "Karl Marx",
+          "David Ricardo",
+          "John Locke"
+        ],
+        "ht": [
+          "Adam Smith",
+          "Karl Marx",
+          "David Ricardo",
+          "John Locke"
+        ],
+        "de": [
+          "Adam Smith",
+          "Karl Marx",
+          "David Ricardo",
+          "John Locke"
+        ],
+        "ar": [
+          "آدم سميث",
+          "كارل ماركس",
+          "ديفيد ريكاردو",
+          "جون لوك"
+        ],
+        "zh-CN": [
+          "亚当·斯密",
+          "卡尔·马克思",
+          "大卫·李嘉图",
+          "约翰·洛克"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Karl Marx a développé une analyse du capitalisme fondée notamment sur les classes sociales, le travail et les rapports de production.",
+        "en": "Karl Marx developed an analysis of capitalism based on social classes, labor, and relations of production.",
+        "es": "Karl Marx desarrolló un análisis del capitalismo basado en las clases sociales, el trabajo y las relaciones de producción.",
+        "pt": "Karl Marx desenvolveu uma análise do capitalismo baseada nas classes sociais, no trabalho e nas relações de produção.",
+        "ht": "Karl Marx te devlope yon analiz kapitalis ki baze sou klas sosyal, travay ak relasyon pwodiksyon.",
+        "de": "Karl Marx entwickelte eine Analyse des Kapitalismus, die sich auf soziale Klassen, Arbeit und Produktionsverhältnisse stützt.",
+        "ar": "طور كارل ماركس تحليلًا للرأسمالية يعتمد على الطبقات الاجتماعية والعمل وعلاقات الإنتاج.",
+        "zh-CN": "卡尔·马克思从社会阶级、劳动和生产关系等角度分析了资本主义。"
+      }
+    },
+    {
+      "id": "ECO-010-005",
+      "question": {
+        "fr": "Quel est le principal sujet d'étude de l'économie marxiste ?",
+        "en": "What is a main subject studied by Marxist economics?",
+        "es": "¿Cuál es uno de los principales temas de estudio de la economía marxista?",
+        "pt": "Qual é um dos principais temas estudados pela economia marxista?",
+        "ht": "Ki youn nan sijè prensipal ekonomi maksis la etidye?",
+        "de": "Was ist ein zentrales Untersuchungsgebiet der marxistischen Ökonomie?",
+        "ar": "ما أحد الموضوعات الرئيسية التي يدرسها الاقتصاد الماركسي؟",
+        "zh-CN": "马克思主义经济学的一个主要研究主题是什么？"
+      },
+      "options": {
+        "fr": [
+          "Les relations entre les classes sociales et les moyens de production",
+          "La météorologie",
+          "La formation des montagnes",
+          "Les règles de grammaire"
+        ],
+        "en": [
+          "Relations between social classes and the means of production",
+          "Meteorology",
+          "Mountain formation",
+          "Grammar rules"
+        ],
+        "es": [
+          "Las relaciones entre las clases sociales y los medios de producción",
+          "La meteorología",
+          "La formación de montañas",
+          "Las reglas gramaticales"
+        ],
+        "pt": [
+          "As relações entre as classes sociais e os meios de produção",
+          "A meteorologia",
+          "A formação de montanhas",
+          "As regras gramaticais"
+        ],
+        "ht": [
+          "Relasyon ant klas sosyal yo ak mwayen pwodiksyon yo",
+          "Meteyowoloji",
+          "Fòmasyon mòn",
+          "Règ gramè"
+        ],
+        "de": [
+          "Die Beziehungen zwischen sozialen Klassen und Produktionsmitteln",
+          "Meteorologie",
+          "Gebirgsbildung",
+          "Grammatikregeln"
+        ],
+        "ar": [
+          "العلاقات بين الطبقات الاجتماعية ووسائل الإنتاج",
+          "علم الأرصاد الجوية",
+          "تكوّن الجبال",
+          "قواعد النحو"
+        ],
+        "zh-CN": [
+          "社会阶级与生产资料之间的关系",
+          "气象学",
+          "山脉形成",
+          "语法规则"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'économie marxiste étudie notamment la propriété des moyens de production, les rapports de classe et la répartition de la richesse.",
+        "en": "Marxist economics examines ownership of the means of production, class relations, and the distribution of wealth.",
+        "es": "La economía marxista estudia la propiedad de los medios de producción, las relaciones de clase y la distribución de la riqueza.",
+        "pt": "A economia marxista estuda a propriedade dos meios de produção, as relações de classe e a distribuição da riqueza.",
+        "ht": "Ekonomi maksis la etidye kiyès ki posede mwayen pwodiksyon yo, relasyon klas yo ak fason richès la distribye.",
+        "de": "Die marxistische Ökonomie untersucht Eigentum an Produktionsmitteln, Klassenverhältnisse und die Verteilung des Reichtums.",
+        "ar": "يدرس الاقتصاد الماركسي ملكية وسائل الإنتاج والعلاقات الطبقية وتوزيع الثروة.",
+        "zh-CN": "马克思主义经济学研究生产资料的所有权、阶级关系以及财富分配。"
+      }
+    },
+    {
+      "id": "ECO-010-006",
+      "question": {
+        "fr": "Quelle école économique met particulièrement l'accent sur le rôle de la monnaie dans l'économie ?",
+        "en": "Which economic school particularly emphasizes the role of money in the economy?",
+        "es": "¿Qué escuela económica destaca especialmente el papel del dinero en la economía?",
+        "pt": "Que escola económica destaca especialmente o papel da moeda na economia?",
+        "ht": "Ki lekòl ekonomik ki mete anpil aksan sou wòl lajan nan ekonomi an?",
+        "de": "Welche wirtschaftswissenschaftliche Schule betont besonders die Rolle des Geldes?",
+        "ar": "أي مدرسة اقتصادية تؤكد بشكل خاص دور النقود في الاقتصاد؟",
+        "zh-CN": "哪个经济学派特别强调货币在经济中的作用？"
+      },
+      "options": {
+        "fr": [
+          "Le mercantilisme",
+          "Le monétarisme",
+          "Le féodalisme",
+          "Le physiocratisme"
+        ],
+        "en": [
+          "Mercantilism",
+          "Monetarism",
+          "Feudalism",
+          "Physiocracy"
+        ],
+        "es": [
+          "El mercantilismo",
+          "El monetarismo",
+          "El feudalismo",
+          "La fisiocracia"
+        ],
+        "pt": [
+          "O mercantilismo",
+          "O monetarismo",
+          "O feudalismo",
+          "A fisiocracia"
+        ],
+        "ht": [
+          "Mèkantilis",
+          "Monetaris",
+          "Feyodalis",
+          "Fizyokrasi"
+        ],
+        "de": [
+          "Merkantilismus",
+          "Monetarismus",
+          "Feudalismus",
+          "Physiokratie"
+        ],
+        "ar": [
+          "المركنتيلية",
+          "النقدية",
+          "الإقطاعية",
+          "الفيزيوقراطية"
+        ],
+        "zh-CN": [
+          "重商主义",
+          "货币主义",
+          "封建主义",
+          "重农主义"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le monétarisme souligne l'influence de la quantité de monnaie et de la politique monétaire sur les prix et l'activité économique.",
+        "en": "Monetarism emphasizes the influence of the money supply and monetary policy on prices and economic activity.",
+        "es": "El monetarismo destaca la influencia de la cantidad de dinero y de la política monetaria sobre los precios y la actividad económica.",
+        "pt": "O monetarismo destaca a influência da quantidade de moeda e da política monetária sobre os preços e a atividade económica.",
+        "ht": "Monetaris mete aksan sou enfliyans kantite lajan ki an sikilasyon ak politik monetè sou pri ak aktivite ekonomik.",
+        "de": "Der Monetarismus betont den Einfluss der Geldmenge und der Geldpolitik auf Preise und wirtschaftliche Aktivität.",
+        "ar": "تؤكد المدرسة النقدية تأثير كمية النقود والسياسة النقدية في الأسعار والنشاط الاقتصادي.",
+        "zh-CN": "货币主义强调货币供应量和货币政策对价格及经济活动的影响。"
+      }
+    },
+    {
+      "id": "ECO-010-007",
+      "question": {
+        "fr": "Quel économiste est une figure majeure du monétarisme ?",
+        "en": "Which economist is a major figure in monetarism?",
+        "es": "¿Qué economista es una figura importante del monetarismo?",
+        "pt": "Que economista é uma figura importante do monetarismo?",
+        "ht": "Ki ekonomis ki se yon gwo figi nan monetaris?",
+        "de": "Welcher Ökonom ist eine bedeutende Persönlichkeit des Monetarismus?",
+        "ar": "أي اقتصادي يُعد شخصية بارزة في المدرسة النقدية؟",
+        "zh-CN": "哪位经济学家是货币主义的重要代表人物？"
+      },
+      "options": {
+        "fr": [
+          "Milton Friedman",
+          "Karl Marx",
+          "Thomas Malthus",
+          "Jean-Baptiste Say"
+        ],
+        "en": [
+          "Milton Friedman",
+          "Karl Marx",
+          "Thomas Malthus",
+          "Jean-Baptiste Say"
+        ],
+        "es": [
+          "Milton Friedman",
+          "Karl Marx",
+          "Thomas Malthus",
+          "Jean-Baptiste Say"
+        ],
+        "pt": [
+          "Milton Friedman",
+          "Karl Marx",
+          "Thomas Malthus",
+          "Jean-Baptiste Say"
+        ],
+        "ht": [
+          "Milton Friedman",
+          "Karl Marx",
+          "Thomas Malthus",
+          "Jean-Baptiste Say"
+        ],
+        "de": [
+          "Milton Friedman",
+          "Karl Marx",
+          "Thomas Malthus",
+          "Jean-Baptiste Say"
+        ],
+        "ar": [
+          "ميلتون فريدمان",
+          "كارل ماركس",
+          "توماس مالتوس",
+          "جان باتيست ساي"
+        ],
+        "zh-CN": [
+          "米尔顿·弗里德曼",
+          "卡尔·马克思",
+          "托马斯·马尔萨斯",
+          "让-巴蒂斯特·萨伊"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Milton Friedman a largement contribué au développement du monétarisme et à l'étude des liens entre monnaie, inflation et activité économique.",
+        "en": "Milton Friedman made major contributions to monetarism and the study of links between money, inflation, and economic activity.",
+        "es": "Milton Friedman contribuyó ampliamente al desarrollo del monetarismo y al estudio de las relaciones entre dinero, inflación y actividad económica.",
+        "pt": "Milton Friedman contribuiu significativamente para o desenvolvimento do monetarismo e para o estudo das relações entre moeda, inflação e atividade económica.",
+        "ht": "Milton Friedman te kontribye anpil nan devlopman monetaris ak etid relasyon ant lajan, enflasyon ak aktivite ekonomik.",
+        "de": "Milton Friedman leistete wichtige Beiträge zum Monetarismus und zur Untersuchung der Zusammenhänge zwischen Geld, Inflation und Wirtschaftstätigkeit.",
+        "ar": "ساهم ميلتون فريدمان بشكل كبير في تطوير المدرسة النقدية ودراسة العلاقة بين النقود والتضخم والنشاط الاقتصادي.",
+        "zh-CN": "米尔顿·弗里德曼对货币主义的发展以及货币、通货膨胀和经济活动之间关系的研究作出了重要贡献。"
+      }
+    },
+    {
+      "id": "ECO-010-008",
+      "question": {
+        "fr": "Qu'est-ce que le mercantilisme ?",
+        "en": "What is mercantilism?",
+        "es": "¿Qué es el mercantilismo?",
+        "pt": "O que é o mercantilismo?",
+        "ht": "Kisa mèkantilis ye?",
+        "de": "Was ist Merkantilismus?",
+        "ar": "ما هي المركنتيلية؟",
+        "zh-CN": "什么是重商主义？"
+      },
+      "options": {
+        "fr": [
+          "Une doctrine historique privilégiant l'accumulation de richesses et le commerce extérieur",
+          "Une théorie qui interdit toute exportation",
+          "Une théorie consacrée uniquement à l'agriculture",
+          "Un système sans monnaie"
+        ],
+        "en": [
+          "A historical doctrine emphasizing wealth accumulation and foreign trade",
+          "A theory that prohibits all exports",
+          "A theory devoted only to agriculture",
+          "A system without money"
+        ],
+        "es": [
+          "Una doctrina histórica que favorece la acumulación de riqueza y el comercio exterior",
+          "Una teoría que prohíbe todas las exportaciones",
+          "Una teoría dedicada únicamente a la agricultura",
+          "Un sistema sin dinero"
+        ],
+        "pt": [
+          "Uma doutrina histórica que privilegia a acumulação de riqueza e o comércio externo",
+          "Uma teoria que proíbe todas as exportações",
+          "Uma teoria dedicada apenas à agricultura",
+          "Um sistema sem moeda"
+        ],
+        "ht": [
+          "Yon ansèyman istorik ki mete aksan sou akimilasyon richès ak komès ak lòt peyi",
+          "Yon teyori ki entèdi tout ekspòtasyon",
+          "Yon teyori ki konsène agrikilti sèlman",
+          "Yon sistèm san lajan"
+        ],
+        "de": [
+          "Eine historische Lehre, die Vermögensanhäufung und Außenhandel betont",
+          "Eine Theorie, die alle Exporte verbietet",
+          "Eine Theorie, die sich nur der Landwirtschaft widmet",
+          "Ein System ohne Geld"
+        ],
+        "ar": [
+          "مذهب تاريخي يركز على تراكم الثروة والتجارة الخارجية",
+          "نظرية تحظر جميع الصادرات",
+          "نظرية تختص بالزراعة فقط",
+          "نظام بلا نقود"
+        ],
+        "zh-CN": [
+          "一种强调财富积累和对外贸易的历史经济学说",
+          "一种禁止所有出口的理论",
+          "一种只研究农业的理论",
+          "一种没有货币的制度"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le mercantilisme, influent en Europe à l'époque moderne, associait la puissance de l'État à l'accumulation de richesses et à une politique commerciale active.",
+        "en": "Mercantilism, influential in early modern Europe, linked state power to wealth accumulation and active trade policy.",
+        "es": "El mercantilismo, influyente en la Europa moderna, vinculaba el poder del Estado con la acumulación de riqueza y una política comercial activa.",
+        "pt": "O mercantilismo, influente na Europa moderna, associava o poder do Estado à acumulação de riqueza e a uma política comercial ativa.",
+        "ht": "Mèkantilis, ki te gen anpil enfliyans nan Ewòp nan tan lontan, te konekte pouvwa leta ak akimilasyon richès ak politik komès.",
+        "de": "Der im frühneuzeitlichen Europa einflussreiche Merkantilismus verband staatliche Macht mit Reichtumsanhäufung und aktiver Handelspolitik.",
+        "ar": "ربطت المركنتيلية، التي أثرت في أوروبا خلال العصر الحديث المبكر، قوة الدولة بتراكم الثروة والسياسة التجارية النشطة.",
+        "zh-CN": "重商主义曾在近代早期欧洲产生重要影响，它将国家实力与财富积累和积极的贸易政策联系起来。"
+      }
+    },
+    {
+      "id": "ECO-010-009",
+      "question": {
+        "fr": "Quelle idée défend principalement le libéralisme économique classique ?",
+        "en": "What idea is mainly supported by classical economic liberalism?",
+        "es": "¿Qué idea defiende principalmente el liberalismo económico clásico?",
+        "pt": "Que ideia é principalmente defendida pelo liberalismo económico clássico?",
+        "ht": "Ki lide liberalis ekonomik klasik la defann prensipalman?",
+        "de": "Welche Idee vertritt der klassische Wirtschaftsliberalismus hauptsächlich?",
+        "ar": "ما الفكرة التي يدافع عنها أساسًا الليبرالية الاقتصادية الكلاسيكية؟",
+        "zh-CN": "古典经济自由主义主要主张什么？"
+      },
+      "options": {
+        "fr": [
+          "Une place importante accordée aux marchés et à la liberté économique",
+          "La suppression de tous les échanges",
+          "Le contrôle total de chaque prix par l'État",
+          "L'interdiction de créer des entreprises"
+        ],
+        "en": [
+          "An important role for markets and economic freedom",
+          "The elimination of all exchanges",
+          "Complete state control of every price",
+          "A ban on creating businesses"
+        ],
+        "es": [
+          "Un papel importante para los mercados y la libertad económica",
+          "La eliminación de todos los intercambios",
+          "El control total de todos los precios por el Estado",
+          "La prohibición de crear empresas"
+        ],
+        "pt": [
+          "Um papel importante para os mercados e a liberdade económica",
+          "A eliminação de todas as trocas",
+          "O controlo total de todos os preços pelo Estado",
+          "A proibição de criar empresas"
+        ],
+        "ht": [
+          "Bay mache yo ak libète ekonomik yon gwo plas",
+          "Elimine tout echanj",
+          "Kite leta kontwole tout pri nèt",
+          "Entèdi kreyasyon antrepriz"
+        ],
+        "de": [
+          "Eine wichtige Rolle für Märkte und wirtschaftliche Freiheit",
+          "Die Abschaffung aller Tauschgeschäfte",
+          "Vollständige staatliche Kontrolle aller Preise",
+          "Ein Verbot der Unternehmensgründung"
+        ],
+        "ar": [
+          "إعطاء الأسواق والحرية الاقتصادية دورًا مهمًا",
+          "إلغاء جميع المبادلات",
+          "سيطرة الدولة الكاملة على كل الأسعار",
+          "حظر إنشاء الشركات"
+        ],
+        "zh-CN": [
+          "重视市场和经济自由的作用",
+          "取消所有交换活动",
+          "国家完全控制每一种价格",
+          "禁止创办企业"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le libéralisme économique classique défend généralement la propriété privée, la liberté d'entreprendre et le fonctionnement des marchés.",
+        "en": "Classical economic liberalism generally supports private property, freedom of enterprise, and the operation of markets.",
+        "es": "El liberalismo económico clásico suele defender la propiedad privada, la libertad de empresa y el funcionamiento de los mercados.",
+        "pt": "O liberalismo económico clássico geralmente defende a propriedade privada, a liberdade de iniciativa e o funcionamento dos mercados.",
+        "ht": "Liberalism ekonomik klasik la jeneralman defann pwopriyete prive, libète pou kreye antrepriz ak fonksyònman mache yo.",
+        "de": "Der klassische Wirtschaftsliberalismus befürwortet in der Regel Privateigentum, unternehmerische Freiheit und das Funktionieren von Märkten.",
+        "ar": "تدافع الليبرالية الاقتصادية الكلاسيكية عمومًا عن الملكية الخاصة وحرية إنشاء الأعمال وعمل الأسواق.",
+        "zh-CN": "古典经济自由主义通常支持私有财产、创业自由以及市场机制的运行。"
+      }
+    },
+    {
+      "id": "ECO-010-010",
+      "question": {
+        "fr": "Qu'est-ce que le socialisme économique cherche généralement à promouvoir ?",
+        "en": "What does economic socialism generally seek to promote?",
+        "es": "¿Qué busca promover generalmente el socialismo económico?",
+        "pt": "O que o socialismo económico procura geralmente promover?",
+        "ht": "Kisa sosyalis ekonomik la chèche ankouraje an jeneral?",
+        "de": "Was möchte der Wirtschaftssocialismus im Allgemeinen fördern?",
+        "ar": "ما الذي تسعى الاشتراكية الاقتصادية عمومًا إلى تعزيزه؟",
+        "zh-CN": "经济社会主义通常试图促进什么？"
+      },
+      "options": {
+        "fr": [
+          "Une répartition plus collective ou équitable des ressources et des richesses",
+          "La disparition de toute activité productive",
+          "L'interdiction de l'éducation",
+          "La suppression de tous les services publics"
+        ],
+        "en": [
+          "A more collective or equitable distribution of resources and wealth",
+          "The disappearance of all productive activity",
+          "A ban on education",
+          "The elimination of all public services"
+        ],
+        "es": [
+          "Una distribución más colectiva o equitativa de los recursos y la riqueza",
+          "La desaparición de toda actividad productiva",
+          "La prohibición de la educación",
+          "La eliminación de todos los servicios públicos"
+        ],
+        "pt": [
+          "Uma distribuição mais coletiva ou equitativa dos recursos e da riqueza",
+          "O desaparecimento de toda a atividade produtiva",
+          "A proibição da educação",
+          "A eliminação de todos os serviços públicos"
+        ],
+        "ht": [
+          "Yon distribisyon resous ak richès ki pi kolektif oswa pi ekitab",
+          "Disparisyon tout aktivite pwodiksyon",
+          "Entèdiksyon edikasyon",
+          "Eliminasyon tout sèvis piblik"
+        ],
+        "de": [
+          "Eine gemeinschaftlichere oder gerechtere Verteilung von Ressourcen und Wohlstand",
+          "Das Verschwinden aller produktiven Tätigkeiten",
+          "Ein Verbot von Bildung",
+          "Die Abschaffung aller öffentlichen Dienstleistungen"
+        ],
+        "ar": [
+          "توزيع أكثر جماعية أو عدالة للموارد والثروة",
+          "اختفاء جميع الأنشطة الإنتاجية",
+          "حظر التعليم",
+          "إلغاء جميع الخدمات العامة"
+        ],
+        "zh-CN": [
+          "更加集体化或公平地分配资源和财富",
+          "所有生产活动消失",
+          "禁止教育",
+          "取消所有公共服务"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les courants socialistes sont divers, mais beaucoup mettent l'accent sur la réduction des inégalités et une organisation plus collective de l'économie.",
+        "en": "Socialist traditions are diverse, but many emphasize reducing inequality and organizing parts of the economy more collectively.",
+        "es": "Las corrientes socialistas son diversas, pero muchas destacan la reducción de las desigualdades y una organización más colectiva de la economía.",
+        "pt": "As correntes socialistas são diversas, mas muitas destacam a redução das desigualdades e uma organização mais coletiva da economia.",
+        "ht": "Gen plizyè kalite sosyalis, men anpil ladan yo mete aksan sou diminye inegalite ak òganize kèk pati nan ekonomi an kolektivman.",
+        "de": "Sozialistische Strömungen sind vielfältig, doch viele betonen den Abbau von Ungleichheit und eine stärker gemeinschaftliche Wirtschaftsorganisation.",
+        "ar": "تتنوع التيارات الاشتراكية، لكن كثيرًا منها يركز على تقليل التفاوت وتنظيم أجزاء من الاقتصاد بصورة جماعية.",
+        "zh-CN": "社会主义流派多种多样，但许多流派强调减少不平等，并以更集体化的方式组织部分经济活动。"
+      }
+    },
+    {
+      "id": "ECO-010-011",
+      "question": {
+        "fr": "Qu'est-ce que la théorie de l'avantage comparatif ?",
+        "en": "What is the theory of comparative advantage?",
+        "es": "¿Qué es la teoría de la ventaja comparativa?",
+        "pt": "O que é a teoria da vantagem comparativa?",
+        "ht": "Kisa teyori avantaj konparatif la ye?",
+        "de": "Was besagt die Theorie des komparativen Vorteils?",
+        "ar": "ما هي نظرية الميزة النسبية؟",
+        "zh-CN": "什么是比较优势理论？"
+      },
+      "options": {
+        "fr": [
+          "Un pays gagne à se spécialiser dans les productions où son coût d'opportunité est plus faible",
+          "Un pays doit produire absolument tous ses biens",
+          "Le commerce international ne crée jamais d'avantages",
+          "Les pays doivent avoir exactement les mêmes ressources"
+        ],
+        "en": [
+          "A country benefits from specializing in goods with a lower opportunity cost",
+          "A country must produce absolutely every good",
+          "International trade never creates benefits",
+          "Countries must have exactly the same resources"
+        ],
+        "es": [
+          "Un país se beneficia al especializarse en los bienes con menor coste de oportunidad",
+          "Un país debe producir absolutamente todos los bienes",
+          "El comercio internacional nunca genera beneficios",
+          "Los países deben tener exactamente los mismos recursos"
+        ],
+        "pt": [
+          "Um país beneficia ao especializar-se nos bens com menor custo de oportunidade",
+          "Um país deve produzir absolutamente todos os bens",
+          "O comércio internacional nunca gera benefícios",
+          "Os países devem ter exatamente os mesmos recursos"
+        ],
+        "ht": [
+          "Yon peyi ka benefisye lè li espesyalize nan pwodiksyon kote pri opòtinite li pi ba",
+          "Yon peyi dwe pwodui tout kalite byen",
+          "Komès entènasyonal pa janm bay avantaj",
+          "Tout peyi dwe gen menm resous yo"
+        ],
+        "de": [
+          "Ein Land profitiert davon, sich auf Güter mit geringeren Opportunitätskosten zu spezialisieren",
+          "Ein Land muss ausnahmslos alle Güter herstellen",
+          "Internationaler Handel bringt niemals Vorteile",
+          "Alle Länder müssen genau dieselben Ressourcen haben"
+        ],
+        "ar": [
+          "تستفيد الدولة من التخصص في إنتاج السلع ذات تكلفة الفرصة البديلة الأقل",
+          "يجب على الدولة إنتاج جميع السلع",
+          "التجارة الدولية لا تحقق أي فوائد أبدًا",
+          "يجب أن تمتلك الدول الموارد نفسها تمامًا"
+        ],
+        "zh-CN": [
+          "一个国家专门生产机会成本较低的商品，可以从中受益",
+          "一个国家必须生产所有商品",
+          "国际贸易永远不会带来好处",
+          "各国必须拥有完全相同的资源"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La théorie de l'avantage comparatif, associée à David Ricardo, explique comment la spécialisation peut favoriser les échanges entre pays.",
+        "en": "The theory of comparative advantage, associated with David Ricardo, explains how specialization can benefit trade between countries.",
+        "es": "La teoría de la ventaja comparativa, asociada a David Ricardo, explica cómo la especialización puede favorecer el comercio entre países.",
+        "pt": "A teoria da vantagem comparativa, associada a David Ricardo, explica como a especialização pode beneficiar o comércio entre países.",
+        "ht": "Teyori avantaj konparatif la, ki asosye ak David Ricardo, esplike kijan espesyalizasyon ka ede komès ant peyi yo.",
+        "de": "Die mit David Ricardo verbundene Theorie des komparativen Vorteils erklärt, wie Spezialisierung den Handel zwischen Ländern fördern kann.",
+        "ar": "تشرح نظرية الميزة النسبية المرتبطة بديفيد ريكاردو كيف يمكن للتخصص أن يفيد التجارة بين الدول.",
+        "zh-CN": "与大卫·李嘉图相关的比较优势理论解释了专业化如何促进国家之间的贸易。"
+      }
+    },
+    {
+      "id": "ECO-010-012",
+      "question": {
+        "fr": "À quoi sert principalement la théorie de l'utilité marginale ?",
+        "en": "What is the main purpose of marginal utility theory?",
+        "es": "¿Para qué sirve principalmente la teoría de la utilidad marginal?",
+        "pt": "Para que serve principalmente a teoria da utilidade marginal?",
+        "ht": "Ki objektif prensipal teyori itilite majinal la?",
+        "de": "Wozu dient die Theorie des Grenznutzens hauptsächlich?",
+        "ar": "ما الغرض الأساسي من نظرية المنفعة الحدية؟",
+        "zh-CN": "边际效用理论主要用于解释什么？"
+      },
+      "options": {
+        "fr": [
+          "Expliquer la satisfaction supplémentaire obtenue en consommant une unité de plus",
+          "Calculer uniquement les impôts",
+          "Mesurer la taille d'une entreprise",
+          "Déterminer la population d'un pays"
+        ],
+        "en": [
+          "Explain the additional satisfaction gained from consuming one more unit",
+          "Calculate taxes only",
+          "Measure the size of a business",
+          "Determine a country's population"
+        ],
+        "es": [
+          "Explicar la satisfacción adicional obtenida al consumir una unidad más",
+          "Calcular únicamente los impuestos",
+          "Medir el tamaño de una empresa",
+          "Determinar la población de un país"
+        ],
+        "pt": [
+          "Explicar a satisfação adicional obtida ao consumir mais uma unidade",
+          "Calcular apenas os impostos",
+          "Medir o tamanho de uma empresa",
+          "Determinar a população de um país"
+        ],
+        "ht": [
+          "Eksplike satisfaksyon anplis yon moun jwenn lè li konsome yon lòt inite",
+          "Kalkile taks sèlman",
+          "Mezire gwosè yon antrepriz",
+          "Detèmine popilasyon yon peyi"
+        ],
+        "de": [
+          "Die zusätzliche Zufriedenheit erklären, die durch den Konsum einer weiteren Einheit entsteht",
+          "Nur Steuern berechnen",
+          "Die Größe eines Unternehmens messen",
+          "Die Bevölkerung eines Landes bestimmen"
+        ],
+        "ar": [
+          "تفسير الرضا الإضافي الناتج عن استهلاك وحدة إضافية",
+          "حساب الضرائب فقط",
+          "قياس حجم الشركة",
+          "تحديد عدد سكان الدولة"
+        ],
+        "zh-CN": [
+          "解释多消费一单位商品所获得的额外满足感",
+          "只计算税收",
+          "衡量企业规模",
+          "确定一个国家的人口"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'utilité marginale désigne la satisfaction supplémentaire procurée par la consommation d'une unité supplémentaire d'un bien ou service.",
+        "en": "Marginal utility is the additional satisfaction obtained from consuming one extra unit of a good or service.",
+        "es": "La utilidad marginal es la satisfacción adicional obtenida al consumir una unidad más de un bien o servicio.",
+        "pt": "A utilidade marginal é a satisfação adicional obtida ao consumir mais uma unidade de um bem ou serviço.",
+        "ht": "Itilite majinal se satisfaksyon anplis yon moun jwenn lè li konsome yon lòt inite nan yon byen oswa sèvis.",
+        "de": "Der Grenznutzen bezeichnet die zusätzliche Zufriedenheit durch den Konsum einer weiteren Einheit eines Gutes oder einer Dienstleistung.",
+        "ar": "المنفعة الحدية هي الرضا الإضافي الناتج عن استهلاك وحدة أخرى من سلعة أو خدمة.",
+        "zh-CN": "边际效用是指额外消费一单位商品或服务所带来的新增满足感。"
+      }
+    },
+    {
+      "id": "ECO-010-013",
+      "question": {
+        "fr": "Quelle est l'idée principale de la théorie de la valeur-travail chez les économistes classiques ?",
+        "en": "What is the main idea of the labor theory of value in classical economics?",
+        "es": "¿Cuál es la idea principal de la teoría del valor-trabajo en la economía clásica?",
+        "pt": "Qual é a ideia principal da teoria do valor-trabalho na economia clássica?",
+        "ht": "Ki lide prensipal teyori valè-travay la nan ekonomi klasik?",
+        "de": "Was ist die Hauptidee der Arbeitswerttheorie in der klassischen Ökonomie?",
+        "ar": "ما الفكرة الأساسية لنظرية قيمة العمل في الاقتصاد الكلاسيكي؟",
+        "zh-CN": "古典经济学中的劳动价值论主要观点是什么？"
+      },
+      "options": {
+        "fr": [
+          "Le travail joue un rôle central dans l'explication de la valeur des biens",
+          "La valeur dépend uniquement de la météo",
+          "Tous les biens ont toujours la même valeur",
+          "La valeur est indépendante de toute production"
+        ],
+        "en": [
+          "Labor plays a central role in explaining the value of goods",
+          "Value depends only on the weather",
+          "All goods always have the same value",
+          "Value is independent of all production"
+        ],
+        "es": [
+          "El trabajo desempeña un papel central en la explicación del valor de los bienes",
+          "El valor depende únicamente del clima",
+          "Todos los bienes siempre tienen el mismo valor",
+          "El valor es independiente de toda producción"
+        ],
+        "pt": [
+          "O trabalho desempenha um papel central na explicação do valor dos bens",
+          "O valor depende apenas do clima",
+          "Todos os bens têm sempre o mesmo valor",
+          "O valor é independente de toda a produção"
+        ],
+        "ht": [
+          "Travay jwe yon wòl santral nan esplikasyon valè byen yo",
+          "Valè a depann sèlman de tan an",
+          "Tout byen toujou gen menm valè",
+          "Valè a pa gen rapò ak pwodiksyon"
+        ],
+        "de": [
+          "Arbeit spielt eine zentrale Rolle bei der Erklärung des Wertes von Gütern",
+          "Der Wert hängt nur vom Wetter ab",
+          "Alle Güter haben immer denselben Wert",
+          "Der Wert ist von jeder Produktion unabhängig"
+        ],
+        "ar": [
+          "يلعب العمل دورًا أساسيًا في تفسير قيمة السلع",
+          "تعتمد القيمة على الطقس فقط",
+          "جميع السلع لها القيمة نفسها دائمًا",
+          "القيمة مستقلة عن أي إنتاج"
+        ],
+        "zh-CN": [
+          "劳动在解释商品价值方面发挥核心作用",
+          "价值只取决于天气",
+          "所有商品的价值始终相同",
+          "价值与任何生产活动都无关"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La théorie de la valeur-travail, développée sous différentes formes par des économistes classiques, accorde une place centrale au travail dans la formation de la valeur.",
+        "en": "The labor theory of value, developed in different forms by classical economists, gives labor a central role in explaining value.",
+        "es": "La teoría del valor-trabajo, desarrollada de distintas formas por economistas clásicos, concede al trabajo un papel central en la explicación del valor.",
+        "pt": "A teoria do valor-trabalho, desenvolvida de diferentes formas por economistas clássicos, atribui ao trabalho um papel central na explicação do valor.",
+        "ht": "Teyori valè-travay la, plizyè ekonomis klasik te devlope sou diferan fòm, mete travay nan yon plas enpòtan pou esplike valè.",
+        "de": "Die von klassischen Ökonomen unterschiedlich entwickelte Arbeitswerttheorie räumt der Arbeit eine zentrale Rolle bei der Erklärung des Wertes ein.",
+        "ar": "تمنح نظرية قيمة العمل، التي طورها اقتصاديون كلاسيكيون بصيغ مختلفة، العمل دورًا أساسيًا في تفسير القيمة.",
+        "zh-CN": "古典经济学家以不同形式发展了劳动价值论，该理论强调劳动在解释价值形成中的核心作用。"
+      }
+    },
+    {
+      "id": "ECO-010-014",
+      "question": {
+        "fr": "Que cherche à expliquer la théorie des cycles économiques ?",
+        "en": "What does business cycle theory seek to explain?",
+        "es": "¿Qué intenta explicar la teoría de los ciclos económicos?",
+        "pt": "O que procura explicar a teoria dos ciclos económicos?",
+        "ht": "Kisa teyori sik ekonomik yo ap chèche esplike?",
+        "de": "Was versucht die Konjunkturtheorie zu erklären?",
+        "ar": "ما الذي تسعى نظرية الدورات الاقتصادية إلى تفسيره؟",
+        "zh-CN": "经济周期理论试图解释什么？"
+      },
+      "options": {
+        "fr": [
+          "Les alternances de croissance et de ralentissement de l'activité économique",
+          "Les changements de saisons",
+          "La rotation de la Terre",
+          "La formation des océans"
+        ],
+        "en": [
+          "Alternations between economic growth and slowdowns",
+          "Changes of seasons",
+          "The rotation of Earth",
+          "The formation of oceans"
+        ],
+        "es": [
+          "Las alternancias entre crecimiento y desaceleración de la actividad económica",
+          "Los cambios de estación",
+          "La rotación de la Tierra",
+          "La formación de los océanos"
+        ],
+        "pt": [
+          "As alternâncias entre crescimento e abrandamento da atividade económica",
+          "As mudanças das estações",
+          "A rotação da Terra",
+          "A formação dos oceanos"
+        ],
+        "ht": [
+          "Chanjman ant peryòd kwasans ak peryòd ralantisman nan ekonomi an",
+          "Chanjman sezon yo",
+          "Wotasyon Latè",
+          "Fòmasyon oseyan yo"
+        ],
+        "de": [
+          "Den Wechsel zwischen wirtschaftlichem Wachstum und Abschwächung",
+          "Den Wechsel der Jahreszeiten",
+          "Die Rotation der Erde",
+          "Die Entstehung der Ozeane"
+        ],
+        "ar": [
+          "التناوب بين نمو النشاط الاقتصادي وتباطئه",
+          "تغير الفصول",
+          "دوران الأرض",
+          "تكوّن المحيطات"
+        ],
+        "zh-CN": [
+          "经济活动在增长和放缓之间交替变化的现象",
+          "季节变化",
+          "地球自转",
+          "海洋的形成"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les cycles économiques décrivent les fluctuations de l'activité économique, avec des phases d'expansion et de contraction.",
+        "en": "Business cycles describe fluctuations in economic activity, including periods of expansion and contraction.",
+        "es": "Los ciclos económicos describen las fluctuaciones de la actividad económica, con fases de expansión y contracción.",
+        "pt": "Os ciclos económicos descrevem as flutuações da atividade económica, com fases de expansão e contração.",
+        "ht": "Sik ekonomik yo dekri chanjman nan aktivite ekonomik, tankou peryòd ekspansyon ak peryòd kontraksyon.",
+        "de": "Konjunkturzyklen beschreiben Schwankungen der Wirtschaftstätigkeit mit Phasen des Aufschwungs und des Abschwungs.",
+        "ar": "تصف الدورات الاقتصادية تقلبات النشاط الاقتصادي، بما في ذلك مراحل التوسع والانكماش.",
+        "zh-CN": "经济周期描述经济活动的波动，包括扩张阶段和收缩阶段。"
+      }
+    },
+    {
+      "id": "ECO-010-015",
+      "question": {
+        "fr": "Qu'est-ce que la théorie de la croissance économique ?",
+        "en": "What is economic growth theory?",
+        "es": "¿Qué es la teoría del crecimiento económico?",
+        "pt": "O que é a teoria do crescimento económico?",
+        "ht": "Kisa teyori kwasans ekonomik la ye?",
+        "de": "Was ist die Theorie des Wirtschaftswachstums?",
+        "ar": "ما هي نظرية النمو الاقتصادي؟",
+        "zh-CN": "什么是经济增长理论？"
+      },
+      "options": {
+        "fr": [
+          "L'étude des facteurs qui augmentent la production d'une économie sur le long terme",
+          "L'étude exclusive des prix dans un magasin",
+          "La mesure des précipitations",
+          "L'analyse des résultats sportifs"
+        ],
+        "en": [
+          "The study of factors that increase an economy's output over the long term",
+          "The exclusive study of prices in a store",
+          "The measurement of rainfall",
+          "The analysis of sports results"
+        ],
+        "es": [
+          "El estudio de los factores que aumentan la producción de una economía a largo plazo",
+          "El estudio exclusivo de los precios de una tienda",
+          "La medición de las precipitaciones",
+          "El análisis de resultados deportivos"
+        ],
+        "pt": [
+          "O estudo dos fatores que aumentam a produção de uma economia a longo prazo",
+          "O estudo exclusivo dos preços de uma loja",
+          "A medição da precipitação",
+          "A análise de resultados desportivos"
+        ],
+        "ht": [
+          "Etid faktè ki ogmante pwodiksyon yon ekonomi sou yon peryòd ki long",
+          "Etid pri nan yon magazen sèlman",
+          "Mezi kantite lapli",
+          "Analiz rezilta espò"
+        ],
+        "de": [
+          "Die Untersuchung von Faktoren, die die Produktion einer Volkswirtschaft langfristig steigern",
+          "Die ausschließliche Untersuchung von Ladenpreisen",
+          "Die Messung von Niederschlägen",
+          "Die Analyse von Sportergebnissen"
+        ],
+        "ar": [
+          "دراسة العوامل التي تزيد إنتاج الاقتصاد على المدى الطويل",
+          "دراسة أسعار متجر فقط",
+          "قياس هطول الأمطار",
+          "تحليل النتائج الرياضية"
+        ],
+        "zh-CN": [
+          "研究长期内推动一个经济体产出增长的因素",
+          "只研究商店里的价格",
+          "测量降雨量",
+          "分析体育比赛结果"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les théories de la croissance étudient notamment le rôle du capital, du travail, de la technologie et de la productivité dans l'augmentation de la production.",
+        "en": "Growth theories examine the roles of capital, labor, technology, and productivity in increasing output.",
+        "es": "Las teorías del crecimiento estudian el papel del capital, el trabajo, la tecnología y la productividad en el aumento de la producción.",
+        "pt": "As teorias do crescimento estudam o papel do capital, do trabalho, da tecnologia e da produtividade no aumento da produção.",
+        "ht": "Teyori kwasans yo etidye wòl kapital, travay, teknoloji ak pwodiktivite nan ogmantasyon pwodiksyon.",
+        "de": "Wachstumstheorien untersuchen die Rolle von Kapital, Arbeit, Technologie und Produktivität bei der Steigerung der Produktion.",
+        "ar": "تدرس نظريات النمو دور رأس المال والعمل والتكنولوجيا والإنتاجية في زيادة الإنتاج.",
+        "zh-CN": "增长理论研究资本、劳动、技术和生产率如何推动产出增加。"
+      }
+    },
+    {
+      "id": "ECO-010-016",
+      "question": {
+        "fr": "Quel économiste est associé au modèle de croissance de Solow ?",
+        "en": "Which economist is associated with the Solow growth model?",
+        "es": "¿Qué economista está asociado con el modelo de crecimiento de Solow?",
+        "pt": "Que economista está associado ao modelo de crescimento de Solow?",
+        "ht": "Ki ekonomis ki asosye ak modèl kwasans Solow la?",
+        "de": "Welcher Ökonom ist mit dem Solow-Wachstumsmodell verbunden?",
+        "ar": "أي اقتصادي يرتبط بنموذج سولو للنمو؟",
+        "zh-CN": "哪位经济学家与索洛增长模型相关？"
+      },
+      "options": {
+        "fr": [
+          "Robert Solow",
+          "Adam Smith",
+          "Karl Marx",
+          "John Maynard Keynes"
+        ],
+        "en": [
+          "Robert Solow",
+          "Adam Smith",
+          "Karl Marx",
+          "John Maynard Keynes"
+        ],
+        "es": [
+          "Robert Solow",
+          "Adam Smith",
+          "Karl Marx",
+          "John Maynard Keynes"
+        ],
+        "pt": [
+          "Robert Solow",
+          "Adam Smith",
+          "Karl Marx",
+          "John Maynard Keynes"
+        ],
+        "ht": [
+          "Robert Solow",
+          "Adam Smith",
+          "Karl Marx",
+          "John Maynard Keynes"
+        ],
+        "de": [
+          "Robert Solow",
+          "Adam Smith",
+          "Karl Marx",
+          "John Maynard Keynes"
+        ],
+        "ar": [
+          "روبرت سولو",
+          "آدم سميث",
+          "كارل ماركس",
+          "جون مينارد كينز"
+        ],
+        "zh-CN": [
+          "罗伯特·索洛",
+          "亚当·斯密",
+          "卡尔·马克思",
+          "约翰·梅纳德·凯恩斯"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Robert Solow a développé un modèle important qui analyse notamment les effets du capital, du travail et du progrès technologique sur la croissance.",
+        "en": "Robert Solow developed an influential model analyzing the effects of capital, labor, and technological progress on growth.",
+        "es": "Robert Solow desarrolló un modelo influyente que analiza los efectos del capital, el trabajo y el progreso tecnológico sobre el crecimiento.",
+        "pt": "Robert Solow desenvolveu um modelo influente que analisa os efeitos do capital, do trabalho e do progresso tecnológico sobre o crescimento.",
+        "ht": "Robert Solow te devlope yon modèl enpòtan ki analize efè kapital, travay ak pwogrè teknolojik sou kwasans.",
+        "de": "Robert Solow entwickelte ein einflussreiches Modell, das die Auswirkungen von Kapital, Arbeit und technischem Fortschritt auf das Wachstum untersucht.",
+        "ar": "طور روبرت سولو نموذجًا مهمًا يحلل آثار رأس المال والعمل والتقدم التكنولوجي في النمو.",
+        "zh-CN": "罗伯特·索洛提出了一个重要模型，用于分析资本、劳动和技术进步对经济增长的影响。"
+      }
+    },
+    {
+      "id": "ECO-010-017",
+      "question": {
+        "fr": "Que désigne la théorie des jeux en économie ?",
+        "en": "What does game theory refer to in economics?",
+        "es": "¿A qué se refiere la teoría de juegos en economía?",
+        "pt": "A que se refere a teoria dos jogos em economia?",
+        "ht": "Kisa teyori jwèt vle di nan ekonomi?",
+        "de": "Was bezeichnet die Spieltheorie in der Wirtschaft?",
+        "ar": "إلى ماذا تشير نظرية الألعاب في الاقتصاد؟",
+        "zh-CN": "经济学中的博弈论指什么？"
+      },
+      "options": {
+        "fr": [
+          "L'étude des décisions stratégiques entre plusieurs acteurs",
+          "L'étude des jeux vidéo uniquement",
+          "La création de règles sportives",
+          "L'analyse des saisons agricoles seulement"
+        ],
+        "en": [
+          "The study of strategic decisions among several participants",
+          "The study of video games only",
+          "The creation of sports rules",
+          "The analysis of agricultural seasons only"
+        ],
+        "es": [
+          "El estudio de las decisiones estratégicas entre varios participantes",
+          "El estudio exclusivo de los videojuegos",
+          "La creación de reglas deportivas",
+          "El análisis exclusivo de las temporadas agrícolas"
+        ],
+        "pt": [
+          "O estudo das decisões estratégicas entre vários participantes",
+          "O estudo exclusivo dos videojogos",
+          "A criação de regras desportivas",
+          "A análise apenas das épocas agrícolas"
+        ],
+        "ht": [
+          "Etid desizyon estratejik plizyè moun oswa antite pran youn parapò ak lòt",
+          "Etid jwèt videyo sèlman",
+          "Kreyasyon règ espòtif",
+          "Analiz sezon agrikòl sèlman"
+        ],
+        "de": [
+          "Die Untersuchung strategischer Entscheidungen zwischen mehreren Beteiligten",
+          "Die ausschließliche Untersuchung von Videospielen",
+          "Die Entwicklung von Sportregeln",
+          "Nur die Analyse landwirtschaftlicher Jahreszeiten"
+        ],
+        "ar": [
+          "دراسة القرارات الاستراتيجية بين عدة أطراف",
+          "دراسة ألعاب الفيديو فقط",
+          "وضع القواعد الرياضية",
+          "تحليل المواسم الزراعية فقط"
+        ],
+        "zh-CN": [
+          "研究多个参与者之间的策略性决策",
+          "只研究电子游戏",
+          "制定体育规则",
+          "只分析农业季节"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La théorie des jeux analyse les situations dans lesquelles le résultat d'une décision dépend aussi des choix des autres participants.",
+        "en": "Game theory analyzes situations in which the outcome of a decision also depends on the choices of other participants.",
+        "es": "La teoría de juegos analiza situaciones en las que el resultado de una decisión también depende de las elecciones de otros participantes.",
+        "pt": "A teoria dos jogos analisa situações em que o resultado de uma decisão também depende das escolhas dos outros participantes.",
+        "ht": "Teyori jwèt analize sitiyasyon kote rezilta yon desizyon depann tou de chwa lòt patisipan yo.",
+        "de": "Die Spieltheorie untersucht Situationen, in denen das Ergebnis einer Entscheidung auch von den Entscheidungen anderer Beteiligter abhängt.",
+        "ar": "تحلل نظرية الألعاب المواقف التي تعتمد فيها نتيجة القرار أيضًا على اختيارات المشاركين الآخرين.",
+        "zh-CN": "博弈论研究这样一种情形：一个决策的结果也取决于其他参与者的选择。"
+      }
+    },
+    {
+      "id": "ECO-010-018",
+      "question": {
+        "fr": "Quel est l'objectif de l'économie comportementale ?",
+        "en": "What is the aim of behavioral economics?",
+        "es": "¿Cuál es el objetivo de la economía conductual?",
+        "pt": "Qual é o objetivo da economia comportamental?",
+        "ht": "Ki objektif ekonomi konpòtman an genyen?",
+        "de": "Was ist das Ziel der Verhaltensökonomie?",
+        "ar": "ما هدف الاقتصاد السلوكي؟",
+        "zh-CN": "行为经济学的目标是什么？"
+      },
+      "options": {
+        "fr": [
+          "Étudier comment les facteurs psychologiques influencent les décisions économiques",
+          "Étudier uniquement les machines industrielles",
+          "Remplacer toutes les banques",
+          "Mesurer seulement la production agricole"
+        ],
+        "en": [
+          "Study how psychological factors influence economic decisions",
+          "Study only industrial machines",
+          "Replace all banks",
+          "Measure only agricultural production"
+        ],
+        "es": [
+          "Estudiar cómo los factores psicológicos influyen en las decisiones económicas",
+          "Estudiar únicamente las máquinas industriales",
+          "Sustituir todos los bancos",
+          "Medir solo la producción agrícola"
+        ],
+        "pt": [
+          "Estudar como os fatores psicológicos influenciam as decisões económicas",
+          "Estudar apenas máquinas industriais",
+          "Substituir todos os bancos",
+          "Medir apenas a produção agrícola"
+        ],
+        "ht": [
+          "Etidye kijan faktè sikolojik enfliyanse desizyon ekonomik",
+          "Etidye machin endistriyèl sèlman",
+          "Ranplase tout bank",
+          "Mezire pwodiksyon agrikòl sèlman"
+        ],
+        "de": [
+          "Untersuchen, wie psychologische Faktoren wirtschaftliche Entscheidungen beeinflussen",
+          "Nur Industriemaschinen untersuchen",
+          "Alle Banken ersetzen",
+          "Nur die landwirtschaftliche Produktion messen"
+        ],
+        "ar": [
+          "دراسة كيفية تأثير العوامل النفسية في القرارات الاقتصادية",
+          "دراسة الآلات الصناعية فقط",
+          "استبدال جميع البنوك",
+          "قياس الإنتاج الزراعي فقط"
+        ],
+        "zh-CN": [
+          "研究心理因素如何影响经济决策",
+          "只研究工业机器",
+          "取代所有银行",
+          "只衡量农业产量"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'économie comportementale combine l'économie et la psychologie pour mieux comprendre les choix réels des individus.",
+        "en": "Behavioral economics combines economics and psychology to better understand people's real-world choices.",
+        "es": "La economía conductual combina la economía y la psicología para comprender mejor las decisiones reales de las personas.",
+        "pt": "A economia comportamental combina economia e psicologia para compreender melhor as escolhas reais das pessoas.",
+        "ht": "Ekonomi konpòtman an melanje ekonomi ak sikoloji pou pi byen konprann chwa moun fè nan lavi reyèl.",
+        "de": "Die Verhaltensökonomie verbindet Wirtschaftswissenschaft und Psychologie, um tatsächliche menschliche Entscheidungen besser zu verstehen.",
+        "ar": "يجمع الاقتصاد السلوكي بين الاقتصاد وعلم النفس لفهم الاختيارات الفعلية للأفراد بصورة أفضل.",
+        "zh-CN": "行为经济学结合经济学与心理学，以更好地理解人们在现实生活中的选择。"
+      }
+    },
+    {
+      "id": "ECO-010-019",
+      "question": {
+        "fr": "Qu'est-ce que la théorie des anticipations rationnelles ?",
+        "en": "What is the theory of rational expectations?",
+        "es": "¿Qué es la teoría de las expectativas racionales?",
+        "pt": "O que é a teoria das expectativas racionais?",
+        "ht": "Kisa teyori antisipasyon rasyonèl la ye?",
+        "de": "Was ist die Theorie rationaler Erwartungen?",
+        "ar": "ما هي نظرية التوقعات العقلانية؟",
+        "zh-CN": "什么是理性预期理论？"
+      },
+      "options": {
+        "fr": [
+          "Les acteurs économiques utilisent les informations disponibles pour former leurs attentes",
+          "Les consommateurs connaissent toujours parfaitement l'avenir",
+          "Les prix ne changent jamais",
+          "Les entreprises ne prennent aucune décision"
+        ],
+        "en": [
+          "Economic participants use available information to form expectations",
+          "Consumers always know the future perfectly",
+          "Prices never change",
+          "Businesses make no decisions"
+        ],
+        "es": [
+          "Los agentes económicos utilizan la información disponible para formar sus expectativas",
+          "Los consumidores siempre conocen perfectamente el futuro",
+          "Los precios nunca cambian",
+          "Las empresas no toman decisiones"
+        ],
+        "pt": [
+          "Os agentes económicos utilizam a informação disponível para formar as suas expectativas",
+          "Os consumidores conhecem sempre perfeitamente o futuro",
+          "Os preços nunca mudam",
+          "As empresas não tomam decisões"
+        ],
+        "ht": [
+          "Moun k ap patisipe nan ekonomi an sèvi ak enfòmasyon ki disponib pou fòme atant yo",
+          "Konsomatè yo toujou konnen lavni nèt",
+          "Pri yo pa janm chanje",
+          "Antrepriz yo pa pran okenn desizyon"
+        ],
+        "de": [
+          "Wirtschaftsteilnehmer nutzen verfügbare Informationen, um Erwartungen zu bilden",
+          "Verbraucher kennen die Zukunft immer vollkommen",
+          "Preise ändern sich niemals",
+          "Unternehmen treffen keine Entscheidungen"
+        ],
+        "ar": [
+          "يستخدم المشاركون في الاقتصاد المعلومات المتاحة لتكوين توقعاتهم",
+          "يعرف المستهلكون المستقبل دائمًا بشكل كامل",
+          "الأسعار لا تتغير أبدًا",
+          "لا تتخذ الشركات أي قرارات"
+        ],
+        "zh-CN": [
+          "经济参与者利用可获得的信息形成自己的预期",
+          "消费者总是能够完全预知未来",
+          "价格永远不会变化",
+          "企业不作出任何决策"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Cette théorie suppose que les acteurs économiques utilisent les informations disponibles et leur compréhension de l'économie pour former leurs prévisions, sans être infaillibles.",
+        "en": "This theory assumes that economic participants use available information and their understanding of the economy to form forecasts, without being infallible.",
+        "es": "Esta teoría supone que los agentes económicos utilizan la información disponible y su comprensión de la economía para elaborar previsiones, aunque pueden equivocarse.",
+        "pt": "Esta teoria pressupõe que os agentes económicos utilizam a informação disponível e a sua compreensão da economia para fazer previsões, embora possam errar.",
+        "ht": "Teyori sa a sipoze moun nan ekonomi an sèvi ak enfòmasyon ki disponib pou fè previzyon, men yo ka fè erè.",
+        "de": "Diese Theorie geht davon aus, dass Wirtschaftsteilnehmer verfügbare Informationen und ihr Verständnis der Wirtschaft für Prognosen nutzen, ohne unfehlbar zu sein.",
+        "ar": "تفترض هذه النظرية أن المشاركين الاقتصاديين يستخدمون المعلومات المتاحة وفهمهم للاقتصاد لتكوين توقعاتهم، مع إمكانية وقوعهم في الخطأ.",
+        "zh-CN": "该理论认为，经济参与者会利用现有信息和对经济的理解作出预测，但他们并非不会犯错。"
+      }
+    },
+    {
+      "id": "ECO-010-020",
+      "question": {
+        "fr": "Pourquoi existe-t-il plusieurs théories économiques ?",
+        "en": "Why are there several economic theories?",
+        "es": "¿Por qué existen varias teorías económicas?",
+        "pt": "Por que existem várias teorias económicas?",
+        "ht": "Poukisa gen plizyè teyori ekonomik?",
+        "de": "Warum gibt es mehrere Wirtschaftstheorien?",
+        "ar": "لماذا توجد نظريات اقتصادية متعددة؟",
+        "zh-CN": "为什么存在多种经济学理论？"
+      },
+      "options": {
+        "fr": [
+          "Parce que les économistes proposent différentes explications des phénomènes économiques",
+          "Parce que toutes les économies fonctionnent exactement de la même manière",
+          "Parce que l'économie ne peut pas être étudiée",
+          "Parce qu'une seule théorie explique tous les événements"
+        ],
+        "en": [
+          "Because economists offer different explanations of economic phenomena",
+          "Because all economies work in exactly the same way",
+          "Because economics cannot be studied",
+          "Because one theory explains every event"
+        ],
+        "es": [
+          "Porque los economistas proponen distintas explicaciones de los fenómenos económicos",
+          "Porque todas las economías funcionan exactamente igual",
+          "Porque la economía no puede estudiarse",
+          "Porque una sola teoría explica todos los acontecimientos"
+        ],
+        "pt": [
+          "Porque os economistas apresentam diferentes explicações para os fenómenos económicos",
+          "Porque todas as economias funcionam exatamente da mesma forma",
+          "Porque a economia não pode ser estudada",
+          "Porque uma única teoria explica todos os acontecimentos"
+        ],
+        "ht": [
+          "Paske ekonomis yo bay diferan esplikasyon sou fenomèn ekonomik yo",
+          "Paske tout ekonomi fonksyone egzakteman menm jan",
+          "Paske yo pa ka etidye ekonomi",
+          "Paske yon sèl teyori esplike tout evènman"
+        ],
+        "de": [
+          "Weil Ökonomen unterschiedliche Erklärungen für wirtschaftliche Phänomene anbieten",
+          "Weil alle Volkswirtschaften genau gleich funktionieren",
+          "Weil Wirtschaft nicht untersucht werden kann",
+          "Weil eine einzige Theorie jedes Ereignis erklärt"
+        ],
+        "ar": [
+          "لأن الاقتصاديين يقدمون تفسيرات مختلفة للظواهر الاقتصادية",
+          "لأن جميع الاقتصادات تعمل بالطريقة نفسها تمامًا",
+          "لأن الاقتصاد لا يمكن دراسته",
+          "لأن نظرية واحدة تفسر جميع الأحداث"
+        ],
+        "zh-CN": [
+          "因为经济学家对经济现象提出了不同的解释",
+          "因为所有经济体的运行方式完全相同",
+          "因为经济学无法研究",
+          "因为一种理论能够解释所有事件"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les théories économiques reposent sur des hypothèses et des approches différentes. Leur comparaison aide à comprendre des phénomènes complexes et les limites de chaque modèle.",
+        "en": "Economic theories use different assumptions and approaches. Comparing them helps explain complex phenomena and understand the limits of each model.",
+        "es": "Las teorías económicas utilizan distintos supuestos y enfoques. Compararlas ayuda a comprender fenómenos complejos y los límites de cada modelo.",
+        "pt": "As teorias económicas utilizam diferentes pressupostos e abordagens. Compará-las ajuda a compreender fenómenos complexos e os limites de cada modelo.",
+        "ht": "Teyori ekonomik yo baze sou diferan sipozisyon ak apwòch. Konpare yo ede konprann fenomèn konplèks ak limit chak modèl.",
+        "de": "Wirtschaftstheorien beruhen auf unterschiedlichen Annahmen und Ansätzen. Ihr Vergleich hilft, komplexe Phänomene und die Grenzen einzelner Modelle zu verstehen.",
+        "ar": "تعتمد النظريات الاقتصادية على افتراضات ومناهج مختلفة. وتساعد مقارنتها على فهم الظواهر المعقدة وحدود كل نموذج.",
+        "zh-CN": "经济学理论采用不同的假设和方法。比较这些理论有助于理解复杂现象以及各个模型的局限性。"
+      }
+    }
+  ]
+}

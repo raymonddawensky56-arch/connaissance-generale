@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ECO-006-001",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel est le rôle principal d'une banque commerciale ?",
+        "options": {
+          "A": "Fabriquer de la monnaie physique",
+          "B": "Recevoir des dépôts et accorder des crédits",
+          "C": "Fixer tous les prix du marché",
+          "D": "Produire des biens alimentaires"
+        },
+        "explanation": "Une banque commerciale reçoit l'argent de ses clients, facilite les paiements et peut accorder des prêts."
+      },
+      "en": {
+        "question": "What is the main role of a commercial bank?",
+        "options": {
+          "A": "Manufacturing physical money",
+          "B": "Accepting deposits and granting loans",
+          "C": "Setting all market prices",
+          "D": "Producing food products"
+        },
+        "explanation": "A commercial bank accepts customers' deposits, facilitates payments, and can provide loans."
+      },
+      "es": {
+        "question": "¿Cuál es la función principal de un banco comercial?",
+        "options": {
+          "A": "Fabricar dinero físico",
+          "B": "Recibir depósitos y conceder créditos",
+          "C": "Fijar todos los precios del mercado",
+          "D": "Producir alimentos"
+        },
+        "explanation": "Un banco comercial recibe depósitos, facilita los pagos y puede conceder préstamos."
+      },
+      "pt": {
+        "question": "Qual é a principal função de um banco comercial?",
+        "options": {
+          "A": "Fabricar dinheiro físico",
+          "B": "Receber depósitos e conceder empréstimos",
+          "C": "Definir todos os preços do mercado",
+          "D": "Produzir alimentos"
+        },
+        "explanation": "Um banco comercial recebe depósitos, facilita pagamentos e pode conceder empréstimos."
+      },
+      "ht": {
+        "question": "Ki wòl prensipal yon bank komèsyal?",
+        "options": {
+          "A": "Fabrike lajan kach",
+          "B": "Resevwa depo epi bay prè",
+          "C": "Fikse tout pri sou mache a",
+          "D": "Pwodui manje"
+        },
+        "explanation": "Yon bank komèsyal resevwa depo kliyan, fasilite peman epi li kapab bay prè."
+      },
+      "de": {
+        "question": "Was ist die Hauptaufgabe einer Geschäftsbank?",
+        "options": {
+          "A": "Bargeld herstellen",
+          "B": "Einlagen entgegennehmen und Kredite vergeben",
+          "C": "Alle Marktpreise festlegen",
+          "D": "Lebensmittel herstellen"
+        },
+        "explanation": "Eine Geschäftsbank nimmt Kundeneinlagen entgegen, ermöglicht Zahlungen und kann Kredite vergeben."
+      },
+      "ar": {
+        "question": "ما الدور الرئيسي للبنك التجاري؟",
+        "options": {
+          "A": "تصنيع النقود الورقية والمعدنية",
+          "B": "استقبال الودائع ومنح القروض",
+          "C": "تحديد جميع أسعار السوق",
+          "D": "إنتاج المواد الغذائية"
+        },
+        "explanation": "يستقبل البنك التجاري ودائع العملاء ويسهل المدفوعات ويمكنه تقديم القروض."
+      },
+      "zh-CN": {
+        "question": "商业银行的主要作用是什么？",
+        "options": {
+          "A": "制造实体货币",
+          "B": "接受存款并发放贷款",
+          "C": "制定所有市场价格",
+          "D": "生产食品"
+        },
+        "explanation": "商业银行接受客户存款、提供支付服务，并可以发放贷款。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-002",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Comment appelle-t-on l'argent confié à une banque par un client ?",
+        "options": {
+          "A": "Une taxe",
+          "B": "Une facture",
+          "C": "Un dépôt bancaire",
+          "D": "Une amende"
+        },
+        "explanation": "Un dépôt bancaire est une somme d'argent placée sur un compte auprès d'une banque."
+      },
+      "en": {
+        "question": "What is money entrusted to a bank by a customer called?",
+        "options": {
+          "A": "A tax",
+          "B": "An invoice",
+          "C": "A bank deposit",
+          "D": "A fine"
+        },
+        "explanation": "A bank deposit is money placed in an account at a bank."
+      },
+      "es": {
+        "question": "¿Cómo se llama el dinero que un cliente entrega a un banco?",
+        "options": {
+          "A": "Un impuesto",
+          "B": "Una factura",
+          "C": "Un depósito bancario",
+          "D": "Una multa"
+        },
+        "explanation": "Un depósito bancario es una cantidad de dinero colocada en una cuenta de un banco."
+      },
+      "pt": {
+        "question": "Como se chama o dinheiro confiado a um banco por um cliente?",
+        "options": {
+          "A": "Um imposto",
+          "B": "Uma fatura",
+          "C": "Um depósito bancário",
+          "D": "Uma multa"
+        },
+        "explanation": "Um depósito bancário é uma quantia de dinheiro colocada em uma conta bancária."
+      },
+      "ht": {
+        "question": "Kijan yo rele lajan yon kliyan depoze nan yon bank?",
+        "options": {
+          "A": "Yon taks",
+          "B": "Yon fakti",
+          "C": "Yon depo labank",
+          "D": "Yon amann"
+        },
+        "explanation": "Yon depo labank se yon kantite lajan yon moun mete nan yon kont labank."
+      },
+      "de": {
+        "question": "Wie nennt man Geld, das ein Kunde einer Bank anvertraut?",
+        "options": {
+          "A": "Eine Steuer",
+          "B": "Eine Rechnung",
+          "C": "Eine Bankeinlage",
+          "D": "Ein Bußgeld"
+        },
+        "explanation": "Eine Bankeinlage ist Geld, das auf ein Konto bei einer Bank eingezahlt wird."
+      },
+      "ar": {
+        "question": "ماذا يسمى المال الذي يودعه العميل لدى البنك؟",
+        "options": {
+          "A": "ضريبة",
+          "B": "فاتورة",
+          "C": "وديعة مصرفية",
+          "D": "غرامة"
+        },
+        "explanation": "الوديعة المصرفية هي مبلغ من المال يوضع في حساب لدى البنك."
+      },
+      "zh-CN": {
+        "question": "客户交给银行保管的钱叫什么？",
+        "options": {
+          "A": "税款",
+          "B": "账单",
+          "C": "银行存款",
+          "D": "罚款"
+        },
+        "explanation": "银行存款是存入银行账户的一笔资金。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-003",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'un crédit bancaire ?",
+        "options": {
+          "A": "Une somme prêtée par une banque qui doit généralement être remboursée",
+          "B": "Un cadeau offert par une banque",
+          "C": "Une taxe payée à l'État",
+          "D": "Un dépôt sans propriétaire"
+        },
+        "explanation": "Un crédit bancaire est un financement accordé par une banque, généralement remboursé selon des conditions convenues."
+      },
+      "en": {
+        "question": "What is a bank loan?",
+        "options": {
+          "A": "Money lent by a bank that generally must be repaid",
+          "B": "A gift from a bank",
+          "C": "A tax paid to the government",
+          "D": "A deposit with no owner"
+        },
+        "explanation": "A bank loan is financing provided by a bank and generally repaid under agreed conditions."
+      },
+      "es": {
+        "question": "¿Qué es un crédito bancario?",
+        "options": {
+          "A": "Una cantidad prestada por un banco que generalmente debe devolverse",
+          "B": "Un regalo de un banco",
+          "C": "Un impuesto pagado al Estado",
+          "D": "Un depósito sin propietario"
+        },
+        "explanation": "Un crédito bancario es una financiación concedida por un banco que normalmente debe reembolsarse según unas condiciones acordadas."
+      },
+      "pt": {
+        "question": "O que é um crédito bancário?",
+        "options": {
+          "A": "Uma quantia emprestada por um banco que geralmente deve ser devolvida",
+          "B": "Um presente oferecido por um banco",
+          "C": "Um imposto pago ao Estado",
+          "D": "Um depósito sem proprietário"
+        },
+        "explanation": "Um crédito bancário é um financiamento concedido por um banco, geralmente reembolsado segundo condições acordadas."
+      },
+      "ht": {
+        "question": "Kisa yon kredi labank ye?",
+        "options": {
+          "A": "Yon kantite lajan bank prete ki dwe remèt anjeneral",
+          "B": "Yon kado bank bay",
+          "C": "Yon taks yo peye Leta",
+          "D": "Yon depo ki pa gen pwopriyetè"
+        },
+        "explanation": "Yon kredi labank se lajan yon bank prete, epi moun nan dwe remèt li selon kondisyon yo dakò sou yo."
+      },
+      "de": {
+        "question": "Was ist ein Bankkredit?",
+        "options": {
+          "A": "Ein von einer Bank verliehener Betrag, der normalerweise zurückgezahlt werden muss",
+          "B": "Ein Geschenk einer Bank",
+          "C": "Eine an den Staat gezahlte Steuer",
+          "D": "Eine Einlage ohne Eigentümer"
+        },
+        "explanation": "Ein Bankkredit ist eine Finanzierung durch eine Bank, die normalerweise zu vereinbarten Bedingungen zurückgezahlt wird."
+      },
+      "ar": {
+        "question": "ما هو القرض المصرفي؟",
+        "options": {
+          "A": "مبلغ تقرضه جهة مصرفية ويجب عادةً سداده",
+          "B": "هدية يقدمها البنك",
+          "C": "ضريبة تُدفع للدولة",
+          "D": "وديعة بلا مالك"
+        },
+        "explanation": "القرض المصرفي تمويل يقدمه البنك ويُسدد عادةً وفق شروط متفق عليها."
+      },
+      "zh-CN": {
+        "question": "什么是银行贷款？",
+        "options": {
+          "A": "银行借出且通常需要偿还的一笔钱",
+          "B": "银行赠送的礼物",
+          "C": "向政府缴纳的税款",
+          "D": "没有所有者的存款"
+        },
+        "explanation": "银行贷款是银行提供的资金，通常需要按照约定条件偿还。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-004",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "À quoi sert un compte courant bancaire ?",
+        "options": {
+          "A": "À fabriquer des billets",
+          "B": "À fixer le taux d'inflation",
+          "C": "À remplacer une carte d'identité",
+          "D": "À gérer l'argent et effectuer des opérations quotidiennes"
+        },
+        "explanation": "Un compte courant permet notamment de recevoir de l'argent, effectuer des paiements et suivre ses transactions."
+      },
+      "en": {
+        "question": "What is a bank current account used for?",
+        "options": {
+          "A": "Manufacturing banknotes",
+          "B": "Setting the inflation rate",
+          "C": "Replacing an identity card",
+          "D": "Managing money and making everyday transactions"
+        },
+        "explanation": "A current account allows people to receive money, make payments, and track transactions."
+      },
+      "es": {
+        "question": "¿Para qué sirve una cuenta corriente bancaria?",
+        "options": {
+          "A": "Para fabricar billetes",
+          "B": "Para fijar la tasa de inflación",
+          "C": "Para sustituir un documento de identidad",
+          "D": "Para gestionar dinero y realizar operaciones cotidianas"
+        },
+        "explanation": "Una cuenta corriente permite recibir dinero, realizar pagos y consultar las transacciones."
+      },
+      "pt": {
+        "question": "Para que serve uma conta corrente bancária?",
+        "options": {
+          "A": "Para fabricar notas",
+          "B": "Para definir a taxa de inflação",
+          "C": "Para substituir um documento de identidade",
+          "D": "Para administrar dinheiro e realizar operações diárias"
+        },
+        "explanation": "Uma conta corrente permite receber dinheiro, fazer pagamentos e acompanhar transações."
+      },
+      "ht": {
+        "question": "Pou kisa yon kont kouran nan bank sèvi?",
+        "options": {
+          "A": "Pou fabrike biye",
+          "B": "Pou fikse to enflasyon",
+          "C": "Pou ranplase kat idantite",
+          "D": "Pou jere lajan epi fè tranzaksyon chak jou"
+        },
+        "explanation": "Yon kont kouran pèmèt moun resevwa lajan, fè peman epi suiv tranzaksyon yo."
+      },
+      "de": {
+        "question": "Wozu dient ein Girokonto?",
+        "options": {
+          "A": "Zur Herstellung von Banknoten",
+          "B": "Zur Festlegung der Inflationsrate",
+          "C": "Zum Ersatz eines Ausweises",
+          "D": "Zur Verwaltung von Geld und für alltägliche Transaktionen"
+        },
+        "explanation": "Ein Girokonto ermöglicht den Empfang von Geld, Zahlungen und die Übersicht über Transaktionen."
+      },
+      "ar": {
+        "question": "ما فائدة الحساب الجاري المصرفي؟",
+        "options": {
+          "A": "تصنيع الأوراق النقدية",
+          "B": "تحديد معدل التضخم",
+          "C": "استبدال بطاقة الهوية",
+          "D": "إدارة الأموال وإجراء المعاملات اليومية"
+        },
+        "explanation": "يتيح الحساب الجاري استقبال الأموال وإجراء المدفوعات ومتابعة المعاملات."
+      },
+      "zh-CN": {
+        "question": "银行活期账户有什么用途？",
+        "options": {
+          "A": "制造纸币",
+          "B": "确定通货膨胀率",
+          "C": "代替身份证",
+          "D": "管理资金并进行日常交易"
+        },
+        "explanation": "活期账户可以用于收款、付款以及查看交易记录。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-005",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle institution est généralement chargée de superviser les banques dans un pays ?",
+        "options": {
+          "A": "Une école publique",
+          "B": "La banque centrale ou une autorité de supervision",
+          "C": "Une entreprise agricole",
+          "D": "Un magasin de détail"
+        },
+        "explanation": "La banque centrale ou une autorité spécialisée surveille généralement la stabilité et le respect des règles du système bancaire."
+      },
+      "en": {
+        "question": "Which institution is generally responsible for supervising banks in a country?",
+        "options": {
+          "A": "A public school",
+          "B": "The central bank or a supervisory authority",
+          "C": "An agricultural company",
+          "D": "A retail store"
+        },
+        "explanation": "The central bank or a specialized authority generally monitors banking stability and compliance with rules."
+      },
+      "es": {
+        "question": "¿Qué institución suele supervisar los bancos de un país?",
+        "options": {
+          "A": "Una escuela pública",
+          "B": "El banco central o una autoridad supervisora",
+          "C": "Una empresa agrícola",
+          "D": "Una tienda minorista"
+        },
+        "explanation": "El banco central o una autoridad especializada suele vigilar la estabilidad bancaria y el cumplimiento de las normas."
+      },
+      "pt": {
+        "question": "Qual instituição geralmente supervisiona os bancos de um país?",
+        "options": {
+          "A": "Uma escola pública",
+          "B": "O banco central ou uma autoridade supervisora",
+          "C": "Uma empresa agrícola",
+          "D": "Uma loja de varejo"
+        },
+        "explanation": "O banco central ou uma autoridade especializada geralmente acompanha a estabilidade bancária e o cumprimento das regras."
+      },
+      "ht": {
+        "question": "Ki enstitisyon ki anjeneral siveye bank yo nan yon peyi?",
+        "options": {
+          "A": "Yon lekòl piblik",
+          "B": "Bank santral la oswa yon otorite siveyans",
+          "C": "Yon antrepriz agrikòl",
+          "D": "Yon magazen detay"
+        },
+        "explanation": "Bank santral la oswa yon otorite espesyalize siveye estabilite bank yo ak respè règ yo."
+      },
+      "de": {
+        "question": "Welche Institution beaufsichtigt normalerweise die Banken eines Landes?",
+        "options": {
+          "A": "Eine öffentliche Schule",
+          "B": "Die Zentralbank oder eine Aufsichtsbehörde",
+          "C": "Ein Landwirtschaftsunternehmen",
+          "D": "Ein Einzelhandelsgeschäft"
+        },
+        "explanation": "Die Zentralbank oder eine spezialisierte Behörde überwacht normalerweise die Stabilität und die Einhaltung der Bankvorschriften."
+      },
+      "ar": {
+        "question": "ما المؤسسة المسؤولة عادةً عن الإشراف على البنوك في الدولة؟",
+        "options": {
+          "A": "مدرسة حكومية",
+          "B": "البنك المركزي أو هيئة رقابية",
+          "C": "شركة زراعية",
+          "D": "متجر بيع بالتجزئة"
+        },
+        "explanation": "يراقب البنك المركزي أو جهاز متخصص استقرار النظام المصرفي ومدى الالتزام بالقواعد."
+      },
+      "zh-CN": {
+        "question": "一个国家通常由哪个机构负责监管银行？",
+        "options": {
+          "A": "公立学校",
+          "B": "中央银行或监管机构",
+          "C": "农业公司",
+          "D": "零售商店"
+        },
+        "explanation": "中央银行或专业监管机构通常负责监督银行体系的稳定以及规则的执行。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-006",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel est le rôle d'une banque centrale ?",
+        "options": {
+          "A": "Vendre directement tous les produits alimentaires",
+          "B": "Gérer les comptes personnels de chaque citoyen",
+          "C": "Conduire la politique monétaire et contribuer à la stabilité financière",
+          "D": "Construire les maisons privées"
+        },
+        "explanation": "Une banque centrale joue un rôle essentiel dans la politique monétaire et la stabilité du système financier."
+      },
+      "en": {
+        "question": "What is the role of a central bank?",
+        "options": {
+          "A": "Directly selling all food products",
+          "B": "Managing every citizen's personal accounts",
+          "C": "Conducting monetary policy and supporting financial stability",
+          "D": "Building private houses"
+        },
+        "explanation": "A central bank plays an important role in monetary policy and financial system stability."
+      },
+      "es": {
+        "question": "¿Cuál es la función de un banco central?",
+        "options": {
+          "A": "Vender directamente todos los alimentos",
+          "B": "Gestionar las cuentas personales de cada ciudadano",
+          "C": "Aplicar la política monetaria y contribuir a la estabilidad financiera",
+          "D": "Construir viviendas privadas"
+        },
+        "explanation": "Un banco central desempeña un papel importante en la política monetaria y la estabilidad del sistema financiero."
+      },
+      "pt": {
+        "question": "Qual é o papel de um banco central?",
+        "options": {
+          "A": "Vender diretamente todos os alimentos",
+          "B": "Administrar as contas pessoais de cada cidadão",
+          "C": "Conduzir a política monetária e contribuir para a estabilidade financeira",
+          "D": "Construir casas particulares"
+        },
+        "explanation": "Um banco central desempenha um papel importante na política monetária e na estabilidade do sistema financeiro."
+      },
+      "ht": {
+        "question": "Ki wòl yon bank santral genyen?",
+        "options": {
+          "A": "Vann tout manje dirèkteman",
+          "B": "Jere kont pèsonèl chak sitwayen",
+          "C": "Mennen politik monetè epi kontribye nan estabilite finansye",
+          "D": "Konstwi kay prive"
+        },
+        "explanation": "Bank santral la jwe yon wòl enpòtan nan politik monetè ak estabilite sistèm finansye a."
+      },
+      "de": {
+        "question": "Welche Aufgabe hat eine Zentralbank?",
+        "options": {
+          "A": "Alle Lebensmittel direkt verkaufen",
+          "B": "Die persönlichen Konten aller Bürger verwalten",
+          "C": "Geldpolitik betreiben und zur Finanzstabilität beitragen",
+          "D": "Private Häuser bauen"
+        },
+        "explanation": "Eine Zentralbank spielt eine wichtige Rolle bei der Geldpolitik und der Stabilität des Finanzsystems."
+      },
+      "ar": {
+        "question": "ما دور البنك المركزي؟",
+        "options": {
+          "A": "بيع جميع المنتجات الغذائية مباشرة",
+          "B": "إدارة الحسابات الشخصية لكل مواطن",
+          "C": "تنفيذ السياسة النقدية والمساهمة في الاستقرار المالي",
+          "D": "بناء المنازل الخاصة"
+        },
+        "explanation": "يؤدي البنك المركزي دورًا مهمًا في السياسة النقدية واستقرار النظام المالي."
+      },
+      "zh-CN": {
+        "question": "中央银行的作用是什么？",
+        "options": {
+          "A": "直接销售所有食品",
+          "B": "管理每位公民的个人账户",
+          "C": "实施货币政策并维护金融稳定",
+          "D": "建造私人住宅"
+        },
+        "explanation": "中央银行在货币政策和金融体系稳定方面发挥重要作用。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-007",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "À quoi sert un distributeur automatique de billets ?",
+        "options": {
+          "A": "À retirer de l'argent et effectuer certaines opérations bancaires",
+          "B": "À fabriquer des cartes bancaires",
+          "C": "À accorder automatiquement tous les prêts",
+          "D": "À fixer les taux d'intérêt nationaux"
+        },
+        "explanation": "Un distributeur automatique permet notamment de retirer de l'argent et, selon la banque, de consulter son compte ou d'effectuer d'autres opérations."
+      },
+      "en": {
+        "question": "What is an automated teller machine used for?",
+        "options": {
+          "A": "Withdrawing money and performing certain banking operations",
+          "B": "Manufacturing bank cards",
+          "C": "Automatically granting all loans",
+          "D": "Setting national interest rates"
+        },
+        "explanation": "An ATM allows people to withdraw cash and, depending on the bank, check balances or perform other transactions."
+      },
+      "es": {
+        "question": "¿Para qué sirve un cajero automático?",
+        "options": {
+          "A": "Para retirar dinero y realizar algunas operaciones bancarias",
+          "B": "Para fabricar tarjetas bancarias",
+          "C": "Para conceder automáticamente todos los préstamos",
+          "D": "Para fijar los tipos de interés nacionales"
+        },
+        "explanation": "Un cajero automático permite retirar efectivo y, según el banco, consultar el saldo o realizar otras operaciones."
+      },
+      "pt": {
+        "question": "Para que serve um caixa eletrônico?",
+        "options": {
+          "A": "Para retirar dinheiro e realizar algumas operações bancárias",
+          "B": "Para fabricar cartões bancários",
+          "C": "Para conceder automaticamente todos os empréstimos",
+          "D": "Para definir as taxas de juros nacionais"
+        },
+        "explanation": "Um caixa eletrônico permite retirar dinheiro e, dependendo do banco, consultar o saldo ou realizar outras operações."
+      },
+      "ht": {
+        "question": "Pou kisa yon machin ATM sèvi?",
+        "options": {
+          "A": "Pou retire lajan epi fè kèk operasyon labank",
+          "B": "Pou fabrike kat labank",
+          "C": "Pou bay tout prè otomatikman",
+          "D": "Pou fikse to enterè peyi a"
+        },
+        "explanation": "Yon ATM pèmèt moun retire lajan epi, selon bank lan, verifye balans kont yo oswa fè lòt operasyon."
+      },
+      "de": {
+        "question": "Wozu dient ein Geldautomat?",
+        "options": {
+          "A": "Zum Abheben von Geld und für bestimmte Bankgeschäfte",
+          "B": "Zur Herstellung von Bankkarten",
+          "C": "Zur automatischen Vergabe aller Kredite",
+          "D": "Zur Festlegung nationaler Zinssätze"
+        },
+        "explanation": "Ein Geldautomat ermöglicht Bargeldabhebungen und je nach Bank auch Kontostandsabfragen und weitere Vorgänge."
+      },
+      "ar": {
+        "question": "ما استخدام جهاز الصراف الآلي؟",
+        "options": {
+          "A": "سحب الأموال وإجراء بعض العمليات المصرفية",
+          "B": "تصنيع البطاقات المصرفية",
+          "C": "منح جميع القروض تلقائيًا",
+          "D": "تحديد أسعار الفائدة الوطنية"
+        },
+        "explanation": "يتيح جهاز الصراف الآلي سحب النقود، وقد يسمح أيضًا بالاستعلام عن الرصيد وإجراء معاملات أخرى."
+      },
+      "zh-CN": {
+        "question": "自动取款机有什么用途？",
+        "options": {
+          "A": "取款并办理部分银行业务",
+          "B": "制造银行卡",
+          "C": "自动批准所有贷款",
+          "D": "确定全国利率"
+        },
+        "explanation": "自动取款机可以取现金，根据银行提供的功能，还可以查询余额或办理其他业务。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-008",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'un taux d'intérêt sur un prêt ?",
+        "options": {
+          "A": "Le nombre de clients d'une banque",
+          "B": "La durée d'ouverture d'une agence",
+          "C": "Le montant total des dépôts",
+          "D": "Le coût de l'emprunt exprimé en pourcentage"
+        },
+        "explanation": "Le taux d'intérêt représente le coût du crédit pour l'emprunteur, généralement exprimé en pourcentage."
+      },
+      "en": {
+        "question": "What is the interest rate on a loan?",
+        "options": {
+          "A": "The number of a bank's customers",
+          "B": "The opening hours of a branch",
+          "C": "The total amount of deposits",
+          "D": "The cost of borrowing expressed as a percentage"
+        },
+        "explanation": "The interest rate represents the cost of borrowing, usually expressed as a percentage."
+      },
+      "es": {
+        "question": "¿Qué es la tasa de interés de un préstamo?",
+        "options": {
+          "A": "El número de clientes de un banco",
+          "B": "El horario de una sucursal",
+          "C": "El importe total de los depósitos",
+          "D": "El costo del préstamo expresado en porcentaje"
+        },
+        "explanation": "La tasa de interés representa el costo del préstamo, generalmente expresado como porcentaje."
+      },
+      "pt": {
+        "question": "O que é a taxa de juros de um empréstimo?",
+        "options": {
+          "A": "O número de clientes de um banco",
+          "B": "O horário de funcionamento de uma agência",
+          "C": "O valor total dos depósitos",
+          "D": "O custo do empréstimo expresso em porcentagem"
+        },
+        "explanation": "A taxa de juros representa o custo do empréstimo, geralmente expresso em porcentagem."
+      },
+      "ht": {
+        "question": "Kisa to enterè sou yon prè ye?",
+        "options": {
+          "A": "Kantite kliyan yon bank genyen",
+          "B": "Lè yon ajans labank ouvri",
+          "C": "Kantite depo total",
+          "D": "Pri pou prete lajan an ki eksprime an pousantaj"
+        },
+        "explanation": "To enterè a reprezante pri moun peye pou prete lajan, epi yo souvan eksprime li an pousantaj."
+      },
+      "de": {
+        "question": "Was ist der Zinssatz eines Kredits?",
+        "options": {
+          "A": "Die Anzahl der Bankkunden",
+          "B": "Die Öffnungszeiten einer Filiale",
+          "C": "Der Gesamtbetrag der Einlagen",
+          "D": "Die Kosten der Kreditaufnahme in Prozent"
+        },
+        "explanation": "Der Zinssatz gibt die Kosten eines Kredits an und wird normalerweise in Prozent ausgedrückt."
+      },
+      "ar": {
+        "question": "ما هو سعر الفائدة على القرض؟",
+        "options": {
+          "A": "عدد عملاء البنك",
+          "B": "ساعات عمل الفرع",
+          "C": "إجمالي الودائع",
+          "D": "تكلفة الاقتراض معبّرًا عنها بنسبة مئوية"
+        },
+        "explanation": "يمثل سعر الفائدة تكلفة الاقتراض، ويُعبّر عنه عادةً بنسبة مئوية."
+      },
+      "zh-CN": {
+        "question": "贷款利率是什么？",
+        "options": {
+          "A": "银行客户的数量",
+          "B": "银行网点的营业时间",
+          "C": "存款总额",
+          "D": "以百分比表示的借款成本"
+        },
+        "explanation": "利率代表借款的成本，通常用百分比表示。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-009",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel document présente généralement les mouvements d'argent d'un compte bancaire ?",
+        "options": {
+          "A": "Un passeport",
+          "B": "Un relevé bancaire",
+          "C": "Un certificat scolaire",
+          "D": "Un contrat de location"
+        },
+        "explanation": "Un relevé bancaire récapitule les opérations effectuées sur un compte pendant une période donnée."
+      },
+      "en": {
+        "question": "Which document usually shows the transactions on a bank account?",
+        "options": {
+          "A": "A passport",
+          "B": "A bank statement",
+          "C": "A school certificate",
+          "D": "A rental agreement"
+        },
+        "explanation": "A bank statement summarizes the transactions made on an account over a given period."
+      },
+      "es": {
+        "question": "¿Qué documento muestra normalmente los movimientos de una cuenta bancaria?",
+        "options": {
+          "A": "Un pasaporte",
+          "B": "Un extracto bancario",
+          "C": "Un certificado escolar",
+          "D": "Un contrato de alquiler"
+        },
+        "explanation": "Un extracto bancario resume las operaciones realizadas en una cuenta durante un período determinado."
+      },
+      "pt": {
+        "question": "Qual documento geralmente apresenta as movimentações de uma conta bancária?",
+        "options": {
+          "A": "Um passaporte",
+          "B": "Um extrato bancário",
+          "C": "Um certificado escolar",
+          "D": "Um contrato de aluguel"
+        },
+        "explanation": "Um extrato bancário resume as operações realizadas em uma conta durante determinado período."
+      },
+      "ht": {
+        "question": "Ki dokiman ki montre mouvman lajan ki fèt sou yon kont labank?",
+        "options": {
+          "A": "Yon paspò",
+          "B": "Yon relve labank",
+          "C": "Yon sètifika lekòl",
+          "D": "Yon kontra lokasyon"
+        },
+        "explanation": "Yon relve labank rezime tout tranzaksyon ki fèt sou yon kont pandan yon peryòd."
+      },
+      "de": {
+        "question": "Welches Dokument zeigt normalerweise die Kontobewegungen?",
+        "options": {
+          "A": "Ein Reisepass",
+          "B": "Ein Kontoauszug",
+          "C": "Ein Schulzeugnis",
+          "D": "Ein Mietvertrag"
+        },
+        "explanation": "Ein Kontoauszug fasst die Transaktionen eines Kontos innerhalb eines bestimmten Zeitraums zusammen."
+      },
+      "ar": {
+        "question": "أي وثيقة تعرض عادةً حركات الأموال في الحساب المصرفي؟",
+        "options": {
+          "A": "جواز سفر",
+          "B": "كشف حساب مصرفي",
+          "C": "شهادة مدرسية",
+          "D": "عقد إيجار"
+        },
+        "explanation": "يلخص كشف الحساب المعاملات التي تمت في الحساب خلال فترة محددة."
+      },
+      "zh-CN": {
+        "question": "哪种文件通常显示银行账户的资金往来？",
+        "options": {
+          "A": "护照",
+          "B": "银行对账单",
+          "C": "学校证明",
+          "D": "租赁合同"
+        },
+        "explanation": "银行对账单汇总了账户在特定时期内发生的交易。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-010",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "À quoi sert une carte bancaire ?",
+        "options": {
+          "A": "À imprimer de l'argent",
+          "B": "À ouvrir automatiquement une banque",
+          "C": "À effectuer des paiements et parfois des retraits",
+          "D": "À supprimer les dettes"
+        },
+        "explanation": "Une carte bancaire permet notamment de payer des achats et, selon ses caractéristiques, de retirer de l'argent."
+      },
+      "en": {
+        "question": "What is a bank card used for?",
+        "options": {
+          "A": "Printing money",
+          "B": "Automatically opening a bank",
+          "C": "Making payments and sometimes withdrawals",
+          "D": "Eliminating debts"
+        },
+        "explanation": "A bank card can be used to pay for purchases and, depending on its features, withdraw cash."
+      },
+      "es": {
+        "question": "¿Para qué sirve una tarjeta bancaria?",
+        "options": {
+          "A": "Para imprimir dinero",
+          "B": "Para abrir automáticamente un banco",
+          "C": "Para realizar pagos y, a veces, retirar dinero",
+          "D": "Para eliminar deudas"
+        },
+        "explanation": "Una tarjeta bancaria permite pagar compras y, según sus características, retirar dinero."
+      },
+      "pt": {
+        "question": "Para que serve um cartão bancário?",
+        "options": {
+          "A": "Para imprimir dinheiro",
+          "B": "Para abrir automaticamente um banco",
+          "C": "Para realizar pagamentos e, às vezes, saques",
+          "D": "Para eliminar dívidas"
+        },
+        "explanation": "Um cartão bancário permite pagar compras e, dependendo de suas características, retirar dinheiro."
+      },
+      "ht": {
+        "question": "Pou kisa yon kat labank sèvi?",
+        "options": {
+          "A": "Pou enprime lajan",
+          "B": "Pou ouvri yon bank otomatikman",
+          "C": "Pou fè peman epi pafwa retire lajan",
+          "D": "Pou efase dèt"
+        },
+        "explanation": "Yon kat labank pèmèt moun peye acha yo epi, selon kalite kat la, retire lajan."
+      },
+      "de": {
+        "question": "Wozu dient eine Bankkarte?",
+        "options": {
+          "A": "Zum Drucken von Geld",
+          "B": "Zur automatischen Eröffnung einer Bank",
+          "C": "Zum Bezahlen und teilweise zum Abheben von Geld",
+          "D": "Zum Beseitigen von Schulden"
+        },
+        "explanation": "Mit einer Bankkarte kann man Einkäufe bezahlen und je nach Kartentyp auch Bargeld abheben."
+      },
+      "ar": {
+        "question": "ما استخدام البطاقة المصرفية؟",
+        "options": {
+          "A": "طباعة النقود",
+          "B": "إنشاء بنك تلقائيًا",
+          "C": "إجراء المدفوعات وأحيانًا سحب الأموال",
+          "D": "إلغاء الديون"
+        },
+        "explanation": "تُستخدم البطاقة المصرفية لدفع ثمن المشتريات، وقد تتيح أيضًا سحب النقود حسب نوعها."
+      },
+      "zh-CN": {
+        "question": "银行卡有什么用途？",
+        "options": {
+          "A": "印制货币",
+          "B": "自动开设一家银行",
+          "C": "进行支付，有时也可以取款",
+          "D": "消除债务"
+        },
+        "explanation": "银行卡可以用于购物付款，并且根据卡片功能也可能用于取现金。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-011",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Que signifie effectuer un virement bancaire ?",
+        "options": {
+          "A": "Transférer de l'argent d'un compte vers un autre",
+          "B": "Retirer un passeport",
+          "C": "Créer une nouvelle monnaie nationale",
+          "D": "Annuler tous les paiements"
+        },
+        "explanation": "Un virement bancaire est une opération qui permet de transférer une somme d'argent entre des comptes."
+      },
+      "en": {
+        "question": "What does making a bank transfer mean?",
+        "options": {
+          "A": "Moving money from one account to another",
+          "B": "Withdrawing a passport",
+          "C": "Creating a new national currency",
+          "D": "Canceling all payments"
+        },
+        "explanation": "A bank transfer moves a sum of money between accounts."
+      },
+      "es": {
+        "question": "¿Qué significa realizar una transferencia bancaria?",
+        "options": {
+          "A": "Transferir dinero de una cuenta a otra",
+          "B": "Retirar un pasaporte",
+          "C": "Crear una nueva moneda nacional",
+          "D": "Anular todos los pagos"
+        },
+        "explanation": "Una transferencia bancaria permite mover una cantidad de dinero entre cuentas."
+      },
+      "pt": {
+        "question": "O que significa realizar uma transferência bancária?",
+        "options": {
+          "A": "Transferir dinheiro de uma conta para outra",
+          "B": "Retirar um passaporte",
+          "C": "Criar uma nova moeda nacional",
+          "D": "Cancelar todos os pagamentos"
+        },
+        "explanation": "Uma transferência bancária permite movimentar uma quantia de dinheiro entre contas."
+      },
+      "ht": {
+        "question": "Kisa fè yon transfè labank vle di?",
+        "options": {
+          "A": "Transfere lajan soti nan yon kont pou ale nan yon lòt",
+          "B": "Retire yon paspò",
+          "C": "Kreye yon nouvo lajan nasyonal",
+          "D": "Anile tout peman"
+        },
+        "explanation": "Yon transfè labank pèmèt deplase yon kantite lajan ant de kont."
+      },
+      "de": {
+        "question": "Was bedeutet eine Banküberweisung?",
+        "options": {
+          "A": "Geld von einem Konto auf ein anderes übertragen",
+          "B": "Einen Reisepass abholen",
+          "C": "Eine neue Landeswährung schaffen",
+          "D": "Alle Zahlungen stornieren"
+        },
+        "explanation": "Eine Banküberweisung überträgt einen Geldbetrag zwischen Konten."
+      },
+      "ar": {
+        "question": "ماذا يعني إجراء تحويل مصرفي؟",
+        "options": {
+          "A": "نقل الأموال من حساب إلى آخر",
+          "B": "استلام جواز سفر",
+          "C": "إنشاء عملة وطنية جديدة",
+          "D": "إلغاء جميع المدفوعات"
+        },
+        "explanation": "التحويل المصرفي هو عملية نقل مبلغ من المال بين الحسابات."
+      },
+      "zh-CN": {
+        "question": "银行转账是什么意思？",
+        "options": {
+          "A": "将资金从一个账户转到另一个账户",
+          "B": "领取护照",
+          "C": "创造一种新的国家货币",
+          "D": "取消所有付款"
+        },
+        "explanation": "银行转账是指在不同账户之间转移一笔资金。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-012",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi une banque demande-t-elle généralement des garanties avant certains prêts ?",
+        "options": {
+          "A": "Pour augmenter le nombre de magasins",
+          "B": "Pour remplacer le contrat de travail",
+          "C": "Pour empêcher toute activité économique",
+          "D": "Pour réduire le risque de ne pas être remboursée"
+        },
+        "explanation": "Une garantie peut protéger la banque si l'emprunteur ne rembourse pas le crédit selon les conditions prévues."
+      },
+      "en": {
+        "question": "Why does a bank generally request collateral before certain loans?",
+        "options": {
+          "A": "To increase the number of shops",
+          "B": "To replace an employment contract",
+          "C": "To prevent all economic activity",
+          "D": "To reduce the risk of not being repaid"
+        },
+        "explanation": "Collateral can protect a bank if a borrower fails to repay a loan under the agreed conditions."
+      },
+      "es": {
+        "question": "¿Por qué un banco suele solicitar garantías antes de conceder ciertos préstamos?",
+        "options": {
+          "A": "Para aumentar el número de tiendas",
+          "B": "Para sustituir un contrato de trabajo",
+          "C": "Para impedir toda actividad económica",
+          "D": "Para reducir el riesgo de no recibir el reembolso"
+        },
+        "explanation": "Una garantía puede proteger al banco si el prestatario no devuelve el préstamo según las condiciones acordadas."
+      },
+      "pt": {
+        "question": "Por que um banco geralmente exige garantias antes de conceder certos empréstimos?",
+        "options": {
+          "A": "Para aumentar o número de lojas",
+          "B": "Para substituir um contrato de trabalho",
+          "C": "Para impedir toda atividade econômica",
+          "D": "Para reduzir o risco de não receber o pagamento"
+        },
+        "explanation": "Uma garantia pode proteger o banco se o cliente não pagar o empréstimo conforme as condições acordadas."
+      },
+      "ht": {
+        "question": "Poukisa yon bank konn mande garanti anvan li bay kèk prè?",
+        "options": {
+          "A": "Pou ogmante kantite magazen",
+          "B": "Pou ranplase kontra travay",
+          "C": "Pou anpeche tout aktivite ekonomik",
+          "D": "Pou diminye risk pou li pa jwenn lajan an tounen"
+        },
+        "explanation": "Yon garanti kapab pwoteje bank lan si moun ki prete a pa remèt prè a selon kondisyon yo."
+      },
+      "de": {
+        "question": "Warum verlangt eine Bank vor bestimmten Krediten Sicherheiten?",
+        "options": {
+          "A": "Um die Zahl der Geschäfte zu erhöhen",
+          "B": "Um einen Arbeitsvertrag zu ersetzen",
+          "C": "Um jede wirtschaftliche Tätigkeit zu verhindern",
+          "D": "Um das Risiko eines Zahlungsausfalls zu verringern"
+        },
+        "explanation": "Eine Sicherheit kann die Bank schützen, wenn ein Kreditnehmer den Kredit nicht wie vereinbart zurückzahlt."
+      },
+      "ar": {
+        "question": "لماذا يطلب البنك ضمانات قبل منح بعض القروض؟",
+        "options": {
+          "A": "لزيادة عدد المتاجر",
+          "B": "لاستبدال عقد العمل",
+          "C": "لمنع جميع الأنشطة الاقتصادية",
+          "D": "لتقليل خطر عدم استرداد الأموال"
+        },
+        "explanation": "قد يحمي الضمان البنك إذا لم يسدد المقترض القرض وفق الشروط المتفق عليها."
+      },
+      "zh-CN": {
+        "question": "为什么银行在发放某些贷款前通常要求提供担保？",
+        "options": {
+          "A": "为了增加商店数量",
+          "B": "为了取代劳动合同",
+          "C": "为了阻止所有经济活动",
+          "D": "为了降低无法收回贷款的风险"
+        },
+        "explanation": "如果借款人未按约定偿还贷款，担保可以为银行提供一定保护。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-013",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'un découvert bancaire ?",
+        "options": {
+          "A": "Un compte qui rapporte toujours des bénéfices",
+          "B": "Une situation où le solde du compte devient négatif",
+          "C": "Un dépôt effectué par l'État",
+          "D": "Un compte réservé aux banques centrales"
+        },
+        "explanation": "Un découvert se produit lorsque les dépenses dépassent l'argent disponible sur le compte, selon les conditions autorisées par la banque."
+      },
+      "en": {
+        "question": "What is a bank overdraft?",
+        "options": {
+          "A": "An account that always earns profits",
+          "B": "A situation where an account balance becomes negative",
+          "C": "A deposit made by the government",
+          "D": "An account reserved for central banks"
+        },
+        "explanation": "An overdraft occurs when spending exceeds the available account balance, subject to the bank's terms."
+      },
+      "es": {
+        "question": "¿Qué es un descubierto bancario?",
+        "options": {
+          "A": "Una cuenta que siempre genera beneficios",
+          "B": "Una situación en la que el saldo de la cuenta se vuelve negativo",
+          "C": "Un depósito realizado por el Estado",
+          "D": "Una cuenta reservada a los bancos centrales"
+        },
+        "explanation": "Un descubierto ocurre cuando los gastos superan el dinero disponible en la cuenta, según las condiciones del banco."
+      },
+      "pt": {
+        "question": "O que é um cheque especial ou saldo negativo bancário?",
+        "options": {
+          "A": "Uma conta que sempre gera lucros",
+          "B": "Uma situação em que o saldo da conta fica negativo",
+          "C": "Um depósito feito pelo Estado",
+          "D": "Uma conta reservada aos bancos centrais"
+        },
+        "explanation": "O saldo fica negativo quando as despesas ultrapassam o dinheiro disponível, conforme as condições do banco."
+      },
+      "ht": {
+        "question": "Kisa yon dekouvè labank ye?",
+        "options": {
+          "A": "Yon kont ki toujou fè benefis",
+          "B": "Yon sitiyasyon kote balans kont lan vin negatif",
+          "C": "Yon depo Leta fè",
+          "D": "Yon kont ki rezève pou bank santral"
+        },
+        "explanation": "Dekouvè rive lè depans yo depase lajan ki disponib sou kont lan, selon kondisyon bank lan."
+      },
+      "de": {
+        "question": "Was ist ein Banküberziehungskredit?",
+        "options": {
+          "A": "Ein Konto, das immer Gewinne erzielt",
+          "B": "Eine Situation, in der der Kontostand negativ wird",
+          "C": "Eine staatliche Einzahlung",
+          "D": "Ein Konto nur für Zentralbanken"
+        },
+        "explanation": "Eine Kontoüberziehung entsteht, wenn die Ausgaben das verfügbare Guthaben überschreiten, sofern dies nach den Bankbedingungen zulässig ist."
+      },
+      "ar": {
+        "question": "ما هو السحب على المكشوف؟",
+        "options": {
+          "A": "حساب يحقق أرباحًا دائمًا",
+          "B": "حالة يصبح فيها رصيد الحساب سالبًا",
+          "C": "وديعة تقدمها الدولة",
+          "D": "حساب مخصص للبنوك المركزية"
+        },
+        "explanation": "يحدث السحب على المكشوف عندما تتجاوز النفقات الرصيد المتاح في الحساب وفق شروط البنك."
+      },
+      "zh-CN": {
+        "question": "什么是银行透支？",
+        "options": {
+          "A": "一个总能产生利润的账户",
+          "B": "账户余额变成负数的情况",
+          "C": "政府存入的一笔资金",
+          "D": "专供中央银行使用的账户"
+        },
+        "explanation": "当支出超过账户可用余额时，就可能发生透支，具体取决于银行的相关规定。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-014",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi les banques vérifient-elles la capacité de remboursement d'un emprunteur ?",
+        "options": {
+          "A": "Pour connaître ses loisirs",
+          "B": "Pour choisir son métier",
+          "C": "Pour évaluer le risque lié au prêt",
+          "D": "Pour fixer le prix de ses achats"
+        },
+        "explanation": "La banque examine notamment les revenus et les charges de l'emprunteur afin d'estimer sa capacité à rembourser."
+      },
+      "en": {
+        "question": "Why do banks check a borrower's ability to repay?",
+        "options": {
+          "A": "To learn about their hobbies",
+          "B": "To choose their occupation",
+          "C": "To assess the risk associated with the loan",
+          "D": "To set the price of their purchases"
+        },
+        "explanation": "Banks examine factors such as income and expenses to estimate whether a borrower can repay."
+      },
+      "es": {
+        "question": "¿Por qué los bancos verifican la capacidad de pago de un prestatario?",
+        "options": {
+          "A": "Para conocer sus pasatiempos",
+          "B": "Para elegir su profesión",
+          "C": "Para evaluar el riesgo del préstamo",
+          "D": "Para fijar el precio de sus compras"
+        },
+        "explanation": "El banco examina factores como los ingresos y los gastos para estimar la capacidad de reembolso."
+      },
+      "pt": {
+        "question": "Por que os bancos verificam a capacidade de pagamento de um tomador de empréstimo?",
+        "options": {
+          "A": "Para conhecer seus passatempos",
+          "B": "Para escolher sua profissão",
+          "C": "Para avaliar o risco do empréstimo",
+          "D": "Para definir o preço de suas compras"
+        },
+        "explanation": "O banco analisa fatores como renda e despesas para estimar a capacidade de pagamento."
+      },
+      "ht": {
+        "question": "Poukisa bank yo verifye kapasite yon moun pou remèt prè?",
+        "options": {
+          "A": "Pou konnen aktivite li renmen",
+          "B": "Pou chwazi metye li",
+          "C": "Pou evalye risk prè a",
+          "D": "Pou fikse pri acha li yo"
+        },
+        "explanation": "Bank lan egzamine revni ak depans moun nan pou evalye si li kapab remèt prè a."
+      },
+      "de": {
+        "question": "Warum prüfen Banken die Rückzahlungsfähigkeit eines Kreditnehmers?",
+        "options": {
+          "A": "Um seine Hobbys kennenzulernen",
+          "B": "Um seinen Beruf auszuwählen",
+          "C": "Um das Kreditrisiko einzuschätzen",
+          "D": "Um die Preise seiner Einkäufe festzulegen"
+        },
+        "explanation": "Die Bank prüft unter anderem Einkommen und Ausgaben, um die Rückzahlungsfähigkeit einzuschätzen."
+      },
+      "ar": {
+        "question": "لماذا تتحقق البنوك من قدرة المقترض على السداد؟",
+        "options": {
+          "A": "لمعرفة هواياته",
+          "B": "لاختيار مهنته",
+          "C": "لتقييم مخاطر القرض",
+          "D": "لتحديد أسعار مشترياته"
+        },
+        "explanation": "يدرس البنك الدخل والنفقات وعوامل أخرى لتقدير قدرة المقترض على السداد."
+      },
+      "zh-CN": {
+        "question": "银行为什么要检查借款人的还款能力？",
+        "options": {
+          "A": "为了了解其兴趣爱好",
+          "B": "为了替其选择职业",
+          "C": "为了评估贷款风险",
+          "D": "为了确定其购物价格"
+        },
+        "explanation": "银行会查看收入和支出等因素，以评估借款人是否有能力偿还贷款。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-015",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'une banque en ligne ?",
+        "options": {
+          "A": "Une banque dont les services sont principalement accessibles par Internet",
+          "B": "Une banque qui fonctionne uniquement avec des pièces",
+          "C": "Une banque qui ne possède aucun compte",
+          "D": "Une banque réservée aux entreprises agricoles"
+        },
+        "explanation": "Une banque en ligne propose généralement ses services à distance grâce à un site Internet ou une application."
+      },
+      "en": {
+        "question": "What is an online bank?",
+        "options": {
+          "A": "A bank whose services are mainly accessed through the Internet",
+          "B": "A bank that operates only with coins",
+          "C": "A bank that has no accounts",
+          "D": "A bank reserved for agricultural businesses"
+        },
+        "explanation": "An online bank generally provides services remotely through a website or an application."
+      },
+      "es": {
+        "question": "¿Qué es un banco en línea?",
+        "options": {
+          "A": "Un banco cuyos servicios se utilizan principalmente por Internet",
+          "B": "Un banco que funciona únicamente con monedas",
+          "C": "Un banco que no tiene cuentas",
+          "D": "Un banco reservado a empresas agrícolas"
+        },
+        "explanation": "Un banco en línea suele ofrecer sus servicios a distancia mediante un sitio web o una aplicación."
+      },
+      "pt": {
+        "question": "O que é um banco digital ou banco on-line?",
+        "options": {
+          "A": "Um banco cujos serviços são acessados principalmente pela Internet",
+          "B": "Um banco que funciona apenas com moedas",
+          "C": "Um banco que não possui contas",
+          "D": "Um banco reservado a empresas agrícolas"
+        },
+        "explanation": "Um banco on-line geralmente oferece serviços à distância por meio de um site ou aplicativo."
+      },
+      "ht": {
+        "question": "Kisa yon bank sou entènèt ye?",
+        "options": {
+          "A": "Yon bank moun jwenn sèvis li sitou atravè entènèt",
+          "B": "Yon bank ki sèvi sèlman ak pyès monnen",
+          "C": "Yon bank ki pa gen okenn kont",
+          "D": "Yon bank ki rezève pou antrepriz agrikòl"
+        },
+        "explanation": "Yon bank sou entènèt bay sèvis li a distans atravè yon sit entènèt oswa yon aplikasyon."
+      },
+      "de": {
+        "question": "Was ist eine Onlinebank?",
+        "options": {
+          "A": "Eine Bank, deren Dienstleistungen hauptsächlich über das Internet genutzt werden",
+          "B": "Eine Bank, die nur mit Münzen arbeitet",
+          "C": "Eine Bank ohne Konten",
+          "D": "Eine Bank nur für Landwirtschaftsbetriebe"
+        },
+        "explanation": "Eine Onlinebank bietet ihre Dienstleistungen normalerweise über eine Website oder eine App aus der Ferne an."
+      },
+      "ar": {
+        "question": "ما هو البنك الإلكتروني؟",
+        "options": {
+          "A": "بنك تُستخدم خدماته أساسًا عبر الإنترنت",
+          "B": "بنك يعمل بالعملات المعدنية فقط",
+          "C": "بنك لا يملك أي حسابات",
+          "D": "بنك مخصص للشركات الزراعية"
+        },
+        "explanation": "يقدم البنك الإلكتروني خدماته عادةً عن بُعد من خلال موقع إلكتروني أو تطبيق."
+      },
+      "zh-CN": {
+        "question": "什么是网上银行？",
+        "options": {
+          "A": "主要通过互联网提供服务的银行",
+          "B": "只使用硬币运营的银行",
+          "C": "没有任何账户的银行",
+          "D": "专门服务农业企业的银行"
+        },
+        "explanation": "网上银行通常通过网站或应用程序远程提供银行服务。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-016",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Que désigne la liquidité d'une banque ?",
+        "options": {
+          "A": "Le nombre de ses employés",
+          "B": "La taille de son bâtiment",
+          "C": "La quantité de publicité qu'elle réalise",
+          "D": "Sa capacité à disposer de fonds pour honorer ses paiements"
+        },
+        "explanation": "La liquidité bancaire concerne la capacité d'une banque à disposer de ressources rapidement mobilisables pour faire face à ses obligations."
+      },
+      "en": {
+        "question": "What does a bank's liquidity refer to?",
+        "options": {
+          "A": "The number of its employees",
+          "B": "The size of its building",
+          "C": "The amount of advertising it does",
+          "D": "Its ability to have funds available to meet payments"
+        },
+        "explanation": "Bank liquidity concerns the ability to access funds quickly to meet financial obligations."
+      },
+      "es": {
+        "question": "¿A qué se refiere la liquidez de un banco?",
+        "options": {
+          "A": "Al número de empleados",
+          "B": "Al tamaño del edificio",
+          "C": "A la cantidad de publicidad que realiza",
+          "D": "A su capacidad para disponer de fondos y cumplir sus pagos"
+        },
+        "explanation": "La liquidez bancaria se refiere a la capacidad de disponer rápidamente de recursos para cumplir las obligaciones."
+      },
+      "pt": {
+        "question": "O que significa a liquidez de um banco?",
+        "options": {
+          "A": "O número de funcionários",
+          "B": "O tamanho do edifício",
+          "C": "A quantidade de publicidade realizada",
+          "D": "A capacidade de dispor de fundos para cumprir seus pagamentos"
+        },
+        "explanation": "A liquidez bancária diz respeito à capacidade de obter recursos rapidamente para cumprir obrigações financeiras."
+      },
+      "ht": {
+        "question": "Kisa likidite yon bank vle di?",
+        "options": {
+          "A": "Kantite anplwaye li genyen",
+          "B": "Gwosè bilding li",
+          "C": "Kantite piblisite li fè",
+          "D": "Kapasite li pou gen lajan disponib pou fè peman li dwe fè"
+        },
+        "explanation": "Likidite bank lan konsène kapasite li pou jwenn resous rapidman pou respekte obligasyon finansye li."
+      },
+      "de": {
+        "question": "Was bedeutet die Liquidität einer Bank?",
+        "options": {
+          "A": "Die Anzahl ihrer Beschäftigten",
+          "B": "Die Größe ihres Gebäudes",
+          "C": "Die Menge ihrer Werbung",
+          "D": "Ihre Fähigkeit, Mittel für fällige Zahlungen bereitzustellen"
+        },
+        "explanation": "Die Liquidität einer Bank beschreibt ihre Fähigkeit, schnell verfügbare Mittel zur Erfüllung ihrer Verpflichtungen zu haben."
+      },
+      "ar": {
+        "question": "ماذا تعني سيولة البنك؟",
+        "options": {
+          "A": "عدد موظفيه",
+          "B": "حجم مبناه",
+          "C": "كمية الإعلانات التي ينشرها",
+          "D": "قدرته على توفير الأموال اللازمة للوفاء بالمدفوعات"
+        },
+        "explanation": "تشير السيولة المصرفية إلى قدرة البنك على توفير الأموال بسرعة للوفاء بالتزاماته."
+      },
+      "zh-CN": {
+        "question": "银行的流动性指什么？",
+        "options": {
+          "A": "员工数量",
+          "B": "建筑物的大小",
+          "C": "广告投放数量",
+          "D": "拥有可用资金以履行付款义务的能力"
+        },
+        "explanation": "银行流动性是指银行能够及时获得资金并履行其财务义务的能力。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-017",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi les banques conservent-elles des réserves financières ?",
+        "options": {
+          "A": "Pour éviter de servir leurs clients",
+          "B": "Pour faire face aux retraits et à certaines obligations",
+          "C": "Pour remplacer toutes les cartes bancaires",
+          "D": "Pour supprimer les comptes d'épargne"
+        },
+        "explanation": "Les réserves contribuent à permettre aux banques de répondre aux demandes de retrait et à certaines obligations financières."
+      },
+      "en": {
+        "question": "Why do banks maintain financial reserves?",
+        "options": {
+          "A": "To avoid serving customers",
+          "B": "To meet withdrawals and certain obligations",
+          "C": "To replace all bank cards",
+          "D": "To eliminate savings accounts"
+        },
+        "explanation": "Reserves help banks respond to withdrawal requests and meet certain financial obligations."
+      },
+      "es": {
+        "question": "¿Por qué los bancos mantienen reservas financieras?",
+        "options": {
+          "A": "Para evitar atender a sus clientes",
+          "B": "Para hacer frente a los retiros y a ciertas obligaciones",
+          "C": "Para sustituir todas las tarjetas bancarias",
+          "D": "Para eliminar las cuentas de ahorro"
+        },
+        "explanation": "Las reservas ayudan a los bancos a responder a las solicitudes de retiro y cumplir ciertas obligaciones financieras."
+      },
+      "pt": {
+        "question": "Por que os bancos mantêm reservas financeiras?",
+        "options": {
+          "A": "Para evitar atender seus clientes",
+          "B": "Para atender saques e cumprir certas obrigações",
+          "C": "Para substituir todos os cartões bancários",
+          "D": "Para eliminar contas de poupança"
+        },
+        "explanation": "As reservas ajudam os bancos a atender pedidos de saque e cumprir determinadas obrigações financeiras."
+      },
+      "ht": {
+        "question": "Poukisa bank yo kenbe rezèv finansye?",
+        "options": {
+          "A": "Pou evite sèvi kliyan yo",
+          "B": "Pou reponn ak demann retrè epi respekte kèk obligasyon",
+          "C": "Pou ranplase tout kat labank",
+          "D": "Pou elimine kont epay"
+        },
+        "explanation": "Rezèv yo ede bank yo reponn ak demann retrè epi respekte kèk obligasyon finansye."
+      },
+      "de": {
+        "question": "Warum halten Banken finanzielle Reserven?",
+        "options": {
+          "A": "Um ihre Kunden nicht bedienen zu müssen",
+          "B": "Um Abhebungen und bestimmte Verpflichtungen erfüllen zu können",
+          "C": "Um alle Bankkarten zu ersetzen",
+          "D": "Um Sparkonten abzuschaffen"
+        },
+        "explanation": "Reserven helfen Banken, Abhebungen zu ermöglichen und bestimmten finanziellen Verpflichtungen nachzukommen."
+      },
+      "ar": {
+        "question": "لماذا تحتفظ البنوك باحتياطيات مالية؟",
+        "options": {
+          "A": "لتجنب خدمة العملاء",
+          "B": "لتلبية طلبات السحب والوفاء ببعض الالتزامات",
+          "C": "لاستبدال جميع البطاقات المصرفية",
+          "D": "لإلغاء حسابات التوفير"
+        },
+        "explanation": "تساعد الاحتياطيات البنوك على تلبية طلبات السحب والوفاء ببعض الالتزامات المالية."
+      },
+      "zh-CN": {
+        "question": "银行为什么要保留金融储备？",
+        "options": {
+          "A": "为了避免为客户提供服务",
+          "B": "为了应对取款需求并履行某些义务",
+          "C": "为了更换所有银行卡",
+          "D": "为了取消储蓄账户"
+        },
+        "explanation": "储备资金有助于银行满足客户取款需求并履行某些财务义务。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-018",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'une commission bancaire ?",
+        "options": {
+          "A": "Un salaire versé par l'État",
+          "B": "Une somme offerte gratuitement au client",
+          "C": "Des frais facturés par une banque pour certains services",
+          "D": "Une taxe sur les produits alimentaires"
+        },
+        "explanation": "Une commission bancaire est un frais que la banque peut facturer pour un service ou une opération."
+      },
+      "en": {
+        "question": "What is a bank fee?",
+        "options": {
+          "A": "A salary paid by the government",
+          "B": "Money given to a customer for free",
+          "C": "A charge imposed by a bank for certain services",
+          "D": "A tax on food products"
+        },
+        "explanation": "A bank fee is a charge a bank may apply for a service or transaction."
+      },
+      "es": {
+        "question": "¿Qué es una comisión bancaria?",
+        "options": {
+          "A": "Un salario pagado por el Estado",
+          "B": "Una cantidad ofrecida gratuitamente al cliente",
+          "C": "Un cargo que cobra el banco por ciertos servicios",
+          "D": "Un impuesto sobre los alimentos"
+        },
+        "explanation": "Una comisión bancaria es un cargo que el banco puede cobrar por un servicio u operación."
+      },
+      "pt": {
+        "question": "O que é uma tarifa bancária?",
+        "options": {
+          "A": "Um salário pago pelo Estado",
+          "B": "Uma quantia oferecida gratuitamente ao cliente",
+          "C": "Uma cobrança feita pelo banco por determinados serviços",
+          "D": "Um imposto sobre alimentos"
+        },
+        "explanation": "Uma tarifa bancária é um valor que o banco pode cobrar por um serviço ou operação."
+      },
+      "ht": {
+        "question": "Kisa yon frè labank ye?",
+        "options": {
+          "A": "Yon salè Leta peye",
+          "B": "Yon lajan yo bay kliyan an gratis",
+          "C": "Yon frè bank lan mande pou kèk sèvis",
+          "D": "Yon taks sou manje"
+        },
+        "explanation": "Yon frè labank se lajan bank lan kapab mande pou yon sèvis oswa yon operasyon."
+      },
+      "de": {
+        "question": "Was ist eine Bankgebühr?",
+        "options": {
+          "A": "Ein vom Staat gezahltes Gehalt",
+          "B": "Ein kostenloses Geschenk an den Kunden",
+          "C": "Ein Entgelt, das eine Bank für bestimmte Dienstleistungen verlangt",
+          "D": "Eine Steuer auf Lebensmittel"
+        },
+        "explanation": "Eine Bankgebühr ist ein Betrag, den eine Bank für eine Dienstleistung oder Transaktion berechnen kann."
+      },
+      "ar": {
+        "question": "ما هي الرسوم المصرفية؟",
+        "options": {
+          "A": "راتب تدفعه الدولة",
+          "B": "مبلغ يُمنح للعميل مجانًا",
+          "C": "مبلغ يفرضه البنك مقابل بعض الخدمات",
+          "D": "ضريبة على المنتجات الغذائية"
+        },
+        "explanation": "الرسوم المصرفية هي مبالغ قد يفرضها البنك مقابل خدمة أو معاملة معينة."
+      },
+      "zh-CN": {
+        "question": "什么是银行手续费？",
+        "options": {
+          "A": "政府支付的工资",
+          "B": "免费赠送给客户的钱",
+          "C": "银行为某些服务收取的费用",
+          "D": "食品税"
+        },
+        "explanation": "银行手续费是银行可能因提供某项服务或办理某笔交易而收取的费用。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-019",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel est l'objectif de l'assurance des dépôts lorsqu'elle existe dans un pays ?",
+        "options": {
+          "A": "Protéger les déposants dans certaines limites si une banque fait faillite",
+          "B": "Garantir tous les bénéfices des clients",
+          "C": "Empêcher les banques d'accorder des crédits",
+          "D": "Rembourser automatiquement tous les achats"
+        },
+        "explanation": "Un système de garantie des dépôts protège les déposants éligibles jusqu'à une limite prévue par les règles du pays."
+      },
+      "en": {
+        "question": "What is the purpose of deposit insurance where it exists?",
+        "options": {
+          "A": "To protect depositors up to certain limits if a bank fails",
+          "B": "To guarantee all customer profits",
+          "C": "To prevent banks from granting loans",
+          "D": "To automatically refund all purchases"
+        },
+        "explanation": "A deposit guarantee scheme protects eligible depositors up to a limit set by the country's rules."
+      },
+      "es": {
+        "question": "¿Cuál es el objetivo del seguro de depósitos cuando existe en un país?",
+        "options": {
+          "A": "Proteger a los depositantes hasta ciertos límites si un banco quiebra",
+          "B": "Garantizar todas las ganancias de los clientes",
+          "C": "Impedir que los bancos concedan créditos",
+          "D": "Reembolsar automáticamente todas las compras"
+        },
+        "explanation": "Un sistema de garantía de depósitos protege a los depositantes elegibles hasta el límite establecido por las normas del país."
+      },
+      "pt": {
+        "question": "Qual é o objetivo da garantia de depósitos quando existe em um país?",
+        "options": {
+          "A": "Proteger os depositantes até certos limites se um banco falir",
+          "B": "Garantir todos os lucros dos clientes",
+          "C": "Impedir que os bancos concedam empréstimos",
+          "D": "Reembolsar automaticamente todas as compras"
+        },
+        "explanation": "Um sistema de garantia de depósitos protege os depositantes elegíveis até o limite definido pelas regras do país."
+      },
+      "ht": {
+        "question": "Ki objektif garanti depo genyen lè yon peyi gen sistèm sa a?",
+        "options": {
+          "A": "Pwoteje moun ki depoze lajan, nan kèk limit, si yon bank fè fayit",
+          "B": "Garanti tout pwofi kliyan yo",
+          "C": "Anpeche bank yo bay prè",
+          "D": "Ranbouse tout acha otomatikman"
+        },
+        "explanation": "Yon sistèm garanti depo pwoteje moun ki kalifye yo jiska limit lwa peyi a fikse."
+      },
+      "de": {
+        "question": "Welchen Zweck hat eine Einlagensicherung, sofern sie in einem Land besteht?",
+        "options": {
+          "A": "Einleger bis zu bestimmten Grenzen zu schützen, wenn eine Bank ausfällt",
+          "B": "Alle Gewinne der Kunden zu garantieren",
+          "C": "Banken daran zu hindern, Kredite zu vergeben",
+          "D": "Alle Einkäufe automatisch zu erstatten"
+        },
+        "explanation": "Ein Einlagensicherungssystem schützt berechtigte Einleger bis zu einer durch die nationalen Regeln festgelegten Grenze."
+      },
+      "ar": {
+        "question": "ما هدف ضمان الودائع عندما يكون موجودًا في الدولة؟",
+        "options": {
+          "A": "حماية المودعين ضمن حدود معينة إذا أفلس البنك",
+          "B": "ضمان جميع أرباح العملاء",
+          "C": "منع البنوك من تقديم القروض",
+          "D": "استرداد جميع المشتريات تلقائيًا"
+        },
+        "explanation": "يحمي نظام ضمان الودائع المودعين المؤهلين حتى حد تحدده قوانين الدولة."
+      },
+      "zh-CN": {
+        "question": "如果一个国家设有存款保险制度，它的目的是什么？",
+        "options": {
+          "A": "银行倒闭时在一定限额内保护存款人",
+          "B": "保证客户获得所有利润",
+          "C": "阻止银行发放贷款",
+          "D": "自动退还所有购物款项"
+        },
+        "explanation": "存款保障制度会按照国家规定的限额保护符合条件的存款人。"
+      }
+    }
+  },
+  {
+    "id": "ECO-006-020",
+    "categoryId": "economy",
+    "seriesId": "ECO-006",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi la confiance du public est-elle importante pour le système bancaire ?",
+        "options": {
+          "A": "Parce qu'elle permet aux banques de fixer les lois",
+          "B": "Parce qu'elle rend les crédits inutiles",
+          "C": "Parce qu'elle supprime tous les risques financiers",
+          "D": "Parce qu'elle encourage les dépôts et l'utilisation des services bancaires"
+        },
+        "explanation": "La confiance favorise l'utilisation des banques par le public et contribue au bon fonctionnement du système financier."
+      },
+      "en": {
+        "question": "Why is public trust important for the banking system?",
+        "options": {
+          "A": "Because it allows banks to make laws",
+          "B": "Because it makes loans unnecessary",
+          "C": "Because it eliminates all financial risks",
+          "D": "Because it encourages deposits and the use of banking services"
+        },
+        "explanation": "Public trust encourages people to use banks and supports the functioning of the financial system."
+      },
+      "es": {
+        "question": "¿Por qué es importante la confianza del público para el sistema bancario?",
+        "options": {
+          "A": "Porque permite a los bancos crear leyes",
+          "B": "Porque hace innecesarios los créditos",
+          "C": "Porque elimina todos los riesgos financieros",
+          "D": "Porque fomenta los depósitos y el uso de los servicios bancarios"
+        },
+        "explanation": "La confianza anima al público a utilizar los bancos y contribuye al buen funcionamiento del sistema financiero."
+      },
+      "pt": {
+        "question": "Por que a confiança do público é importante para o sistema bancário?",
+        "options": {
+          "A": "Porque permite que os bancos criem leis",
+          "B": "Porque torna os empréstimos desnecessários",
+          "C": "Porque elimina todos os riscos financeiros",
+          "D": "Porque incentiva os depósitos e o uso dos serviços bancários"
+        },
+        "explanation": "A confiança incentiva o público a utilizar os bancos e contribui para o bom funcionamento do sistema financeiro."
+      },
+      "ht": {
+        "question": "Poukisa konfyans piblik la enpòtan pou sistèm bankè a?",
+        "options": {
+          "A": "Paske li pèmèt bank yo fè lwa",
+          "B": "Paske li fè prè vin pa nesesè",
+          "C": "Paske li elimine tout risk finansye",
+          "D": "Paske li ankouraje moun depoze lajan epi itilize sèvis bank yo"
+        },
+        "explanation": "Konfyans piblik la ankouraje moun itilize bank yo epi li ede sistèm finansye a fonksyone byen."
+      },
+      "de": {
+        "question": "Warum ist das Vertrauen der Öffentlichkeit für das Bankensystem wichtig?",
+        "options": {
+          "A": "Weil es Banken erlaubt, Gesetze zu erlassen",
+          "B": "Weil es Kredite überflüssig macht",
+          "C": "Weil es alle finanziellen Risiken beseitigt",
+          "D": "Weil es Einlagen und die Nutzung von Bankdienstleistungen fördert"
+        },
+        "explanation": "Vertrauen fördert die Nutzung von Banken durch die Bevölkerung und unterstützt das Funktionieren des Finanzsystems."
+      },
+      "ar": {
+        "question": "لماذا تُعد ثقة الجمهور مهمة للنظام المصرفي؟",
+        "options": {
+          "A": "لأنها تسمح للبنوك بوضع القوانين",
+          "B": "لأنها تجعل القروض غير ضرورية",
+          "C": "لأنها تلغي جميع المخاطر المالية",
+          "D": "لأنها تشجع على إيداع الأموال واستخدام الخدمات المصرفية"
+        },
+        "explanation": "تشجع الثقة الجمهور على استخدام البنوك وتساهم في حسن عمل النظام المالي."
+      },
+      "zh-CN": {
+        "question": "为什么公众信任对银行体系很重要？",
+        "options": {
+          "A": "因为它允许银行制定法律",
+          "B": "因为它使贷款变得没有必要",
+          "C": "因为它消除了所有金融风险",
+          "D": "因为它鼓励存款并促进银行服务的使用"
+        },
+        "explanation": "公众信任能够鼓励人们使用银行，并有助于金融体系正常运作。"
+      }
+    }
+  }
+]

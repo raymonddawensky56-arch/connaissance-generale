@@ -1,0 +1,1496 @@
+{
+  "id": "ECO-007",
+  "category": "economie",
+  "title": {
+    "fr": "L'épargne et les investissements",
+    "en": "Saving and Investments",
+    "es": "El ahorro y las inversiones",
+    "pt": "A poupança e os investimentos",
+    "ht": "Epay ak envestisman",
+    "de": "Sparen und Investitionen",
+    "ar": "الادخار والاستثمارات",
+    "zh-CN": "储蓄与投资"
+  },
+  "questions": [
+    {
+      "id": "ECO-007-001",
+      "question": {
+        "fr": "Qu'est-ce que l'épargne ?",
+        "en": "What is saving?",
+        "es": "¿Qué es el ahorro?",
+        "pt": "O que é poupança?",
+        "ht": "Kisa epay ye?",
+        "de": "Was ist Sparen?",
+        "ar": "ما هو الادخار؟",
+        "zh-CN": "什么是储蓄？"
+      },
+      "options": {
+        "fr": [
+          "L'argent mis de côté pour une utilisation future",
+          "L'argent dépensé immédiatement",
+          "Un prêt bancaire",
+          "Un impôt"
+        ],
+        "en": [
+          "Money set aside for future use",
+          "Money spent immediately",
+          "A bank loan",
+          "A tax"
+        ],
+        "es": [
+          "Dinero reservado para usarlo en el futuro",
+          "Dinero gastado inmediatamente",
+          "Un préstamo bancario",
+          "Un impuesto"
+        ],
+        "pt": [
+          "Dinheiro reservado para uso futuro",
+          "Dinheiro gasto imediatamente",
+          "Um empréstimo bancário",
+          "Um imposto"
+        ],
+        "ht": [
+          "Lajan yo mete sou kote pou itilize pita",
+          "Lajan yo depanse touswit",
+          "Yon prè labank",
+          "Yon taks"
+        ],
+        "de": [
+          "Geld, das für die Zukunft zurückgelegt wird",
+          "Sofort ausgegebenes Geld",
+          "Ein Bankkredit",
+          "Eine Steuer"
+        ],
+        "ar": [
+          "المال الذي يتم الاحتفاظ به لاستخدامه مستقبلًا",
+          "المال الذي يُنفق فورًا",
+          "قرض مصرفي",
+          "ضريبة"
+        ],
+        "zh-CN": [
+          "为将来使用而存起来的钱",
+          "立即花掉的钱",
+          "银行贷款",
+          "税款"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'épargne est la partie du revenu qui n'est pas consommée et qui est conservée pour plus tard.",
+        "en": "Saving is the part of income that is not spent and is kept for later.",
+        "es": "El ahorro es la parte de los ingresos que no se gasta y se guarda para más adelante.",
+        "pt": "A poupança é a parte da renda que não é gasta e fica reservada para o futuro.",
+        "ht": "Epay se pati nan revni yon moun pa depanse epi li konsève pou pita.",
+        "de": "Sparen ist der Teil des Einkommens, der nicht ausgegeben, sondern für später aufbewahrt wird.",
+        "ar": "الادخار هو الجزء من الدخل الذي لا يُنفق بل يُحتفظ به للمستقبل.",
+        "zh-CN": "储蓄是收入中没有被消费、而是留到以后使用的部分。"
+      }
+    },
+    {
+      "id": "ECO-007-002",
+      "question": {
+        "fr": "Quel est l'un des principaux objectifs de l'épargne ?",
+        "en": "What is one of the main purposes of saving?",
+        "es": "¿Cuál es uno de los principales objetivos del ahorro?",
+        "pt": "Qual é um dos principais objetivos da poupança?",
+        "ht": "Ki youn nan prensipal objektif epay la?",
+        "de": "Was ist ein Hauptziel des Sparens?",
+        "ar": "ما أحد الأهداف الرئيسية للادخار؟",
+        "zh-CN": "储蓄的主要目的之一是什么？"
+      },
+      "options": {
+        "fr": [
+          "Préparer les dépenses futures",
+          "Augmenter automatiquement les impôts",
+          "Éliminer tous les besoins",
+          "Éviter tout travail"
+        ],
+        "en": [
+          "Preparing for future expenses",
+          "Automatically increasing taxes",
+          "Eliminating all needs",
+          "Avoiding all work"
+        ],
+        "es": [
+          "Prepararse para gastos futuros",
+          "Aumentar automáticamente los impuestos",
+          "Eliminar todas las necesidades",
+          "Evitar todo trabajo"
+        ],
+        "pt": [
+          "Preparar-se para despesas futuras",
+          "Aumentar automaticamente os impostos",
+          "Eliminar todas as necessidades",
+          "Evitar todo trabalho"
+        ],
+        "ht": [
+          "Prepare pou depans nan lavni",
+          "Ogmante taks otomatikman",
+          "Elimine tout bezwen",
+          "Evite tout travay"
+        ],
+        "de": [
+          "Zukünftige Ausgaben vorbereiten",
+          "Steuern automatisch erhöhen",
+          "Alle Bedürfnisse beseitigen",
+          "Jede Arbeit vermeiden"
+        ],
+        "ar": [
+          "الاستعداد للنفقات المستقبلية",
+          "زيادة الضرائب تلقائيًا",
+          "إلغاء جميع الاحتياجات",
+          "تجنب العمل تمامًا"
+        ],
+        "zh-CN": [
+          "为未来的支出做准备",
+          "自动增加税收",
+          "消除所有需求",
+          "避免一切工作"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Épargner permet de préparer des achats importants et de faire face à des dépenses imprévues.",
+        "en": "Saving helps prepare for major purchases and unexpected expenses.",
+        "es": "Ahorrar permite prepararse para compras importantes y gastos imprevistos.",
+        "pt": "Poupar ajuda a preparar compras importantes e enfrentar despesas inesperadas.",
+        "ht": "Epay ede moun prepare pou gwo acha ak depans yo pa t prevwa.",
+        "de": "Sparen hilft, größere Anschaffungen und unerwartete Ausgaben vorzubereiten.",
+        "ar": "يساعد الادخار على الاستعداد للمشتريات الكبيرة والنفقات غير المتوقعة.",
+        "zh-CN": "储蓄有助于为大额购买和意外支出做好准备。"
+      }
+    },
+    {
+      "id": "ECO-007-003",
+      "question": {
+        "fr": "Qu'est-ce qu'un investissement ?",
+        "en": "What is an investment?",
+        "es": "¿Qué es una inversión?",
+        "pt": "O que é um investimento?",
+        "ht": "Kisa yon envestisman ye?",
+        "de": "Was ist eine Investition?",
+        "ar": "ما هو الاستثمار؟",
+        "zh-CN": "什么是投资？"
+      },
+      "options": {
+        "fr": [
+          "L'utilisation de ressources dans l'espoir d'obtenir un avantage futur",
+          "Une dépense sans aucun objectif",
+          "Le paiement d'une facture",
+          "Le retrait de tout son argent"
+        ],
+        "en": [
+          "Using resources in the hope of gaining a future benefit",
+          "Spending without any purpose",
+          "Paying a bill",
+          "Withdrawing all one's money"
+        ],
+        "es": [
+          "Usar recursos con la esperanza de obtener un beneficio futuro",
+          "Gastar sin ningún objetivo",
+          "Pagar una factura",
+          "Retirar todo el dinero"
+        ],
+        "pt": [
+          "Usar recursos esperando obter um benefício futuro",
+          "Gastar sem objetivo",
+          "Pagar uma conta",
+          "Retirar todo o dinheiro"
+        ],
+        "ht": [
+          "Itilize resous avèk espwa pou jwenn yon avantaj nan lavni",
+          "Depanse san okenn objektif",
+          "Peye yon bòdwo",
+          "Retire tout lajan"
+        ],
+        "de": [
+          "Ressourcen einsetzen, um einen zukünftigen Vorteil zu erzielen",
+          "Geld ohne Ziel ausgeben",
+          "Eine Rechnung bezahlen",
+          "Das gesamte Geld abheben"
+        ],
+        "ar": [
+          "استخدام الموارد على أمل تحقيق منفعة مستقبلية",
+          "الإنفاق دون هدف",
+          "دفع فاتورة",
+          "سحب كل الأموال"
+        ],
+        "zh-CN": [
+          "投入资源，希望在未来获得收益",
+          "毫无目的地花钱",
+          "支付账单",
+          "取出所有的钱"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un investissement consiste à engager des ressources aujourd'hui dans l'espoir d'obtenir des bénéfices ou des résultats futurs.",
+        "en": "An investment uses resources today in the hope of gaining future benefits or results.",
+        "es": "Una inversión utiliza recursos hoy con la esperanza de obtener beneficios o resultados futuros.",
+        "pt": "Um investimento utiliza recursos hoje na expectativa de obter benefícios ou resultados futuros.",
+        "ht": "Envestisman se mete resous jodi a avèk espwa pou jwenn benefis oswa rezilta pita.",
+        "de": "Bei einer Investition werden heute Ressourcen eingesetzt, um künftig Vorteile oder Erträge zu erzielen.",
+        "ar": "يتضمن الاستثمار استخدام الموارد اليوم على أمل تحقيق فوائد أو نتائج مستقبلية.",
+        "zh-CN": "投资是今天投入资源，希望未来获得收益或成果。"
+      }
+    },
+    {
+      "id": "ECO-007-004",
+      "question": {
+        "fr": "Quel établissement permet généralement d'ouvrir un compte d'épargne ?",
+        "en": "Which institution generally allows people to open a savings account?",
+        "es": "¿Qué institución permite generalmente abrir una cuenta de ahorro?",
+        "pt": "Qual instituição geralmente permite abrir uma conta poupança?",
+        "ht": "Ki enstitisyon ki pèmèt moun ouvri yon kont epay an jeneral?",
+        "de": "Bei welcher Einrichtung kann man normalerweise ein Sparkonto eröffnen?",
+        "ar": "ما المؤسسة التي تسمح عادة بفتح حساب ادخار؟",
+        "zh-CN": "通常在哪种机构可以开设储蓄账户？"
+      },
+      "options": {
+        "fr": [
+          "Une banque",
+          "Un cinéma",
+          "Un restaurant",
+          "Une école primaire"
+        ],
+        "en": [
+          "A bank",
+          "A cinema",
+          "A restaurant",
+          "An elementary school"
+        ],
+        "es": [
+          "Un banco",
+          "Un cine",
+          "Un restaurante",
+          "Una escuela primaria"
+        ],
+        "pt": [
+          "Um banco",
+          "Um cinema",
+          "Um restaurante",
+          "Uma escola primária"
+        ],
+        "ht": [
+          "Yon bank",
+          "Yon sinema",
+          "Yon restoran",
+          "Yon lekòl primè"
+        ],
+        "de": [
+          "Eine Bank",
+          "Ein Kino",
+          "Ein Restaurant",
+          "Eine Grundschule"
+        ],
+        "ar": [
+          "بنك",
+          "دار سينما",
+          "مطعم",
+          "مدرسة ابتدائية"
+        ],
+        "zh-CN": [
+          "银行",
+          "电影院",
+          "餐馆",
+          "小学"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les banques proposent généralement des comptes d'épargne pour conserver de l'argent et, selon les conditions, recevoir des intérêts.",
+        "en": "Banks generally offer savings accounts to keep money and, depending on the terms, earn interest.",
+        "es": "Los bancos suelen ofrecer cuentas de ahorro para guardar dinero y, según las condiciones, recibir intereses.",
+        "pt": "Os bancos geralmente oferecem contas poupança para guardar dinheiro e, conforme as condições, receber juros.",
+        "ht": "Bank yo souvan ofri kont epay pou konsève lajan epi, selon kondisyon yo, touche enterè.",
+        "de": "Banken bieten Sparkonten an, auf denen Geld aufbewahrt wird und je nach Bedingungen Zinsen entstehen können.",
+        "ar": "تقدم البنوك عادة حسابات ادخار لحفظ الأموال وقد تمنح فوائد وفقًا للشروط.",
+        "zh-CN": "银行通常提供储蓄账户，用于存钱，并可能根据账户条件支付利息。"
+      }
+    },
+    {
+      "id": "ECO-007-005",
+      "question": {
+        "fr": "Que signifie le mot intérêt dans le domaine de l'épargne ?",
+        "en": "What does interest mean in saving?",
+        "es": "¿Qué significa el interés en el ahorro?",
+        "pt": "O que significa juros na poupança?",
+        "ht": "Kisa enterè vle di nan epay?",
+        "de": "Was bedeutet Zins beim Sparen?",
+        "ar": "ماذا تعني الفائدة في الادخار؟",
+        "zh-CN": "储蓄中的利息是什么意思？"
+      },
+      "options": {
+        "fr": [
+          "Une somme versée en rémunération de l'argent déposé",
+          "Une taxe sur les achats",
+          "Le prix d'un produit",
+          "Une pénalité de transport"
+        ],
+        "en": [
+          "Money paid as a return on deposited funds",
+          "A tax on purchases",
+          "The price of a product",
+          "A transport penalty"
+        ],
+        "es": [
+          "Una cantidad pagada como rendimiento del dinero depositado",
+          "Un impuesto sobre las compras",
+          "El precio de un producto",
+          "Una penalización de transporte"
+        ],
+        "pt": [
+          "Uma quantia paga como rendimento do dinheiro depositado",
+          "Um imposto sobre compras",
+          "O preço de um produto",
+          "Uma penalidade de transporte"
+        ],
+        "ht": [
+          "Yon kantite lajan yo peye kòm rannman sou lajan ki depoze",
+          "Yon taks sou acha",
+          "Pri yon pwodwi",
+          "Yon penalite transpò"
+        ],
+        "de": [
+          "Eine Vergütung für eingezahltes Geld",
+          "Eine Steuer auf Einkäufe",
+          "Der Preis eines Produkts",
+          "Eine Transportstrafe"
+        ],
+        "ar": [
+          "مبلغ يُدفع مقابل إيداع الأموال",
+          "ضريبة على المشتريات",
+          "سعر منتج",
+          "غرامة نقل"
+        ],
+        "zh-CN": [
+          "作为存款回报而支付的金额",
+          "购物税",
+          "商品价格",
+          "运输罚款"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Dans un compte rémunéré, les intérêts représentent une somme que la banque peut verser au déposant selon le taux et les conditions.",
+        "en": "In an interest-bearing account, interest is money the bank may pay the depositor according to the rate and terms.",
+        "es": "En una cuenta remunerada, los intereses son cantidades que el banco puede pagar según la tasa y las condiciones.",
+        "pt": "Em uma conta remunerada, os juros são valores que o banco pode pagar conforme a taxa e as condições.",
+        "ht": "Nan yon kont ki bay enterè, bank lan ka peye depozan an yon kantite lajan selon to ak kondisyon yo.",
+        "de": "Bei einem verzinsten Konto zahlt die Bank dem Kontoinhaber je nach Zinssatz und Bedingungen Zinsen.",
+        "ar": "في الحساب ذي الفائدة، قد يدفع البنك للمودع مبلغًا وفقًا لسعر الفائدة والشروط.",
+        "zh-CN": "在计息账户中，银行可能按照利率和账户条件向存款人支付利息。"
+      }
+    },
+    {
+      "id": "ECO-007-006",
+      "question": {
+        "fr": "Qu'est-ce qu'un budget personnel ?",
+        "en": "What is a personal budget?",
+        "es": "¿Qué es un presupuesto personal?",
+        "pt": "O que é um orçamento pessoal?",
+        "ht": "Kisa yon bidjè pèsonèl ye?",
+        "de": "Was ist ein persönliches Budget?",
+        "ar": "ما هي الميزانية الشخصية؟",
+        "zh-CN": "什么是个人预算？"
+      },
+      "options": {
+        "fr": [
+          "Un plan qui organise les revenus et les dépenses",
+          "Une liste de produits vendus",
+          "Un document de voyage",
+          "Un contrat de travail"
+        ],
+        "en": [
+          "A plan that organizes income and expenses",
+          "A list of products sold",
+          "A travel document",
+          "An employment contract"
+        ],
+        "es": [
+          "Un plan que organiza los ingresos y los gastos",
+          "Una lista de productos vendidos",
+          "Un documento de viaje",
+          "Un contrato laboral"
+        ],
+        "pt": [
+          "Um plano que organiza receitas e despesas",
+          "Uma lista de produtos vendidos",
+          "Um documento de viagem",
+          "Um contrato de trabalho"
+        ],
+        "ht": [
+          "Yon plan ki òganize revni ak depans",
+          "Yon lis pwodwi ki vann",
+          "Yon dokiman vwayaj",
+          "Yon kontra travay"
+        ],
+        "de": [
+          "Ein Plan zur Ordnung von Einnahmen und Ausgaben",
+          "Eine Liste verkaufter Produkte",
+          "Ein Reisedokument",
+          "Ein Arbeitsvertrag"
+        ],
+        "ar": [
+          "خطة لتنظيم الدخل والنفقات",
+          "قائمة بالمنتجات المباعة",
+          "وثيقة سفر",
+          "عقد عمل"
+        ],
+        "zh-CN": [
+          "用于安排收入和支出的计划",
+          "已售商品清单",
+          "旅行证件",
+          "劳动合同"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un budget aide à suivre l'argent reçu et dépensé afin de mieux gérer ses ressources.",
+        "en": "A budget helps track money received and spent to manage resources more effectively.",
+        "es": "Un presupuesto ayuda a controlar el dinero recibido y gastado para administrar mejor los recursos.",
+        "pt": "Um orçamento ajuda a acompanhar o dinheiro recebido e gasto para administrar melhor os recursos.",
+        "ht": "Yon bidjè ede suiv lajan moun resevwa ak lajan li depanse pou jere resous li pi byen.",
+        "de": "Ein Budget hilft, Einnahmen und Ausgaben zu verfolgen und die eigenen Mittel besser zu verwalten.",
+        "ar": "تساعد الميزانية على متابعة الأموال الواردة والمنفقة لإدارة الموارد بشكل أفضل.",
+        "zh-CN": "预算帮助人们记录收入和支出，从而更好地管理资源。"
+      }
+    },
+    {
+      "id": "ECO-007-007",
+      "question": {
+        "fr": "Pourquoi constitue-t-on une épargne de précaution ?",
+        "en": "Why do people build an emergency fund?",
+        "es": "¿Por qué se crea un fondo de emergencia?",
+        "pt": "Por que se cria uma reserva de emergência?",
+        "ht": "Poukisa moun mete lajan sou kote pou ijans?",
+        "de": "Warum bildet man einen Notgroschen?",
+        "ar": "لماذا يُنشئ الناس صندوقًا للطوارئ؟",
+        "zh-CN": "为什么要建立应急储蓄？"
+      },
+      "options": {
+        "fr": [
+          "Faire face aux dépenses imprévues",
+          "Acheter uniquement des produits de luxe",
+          "Éviter de recevoir un salaire",
+          "Remplacer tous les impôts"
+        ],
+        "en": [
+          "To handle unexpected expenses",
+          "To buy only luxury products",
+          "To avoid receiving a salary",
+          "To replace all taxes"
+        ],
+        "es": [
+          "Para afrontar gastos imprevistos",
+          "Para comprar solo productos de lujo",
+          "Para evitar recibir un salario",
+          "Para sustituir todos los impuestos"
+        ],
+        "pt": [
+          "Para enfrentar despesas inesperadas",
+          "Para comprar apenas produtos de luxo",
+          "Para evitar receber salário",
+          "Para substituir todos os impostos"
+        ],
+        "ht": [
+          "Pou fè fas ak depans moun pa t prevwa",
+          "Pou achte sèlman pwodwi liks",
+          "Pou evite resevwa salè",
+          "Pou ranplase tout taks"
+        ],
+        "de": [
+          "Um unerwartete Ausgaben zu bewältigen",
+          "Um nur Luxusprodukte zu kaufen",
+          "Um kein Gehalt zu erhalten",
+          "Um alle Steuern zu ersetzen"
+        ],
+        "ar": [
+          "لمواجهة النفقات غير المتوقعة",
+          "لشراء السلع الفاخرة فقط",
+          "لتجنب الحصول على راتب",
+          "لاستبدال جميع الضرائب"
+        ],
+        "zh-CN": [
+          "应对意外支出",
+          "只购买奢侈品",
+          "避免领取工资",
+          "代替所有税款"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Une épargne de précaution sert à faire face à des événements inattendus comme une réparation ou une perte de revenu.",
+        "en": "An emergency fund helps cover unexpected events such as repairs or a loss of income.",
+        "es": "Un fondo de emergencia ayuda a cubrir situaciones inesperadas, como reparaciones o pérdida de ingresos.",
+        "pt": "Uma reserva de emergência ajuda a cobrir situações inesperadas, como reparos ou perda de renda.",
+        "ht": "Lajan ijans ede peye depans moun pa t prevwa, tankou reparasyon oswa pèt revni.",
+        "de": "Ein Notgroschen hilft bei unerwarteten Ereignissen wie Reparaturen oder Einkommensverlusten.",
+        "ar": "يساعد صندوق الطوارئ على تغطية الأحداث غير المتوقعة مثل الإصلاحات أو فقدان الدخل.",
+        "zh-CN": "应急储蓄用于应对维修或收入减少等意外情况。"
+      }
+    },
+    {
+      "id": "ECO-007-008",
+      "question": {
+        "fr": "Que signifie diversifier ses investissements ?",
+        "en": "What does diversifying investments mean?",
+        "es": "¿Qué significa diversificar las inversiones?",
+        "pt": "O que significa diversificar os investimentos?",
+        "ht": "Kisa sa vle di divèsifye envestisman?",
+        "de": "Was bedeutet es, Investitionen zu streuen?",
+        "ar": "ماذا يعني تنويع الاستثمارات؟",
+        "zh-CN": "分散投资是什么意思？"
+      },
+      "options": {
+        "fr": [
+          "Répartir son argent entre différents types de placements",
+          "Placer tout son argent dans un seul produit",
+          "Dépenser toutes ses économies",
+          "Emprunter sans objectif"
+        ],
+        "en": [
+          "Spreading money across different types of investments",
+          "Putting all money into one product",
+          "Spending all savings",
+          "Borrowing without a purpose"
+        ],
+        "es": [
+          "Repartir el dinero entre distintos tipos de inversiones",
+          "Colocar todo el dinero en un solo producto",
+          "Gastar todos los ahorros",
+          "Pedir préstamos sin objetivo"
+        ],
+        "pt": [
+          "Distribuir o dinheiro entre diferentes tipos de investimentos",
+          "Colocar todo o dinheiro em um único produto",
+          "Gastar todas as economias",
+          "Pedir empréstimos sem objetivo"
+        ],
+        "ht": [
+          "Reparti lajan an nan plizyè kalite envestisman",
+          "Mete tout lajan an nan yon sèl pwodwi",
+          "Depanse tout epay la",
+          "Prete lajan san objektif"
+        ],
+        "de": [
+          "Geld auf verschiedene Anlagearten verteilen",
+          "Alles Geld in ein einziges Produkt stecken",
+          "Alle Ersparnisse ausgeben",
+          "Ohne Ziel Geld leihen"
+        ],
+        "ar": [
+          "توزيع الأموال على أنواع مختلفة من الاستثمارات",
+          "وضع كل الأموال في منتج واحد",
+          "إنفاق جميع المدخرات",
+          "الاقتراض دون هدف"
+        ],
+        "zh-CN": [
+          "将资金分散到不同类型的投资中",
+          "把所有资金投入一种产品",
+          "花光全部储蓄",
+          "没有目标地借钱"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La diversification répartit les placements entre plusieurs actifs afin de limiter la dépendance à un seul investissement. Elle n'élimine pas les risques.",
+        "en": "Diversification spreads investments across assets to reduce dependence on one investment. It does not eliminate risk.",
+        "es": "La diversificación reparte las inversiones entre distintos activos para reducir la dependencia de uno solo. No elimina el riesgo.",
+        "pt": "A diversificação distribui os investimentos entre diferentes ativos para reduzir a dependência de um só. Ela não elimina os riscos.",
+        "ht": "Divèsifikasyon se gaye envestisman yo nan plizyè byen pou pa depann de yon sèl. Sa pa elimine risk.",
+        "de": "Diversifikation verteilt Anlagen auf verschiedene Vermögenswerte. Sie verringert die Abhängigkeit von einer Anlage, beseitigt aber nicht das Risiko.",
+        "ar": "ينوع المستثمر أصوله لتقليل الاعتماد على استثمار واحد، لكن ذلك لا يلغي المخاطر.",
+        "zh-CN": "分散投资是把资金分配到不同资产中，以减少对单一投资的依赖，但不能消除风险。"
+      }
+    },
+    {
+      "id": "ECO-007-009",
+      "question": {
+        "fr": "Qu'est-ce qu'une action en finance ?",
+        "en": "What is a stock in finance?",
+        "es": "¿Qué es una acción en finanzas?",
+        "pt": "O que é uma ação no mercado financeiro?",
+        "ht": "Kisa yon aksyon ye nan finans?",
+        "de": "Was ist eine Aktie?",
+        "ar": "ما هو السهم في التمويل؟",
+        "zh-CN": "金融中的股票是什么？"
+      },
+      "options": {
+        "fr": [
+          "Une part de propriété dans une entreprise",
+          "Un prêt accordé à un ami",
+          "Un impôt annuel",
+          "Un compte bancaire courant"
+        ],
+        "en": [
+          "A share of ownership in a company",
+          "A loan given to a friend",
+          "An annual tax",
+          "A checking account"
+        ],
+        "es": [
+          "Una participación de propiedad en una empresa",
+          "Un préstamo a un amigo",
+          "Un impuesto anual",
+          "Una cuenta corriente"
+        ],
+        "pt": [
+          "Uma participação na propriedade de uma empresa",
+          "Um empréstimo dado a um amigo",
+          "Um imposto anual",
+          "Uma conta corrente"
+        ],
+        "ht": [
+          "Yon pati nan pwopriyetè yon antrepriz",
+          "Yon prè yo bay yon zanmi",
+          "Yon taks chak ane",
+          "Yon kont kouran"
+        ],
+        "de": [
+          "Ein Anteil am Eigentum eines Unternehmens",
+          "Ein Darlehen an einen Freund",
+          "Eine jährliche Steuer",
+          "Ein Girokonto"
+        ],
+        "ar": [
+          "حصة ملكية في شركة",
+          "قرض يُمنح لصديق",
+          "ضريبة سنوية",
+          "حساب جارٍ"
+        ],
+        "zh-CN": [
+          "一家公司的所有权份额",
+          "借给朋友的贷款",
+          "年度税款",
+          "活期账户"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Une action représente une part du capital d'une société. Sa valeur peut augmenter ou diminuer.",
+        "en": "A stock represents a share of a company's capital. Its value can rise or fall.",
+        "es": "Una acción representa una parte del capital de una empresa. Su valor puede subir o bajar.",
+        "pt": "Uma ação representa uma parte do capital de uma empresa. Seu valor pode subir ou cair.",
+        "ht": "Yon aksyon reprezante yon pati nan kapital yon konpayi. Valè li ka monte oswa desann.",
+        "de": "Eine Aktie stellt einen Anteil am Kapital eines Unternehmens dar. Ihr Wert kann steigen oder fallen.",
+        "ar": "يمثل السهم حصة من رأس مال الشركة، وقد ترتفع قيمته أو تنخفض.",
+        "zh-CN": "股票代表一家公司的部分资本，其价值可能上涨，也可能下跌。"
+      }
+    },
+    {
+      "id": "ECO-007-010",
+      "question": {
+        "fr": "Qu'est-ce qu'une obligation financière ?",
+        "en": "What is a financial bond?",
+        "es": "¿Qué es un bono financiero?",
+        "pt": "O que é um título de dívida?",
+        "ht": "Kisa yon obligasyon finansye ye?",
+        "de": "Was ist eine Anleihe?",
+        "ar": "ما هو السند المالي؟",
+        "zh-CN": "什么是金融债券？"
+      },
+      "options": {
+        "fr": [
+          "Un titre de dette émis par un organisme",
+          "Une part de propriété dans un magasin",
+          "Une carte bancaire",
+          "Une facture de consommation"
+        ],
+        "en": [
+          "A debt security issued by an organization",
+          "An ownership share in a store",
+          "A bank card",
+          "A household bill"
+        ],
+        "es": [
+          "Un título de deuda emitido por una entidad",
+          "Una participación en una tienda",
+          "Una tarjeta bancaria",
+          "Una factura doméstica"
+        ],
+        "pt": [
+          "Um título de dívida emitido por uma entidade",
+          "Uma participação em uma loja",
+          "Um cartão bancário",
+          "Uma conta doméstica"
+        ],
+        "ht": [
+          "Yon papye dèt yon òganizasyon emèt",
+          "Yon pati nan pwopriyetè yon magazen",
+          "Yon kat labank",
+          "Yon bòdwo kay"
+        ],
+        "de": [
+          "Ein von einer Organisation ausgegebenes Schuldpapier",
+          "Ein Eigentumsanteil an einem Geschäft",
+          "Eine Bankkarte",
+          "Eine Haushaltsrechnung"
+        ],
+        "ar": [
+          "ورقة دين تصدرها جهة ما",
+          "حصة ملكية في متجر",
+          "بطاقة مصرفية",
+          "فاتورة منزلية"
+        ],
+        "zh-CN": [
+          "由某个机构发行的债务凭证",
+          "商店的所有权份额",
+          "银行卡",
+          "家庭账单"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Une obligation est un titre par lequel un investisseur prête de l'argent à un émetteur, qui s'engage à respecter des conditions de remboursement.",
+        "en": "A bond is a security through which an investor lends money to an issuer under agreed repayment terms.",
+        "es": "Un bono es un título mediante el cual un inversor presta dinero a un emisor bajo condiciones de reembolso acordadas.",
+        "pt": "Um título de dívida permite que um investidor empreste dinheiro a um emissor, segundo condições de pagamento acordadas.",
+        "ht": "Yon obligasyon se yon papye kote yon envestisè prete yon òganizasyon lajan dapre kondisyon ranbousman ki fikse.",
+        "de": "Eine Anleihe ist ein Wertpapier, mit dem ein Anleger einem Herausgeber Geld zu vereinbarten Rückzahlungsbedingungen leiht.",
+        "ar": "السند ورقة مالية يقرض من خلالها المستثمر المال لجهة مُصدرة وفق شروط سداد محددة.",
+        "zh-CN": "债券是一种证券，投资者通过购买债券向发行机构提供资金，并按照约定条件获得偿还。"
+      }
+    },
+    {
+      "id": "ECO-007-011",
+      "question": {
+        "fr": "Que signifie le rendement d'un investissement ?",
+        "en": "What does investment return mean?",
+        "es": "¿Qué significa el rendimiento de una inversión?",
+        "pt": "O que significa o retorno de um investimento?",
+        "ht": "Kisa rannman yon envestisman vle di?",
+        "de": "Was bedeutet die Rendite einer Investition?",
+        "ar": "ماذا يعني عائد الاستثمار؟",
+        "zh-CN": "投资回报是什么意思？"
+      },
+      "options": {
+        "fr": [
+          "Le gain ou la perte généré par un placement",
+          "Le montant des courses alimentaires",
+          "Le salaire mensuel d'un employé",
+          "Le nombre de clients d'une banque"
+        ],
+        "en": [
+          "The gain or loss generated by an investment",
+          "The cost of groceries",
+          "An employee's monthly salary",
+          "The number of a bank's customers"
+        ],
+        "es": [
+          "La ganancia o pérdida generada por una inversión",
+          "El costo de los alimentos",
+          "El salario mensual de un empleado",
+          "El número de clientes de un banco"
+        ],
+        "pt": [
+          "O ganho ou a perda gerados por um investimento",
+          "O custo das compras de alimentos",
+          "O salário mensal de um funcionário",
+          "O número de clientes de um banco"
+        ],
+        "ht": [
+          "Benefis oswa pèt yon envestisman bay",
+          "Pri manje yo achte",
+          "Salè chak mwa yon anplwaye",
+          "Kantite kliyan yon bank genyen"
+        ],
+        "de": [
+          "Der Gewinn oder Verlust einer Anlage",
+          "Die Kosten für Lebensmittel",
+          "Das Monatsgehalt eines Mitarbeiters",
+          "Die Anzahl der Bankkunden"
+        ],
+        "ar": [
+          "الربح أو الخسارة الناتجة عن الاستثمار",
+          "تكلفة شراء الطعام",
+          "الراتب الشهري للموظف",
+          "عدد عملاء البنك"
+        ],
+        "zh-CN": [
+          "一项投资产生的收益或损失",
+          "购买食品的费用",
+          "员工的月工资",
+          "银行客户的数量"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le rendement mesure le résultat financier d'un investissement par rapport à la somme engagée.",
+        "en": "Return measures the financial result of an investment relative to the amount invested.",
+        "es": "El rendimiento mide el resultado financiero de una inversión en relación con la cantidad invertida.",
+        "pt": "O retorno mede o resultado financeiro de um investimento em relação ao valor aplicado.",
+        "ht": "Rannman mezire rezilta finansye yon envestisman parapò ak kantite lajan yo mete ladan l.",
+        "de": "Die Rendite misst das finanzielle Ergebnis einer Investition im Verhältnis zum eingesetzten Betrag.",
+        "ar": "يقيس العائد النتيجة المالية للاستثمار مقارنة بالمبلغ المستثمر.",
+        "zh-CN": "投资回报衡量投资产生的财务结果与投入金额之间的关系。"
+      }
+    },
+    {
+      "id": "ECO-007-012",
+      "question": {
+        "fr": "Qu'est-ce que l'inflation peut provoquer pour l'épargne conservée sans intérêt ?",
+        "en": "What can inflation do to savings kept without interest?",
+        "es": "¿Qué puede provocar la inflación en los ahorros sin intereses?",
+        "pt": "O que a inflação pode causar à poupança sem juros?",
+        "ht": "Ki efè enflasyon ka genyen sou epay ki pa bay enterè?",
+        "de": "Welche Wirkung kann Inflation auf unverzinste Ersparnisse haben?",
+        "ar": "ما تأثير التضخم على المدخرات التي لا تحقق فوائد؟",
+        "zh-CN": "通货膨胀会对没有利息的储蓄造成什么影响？"
+      },
+      "options": {
+        "fr": [
+          "Une diminution du pouvoir d'achat",
+          "Une augmentation automatique de la somme épargnée",
+          "La disparition des prix",
+          "Une hausse garantie du salaire"
+        ],
+        "en": [
+          "A decrease in purchasing power",
+          "An automatic increase in saved money",
+          "The disappearance of prices",
+          "A guaranteed salary increase"
+        ],
+        "es": [
+          "Una disminución del poder adquisitivo",
+          "Un aumento automático del dinero ahorrado",
+          "La desaparición de los precios",
+          "Un aumento salarial garantizado"
+        ],
+        "pt": [
+          "Uma redução do poder de compra",
+          "Um aumento automático do dinheiro guardado",
+          "O desaparecimento dos preços",
+          "Um aumento salarial garantido"
+        ],
+        "ht": [
+          "Yon diminisyon nan pouvwa acha",
+          "Yon ogmantasyon otomatik nan lajan ki sere a",
+          "Pri yo disparèt",
+          "Salè a ogmante garanti"
+        ],
+        "de": [
+          "Ein Rückgang der Kaufkraft",
+          "Eine automatische Erhöhung des Sparbetrags",
+          "Das Verschwinden der Preise",
+          "Eine garantierte Gehaltserhöhung"
+        ],
+        "ar": [
+          "انخفاض القوة الشرائية",
+          "زيادة تلقائية في مبلغ الادخار",
+          "اختفاء الأسعار",
+          "زيادة مضمونة في الراتب"
+        ],
+        "zh-CN": [
+          "购买力下降",
+          "储蓄金额自动增加",
+          "价格消失",
+          "工资保证上涨"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Lorsque les prix augmentent, une même somme d'argent permet généralement d'acheter moins de biens et de services.",
+        "en": "When prices rise, the same amount of money generally buys fewer goods and services.",
+        "es": "Cuando suben los precios, la misma cantidad de dinero generalmente permite comprar menos bienes y servicios.",
+        "pt": "Quando os preços sobem, a mesma quantia geralmente permite comprar menos bens e serviços.",
+        "ht": "Lè pri yo monte, menm kantite lajan an ka achte mwens byen ak sèvis.",
+        "de": "Wenn die Preise steigen, kann man mit demselben Geldbetrag normalerweise weniger Güter und Dienstleistungen kaufen.",
+        "ar": "عندما ترتفع الأسعار، تشتري الكمية نفسها من المال عادةً سلعًا وخدمات أقل.",
+        "zh-CN": "当物价上涨时，同样金额的钱通常能买到更少的商品和服务。"
+      }
+    },
+    {
+      "id": "ECO-007-013",
+      "question": {
+        "fr": "Que signifie le risque financier d'un investissement ?",
+        "en": "What does investment risk mean?",
+        "es": "¿Qué significa el riesgo financiero de una inversión?",
+        "pt": "O que significa o risco financeiro de um investimento?",
+        "ht": "Kisa risk finansye yon envestisman vle di?",
+        "de": "Was bedeutet das finanzielle Risiko einer Investition?",
+        "ar": "ماذا تعني المخاطر المالية للاستثمار؟",
+        "zh-CN": "投资的金融风险是什么意思？"
+      },
+      "options": {
+        "fr": [
+          "La possibilité de perdre une partie ou la totalité de l'argent investi",
+          "La garantie de gagner de l'argent",
+          "L'absence de toute variation de prix",
+          "Le paiement obligatoire d'un salaire"
+        ],
+        "en": [
+          "The possibility of losing some or all of the invested money",
+          "A guarantee of making money",
+          "The absence of any price changes",
+          "A compulsory salary payment"
+        ],
+        "es": [
+          "La posibilidad de perder parte o todo el dinero invertido",
+          "La garantía de ganar dinero",
+          "La ausencia de cambios en los precios",
+          "El pago obligatorio de un salario"
+        ],
+        "pt": [
+          "A possibilidade de perder parte ou todo o dinheiro investido",
+          "A garantia de ganhar dinheiro",
+          "A ausência de mudanças nos preços",
+          "O pagamento obrigatório de um salário"
+        ],
+        "ht": [
+          "Posiblite pou pèdi yon pati oswa tout lajan yo envesti a",
+          "Garanti pou fè lajan",
+          "Pa gen okenn chanjman nan pri",
+          "Obligasyon pou peye yon salè"
+        ],
+        "de": [
+          "Die Möglichkeit, einen Teil oder das gesamte investierte Geld zu verlieren",
+          "Eine Garantie, Geld zu verdienen",
+          "Das Ausbleiben jeglicher Preisänderungen",
+          "Eine verpflichtende Gehaltszahlung"
+        ],
+        "ar": [
+          "احتمال خسارة جزء من الأموال المستثمرة أو كلها",
+          "ضمان تحقيق الربح",
+          "عدم حدوث أي تغير في الأسعار",
+          "دفع راتب إلزامي"
+        ],
+        "zh-CN": [
+          "损失部分或全部投资资金的可能性",
+          "保证赚钱",
+          "价格完全不会变化",
+          "必须支付工资"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Tout investissement comporte un certain niveau de risque. Le résultat n'est jamais garanti.",
+        "en": "Every investment carries some level of risk. Results are never guaranteed.",
+        "es": "Toda inversión implica cierto nivel de riesgo. Los resultados nunca están garantizados.",
+        "pt": "Todo investimento envolve algum nível de risco. Os resultados nunca são garantidos.",
+        "ht": "Tout envestisman gen yon nivo risk. Pa gen okenn garanti sou rezilta a.",
+        "de": "Jede Investition birgt ein gewisses Risiko. Das Ergebnis ist nie garantiert.",
+        "ar": "ينطوي كل استثمار على قدر من المخاطر، ولا توجد نتائج مضمونة.",
+        "zh-CN": "每项投资都存在一定风险，投资结果并不能得到保证。"
+      }
+    },
+    {
+      "id": "ECO-007-014",
+      "question": {
+        "fr": "Qu'est-ce qu'un dividende ?",
+        "en": "What is a dividend?",
+        "es": "¿Qué es un dividendo?",
+        "pt": "O que é um dividendo?",
+        "ht": "Kisa yon dividann ye?",
+        "de": "Was ist eine Dividende?",
+        "ar": "ما هو توزيع الأرباح؟",
+        "zh-CN": "什么是股息？"
+      },
+      "options": {
+        "fr": [
+          "Une partie des bénéfices distribuée aux actionnaires",
+          "Un impôt payé par les clients",
+          "Un prêt immobilier",
+          "Le prix d'une machine"
+        ],
+        "en": [
+          "A portion of profits distributed to shareholders",
+          "A tax paid by customers",
+          "A mortgage loan",
+          "The price of a machine"
+        ],
+        "es": [
+          "Una parte de las ganancias distribuida a los accionistas",
+          "Un impuesto pagado por los clientes",
+          "Un préstamo hipotecario",
+          "El precio de una máquina"
+        ],
+        "pt": [
+          "Uma parte dos lucros distribuída aos acionistas",
+          "Um imposto pago pelos clientes",
+          "Um empréstimo imobiliário",
+          "O preço de uma máquina"
+        ],
+        "ht": [
+          "Yon pati nan pwofi konpayi an bay aksyonè yo",
+          "Yon taks kliyan yo peye",
+          "Yon prè pou kay",
+          "Pri yon machin"
+        ],
+        "de": [
+          "Ein Teil des Gewinns, der an Aktionäre ausgeschüttet wird",
+          "Eine von Kunden gezahlte Steuer",
+          "Ein Immobilienkredit",
+          "Der Preis einer Maschine"
+        ],
+        "ar": [
+          "جزء من الأرباح يُوزع على المساهمين",
+          "ضريبة يدفعها العملاء",
+          "قرض عقاري",
+          "سعر آلة"
+        ],
+        "zh-CN": [
+          "分配给股东的一部分利润",
+          "客户缴纳的税款",
+          "住房贷款",
+          "机器的价格"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Une entreprise peut décider de distribuer une partie de ses bénéfices à ses actionnaires sous forme de dividendes.",
+        "en": "A company may decide to distribute part of its profits to shareholders as dividends.",
+        "es": "Una empresa puede decidir distribuir parte de sus beneficios a los accionistas en forma de dividendos.",
+        "pt": "Uma empresa pode decidir distribuir parte dos seus lucros aos acionistas na forma de dividendos.",
+        "ht": "Yon konpayi ka deside bay aksyonè li yo yon pati nan pwofi li sou fòm dividann.",
+        "de": "Ein Unternehmen kann beschließen, einen Teil seines Gewinns als Dividende an die Aktionäre auszuschütten.",
+        "ar": "قد تقرر الشركة توزيع جزء من أرباحها على المساهمين في صورة توزيعات أرباح.",
+        "zh-CN": "公司可以决定将部分利润以股息的形式分配给股东。"
+      }
+    },
+    {
+      "id": "ECO-007-015",
+      "question": {
+        "fr": "Qu'est-ce qu'un fonds d'investissement ?",
+        "en": "What is an investment fund?",
+        "es": "¿Qué es un fondo de inversión?",
+        "pt": "O que é um fundo de investimento?",
+        "ht": "Kisa yon fon envestisman ye?",
+        "de": "Was ist ein Investmentfonds?",
+        "ar": "ما هو صندوق الاستثمار؟",
+        "zh-CN": "什么是投资基金？"
+      },
+      "options": {
+        "fr": [
+          "Un organisme qui regroupe l'argent de plusieurs investisseurs pour le placer",
+          "Un compte réservé aux achats alimentaires",
+          "Une taxe sur les salaires",
+          "Un prêt sans remboursement"
+        ],
+        "en": [
+          "A fund that pools money from multiple investors to invest it",
+          "An account reserved for grocery shopping",
+          "A tax on salaries",
+          "A loan with no repayment"
+        ],
+        "es": [
+          "Un fondo que reúne dinero de varios inversores para invertirlo",
+          "Una cuenta reservada para comprar alimentos",
+          "Un impuesto sobre los salarios",
+          "Un préstamo sin reembolso"
+        ],
+        "pt": [
+          "Um fundo que reúne dinheiro de vários investidores para aplicá-lo",
+          "Uma conta reservada para compras de alimentos",
+          "Um imposto sobre salários",
+          "Um empréstimo sem reembolso"
+        ],
+        "ht": [
+          "Yon fon ki mete lajan plizyè envestisè ansanm pou envesti li",
+          "Yon kont pou achte manje sèlman",
+          "Yon taks sou salè",
+          "Yon prè san ranbousman"
+        ],
+        "de": [
+          "Ein Fonds, der Geld vieler Anleger bündelt und investiert",
+          "Ein Konto nur für Lebensmitteleinkäufe",
+          "Eine Steuer auf Gehälter",
+          "Ein Kredit ohne Rückzahlung"
+        ],
+        "ar": [
+          "صندوق يجمع أموال عدة مستثمرين لاستثمارها",
+          "حساب مخصص لشراء الطعام",
+          "ضريبة على الرواتب",
+          "قرض دون سداد"
+        ],
+        "zh-CN": [
+          "汇集多位投资者的资金并进行投资的基金",
+          "专门用于购买食品的账户",
+          "工资税",
+          "无需偿还的贷款"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un fonds d'investissement rassemble les contributions de plusieurs personnes et les investit selon une stratégie définie.",
+        "en": "An investment fund pools contributions from several people and invests them according to a defined strategy.",
+        "es": "Un fondo de inversión reúne aportaciones de varias personas y las invierte según una estrategia definida.",
+        "pt": "Um fundo de investimento reúne contribuições de várias pessoas e as aplica conforme uma estratégia definida.",
+        "ht": "Yon fon envestisman rasanble kontribisyon plizyè moun epi li envesti yo selon yon estrateji.",
+        "de": "Ein Investmentfonds bündelt Beiträge mehrerer Personen und investiert sie nach einer festgelegten Strategie.",
+        "ar": "يجمع صندوق الاستثمار مساهمات عدة أشخاص ويستثمرها وفق استراتيجية محددة.",
+        "zh-CN": "投资基金汇集多人的资金，并按照既定策略进行投资。"
+      }
+    },
+    {
+      "id": "ECO-007-016",
+      "question": {
+        "fr": "Pourquoi est-il important de comparer les frais avant un investissement ?",
+        "en": "Why is it important to compare fees before investing?",
+        "es": "¿Por qué es importante comparar las comisiones antes de invertir?",
+        "pt": "Por que é importante comparar as taxas antes de investir?",
+        "ht": "Poukisa li enpòtan pou konpare frè yo anvan envesti?",
+        "de": "Warum ist es wichtig, Gebühren vor einer Investition zu vergleichen?",
+        "ar": "لماذا من المهم مقارنة الرسوم قبل الاستثمار؟",
+        "zh-CN": "为什么投资前比较费用很重要？"
+      },
+      "options": {
+        "fr": [
+          "Parce que les frais peuvent réduire le rendement",
+          "Parce que les frais garantissent un bénéfice",
+          "Pour éviter de connaître les risques",
+          "Pour supprimer les impôts"
+        ],
+        "en": [
+          "Because fees can reduce returns",
+          "Because fees guarantee a profit",
+          "To avoid understanding the risks",
+          "To eliminate taxes"
+        ],
+        "es": [
+          "Porque las comisiones pueden reducir el rendimiento",
+          "Porque las comisiones garantizan ganancias",
+          "Para evitar conocer los riesgos",
+          "Para eliminar los impuestos"
+        ],
+        "pt": [
+          "Porque as taxas podem reduzir o retorno",
+          "Porque as taxas garantem lucro",
+          "Para evitar conhecer os riscos",
+          "Para eliminar os impostos"
+        ],
+        "ht": [
+          "Paske frè yo ka diminye rannman an",
+          "Paske frè yo garanti pwofi",
+          "Pou evite konnen risk yo",
+          "Pou elimine taks"
+        ],
+        "de": [
+          "Weil Gebühren die Rendite verringern können",
+          "Weil Gebühren Gewinne garantieren",
+          "Um Risiken nicht kennen zu müssen",
+          "Um Steuern abzuschaffen"
+        ],
+        "ar": [
+          "لأن الرسوم قد تقلل العائد",
+          "لأن الرسوم تضمن الربح",
+          "لتجنب معرفة المخاطر",
+          "لإلغاء الضرائب"
+        ],
+        "zh-CN": [
+          "因为费用可能降低投资回报",
+          "因为费用能保证盈利",
+          "为了避免了解风险",
+          "为了取消税收"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les frais de gestion et de transaction diminuent le montant qui reste à l'investisseur.",
+        "en": "Management and transaction fees reduce the amount that remains for the investor.",
+        "es": "Las comisiones de gestión y transacción reducen la cantidad que queda para el inversor.",
+        "pt": "As taxas de administração e transação reduzem o valor que sobra para o investidor.",
+        "ht": "Frè jesyon ak frè tranzaksyon diminye kantite lajan ki rete pou envestisè a.",
+        "de": "Verwaltungs- und Transaktionsgebühren verringern den Betrag, der dem Anleger verbleibt.",
+        "ar": "تقلل رسوم الإدارة والمعاملات من المبلغ المتبقي للمستثمر.",
+        "zh-CN": "管理费和交易费会减少投资者最终获得的金额。"
+      }
+    },
+    {
+      "id": "ECO-007-017",
+      "question": {
+        "fr": "Que signifie la liquidité d'un placement ?",
+        "en": "What does the liquidity of an investment mean?",
+        "es": "¿Qué significa la liquidez de una inversión?",
+        "pt": "O que significa a liquidez de um investimento?",
+        "ht": "Kisa likidite yon envestisman vle di?",
+        "de": "Was bedeutet die Liquidität einer Anlage?",
+        "ar": "ماذا تعني سيولة الاستثمار؟",
+        "zh-CN": "投资的流动性是什么意思？"
+      },
+      "options": {
+        "fr": [
+          "La facilité avec laquelle il peut être converti en argent disponible",
+          "Le nombre de personnes qui le possèdent",
+          "La taille du bâtiment de l'entreprise",
+          "Le montant des impôts nationaux"
+        ],
+        "en": [
+          "How easily it can be converted into available cash",
+          "The number of people who own it",
+          "The size of a company's building",
+          "The amount of national taxes"
+        ],
+        "es": [
+          "La facilidad con la que puede convertirse en dinero disponible",
+          "El número de personas que lo poseen",
+          "El tamaño del edificio de la empresa",
+          "La cantidad de impuestos nacionales"
+        ],
+        "pt": [
+          "A facilidade com que pode ser convertido em dinheiro disponível",
+          "O número de pessoas que o possuem",
+          "O tamanho do prédio da empresa",
+          "O valor dos impostos nacionais"
+        ],
+        "ht": [
+          "Fasilite pou transfòme li an lajan ki disponib",
+          "Kantite moun ki posede li",
+          "Gwosè bilding konpayi an",
+          "Kantite taks peyi a"
+        ],
+        "de": [
+          "Wie leicht eine Anlage in verfügbares Geld umgewandelt werden kann",
+          "Die Anzahl ihrer Besitzer",
+          "Die Größe des Unternehmensgebäudes",
+          "Die Höhe der nationalen Steuern"
+        ],
+        "ar": [
+          "مدى سهولة تحويله إلى أموال متاحة",
+          "عدد الأشخاص الذين يمتلكونه",
+          "حجم مبنى الشركة",
+          "مقدار الضرائب الوطنية"
+        ],
+        "zh-CN": [
+          "将其转换为可用现金的难易程度",
+          "拥有它的人数",
+          "公司建筑物的大小",
+          "国家税收的金额"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un placement liquide peut généralement être vendu ou converti rapidement en argent disponible.",
+        "en": "A liquid investment can generally be sold or converted quickly into available cash.",
+        "es": "Una inversión líquida generalmente puede venderse o convertirse rápidamente en dinero disponible.",
+        "pt": "Um investimento líquido geralmente pode ser vendido ou convertido rapidamente em dinheiro disponível.",
+        "ht": "Yon envestisman likid ka vann oswa transfòme rapidman an lajan ki disponib.",
+        "de": "Eine liquide Anlage kann normalerweise schnell verkauft oder in verfügbares Geld umgewandelt werden.",
+        "ar": "يمكن عادة بيع الاستثمار السائل أو تحويله بسرعة إلى أموال متاحة.",
+        "zh-CN": "流动性较高的投资通常可以较快出售或转换为可用现金。"
+      }
+    },
+    {
+      "id": "ECO-007-018",
+      "question": {
+        "fr": "Quel est le rôle d'un plan d'épargne à long terme ?",
+        "en": "What is the purpose of a long-term savings plan?",
+        "es": "¿Cuál es la función de un plan de ahorro a largo plazo?",
+        "pt": "Qual é a função de um plano de poupança de longo prazo?",
+        "ht": "Ki wòl yon plan epay alontèm?",
+        "de": "Welche Aufgabe hat ein langfristiger Sparplan?",
+        "ar": "ما دور خطة الادخار طويلة الأجل؟",
+        "zh-CN": "长期储蓄计划有什么作用？"
+      },
+      "options": {
+        "fr": [
+          "Préparer des objectifs futurs sur plusieurs années",
+          "Dépenser tout son revenu chaque jour",
+          "Éviter toute planification financière",
+          "Remplacer les revenus du travail immédiatement"
+        ],
+        "en": [
+          "Preparing future goals over several years",
+          "Spending all income every day",
+          "Avoiding all financial planning",
+          "Immediately replacing work income"
+        ],
+        "es": [
+          "Preparar objetivos futuros durante varios años",
+          "Gastar todos los ingresos cada día",
+          "Evitar toda planificación financiera",
+          "Sustituir inmediatamente los ingresos laborales"
+        ],
+        "pt": [
+          "Preparar objetivos futuros ao longo de vários anos",
+          "Gastar toda a renda diariamente",
+          "Evitar qualquer planejamento financeiro",
+          "Substituir imediatamente a renda do trabalho"
+        ],
+        "ht": [
+          "Prepare objektif pou lavni sou plizyè ane",
+          "Depanse tout revni chak jou",
+          "Evite tout planifikasyon finansye",
+          "Ranplase revni travay touswit"
+        ],
+        "de": [
+          "Zukünftige Ziele über mehrere Jahre vorbereiten",
+          "Jeden Tag das gesamte Einkommen ausgeben",
+          "Jede Finanzplanung vermeiden",
+          "Das Arbeitseinkommen sofort ersetzen"
+        ],
+        "ar": [
+          "الاستعداد لأهداف مستقبلية تمتد لعدة سنوات",
+          "إنفاق الدخل كله يوميًا",
+          "تجنب التخطيط المالي تمامًا",
+          "استبدال دخل العمل فورًا"
+        ],
+        "zh-CN": [
+          "为未来几年内的目标做准备",
+          "每天花光所有收入",
+          "避免一切财务规划",
+          "立即取代劳动收入"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un plan à long terme aide à organiser progressivement l'épargne pour des projets comme les études ou la retraite.",
+        "en": "A long-term plan helps build savings gradually for goals such as education or retirement.",
+        "es": "Un plan a largo plazo ayuda a acumular ahorros gradualmente para objetivos como los estudios o la jubilación.",
+        "pt": "Um plano de longo prazo ajuda a acumular poupança gradualmente para objetivos como estudos ou aposentadoria.",
+        "ht": "Yon plan alontèm ede moun mete lajan sou kote piti piti pou pwojè tankou etid oswa retrèt.",
+        "de": "Ein langfristiger Plan hilft, schrittweise für Ziele wie Ausbildung oder Ruhestand zu sparen.",
+        "ar": "تساعد الخطة طويلة الأجل على تكوين مدخرات تدريجيًا لأهداف مثل التعليم أو التقاعد.",
+        "zh-CN": "长期计划有助于逐步积累储蓄，以实现教育或退休等目标。"
+      }
+    },
+    {
+      "id": "ECO-007-019",
+      "question": {
+        "fr": "Qu'est-ce que l'intérêt composé ?",
+        "en": "What is compound interest?",
+        "es": "¿Qué es el interés compuesto?",
+        "pt": "O que são juros compostos?",
+        "ht": "Kisa enterè konpoze ye?",
+        "de": "Was ist Zinseszins?",
+        "ar": "ما هي الفائدة المركبة؟",
+        "zh-CN": "什么是复利？"
+      },
+      "options": {
+        "fr": [
+          "Des intérêts calculés sur le capital et sur les intérêts déjà accumulés",
+          "Un intérêt payé uniquement une fois",
+          "Une taxe sur les achats",
+          "Un remboursement de prêt sans intérêt"
+        ],
+        "en": [
+          "Interest calculated on the principal and previously accumulated interest",
+          "Interest paid only once",
+          "A tax on purchases",
+          "An interest-free loan repayment"
+        ],
+        "es": [
+          "Intereses calculados sobre el capital y los intereses acumulados anteriormente",
+          "Intereses pagados una sola vez",
+          "Un impuesto sobre las compras",
+          "El pago de un préstamo sin intereses"
+        ],
+        "pt": [
+          "Juros calculados sobre o capital e os juros acumulados anteriormente",
+          "Juros pagos apenas uma vez",
+          "Um imposto sobre compras",
+          "O pagamento de um empréstimo sem juros"
+        ],
+        "ht": [
+          "Enterè yo kalkile sou kapital la ak enterè ki te deja akimile",
+          "Enterè yo peye yon sèl fwa",
+          "Yon taks sou acha",
+          "Ranbousman yon prè san enterè"
+        ],
+        "de": [
+          "Zinsen, die auf das Kapital und bereits angesammelte Zinsen berechnet werden",
+          "Nur einmal gezahlte Zinsen",
+          "Eine Steuer auf Einkäufe",
+          "Die Rückzahlung eines zinslosen Kredits"
+        ],
+        "ar": [
+          "فوائد تُحسب على رأس المال والفوائد المتراكمة سابقًا",
+          "فوائد تُدفع مرة واحدة فقط",
+          "ضريبة على المشتريات",
+          "سداد قرض دون فوائد"
+        ],
+        "zh-CN": [
+          "根据本金和此前累积的利息计算出的利息",
+          "只支付一次的利息",
+          "购物税",
+          "无息贷款的偿还"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Avec les intérêts composés, les intérêts déjà gagnés peuvent eux-mêmes produire de nouveaux intérêts.",
+        "en": "With compound interest, previously earned interest can itself generate additional interest.",
+        "es": "Con el interés compuesto, los intereses ya obtenidos pueden generar nuevos intereses.",
+        "pt": "Com juros compostos, os juros já acumulados também podem gerar novos juros.",
+        "ht": "Avèk enterè konpoze, enterè moun deja touche yo ka pwodui lòt enterè ankò.",
+        "de": "Beim Zinseszins können bereits erhaltene Zinsen selbst weitere Zinsen erwirtschaften.",
+        "ar": "في الفائدة المركبة، يمكن للفوائد المتراكمة أن تحقق فوائد إضافية.",
+        "zh-CN": "复利是指已经获得的利息也能继续产生新的利息。"
+      }
+    },
+    {
+      "id": "ECO-007-020",
+      "question": {
+        "fr": "Quelle précaution est essentielle avant de choisir un investissement ?",
+        "en": "What precaution is essential before choosing an investment?",
+        "es": "¿Qué precaución es esencial antes de elegir una inversión?",
+        "pt": "Qual precaução é essencial antes de escolher um investimento?",
+        "ht": "Ki prekosyon ki enpòtan anvan ou chwazi yon envestisman?",
+        "de": "Welche Vorsichtsmaßnahme ist vor einer Investition wichtig?",
+        "ar": "ما الاحتياط الأساسي قبل اختيار استثمار؟",
+        "zh-CN": "选择投资之前，哪项谨慎措施很重要？"
+      },
+      "options": {
+        "fr": [
+          "Comprendre les risques, les frais et les conditions",
+          "Se fier uniquement aux promesses de gains rapides",
+          "Investir sans connaître le produit",
+          "Emprunter le maximum possible"
+        ],
+        "en": [
+          "Understanding the risks, fees, and terms",
+          "Relying only on promises of quick profits",
+          "Investing without knowing the product",
+          "Borrowing the maximum possible"
+        ],
+        "es": [
+          "Comprender los riesgos, las comisiones y las condiciones",
+          "Confiar solo en promesas de ganancias rápidas",
+          "Invertir sin conocer el producto",
+          "Pedir prestado el máximo posible"
+        ],
+        "pt": [
+          "Compreender os riscos, as taxas e as condições",
+          "Confiar apenas em promessas de ganhos rápidos",
+          "Investir sem conhecer o produto",
+          "Pedir o máximo possível emprestado"
+        ],
+        "ht": [
+          "Konprann risk yo, frè yo ak kondisyon yo",
+          "Kwè sèlman nan pwomès pwofi rapid",
+          "Envesti san konnen pwodwi a",
+          "Prete plis lajan ou kapab"
+        ],
+        "de": [
+          "Risiken, Gebühren und Bedingungen verstehen",
+          "Nur auf Versprechen schneller Gewinne vertrauen",
+          "Ohne Kenntnis des Produkts investieren",
+          "So viel wie möglich leihen"
+        ],
+        "ar": [
+          "فهم المخاطر والرسوم والشروط",
+          "الاعتماد فقط على وعود الأرباح السريعة",
+          "الاستثمار دون معرفة المنتج",
+          "اقتراض أكبر مبلغ ممكن"
+        ],
+        "zh-CN": [
+          "了解风险、费用和相关条件",
+          "只相信快速获利的承诺",
+          "不了解产品就投资",
+          "尽可能借入最多的钱"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Avant d'investir, il faut comprendre le fonctionnement du placement, ses coûts, ses risques et les conditions de retrait.",
+        "en": "Before investing, understand how the investment works, its costs, risks, and withdrawal conditions.",
+        "es": "Antes de invertir, hay que comprender cómo funciona la inversión, sus costos, riesgos y condiciones de retiro.",
+        "pt": "Antes de investir, é preciso compreender o funcionamento do investimento, seus custos, riscos e condições de resgate.",
+        "ht": "Anvan envesti, li enpòtan pou konprann kijan envestisman an mache, frè li yo, risk li yo ak kondisyon pou retire lajan.",
+        "de": "Vor einer Investition sollte man Funktionsweise, Kosten, Risiken und Auszahlungsbedingungen verstehen.",
+        "ar": "قبل الاستثمار، يجب فهم طريقة عمل الاستثمار وتكاليفه ومخاطره وشروط سحب الأموال.",
+        "zh-CN": "投资前应了解投资产品的运作方式、费用、风险以及资金取出条件。"
+      }
+    }
+  ]
+}

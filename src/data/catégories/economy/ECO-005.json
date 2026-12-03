@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ECO-005-001",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que signifie la production en économie ?",
+        "options": {
+          "A": "L'achat de produits étrangers",
+          "B": "La création de biens et de services",
+          "C": "La conservation de l'argent",
+          "D": "La distribution des salaires"
+        },
+        "explanation": "La production consiste à créer des biens ou des services destinés à satisfaire des besoins."
+      },
+      "en": {
+        "question": "What does production mean in economics?",
+        "options": {
+          "A": "Buying foreign products",
+          "B": "Creating goods and services",
+          "C": "Saving money",
+          "D": "Distributing wages"
+        },
+        "explanation": "Production involves creating goods or services to satisfy needs."
+      },
+      "es": {
+        "question": "¿Qué significa la producción en economía?",
+        "options": {
+          "A": "Comprar productos extranjeros",
+          "B": "Crear bienes y servicios",
+          "C": "Ahorrar dinero",
+          "D": "Distribuir salarios"
+        },
+        "explanation": "La producción consiste en crear bienes o servicios para satisfacer necesidades."
+      },
+      "pt": {
+        "question": "O que significa produção em economia?",
+        "options": {
+          "A": "Comprar produtos estrangeiros",
+          "B": "Criar bens e serviços",
+          "C": "Guardar dinheiro",
+          "D": "Distribuir salários"
+        },
+        "explanation": "A produção consiste em criar bens ou serviços para satisfazer necessidades."
+      },
+      "ht": {
+        "question": "Kisa pwodiksyon vle di nan ekonomi?",
+        "options": {
+          "A": "Achte pwodwi etranje",
+          "B": "Kreye byen ak sèvis",
+          "C": "Mete lajan sou kote",
+          "D": "Distribye salè"
+        },
+        "explanation": "Pwodiksyon se kreye byen oswa sèvis pou satisfè bezwen moun."
+      },
+      "de": {
+        "question": "Was bedeutet Produktion in der Wirtschaft?",
+        "options": {
+          "A": "Ausländische Produkte kaufen",
+          "B": "Güter und Dienstleistungen herstellen",
+          "C": "Geld sparen",
+          "D": "Löhne verteilen"
+        },
+        "explanation": "Produktion bedeutet, Güter oder Dienstleistungen zu schaffen, um Bedürfnisse zu erfüllen."
+      },
+      "ar": {
+        "question": "ماذا يعني الإنتاج في علم الاقتصاد؟",
+        "options": {
+          "A": "شراء المنتجات الأجنبية",
+          "B": "إنشاء السلع والخدمات",
+          "C": "ادخار المال",
+          "D": "توزيع الأجور"
+        },
+        "explanation": "الإنتاج هو إنشاء السلع أو الخدمات لتلبية الاحتياجات."
+      },
+      "zh-CN": {
+        "question": "经济学中的生产是什么意思？",
+        "options": {
+          "A": "购买外国商品",
+          "B": "创造商品和服务",
+          "C": "储蓄金钱",
+          "D": "分配工资"
+        },
+        "explanation": "生产是创造商品或服务以满足人们的需求。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-002",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Lequel de ces éléments est un facteur de production ?",
+        "options": {
+          "A": "La publicité uniquement",
+          "B": "Le prix de vente",
+          "C": "Le travail humain",
+          "D": "La monnaie étrangère"
+        },
+        "explanation": "Le travail humain est un facteur de production, avec notamment le capital et les ressources naturelles."
+      },
+      "en": {
+        "question": "Which of these is a factor of production?",
+        "options": {
+          "A": "Advertising alone",
+          "B": "The selling price",
+          "C": "Human labor",
+          "D": "Foreign currency"
+        },
+        "explanation": "Human labor is a factor of production, alongside capital and natural resources."
+      },
+      "es": {
+        "question": "¿Cuál de estos elementos es un factor de producción?",
+        "options": {
+          "A": "Solo la publicidad",
+          "B": "El precio de venta",
+          "C": "El trabajo humano",
+          "D": "La moneda extranjera"
+        },
+        "explanation": "El trabajo humano es un factor de producción, junto con el capital y los recursos naturales."
+      },
+      "pt": {
+        "question": "Qual destes elementos é um fator de produção?",
+        "options": {
+          "A": "Apenas a publicidade",
+          "B": "O preço de venda",
+          "C": "O trabalho humano",
+          "D": "A moeda estrangeira"
+        },
+        "explanation": "O trabalho humano é um fator de produção, juntamente com o capital e os recursos naturais."
+      },
+      "ht": {
+        "question": "Kilès nan eleman sa yo ki se yon faktè pwodiksyon?",
+        "options": {
+          "A": "Piblisite sèlman",
+          "B": "Pri vant lan",
+          "C": "Travay moun",
+          "D": "Lajan etranje"
+        },
+        "explanation": "Travay moun se yon faktè pwodiksyon, menm jan ak kapital ak resous natirèl."
+      },
+      "de": {
+        "question": "Welches dieser Elemente ist ein Produktionsfaktor?",
+        "options": {
+          "A": "Allein die Werbung",
+          "B": "Der Verkaufspreis",
+          "C": "Menschliche Arbeit",
+          "D": "Ausländische Währung"
+        },
+        "explanation": "Menschliche Arbeit ist ein Produktionsfaktor, ebenso wie Kapital und natürliche Ressourcen."
+      },
+      "ar": {
+        "question": "أي من هذه العناصر يُعد عاملًا من عوامل الإنتاج؟",
+        "options": {
+          "A": "الإعلان وحده",
+          "B": "سعر البيع",
+          "C": "العمل البشري",
+          "D": "العملة الأجنبية"
+        },
+        "explanation": "العمل البشري عامل من عوامل الإنتاج، إلى جانب رأس المال والموارد الطبيعية."
+      },
+      "zh-CN": {
+        "question": "以下哪一项是生产要素？",
+        "options": {
+          "A": "仅仅是广告",
+          "B": "销售价格",
+          "C": "人类劳动",
+          "D": "外国货币"
+        },
+        "explanation": "人类劳动是生产要素之一，其他要素还包括资本和自然资源。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-003",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Qu'appelle-t-on un bien de consommation ?",
+        "options": {
+          "A": "Un produit destiné à satisfaire directement un besoin",
+          "B": "Une machine utilisée dans une usine",
+          "C": "Un outil destiné uniquement aux entreprises",
+          "D": "Une matière première non transformée"
+        },
+        "explanation": "Un bien de consommation est acheté pour être utilisé directement par les consommateurs."
+      },
+      "en": {
+        "question": "What is a consumer good?",
+        "options": {
+          "A": "A product intended to directly satisfy a need",
+          "B": "A machine used in a factory",
+          "C": "A tool intended only for businesses",
+          "D": "An unprocessed raw material"
+        },
+        "explanation": "A consumer good is purchased for direct use by consumers."
+      },
+      "es": {
+        "question": "¿Qué es un bien de consumo?",
+        "options": {
+          "A": "Un producto destinado a satisfacer directamente una necesidad",
+          "B": "Una máquina utilizada en una fábrica",
+          "C": "Una herramienta destinada solo a las empresas",
+          "D": "Una materia prima sin transformar"
+        },
+        "explanation": "Un bien de consumo se compra para ser utilizado directamente por los consumidores."
+      },
+      "pt": {
+        "question": "O que é um bem de consumo?",
+        "options": {
+          "A": "Um produto destinado a satisfazer diretamente uma necessidade",
+          "B": "Uma máquina utilizada em uma fábrica",
+          "C": "Uma ferramenta destinada apenas às empresas",
+          "D": "Uma matéria-prima não transformada"
+        },
+        "explanation": "Um bem de consumo é comprado para ser utilizado diretamente pelos consumidores."
+      },
+      "ht": {
+        "question": "Kisa yon byen konsomasyon ye?",
+        "options": {
+          "A": "Yon pwodwi ki sèvi pou satisfè yon bezwen dirèkteman",
+          "B": "Yon machin yo itilize nan faktori",
+          "C": "Yon zouti ki fèt sèlman pou antrepriz",
+          "D": "Yon matyè premyè ki poko transfòme"
+        },
+        "explanation": "Yon byen konsomasyon se yon pwodwi moun achte pou yo itilize dirèkteman."
+      },
+      "de": {
+        "question": "Was ist ein Konsumgut?",
+        "options": {
+          "A": "Ein Produkt, das direkt ein Bedürfnis erfüllt",
+          "B": "Eine Maschine in einer Fabrik",
+          "C": "Ein Werkzeug, das nur für Unternehmen bestimmt ist",
+          "D": "Ein unverarbeiteter Rohstoff"
+        },
+        "explanation": "Ein Konsumgut wird gekauft, um direkt von Verbrauchern genutzt zu werden."
+      },
+      "ar": {
+        "question": "ما المقصود بالسلعة الاستهلاكية؟",
+        "options": {
+          "A": "منتج يهدف إلى تلبية حاجة مباشرة",
+          "B": "آلة تُستخدم في مصنع",
+          "C": "أداة مخصصة للشركات فقط",
+          "D": "مادة خام غير معالجة"
+        },
+        "explanation": "السلعة الاستهلاكية هي منتج يشتريه المستهلك لاستخدامه مباشرة."
+      },
+      "zh-CN": {
+        "question": "什么是消费品？",
+        "options": {
+          "A": "用于直接满足需求的产品",
+          "B": "工厂使用的机器",
+          "C": "仅供企业使用的工具",
+          "D": "未经加工的原材料"
+        },
+        "explanation": "消费品是消费者购买后直接使用的产品。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-004",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle est la différence entre un bien et un service ?",
+        "options": {
+          "A": "Un bien est toujours gratuit",
+          "B": "Un service est toujours matériel",
+          "C": "Un bien ne peut jamais être vendu",
+          "D": "Un bien est généralement matériel, tandis qu'un service est une prestation"
+        },
+        "explanation": "Un bien est généralement un objet matériel, alors qu'un service est une activité ou une prestation."
+      },
+      "en": {
+        "question": "What is the difference between a good and a service?",
+        "options": {
+          "A": "A good is always free",
+          "B": "A service is always physical",
+          "C": "A good can never be sold",
+          "D": "A good is generally tangible, while a service is an activity"
+        },
+        "explanation": "A good is generally a physical object, whereas a service is an activity or performance."
+      },
+      "es": {
+        "question": "¿Cuál es la diferencia entre un bien y un servicio?",
+        "options": {
+          "A": "Un bien siempre es gratuito",
+          "B": "Un servicio siempre es material",
+          "C": "Un bien nunca puede venderse",
+          "D": "Un bien suele ser material, mientras que un servicio es una prestación"
+        },
+        "explanation": "Un bien suele ser un objeto material, mientras que un servicio es una actividad o prestación."
+      },
+      "pt": {
+        "question": "Qual é a diferença entre um bem e um serviço?",
+        "options": {
+          "A": "Um bem é sempre gratuito",
+          "B": "Um serviço é sempre material",
+          "C": "Um bem nunca pode ser vendido",
+          "D": "Um bem geralmente é material, enquanto um serviço é uma prestação"
+        },
+        "explanation": "Um bem geralmente é um objeto material, enquanto um serviço é uma atividade ou prestação."
+      },
+      "ht": {
+        "question": "Ki diferans ki genyen ant yon byen ak yon sèvis?",
+        "options": {
+          "A": "Yon byen toujou gratis",
+          "B": "Yon sèvis toujou materyèl",
+          "C": "Yo pa janm ka vann yon byen",
+          "D": "Yon byen anjeneral se yon objè, tandiske yon sèvis se yon aktivite"
+        },
+        "explanation": "Yon byen anjeneral se yon objè fizik, tandiske yon sèvis se yon aktivite oswa yon prestasyon."
+      },
+      "de": {
+        "question": "Was ist der Unterschied zwischen einem Gut und einer Dienstleistung?",
+        "options": {
+          "A": "Ein Gut ist immer kostenlos",
+          "B": "Eine Dienstleistung ist immer materiell",
+          "C": "Ein Gut kann niemals verkauft werden",
+          "D": "Ein Gut ist meist materiell, eine Dienstleistung dagegen eine Tätigkeit"
+        },
+        "explanation": "Ein Gut ist meist ein körperlicher Gegenstand, während eine Dienstleistung eine Tätigkeit ist."
+      },
+      "ar": {
+        "question": "ما الفرق بين السلعة والخدمة؟",
+        "options": {
+          "A": "السلعة مجانية دائمًا",
+          "B": "الخدمة مادية دائمًا",
+          "C": "لا يمكن بيع السلعة أبدًا",
+          "D": "السلعة غالبًا مادية، بينما الخدمة نشاط أو أداء"
+        },
+        "explanation": "السلعة غالبًا شيء مادي، أما الخدمة فهي نشاط أو عمل يُقدَّم للآخرين."
+      },
+      "zh-CN": {
+        "question": "商品和服务有什么区别？",
+        "options": {
+          "A": "商品总是免费的",
+          "B": "服务总是有形的",
+          "C": "商品永远不能出售",
+          "D": "商品通常是有形的，而服务是一种活动或提供"
+        },
+        "explanation": "商品通常是有形物品，而服务是一种活动或为他人提供的服务。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-005",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel est l'objectif principal de la consommation ?",
+        "options": {
+          "A": "Créer des matières premières",
+          "B": "Satisfaire des besoins et des désirs",
+          "C": "Fabriquer des machines",
+          "D": "Organiser le transport des marchandises"
+        },
+        "explanation": "La consommation correspond à l'utilisation de biens et de services pour satisfaire des besoins ou des désirs."
+      },
+      "en": {
+        "question": "What is the main purpose of consumption?",
+        "options": {
+          "A": "Creating raw materials",
+          "B": "Satisfying needs and wants",
+          "C": "Manufacturing machines",
+          "D": "Organizing the transport of goods"
+        },
+        "explanation": "Consumption is the use of goods and services to satisfy needs or wants."
+      },
+      "es": {
+        "question": "¿Cuál es el objetivo principal del consumo?",
+        "options": {
+          "A": "Crear materias primas",
+          "B": "Satisfacer necesidades y deseos",
+          "C": "Fabricar máquinas",
+          "D": "Organizar el transporte de mercancías"
+        },
+        "explanation": "El consumo consiste en utilizar bienes y servicios para satisfacer necesidades o deseos."
+      },
+      "pt": {
+        "question": "Qual é o principal objetivo do consumo?",
+        "options": {
+          "A": "Criar matérias-primas",
+          "B": "Satisfazer necessidades e desejos",
+          "C": "Fabricar máquinas",
+          "D": "Organizar o transporte de mercadorias"
+        },
+        "explanation": "O consumo consiste em utilizar bens e serviços para satisfazer necessidades ou desejos."
+      },
+      "ht": {
+        "question": "Ki objektif prensipal konsomasyon an?",
+        "options": {
+          "A": "Kreye matyè premyè",
+          "B": "Satisfè bezwen ak dezi",
+          "C": "Fabrike machin",
+          "D": "Òganize transpò machandiz"
+        },
+        "explanation": "Konsomasyon se itilizasyon byen ak sèvis pou satisfè bezwen oswa dezi."
+      },
+      "de": {
+        "question": "Was ist das Hauptziel des Konsums?",
+        "options": {
+          "A": "Rohstoffe herstellen",
+          "B": "Bedürfnisse und Wünsche erfüllen",
+          "C": "Maschinen herstellen",
+          "D": "Den Warentransport organisieren"
+        },
+        "explanation": "Konsum ist die Nutzung von Gütern und Dienstleistungen zur Erfüllung von Bedürfnissen und Wünschen."
+      },
+      "ar": {
+        "question": "ما الهدف الرئيسي من الاستهلاك؟",
+        "options": {
+          "A": "إنشاء المواد الخام",
+          "B": "تلبية الاحتياجات والرغبات",
+          "C": "تصنيع الآلات",
+          "D": "تنظيم نقل البضائع"
+        },
+        "explanation": "الاستهلاك هو استخدام السلع والخدمات لتلبية الاحتياجات أو الرغبات."
+      },
+      "zh-CN": {
+        "question": "消费的主要目的是什么？",
+        "options": {
+          "A": "创造原材料",
+          "B": "满足需求和愿望",
+          "C": "制造机器",
+          "D": "组织货物运输"
+        },
+        "explanation": "消费是使用商品和服务来满足人们的需求或愿望。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-006",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Qui est appelé consommateur dans une économie ?",
+        "options": {
+          "A": "Uniquement le propriétaire d'une usine",
+          "B": "Toute personne qui fabrique des produits",
+          "C": "Une personne qui utilise des biens ou des services",
+          "D": "Uniquement un commerçant"
+        },
+        "explanation": "Un consommateur est une personne qui achète ou utilise des biens et des services pour satisfaire ses besoins."
+      },
+      "en": {
+        "question": "Who is called a consumer in an economy?",
+        "options": {
+          "A": "Only a factory owner",
+          "B": "Anyone who manufactures products",
+          "C": "A person who uses goods or services",
+          "D": "Only a merchant"
+        },
+        "explanation": "A consumer is someone who buys or uses goods and services to meet their needs."
+      },
+      "es": {
+        "question": "¿Quién es considerado consumidor en una economía?",
+        "options": {
+          "A": "Solo el propietario de una fábrica",
+          "B": "Cualquier persona que fabrica productos",
+          "C": "Una persona que utiliza bienes o servicios",
+          "D": "Solo un comerciante"
+        },
+        "explanation": "Un consumidor es quien compra o utiliza bienes y servicios para satisfacer sus necesidades."
+      },
+      "pt": {
+        "question": "Quem é considerado consumidor em uma economia?",
+        "options": {
+          "A": "Apenas o proprietário de uma fábrica",
+          "B": "Qualquer pessoa que fabrica produtos",
+          "C": "Uma pessoa que utiliza bens ou serviços",
+          "D": "Apenas um comerciante"
+        },
+        "explanation": "Um consumidor é quem compra ou utiliza bens e serviços para satisfazer suas necessidades."
+      },
+      "ht": {
+        "question": "Ki moun yo rele konsomatè nan yon ekonomi?",
+        "options": {
+          "A": "Se sèlman pwopriyetè yon faktori",
+          "B": "Nenpòt moun ki fabrike pwodwi",
+          "C": "Yon moun ki itilize byen oswa sèvis",
+          "D": "Se sèlman yon machann"
+        },
+        "explanation": "Yon konsomatè se yon moun ki achte oswa itilize byen ak sèvis pou satisfè bezwen li."
+      },
+      "de": {
+        "question": "Wer wird in einer Wirtschaft als Verbraucher bezeichnet?",
+        "options": {
+          "A": "Nur der Besitzer einer Fabrik",
+          "B": "Jede Person, die Produkte herstellt",
+          "C": "Eine Person, die Güter oder Dienstleistungen nutzt",
+          "D": "Nur ein Händler"
+        },
+        "explanation": "Ein Verbraucher ist eine Person, die Güter und Dienstleistungen kauft oder nutzt, um ihre Bedürfnisse zu erfüllen."
+      },
+      "ar": {
+        "question": "من يُسمى مستهلكًا في الاقتصاد؟",
+        "options": {
+          "A": "مالك مصنع فقط",
+          "B": "كل من يصنع المنتجات",
+          "C": "شخص يستخدم السلع أو الخدمات",
+          "D": "تاجر فقط"
+        },
+        "explanation": "المستهلك هو شخص يشتري السلع والخدمات أو يستخدمها لتلبية احتياجاته."
+      },
+      "zh-CN": {
+        "question": "在经济活动中，谁被称为消费者？",
+        "options": {
+          "A": "只有工厂所有者",
+          "B": "任何制造产品的人",
+          "C": "使用商品或服务的人",
+          "D": "只有商人"
+        },
+        "explanation": "消费者是购买或使用商品和服务来满足自身需求的人。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-007",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel exemple représente une consommation de service ?",
+        "options": {
+          "A": "Prendre un taxi",
+          "B": "Acheter un sac",
+          "C": "Acheter une table",
+          "D": "Acheter des chaussures"
+        },
+        "explanation": "Prendre un taxi signifie utiliser un service de transport plutôt qu'acheter un objet matériel."
+      },
+      "en": {
+        "question": "Which example represents the consumption of a service?",
+        "options": {
+          "A": "Taking a taxi",
+          "B": "Buying a bag",
+          "C": "Buying a table",
+          "D": "Buying shoes"
+        },
+        "explanation": "Taking a taxi means using a transportation service rather than buying a physical object."
+      },
+      "es": {
+        "question": "¿Qué ejemplo representa el consumo de un servicio?",
+        "options": {
+          "A": "Tomar un taxi",
+          "B": "Comprar un bolso",
+          "C": "Comprar una mesa",
+          "D": "Comprar zapatos"
+        },
+        "explanation": "Tomar un taxi significa utilizar un servicio de transporte en lugar de comprar un objeto material."
+      },
+      "pt": {
+        "question": "Qual exemplo representa o consumo de um serviço?",
+        "options": {
+          "A": "Pegar um táxi",
+          "B": "Comprar uma bolsa",
+          "C": "Comprar uma mesa",
+          "D": "Comprar sapatos"
+        },
+        "explanation": "Pegar um táxi significa utilizar um serviço de transporte, e não comprar um objeto material."
+      },
+      "ht": {
+        "question": "Ki egzanp ki reprezante konsomasyon yon sèvis?",
+        "options": {
+          "A": "Pran yon taksi",
+          "B": "Achte yon sak",
+          "C": "Achte yon tab",
+          "D": "Achte soulye"
+        },
+        "explanation": "Pran yon taksi vle di itilize yon sèvis transpò olye ou achte yon objè fizik."
+      },
+      "de": {
+        "question": "Welches Beispiel zeigt den Konsum einer Dienstleistung?",
+        "options": {
+          "A": "Ein Taxi nehmen",
+          "B": "Eine Tasche kaufen",
+          "C": "Einen Tisch kaufen",
+          "D": "Schuhe kaufen"
+        },
+        "explanation": "Ein Taxi zu nehmen bedeutet, eine Transportdienstleistung zu nutzen, statt einen Gegenstand zu kaufen."
+      },
+      "ar": {
+        "question": "أي مثال يمثل استهلاك خدمة؟",
+        "options": {
+          "A": "استقلال سيارة أجرة",
+          "B": "شراء حقيبة",
+          "C": "شراء طاولة",
+          "D": "شراء أحذية"
+        },
+        "explanation": "استقلال سيارة أجرة يعني استخدام خدمة نقل بدلًا من شراء شيء مادي."
+      },
+      "zh-CN": {
+        "question": "以下哪个例子属于服务消费？",
+        "options": {
+          "A": "乘坐出租车",
+          "B": "购买一个包",
+          "C": "购买一张桌子",
+          "D": "购买鞋子"
+        },
+        "explanation": "乘坐出租车意味着使用交通服务，而不是购买有形物品。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-008",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Que désigne la consommation intermédiaire d'une entreprise ?",
+        "options": {
+          "A": "Les produits achetés par les clients",
+          "B": "Les bénéfices distribués aux actionnaires",
+          "C": "Les économies personnelles du dirigeant",
+          "D": "Les biens et services utilisés pendant la production"
+        },
+        "explanation": "La consommation intermédiaire correspond aux biens et services utilisés ou transformés au cours du processus de production."
+      },
+      "en": {
+        "question": "What does a company's intermediate consumption refer to?",
+        "options": {
+          "A": "Products purchased by customers",
+          "B": "Profits distributed to shareholders",
+          "C": "The manager's personal savings",
+          "D": "Goods and services used during production"
+        },
+        "explanation": "Intermediate consumption includes goods and services used or transformed during the production process."
+      },
+      "es": {
+        "question": "¿A qué se refiere el consumo intermedio de una empresa?",
+        "options": {
+          "A": "A los productos comprados por los clientes",
+          "B": "A los beneficios distribuidos a los accionistas",
+          "C": "A los ahorros personales del director",
+          "D": "A los bienes y servicios utilizados durante la producción"
+        },
+        "explanation": "El consumo intermedio incluye los bienes y servicios utilizados o transformados durante el proceso de producción."
+      },
+      "pt": {
+        "question": "A que se refere o consumo intermediário de uma empresa?",
+        "options": {
+          "A": "Aos produtos comprados pelos clientes",
+          "B": "Aos lucros distribuídos aos acionistas",
+          "C": "Às economias pessoais do diretor",
+          "D": "Aos bens e serviços utilizados durante a produção"
+        },
+        "explanation": "O consumo intermediário inclui bens e serviços utilizados ou transformados durante o processo de produção."
+      },
+      "ht": {
+        "question": "Kisa konsomasyon entèmedyè yon antrepriz vle di?",
+        "options": {
+          "A": "Pwodwi kliyan yo achte",
+          "B": "Pwofi yo distribye bay aksyonè yo",
+          "C": "Ekonomi pèsonèl direktè a",
+          "D": "Byen ak sèvis yo itilize pandan pwodiksyon"
+        },
+        "explanation": "Konsomasyon entèmedyè gen ladan byen ak sèvis yo itilize oswa transfòme pandan pwodiksyon."
+      },
+      "de": {
+        "question": "Was bedeutet der Vorleistungsverbrauch eines Unternehmens?",
+        "options": {
+          "A": "Von Kunden gekaufte Produkte",
+          "B": "An Aktionäre ausgeschüttete Gewinne",
+          "C": "Die persönlichen Ersparnisse des Geschäftsführers",
+          "D": "Während der Produktion verwendete Güter und Dienstleistungen"
+        },
+        "explanation": "Der Vorleistungsverbrauch umfasst Güter und Dienstleistungen, die während des Produktionsprozesses verwendet oder verarbeitet werden."
+      },
+      "ar": {
+        "question": "ماذا يعني الاستهلاك الوسيط للشركة؟",
+        "options": {
+          "A": "المنتجات التي يشتريها العملاء",
+          "B": "الأرباح الموزعة على المساهمين",
+          "C": "المدخرات الشخصية للمدير",
+          "D": "السلع والخدمات المستخدمة أثناء الإنتاج"
+        },
+        "explanation": "يشمل الاستهلاك الوسيط السلع والخدمات المستخدمة أو المحوّلة خلال عملية الإنتاج."
+      },
+      "zh-CN": {
+        "question": "企业的中间消耗指什么？",
+        "options": {
+          "A": "顾客购买的产品",
+          "B": "分配给股东的利润",
+          "C": "经理的个人储蓄",
+          "D": "生产过程中使用的商品和服务"
+        },
+        "explanation": "中间消耗包括生产过程中使用或加工的商品和服务。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-009",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi une entreprise investit-elle dans de nouvelles machines ?",
+        "options": {
+          "A": "Pour supprimer tous les besoins des consommateurs",
+          "B": "Pour améliorer ou augmenter sa capacité de production",
+          "C": "Pour empêcher les ventes",
+          "D": "Pour remplacer automatiquement tous ses clients"
+        },
+        "explanation": "Les machines sont des biens d'équipement qui peuvent améliorer la productivité et augmenter les capacités de production."
+      },
+      "en": {
+        "question": "Why does a company invest in new machines?",
+        "options": {
+          "A": "To eliminate all consumer needs",
+          "B": "To improve or increase its production capacity",
+          "C": "To prevent sales",
+          "D": "To automatically replace all its customers"
+        },
+        "explanation": "Machines are capital goods that can improve productivity and increase production capacity."
+      },
+      "es": {
+        "question": "¿Por qué una empresa invierte en nuevas máquinas?",
+        "options": {
+          "A": "Para eliminar todas las necesidades de los consumidores",
+          "B": "Para mejorar o aumentar su capacidad de producción",
+          "C": "Para impedir las ventas",
+          "D": "Para reemplazar automáticamente a todos sus clientes"
+        },
+        "explanation": "Las máquinas son bienes de capital que pueden mejorar la productividad y aumentar la capacidad de producción."
+      },
+      "pt": {
+        "question": "Por que uma empresa investe em novas máquinas?",
+        "options": {
+          "A": "Para eliminar todas as necessidades dos consumidores",
+          "B": "Para melhorar ou aumentar sua capacidade de produção",
+          "C": "Para impedir as vendas",
+          "D": "Para substituir automaticamente todos os seus clientes"
+        },
+        "explanation": "As máquinas são bens de capital que podem melhorar a produtividade e aumentar a capacidade de produção."
+      },
+      "ht": {
+        "question": "Poukisa yon antrepriz envesti nan nouvo machin?",
+        "options": {
+          "A": "Pou elimine tout bezwen konsomatè yo",
+          "B": "Pou amelyore oswa ogmante kapasite pwodiksyon li",
+          "C": "Pou anpeche lavant",
+          "D": "Pou ranplase tout kliyan li otomatikman"
+        },
+        "explanation": "Machin yo se byen kapital ki kapab amelyore pwodiktivite epi ogmante kapasite pwodiksyon."
+      },
+      "de": {
+        "question": "Warum investiert ein Unternehmen in neue Maschinen?",
+        "options": {
+          "A": "Um alle Bedürfnisse der Verbraucher zu beseitigen",
+          "B": "Um seine Produktionskapazität zu verbessern oder zu erhöhen",
+          "C": "Um Verkäufe zu verhindern",
+          "D": "Um automatisch alle Kunden zu ersetzen"
+        },
+        "explanation": "Maschinen sind Investitionsgüter, die die Produktivität und die Produktionskapazität steigern können."
+      },
+      "ar": {
+        "question": "لماذا تستثمر شركة في آلات جديدة؟",
+        "options": {
+          "A": "لإلغاء جميع احتياجات المستهلكين",
+          "B": "لتحسين قدرتها الإنتاجية أو زيادتها",
+          "C": "لمنع المبيعات",
+          "D": "لاستبدال جميع عملائها تلقائيًا"
+        },
+        "explanation": "الآلات من السلع الرأسمالية التي يمكن أن تحسن الإنتاجية وتزيد القدرة الإنتاجية."
+      },
+      "zh-CN": {
+        "question": "企业为什么投资购买新机器？",
+        "options": {
+          "A": "为了消除消费者的所有需求",
+          "B": "为了改善或提高生产能力",
+          "C": "为了阻止销售",
+          "D": "为了自动替换所有客户"
+        },
+        "explanation": "机器属于资本品，可以提高生产率并扩大生产能力。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-010",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce que la productivité ?",
+        "options": {
+          "A": "Le nombre de clients d'une entreprise",
+          "B": "Le montant total des impôts",
+          "C": "La quantité produite par rapport aux ressources utilisées",
+          "D": "Le prix d'un produit sur le marché"
+        },
+        "explanation": "La productivité mesure l'efficacité avec laquelle les ressources, comme le travail ou les machines, permettent de produire."
+      },
+      "en": {
+        "question": "What is productivity?",
+        "options": {
+          "A": "The number of customers a company has",
+          "B": "The total amount of taxes",
+          "C": "The output produced compared with the resources used",
+          "D": "The market price of a product"
+        },
+        "explanation": "Productivity measures how efficiently resources such as labor and machines are used to produce goods or services."
+      },
+      "es": {
+        "question": "¿Qué es la productividad?",
+        "options": {
+          "A": "El número de clientes de una empresa",
+          "B": "La cantidad total de impuestos",
+          "C": "La cantidad producida en relación con los recursos utilizados",
+          "D": "El precio de un producto en el mercado"
+        },
+        "explanation": "La productividad mide la eficiencia con la que se utilizan recursos como el trabajo y las máquinas para producir."
+      },
+      "pt": {
+        "question": "O que é produtividade?",
+        "options": {
+          "A": "O número de clientes de uma empresa",
+          "B": "O valor total dos impostos",
+          "C": "A quantidade produzida em relação aos recursos utilizados",
+          "D": "O preço de um produto no mercado"
+        },
+        "explanation": "A produtividade mede a eficiência com que recursos como trabalho e máquinas são utilizados para produzir."
+      },
+      "ht": {
+        "question": "Kisa pwodiktivite ye?",
+        "options": {
+          "A": "Kantite kliyan yon antrepriz genyen",
+          "B": "Kantite total taks",
+          "C": "Kantite yo pwodui parapò ak resous yo itilize",
+          "D": "Pri yon pwodwi sou mache a"
+        },
+        "explanation": "Pwodiktivite mezire jan yo itilize resous tankou travay ak machin avèk efikasite pou pwodui."
+      },
+      "de": {
+        "question": "Was ist Produktivität?",
+        "options": {
+          "A": "Die Anzahl der Kunden eines Unternehmens",
+          "B": "Die Gesamtmenge der Steuern",
+          "C": "Die produzierte Menge im Verhältnis zu den eingesetzten Ressourcen",
+          "D": "Der Marktpreis eines Produkts"
+        },
+        "explanation": "Produktivität misst, wie effizient Ressourcen wie Arbeit und Maschinen zur Herstellung eingesetzt werden."
+      },
+      "ar": {
+        "question": "ما المقصود بالإنتاجية؟",
+        "options": {
+          "A": "عدد عملاء الشركة",
+          "B": "إجمالي الضرائب",
+          "C": "كمية الإنتاج مقارنة بالموارد المستخدمة",
+          "D": "سعر المنتج في السوق"
+        },
+        "explanation": "تقيس الإنتاجية مدى كفاءة استخدام الموارد مثل العمل والآلات في الإنتاج."
+      },
+      "zh-CN": {
+        "question": "什么是生产率？",
+        "options": {
+          "A": "企业的客户数量",
+          "B": "税收总额",
+          "C": "产出数量与所使用资源之间的关系",
+          "D": "产品的市场价格"
+        },
+        "explanation": "生产率衡量劳动和机器等资源在生产中的使用效率。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-011",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Que signifie la consommation durable ?",
+        "options": {
+          "A": "Consommer en tenant compte des effets sur l'environnement et les ressources",
+          "B": "Acheter le plus de produits possible",
+          "C": "Jeter systématiquement les objets encore utilisables",
+          "D": "Utiliser uniquement des produits importés"
+        },
+        "explanation": "La consommation durable cherche à répondre aux besoins tout en limitant les effets négatifs sur l'environnement et les ressources futures."
+      },
+      "en": {
+        "question": "What does sustainable consumption mean?",
+        "options": {
+          "A": "Consuming while considering effects on the environment and resources",
+          "B": "Buying as many products as possible",
+          "C": "Always throwing away usable objects",
+          "D": "Using only imported products"
+        },
+        "explanation": "Sustainable consumption meets needs while limiting negative effects on the environment and future resources."
+      },
+      "es": {
+        "question": "¿Qué significa el consumo sostenible?",
+        "options": {
+          "A": "Consumir teniendo en cuenta los efectos sobre el medioambiente y los recursos",
+          "B": "Comprar tantos productos como sea posible",
+          "C": "Tirar siempre los objetos que todavía sirven",
+          "D": "Utilizar únicamente productos importados"
+        },
+        "explanation": "El consumo sostenible busca satisfacer las necesidades limitando los efectos negativos sobre el medioambiente y los recursos futuros."
+      },
+      "pt": {
+        "question": "O que significa consumo sustentável?",
+        "options": {
+          "A": "Consumir considerando os efeitos sobre o ambiente e os recursos",
+          "B": "Comprar o maior número possível de produtos",
+          "C": "Jogar fora sempre os objetos que ainda podem ser usados",
+          "D": "Utilizar apenas produtos importados"
+        },
+        "explanation": "O consumo sustentável procura satisfazer necessidades limitando os efeitos negativos sobre o ambiente e os recursos futuros."
+      },
+      "ht": {
+        "question": "Kisa konsomasyon dirab vle di?",
+        "options": {
+          "A": "Konsome pandan nou konsidere efè sou anviwònman ak resous yo",
+          "B": "Achte plis pwodwi posib",
+          "C": "Toujou jete bagay ki ka sèvi ankò",
+          "D": "Itilize sèlman pwodwi enpòte"
+        },
+        "explanation": "Konsomasyon dirab chèche satisfè bezwen pandan li limite move efè sou anviwònman ak resous pou lavni."
+      },
+      "de": {
+        "question": "Was bedeutet nachhaltiger Konsum?",
+        "options": {
+          "A": "Konsumieren unter Berücksichtigung der Auswirkungen auf Umwelt und Ressourcen",
+          "B": "So viele Produkte wie möglich kaufen",
+          "C": "Noch brauchbare Gegenstände immer wegwerfen",
+          "D": "Nur importierte Produkte verwenden"
+        },
+        "explanation": "Nachhaltiger Konsum erfüllt Bedürfnisse und begrenzt zugleich negative Auswirkungen auf Umwelt und zukünftige Ressourcen."
+      },
+      "ar": {
+        "question": "ماذا يعني الاستهلاك المستدام؟",
+        "options": {
+          "A": "الاستهلاك مع مراعاة التأثيرات على البيئة والموارد",
+          "B": "شراء أكبر عدد ممكن من المنتجات",
+          "C": "رمي الأشياء القابلة للاستخدام دائمًا",
+          "D": "استخدام المنتجات المستوردة فقط"
+        },
+        "explanation": "يسعى الاستهلاك المستدام إلى تلبية الاحتياجات مع الحد من الآثار السلبية على البيئة والموارد المستقبلية."
+      },
+      "zh-CN": {
+        "question": "可持续消费是什么意思？",
+        "options": {
+          "A": "消费时考虑对环境和资源的影响",
+          "B": "尽可能购买更多产品",
+          "C": "总是丢弃仍可使用的物品",
+          "D": "只使用进口产品"
+        },
+        "explanation": "可持续消费旨在满足需求，同时减少对环境和未来资源的负面影响。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-012",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel est le rôle des matières premières dans la production ?",
+        "options": {
+          "A": "Elles servent uniquement à fixer les prix",
+          "B": "Elles remplacent les consommateurs",
+          "C": "Elles sont toujours des produits finis",
+          "D": "Elles servent de base à la fabrication d'autres produits"
+        },
+        "explanation": "Les matières premières sont des ressources utilisées comme éléments de base pour fabriquer des produits."
+      },
+      "en": {
+        "question": "What is the role of raw materials in production?",
+        "options": {
+          "A": "They are used only to set prices",
+          "B": "They replace consumers",
+          "C": "They are always finished products",
+          "D": "They serve as the basis for making other products"
+        },
+        "explanation": "Raw materials are resources used as basic inputs to manufacture products."
+      },
+      "es": {
+        "question": "¿Cuál es el papel de las materias primas en la producción?",
+        "options": {
+          "A": "Sirven únicamente para fijar precios",
+          "B": "Sustituyen a los consumidores",
+          "C": "Siempre son productos terminados",
+          "D": "Sirven de base para fabricar otros productos"
+        },
+        "explanation": "Las materias primas son recursos utilizados como elementos básicos para fabricar productos."
+      },
+      "pt": {
+        "question": "Qual é o papel das matérias-primas na produção?",
+        "options": {
+          "A": "Servem apenas para definir preços",
+          "B": "Substituem os consumidores",
+          "C": "São sempre produtos acabados",
+          "D": "Servem de base para fabricar outros produtos"
+        },
+        "explanation": "As matérias-primas são recursos utilizados como elementos básicos para fabricar produtos."
+      },
+      "ht": {
+        "question": "Ki wòl matyè premyè yo genyen nan pwodiksyon?",
+        "options": {
+          "A": "Yo sèvi sèlman pou fikse pri",
+          "B": "Yo ranplase konsomatè yo",
+          "C": "Yo toujou pwodwi ki fini",
+          "D": "Yo sèvi kòm baz pou fabrike lòt pwodwi"
+        },
+        "explanation": "Matyè premyè yo se resous yo itilize kòm eleman debaz pou fabrike pwodwi."
+      },
+      "de": {
+        "question": "Welche Rolle spielen Rohstoffe in der Produktion?",
+        "options": {
+          "A": "Sie dienen nur zur Preisfestlegung",
+          "B": "Sie ersetzen die Verbraucher",
+          "C": "Sie sind immer fertige Produkte",
+          "D": "Sie bilden die Grundlage für die Herstellung anderer Produkte"
+        },
+        "explanation": "Rohstoffe sind Ressourcen, die als grundlegende Ausgangsstoffe zur Herstellung von Produkten dienen."
+      },
+      "ar": {
+        "question": "ما دور المواد الخام في الإنتاج؟",
+        "options": {
+          "A": "تُستخدم فقط لتحديد الأسعار",
+          "B": "تحل محل المستهلكين",
+          "C": "تكون دائمًا منتجات نهائية",
+          "D": "تُستخدم أساسًا لصناعة منتجات أخرى"
+        },
+        "explanation": "المواد الخام موارد تُستخدم كعناصر أساسية في تصنيع المنتجات."
+      },
+      "zh-CN": {
+        "question": "原材料在生产中有什么作用？",
+        "options": {
+          "A": "它们只用于确定价格",
+          "B": "它们取代消费者",
+          "C": "它们总是成品",
+          "D": "它们是制造其他产品的基础"
+        },
+        "explanation": "原材料是制造产品时使用的基础资源。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-013",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Que représente la valeur ajoutée créée par une entreprise ?",
+        "options": {
+          "A": "La totalité de ses dépenses personnelles",
+          "B": "La richesse créée par son activité de production",
+          "C": "Le nombre de ses concurrents",
+          "D": "Le montant de ses importations uniquement"
+        },
+        "explanation": "La valeur ajoutée mesure la richesse créée par l'entreprise grâce à son activité, après déduction des consommations intermédiaires."
+      },
+      "en": {
+        "question": "What does the value added created by a company represent?",
+        "options": {
+          "A": "All its personal expenses",
+          "B": "The wealth created through its production activity",
+          "C": "The number of its competitors",
+          "D": "Only the value of its imports"
+        },
+        "explanation": "Value added measures the wealth created by a company through its activity, after subtracting intermediate consumption."
+      },
+      "es": {
+        "question": "¿Qué representa el valor añadido creado por una empresa?",
+        "options": {
+          "A": "Todos sus gastos personales",
+          "B": "La riqueza creada por su actividad productiva",
+          "C": "El número de sus competidores",
+          "D": "Únicamente el valor de sus importaciones"
+        },
+        "explanation": "El valor añadido mide la riqueza creada por la empresa después de descontar los consumos intermedios."
+      },
+      "pt": {
+        "question": "O que representa o valor acrescentado criado por uma empresa?",
+        "options": {
+          "A": "Todas as suas despesas pessoais",
+          "B": "A riqueza criada pela sua atividade de produção",
+          "C": "O número de seus concorrentes",
+          "D": "Apenas o valor de suas importações"
+        },
+        "explanation": "O valor acrescentado mede a riqueza criada pela empresa após a dedução dos consumos intermediários."
+      },
+      "ht": {
+        "question": "Kisa valè ajoute yon antrepriz kreye reprezante?",
+        "options": {
+          "A": "Tout depans pèsonèl li",
+          "B": "Richès aktivite pwodiksyon li kreye",
+          "C": "Kantite konkiran li genyen",
+          "D": "Valè enpòtasyon li sèlman"
+        },
+        "explanation": "Valè ajoute mezire richès antrepriz la kreye apre yo fin retire konsomasyon entèmedyè yo."
+      },
+      "de": {
+        "question": "Was stellt die von einem Unternehmen geschaffene Wertschöpfung dar?",
+        "options": {
+          "A": "Alle persönlichen Ausgaben",
+          "B": "Den durch die Produktionstätigkeit geschaffenen Wohlstand",
+          "C": "Die Anzahl seiner Konkurrenten",
+          "D": "Nur den Wert seiner Importe"
+        },
+        "explanation": "Die Wertschöpfung misst den geschaffenen Wert nach Abzug der Vorleistungen."
+      },
+      "ar": {
+        "question": "ماذا تمثل القيمة المضافة التي تنشئها الشركة؟",
+        "options": {
+          "A": "جميع نفقاتها الشخصية",
+          "B": "الثروة الناتجة عن نشاطها الإنتاجي",
+          "C": "عدد منافسيها",
+          "D": "قيمة وارداتها فقط"
+        },
+        "explanation": "تقيس القيمة المضافة الثروة التي تنشئها الشركة بعد خصم الاستهلاك الوسيط."
+      },
+      "zh-CN": {
+        "question": "企业创造的增加值代表什么？",
+        "options": {
+          "A": "企业所有的个人支出",
+          "B": "企业生产活动创造的财富",
+          "C": "企业竞争对手的数量",
+          "D": "仅仅是进口的价值"
+        },
+        "explanation": "增加值衡量企业生产活动创造的财富，即扣除中间消耗后的价值。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-014",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel acteur économique consomme principalement des biens et services pour ses besoins quotidiens ?",
+        "options": {
+          "A": "La banque centrale",
+          "B": "L'administration fiscale",
+          "C": "Les ménages",
+          "D": "Les autorités douanières"
+        },
+        "explanation": "Les ménages regroupent les personnes qui consomment des biens et des services pour satisfaire leurs besoins."
+      },
+      "en": {
+        "question": "Which economic actor mainly consumes goods and services for daily needs?",
+        "options": {
+          "A": "The central bank",
+          "B": "The tax administration",
+          "C": "Households",
+          "D": "Customs authorities"
+        },
+        "explanation": "Households consist of people who consume goods and services to meet their needs."
+      },
+      "es": {
+        "question": "¿Qué agente económico consume principalmente bienes y servicios para sus necesidades diarias?",
+        "options": {
+          "A": "El banco central",
+          "B": "La administración tributaria",
+          "C": "Los hogares",
+          "D": "Las autoridades aduaneras"
+        },
+        "explanation": "Los hogares reúnen a las personas que consumen bienes y servicios para satisfacer sus necesidades."
+      },
+      "pt": {
+        "question": "Qual agente econômico consome principalmente bens e serviços para suas necessidades diárias?",
+        "options": {
+          "A": "O banco central",
+          "B": "A administração tributária",
+          "C": "As famílias",
+          "D": "As autoridades aduaneiras"
+        },
+        "explanation": "As famílias são as pessoas que consomem bens e serviços para satisfazer suas necessidades."
+      },
+      "ht": {
+        "question": "Ki aktè ekonomik ki sitou konsome byen ak sèvis pou bezwen chak jou?",
+        "options": {
+          "A": "Bank santral la",
+          "B": "Administrasyon taks la",
+          "C": "Kay yo oswa fanmi yo",
+          "D": "Otorite ladwàn yo"
+        },
+        "explanation": "Fanmi yo se moun ki konsome byen ak sèvis pou satisfè bezwen yo."
+      },
+      "de": {
+        "question": "Welcher Wirtschaftsakteur verbraucht hauptsächlich Güter und Dienstleistungen für den täglichen Bedarf?",
+        "options": {
+          "A": "Die Zentralbank",
+          "B": "Die Steuerverwaltung",
+          "C": "Die privaten Haushalte",
+          "D": "Die Zollbehörden"
+        },
+        "explanation": "Private Haushalte umfassen Personen, die Güter und Dienstleistungen zur Erfüllung ihrer Bedürfnisse konsumieren."
+      },
+      "ar": {
+        "question": "أي جهة اقتصادية تستهلك السلع والخدمات أساسًا لتلبية احتياجاتها اليومية؟",
+        "options": {
+          "A": "البنك المركزي",
+          "B": "إدارة الضرائب",
+          "C": "الأسر",
+          "D": "سلطات الجمارك"
+        },
+        "explanation": "تضم الأسر الأشخاص الذين يستهلكون السلع والخدمات لتلبية احتياجاتهم."
+      },
+      "zh-CN": {
+        "question": "哪种经济主体主要为了日常需求而消费商品和服务？",
+        "options": {
+          "A": "中央银行",
+          "B": "税务机关",
+          "C": "家庭",
+          "D": "海关部门"
+        },
+        "explanation": "家庭由消费商品和服务以满足自身需求的人组成。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-015",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi les entreprises cherchent-elles à réduire leurs coûts de production ?",
+        "options": {
+          "A": "Pour utiliser leurs ressources plus efficacement et améliorer leur rentabilité",
+          "B": "Pour rendre tous les produits gratuits",
+          "C": "Pour empêcher les consommateurs d'acheter",
+          "D": "Pour supprimer le besoin de matières premières"
+        },
+        "explanation": "Réduire les coûts peut aider une entreprise à améliorer son efficacité et sa rentabilité, sans nécessairement diminuer la qualité."
+      },
+      "en": {
+        "question": "Why do companies try to reduce their production costs?",
+        "options": {
+          "A": "To use resources more efficiently and improve profitability",
+          "B": "To make all products free",
+          "C": "To prevent consumers from buying",
+          "D": "To eliminate the need for raw materials"
+        },
+        "explanation": "Reducing costs can help a company improve efficiency and profitability without necessarily lowering quality."
+      },
+      "es": {
+        "question": "¿Por qué las empresas intentan reducir sus costos de producción?",
+        "options": {
+          "A": "Para utilizar los recursos de manera más eficiente y mejorar su rentabilidad",
+          "B": "Para hacer gratuitos todos los productos",
+          "C": "Para impedir que los consumidores compren",
+          "D": "Para eliminar la necesidad de materias primas"
+        },
+        "explanation": "Reducir los costos puede mejorar la eficiencia y la rentabilidad sin necesariamente disminuir la calidad."
+      },
+      "pt": {
+        "question": "Por que as empresas procuram reduzir seus custos de produção?",
+        "options": {
+          "A": "Para utilizar os recursos com mais eficiência e melhorar sua rentabilidade",
+          "B": "Para tornar todos os produtos gratuitos",
+          "C": "Para impedir que os consumidores comprem",
+          "D": "Para eliminar a necessidade de matérias-primas"
+        },
+        "explanation": "Reduzir custos pode melhorar a eficiência e a rentabilidade sem necessariamente diminuir a qualidade."
+      },
+      "ht": {
+        "question": "Poukisa antrepriz yo chèche diminye depans pwodiksyon yo?",
+        "options": {
+          "A": "Pou itilize resous yo pi byen epi amelyore rentabilite yo",
+          "B": "Pou fè tout pwodwi yo gratis",
+          "C": "Pou anpeche konsomatè yo achte",
+          "D": "Pou elimine bezwen matyè premyè"
+        },
+        "explanation": "Diminye depans yo kapab amelyore efikasite ak rentabilite yon antrepriz san li pa oblije bese kalite pwodwi yo."
+      },
+      "de": {
+        "question": "Warum versuchen Unternehmen, ihre Produktionskosten zu senken?",
+        "options": {
+          "A": "Um Ressourcen effizienter zu nutzen und die Rentabilität zu verbessern",
+          "B": "Um alle Produkte kostenlos zu machen",
+          "C": "Um Verbraucher vom Kauf abzuhalten",
+          "D": "Um den Bedarf an Rohstoffen abzuschaffen"
+        },
+        "explanation": "Kostensenkungen können Effizienz und Rentabilität verbessern, ohne zwangsläufig die Qualität zu verringern."
+      },
+      "ar": {
+        "question": "لماذا تسعى الشركات إلى خفض تكاليف الإنتاج؟",
+        "options": {
+          "A": "لاستخدام الموارد بكفاءة أكبر وتحسين الربحية",
+          "B": "لجعل جميع المنتجات مجانية",
+          "C": "لمنع المستهلكين من الشراء",
+          "D": "لإلغاء الحاجة إلى المواد الخام"
+        },
+        "explanation": "يمكن أن يساعد خفض التكاليف الشركة على تحسين الكفاءة والربحية دون خفض الجودة بالضرورة."
+      },
+      "zh-CN": {
+        "question": "企业为什么努力降低生产成本？",
+        "options": {
+          "A": "为了更有效地利用资源并提高盈利能力",
+          "B": "为了让所有产品免费",
+          "C": "为了阻止消费者购买",
+          "D": "为了消除对原材料的需求"
+        },
+        "explanation": "降低成本可以帮助企业提高效率和盈利能力，但不一定意味着降低质量。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-016",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Qu'est-ce qu'un bien durable ?",
+        "options": {
+          "A": "Un produit qui doit être consommé immédiatement",
+          "B": "Un produit qui ne peut jamais être réparé",
+          "C": "Un produit qui disparaît après une seule utilisation",
+          "D": "Un bien qui peut être utilisé pendant une longue période"
+        },
+        "explanation": "Un bien durable est conçu pour être utilisé pendant une période relativement longue, comme une voiture ou un réfrigérateur."
+      },
+      "en": {
+        "question": "What is a durable good?",
+        "options": {
+          "A": "A product that must be consumed immediately",
+          "B": "A product that can never be repaired",
+          "C": "A product that disappears after one use",
+          "D": "A good that can be used over a long period"
+        },
+        "explanation": "A durable good is intended to be used for a relatively long time, such as a car or a refrigerator."
+      },
+      "es": {
+        "question": "¿Qué es un bien duradero?",
+        "options": {
+          "A": "Un producto que debe consumirse inmediatamente",
+          "B": "Un producto que nunca puede repararse",
+          "C": "Un producto que desaparece después de un solo uso",
+          "D": "Un bien que puede utilizarse durante mucho tiempo"
+        },
+        "explanation": "Un bien duradero está destinado a utilizarse durante un período relativamente largo, como un automóvil o un refrigerador."
+      },
+      "pt": {
+        "question": "O que é um bem durável?",
+        "options": {
+          "A": "Um produto que deve ser consumido imediatamente",
+          "B": "Um produto que nunca pode ser consertado",
+          "C": "Um produto que desaparece após um único uso",
+          "D": "Um bem que pode ser utilizado durante muito tempo"
+        },
+        "explanation": "Um bem durável é destinado a ser utilizado por um período relativamente longo, como um carro ou uma geladeira."
+      },
+      "ht": {
+        "question": "Kisa yon byen dirab ye?",
+        "options": {
+          "A": "Yon pwodwi yo dwe konsome touswit",
+          "B": "Yon pwodwi yo pa janm ka repare",
+          "C": "Yon pwodwi ki disparèt apre yon sèl itilizasyon",
+          "D": "Yon byen yo kapab itilize pandan yon bon bout tan"
+        },
+        "explanation": "Yon byen dirab fèt pou sèvi pandan yon bon bout tan, tankou yon machin oswa yon frijidè."
+      },
+      "de": {
+        "question": "Was ist ein langlebiges Gut?",
+        "options": {
+          "A": "Ein Produkt, das sofort verbraucht werden muss",
+          "B": "Ein Produkt, das niemals repariert werden kann",
+          "C": "Ein Produkt, das nach einmaliger Nutzung verschwindet",
+          "D": "Ein Gut, das über einen langen Zeitraum genutzt werden kann"
+        },
+        "explanation": "Ein langlebiges Gut ist für eine relativ lange Nutzungsdauer bestimmt, beispielsweise ein Auto oder ein Kühlschrank."
+      },
+      "ar": {
+        "question": "ما السلعة المعمرة؟",
+        "options": {
+          "A": "منتج يجب استهلاكه فورًا",
+          "B": "منتج لا يمكن إصلاحه أبدًا",
+          "C": "منتج يختفي بعد استخدام واحد",
+          "D": "سلعة يمكن استخدامها لفترة طويلة"
+        },
+        "explanation": "السلعة المعمرة مصممة للاستخدام مدة طويلة نسبيًا، مثل السيارة أو الثلاجة."
+      },
+      "zh-CN": {
+        "question": "什么是耐用品？",
+        "options": {
+          "A": "必须立即消费的产品",
+          "B": "永远无法维修的产品",
+          "C": "使用一次后就消失的产品",
+          "D": "可以长期使用的商品"
+        },
+        "explanation": "耐用品可以使用较长时间，例如汽车或冰箱。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-017",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel exemple illustre un bien non durable ?",
+        "options": {
+          "A": "Une maison",
+          "B": "Une bouteille d'eau consommée",
+          "C": "Un réfrigérateur",
+          "D": "Une voiture"
+        },
+        "explanation": "Un bien non durable est généralement consommé rapidement ou utilisé en peu de temps, comme une boisson ou un aliment."
+      },
+      "en": {
+        "question": "Which example illustrates a non-durable good?",
+        "options": {
+          "A": "A house",
+          "B": "A bottle of water that is consumed",
+          "C": "A refrigerator",
+          "D": "A car"
+        },
+        "explanation": "A non-durable good is generally consumed quickly or used in a short time, such as a drink or food."
+      },
+      "es": {
+        "question": "¿Qué ejemplo ilustra un bien no duradero?",
+        "options": {
+          "A": "Una casa",
+          "B": "Una botella de agua que se consume",
+          "C": "Un refrigerador",
+          "D": "Un automóvil"
+        },
+        "explanation": "Un bien no duradero suele consumirse rápidamente o utilizarse durante poco tiempo, como una bebida o un alimento."
+      },
+      "pt": {
+        "question": "Qual exemplo ilustra um bem não durável?",
+        "options": {
+          "A": "Uma casa",
+          "B": "Uma garrafa de água consumida",
+          "C": "Uma geladeira",
+          "D": "Um carro"
+        },
+        "explanation": "Um bem não durável geralmente é consumido rapidamente ou utilizado por pouco tempo, como uma bebida ou um alimento."
+      },
+      "ht": {
+        "question": "Ki egzanp ki montre yon byen ki pa dirab?",
+        "options": {
+          "A": "Yon kay",
+          "B": "Yon boutèy dlo yo bwè",
+          "C": "Yon frijidè",
+          "D": "Yon machin"
+        },
+        "explanation": "Yon byen ki pa dirab anjeneral konsome rapidman oswa itilize pandan yon ti tan, tankou yon bwason oswa yon manje."
+      },
+      "de": {
+        "question": "Welches Beispiel zeigt ein Verbrauchsgut?",
+        "options": {
+          "A": "Ein Haus",
+          "B": "Eine getrunkene Flasche Wasser",
+          "C": "Ein Kühlschrank",
+          "D": "Ein Auto"
+        },
+        "explanation": "Ein Verbrauchsgut wird meist schnell verbraucht oder nur kurze Zeit genutzt, etwa ein Getränk oder ein Lebensmittel."
+      },
+      "ar": {
+        "question": "أي مثال يوضح سلعة غير معمرة؟",
+        "options": {
+          "A": "منزل",
+          "B": "زجاجة ماء يتم استهلاكها",
+          "C": "ثلاجة",
+          "D": "سيارة"
+        },
+        "explanation": "السلعة غير المعمرة تُستهلك عادة بسرعة أو تُستخدم لفترة قصيرة، مثل المشروبات أو الطعام."
+      },
+      "zh-CN": {
+        "question": "以下哪个例子属于非耐用品？",
+        "options": {
+          "A": "一栋房子",
+          "B": "一瓶被喝掉的水",
+          "C": "一台冰箱",
+          "D": "一辆汽车"
+        },
+        "explanation": "非耐用品通常会很快被消耗或只能短时间使用，例如饮料或食品。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-018",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Comment appelle-t-on la transformation de matières premières en produits finis ?",
+        "options": {
+          "A": "La spéculation",
+          "B": "La consommation finale",
+          "C": "Le processus de production",
+          "D": "L'épargne"
+        },
+        "explanation": "Le processus de production regroupe les opérations qui transforment des ressources et des matières premières en biens ou services."
+      },
+      "en": {
+        "question": "What is the transformation of raw materials into finished products called?",
+        "options": {
+          "A": "Speculation",
+          "B": "Final consumption",
+          "C": "The production process",
+          "D": "Saving"
+        },
+        "explanation": "The production process includes the operations that transform resources and raw materials into goods or services."
+      },
+      "es": {
+        "question": "¿Cómo se llama la transformación de materias primas en productos terminados?",
+        "options": {
+          "A": "La especulación",
+          "B": "El consumo final",
+          "C": "El proceso de producción",
+          "D": "El ahorro"
+        },
+        "explanation": "El proceso de producción reúne las operaciones que transforman recursos y materias primas en bienes o servicios."
+      },
+      "pt": {
+        "question": "Como se chama a transformação de matérias-primas em produtos acabados?",
+        "options": {
+          "A": "A especulação",
+          "B": "O consumo final",
+          "C": "O processo de produção",
+          "D": "A poupança"
+        },
+        "explanation": "O processo de produção reúne as operações que transformam recursos e matérias-primas em bens ou serviços."
+      },
+      "ht": {
+        "question": "Ki non yo bay transfòmasyon matyè premyè an pwodwi fini?",
+        "options": {
+          "A": "Espekilasyon",
+          "B": "Konsomasyon final",
+          "C": "Pwosesis pwodiksyon an",
+          "D": "Ekonomi"
+        },
+        "explanation": "Pwosesis pwodiksyon an gen ladan operasyon ki transfòme resous ak matyè premyè an byen oswa sèvis."
+      },
+      "de": {
+        "question": "Wie nennt man die Umwandlung von Rohstoffen in fertige Produkte?",
+        "options": {
+          "A": "Spekulation",
+          "B": "Endverbrauch",
+          "C": "Produktionsprozess",
+          "D": "Sparen"
+        },
+        "explanation": "Der Produktionsprozess umfasst die Vorgänge, bei denen Ressourcen und Rohstoffe in Güter oder Dienstleistungen umgewandelt werden."
+      },
+      "ar": {
+        "question": "ماذا تسمى عملية تحويل المواد الخام إلى منتجات نهائية؟",
+        "options": {
+          "A": "المضاربة",
+          "B": "الاستهلاك النهائي",
+          "C": "عملية الإنتاج",
+          "D": "الادخار"
+        },
+        "explanation": "تشمل عملية الإنتاج العمليات التي تحول الموارد والمواد الخام إلى سلع أو خدمات."
+      },
+      "zh-CN": {
+        "question": "将原材料转化为成品的过程叫什么？",
+        "options": {
+          "A": "投机",
+          "B": "最终消费",
+          "C": "生产过程",
+          "D": "储蓄"
+        },
+        "explanation": "生产过程包括将资源和原材料转化为商品或服务的各项活动。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-019",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel effet peut avoir une hausse de la productivité sur une entreprise ?",
+        "options": {
+          "A": "Elle peut produire davantage avec les mêmes ressources",
+          "B": "Elle doit obligatoirement fermer",
+          "C": "Elle ne peut plus vendre ses produits",
+          "D": "Elle perd automatiquement tous ses employés"
+        },
+        "explanation": "Une productivité plus élevée permet généralement d'obtenir davantage de production avec une quantité donnée de ressources."
+      },
+      "en": {
+        "question": "What effect can higher productivity have on a company?",
+        "options": {
+          "A": "It may produce more with the same resources",
+          "B": "It must automatically close",
+          "C": "It can no longer sell its products",
+          "D": "It automatically loses all its employees"
+        },
+        "explanation": "Higher productivity generally makes it possible to produce more with a given amount of resources."
+      },
+      "es": {
+        "question": "¿Qué efecto puede tener un aumento de la productividad en una empresa?",
+        "options": {
+          "A": "Puede producir más con los mismos recursos",
+          "B": "Debe cerrar obligatoriamente",
+          "C": "Ya no puede vender sus productos",
+          "D": "Pierde automáticamente a todos sus empleados"
+        },
+        "explanation": "Una mayor productividad permite generalmente obtener más producción con una cantidad determinada de recursos."
+      },
+      "pt": {
+        "question": "Que efeito um aumento da produtividade pode ter em uma empresa?",
+        "options": {
+          "A": "Ela pode produzir mais com os mesmos recursos",
+          "B": "Ela deve obrigatoriamente fechar",
+          "C": "Ela não pode mais vender seus produtos",
+          "D": "Ela perde automaticamente todos os seus funcionários"
+        },
+        "explanation": "Uma produtividade maior geralmente permite produzir mais com uma quantidade determinada de recursos."
+      },
+      "ht": {
+        "question": "Ki efè yon ogmantasyon pwodiktivite kapab genyen sou yon antrepriz?",
+        "options": {
+          "A": "Li kapab pwodui plis ak menm resous yo",
+          "B": "Li oblije fèmen",
+          "C": "Li pa kapab vann pwodwi li ankò",
+          "D": "Li pèdi tout anplwaye li otomatikman"
+        },
+        "explanation": "Lè pwodiktivite ogmante, antrepriz la kapab pwodui plis ak menm kantite resous yo."
+      },
+      "de": {
+        "question": "Welche Wirkung kann eine höhere Produktivität auf ein Unternehmen haben?",
+        "options": {
+          "A": "Es kann mit denselben Ressourcen mehr produzieren",
+          "B": "Es muss zwangsläufig schließen",
+          "C": "Es kann seine Produkte nicht mehr verkaufen",
+          "D": "Es verliert automatisch alle Mitarbeiter"
+        },
+        "explanation": "Eine höhere Produktivität ermöglicht es in der Regel, mit einer bestimmten Menge an Ressourcen mehr zu produzieren."
+      },
+      "ar": {
+        "question": "ما التأثير الذي يمكن أن تحدثه زيادة الإنتاجية على الشركة؟",
+        "options": {
+          "A": "يمكنها إنتاج المزيد باستخدام الموارد نفسها",
+          "B": "يجب عليها الإغلاق حتمًا",
+          "C": "لا يمكنها بيع منتجاتها بعد الآن",
+          "D": "تفقد جميع موظفيها تلقائيًا"
+        },
+        "explanation": "تسمح الإنتاجية الأعلى عادة بإنتاج كمية أكبر باستخدام مقدار محدد من الموارد."
+      },
+      "zh-CN": {
+        "question": "生产率提高会对企业产生什么影响？",
+        "options": {
+          "A": "企业可以用相同的资源生产更多产品",
+          "B": "企业必须关闭",
+          "C": "企业无法再销售产品",
+          "D": "企业会自动失去所有员工"
+        },
+        "explanation": "生产率提高通常意味着企业能够用一定数量的资源生产更多产品。"
+      }
+    }
+  },
+  {
+    "id": "ECO-005-020",
+    "categoryId": "economy",
+    "seriesId": "ECO-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Pourquoi la production et la consommation sont-elles liées ?",
+        "options": {
+          "A": "Parce qu'elles désignent exactement la même activité",
+          "B": "Parce que la consommation supprime toujours la production",
+          "C": "Parce que la production dépend uniquement des banques",
+          "D": "Parce que la production fournit les biens et services qui peuvent ensuite être consommés"
+        },
+        "explanation": "La production crée les biens et services, tandis que la consommation correspond à leur utilisation pour satisfaire des besoins."
+      },
+      "en": {
+        "question": "Why are production and consumption connected?",
+        "options": {
+          "A": "Because they describe exactly the same activity",
+          "B": "Because consumption always eliminates production",
+          "C": "Because production depends only on banks",
+          "D": "Because production provides goods and services that can then be consumed"
+        },
+        "explanation": "Production creates goods and services, while consumption is their use to satisfy needs."
+      },
+      "es": {
+        "question": "¿Por qué están relacionadas la producción y el consumo?",
+        "options": {
+          "A": "Porque describen exactamente la misma actividad",
+          "B": "Porque el consumo siempre elimina la producción",
+          "C": "Porque la producción depende únicamente de los bancos",
+          "D": "Porque la producción proporciona bienes y servicios que después pueden consumirse"
+        },
+        "explanation": "La producción crea bienes y servicios, mientras que el consumo consiste en utilizarlos para satisfacer necesidades."
+      },
+      "pt": {
+        "question": "Por que a produção e o consumo estão relacionados?",
+        "options": {
+          "A": "Porque representam exatamente a mesma atividade",
+          "B": "Porque o consumo sempre elimina a produção",
+          "C": "Porque a produção depende apenas dos bancos",
+          "D": "Porque a produção fornece bens e serviços que depois podem ser consumidos"
+        },
+        "explanation": "A produção cria bens e serviços, enquanto o consumo consiste em utilizá-los para satisfazer necessidades."
+      },
+      "ht": {
+        "question": "Poukisa pwodiksyon ak konsomasyon gen rapò youn ak lòt?",
+        "options": {
+          "A": "Paske yo vle di egzakteman menm aktivite a",
+          "B": "Paske konsomasyon toujou elimine pwodiksyon",
+          "C": "Paske pwodiksyon depann sèlman de bank yo",
+          "D": "Paske pwodiksyon bay byen ak sèvis moun kapab konsome apre sa"
+        },
+        "explanation": "Pwodiksyon kreye byen ak sèvis, tandiske konsomasyon se itilizasyon yo pou satisfè bezwen."
+      },
+      "de": {
+        "question": "Warum hängen Produktion und Konsum zusammen?",
+        "options": {
+          "A": "Weil sie genau dieselbe Tätigkeit bezeichnen",
+          "B": "Weil Konsum die Produktion immer beseitigt",
+          "C": "Weil die Produktion nur von Banken abhängt",
+          "D": "Weil die Produktion Güter und Dienstleistungen bereitstellt, die anschließend konsumiert werden können"
+        },
+        "explanation": "Die Produktion schafft Güter und Dienstleistungen, während der Konsum deren Nutzung zur Erfüllung von Bedürfnissen bezeichnet."
+      },
+      "ar": {
+        "question": "لماذا يرتبط الإنتاج بالاستهلاك؟",
+        "options": {
+          "A": "لأنهما يعنيان النشاط نفسه تمامًا",
+          "B": "لأن الاستهلاك يلغي الإنتاج دائمًا",
+          "C": "لأن الإنتاج يعتمد على البنوك فقط",
+          "D": "لأن الإنتاج يوفر السلع والخدمات التي يمكن استهلاكها لاحقًا"
+        },
+        "explanation": "ينشئ الإنتاج السلع والخدمات، بينما يعني الاستهلاك استخدامها لتلبية الاحتياجات."
+      },
+      "zh-CN": {
+        "question": "为什么生产和消费彼此相关？",
+        "options": {
+          "A": "因为它们表示完全相同的活动",
+          "B": "因为消费总是消除生产",
+          "C": "因为生产只依赖银行",
+          "D": "因为生产提供商品和服务，之后可以被消费"
+        },
+        "explanation": "生产创造商品和服务，而消费是使用这些商品和服务来满足需求。"
+      }
+    }
+  }
+]

@@ -1,0 +1,1496 @@
+{
+  "id": "ECO-009",
+  "category": "economy",
+  "title": {
+    "fr": "Les marchés et la concurrence",
+    "en": "Markets and Competition",
+    "es": "Los mercados y la competencia",
+    "pt": "Os mercados e a concorrência",
+    "ht": "Mache yo ak konpetisyon",
+    "de": "Märkte und Wettbewerb",
+    "ar": "الأسواق والمنافسة",
+    "zh-CN": "市场与竞争"
+  },
+  "questions": [
+    {
+      "id": "ECO-009-001",
+      "question": {
+        "fr": "Qu'est-ce qu'un marché en économie ?",
+        "en": "What is a market in economics?",
+        "es": "¿Qué es un mercado en economía?",
+        "pt": "O que é um mercado em economia?",
+        "ht": "Kisa yon mache ye nan ekonomi?",
+        "de": "Was ist ein Markt in der Wirtschaft?",
+        "ar": "ما هو السوق في علم الاقتصاد؟",
+        "zh-CN": "经济学中的市场是什么？"
+      },
+      "options": {
+        "fr": [
+          "Un lieu où les prix sont toujours fixes",
+          "Un système où acheteurs et vendeurs échangent des biens ou services",
+          "Un établissement bancaire",
+          "Une entreprise publique"
+        ],
+        "en": [
+          "A place where prices are always fixed",
+          "A system where buyers and sellers exchange goods or services",
+          "A banking institution",
+          "A public company"
+        ],
+        "es": [
+          "Un lugar donde los precios siempre son fijos",
+          "Un sistema donde compradores y vendedores intercambian bienes o servicios",
+          "Una institución bancaria",
+          "Una empresa pública"
+        ],
+        "pt": [
+          "Um lugar onde os preços são sempre fixos",
+          "Um sistema onde compradores e vendedores trocam bens ou serviços",
+          "Uma instituição bancária",
+          "Uma empresa pública"
+        ],
+        "ht": [
+          "Yon kote pri yo toujou fiks",
+          "Yon sistèm kote achtè ak vandè fè echanj byen oswa sèvis",
+          "Yon enstitisyon bankè",
+          "Yon antrepriz piblik"
+        ],
+        "de": [
+          "Ein Ort mit immer festen Preisen",
+          "Ein System, in dem Käufer und Verkäufer Waren oder Dienstleistungen austauschen",
+          "Ein Bankinstitut",
+          "Ein öffentliches Unternehmen"
+        ],
+        "ar": [
+          "مكان تكون فيه الأسعار ثابتة دائمًا",
+          "نظام يتبادل فيه المشترون والبائعون السلع أو الخدمات",
+          "مؤسسة مصرفية",
+          "شركة عامة"
+        ],
+        "zh-CN": [
+          "一个价格始终固定的地方",
+          "买卖双方交换商品或服务的系统",
+          "一家银行机构",
+          "一家公共企业"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Un marché met en relation les acheteurs et les vendeurs afin qu'ils puissent échanger des biens ou des services.",
+        "en": "A market connects buyers and sellers so they can exchange goods or services.",
+        "es": "Un mercado conecta a compradores y vendedores para que puedan intercambiar bienes o servicios.",
+        "pt": "Um mercado liga compradores e vendedores para que possam trocar bens ou serviços.",
+        "ht": "Yon mache mete achtè ak vandè an kontak pou yo ka fè echanj byen oswa sèvis.",
+        "de": "Ein Markt bringt Käufer und Verkäufer zusammen, damit sie Waren oder Dienstleistungen austauschen können.",
+        "ar": "يربط السوق بين المشترين والبائعين لكي يتمكنوا من تبادل السلع أو الخدمات.",
+        "zh-CN": "市场将买方和卖方联系起来，使他们能够交换商品或服务。"
+      }
+    },
+    {
+      "id": "ECO-009-002",
+      "question": {
+        "fr": "Quel est le rôle principal d'un prix sur un marché ?",
+        "en": "What is the main role of a price in a market?",
+        "es": "¿Cuál es la función principal de un precio en un mercado?",
+        "pt": "Qual é a principal função de um preço em um mercado?",
+        "ht": "Ki wòl prensipal yon pri genyen nan yon mache?",
+        "de": "Was ist die Hauptaufgabe eines Preises auf einem Markt?",
+        "ar": "ما الدور الرئيسي للسعر في السوق؟",
+        "zh-CN": "价格在市场中的主要作用是什么？"
+      },
+      "options": {
+        "fr": [
+          "Informer sur la valeur d'échange et aider à coordonner l'offre et la demande",
+          "Supprimer tous les concurrents",
+          "Garantir un bénéfice à chaque entreprise",
+          "Empêcher les consommateurs d'acheter"
+        ],
+        "en": [
+          "Signal exchange value and help coordinate supply and demand",
+          "Eliminate all competitors",
+          "Guarantee profits for every business",
+          "Prevent consumers from buying"
+        ],
+        "es": [
+          "Indicar el valor de intercambio y ayudar a coordinar la oferta y la demanda",
+          "Eliminar a todos los competidores",
+          "Garantizar beneficios a todas las empresas",
+          "Impedir que los consumidores compren"
+        ],
+        "pt": [
+          "Indicar o valor de troca e ajudar a coordenar a oferta e a procura",
+          "Eliminar todos os concorrentes",
+          "Garantir lucros a todas as empresas",
+          "Impedir os consumidores de comprar"
+        ],
+        "ht": [
+          "Montre valè echanj la epi ede mete òf ak demann an ekilib",
+          "Elimine tout konpetitè",
+          "Garanti tout antrepriz ap fè pwofi",
+          "Anpeche konsomatè yo achte"
+        ],
+        "de": [
+          "Den Tauschwert anzeigen und Angebot und Nachfrage koordinieren helfen",
+          "Alle Konkurrenten beseitigen",
+          "Jedem Unternehmen Gewinne garantieren",
+          "Verbraucher vom Kaufen abhalten"
+        ],
+        "ar": [
+          "الإشارة إلى قيمة التبادل والمساعدة في تنسيق العرض والطلب",
+          "القضاء على جميع المنافسين",
+          "ضمان الأرباح لكل شركة",
+          "منع المستهلكين من الشراء"
+        ],
+        "zh-CN": [
+          "反映交换价值，并帮助协调供给与需求",
+          "消除所有竞争者",
+          "保证每家企业都盈利",
+          "阻止消费者购买"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le prix transmet des informations sur la rareté et la valeur d'un produit et influence les décisions des acheteurs et des vendeurs.",
+        "en": "Price communicates information about a product's scarcity and value and influences buyers' and sellers' decisions.",
+        "es": "El precio transmite información sobre la escasez y el valor de un producto e influye en las decisiones de compradores y vendedores.",
+        "pt": "O preço transmite informações sobre a escassez e o valor de um produto e influencia as decisões de compradores e vendedores.",
+        "ht": "Pri a bay enfòmasyon sou jan yon pwodwi ra ak valè li, epi li enfliyanse desizyon achtè ak vandè yo.",
+        "de": "Der Preis vermittelt Informationen über Knappheit und Wert eines Produkts und beeinflusst die Entscheidungen von Käufern und Verkäufern.",
+        "ar": "ينقل السعر معلومات عن ندرة المنتج وقيمته ويؤثر في قرارات المشترين والبائعين.",
+        "zh-CN": "价格传递商品稀缺程度和价值的信息，并影响买卖双方的决策。"
+      }
+    },
+    {
+      "id": "ECO-009-003",
+      "question": {
+        "fr": "Que signifie la concurrence entre entreprises ?",
+        "en": "What does competition between businesses mean?",
+        "es": "¿Qué significa la competencia entre empresas?",
+        "pt": "O que significa a concorrência entre empresas?",
+        "ht": "Kisa konpetisyon ant antrepriz vle di?",
+        "de": "Was bedeutet Wettbewerb zwischen Unternehmen?",
+        "ar": "ماذا تعني المنافسة بين الشركات؟",
+        "zh-CN": "企业之间的竞争意味着什么？"
+      },
+      "options": {
+        "fr": [
+          "Les entreprises collaborent toujours",
+          "Les entreprises cherchent à attirer les mêmes clients",
+          "Les entreprises arrêtent de produire",
+          "Les prix deviennent automatiquement identiques"
+        ],
+        "en": [
+          "Businesses always cooperate",
+          "Businesses try to attract the same customers",
+          "Businesses stop producing",
+          "Prices automatically become identical"
+        ],
+        "es": [
+          "Las empresas siempre cooperan",
+          "Las empresas intentan atraer a los mismos clientes",
+          "Las empresas dejan de producir",
+          "Los precios se vuelven automáticamente iguales"
+        ],
+        "pt": [
+          "As empresas cooperam sempre",
+          "As empresas procuram atrair os mesmos clientes",
+          "As empresas deixam de produzir",
+          "Os preços tornam-se automaticamente iguais"
+        ],
+        "ht": [
+          "Antrepriz yo toujou kolabore",
+          "Antrepriz yo chèche atire menm kliyan yo",
+          "Antrepriz yo sispann pwodui",
+          "Pri yo vin menm otomatikman"
+        ],
+        "de": [
+          "Unternehmen arbeiten immer zusammen",
+          "Unternehmen versuchen, dieselben Kunden zu gewinnen",
+          "Unternehmen stellen die Produktion ein",
+          "Preise werden automatisch gleich"
+        ],
+        "ar": [
+          "تتعاون الشركات دائمًا",
+          "تحاول الشركات جذب العملاء أنفسهم",
+          "تتوقف الشركات عن الإنتاج",
+          "تصبح الأسعار متطابقة تلقائيًا"
+        ],
+        "zh-CN": [
+          "企业总是合作",
+          "企业试图吸引相同的顾客",
+          "企业停止生产",
+          "价格自动变得相同"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La concurrence pousse les entreprises à proposer des prix, des produits ou des services capables d'attirer les consommateurs.",
+        "en": "Competition encourages businesses to offer prices, products, or services that attract consumers.",
+        "es": "La competencia impulsa a las empresas a ofrecer precios, productos o servicios capaces de atraer a los consumidores.",
+        "pt": "A concorrência incentiva as empresas a oferecer preços, produtos ou serviços capazes de atrair consumidores.",
+        "ht": "Konpetisyon ankouraje antrepriz yo ofri pri, pwodwi oswa sèvis ki ka atire konsomatè yo.",
+        "de": "Wettbewerb motiviert Unternehmen, Preise, Produkte oder Dienstleistungen anzubieten, die Verbraucher anziehen.",
+        "ar": "تدفع المنافسة الشركات إلى تقديم أسعار أو منتجات أو خدمات تجذب المستهلكين.",
+        "zh-CN": "竞争促使企业提供能够吸引消费者的价格、产品或服务。"
+      }
+    },
+    {
+      "id": "ECO-009-004",
+      "question": {
+        "fr": "Qu'est-ce qu'un monopole ?",
+        "en": "What is a monopoly?",
+        "es": "¿Qué es un monopolio?",
+        "pt": "O que é um monopólio?",
+        "ht": "Kisa yon monopòl ye?",
+        "de": "Was ist ein Monopol?",
+        "ar": "ما هو الاحتكار؟",
+        "zh-CN": "什么是垄断？"
+      },
+      "options": {
+        "fr": [
+          "Un marché avec de nombreux vendeurs",
+          "Un marché dominé par un seul fournisseur",
+          "Un marché sans acheteurs",
+          "Un marché où tous les produits sont gratuits"
+        ],
+        "en": [
+          "A market with many sellers",
+          "A market dominated by a single supplier",
+          "A market with no buyers",
+          "A market where all products are free"
+        ],
+        "es": [
+          "Un mercado con muchos vendedores",
+          "Un mercado dominado por un solo proveedor",
+          "Un mercado sin compradores",
+          "Un mercado donde todos los productos son gratuitos"
+        ],
+        "pt": [
+          "Um mercado com muitos vendedores",
+          "Um mercado dominado por um único fornecedor",
+          "Um mercado sem compradores",
+          "Um mercado onde todos os produtos são gratuitos"
+        ],
+        "ht": [
+          "Yon mache ki gen anpil vandè",
+          "Yon mache yon sèl founisè domine",
+          "Yon mache ki pa gen achtè",
+          "Yon mache kote tout pwodwi gratis"
+        ],
+        "de": [
+          "Ein Markt mit vielen Verkäufern",
+          "Ein Markt, der von einem einzigen Anbieter beherrscht wird",
+          "Ein Markt ohne Käufer",
+          "Ein Markt, auf dem alle Produkte kostenlos sind"
+        ],
+        "ar": [
+          "سوق يضم العديد من البائعين",
+          "سوق يهيمن عليه مورد واحد",
+          "سوق بلا مشترين",
+          "سوق تكون فيه جميع المنتجات مجانية"
+        ],
+        "zh-CN": [
+          "有许多卖方的市场",
+          "由单一供应商主导的市场",
+          "没有买方的市场",
+          "所有商品都免费的市场"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Un monopole existe lorsqu'une seule entreprise est le fournisseur dominant d'un produit ou service sur un marché donné.",
+        "en": "A monopoly exists when a single business is the dominant supplier of a product or service in a given market.",
+        "es": "Existe un monopolio cuando una sola empresa es el proveedor dominante de un producto o servicio en un mercado determinado.",
+        "pt": "Existe um monopólio quando uma única empresa é a principal fornecedora de um produto ou serviço em determinado mercado.",
+        "ht": "Gen monopòl lè yon sèl antrepriz se prensipal founisè yon pwodwi oswa sèvis sou yon mache.",
+        "de": "Ein Monopol liegt vor, wenn ein einziges Unternehmen der dominierende Anbieter eines Produkts oder einer Dienstleistung auf einem bestimmten Markt ist.",
+        "ar": "يوجد الاحتكار عندما تكون شركة واحدة هي المورد المهيمن لمنتج أو خدمة في سوق معين.",
+        "zh-CN": "当一家企业成为特定市场中某种商品或服务的主要供应商时，就形成了垄断。"
+      }
+    },
+    {
+      "id": "ECO-009-005",
+      "question": {
+        "fr": "Qu'est-ce qu'un oligopole ?",
+        "en": "What is an oligopoly?",
+        "es": "¿Qué es un oligopolio?",
+        "pt": "O que é um oligopólio?",
+        "ht": "Kisa yon oligopòl ye?",
+        "de": "Was ist ein Oligopol?",
+        "ar": "ما هو احتكار القلة؟",
+        "zh-CN": "什么是寡头市场？"
+      },
+      "options": {
+        "fr": [
+          "Un marché dominé par quelques grandes entreprises",
+          "Un marché avec un seul consommateur",
+          "Un marché sans concurrence possible",
+          "Un marché réservé aux produits agricoles"
+        ],
+        "en": [
+          "A market dominated by a few large businesses",
+          "A market with only one consumer",
+          "A market with no possible competition",
+          "A market reserved for agricultural products"
+        ],
+        "es": [
+          "Un mercado dominado por unas pocas grandes empresas",
+          "Un mercado con un solo consumidor",
+          "Un mercado sin competencia posible",
+          "Un mercado reservado a productos agrícolas"
+        ],
+        "pt": [
+          "Um mercado dominado por poucas grandes empresas",
+          "Um mercado com apenas um consumidor",
+          "Um mercado sem possibilidade de concorrência",
+          "Um mercado reservado a produtos agrícolas"
+        ],
+        "ht": [
+          "Yon mache kèk gwo antrepriz domine",
+          "Yon mache ki gen yon sèl konsomatè",
+          "Yon mache kote konpetisyon pa posib",
+          "Yon mache ki rezève pou pwodwi agrikòl"
+        ],
+        "de": [
+          "Ein Markt, der von wenigen großen Unternehmen beherrscht wird",
+          "Ein Markt mit nur einem Verbraucher",
+          "Ein Markt ohne mögliche Konkurrenz",
+          "Ein Markt nur für landwirtschaftliche Produkte"
+        ],
+        "ar": [
+          "سوق تهيمن عليه بضع شركات كبيرة",
+          "سوق يضم مستهلكًا واحدًا فقط",
+          "سوق لا يمكن أن توجد فيه منافسة",
+          "سوق مخصص للمنتجات الزراعية"
+        ],
+        "zh-CN": [
+          "由少数大型企业主导的市场",
+          "只有一名消费者的市场",
+          "不可能存在竞争的市场",
+          "专门销售农产品的市场"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Dans un oligopole, quelques entreprises importantes détiennent une grande part du marché et leurs décisions s'influencent mutuellement.",
+        "en": "In an oligopoly, a few major businesses hold a large share of the market and influence one another's decisions.",
+        "es": "En un oligopolio, unas pocas empresas importantes poseen una gran parte del mercado y sus decisiones se influyen mutuamente.",
+        "pt": "Num oligopólio, poucas empresas importantes detêm grande parte do mercado e influenciam as decisões umas das outras.",
+        "ht": "Nan yon oligopòl, kèk gwo antrepriz kontwole yon gwo pati nan mache a epi desizyon yo enfliyanse youn lòt.",
+        "de": "In einem Oligopol besitzen wenige große Unternehmen einen großen Marktanteil und beeinflussen sich gegenseitig durch ihre Entscheidungen.",
+        "ar": "في احتكار القلة، تمتلك بضع شركات كبيرة حصة كبيرة من السوق وتؤثر قراراتها بعضها في بعض.",
+        "zh-CN": "在寡头市场中，少数大型企业占据很大的市场份额，它们的决策会相互影响。"
+      }
+    },
+    {
+      "id": "ECO-009-006",
+      "question": {
+        "fr": "Que caractérise la concurrence parfaite dans le modèle économique ?",
+        "en": "What characterizes perfect competition in the economic model?",
+        "es": "¿Qué caracteriza a la competencia perfecta en el modelo económico?",
+        "pt": "O que caracteriza a concorrência perfeita no modelo económico?",
+        "ht": "Ki sa ki karakterize konpetisyon pafè nan modèl ekonomik la?",
+        "de": "Was kennzeichnet den vollkommenen Wettbewerb im Wirtschaftsmodell?",
+        "ar": "ما الذي يميز المنافسة الكاملة في النموذج الاقتصادي؟",
+        "zh-CN": "经济模型中的完全竞争有什么特征？"
+      },
+      "options": {
+        "fr": [
+          "Un seul vendeur fixe tous les prix",
+          "De nombreux acheteurs et vendeurs et des produits homogènes",
+          "Les entreprises interdisent l'entrée de nouveaux concurrents",
+          "Les consommateurs ne disposent d'aucune information"
+        ],
+        "en": [
+          "One seller sets all prices",
+          "Many buyers and sellers and homogeneous products",
+          "Businesses prevent new competitors from entering",
+          "Consumers have no information"
+        ],
+        "es": [
+          "Un solo vendedor fija todos los precios",
+          "Muchos compradores y vendedores y productos homogéneos",
+          "Las empresas impiden la entrada de nuevos competidores",
+          "Los consumidores no tienen información"
+        ],
+        "pt": [
+          "Um único vendedor define todos os preços",
+          "Muitos compradores e vendedores e produtos homogéneos",
+          "As empresas impedem a entrada de novos concorrentes",
+          "Os consumidores não têm informação"
+        ],
+        "ht": [
+          "Yon sèl vandè fikse tout pri yo",
+          "Anpil achtè ak vandè, ak pwodwi ki sanble anpil",
+          "Antrepriz yo anpeche nouvo konpetitè antre",
+          "Konsomatè yo pa gen okenn enfòmasyon"
+        ],
+        "de": [
+          "Ein Verkäufer legt alle Preise fest",
+          "Viele Käufer und Verkäufer sowie gleichartige Produkte",
+          "Unternehmen verhindern den Eintritt neuer Wettbewerber",
+          "Verbraucher haben keine Informationen"
+        ],
+        "ar": [
+          "بائع واحد يحدد جميع الأسعار",
+          "عدد كبير من المشترين والبائعين ومنتجات متجانسة",
+          "تمنع الشركات دخول منافسين جدد",
+          "لا يملك المستهلكون أي معلومات"
+        ],
+        "zh-CN": [
+          "一个卖方决定所有价格",
+          "买卖双方数量众多且产品同质",
+          "企业阻止新竞争者进入",
+          "消费者没有任何信息"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La concurrence parfaite est un modèle théorique fondé notamment sur de nombreux acteurs, des produits homogènes et une information accessible.",
+        "en": "Perfect competition is a theoretical model based on many participants, homogeneous products, and accessible information.",
+        "es": "La competencia perfecta es un modelo teórico basado, entre otros elementos, en muchos participantes, productos homogéneos e información accesible.",
+        "pt": "A concorrência perfeita é um modelo teórico baseado em muitos participantes, produtos homogéneos e informação acessível.",
+        "ht": "Konpetisyon pafè se yon modèl teyorik ki baze sou anpil patisipan, pwodwi ki sanble, ak enfòmasyon ki disponib.",
+        "de": "Vollkommener Wettbewerb ist ein theoretisches Modell mit vielen Marktteilnehmern, homogenen Produkten und zugänglichen Informationen.",
+        "ar": "المنافسة الكاملة نموذج نظري يقوم على وجود عدد كبير من المشاركين ومنتجات متجانسة ومعلومات متاحة.",
+        "zh-CN": "完全竞争是一种理论模型，其特点包括参与者众多、产品同质以及信息容易获取。"
+      }
+    },
+    {
+      "id": "ECO-009-007",
+      "question": {
+        "fr": "Qu'appelle-t-on une part de marché ?",
+        "en": "What is market share?",
+        "es": "¿Qué se entiende por cuota de mercado?",
+        "pt": "O que é uma quota de mercado?",
+        "ht": "Kisa yo rele pati mache?",
+        "de": "Was versteht man unter Marktanteil?",
+        "ar": "ما المقصود بالحصة السوقية؟",
+        "zh-CN": "什么是市场份额？"
+      },
+      "options": {
+        "fr": [
+          "La proportion des ventes d'une entreprise dans le marché total",
+          "Le nombre d'employés d'une entreprise",
+          "Le montant des impôts payés",
+          "La superficie d'un magasin"
+        ],
+        "en": [
+          "The proportion of a company's sales within the total market",
+          "The number of employees in a company",
+          "The amount of taxes paid",
+          "The floor area of a store"
+        ],
+        "es": [
+          "La proporción de las ventas de una empresa dentro del mercado total",
+          "El número de empleados de una empresa",
+          "La cantidad de impuestos pagados",
+          "La superficie de una tienda"
+        ],
+        "pt": [
+          "A proporção das vendas de uma empresa no mercado total",
+          "O número de funcionários de uma empresa",
+          "O montante de impostos pagos",
+          "A área de uma loja"
+        ],
+        "ht": [
+          "Pwopòsyon lavant yon antrepriz genyen nan tout mache a",
+          "Kantite anplwaye yon antrepriz genyen",
+          "Kantite taks li peye",
+          "Gwosè yon magazen"
+        ],
+        "de": [
+          "Der Anteil der Verkäufe eines Unternehmens am gesamten Markt",
+          "Die Anzahl der Beschäftigten eines Unternehmens",
+          "Die Höhe der gezahlten Steuern",
+          "Die Fläche eines Geschäfts"
+        ],
+        "ar": [
+          "نسبة مبيعات شركة من إجمالي السوق",
+          "عدد موظفي الشركة",
+          "مقدار الضرائب المدفوعة",
+          "مساحة المتجر"
+        ],
+        "zh-CN": [
+          "一家企业的销售额占整个市场销售额的比例",
+          "企业员工的数量",
+          "缴纳税款的金额",
+          "商店的面积"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La part de marché mesure le poids d'une entreprise par rapport à l'ensemble des ventes réalisées sur un marché.",
+        "en": "Market share measures a company's position relative to all sales made in a market.",
+        "es": "La cuota de mercado mide el peso de una empresa en relación con el conjunto de las ventas de un mercado.",
+        "pt": "A quota de mercado mede a importância de uma empresa em relação ao total das vendas de um mercado.",
+        "ht": "Pati mache mezire enpòtans lavant yon antrepriz genyen konpare ak tout lavant ki fèt sou mache a.",
+        "de": "Der Marktanteil misst die Bedeutung eines Unternehmens im Verhältnis zu allen Verkäufen auf einem Markt.",
+        "ar": "تقيس الحصة السوقية مكانة الشركة مقارنة بإجمالي المبيعات في السوق.",
+        "zh-CN": "市场份额衡量一家企业的销售额在整个市场销售额中所占的比例。"
+      }
+    },
+    {
+      "id": "ECO-009-008",
+      "question": {
+        "fr": "Que signifie une barrière à l'entrée sur un marché ?",
+        "en": "What does an entry barrier in a market mean?",
+        "es": "¿Qué significa una barrera de entrada en un mercado?",
+        "pt": "O que significa uma barreira à entrada num mercado?",
+        "ht": "Kisa yon baryè pou antre sou yon mache vle di?",
+        "de": "Was bedeutet eine Markteintrittsbarriere?",
+        "ar": "ماذا يعني وجود حاجز أمام دخول السوق؟",
+        "zh-CN": "市场进入壁垒是什么意思？"
+      },
+      "options": {
+        "fr": [
+          "Un obstacle qui rend difficile l'arrivée de nouvelles entreprises",
+          "Une réduction automatique des prix",
+          "Une publicité destinée aux clients",
+          "Une hausse obligatoire des salaires"
+        ],
+        "en": [
+          "An obstacle that makes it difficult for new businesses to enter",
+          "An automatic price reduction",
+          "Advertising aimed at customers",
+          "A mandatory wage increase"
+        ],
+        "es": [
+          "Un obstáculo que dificulta la entrada de nuevas empresas",
+          "Una reducción automática de precios",
+          "Publicidad dirigida a los clientes",
+          "Un aumento obligatorio de los salarios"
+        ],
+        "pt": [
+          "Um obstáculo que dificulta a entrada de novas empresas",
+          "Uma redução automática dos preços",
+          "Publicidade dirigida aos clientes",
+          "Um aumento obrigatório dos salários"
+        ],
+        "ht": [
+          "Yon obstak ki rann li difisil pou nouvo antrepriz antre",
+          "Yon rediksyon pri otomatik",
+          "Piblisite ki vize kliyan yo",
+          "Yon ogmantasyon salè obligatwa"
+        ],
+        "de": [
+          "Ein Hindernis, das neuen Unternehmen den Markteintritt erschwert",
+          "Eine automatische Preissenkung",
+          "Werbung für Kunden",
+          "Eine verpflichtende Lohnerhöhung"
+        ],
+        "ar": [
+          "عائق يجعل دخول الشركات الجديدة إلى السوق أمرًا صعبًا",
+          "انخفاض تلقائي في الأسعار",
+          "إعلانات موجهة للعملاء",
+          "زيادة إلزامية في الأجور"
+        ],
+        "zh-CN": [
+          "使新企业难以进入市场的障碍",
+          "自动降低价格",
+          "面向顾客的广告",
+          "强制提高工资"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les coûts élevés, les réglementations ou les brevets peuvent empêcher ou compliquer l'arrivée de nouveaux concurrents.",
+        "en": "High costs, regulations, or patents can prevent or complicate the entry of new competitors.",
+        "es": "Los costes elevados, las regulaciones o las patentes pueden impedir o dificultar la entrada de nuevos competidores.",
+        "pt": "Custos elevados, regulamentações ou patentes podem impedir ou dificultar a entrada de novos concorrentes.",
+        "ht": "Gwo depans, règleman oswa patant ka anpeche nouvo konpetitè antre fasil sou mache a.",
+        "de": "Hohe Kosten, Vorschriften oder Patente können den Eintritt neuer Wettbewerber verhindern oder erschweren.",
+        "ar": "يمكن أن تمنع التكاليف المرتفعة أو اللوائح أو براءات الاختراع دخول منافسين جدد أو تصعّبه.",
+        "zh-CN": "高昂的成本、法规或专利可能阻止或增加新竞争者进入市场的难度。"
+      }
+    },
+    {
+      "id": "ECO-009-009",
+      "question": {
+        "fr": "Pourquoi les entreprises cherchent-elles à se différencier ?",
+        "en": "Why do businesses try to differentiate themselves?",
+        "es": "¿Por qué las empresas intentan diferenciarse?",
+        "pt": "Por que as empresas procuram diferenciar-se?",
+        "ht": "Poukisa antrepriz yo chèche diferan youn ak lòt?",
+        "de": "Warum versuchen Unternehmen, sich zu unterscheiden?",
+        "ar": "لماذا تسعى الشركات إلى تمييز منتجاتها؟",
+        "zh-CN": "企业为什么努力实现差异化？"
+      },
+      "options": {
+        "fr": [
+          "Pour rendre leurs produits identiques à tous les autres",
+          "Pour proposer des caractéristiques qui attirent certains clients",
+          "Pour supprimer toute publicité",
+          "Pour éviter de connaître leurs clients"
+        ],
+        "en": [
+          "To make their products identical to all others",
+          "To offer features that attract certain customers",
+          "To eliminate all advertising",
+          "To avoid learning about their customers"
+        ],
+        "es": [
+          "Para hacer sus productos idénticos a todos los demás",
+          "Para ofrecer características que atraigan a determinados clientes",
+          "Para eliminar toda la publicidad",
+          "Para evitar conocer a sus clientes"
+        ],
+        "pt": [
+          "Para tornar os seus produtos idênticos a todos os outros",
+          "Para oferecer características que atraiam determinados clientes",
+          "Para eliminar toda a publicidade",
+          "Para evitar conhecer os clientes"
+        ],
+        "ht": [
+          "Pou fè pwodwi yo menm ak tout lòt pwodwi yo",
+          "Pou ofri karakteristik ki atire kèk kliyan",
+          "Pou elimine tout piblisite",
+          "Pou evite konnen kliyan yo"
+        ],
+        "de": [
+          "Um ihre Produkte allen anderen gleichzumachen",
+          "Um Merkmale anzubieten, die bestimmte Kunden anziehen",
+          "Um jede Werbung abzuschaffen",
+          "Um ihre Kunden nicht kennenzulernen"
+        ],
+        "ar": [
+          "لجعل منتجاتها مطابقة لجميع المنتجات الأخرى",
+          "لتقديم خصائص تجذب فئات معينة من العملاء",
+          "لإلغاء جميع الإعلانات",
+          "لتجنب معرفة عملائها"
+        ],
+        "zh-CN": [
+          "让产品与其他所有产品完全相同",
+          "提供能够吸引特定顾客的特点",
+          "取消所有广告",
+          "避免了解自己的顾客"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "La différenciation permet à une entreprise de se distinguer grâce à la qualité, au design, au service ou à l'innovation.",
+        "en": "Differentiation allows a business to stand out through quality, design, service, or innovation.",
+        "es": "La diferenciación permite a una empresa destacar mediante la calidad, el diseño, el servicio o la innovación.",
+        "pt": "A diferenciação permite que uma empresa se destaque pela qualidade, pelo design, pelo serviço ou pela inovação.",
+        "ht": "Diferansyasyon pèmèt yon antrepriz kanpe apa grasa kalite, konsepsyon, sèvis oswa inovasyon.",
+        "de": "Durch Differenzierung kann sich ein Unternehmen mit Qualität, Design, Service oder Innovation hervorheben.",
+        "ar": "يسمح التمييز للشركة بالظهور من خلال الجودة أو التصميم أو الخدمة أو الابتكار.",
+        "zh-CN": "企业可以通过质量、设计、服务或创新来实现差异化，从而脱颖而出。"
+      }
+    },
+    {
+      "id": "ECO-009-010",
+      "question": {
+        "fr": "Qu'est-ce qu'un prix d'équilibre ?",
+        "en": "What is an equilibrium price?",
+        "es": "¿Qué es un precio de equilibrio?",
+        "pt": "O que é um preço de equilíbrio?",
+        "ht": "Kisa yon pri ekilib ye?",
+        "de": "Was ist ein Gleichgewichtspreis?",
+        "ar": "ما هو سعر التوازن؟",
+        "zh-CN": "什么是均衡价格？"
+      },
+      "options": {
+        "fr": [
+          "Le prix fixé par chaque entreprise sans exception",
+          "Le prix auquel la quantité offerte égale la quantité demandée",
+          "Le prix le plus élevé possible",
+          "Le prix décidé uniquement par les consommateurs"
+        ],
+        "en": [
+          "The price set by every business without exception",
+          "The price at which quantity supplied equals quantity demanded",
+          "The highest possible price",
+          "The price decided only by consumers"
+        ],
+        "es": [
+          "El precio fijado por todas las empresas sin excepción",
+          "El precio al que la cantidad ofrecida es igual a la cantidad demandada",
+          "El precio más alto posible",
+          "El precio decidido únicamente por los consumidores"
+        ],
+        "pt": [
+          "O preço definido por todas as empresas sem exceção",
+          "O preço em que a quantidade oferecida é igual à quantidade procurada",
+          "O preço mais alto possível",
+          "O preço decidido apenas pelos consumidores"
+        ],
+        "ht": [
+          "Pri tout antrepriz fikse san eksepsyon",
+          "Pri kote kantite yo ofri egal ak kantite yo mande",
+          "Pri ki pi wo posib la",
+          "Pri konsomatè yo sèlman deside"
+        ],
+        "de": [
+          "Der Preis, den jedes Unternehmen ausnahmslos festlegt",
+          "Der Preis, bei dem Angebotsmenge und Nachfragemenge gleich sind",
+          "Der höchstmögliche Preis",
+          "Der Preis, den nur Verbraucher bestimmen"
+        ],
+        "ar": [
+          "السعر الذي تحدده كل شركة دون استثناء",
+          "السعر الذي تتساوى عنده الكمية المعروضة والكمية المطلوبة",
+          "أعلى سعر ممكن",
+          "السعر الذي يحدده المستهلكون فقط"
+        ],
+        "zh-CN": [
+          "所有企业无一例外设定的价格",
+          "供给量等于需求量时的价格",
+          "可能达到的最高价格",
+          "完全由消费者决定的价格"
+        ]
+      },
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Dans le modèle de l'offre et de la demande, le prix d'équilibre correspond au point où les quantités offertes et demandées se rencontrent.",
+        "en": "In the supply-and-demand model, the equilibrium price occurs where quantity supplied and quantity demanded meet.",
+        "es": "En el modelo de oferta y demanda, el precio de equilibrio se alcanza cuando coinciden las cantidades ofrecidas y demandadas.",
+        "pt": "No modelo da oferta e da procura, o preço de equilíbrio ocorre quando as quantidades oferecida e procurada coincidem.",
+        "ht": "Nan modèl òf ak demann lan, pri ekilib la se pri kote kantite yo ofri ak kantite yo mande egal.",
+        "de": "Im Modell von Angebot und Nachfrage liegt der Gleichgewichtspreis dort, wo angebotene und nachgefragte Mengen übereinstimmen.",
+        "ar": "في نموذج العرض والطلب، يتحقق سعر التوازن عندما تتساوى الكمية المعروضة والكمية المطلوبة.",
+        "zh-CN": "在供需模型中，均衡价格是供给量与需求量相等时形成的价格。"
+      }
+    },
+    {
+      "id": "ECO-009-011",
+      "question": {
+        "fr": "Quel effet une hausse de la demande peut-elle avoir sur le prix, si l'offre reste stable ?",
+        "en": "What effect can an increase in demand have on price if supply stays constant?",
+        "es": "¿Qué efecto puede tener un aumento de la demanda sobre el precio si la oferta permanece estable?",
+        "pt": "Que efeito pode ter um aumento da procura sobre o preço se a oferta permanecer estável?",
+        "ht": "Ki efè yon ogmantasyon demann ka genyen sou pri a si òf la pa chanje?",
+        "de": "Welche Wirkung kann eine steigende Nachfrage auf den Preis haben, wenn das Angebot gleich bleibt?",
+        "ar": "ما تأثير زيادة الطلب على السعر إذا ظل العرض ثابتًا؟",
+        "zh-CN": "如果供给保持不变，需求增加可能对价格产生什么影响？"
+      },
+      "options": {
+        "fr": [
+          "Le prix tend à augmenter",
+          "Le prix disparaît",
+          "Le prix devient toujours nul",
+          "Le prix ne peut jamais changer"
+        ],
+        "en": [
+          "The price tends to increase",
+          "The price disappears",
+          "The price always becomes zero",
+          "The price can never change"
+        ],
+        "es": [
+          "El precio tiende a aumentar",
+          "El precio desaparece",
+          "El precio siempre pasa a ser cero",
+          "El precio nunca puede cambiar"
+        ],
+        "pt": [
+          "O preço tende a aumentar",
+          "O preço desaparece",
+          "O preço torna-se sempre zero",
+          "O preço nunca pode mudar"
+        ],
+        "ht": [
+          "Pri a gen tandans ogmante",
+          "Pri a disparèt",
+          "Pri a toujou vin zewo",
+          "Pri a pa janm ka chanje"
+        ],
+        "de": [
+          "Der Preis steigt tendenziell",
+          "Der Preis verschwindet",
+          "Der Preis wird immer null",
+          "Der Preis kann sich niemals ändern"
+        ],
+        "ar": [
+          "يميل السعر إلى الارتفاع",
+          "يختفي السعر",
+          "يصبح السعر صفرًا دائمًا",
+          "لا يمكن أن يتغير السعر أبدًا"
+        ],
+        "zh-CN": [
+          "价格通常会上升",
+          "价格会消失",
+          "价格总是变为零",
+          "价格永远不会改变"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Lorsque davantage de consommateurs veulent acheter un produit alors que l'offre reste stable, la pression à la hausse sur le prix augmente généralement.",
+        "en": "When more consumers want a product while supply stays constant, upward pressure on its price generally increases.",
+        "es": "Cuando más consumidores quieren comprar un producto y la oferta permanece estable, normalmente aumenta la presión al alza sobre su precio.",
+        "pt": "Quando mais consumidores querem comprar um produto e a oferta permanece estável, geralmente aumenta a pressão para a subida do preço.",
+        "ht": "Lè plis konsomatè vle achte yon pwodwi pandan òf la rete menm jan, sa souvan mete presyon pou pri a monte.",
+        "de": "Wenn mehr Verbraucher ein Produkt kaufen möchten und das Angebot gleich bleibt, steigt normalerweise der Druck auf den Preis.",
+        "ar": "عندما يرغب عدد أكبر من المستهلكين في شراء منتج مع ثبات العرض، يزداد عادة الضغط نحو ارتفاع السعر.",
+        "zh-CN": "当更多消费者想购买某种商品而供给不变时，价格通常会受到上涨压力。"
+      }
+    },
+    {
+      "id": "ECO-009-012",
+      "question": {
+        "fr": "Qu'est-ce que la concurrence par les prix ?",
+        "en": "What is price competition?",
+        "es": "¿Qué es la competencia de precios?",
+        "pt": "O que é a concorrência pelos preços?",
+        "ht": "Kisa konpetisyon sou pri ye?",
+        "de": "Was ist Preiswettbewerb?",
+        "ar": "ما هي المنافسة السعرية؟",
+        "zh-CN": "什么是价格竞争？"
+      },
+      "options": {
+        "fr": [
+          "La rivalité entre entreprises qui utilisent notamment leurs prix pour attirer les clients",
+          "La vente de produits sans prix",
+          "L'interdiction de comparer les prix",
+          "La fixation d'un prix unique par tous les vendeurs"
+        ],
+        "en": [
+          "Competition between businesses that use prices, among other things, to attract customers",
+          "Selling products without prices",
+          "Banning price comparisons",
+          "All sellers setting one identical price"
+        ],
+        "es": [
+          "La rivalidad entre empresas que utilizan, entre otras cosas, sus precios para atraer clientes",
+          "La venta de productos sin precio",
+          "La prohibición de comparar precios",
+          "La fijación de un precio idéntico por todos los vendedores"
+        ],
+        "pt": [
+          "A rivalidade entre empresas que utilizam, entre outros fatores, os preços para atrair clientes",
+          "A venda de produtos sem preço",
+          "A proibição de comparar preços",
+          "A definição de um preço igual por todos os vendedores"
+        ],
+        "ht": [
+          "Konpetisyon ant antrepriz ki sèvi ak pri yo, pami lòt bagay, pou atire kliyan",
+          "Vann pwodwi san pri",
+          "Entèdi moun konpare pri",
+          "Tout vandè fikse menm pri a"
+        ],
+        "de": [
+          "Der Wettbewerb zwischen Unternehmen, die unter anderem Preise einsetzen, um Kunden anzuziehen",
+          "Der Verkauf von Produkten ohne Preise",
+          "Das Verbot von Preisvergleichen",
+          "Alle Verkäufer legen denselben Preis fest"
+        ],
+        "ar": [
+          "تنافس الشركات باستخدام الأسعار، من بين وسائل أخرى، لجذب العملاء",
+          "بيع المنتجات دون أسعار",
+          "منع مقارنة الأسعار",
+          "تحديد جميع البائعين سعرًا واحدًا متطابقًا"
+        ],
+        "zh-CN": [
+          "企业利用价格等手段吸引顾客的竞争",
+          "不标价销售商品",
+          "禁止比较价格",
+          "所有卖方设定完全相同的价格"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les entreprises peuvent baisser leurs prix ou proposer des promotions pour attirer les clients de leurs concurrents.",
+        "en": "Businesses may lower prices or offer promotions to attract their competitors' customers.",
+        "es": "Las empresas pueden bajar sus precios u ofrecer promociones para atraer a los clientes de sus competidores.",
+        "pt": "As empresas podem baixar os preços ou oferecer promoções para atrair os clientes dos concorrentes.",
+        "ht": "Antrepriz yo ka bese pri yo oswa fè pwomosyon pou atire kliyan konpetitè yo.",
+        "de": "Unternehmen können ihre Preise senken oder Sonderangebote machen, um Kunden ihrer Konkurrenten zu gewinnen.",
+        "ar": "يمكن للشركات خفض أسعارها أو تقديم عروض ترويجية لجذب عملاء المنافسين.",
+        "zh-CN": "企业可以降低价格或推出促销活动，以吸引竞争对手的顾客。"
+      }
+    },
+    {
+      "id": "ECO-009-013",
+      "question": {
+        "fr": "Qu'est-ce que la concurrence hors prix ?",
+        "en": "What is non-price competition?",
+        "es": "¿Qué es la competencia no basada en precios?",
+        "pt": "O que é a concorrência não baseada nos preços?",
+        "ht": "Kisa konpetisyon ki pa baze sou pri ye?",
+        "de": "Was ist Nichtpreiswettbewerb?",
+        "ar": "ما هي المنافسة غير السعرية؟",
+        "zh-CN": "什么是非价格竞争？"
+      },
+      "options": {
+        "fr": [
+          "Attirer les clients grâce à la qualité, au service ou à la marque",
+          "Augmenter les prix sans raison",
+          "Supprimer les caractéristiques des produits",
+          "Vendre uniquement à crédit"
+        ],
+        "en": [
+          "Attracting customers through quality, service, or branding",
+          "Raising prices without reason",
+          "Removing product features",
+          "Selling only on credit"
+        ],
+        "es": [
+          "Atraer clientes mediante la calidad, el servicio o la marca",
+          "Aumentar los precios sin motivo",
+          "Eliminar las características de los productos",
+          "Vender únicamente a crédito"
+        ],
+        "pt": [
+          "Atrair clientes através da qualidade, do serviço ou da marca",
+          "Aumentar os preços sem motivo",
+          "Eliminar as características dos produtos",
+          "Vender apenas a crédito"
+        ],
+        "ht": [
+          "Atire kliyan grasa kalite, sèvis oswa mak la",
+          "Ogmante pri san rezon",
+          "Retire karakteristik pwodwi yo",
+          "Vann sèlman sou kredi"
+        ],
+        "de": [
+          "Kunden durch Qualität, Service oder Markenimage gewinnen",
+          "Preise grundlos erhöhen",
+          "Produkteigenschaften entfernen",
+          "Nur auf Kredit verkaufen"
+        ],
+        "ar": [
+          "جذب العملاء من خلال الجودة أو الخدمة أو العلامة التجارية",
+          "رفع الأسعار دون سبب",
+          "إزالة خصائص المنتجات",
+          "البيع بالائتمان فقط"
+        ],
+        "zh-CN": [
+          "通过质量、服务或品牌吸引顾客",
+          "无理由提高价格",
+          "删除产品的功能特点",
+          "只进行赊销"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La concurrence hors prix repose sur d'autres éléments que le prix, comme la qualité, l'innovation, la publicité et le service client.",
+        "en": "Non-price competition relies on factors other than price, such as quality, innovation, advertising, and customer service.",
+        "es": "La competencia no basada en precios utiliza factores distintos del precio, como la calidad, la innovación, la publicidad y el servicio al cliente.",
+        "pt": "A concorrência não baseada nos preços utiliza fatores como qualidade, inovação, publicidade e atendimento ao cliente.",
+        "ht": "Konpetisyon ki pa baze sou pri itilize lòt faktè tankou kalite, inovasyon, piblisite ak sèvis kliyan.",
+        "de": "Nichtpreiswettbewerb stützt sich auf andere Faktoren als den Preis, etwa Qualität, Innovation, Werbung und Kundenservice.",
+        "ar": "تعتمد المنافسة غير السعرية على عوامل أخرى غير السعر، مثل الجودة والابتكار والإعلان وخدمة العملاء.",
+        "zh-CN": "非价格竞争依靠价格以外的因素，例如质量、创新、广告和客户服务。"
+      }
+    },
+    {
+      "id": "ECO-009-014",
+      "question": {
+        "fr": "Pourquoi la concurrence peut-elle favoriser l'innovation ?",
+        "en": "Why can competition encourage innovation?",
+        "es": "¿Por qué la competencia puede favorecer la innovación?",
+        "pt": "Por que a concorrência pode favorecer a inovação?",
+        "ht": "Poukisa konpetisyon ka ankouraje inovasyon?",
+        "de": "Warum kann Wettbewerb Innovation fördern?",
+        "ar": "لماذا يمكن أن تشجع المنافسة الابتكار؟",
+        "zh-CN": "为什么竞争能够促进创新？"
+      },
+      "options": {
+        "fr": [
+          "Parce que les entreprises cherchent à se démarquer et à améliorer leurs offres",
+          "Parce qu'elle interdit les nouvelles idées",
+          "Parce qu'elle supprime les besoins des clients",
+          "Parce qu'elle empêche les entreprises d'investir"
+        ],
+        "en": [
+          "Because businesses seek to stand out and improve their offerings",
+          "Because it bans new ideas",
+          "Because it eliminates customer needs",
+          "Because it prevents businesses from investing"
+        ],
+        "es": [
+          "Porque las empresas buscan destacar y mejorar sus ofertas",
+          "Porque prohíbe las nuevas ideas",
+          "Porque elimina las necesidades de los clientes",
+          "Porque impide que las empresas inviertan"
+        ],
+        "pt": [
+          "Porque as empresas procuram destacar-se e melhorar as suas ofertas",
+          "Porque proíbe novas ideias",
+          "Porque elimina as necessidades dos clientes",
+          "Porque impede as empresas de investir"
+        ],
+        "ht": [
+          "Paske antrepriz yo vle diferan epi amelyore sa y ap ofri",
+          "Paske li entèdi nouvo lide",
+          "Paske li elimine bezwen kliyan yo",
+          "Paske li anpeche antrepriz envesti"
+        ],
+        "de": [
+          "Weil Unternehmen sich abheben und ihre Angebote verbessern wollen",
+          "Weil sie neue Ideen verbietet",
+          "Weil sie Kundenbedürfnisse beseitigt",
+          "Weil sie Unternehmen an Investitionen hindert"
+        ],
+        "ar": [
+          "لأن الشركات تسعى إلى التميز وتحسين ما تقدمه",
+          "لأنها تمنع الأفكار الجديدة",
+          "لأنها تلغي احتياجات العملاء",
+          "لأنها تمنع الشركات من الاستثمار"
+        ],
+        "zh-CN": [
+          "因为企业希望脱颖而出并改进自己的产品或服务",
+          "因为竞争禁止新想法",
+          "因为竞争消除了顾客需求",
+          "因为竞争阻止企业投资"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Pour attirer les consommateurs, les entreprises peuvent développer de nouvelles technologies, améliorer leurs produits ou créer de meilleurs services.",
+        "en": "To attract consumers, businesses may develop new technologies, improve products, or create better services.",
+        "es": "Para atraer a los consumidores, las empresas pueden desarrollar nuevas tecnologías, mejorar productos o crear mejores servicios.",
+        "pt": "Para atrair consumidores, as empresas podem desenvolver novas tecnologias, melhorar produtos ou criar melhores serviços.",
+        "ht": "Pou atire konsomatè yo, antrepriz yo ka devlope nouvo teknoloji, amelyore pwodwi oswa kreye pi bon sèvis.",
+        "de": "Um Verbraucher anzuziehen, können Unternehmen neue Technologien entwickeln, Produkte verbessern oder bessere Dienstleistungen schaffen.",
+        "ar": "لجذب المستهلكين، يمكن للشركات تطوير تقنيات جديدة أو تحسين المنتجات أو إنشاء خدمات أفضل.",
+        "zh-CN": "为了吸引消费者，企业可能开发新技术、改进产品或创造更好的服务。"
+      }
+    },
+    {
+      "id": "ECO-009-015",
+      "question": {
+        "fr": "Qu'est-ce qu'un cartel en économie ?",
+        "en": "What is a cartel in economics?",
+        "es": "¿Qué es un cártel en economía?",
+        "pt": "O que é um cartel em economia?",
+        "ht": "Kisa yon katèl ye nan ekonomi?",
+        "de": "Was ist ein Kartell in der Wirtschaft?",
+        "ar": "ما هو الكارتل في الاقتصاد؟",
+        "zh-CN": "经济学中的卡特尔是什么？"
+      },
+      "options": {
+        "fr": [
+          "Un accord entre entreprises pour limiter la concurrence",
+          "Une association de consommateurs",
+          "Un magasin appartenant à l'État",
+          "Une taxe sur les importations"
+        ],
+        "en": [
+          "An agreement between businesses to restrict competition",
+          "A consumer association",
+          "A state-owned store",
+          "A tax on imports"
+        ],
+        "es": [
+          "Un acuerdo entre empresas para limitar la competencia",
+          "Una asociación de consumidores",
+          "Una tienda propiedad del Estado",
+          "Un impuesto sobre las importaciones"
+        ],
+        "pt": [
+          "Um acordo entre empresas para limitar a concorrência",
+          "Uma associação de consumidores",
+          "Uma loja pertencente ao Estado",
+          "Um imposto sobre as importações"
+        ],
+        "ht": [
+          "Yon akò ant antrepriz pou limite konpetisyon",
+          "Yon asosyasyon konsomatè",
+          "Yon magazen leta posede",
+          "Yon taks sou enpòtasyon"
+        ],
+        "de": [
+          "Eine Vereinbarung zwischen Unternehmen zur Einschränkung des Wettbewerbs",
+          "Ein Verbraucherverband",
+          "Ein staatliches Geschäft",
+          "Eine Steuer auf Importe"
+        ],
+        "ar": [
+          "اتفاق بين الشركات للحد من المنافسة",
+          "جمعية للمستهلكين",
+          "متجر مملوك للدولة",
+          "ضريبة على الواردات"
+        ],
+        "zh-CN": [
+          "企业之间为限制竞争而达成的协议",
+          "消费者协会",
+          "国有商店",
+          "进口税"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un cartel peut notamment coordonner les prix ou répartir les marchés entre entreprises concurrentes. Ces pratiques sont interdites dans de nombreux pays.",
+        "en": "A cartel may coordinate prices or divide markets among competing businesses. Such practices are prohibited in many countries.",
+        "es": "Un cártel puede coordinar precios o repartirse mercados entre empresas competidoras. Estas prácticas están prohibidas en muchos países.",
+        "pt": "Um cartel pode coordenar preços ou dividir mercados entre empresas concorrentes. Estas práticas são proibidas em muitos países.",
+        "ht": "Yon katèl ka fè antrepriz konkiran yo dakò sou pri oswa separe mache yo. Anpil peyi entèdi pratik sa yo.",
+        "de": "Ein Kartell kann Preise abstimmen oder Märkte unter konkurrierenden Unternehmen aufteilen. Solche Praktiken sind in vielen Ländern verboten.",
+        "ar": "قد ينسق الكارتل الأسعار أو يقسم الأسواق بين الشركات المتنافسة. وهذه الممارسات محظورة في بلدان كثيرة.",
+        "zh-CN": "卡特尔可能协调价格或在竞争企业之间分割市场。这类行为在许多国家都被禁止。"
+      }
+    },
+    {
+      "id": "ECO-009-016",
+      "question": {
+        "fr": "Quel est l'objectif principal d'une politique de concurrence ?",
+        "en": "What is the main goal of competition policy?",
+        "es": "¿Cuál es el objetivo principal de una política de competencia?",
+        "pt": "Qual é o principal objetivo de uma política de concorrência?",
+        "ht": "Ki objektif prensipal yon politik konpetisyon genyen?",
+        "de": "Was ist das Hauptziel einer Wettbewerbspolitik?",
+        "ar": "ما الهدف الرئيسي لسياسة المنافسة؟",
+        "zh-CN": "竞争政策的主要目标是什么？"
+      },
+      "options": {
+        "fr": [
+          "Protéger le processus concurrentiel et empêcher les pratiques anticoncurrentielles",
+          "Garantir qu'une seule entreprise contrôle chaque marché",
+          "Interdire toutes les petites entreprises",
+          "Fixer le même bénéfice pour toutes les sociétés"
+        ],
+        "en": [
+          "Protect the competitive process and prevent anticompetitive practices",
+          "Ensure one business controls every market",
+          "Ban all small businesses",
+          "Set the same profit for every company"
+        ],
+        "es": [
+          "Proteger el proceso competitivo y evitar prácticas anticompetitivas",
+          "Garantizar que una sola empresa controle cada mercado",
+          "Prohibir todas las pequeñas empresas",
+          "Fijar el mismo beneficio para todas las compañías"
+        ],
+        "pt": [
+          "Proteger o processo concorrencial e impedir práticas anticoncorrenciais",
+          "Garantir que uma única empresa controle cada mercado",
+          "Proibir todas as pequenas empresas",
+          "Fixar o mesmo lucro para todas as empresas"
+        ],
+        "ht": [
+          "Pwoteje konpetisyon an epi anpeche pratik ki kraze konpetisyon",
+          "Asire yon sèl antrepriz kontwole chak mache",
+          "Entèdi tout ti antrepriz",
+          "Fikse menm pwofi pou tout konpayi"
+        ],
+        "de": [
+          "Den Wettbewerb schützen und wettbewerbswidrige Praktiken verhindern",
+          "Sicherstellen, dass ein Unternehmen jeden Markt kontrolliert",
+          "Alle kleinen Unternehmen verbieten",
+          "Für alle Unternehmen denselben Gewinn festlegen"
+        ],
+        "ar": [
+          "حماية عملية المنافسة ومنع الممارسات المنافية لها",
+          "ضمان سيطرة شركة واحدة على كل سوق",
+          "حظر جميع الشركات الصغيرة",
+          "تحديد الربح نفسه لكل شركة"
+        ],
+        "zh-CN": [
+          "保护竞争过程并防止反竞争行为",
+          "确保一家企业控制每个市场",
+          "禁止所有小企业",
+          "为所有公司设定相同利润"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les autorités de la concurrence cherchent à préserver des marchés ouverts et équitables, au bénéfice des consommateurs et des entreprises.",
+        "en": "Competition authorities seek to preserve open and fair markets for the benefit of consumers and businesses.",
+        "es": "Las autoridades de competencia buscan preservar mercados abiertos y justos en beneficio de consumidores y empresas.",
+        "pt": "As autoridades da concorrência procuram preservar mercados abertos e justos, em benefício dos consumidores e das empresas.",
+        "ht": "Otorite konpetisyon yo chèche kenbe mache yo ouvè epi jis, pou benefis konsomatè ak antrepriz yo.",
+        "de": "Wettbewerbsbehörden sollen offene und faire Märkte zum Nutzen von Verbrauchern und Unternehmen erhalten.",
+        "ar": "تسعى سلطات المنافسة إلى الحفاظ على أسواق مفتوحة وعادلة لصالح المستهلكين والشركات.",
+        "zh-CN": "竞争监管机构致力于维护开放、公平的市场，使消费者和企业受益。"
+      }
+    },
+    {
+      "id": "ECO-009-017",
+      "question": {
+        "fr": "Comment un consommateur peut-il profiter de la concurrence ?",
+        "en": "How can a consumer benefit from competition?",
+        "es": "¿Cómo puede beneficiarse un consumidor de la competencia?",
+        "pt": "Como um consumidor pode beneficiar da concorrência?",
+        "ht": "Ki jan yon konsomatè ka benefisye konpetisyon?",
+        "de": "Wie kann ein Verbraucher vom Wettbewerb profitieren?",
+        "ar": "كيف يمكن للمستهلك الاستفادة من المنافسة؟",
+        "zh-CN": "消费者如何从竞争中受益？"
+      },
+      "options": {
+        "fr": [
+          "En ayant davantage de choix et parfois de meilleurs prix ou services",
+          "En étant obligé d'acheter un seul produit",
+          "En perdant toute possibilité de comparer",
+          "En payant toujours plus cher"
+        ],
+        "en": [
+          "By having more choices and sometimes better prices or services",
+          "By being forced to buy only one product",
+          "By losing every opportunity to compare",
+          "By always paying more"
+        ],
+        "es": [
+          "Al disponer de más opciones y, a veces, mejores precios o servicios",
+          "Al estar obligado a comprar un solo producto",
+          "Al perder toda posibilidad de comparar",
+          "Al pagar siempre más"
+        ],
+        "pt": [
+          "Ao ter mais opções e, por vezes, melhores preços ou serviços",
+          "Ao ser obrigado a comprar apenas um produto",
+          "Ao perder todas as possibilidades de comparar",
+          "Ao pagar sempre mais"
+        ],
+        "ht": [
+          "Lè li jwenn plis chwa epi pafwa pi bon pri oswa sèvis",
+          "Lè yo fòse li achte yon sèl pwodwi",
+          "Lè li pèdi tout posibilite pou konpare",
+          "Lè li toujou peye plis"
+        ],
+        "de": [
+          "Durch mehr Auswahl und manchmal bessere Preise oder Dienstleistungen",
+          "Indem er gezwungen wird, nur ein Produkt zu kaufen",
+          "Indem er jede Vergleichsmöglichkeit verliert",
+          "Indem er immer mehr bezahlt"
+        ],
+        "ar": [
+          "من خلال توفر خيارات أكثر وأسعار أو خدمات أفضل أحيانًا",
+          "بإجباره على شراء منتج واحد فقط",
+          "بفقدان كل إمكانية للمقارنة",
+          "بدفع المزيد دائمًا"
+        ],
+        "zh-CN": [
+          "拥有更多选择，并有时获得更优惠的价格或更好的服务",
+          "被迫只购买一种商品",
+          "失去所有比较机会",
+          "总是支付更高的价格"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La concurrence peut pousser les entreprises à améliorer leurs offres, ce qui donne aux consommateurs davantage de possibilités.",
+        "en": "Competition can encourage businesses to improve their offerings, giving consumers more options.",
+        "es": "La competencia puede impulsar a las empresas a mejorar sus ofertas, lo que proporciona más opciones a los consumidores.",
+        "pt": "A concorrência pode incentivar as empresas a melhorar as suas ofertas, proporcionando mais opções aos consumidores.",
+        "ht": "Konpetisyon ka pouse antrepriz yo amelyore sa y ap ofri, konsa konsomatè yo jwenn plis chwa.",
+        "de": "Wettbewerb kann Unternehmen dazu bewegen, ihre Angebote zu verbessern, wodurch Verbraucher mehr Auswahl erhalten.",
+        "ar": "قد تدفع المنافسة الشركات إلى تحسين عروضها، مما يمنح المستهلكين خيارات أكثر.",
+        "zh-CN": "竞争可能促使企业改进产品和服务，从而为消费者提供更多选择。"
+      }
+    },
+    {
+      "id": "ECO-009-018",
+      "question": {
+        "fr": "Qu'est-ce qu'un marché local ?",
+        "en": "What is a local market?",
+        "es": "¿Qué es un mercado local?",
+        "pt": "O que é um mercado local?",
+        "ht": "Kisa yon mache lokal ye?",
+        "de": "Was ist ein lokaler Markt?",
+        "ar": "ما هو السوق المحلي؟",
+        "zh-CN": "什么是本地市场？"
+      },
+      "options": {
+        "fr": [
+          "Un marché qui concerne une zone géographique limitée",
+          "Un marché qui fonctionne uniquement sur Internet",
+          "Un marché sans vendeurs",
+          "Un marché qui couvre nécessairement le monde entier"
+        ],
+        "en": [
+          "A market that serves a limited geographical area",
+          "A market that operates only online",
+          "A market with no sellers",
+          "A market that necessarily covers the entire world"
+        ],
+        "es": [
+          "Un mercado que abarca una zona geográfica limitada",
+          "Un mercado que funciona únicamente por Internet",
+          "Un mercado sin vendedores",
+          "Un mercado que necesariamente cubre todo el mundo"
+        ],
+        "pt": [
+          "Um mercado que abrange uma área geográfica limitada",
+          "Um mercado que funciona apenas pela Internet",
+          "Um mercado sem vendedores",
+          "Um mercado que abrange necessariamente o mundo inteiro"
+        ],
+        "ht": [
+          "Yon mache ki konsène yon zòn jewografik ki limite",
+          "Yon mache ki fonksyone sèlman sou entènèt",
+          "Yon mache ki pa gen vandè",
+          "Yon mache ki nesesèman kouvri tout mond lan"
+        ],
+        "de": [
+          "Ein Markt, der ein begrenztes geografisches Gebiet umfasst",
+          "Ein Markt, der nur online funktioniert",
+          "Ein Markt ohne Verkäufer",
+          "Ein Markt, der zwangsläufig die ganze Welt umfasst"
+        ],
+        "ar": [
+          "سوق يخدم منطقة جغرافية محدودة",
+          "سوق يعمل عبر الإنترنت فقط",
+          "سوق بلا بائعين",
+          "سوق يشمل العالم كله بالضرورة"
+        ],
+        "zh-CN": [
+          "服务于有限地理区域的市场",
+          "只在互联网上运作的市场",
+          "没有卖方的市场",
+          "必然覆盖全世界的市场"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un marché local concerne les échanges réalisés dans une ville, une région ou une zone géographique proche.",
+        "en": "A local market involves exchanges within a town, region, or nearby geographical area.",
+        "es": "Un mercado local comprende los intercambios realizados en una ciudad, región o zona geográfica cercana.",
+        "pt": "Um mercado local envolve trocas realizadas numa cidade, região ou área geográfica próxima.",
+        "ht": "Yon mache lokal konsène echanj ki fèt nan yon vil, yon rejyon oswa yon zòn ki toupre.",
+        "de": "Ein lokaler Markt umfasst den Austausch innerhalb einer Stadt, Region oder eines nahegelegenen geografischen Gebiets.",
+        "ar": "يشمل السوق المحلي التبادلات التي تتم داخل مدينة أو منطقة أو نطاق جغرافي قريب.",
+        "zh-CN": "本地市场是指在某个城市、地区或附近地理范围内进行交易的市场。"
+      }
+    },
+    {
+      "id": "ECO-009-019",
+      "question": {
+        "fr": "Quel est l'un des effets possibles d'une concurrence trop faible ?",
+        "en": "What is one possible effect of insufficient competition?",
+        "es": "¿Cuál es uno de los posibles efectos de una competencia demasiado débil?",
+        "pt": "Qual é um possível efeito de uma concorrência demasiado fraca?",
+        "ht": "Ki youn nan efè posib lè konpetisyon an twò fèb?",
+        "de": "Was ist eine mögliche Folge eines zu schwachen Wettbewerbs?",
+        "ar": "ما أحد الآثار المحتملة لضعف المنافسة؟",
+        "zh-CN": "竞争不足可能产生的一种影响是什么？"
+      },
+      "options": {
+        "fr": [
+          "Des prix plus élevés et moins de choix pour les consommateurs",
+          "Une baisse garantie de tous les prix",
+          "Une multiplication automatique des entreprises",
+          "La disparition de tous les coûts de production"
+        ],
+        "en": [
+          "Higher prices and fewer choices for consumers",
+          "A guaranteed decrease in all prices",
+          "An automatic multiplication of businesses",
+          "The disappearance of all production costs"
+        ],
+        "es": [
+          "Precios más altos y menos opciones para los consumidores",
+          "Una reducción garantizada de todos los precios",
+          "Una multiplicación automática de las empresas",
+          "La desaparición de todos los costes de producción"
+        ],
+        "pt": [
+          "Preços mais elevados e menos opções para os consumidores",
+          "Uma redução garantida de todos os preços",
+          "Uma multiplicação automática das empresas",
+          "O desaparecimento de todos os custos de produção"
+        ],
+        "ht": [
+          "Pri ki pi wo ak mwens chwa pou konsomatè yo",
+          "Yon rediksyon garanti nan tout pri",
+          "Ogmantasyon otomatik kantite antrepriz yo",
+          "Disparisyon tout depans pwodiksyon"
+        ],
+        "de": [
+          "Höhere Preise und weniger Auswahl für Verbraucher",
+          "Ein garantierter Rückgang aller Preise",
+          "Eine automatische Vermehrung der Unternehmen",
+          "Das Verschwinden sämtlicher Produktionskosten"
+        ],
+        "ar": [
+          "ارتفاع الأسعار وقلة الخيارات أمام المستهلكين",
+          "انخفاض مضمون في جميع الأسعار",
+          "زيادة تلقائية في عدد الشركات",
+          "اختفاء جميع تكاليف الإنتاج"
+        ],
+        "zh-CN": [
+          "消费者面临更高的价格和更少的选择",
+          "所有价格必然下降",
+          "企业数量自动增加",
+          "所有生产成本消失"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Lorsque la concurrence est limitée, certaines entreprises peuvent avoir moins de pression pour réduire leurs prix ou améliorer leurs produits.",
+        "en": "When competition is limited, some businesses may face less pressure to lower prices or improve their products.",
+        "es": "Cuando la competencia es limitada, algunas empresas pueden tener menos presión para reducir precios o mejorar sus productos.",
+        "pt": "Quando a concorrência é limitada, algumas empresas podem ter menos pressão para reduzir preços ou melhorar os seus produtos.",
+        "ht": "Lè konpetisyon limite, kèk antrepriz ka santi mwens presyon pou bese pri oswa amelyore pwodwi yo.",
+        "de": "Bei eingeschränktem Wettbewerb stehen manche Unternehmen möglicherweise unter geringerem Druck, Preise zu senken oder Produkte zu verbessern.",
+        "ar": "عندما تكون المنافسة محدودة، قد تواجه بعض الشركات ضغطًا أقل لخفض الأسعار أو تحسين منتجاتها.",
+        "zh-CN": "当竞争受到限制时，一些企业可能缺乏降低价格或改进产品的压力。"
+      }
+    },
+    {
+      "id": "ECO-009-020",
+      "question": {
+        "fr": "Pourquoi les consommateurs comparent-ils les offres avant d'acheter ?",
+        "en": "Why do consumers compare offers before buying?",
+        "es": "¿Por qué los consumidores comparan las ofertas antes de comprar?",
+        "pt": "Por que os consumidores comparam as ofertas antes de comprar?",
+        "ht": "Poukisa konsomatè yo konpare òf yo anvan yo achte?",
+        "de": "Warum vergleichen Verbraucher Angebote vor dem Kauf?",
+        "ar": "لماذا يقارن المستهلكون العروض قبل الشراء؟",
+        "zh-CN": "消费者为什么在购买前比较不同的商品或服务？"
+      },
+      "options": {
+        "fr": [
+          "Pour choisir l'offre qui répond le mieux à leurs besoins et à leur budget",
+          "Pour rendre tous les produits identiques",
+          "Pour empêcher les entreprises de vendre",
+          "Pour éviter de connaître les caractéristiques des produits"
+        ],
+        "en": [
+          "To choose the offer that best meets their needs and budget",
+          "To make all products identical",
+          "To prevent businesses from selling",
+          "To avoid learning about product features"
+        ],
+        "es": [
+          "Para elegir la oferta que mejor se adapte a sus necesidades y presupuesto",
+          "Para hacer que todos los productos sean idénticos",
+          "Para impedir que las empresas vendan",
+          "Para evitar conocer las características de los productos"
+        ],
+        "pt": [
+          "Para escolher a oferta que melhor corresponde às suas necessidades e ao seu orçamento",
+          "Para tornar todos os produtos idênticos",
+          "Para impedir as empresas de vender",
+          "Para evitar conhecer as características dos produtos"
+        ],
+        "ht": [
+          "Pou chwazi òf ki pi byen satisfè bezwen yo ak bidjè yo",
+          "Pou fè tout pwodwi yo vin menm",
+          "Pou anpeche antrepriz yo vann",
+          "Pou evite konnen karakteristik pwodwi yo"
+        ],
+        "de": [
+          "Um das Angebot auszuwählen, das ihren Bedürfnissen und ihrem Budget am besten entspricht",
+          "Um alle Produkte gleichzumachen",
+          "Um Unternehmen am Verkaufen zu hindern",
+          "Um die Eigenschaften der Produkte nicht kennenzulernen"
+        ],
+        "ar": [
+          "لاختيار العرض الذي يلبي احتياجاتهم وميزانيتهم على أفضل وجه",
+          "لجعل جميع المنتجات متطابقة",
+          "لمنع الشركات من البيع",
+          "لتجنب معرفة خصائص المنتجات"
+        ],
+        "zh-CN": [
+          "选择最符合自身需求和预算的商品或服务",
+          "让所有产品变得完全相同",
+          "阻止企业销售商品",
+          "避免了解产品特点"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Comparer les prix, la qualité et les caractéristiques aide les consommateurs à prendre une décision d'achat plus éclairée.",
+        "en": "Comparing prices, quality, and features helps consumers make more informed purchasing decisions.",
+        "es": "Comparar precios, calidad y características ayuda a los consumidores a tomar decisiones de compra más informadas.",
+        "pt": "Comparar preços, qualidade e características ajuda os consumidores a tomar decisões de compra mais informadas.",
+        "ht": "Konpare pri, kalite ak karakteristik ede konsomatè yo pran pi bon desizyon lè y ap achte.",
+        "de": "Der Vergleich von Preisen, Qualität und Eigenschaften hilft Verbrauchern, fundiertere Kaufentscheidungen zu treffen.",
+        "ar": "تساعد مقارنة الأسعار والجودة والخصائص المستهلكين على اتخاذ قرارات شراء أكثر وعيًا.",
+        "zh-CN": "比较价格、质量和特点有助于消费者做出更明智的购买决定。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1496 @@
+{
+  "id": "ECO-008",
+  "category": "economie",
+  "title": {
+    "fr": "Les entreprises et leur organisation",
+    "en": "Businesses and Their Organization",
+    "es": "Las empresas y su organización",
+    "pt": "As empresas e sua organização",
+    "ht": "Antrepriz yo ak òganizasyon yo",
+    "de": "Unternehmen und ihre Organisation",
+    "ar": "الشركات وتنظيمها",
+    "zh-CN": "企业及其组织"
+  },
+  "questions": [
+    {
+      "id": "ECO-008-001",
+      "question": {
+        "fr": "Qu'est-ce qu'une entreprise ?",
+        "en": "What is a business?",
+        "es": "¿Qué es una empresa?",
+        "pt": "O que é uma empresa?",
+        "ht": "Kisa yon antrepriz ye?",
+        "de": "Was ist ein Unternehmen?",
+        "ar": "ما هي الشركة؟",
+        "zh-CN": "什么是企业？"
+      },
+      "options": {
+        "fr": [
+          "Une organisation qui produit des biens ou des services",
+          "Un bâtiment public uniquement",
+          "Un groupe de consommateurs",
+          "Un organisme chargé de voter les lois"
+        ],
+        "en": [
+          "An organization that produces goods or services",
+          "A public building only",
+          "A group of consumers",
+          "An organization that votes on laws"
+        ],
+        "es": [
+          "Una organización que produce bienes o servicios",
+          "Solo un edificio público",
+          "Un grupo de consumidores",
+          "Un organismo que vota las leyes"
+        ],
+        "pt": [
+          "Uma organização que produz bens ou serviços",
+          "Apenas um edifício público",
+          "Um grupo de consumidores",
+          "Um órgão que vota leis"
+        ],
+        "ht": [
+          "Yon òganizasyon ki pwodui byen oswa sèvis",
+          "Yon bilding piblik sèlman",
+          "Yon gwoup konsomatè",
+          "Yon òganizasyon ki vote lwa"
+        ],
+        "de": [
+          "Eine Organisation, die Waren oder Dienstleistungen herstellt",
+          "Nur ein öffentliches Gebäude",
+          "Eine Gruppe von Verbrauchern",
+          "Eine Organisation, die Gesetze beschließt"
+        ],
+        "ar": [
+          "منظمة تنتج السلع أو تقدم الخدمات",
+          "مبنى عام فقط",
+          "مجموعة من المستهلكين",
+          "جهة تصوت على القوانين"
+        ],
+        "zh-CN": [
+          "生产商品或提供服务的组织",
+          "仅指一座公共建筑",
+          "一群消费者",
+          "负责表决法律的组织"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Une entreprise rassemble des ressources humaines, matérielles et financières pour exercer une activité économique.",
+        "en": "A business brings together human, material, and financial resources to carry out an economic activity.",
+        "es": "Una empresa reúne recursos humanos, materiales y financieros para realizar una actividad económica.",
+        "pt": "Uma empresa reúne recursos humanos, materiais e financeiros para exercer uma atividade econômica.",
+        "ht": "Yon antrepriz rasanble resous imen, materyèl ak finansye pou fè yon aktivite ekonomik.",
+        "de": "Ein Unternehmen vereint personelle, materielle und finanzielle Ressourcen für eine wirtschaftliche Tätigkeit.",
+        "ar": "تجمع الشركة الموارد البشرية والمادية والمالية لممارسة نشاط اقتصادي.",
+        "zh-CN": "企业整合人力、物质和财务资源，以开展经济活动。"
+      }
+    },
+    {
+      "id": "ECO-008-002",
+      "question": {
+        "fr": "Quel est l'un des objectifs principaux d'une entreprise commerciale ?",
+        "en": "What is one of the main goals of a commercial business?",
+        "es": "¿Cuál es uno de los principales objetivos de una empresa comercial?",
+        "pt": "Qual é um dos principais objetivos de uma empresa comercial?",
+        "ht": "Ki youn nan prensipal objektif yon antrepriz komèsyal?",
+        "de": "Was ist eines der Hauptziele eines Handelsunternehmens?",
+        "ar": "ما أحد الأهداف الرئيسية للشركة التجارية؟",
+        "zh-CN": "商业企业的主要目标之一是什么？"
+      },
+      "options": {
+        "fr": [
+          "Vendre des biens ou des services à des clients",
+          "Organiser les élections nationales",
+          "Établir les lois du pays",
+          "Contrôler toutes les banques"
+        ],
+        "en": [
+          "Selling goods or services to customers",
+          "Organizing national elections",
+          "Making the country's laws",
+          "Controlling all banks"
+        ],
+        "es": [
+          "Vender bienes o servicios a los clientes",
+          "Organizar elecciones nacionales",
+          "Crear las leyes del país",
+          "Controlar todos los bancos"
+        ],
+        "pt": [
+          "Vender bens ou serviços aos clientes",
+          "Organizar eleições nacionais",
+          "Criar as leis do país",
+          "Controlar todos os bancos"
+        ],
+        "ht": [
+          "Vann byen oswa sèvis bay kliyan",
+          "Òganize eleksyon nasyonal",
+          "Fè lwa peyi a",
+          "Kontwole tout bank yo"
+        ],
+        "de": [
+          "Waren oder Dienstleistungen an Kunden verkaufen",
+          "Nationale Wahlen organisieren",
+          "Die Gesetze des Landes beschließen",
+          "Alle Banken kontrollieren"
+        ],
+        "ar": [
+          "بيع السلع أو الخدمات للعملاء",
+          "تنظيم الانتخابات الوطنية",
+          "سن قوانين الدولة",
+          "السيطرة على جميع البنوك"
+        ],
+        "zh-CN": [
+          "向客户销售商品或服务",
+          "组织全国选举",
+          "制定国家法律",
+          "控制所有银行"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Une entreprise commerciale cherche notamment à répondre aux besoins des clients en proposant des biens ou des services.",
+        "en": "A commercial business aims to meet customers' needs by offering goods or services.",
+        "es": "Una empresa comercial busca satisfacer las necesidades de los clientes ofreciendo bienes o servicios.",
+        "pt": "Uma empresa comercial procura atender às necessidades dos clientes oferecendo bens ou serviços.",
+        "ht": "Yon antrepriz komèsyal chèche satisfè bezwen kliyan yo lè li ofri byen oswa sèvis.",
+        "de": "Ein Handelsunternehmen versucht, Kundenbedürfnisse durch Waren oder Dienstleistungen zu erfüllen.",
+        "ar": "تهدف الشركة التجارية إلى تلبية احتياجات العملاء من خلال تقديم السلع أو الخدمات.",
+        "zh-CN": "商业企业通过提供商品或服务来满足客户需求。"
+      }
+    },
+    {
+      "id": "ECO-008-003",
+      "question": {
+        "fr": "Qui est le fondateur d'une entreprise ?",
+        "en": "Who is the founder of a business?",
+        "es": "¿Quién es el fundador de una empresa?",
+        "pt": "Quem é o fundador de uma empresa?",
+        "ht": "Kiyès ki fondatè yon antrepriz?",
+        "de": "Wer ist der Gründer eines Unternehmens?",
+        "ar": "من هو مؤسس الشركة؟",
+        "zh-CN": "谁是企业的创始人？"
+      },
+      "options": {
+        "fr": [
+          "La personne qui crée l'entreprise",
+          "Le premier client",
+          "Le fournisseur principal",
+          "Le concurrent le plus important"
+        ],
+        "en": [
+          "The person who creates the business",
+          "The first customer",
+          "The main supplier",
+          "The most important competitor"
+        ],
+        "es": [
+          "La persona que crea la empresa",
+          "El primer cliente",
+          "El proveedor principal",
+          "El competidor más importante"
+        ],
+        "pt": [
+          "A pessoa que cria a empresa",
+          "O primeiro cliente",
+          "O principal fornecedor",
+          "O concorrente mais importante"
+        ],
+        "ht": [
+          "Moun ki kreye antrepriz la",
+          "Premye kliyan an",
+          "Prensipal founisè a",
+          "Konpetitè ki pi enpòtan an"
+        ],
+        "de": [
+          "Die Person, die das Unternehmen gründet",
+          "Der erste Kunde",
+          "Der wichtigste Lieferant",
+          "Der wichtigste Konkurrent"
+        ],
+        "ar": [
+          "الشخص الذي ينشئ الشركة",
+          "أول عميل",
+          "المورد الرئيسي",
+          "أهم منافس"
+        ],
+        "zh-CN": [
+          "创建企业的人",
+          "第一位客户",
+          "主要供应商",
+          "最重要的竞争对手"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le fondateur est la personne qui prend l'initiative de créer l'entreprise et de lancer son activité.",
+        "en": "The founder is the person who takes the initiative to create the business and start its activities.",
+        "es": "El fundador es la persona que toma la iniciativa de crear la empresa e iniciar sus actividades.",
+        "pt": "O fundador é a pessoa que toma a iniciativa de criar a empresa e iniciar suas atividades.",
+        "ht": "Fondatè a se moun ki pran inisyativ pou kreye antrepriz la epi kòmanse aktivite li.",
+        "de": "Der Gründer ist die Person, die das Unternehmen ins Leben ruft und seine Tätigkeit beginnt.",
+        "ar": "المؤسس هو الشخص الذي يبادر بإنشاء الشركة وبدء نشاطها.",
+        "zh-CN": "创始人是发起创建企业并启动其业务活动的人。"
+      }
+    },
+    {
+      "id": "ECO-008-004",
+      "question": {
+        "fr": "Quel est le rôle principal d'un directeur général ?",
+        "en": "What is the main role of a chief executive?",
+        "es": "¿Cuál es la función principal de un director general?",
+        "pt": "Qual é a principal função de um diretor-geral?",
+        "ht": "Ki prensipal wòl yon direktè jeneral?",
+        "de": "Was ist die Hauptaufgabe eines Geschäftsführers?",
+        "ar": "ما الدور الرئيسي للمدير العام؟",
+        "zh-CN": "总经理的主要职责是什么？"
+      },
+      "options": {
+        "fr": [
+          "Diriger et coordonner les activités de l'entreprise",
+          "Acheter personnellement tous les produits",
+          "Remplacer tous les employés",
+          "Fixer les lois nationales"
+        ],
+        "en": [
+          "Leading and coordinating the company's activities",
+          "Personally buying every product",
+          "Replacing all employees",
+          "Making national laws"
+        ],
+        "es": [
+          "Dirigir y coordinar las actividades de la empresa",
+          "Comprar personalmente todos los productos",
+          "Reemplazar a todos los empleados",
+          "Establecer las leyes nacionales"
+        ],
+        "pt": [
+          "Dirigir e coordenar as atividades da empresa",
+          "Comprar pessoalmente todos os produtos",
+          "Substituir todos os funcionários",
+          "Criar leis nacionais"
+        ],
+        "ht": [
+          "Dirije epi kowòdone aktivite antrepriz la",
+          "Achte tout pwodwi yo pèsonèlman",
+          "Ranplase tout anplwaye yo",
+          "Fikse lwa nasyonal yo"
+        ],
+        "de": [
+          "Die Tätigkeiten des Unternehmens leiten und koordinieren",
+          "Alle Produkte persönlich kaufen",
+          "Alle Mitarbeiter ersetzen",
+          "Nationale Gesetze festlegen"
+        ],
+        "ar": [
+          "قيادة أنشطة الشركة وتنسيقها",
+          "شراء جميع المنتجات شخصيًا",
+          "استبدال جميع الموظفين",
+          "وضع القوانين الوطنية"
+        ],
+        "zh-CN": [
+          "领导并协调企业的各项活动",
+          "亲自购买所有产品",
+          "替换所有员工",
+          "制定国家法律"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le directeur général supervise les grandes activités de l'entreprise et veille à la réalisation de ses objectifs.",
+        "en": "The chief executive oversees the company's main activities and works toward its objectives.",
+        "es": "El director general supervisa las principales actividades de la empresa y procura alcanzar sus objetivos.",
+        "pt": "O diretor-geral supervisiona as principais atividades da empresa e busca alcançar seus objetivos.",
+        "ht": "Direktè jeneral la sipèvize aktivite prensipal antrepriz la epi li travay pou reyalize objektif li yo.",
+        "de": "Der Geschäftsführer überwacht die wichtigsten Unternehmensbereiche und verfolgt die Unternehmensziele.",
+        "ar": "يشرف المدير العام على الأنشطة الرئيسية للشركة ويسعى إلى تحقيق أهدافها.",
+        "zh-CN": "总经理负责监督企业的主要活动，并推动企业实现目标。"
+      }
+    },
+    {
+      "id": "ECO-008-005",
+      "question": {
+        "fr": "À quoi sert le service des ressources humaines ?",
+        "en": "What is the human resources department responsible for?",
+        "es": "¿De qué se encarga el departamento de recursos humanos?",
+        "pt": "Qual é a função do departamento de recursos humanos?",
+        "ht": "Ki travay depatman resous imen an fè?",
+        "de": "Wofür ist die Personalabteilung zuständig?",
+        "ar": "ما وظيفة قسم الموارد البشرية؟",
+        "zh-CN": "人力资源部门负责什么？"
+      },
+      "options": {
+        "fr": [
+          "Gérer le recrutement et le personnel",
+          "Fabriquer toutes les machines",
+          "Fixer les prix du marché national",
+          "Transporter les marchandises"
+        ],
+        "en": [
+          "Managing recruitment and employees",
+          "Manufacturing all machines",
+          "Setting national market prices",
+          "Transporting goods"
+        ],
+        "es": [
+          "Gestionar la contratación y el personal",
+          "Fabricar todas las máquinas",
+          "Fijar los precios del mercado nacional",
+          "Transportar mercancías"
+        ],
+        "pt": [
+          "Gerenciar a contratação e os funcionários",
+          "Fabricar todas as máquinas",
+          "Definir os preços do mercado nacional",
+          "Transportar mercadorias"
+        ],
+        "ht": [
+          "Jere rekritman ak anplwaye yo",
+          "Fabrike tout machin yo",
+          "Fikse pri mache nasyonal la",
+          "Transpòte machandiz"
+        ],
+        "de": [
+          "Personal einstellen und Mitarbeiter verwalten",
+          "Alle Maschinen herstellen",
+          "Nationale Marktpreise festlegen",
+          "Waren transportieren"
+        ],
+        "ar": [
+          "إدارة التوظيف وشؤون الموظفين",
+          "تصنيع جميع الآلات",
+          "تحديد أسعار السوق الوطنية",
+          "نقل البضائع"
+        ],
+        "zh-CN": [
+          "管理员工招聘和人事事务",
+          "制造所有机器",
+          "制定全国市场价格",
+          "运输货物"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le service des ressources humaines s'occupe notamment du recrutement, de la formation et du suivi des employés.",
+        "en": "Human resources handles recruitment, training, and employee management.",
+        "es": "Recursos humanos se ocupa de la contratación, la formación y la gestión del personal.",
+        "pt": "Os recursos humanos cuidam do recrutamento, da formação e da gestão dos funcionários.",
+        "ht": "Depatman resous imen an okipe rekritman, fòmasyon ak jesyon anplwaye yo.",
+        "de": "Die Personalabteilung kümmert sich um Einstellung, Schulung und Betreuung der Mitarbeiter.",
+        "ar": "يهتم قسم الموارد البشرية بالتوظيف والتدريب وإدارة الموظفين.",
+        "zh-CN": "人力资源部门负责招聘、培训和员工管理。"
+      }
+    },
+    {
+      "id": "ECO-008-006",
+      "question": {
+        "fr": "Quel est le rôle du service comptable ?",
+        "en": "What is the role of the accounting department?",
+        "es": "¿Cuál es la función del departamento de contabilidad?",
+        "pt": "Qual é a função do departamento de contabilidade?",
+        "ht": "Ki wòl depatman kontablite a?",
+        "de": "Welche Aufgabe hat die Buchhaltung?",
+        "ar": "ما دور قسم المحاسبة؟",
+        "zh-CN": "会计部门的职责是什么？"
+      },
+      "options": {
+        "fr": [
+          "Enregistrer et suivre les opérations financières",
+          "Recruter tous les clients",
+          "Créer les produits publicitaires",
+          "Organiser les transports publics"
+        ],
+        "en": [
+          "Recording and tracking financial transactions",
+          "Recruiting all customers",
+          "Creating advertising products",
+          "Organizing public transportation"
+        ],
+        "es": [
+          "Registrar y controlar las operaciones financieras",
+          "Contratar a todos los clientes",
+          "Crear productos publicitarios",
+          "Organizar el transporte público"
+        ],
+        "pt": [
+          "Registrar e acompanhar as operações financeiras",
+          "Contratar todos os clientes",
+          "Criar produtos publicitários",
+          "Organizar o transporte público"
+        ],
+        "ht": [
+          "Anrejistre epi suiv operasyon finansye yo",
+          "Rekrite tout kliyan yo",
+          "Kreye pwodwi piblisite",
+          "Òganize transpò piblik"
+        ],
+        "de": [
+          "Finanzielle Vorgänge erfassen und überwachen",
+          "Alle Kunden einstellen",
+          "Werbeprodukte erstellen",
+          "Den öffentlichen Verkehr organisieren"
+        ],
+        "ar": [
+          "تسجيل العمليات المالية ومتابعتها",
+          "توظيف جميع العملاء",
+          "إنشاء المنتجات الإعلانية",
+          "تنظيم النقل العام"
+        ],
+        "zh-CN": [
+          "记录并跟踪财务交易",
+          "招聘所有客户",
+          "制作广告产品",
+          "组织公共交通"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La comptabilité enregistre les revenus, les dépenses et les autres opérations financières de l'entreprise.",
+        "en": "Accounting records the company's income, expenses, and other financial transactions.",
+        "es": "La contabilidad registra los ingresos, gastos y otras operaciones financieras de la empresa.",
+        "pt": "A contabilidade registra as receitas, despesas e outras operações financeiras da empresa.",
+        "ht": "Kontablite anrejistre revni, depans ak lòt operasyon finansye antrepriz la.",
+        "de": "Die Buchhaltung erfasst Einnahmen, Ausgaben und andere finanzielle Vorgänge des Unternehmens.",
+        "ar": "يسجل قسم المحاسبة الإيرادات والمصروفات والعمليات المالية الأخرى للشركة.",
+        "zh-CN": "会计部门记录企业的收入、支出及其他财务交易。"
+      }
+    },
+    {
+      "id": "ECO-008-007",
+      "question": {
+        "fr": "À quoi sert le service marketing ?",
+        "en": "What is the marketing department responsible for?",
+        "es": "¿Para qué sirve el departamento de marketing?",
+        "pt": "Para que serve o departamento de marketing?",
+        "ht": "Ki travay depatman maketing lan fè?",
+        "de": "Wofür ist die Marketingabteilung zuständig?",
+        "ar": "ما وظيفة قسم التسويق؟",
+        "zh-CN": "市场营销部门负责什么？"
+      },
+      "options": {
+        "fr": [
+          "Comprendre les besoins des clients et promouvoir les offres",
+          "Réparer toutes les routes",
+          "Contrôler les tribunaux",
+          "Produire uniquement des salaires"
+        ],
+        "en": [
+          "Understanding customer needs and promoting offerings",
+          "Repairing all roads",
+          "Controlling courts",
+          "Producing salaries only"
+        ],
+        "es": [
+          "Comprender las necesidades de los clientes y promocionar las ofertas",
+          "Reparar todas las carreteras",
+          "Controlar los tribunales",
+          "Producir únicamente salarios"
+        ],
+        "pt": [
+          "Compreender as necessidades dos clientes e divulgar as ofertas",
+          "Reparar todas as estradas",
+          "Controlar os tribunais",
+          "Produzir apenas salários"
+        ],
+        "ht": [
+          "Konprann bezwen kliyan yo epi fè pwomosyon pou òf yo",
+          "Repare tout wout yo",
+          "Kontwole tribinal yo",
+          "Pwodui salè sèlman"
+        ],
+        "de": [
+          "Kundenbedürfnisse verstehen und Angebote bekannt machen",
+          "Alle Straßen reparieren",
+          "Gerichte kontrollieren",
+          "Nur Gehälter produzieren"
+        ],
+        "ar": [
+          "فهم احتياجات العملاء والترويج للعروض",
+          "إصلاح جميع الطرق",
+          "السيطرة على المحاكم",
+          "إنتاج الرواتب فقط"
+        ],
+        "zh-CN": [
+          "了解客户需求并推广企业提供的产品或服务",
+          "维修所有道路",
+          "控制法院",
+          "只生产工资"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le marketing étudie les marchés et les clients afin d'adapter et de faire connaître les produits ou services.",
+        "en": "Marketing studies markets and customers to adapt and promote products or services.",
+        "es": "El marketing estudia los mercados y los clientes para adaptar y dar a conocer los productos o servicios.",
+        "pt": "O marketing estuda os mercados e os clientes para adaptar e divulgar produtos ou serviços.",
+        "ht": "Maketing etidye mache ak kliyan yo pou adapte epi fè moun konnen pwodwi oswa sèvis yo.",
+        "de": "Marketing untersucht Märkte und Kunden, um Produkte oder Dienstleistungen anzupassen und bekannt zu machen.",
+        "ar": "يدرس التسويق الأسواق والعملاء لتكييف المنتجات أو الخدمات والتعريف بها.",
+        "zh-CN": "市场营销研究市场和客户，以调整并推广商品或服务。"
+      }
+    },
+    {
+      "id": "ECO-008-008",
+      "question": {
+        "fr": "Quel est le rôle du service commercial ?",
+        "en": "What is the role of the sales department?",
+        "es": "¿Cuál es la función del departamento comercial?",
+        "pt": "Qual é a função do departamento comercial?",
+        "ht": "Ki wòl depatman lavant lan?",
+        "de": "Welche Aufgabe hat der Vertrieb?",
+        "ar": "ما دور قسم المبيعات؟",
+        "zh-CN": "销售部门的职责是什么？"
+      },
+      "options": {
+        "fr": [
+          "Développer les ventes et les relations avec les clients",
+          "Établir les lois du pays",
+          "Gérer les écoles publiques",
+          "Imprimer la monnaie nationale"
+        ],
+        "en": [
+          "Developing sales and customer relationships",
+          "Making national laws",
+          "Managing public schools",
+          "Printing national currency"
+        ],
+        "es": [
+          "Desarrollar las ventas y las relaciones con los clientes",
+          "Crear las leyes del país",
+          "Gestionar las escuelas públicas",
+          "Imprimir la moneda nacional"
+        ],
+        "pt": [
+          "Desenvolver as vendas e o relacionamento com os clientes",
+          "Criar as leis do país",
+          "Gerenciar escolas públicas",
+          "Imprimir a moeda nacional"
+        ],
+        "ht": [
+          "Devlope lavant ak relasyon ak kliyan yo",
+          "Fè lwa peyi a",
+          "Jere lekòl piblik yo",
+          "Enprime lajan peyi a"
+        ],
+        "de": [
+          "Den Verkauf und die Kundenbeziehungen ausbauen",
+          "Nationale Gesetze beschließen",
+          "Öffentliche Schulen verwalten",
+          "Die Landeswährung drucken"
+        ],
+        "ar": [
+          "تطوير المبيعات والعلاقات مع العملاء",
+          "سن قوانين الدولة",
+          "إدارة المدارس العامة",
+          "طباعة العملة الوطنية"
+        ],
+        "zh-CN": [
+          "拓展销售并维护客户关系",
+          "制定国家法律",
+          "管理公立学校",
+          "印制国家货币"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le service commercial cherche à vendre les produits ou services et à entretenir les relations avec les clients.",
+        "en": "The sales department aims to sell products or services and maintain customer relationships.",
+        "es": "El departamento comercial busca vender productos o servicios y mantener las relaciones con los clientes.",
+        "pt": "O departamento comercial procura vender produtos ou serviços e manter o relacionamento com os clientes.",
+        "ht": "Depatman lavant lan chèche vann pwodwi oswa sèvis epi kenbe bon relasyon ak kliyan yo.",
+        "de": "Der Vertrieb verkauft Produkte oder Dienstleistungen und pflegt die Kundenbeziehungen.",
+        "ar": "يسعى قسم المبيعات إلى بيع المنتجات أو الخدمات والحفاظ على علاقات العملاء.",
+        "zh-CN": "销售部门负责销售商品或服务，并维护客户关系。"
+      }
+    },
+    {
+      "id": "ECO-008-009",
+      "question": {
+        "fr": "Qu'est-ce qu'un organigramme ?",
+        "en": "What is an organizational chart?",
+        "es": "¿Qué es un organigrama?",
+        "pt": "O que é um organograma?",
+        "ht": "Kisa yon òganigram ye?",
+        "de": "Was ist ein Organigramm?",
+        "ar": "ما هو الهيكل التنظيمي المصور؟",
+        "zh-CN": "什么是组织结构图？"
+      },
+      "options": {
+        "fr": [
+          "Un schéma qui présente les fonctions et les relations hiérarchiques",
+          "Une liste des produits vendus",
+          "Un document bancaire",
+          "Un calendrier des vacances"
+        ],
+        "en": [
+          "A diagram showing roles and reporting relationships",
+          "A list of products sold",
+          "A bank document",
+          "A holiday calendar"
+        ],
+        "es": [
+          "Un esquema que muestra los puestos y las relaciones jerárquicas",
+          "Una lista de productos vendidos",
+          "Un documento bancario",
+          "Un calendario de vacaciones"
+        ],
+        "pt": [
+          "Um esquema que mostra os cargos e as relações hierárquicas",
+          "Uma lista de produtos vendidos",
+          "Um documento bancário",
+          "Um calendário de férias"
+        ],
+        "ht": [
+          "Yon desen ki montre pòs yo ak relasyon yerachi yo",
+          "Yon lis pwodwi ki vann",
+          "Yon dokiman labank",
+          "Yon kalandriye vakans"
+        ],
+        "de": [
+          "Eine Darstellung von Funktionen und hierarchischen Beziehungen",
+          "Eine Liste verkaufter Produkte",
+          "Ein Bankdokument",
+          "Ein Ferienkalender"
+        ],
+        "ar": [
+          "رسم يوضح الوظائف والعلاقات الإدارية",
+          "قائمة بالمنتجات المباعة",
+          "وثيقة مصرفية",
+          "جدول العطلات"
+        ],
+        "zh-CN": [
+          "展示岗位和层级关系的图表",
+          "已售商品清单",
+          "银行文件",
+          "假期日历"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'organigramme permet de visualiser la structure d'une entreprise, les responsabilités et les liens entre les postes.",
+        "en": "An organizational chart shows a company's structure, responsibilities, and reporting relationships.",
+        "es": "El organigrama permite visualizar la estructura de una empresa, las responsabilidades y las relaciones entre puestos.",
+        "pt": "O organograma permite visualizar a estrutura da empresa, as responsabilidades e as relações entre cargos.",
+        "ht": "Òganigram lan montre estrikti antrepriz la, responsablite yo ak relasyon ant pòs yo.",
+        "de": "Ein Organigramm zeigt die Struktur eines Unternehmens, die Verantwortlichkeiten und die Beziehungen zwischen Stellen.",
+        "ar": "يوضح الهيكل التنظيمي بنية الشركة والمسؤوليات والعلاقات بين الوظائف.",
+        "zh-CN": "组织结构图展示企业的结构、职责以及岗位之间的汇报关系。"
+      }
+    },
+    {
+      "id": "ECO-008-010",
+      "question": {
+        "fr": "Qu'est-ce qu'une petite et moyenne entreprise (PME) ?",
+        "en": "What is a small or medium-sized enterprise (SME)?",
+        "es": "¿Qué es una pequeña y mediana empresa (PYME)?",
+        "pt": "O que é uma pequena e média empresa (PME)?",
+        "ht": "Kisa yon ti oswa mwayen antrepriz ye?",
+        "de": "Was ist ein kleines oder mittleres Unternehmen (KMU)?",
+        "ar": "ما هي المنشأة الصغيرة أو المتوسطة؟",
+        "zh-CN": "什么是中小企业？"
+      },
+      "options": {
+        "fr": [
+          "Une entreprise dont la taille reste dans les limites définies pour les PME",
+          "Une entreprise appartenant obligatoirement à l'État",
+          "Une entreprise qui ne vend jamais",
+          "Une organisation sans aucun employé dans tous les cas"
+        ],
+        "en": [
+          "A business whose size falls within the defined SME limits",
+          "A business that must belong to the state",
+          "A business that never sells",
+          "An organization that always has no employees"
+        ],
+        "es": [
+          "Una empresa cuyo tamaño está dentro de los límites establecidos para las pymes",
+          "Una empresa que pertenece obligatoriamente al Estado",
+          "Una empresa que nunca vende",
+          "Una organización que siempre carece de empleados"
+        ],
+        "pt": [
+          "Uma empresa cujo porte está dentro dos limites definidos para as PMEs",
+          "Uma empresa que obrigatoriamente pertence ao Estado",
+          "Uma empresa que nunca vende",
+          "Uma organização que sempre não tem funcionários"
+        ],
+        "ht": [
+          "Yon antrepriz ki gen gwosè li nan limit yo fikse pou ti ak mwayen antrepriz",
+          "Yon antrepriz ki dwe pou leta",
+          "Yon antrepriz ki pa janm vann",
+          "Yon òganizasyon ki toujou pa gen anplwaye"
+        ],
+        "de": [
+          "Ein Unternehmen, dessen Größe innerhalb der festgelegten KMU-Grenzen liegt",
+          "Ein Unternehmen, das dem Staat gehören muss",
+          "Ein Unternehmen, das nie verkauft",
+          "Eine Organisation ohne Mitarbeiter in jedem Fall"
+        ],
+        "ar": [
+          "شركة يقع حجمها ضمن الحدود المحددة للمنشآت الصغيرة والمتوسطة",
+          "شركة يجب أن تكون مملوكة للدولة",
+          "شركة لا تبيع أبدًا",
+          "منظمة لا تضم موظفين في جميع الحالات"
+        ],
+        "zh-CN": [
+          "规模符合中小企业界定标准的企业",
+          "必须归国家所有的企业",
+          "从不销售商品的企业",
+          "在任何情况下都没有员工的组织"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La définition d'une PME dépend de critères comme le nombre d'employés, le chiffre d'affaires ou le bilan, selon le pays.",
+        "en": "An SME is defined using criteria such as employee numbers, turnover, or balance sheet size, depending on the country.",
+        "es": "Una pyme se define mediante criterios como el número de empleados, la facturación o el balance, según el país.",
+        "pt": "Uma PME é definida por critérios como número de funcionários, faturamento ou balanço, dependendo do país.",
+        "ht": "Yo defini yon ti oswa mwayen antrepriz selon kritè tankou kantite anplwaye, lavant oswa bilan, selon peyi a.",
+        "de": "Ein KMU wird je nach Land anhand von Kriterien wie Mitarbeiterzahl, Umsatz oder Bilanzsumme definiert.",
+        "ar": "تُحدد المنشأة الصغيرة أو المتوسطة وفق معايير مثل عدد الموظفين أو حجم المبيعات أو الميزانية، بحسب البلد.",
+        "zh-CN": "中小企业通常根据员工人数、营业额或资产负债表规模等标准界定，具体取决于国家。"
+      }
+    },
+    {
+      "id": "ECO-008-011",
+      "question": {
+        "fr": "Qu'est-ce qu'une entreprise individuelle ?",
+        "en": "What is a sole proprietorship?",
+        "es": "¿Qué es una empresa individual?",
+        "pt": "O que é uma empresa individual?",
+        "ht": "Kisa yon antrepriz endividyèl ye?",
+        "de": "Was ist ein Einzelunternehmen?",
+        "ar": "ما هي المؤسسة الفردية؟",
+        "zh-CN": "什么是个人独资企业？"
+      },
+      "options": {
+        "fr": [
+          "Une entreprise exploitée par une seule personne",
+          "Une entreprise dirigée par plusieurs États",
+          "Une organisation composée uniquement de banques",
+          "Une entreprise sans activité économique"
+        ],
+        "en": [
+          "A business operated by one person",
+          "A business run by several governments",
+          "An organization made only of banks",
+          "A business with no economic activity"
+        ],
+        "es": [
+          "Una empresa gestionada por una sola persona",
+          "Una empresa dirigida por varios Estados",
+          "Una organización formada solo por bancos",
+          "Una empresa sin actividad económica"
+        ],
+        "pt": [
+          "Uma empresa administrada por uma única pessoa",
+          "Uma empresa dirigida por vários Estados",
+          "Uma organização formada apenas por bancos",
+          "Uma empresa sem atividade econômica"
+        ],
+        "ht": [
+          "Yon antrepriz yon sèl moun ap dirije",
+          "Yon antrepriz plizyè leta ap dirije",
+          "Yon òganizasyon ki fèt ak bank sèlman",
+          "Yon antrepriz ki pa gen aktivite ekonomik"
+        ],
+        "de": [
+          "Ein Unternehmen, das von einer einzelnen Person betrieben wird",
+          "Ein Unternehmen, das von mehreren Staaten geführt wird",
+          "Eine Organisation nur aus Banken",
+          "Ein Unternehmen ohne wirtschaftliche Tätigkeit"
+        ],
+        "ar": [
+          "شركة يديرها شخص واحد",
+          "شركة تديرها عدة دول",
+          "منظمة تتكون من بنوك فقط",
+          "شركة بلا نشاط اقتصادي"
+        ],
+        "zh-CN": [
+          "由一个人经营的企业",
+          "由多个国家政府管理的企业",
+          "只由银行组成的组织",
+          "没有经济活动的企业"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Dans une entreprise individuelle, une personne exerce l'activité en son nom, selon les règles juridiques applicables.",
+        "en": "In a sole proprietorship, one person operates the business under the applicable legal rules.",
+        "es": "En una empresa individual, una persona desarrolla la actividad conforme a las normas legales aplicables.",
+        "pt": "Em uma empresa individual, uma pessoa exerce a atividade conforme as regras legais aplicáveis.",
+        "ht": "Nan yon antrepriz endividyèl, yon sèl moun fè aktivite a dapre lwa ki aplikab yo.",
+        "de": "Bei einem Einzelunternehmen führt eine Person den Betrieb nach den geltenden rechtlichen Regeln.",
+        "ar": "في المؤسسة الفردية، يمارس شخص واحد النشاط وفق القواعد القانونية المعمول بها.",
+        "zh-CN": "个人独资企业由一个人经营，并遵守适用的法律规定。"
+      }
+    },
+    {
+      "id": "ECO-008-012",
+      "question": {
+        "fr": "Qu'est-ce qu'une société ?",
+        "en": "What is a company?",
+        "es": "¿Qué es una sociedad?",
+        "pt": "O que é uma sociedade empresarial?",
+        "ht": "Kisa yon sosyete komèsyal ye?",
+        "de": "Was ist eine Gesellschaft?",
+        "ar": "ما هي الشركة التجارية؟",
+        "zh-CN": "什么是公司？"
+      },
+      "options": {
+        "fr": [
+          "Une structure créée par une ou plusieurs personnes selon une forme juridique",
+          "Un simple magasin sans propriétaire",
+          "Une réunion de consommateurs",
+          "Un service public de transport"
+        ],
+        "en": [
+          "A structure created by one or more people under a legal form",
+          "A store with no owner",
+          "A meeting of consumers",
+          "A public transport service"
+        ],
+        "es": [
+          "Una estructura creada por una o varias personas bajo una forma jurídica",
+          "Una tienda sin propietario",
+          "Una reunión de consumidores",
+          "Un servicio público de transporte"
+        ],
+        "pt": [
+          "Uma estrutura criada por uma ou mais pessoas sob uma forma jurídica",
+          "Uma loja sem proprietário",
+          "Uma reunião de consumidores",
+          "Um serviço público de transporte"
+        ],
+        "ht": [
+          "Yon estrikti youn oswa plizyè moun kreye dapre yon fòm legal",
+          "Yon magazen ki pa gen pwopriyetè",
+          "Yon reyinyon konsomatè",
+          "Yon sèvis transpò piblik"
+        ],
+        "de": [
+          "Eine Struktur, die von einer oder mehreren Personen in einer Rechtsform gegründet wird",
+          "Ein Geschäft ohne Eigentümer",
+          "Ein Treffen von Verbrauchern",
+          "Ein öffentlicher Verkehrsdienst"
+        ],
+        "ar": [
+          "كيان ينشئه شخص أو أكثر وفق شكل قانوني",
+          "متجر بلا مالك",
+          "اجتماع للمستهلكين",
+          "خدمة نقل عامة"
+        ],
+        "zh-CN": [
+          "由一个或多个人按照某种法律形式设立的组织",
+          "没有所有者的商店",
+          "消费者会议",
+          "公共交通服务"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Une société est constituée selon des règles juridiques qui déterminent notamment son fonctionnement et les responsabilités de ses associés.",
+        "en": "A company is formed under legal rules that define its operation and the responsibilities of its owners or partners.",
+        "es": "Una sociedad se constituye conforme a normas jurídicas que determinan su funcionamiento y las responsabilidades de sus socios.",
+        "pt": "Uma sociedade é constituída segundo regras jurídicas que definem seu funcionamento e as responsabilidades dos sócios.",
+        "ht": "Yo kreye yon sosyete dapre lwa ki defini fason li fonksyone ak responsablite asosye li yo.",
+        "de": "Eine Gesellschaft wird nach rechtlichen Regeln gegründet, die ihre Arbeitsweise und die Verantwortung ihrer Gesellschafter bestimmen.",
+        "ar": "تُنشأ الشركة وفق قواعد قانونية تحدد طريقة عملها ومسؤوليات الشركاء.",
+        "zh-CN": "公司按照法律规则设立，这些规则规定其运营方式以及股东或合伙人的责任。"
+      }
+    },
+    {
+      "id": "ECO-008-013",
+      "question": {
+        "fr": "Quel est le rôle d'un fournisseur ?",
+        "en": "What is the role of a supplier?",
+        "es": "¿Cuál es la función de un proveedor?",
+        "pt": "Qual é a função de um fornecedor?",
+        "ht": "Ki wòl yon founisè?",
+        "de": "Welche Aufgabe hat ein Lieferant?",
+        "ar": "ما دور المورد؟",
+        "zh-CN": "供应商的职责是什么？"
+      },
+      "options": {
+        "fr": [
+          "Fournir des biens ou des services à une entreprise",
+          "Acheter tous les produits des clients",
+          "Diriger les employés de l'État",
+          "Fixer les taux d'imposition"
+        ],
+        "en": [
+          "Providing goods or services to a business",
+          "Buying all customers' products",
+          "Managing government employees",
+          "Setting tax rates"
+        ],
+        "es": [
+          "Suministrar bienes o servicios a una empresa",
+          "Comprar todos los productos de los clientes",
+          "Dirigir a los empleados del Estado",
+          "Fijar las tasas impositivas"
+        ],
+        "pt": [
+          "Fornecer bens ou serviços a uma empresa",
+          "Comprar todos os produtos dos clientes",
+          "Dirigir os funcionários do Estado",
+          "Definir as taxas de impostos"
+        ],
+        "ht": [
+          "Bay yon antrepriz byen oswa sèvis",
+          "Achte tout pwodwi kliyan yo",
+          "Dirije anplwaye leta yo",
+          "Fikse to taks yo"
+        ],
+        "de": [
+          "Ein Unternehmen mit Waren oder Dienstleistungen beliefern",
+          "Alle Produkte der Kunden kaufen",
+          "Staatsbedienstete leiten",
+          "Steuersätze festlegen"
+        ],
+        "ar": [
+          "تزويد الشركة بالسلع أو الخدمات",
+          "شراء جميع منتجات العملاء",
+          "إدارة موظفي الدولة",
+          "تحديد معدلات الضرائب"
+        ],
+        "zh-CN": [
+          "向企业提供商品或服务",
+          "购买客户的所有产品",
+          "管理政府雇员",
+          "制定税率"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Un fournisseur apporte à une entreprise les matières premières, les marchandises ou les services dont elle a besoin.",
+        "en": "A supplier provides a business with the raw materials, goods, or services it needs.",
+        "es": "Un proveedor suministra a una empresa las materias primas, mercancías o servicios que necesita.",
+        "pt": "Um fornecedor fornece à empresa as matérias-primas, mercadorias ou serviços de que ela precisa.",
+        "ht": "Yon founisè bay antrepriz la matyè premyè, machandiz oswa sèvis li bezwen.",
+        "de": "Ein Lieferant stellt einem Unternehmen benötigte Rohstoffe, Waren oder Dienstleistungen bereit.",
+        "ar": "يوفر المورد للشركة المواد الخام أو البضائع أو الخدمات التي تحتاج إليها.",
+        "zh-CN": "供应商向企业提供所需的原材料、商品或服务。"
+      }
+    },
+    {
+      "id": "ECO-008-014",
+      "question": {
+        "fr": "Qu'est-ce qu'un client ?",
+        "en": "What is a customer?",
+        "es": "¿Qué es un cliente?",
+        "pt": "O que é um cliente?",
+        "ht": "Kisa yon kliyan ye?",
+        "de": "Was ist ein Kunde?",
+        "ar": "من هو العميل؟",
+        "zh-CN": "什么是客户？"
+      },
+      "options": {
+        "fr": [
+          "Une personne ou une organisation qui achète un bien ou un service",
+          "Une entreprise qui fournit les matières premières",
+          "Un employé chargé de la comptabilité",
+          "Un organisme qui rédige les lois"
+        ],
+        "en": [
+          "A person or organization that buys a good or service",
+          "A business that supplies raw materials",
+          "An employee responsible for accounting",
+          "An organization that writes laws"
+        ],
+        "es": [
+          "Una persona u organización que compra un bien o servicio",
+          "Una empresa que suministra materias primas",
+          "Un empleado encargado de la contabilidad",
+          "Un organismo que redacta leyes"
+        ],
+        "pt": [
+          "Uma pessoa ou organização que compra um bem ou serviço",
+          "Uma empresa que fornece matérias-primas",
+          "Um funcionário responsável pela contabilidade",
+          "Um órgão que redige leis"
+        ],
+        "ht": [
+          "Yon moun oswa òganizasyon ki achte yon byen oswa sèvis",
+          "Yon antrepriz ki bay matyè premyè",
+          "Yon anplwaye ki responsab kontablite",
+          "Yon òganizasyon ki ekri lwa"
+        ],
+        "de": [
+          "Eine Person oder Organisation, die eine Ware oder Dienstleistung kauft",
+          "Ein Unternehmen, das Rohstoffe liefert",
+          "Ein Mitarbeiter der Buchhaltung",
+          "Eine Organisation, die Gesetze verfasst"
+        ],
+        "ar": [
+          "شخص أو منظمة تشتري سلعة أو خدمة",
+          "شركة توفر المواد الخام",
+          "موظف مسؤول عن المحاسبة",
+          "جهة تكتب القوانين"
+        ],
+        "zh-CN": [
+          "购买商品或服务的个人或组织",
+          "提供原材料的企业",
+          "负责会计工作的员工",
+          "起草法律的组织"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le client achète ou utilise les biens et services proposés par une entreprise.",
+        "en": "A customer buys or uses the goods and services offered by a business.",
+        "es": "El cliente compra o utiliza los bienes y servicios que ofrece una empresa.",
+        "pt": "O cliente compra ou utiliza os bens e serviços oferecidos por uma empresa.",
+        "ht": "Kliyan an achte oswa itilize byen ak sèvis yon antrepriz ofri.",
+        "de": "Ein Kunde kauft oder nutzt die Waren und Dienstleistungen eines Unternehmens.",
+        "ar": "يشتري العميل السلع والخدمات التي تقدمها الشركة أو يستخدمها.",
+        "zh-CN": "客户购买或使用企业提供的商品和服务。"
+      }
+    },
+    {
+      "id": "ECO-008-015",
+      "question": {
+        "fr": "Que représente le chiffre d'affaires d'une entreprise ?",
+        "en": "What does a company's turnover represent?",
+        "es": "¿Qué representa la facturación de una empresa?",
+        "pt": "O que representa o faturamento de uma empresa?",
+        "ht": "Kisa chif dafè yon antrepriz reprezante?",
+        "de": "Was bezeichnet der Umsatz eines Unternehmens?",
+        "ar": "ماذا يمثل رقم معاملات الشركة؟",
+        "zh-CN": "企业的营业额代表什么？"
+      },
+      "options": {
+        "fr": [
+          "Le total des ventes réalisées sur une période",
+          "Le bénéfice net après toutes les charges",
+          "Le montant total des salaires uniquement",
+          "La valeur des dettes personnelles du dirigeant"
+        ],
+        "en": [
+          "The total sales made over a period",
+          "Net profit after all expenses",
+          "The total amount of salaries only",
+          "The manager's personal debts"
+        ],
+        "es": [
+          "El total de las ventas realizadas durante un período",
+          "El beneficio neto después de todos los gastos",
+          "El total de los salarios únicamente",
+          "Las deudas personales del gerente"
+        ],
+        "pt": [
+          "O total das vendas realizadas durante um período",
+          "O lucro líquido após todas as despesas",
+          "O valor total apenas dos salários",
+          "As dívidas pessoais do gerente"
+        ],
+        "ht": [
+          "Total lavant antrepriz la fè pandan yon peryòd",
+          "Pwofi nèt apre tout depans",
+          "Total salè sèlman",
+          "Dèt pèsonèl direktè a"
+        ],
+        "de": [
+          "Der Gesamtwert der Verkäufe innerhalb eines Zeitraums",
+          "Der Nettogewinn nach allen Kosten",
+          "Nur die gesamten Gehälter",
+          "Die persönlichen Schulden der Geschäftsleitung"
+        ],
+        "ar": [
+          "إجمالي المبيعات خلال فترة معينة",
+          "صافي الربح بعد جميع المصروفات",
+          "إجمالي الرواتب فقط",
+          "الديون الشخصية للمدير"
+        ],
+        "zh-CN": [
+          "企业在一段时间内实现的销售总额",
+          "扣除所有费用后的净利润",
+          "仅指工资总额",
+          "经理的个人债务"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le chiffre d'affaires correspond au montant total des ventes de biens et de services avant déduction des charges.",
+        "en": "Turnover is the total value of goods and services sold before expenses are deducted.",
+        "es": "La facturación es el valor total de los bienes y servicios vendidos antes de descontar los gastos.",
+        "pt": "O faturamento é o valor total dos bens e serviços vendidos antes da dedução das despesas.",
+        "ht": "Chif dafè a se total valè byen ak sèvis antrepriz la vann anvan yo retire depans yo.",
+        "de": "Der Umsatz ist der Gesamtwert der verkauften Waren und Dienstleistungen vor Abzug der Kosten.",
+        "ar": "رقم المعاملات هو إجمالي قيمة السلع والخدمات المباعة قبل خصم المصروفات.",
+        "zh-CN": "营业额是企业在扣除费用之前销售商品和服务的总金额。"
+      }
+    },
+    {
+      "id": "ECO-008-016",
+      "question": {
+        "fr": "Qu'est-ce que le bénéfice d'une entreprise ?",
+        "en": "What is a company's profit?",
+        "es": "¿Qué es el beneficio de una empresa?",
+        "pt": "O que é o lucro de uma empresa?",
+        "ht": "Kisa pwofi yon antrepriz ye?",
+        "de": "Was ist der Gewinn eines Unternehmens?",
+        "ar": "ما هو ربح الشركة؟",
+        "zh-CN": "什么是企业利润？"
+      },
+      "options": {
+        "fr": [
+          "La somme qui reste lorsque les charges sont déduites des revenus",
+          "Le total des achats des clients",
+          "Le nombre de salariés",
+          "Le montant des stocks uniquement"
+        ],
+        "en": [
+          "The amount remaining after expenses are deducted from revenue",
+          "The total purchases made by customers",
+          "The number of employees",
+          "The value of inventory only"
+        ],
+        "es": [
+          "La cantidad que queda después de restar los gastos a los ingresos",
+          "El total de las compras de los clientes",
+          "El número de empleados",
+          "Solo el valor de las existencias"
+        ],
+        "pt": [
+          "O valor que resta após deduzir as despesas das receitas",
+          "O total das compras dos clientes",
+          "O número de funcionários",
+          "Apenas o valor dos estoques"
+        ],
+        "ht": [
+          "Kantite lajan ki rete apre yo retire depans nan revni",
+          "Total acha kliyan yo fè",
+          "Kantite anplwaye",
+          "Valè machandiz ki nan depo sèlman"
+        ],
+        "de": [
+          "Der Betrag, der nach Abzug der Kosten von den Einnahmen übrig bleibt",
+          "Die gesamten Einkäufe der Kunden",
+          "Die Anzahl der Mitarbeiter",
+          "Nur der Wert der Lagerbestände"
+        ],
+        "ar": [
+          "المبلغ المتبقي بعد خصم المصروفات من الإيرادات",
+          "إجمالي مشتريات العملاء",
+          "عدد الموظفين",
+          "قيمة المخزون فقط"
+        ],
+        "zh-CN": [
+          "从收入中扣除费用后剩余的金额",
+          "客户购买总额",
+          "员工人数",
+          "仅指库存价值"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le bénéfice est positif lorsque les revenus dépassent les charges sur la période considérée.",
+        "en": "A profit occurs when revenue exceeds expenses over the period considered.",
+        "es": "Hay beneficio cuando los ingresos superan los gastos durante el período considerado.",
+        "pt": "Há lucro quando as receitas superam as despesas no período considerado.",
+        "ht": "Gen pwofi lè revni antrepriz la depase depans li yo pandan peryòd yo konsidere a.",
+        "de": "Ein Gewinn entsteht, wenn die Einnahmen im betrachteten Zeitraum höher sind als die Kosten.",
+        "ar": "يتحقق الربح عندما تتجاوز الإيرادات المصروفات خلال الفترة المحددة.",
+        "zh-CN": "在所考察的期间内，收入超过费用时，企业就获得利润。"
+      }
+    },
+    {
+      "id": "ECO-008-017",
+      "question": {
+        "fr": "Qu'est-ce que la productivité d'une entreprise ?",
+        "en": "What is a company's productivity?",
+        "es": "¿Qué es la productividad de una empresa?",
+        "pt": "O que é a produtividade de uma empresa?",
+        "ht": "Kisa pwodiktivite yon antrepriz ye?",
+        "de": "Was bedeutet die Produktivität eines Unternehmens?",
+        "ar": "ما هي إنتاجية الشركة؟",
+        "zh-CN": "企业生产率是什么？"
+      },
+      "options": {
+        "fr": [
+          "Le rapport entre la production réalisée et les ressources utilisées",
+          "Le nombre de publicités diffusées",
+          "Le prix de chaque bureau",
+          "Le nombre de concurrents"
+        ],
+        "en": [
+          "The relationship between output and the resources used",
+          "The number of advertisements shown",
+          "The price of each office",
+          "The number of competitors"
+        ],
+        "es": [
+          "La relación entre la producción obtenida y los recursos utilizados",
+          "El número de anuncios difundidos",
+          "El precio de cada oficina",
+          "El número de competidores"
+        ],
+        "pt": [
+          "A relação entre a produção obtida e os recursos utilizados",
+          "O número de anúncios divulgados",
+          "O preço de cada escritório",
+          "O número de concorrentes"
+        ],
+        "ht": [
+          "Rapò ant kantite pwodiksyon an ak resous yo itilize",
+          "Kantite piblisite yo difize",
+          "Pri chak biwo",
+          "Kantite konpetitè"
+        ],
+        "de": [
+          "Das Verhältnis zwischen der erzeugten Leistung und den eingesetzten Ressourcen",
+          "Die Anzahl ausgestrahlter Werbungen",
+          "Der Preis jedes Büros",
+          "Die Anzahl der Konkurrenten"
+        ],
+        "ar": [
+          "العلاقة بين حجم الإنتاج والموارد المستخدمة",
+          "عدد الإعلانات المعروضة",
+          "سعر كل مكتب",
+          "عدد المنافسين"
+        ],
+        "zh-CN": [
+          "产出与所使用资源之间的关系",
+          "播放的广告数量",
+          "每间办公室的价格",
+          "竞争对手的数量"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La productivité mesure l'efficacité avec laquelle une entreprise transforme ses ressources en production.",
+        "en": "Productivity measures how efficiently a business turns resources into output.",
+        "es": "La productividad mide la eficiencia con la que una empresa transforma sus recursos en producción.",
+        "pt": "A produtividade mede a eficiência com que uma empresa transforma recursos em produção.",
+        "ht": "Pwodiktivite mezire kijan yon antrepriz itilize resous li yo avèk efikasite pou pwodui.",
+        "de": "Produktivität misst, wie effizient ein Unternehmen Ressourcen in Leistung umwandelt.",
+        "ar": "تقيس الإنتاجية مدى كفاءة الشركة في تحويل الموارد إلى إنتاج.",
+        "zh-CN": "生产率衡量企业将资源转化为产出的效率。"
+      }
+    },
+    {
+      "id": "ECO-008-018",
+      "question": {
+        "fr": "Pourquoi une entreprise prépare-t-elle un plan d'affaires ?",
+        "en": "Why does a business prepare a business plan?",
+        "es": "¿Por qué una empresa prepara un plan de negocios?",
+        "pt": "Por que uma empresa prepara um plano de negócios?",
+        "ht": "Poukisa yon antrepriz prepare yon plan biznis?",
+        "de": "Warum erstellt ein Unternehmen einen Geschäftsplan?",
+        "ar": "لماذا تُعد الشركة خطة عمل؟",
+        "zh-CN": "企业为什么要制定商业计划？"
+      },
+      "options": {
+        "fr": [
+          "Pour présenter son projet, ses objectifs et sa stratégie",
+          "Pour supprimer tous les concurrents",
+          "Pour éviter toute organisation",
+          "Pour garantir automatiquement des bénéfices"
+        ],
+        "en": [
+          "To present its project, objectives, and strategy",
+          "To eliminate all competitors",
+          "To avoid all organization",
+          "To automatically guarantee profits"
+        ],
+        "es": [
+          "Para presentar su proyecto, objetivos y estrategia",
+          "Para eliminar a todos los competidores",
+          "Para evitar toda organización",
+          "Para garantizar automáticamente beneficios"
+        ],
+        "pt": [
+          "Para apresentar seu projeto, objetivos e estratégia",
+          "Para eliminar todos os concorrentes",
+          "Para evitar qualquer organização",
+          "Para garantir lucros automaticamente"
+        ],
+        "ht": [
+          "Pou prezante pwojè, objektif ak estrateji li",
+          "Pou elimine tout konpetitè",
+          "Pou evite tout òganizasyon",
+          "Pou garanti pwofi otomatikman"
+        ],
+        "de": [
+          "Um das Vorhaben, die Ziele und die Strategie darzustellen",
+          "Um alle Konkurrenten zu beseitigen",
+          "Um jede Organisation zu vermeiden",
+          "Um automatisch Gewinne zu garantieren"
+        ],
+        "ar": [
+          "لعرض المشروع والأهداف والاستراتيجية",
+          "لإزالة جميع المنافسين",
+          "لتجنب أي تنظيم",
+          "لضمان الأرباح تلقائيًا"
+        ],
+        "zh-CN": [
+          "介绍企业项目、目标和战略",
+          "消灭所有竞争对手",
+          "避免任何组织管理",
+          "自动保证盈利"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le plan d'affaires décrit le projet, le marché visé, l'organisation et les prévisions financières.",
+        "en": "A business plan describes the project, target market, organization, and financial forecasts.",
+        "es": "El plan de negocios describe el proyecto, el mercado objetivo, la organización y las previsiones financieras.",
+        "pt": "O plano de negócios descreve o projeto, o mercado-alvo, a organização e as previsões financeiras.",
+        "ht": "Plan biznis la dekri pwojè a, mache li vize a, òganizasyon an ak previzyon finansye yo.",
+        "de": "Ein Geschäftsplan beschreibt das Vorhaben, den Zielmarkt, die Organisation und die Finanzplanung.",
+        "ar": "تصف خطة العمل المشروع والسوق المستهدف والتنظيم والتوقعات المالية.",
+        "zh-CN": "商业计划描述项目、目标市场、组织方式和财务预测。"
+      }
+    },
+    {
+      "id": "ECO-008-019",
+      "question": {
+        "fr": "Qu'est-ce que la sous-traitance ?",
+        "en": "What is outsourcing?",
+        "es": "¿Qué es la subcontratación?",
+        "pt": "O que é terceirização?",
+        "ht": "Kisa soutretans ye?",
+        "de": "Was ist Outsourcing?",
+        "ar": "ما هو التعاقد من الباطن؟",
+        "zh-CN": "什么是外包？"
+      },
+      "options": {
+        "fr": [
+          "Confier certaines activités à une entreprise extérieure",
+          "Vendre l'entreprise à ses clients",
+          "Supprimer tous les services",
+          "Remplacer les clients par des fournisseurs"
+        ],
+        "en": [
+          "Assigning certain activities to an external company",
+          "Selling the business to its customers",
+          "Removing all departments",
+          "Replacing customers with suppliers"
+        ],
+        "es": [
+          "Encargar ciertas actividades a una empresa externa",
+          "Vender la empresa a sus clientes",
+          "Eliminar todos los departamentos",
+          "Sustituir a los clientes por proveedores"
+        ],
+        "pt": [
+          "Confiar determinadas atividades a uma empresa externa",
+          "Vender a empresa aos clientes",
+          "Eliminar todos os departamentos",
+          "Substituir clientes por fornecedores"
+        ],
+        "ht": [
+          "Bay yon lòt antrepriz fè kèk aktivite pou li",
+          "Vann antrepriz la bay kliyan li yo",
+          "Elimine tout depatman yo",
+          "Ranplase kliyan yo ak founisè"
+        ],
+        "de": [
+          "Bestimmte Tätigkeiten an ein externes Unternehmen übertragen",
+          "Das Unternehmen an seine Kunden verkaufen",
+          "Alle Abteilungen abschaffen",
+          "Kunden durch Lieferanten ersetzen"
+        ],
+        "ar": [
+          "إسناد بعض الأنشطة إلى شركة خارجية",
+          "بيع الشركة لعملائها",
+          "إلغاء جميع الأقسام",
+          "استبدال العملاء بالموردين"
+        ],
+        "zh-CN": [
+          "将某些业务活动交给外部企业完成",
+          "把企业卖给客户",
+          "取消所有部门",
+          "用供应商取代客户"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "La sous-traitance permet à une entreprise de confier certaines tâches à un prestataire extérieur spécialisé.",
+        "en": "Outsourcing allows a business to assign certain tasks to a specialized external provider.",
+        "es": "La subcontratación permite a una empresa encargar ciertas tareas a un proveedor externo especializado.",
+        "pt": "A terceirização permite que uma empresa confie determinadas tarefas a um prestador externo especializado.",
+        "ht": "Soutretans pèmèt yon antrepriz bay yon founisè deyò ki espesyalize fè kèk travay pou li.",
+        "de": "Outsourcing ermöglicht es einem Unternehmen, bestimmte Aufgaben an einen spezialisierten externen Dienstleister zu vergeben.",
+        "ar": "يسمح التعاقد من الباطن للشركة بإسناد بعض المهام إلى مزود خارجي متخصص.",
+        "zh-CN": "外包是企业将某些任务交给专业外部服务商完成。"
+      }
+    },
+    {
+      "id": "ECO-008-020",
+      "question": {
+        "fr": "Pourquoi une entreprise cherche-t-elle à innover ?",
+        "en": "Why does a business seek to innovate?",
+        "es": "¿Por qué una empresa busca innovar?",
+        "pt": "Por que uma empresa procura inovar?",
+        "ht": "Poukisa yon antrepriz chèche fè inovasyon?",
+        "de": "Warum versucht ein Unternehmen, innovativ zu sein?",
+        "ar": "لماذا تسعى الشركة إلى الابتكار؟",
+        "zh-CN": "企业为什么要创新？"
+      },
+      "options": {
+        "fr": [
+          "Pour améliorer ses produits, ses services ou ses méthodes",
+          "Pour empêcher toute évolution",
+          "Pour supprimer les besoins des clients",
+          "Pour éviter de résoudre les problèmes"
+        ],
+        "en": [
+          "To improve its products, services, or methods",
+          "To prevent all progress",
+          "To eliminate customer needs",
+          "To avoid solving problems"
+        ],
+        "es": [
+          "Para mejorar sus productos, servicios o métodos",
+          "Para impedir cualquier evolución",
+          "Para eliminar las necesidades de los clientes",
+          "Para evitar resolver problemas"
+        ],
+        "pt": [
+          "Para melhorar seus produtos, serviços ou métodos",
+          "Para impedir qualquer evolução",
+          "Para eliminar as necessidades dos clientes",
+          "Para evitar resolver problemas"
+        ],
+        "ht": [
+          "Pou amelyore pwodwi, sèvis oswa metòd li yo",
+          "Pou anpeche tout pwogrè",
+          "Pou elimine bezwen kliyan yo",
+          "Pou evite rezoud pwoblèm"
+        ],
+        "de": [
+          "Um Produkte, Dienstleistungen oder Verfahren zu verbessern",
+          "Um jede Entwicklung zu verhindern",
+          "Um Kundenbedürfnisse abzuschaffen",
+          "Um Probleme nicht lösen zu müssen"
+        ],
+        "ar": [
+          "لتحسين منتجاتها أو خدماتها أو أساليب عملها",
+          "لمنع أي تطور",
+          "لإلغاء احتياجات العملاء",
+          "لتجنب حل المشكلات"
+        ],
+        "zh-CN": [
+          "改进产品、服务或工作方法",
+          "阻止一切进步",
+          "消除客户需求",
+          "避免解决问题"
+        ]
+      },
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'innovation aide une entreprise à mieux répondre aux besoins des clients et à s'adapter aux changements du marché.",
+        "en": "Innovation helps a business meet customer needs more effectively and adapt to market changes.",
+        "es": "La innovación ayuda a una empresa a responder mejor a las necesidades de los clientes y adaptarse a los cambios del mercado.",
+        "pt": "A inovação ajuda uma empresa a atender melhor às necessidades dos clientes e a se adaptar às mudanças do mercado.",
+        "ht": "Inovasyon ede yon antrepriz satisfè bezwen kliyan yo pi byen epi adapte li ak chanjman nan mache a.",
+        "de": "Innovation hilft einem Unternehmen, Kundenbedürfnisse besser zu erfüllen und sich an Marktveränderungen anzupassen.",
+        "ar": "يساعد الابتكار الشركة على تلبية احتياجات العملاء بشكل أفضل والتكيف مع تغيرات السوق.",
+        "zh-CN": "创新帮助企业更好地满足客户需求，并适应市场变化。"
+      }
+    }
+  ]
+}
