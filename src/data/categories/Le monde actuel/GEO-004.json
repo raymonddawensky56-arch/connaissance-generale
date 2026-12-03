@@ -1,0 +1,1336 @@
+{
+  "id": "GEO-004",
+  "category": "world",
+  "title": {
+    "fr": "Les montagnes et les sommets célèbres",
+    "en": "Mountains and Famous Peaks",
+    "es": "Las montañas y las cumbres famosas",
+    "pt": "As montanhas e os picos famosos",
+    "ht": "Mòn ak somè ki pi popilè yo",
+    "de": "Berge und berühmte Gipfel",
+    "ar": "الجبال والقمم الشهيرة",
+    "zh-CN": "著名山脉与山峰"
+  },
+  "questions": [
+    {
+      "id": "GEO-004-001",
+      "question": {
+        "fr": "Quelle est la plus haute montagne du monde au-dessus du niveau de la mer ?",
+        "en": "What is the highest mountain in the world above sea level?",
+        "es": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+        "pt": "Qual é a montanha mais alta do mundo acima do nível do mar?",
+        "ht": "Ki mòn ki pi wo nan mond lan lè yo mezire depi nivo lanmè?",
+        "de": "Welcher Berg ist über dem Meeresspiegel der höchste der Welt?",
+        "ar": "ما أعلى جبل في العالم فوق مستوى سطح البحر؟",
+        "zh-CN": "哪座山是世界上海拔最高的山峰？"
+      },
+      "options": [
+        {
+          "fr": "K2",
+          "en": "K2",
+          "es": "K2",
+          "pt": "K2",
+          "ht": "K2",
+          "de": "K2",
+          "ar": "كي 2",
+          "zh-CN": "乔戈里峰"
+        },
+        {
+          "fr": "Mont Everest",
+          "en": "Mount Everest",
+          "es": "Monte Everest",
+          "pt": "Monte Everest",
+          "ht": "Mòn Everest",
+          "de": "Mount Everest",
+          "ar": "جبل إيفرست",
+          "zh-CN": "珠穆朗玛峰"
+        },
+        {
+          "fr": "Kangchenjunga",
+          "en": "Kangchenjunga",
+          "es": "Kanchenjunga",
+          "pt": "Kangchenjunga",
+          "ht": "Kangchenjunga",
+          "de": "Kangchendzönga",
+          "ar": "كانغشينجونغا",
+          "zh-CN": "干城章嘉峰"
+        },
+        {
+          "fr": "Lhotse",
+          "en": "Lhotse",
+          "es": "Lhotse",
+          "pt": "Lhotse",
+          "ht": "Lhotse",
+          "de": "Lhotse",
+          "ar": "لوتسي",
+          "zh-CN": "洛子峰"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le mont Everest, dans l'Himalaya, culmine à environ 8 849 mètres au-dessus du niveau de la mer.",
+        "en": "Mount Everest, in the Himalayas, rises to about 8,849 metres above sea level.",
+        "es": "El monte Everest, en el Himalaya, alcanza unos 8.849 metros sobre el nivel del mar.",
+        "pt": "O Monte Everest, no Himalaia, atinge cerca de 8.849 metros acima do nível do mar.",
+        "ht": "Mòn Everest, nan Himalaya, rive anviwon 8 849 mèt anlè nivo lanmè.",
+        "de": "Der Mount Everest im Himalaya erreicht etwa 8.849 Meter über dem Meeresspiegel.",
+        "ar": "يبلغ ارتفاع جبل إيفرست في الهيمالايا نحو 8849 مترًا فوق مستوى سطح البحر.",
+        "zh-CN": "喜马拉雅山脉的珠穆朗玛峰海拔约为8849米。"
+      }
+    },
+    {
+      "id": "GEO-004-002",
+      "question": {
+        "fr": "Dans quelle chaîne de montagnes se trouve le mont Everest ?",
+        "en": "In which mountain range is Mount Everest located?",
+        "es": "¿En qué cordillera se encuentra el monte Everest?",
+        "pt": "Em qual cordilheira está localizado o Monte Everest?",
+        "ht": "Nan ki chenn mòn Mòn Everest la ye?",
+        "de": "In welchem Gebirge liegt der Mount Everest?",
+        "ar": "في أي سلسلة جبلية يقع جبل إيفرست؟",
+        "zh-CN": "珠穆朗玛峰位于哪条山脉？"
+      },
+      "options": [
+        {
+          "fr": "Les Alpes",
+          "en": "The Alps",
+          "es": "Los Alpes",
+          "pt": "Os Alpes",
+          "ht": "Alp yo",
+          "de": "Die Alpen",
+          "ar": "جبال الألب",
+          "zh-CN": "阿尔卑斯山脉"
+        },
+        {
+          "fr": "Les Andes",
+          "en": "The Andes",
+          "es": "Los Andes",
+          "pt": "Os Andes",
+          "ht": "And yo",
+          "de": "Die Anden",
+          "ar": "جبال الأنديز",
+          "zh-CN": "安第斯山脉"
+        },
+        {
+          "fr": "L'Himalaya",
+          "en": "The Himalayas",
+          "es": "El Himalaya",
+          "pt": "O Himalaia",
+          "ht": "Himalaya",
+          "de": "Der Himalaya",
+          "ar": "جبال الهيمالايا",
+          "zh-CN": "喜马拉雅山脉"
+        },
+        {
+          "fr": "Les Rocheuses",
+          "en": "The Rocky Mountains",
+          "es": "Las Montañas Rocosas",
+          "pt": "As Montanhas Rochosas",
+          "ht": "Mòn Wòch yo",
+          "de": "Die Rocky Mountains",
+          "ar": "جبال روكي",
+          "zh-CN": "落基山脉"
+        }
+      ],
+      "correctIndex": 2,
+      "explanation": {
+        "fr": "L'Everest se trouve dans l'Himalaya, une immense chaîne montagneuse d'Asie.",
+        "en": "Everest is in the Himalayas, an enormous mountain range in Asia.",
+        "es": "El Everest se encuentra en el Himalaya, una enorme cordillera de Asia.",
+        "pt": "O Everest fica no Himalaia, uma enorme cordilheira da Ásia.",
+        "ht": "Everest la nan Himalaya, yon gwo chenn mòn ann Azi.",
+        "de": "Der Everest liegt im Himalaya, einem gewaltigen Gebirge in Asien.",
+        "ar": "يقع إيفرست في الهيمالايا، وهي سلسلة جبلية هائلة في آسيا.",
+        "zh-CN": "珠穆朗玛峰位于喜马拉雅山脉，这是亚洲一条巨大的山脉。"
+      }
+    },
+    {
+      "id": "GEO-004-003",
+      "question": {
+        "fr": "Quel est le plus haut sommet d'Afrique ?",
+        "en": "What is the highest peak in Africa?",
+        "es": "¿Cuál es la cumbre más alta de África?",
+        "pt": "Qual é o pico mais alto da África?",
+        "ht": "Ki somè ki pi wo ann Afrik?",
+        "de": "Welcher ist der höchste Gipfel Afrikas?",
+        "ar": "ما أعلى قمة في أفريقيا؟",
+        "zh-CN": "非洲最高的山峰是哪一座？"
+      },
+      "options": [
+        {
+          "fr": "Mont Kenya",
+          "en": "Mount Kenya",
+          "es": "Monte Kenia",
+          "pt": "Monte Quênia",
+          "ht": "Mòn Kenya",
+          "de": "Mount Kenya",
+          "ar": "جبل كينيا",
+          "zh-CN": "肯尼亚山"
+        },
+        {
+          "fr": "Kilimandjaro",
+          "en": "Kilimanjaro",
+          "es": "Kilimanjaro",
+          "pt": "Kilimanjaro",
+          "ht": "Kilimandjaro",
+          "de": "Kilimandscharo",
+          "ar": "كليمنجارو",
+          "zh-CN": "乞力马扎罗山"
+        },
+        {
+          "fr": "Mont Stanley",
+          "en": "Mount Stanley",
+          "es": "Monte Stanley",
+          "pt": "Monte Stanley",
+          "ht": "Mòn Stanley",
+          "de": "Mount Stanley",
+          "ar": "جبل ستانلي",
+          "zh-CN": "斯坦利山"
+        },
+        {
+          "fr": "Mont Elgon",
+          "en": "Mount Elgon",
+          "es": "Monte Elgon",
+          "pt": "Monte Elgon",
+          "ht": "Mòn Elgon",
+          "de": "Mount Elgon",
+          "ar": "جبل إلغون",
+          "zh-CN": "埃尔贡山"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Kilimandjaro, situé en Tanzanie, est le point culminant de l'Afrique avec environ 5 895 mètres.",
+        "en": "Kilimanjaro, in Tanzania, is Africa's highest point at about 5,895 metres.",
+        "es": "El Kilimanjaro, situado en Tanzania, es el punto más alto de África con unos 5.895 metros.",
+        "pt": "O Kilimanjaro, na Tanzânia, é o ponto mais alto da África, com cerca de 5.895 metros.",
+        "ht": "Kilimandjaro, ki nan Tanzani, se pwen ki pi wo ann Afrik, ak anviwon 5 895 mèt.",
+        "de": "Der Kilimandscharo in Tansania ist mit etwa 5.895 Metern der höchste Punkt Afrikas.",
+        "ar": "يُعد جبل كليمنجارو في تنزانيا أعلى نقطة في أفريقيا، بارتفاع نحو 5895 مترًا.",
+        "zh-CN": "位于坦桑尼亚的乞力马扎罗山海拔约5895米，是非洲最高点。"
+      }
+    },
+    {
+      "id": "GEO-004-004",
+      "question": {
+        "fr": "Dans quel pays se trouve le mont Fuji ?",
+        "en": "In which country is Mount Fuji located?",
+        "es": "¿En qué país se encuentra el monte Fuji?",
+        "pt": "Em qual país está localizado o Monte Fuji?",
+        "ht": "Nan ki peyi Mòn Fuji a ye?",
+        "de": "In welchem Land liegt der Berg Fuji?",
+        "ar": "في أي دولة يقع جبل فوجي؟",
+        "zh-CN": "富士山位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Chine",
+          "en": "China",
+          "es": "China",
+          "pt": "China",
+          "ht": "Lachin",
+          "de": "China",
+          "ar": "الصين",
+          "zh-CN": "中国"
+        },
+        {
+          "fr": "Japon",
+          "en": "Japan",
+          "es": "Japón",
+          "pt": "Japão",
+          "ht": "Japon",
+          "de": "Japan",
+          "ar": "اليابان",
+          "zh-CN": "日本"
+        },
+        {
+          "fr": "Corée du Sud",
+          "en": "South Korea",
+          "es": "Corea del Sur",
+          "pt": "Coreia do Sul",
+          "ht": "Kore di Sid",
+          "de": "Südkorea",
+          "ar": "كوريا الجنوبية",
+          "zh-CN": "韩国"
+        },
+        {
+          "fr": "Thaïlande",
+          "en": "Thailand",
+          "es": "Tailandia",
+          "pt": "Tailândia",
+          "ht": "Tayilann",
+          "de": "Thailand",
+          "ar": "تايلاند",
+          "zh-CN": "泰国"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le mont Fuji est un volcan emblématique du Japon, situé sur l'île de Honshū.",
+        "en": "Mount Fuji is an iconic volcano in Japan, located on the island of Honshu.",
+        "es": "El monte Fuji es un volcán emblemático de Japón, situado en la isla de Honshu.",
+        "pt": "O Monte Fuji é um vulcão emblemático do Japão, localizado na ilha de Honshu.",
+        "ht": "Mòn Fuji se yon vòlkan ki reprezante Japon; li sou zile Honshu.",
+        "de": "Der Fuji ist ein berühmter Vulkan Japans und liegt auf der Insel Honshu.",
+        "ar": "جبل فوجي بركان شهير في اليابان، يقع في جزيرة هونشو.",
+        "zh-CN": "富士山是日本著名的火山，位于本州岛。"
+      }
+    },
+    {
+      "id": "GEO-004-005",
+      "question": {
+        "fr": "Quelle chaîne de montagnes traverse une grande partie de la côte ouest de l'Amérique du Sud ?",
+        "en": "Which mountain range runs along much of the western side of South America?",
+        "es": "¿Qué cordillera recorre gran parte del lado occidental de América del Sur?",
+        "pt": "Qual cordilheira percorre grande parte do lado oeste da América do Sul?",
+        "ht": "Ki chenn mòn ki travèse yon gwo pati bò lwès Amerik di Sid?",
+        "de": "Welches Gebirge verläuft entlang eines großen Teils der Westseite Südamerikas?",
+        "ar": "أي سلسلة جبلية تمتد على جزء كبير من الساحل الغربي لأمريكا الجنوبية؟",
+        "zh-CN": "哪条山脉沿着南美洲西部延伸了很长一段距离？"
+      },
+      "options": [
+        {
+          "fr": "Les Alpes",
+          "en": "The Alps",
+          "es": "Los Alpes",
+          "pt": "Os Alpes",
+          "ht": "Alp yo",
+          "de": "Die Alpen",
+          "ar": "جبال الألب",
+          "zh-CN": "阿尔卑斯山脉"
+        },
+        {
+          "fr": "Les Andes",
+          "en": "The Andes",
+          "es": "Los Andes",
+          "pt": "Os Andes",
+          "ht": "And yo",
+          "de": "Die Anden",
+          "ar": "جبال الأنديز",
+          "zh-CN": "安第斯山脉"
+        },
+        {
+          "fr": "Les Appalaches",
+          "en": "The Appalachians",
+          "es": "Los Apalaches",
+          "pt": "Os Apalaches",
+          "ht": "Apalachen yo",
+          "de": "Die Appalachen",
+          "ar": "جبال الأبلاش",
+          "zh-CN": "阿巴拉契亚山脉"
+        },
+        {
+          "fr": "Les Carpates",
+          "en": "The Carpathians",
+          "es": "Los Cárpatos",
+          "pt": "Os Cárpatos",
+          "ht": "Mòn Karpat yo",
+          "de": "Die Karpaten",
+          "ar": "جبال الكاربات",
+          "zh-CN": "喀尔巴阡山脉"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les Andes forment une immense chaîne montagneuse qui longe la partie occidentale de l'Amérique du Sud.",
+        "en": "The Andes form a vast mountain range along the western part of South America.",
+        "es": "Los Andes forman una enorme cordillera que bordea la parte occidental de América del Sur.",
+        "pt": "Os Andes formam uma enorme cordilheira ao longo da parte ocidental da América do Sul.",
+        "ht": "And yo fòme yon gwo chenn mòn ki swiv bò lwès Amerik di Sid.",
+        "de": "Die Anden bilden ein gewaltiges Gebirge entlang des westlichen Teils Südamerikas.",
+        "ar": "تشكل جبال الأنديز سلسلة جبلية هائلة تمتد على طول الجزء الغربي من أمريكا الجنوبية.",
+        "zh-CN": "安第斯山脉是一条沿南美洲西部延伸的巨大山脉。"
+      }
+    },
+    {
+      "id": "GEO-004-006",
+      "question": {
+        "fr": "Quel est le plus haut sommet des Alpes ?",
+        "en": "What is the highest peak in the Alps?",
+        "es": "¿Cuál es la cumbre más alta de los Alpes?",
+        "pt": "Qual é o pico mais alto dos Alpes?",
+        "ht": "Ki somè ki pi wo nan Alp yo?",
+        "de": "Welcher ist der höchste Gipfel der Alpen?",
+        "ar": "ما أعلى قمة في جبال الألب؟",
+        "zh-CN": "阿尔卑斯山脉的最高峰是哪一座？"
+      },
+      "options": [
+        {
+          "fr": "Le Cervin",
+          "en": "The Matterhorn",
+          "es": "El Cervino",
+          "pt": "Matterhorn",
+          "ht": "Matterhorn",
+          "de": "Das Matterhorn",
+          "ar": "ماترهورن",
+          "zh-CN": "马特洪峰"
+        },
+        {
+          "fr": "Le mont Blanc",
+          "en": "Mont Blanc",
+          "es": "El Mont Blanc",
+          "pt": "Mont Blanc",
+          "ht": "Mòn Blan",
+          "de": "Mont Blanc",
+          "ar": "مون بلان",
+          "zh-CN": "勃朗峰"
+        },
+        {
+          "fr": "Le mont Rose",
+          "en": "Monte Rosa",
+          "es": "Monte Rosa",
+          "pt": "Monte Rosa",
+          "ht": "Monte Rosa",
+          "de": "Monte Rosa",
+          "ar": "مونتي روزا",
+          "zh-CN": "罗莎峰"
+        },
+        {
+          "fr": "Le Grand Paradis",
+          "en": "Gran Paradiso",
+          "es": "Gran Paradiso",
+          "pt": "Gran Paradiso",
+          "ht": "Gran Paradiso",
+          "de": "Gran Paradiso",
+          "ar": "غران باراديسو",
+          "zh-CN": "大帕拉迪索峰"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le mont Blanc, dans les Alpes, est généralement reconnu comme le plus haut sommet de cette chaîne, avec environ 4 806 mètres.",
+        "en": "Mont Blanc in the Alps is generally recognized as the range's highest peak, at about 4,806 metres.",
+        "es": "El Mont Blanc, en los Alpes, suele reconocerse como la cumbre más alta de esta cordillera, con unos 4.806 metros.",
+        "pt": "O Mont Blanc, nos Alpes, é geralmente reconhecido como o pico mais alto dessa cordilheira, com cerca de 4.806 metros.",
+        "ht": "Mòn Blan nan Alp yo se somè ki pi wo nan chenn mòn sa a, ak anviwon 4 806 mèt.",
+        "de": "Der Mont Blanc in den Alpen gilt allgemein als höchster Gipfel des Gebirges und ist etwa 4.806 Meter hoch.",
+        "ar": "يُعد مون بلان في جبال الألب أعلى قمم السلسلة عمومًا، ويبلغ ارتفاعه نحو 4806 أمتار.",
+        "zh-CN": "勃朗峰通常被认为是阿尔卑斯山脉的最高峰，海拔约4806米。"
+      }
+    },
+    {
+      "id": "GEO-004-007",
+      "question": {
+        "fr": "Dans quel pays se trouve le mont Aconcagua ?",
+        "en": "In which country is Mount Aconcagua located?",
+        "es": "¿En qué país se encuentra el monte Aconcagua?",
+        "pt": "Em qual país está localizado o Monte Aconcágua?",
+        "ht": "Nan ki peyi Mòn Aconcagua a ye?",
+        "de": "In welchem Land liegt der Aconcagua?",
+        "ar": "في أي دولة يقع جبل أكونكاغوا؟",
+        "zh-CN": "阿空加瓜山位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Chili",
+          "en": "Chile",
+          "es": "Chile",
+          "pt": "Chile",
+          "ht": "Chili",
+          "de": "Chile",
+          "ar": "تشيلي",
+          "zh-CN": "智利"
+        },
+        {
+          "fr": "Argentine",
+          "en": "Argentina",
+          "es": "Argentina",
+          "pt": "Argentina",
+          "ht": "Ajantin",
+          "de": "Argentinien",
+          "ar": "الأرجنتين",
+          "zh-CN": "阿根廷"
+        },
+        {
+          "fr": "Pérou",
+          "en": "Peru",
+          "es": "Perú",
+          "pt": "Peru",
+          "ht": "Pewou",
+          "de": "Peru",
+          "ar": "بيرو",
+          "zh-CN": "秘鲁"
+        },
+        {
+          "fr": "Bolivie",
+          "en": "Bolivia",
+          "es": "Bolivia",
+          "pt": "Bolívia",
+          "ht": "Bolivi",
+          "de": "Bolivien",
+          "ar": "بوليفيا",
+          "zh-CN": "玻利维亚"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "L'Aconcagua se trouve dans les Andes argentines. Il est le plus haut sommet des Amériques.",
+        "en": "Aconcagua is in the Argentine Andes. It is the highest peak in the Americas.",
+        "es": "El Aconcagua está en los Andes argentinos. Es la cumbre más alta de América.",
+        "pt": "O Aconcágua fica nos Andes argentinos. É o pico mais alto das Américas.",
+        "ht": "Aconcagua nan And Ajantin yo. Se somè ki pi wo nan Amerik yo.",
+        "de": "Der Aconcagua liegt in den argentinischen Anden. Er ist der höchste Gipfel Amerikas.",
+        "ar": "يقع أكونكاغوا في جبال الأنديز الأرجنتينية، وهو أعلى قمة في الأمريكتين.",
+        "zh-CN": "阿空加瓜山位于阿根廷安第斯山脉，是美洲最高峰。"
+      }
+    },
+    {
+      "id": "GEO-004-008",
+      "question": {
+        "fr": "Quel sommet est considéré comme le plus haut d'Amérique du Nord ?",
+        "en": "Which peak is considered the highest in North America?",
+        "es": "¿Qué cumbre se considera la más alta de América del Norte?",
+        "pt": "Qual pico é considerado o mais alto da América do Norte?",
+        "ht": "Ki somè yo konsidere kòm pi wo nan Amerik di Nò?",
+        "de": "Welcher Gipfel gilt als der höchste Nordamerikas?",
+        "ar": "ما القمة التي تُعد الأعلى في أمريكا الشمالية؟",
+        "zh-CN": "哪座山峰被认为是北美洲最高峰？"
+      },
+      "options": [
+        {
+          "fr": "Mont Logan",
+          "en": "Mount Logan",
+          "es": "Monte Logan",
+          "pt": "Monte Logan",
+          "ht": "Mòn Logan",
+          "de": "Mount Logan",
+          "ar": "جبل لوغان",
+          "zh-CN": "洛根山"
+        },
+        {
+          "fr": "Denali",
+          "en": "Denali",
+          "es": "Denali",
+          "pt": "Denali",
+          "ht": "Denali",
+          "de": "Denali",
+          "ar": "دينالي",
+          "zh-CN": "迪纳利山"
+        },
+        {
+          "fr": "Mont Rainier",
+          "en": "Mount Rainier",
+          "es": "Monte Rainier",
+          "pt": "Monte Rainier",
+          "ht": "Mòn Rainier",
+          "de": "Mount Rainier",
+          "ar": "جبل رينييه",
+          "zh-CN": "雷尼尔山"
+        },
+        {
+          "fr": "Pico de Orizaba",
+          "en": "Pico de Orizaba",
+          "es": "Pico de Orizaba",
+          "pt": "Pico de Orizaba",
+          "ht": "Pico de Orizaba",
+          "de": "Pico de Orizaba",
+          "ar": "بيكو دي أوريزابا",
+          "zh-CN": "奥里萨巴峰"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Denali, en Alaska, culmine à environ 6 190 mètres et constitue le point le plus élevé d'Amérique du Nord.",
+        "en": "Denali in Alaska rises to about 6,190 metres and is North America's highest point.",
+        "es": "Denali, en Alaska, alcanza unos 6.190 metros y es el punto más alto de América del Norte.",
+        "pt": "O Denali, no Alasca, atinge cerca de 6.190 metros e é o ponto mais alto da América do Norte.",
+        "ht": "Denali, nan Alaska, rive anviwon 6 190 mèt epi li se pwen ki pi wo nan Amerik di Nò.",
+        "de": "Denali in Alaska erreicht etwa 6.190 Meter und ist der höchste Punkt Nordamerikas.",
+        "ar": "يبلغ ارتفاع دينالي في ألاسكا نحو 6190 مترًا، وهو أعلى نقطة في أمريكا الشمالية.",
+        "zh-CN": "阿拉斯加的迪纳利山海拔约6190米，是北美洲最高点。"
+      }
+    },
+    {
+      "id": "GEO-004-009",
+      "question": {
+        "fr": "Quelle chaîne de montagnes sépare traditionnellement l'Europe de l'Asie ?",
+        "en": "Which mountain range traditionally separates Europe from Asia?",
+        "es": "¿Qué cordillera separa tradicionalmente Europa de Asia?",
+        "pt": "Qual cordilheira tradicionalmente separa a Europa da Ásia?",
+        "ht": "Ki chenn mòn yo tradisyonèlman konsidere kòm separasyon ant Ewòp ak Azi?",
+        "de": "Welches Gebirge gilt traditionell als Grenze zwischen Europa und Asien?",
+        "ar": "أي سلسلة جبلية تُعد تقليديًا فاصلة بين أوروبا وآسيا؟",
+        "zh-CN": "哪条山脉传统上被视为欧洲与亚洲的分界线？"
+      },
+      "options": [
+        {
+          "fr": "Les Pyrénées",
+          "en": "The Pyrenees",
+          "es": "Los Pirineos",
+          "pt": "Os Pireneus",
+          "ht": "Pirene yo",
+          "de": "Die Pyrenäen",
+          "ar": "جبال البرانس",
+          "zh-CN": "比利牛斯山脉"
+        },
+        {
+          "fr": "Les monts Oural",
+          "en": "The Ural Mountains",
+          "es": "Los montes Urales",
+          "pt": "Os Montes Urais",
+          "ht": "Mòn Oural yo",
+          "de": "Das Uralgebirge",
+          "ar": "جبال الأورال",
+          "zh-CN": "乌拉尔山脉"
+        },
+        {
+          "fr": "Les Apennins",
+          "en": "The Apennines",
+          "es": "Los Apeninos",
+          "pt": "Os Apeninos",
+          "ht": "Apennin yo",
+          "de": "Der Apennin",
+          "ar": "جبال الأبينيني",
+          "zh-CN": "亚平宁山脉"
+        },
+        {
+          "fr": "Les Balkans",
+          "en": "The Balkans",
+          "es": "Los Balcanes",
+          "pt": "Os Bálcãs",
+          "ht": "Balkan yo",
+          "de": "Der Balkan",
+          "ar": "جبال البلقان",
+          "zh-CN": "巴尔干山脉"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les monts Oural sont une partie importante de la limite géographique traditionnelle entre l'Europe et l'Asie.",
+        "en": "The Ural Mountains are an important part of the traditional geographic boundary between Europe and Asia.",
+        "es": "Los montes Urales forman una parte importante de la frontera geográfica tradicional entre Europa y Asia.",
+        "pt": "Os Montes Urais são uma parte importante da fronteira geográfica tradicional entre a Europa e a Ásia.",
+        "ht": "Mòn Oural yo se yon pati enpòtan nan fwontyè jeyografik tradisyonèl ant Ewòp ak Azi.",
+        "de": "Das Uralgebirge ist ein wichtiger Teil der traditionellen geografischen Grenze zwischen Europa und Asien.",
+        "ar": "تُعد جبال الأورال جزءًا مهمًا من الحدود الجغرافية التقليدية بين أوروبا وآسيا.",
+        "zh-CN": "乌拉尔山脉是欧洲与亚洲传统地理分界线的重要组成部分。"
+      }
+    },
+    {
+      "id": "GEO-004-010",
+      "question": {
+        "fr": "Quel est le plus haut sommet des Rocheuses canadiennes ?",
+        "en": "What is the highest peak in the Canadian Rockies?",
+        "es": "¿Cuál es la cumbre más alta de las Montañas Rocosas canadienses?",
+        "pt": "Qual é o pico mais alto das Montanhas Rochosas canadenses?",
+        "ht": "Ki somè ki pi wo nan mòn Wòch Kanada yo?",
+        "de": "Welcher ist der höchste Gipfel der kanadischen Rocky Mountains?",
+        "ar": "ما أعلى قمة في جبال روكي الكندية؟",
+        "zh-CN": "加拿大落基山脉的最高峰是哪一座？"
+      },
+      "options": [
+        {
+          "fr": "Mont Robson",
+          "en": "Mount Robson",
+          "es": "Monte Robson",
+          "pt": "Monte Robson",
+          "ht": "Mòn Robson",
+          "de": "Mount Robson",
+          "ar": "جبل روبسون",
+          "zh-CN": "罗布森山"
+        },
+        {
+          "fr": "Mont Columbia",
+          "en": "Mount Columbia",
+          "es": "Monte Columbia",
+          "pt": "Monte Columbia",
+          "ht": "Mòn Columbia",
+          "de": "Mount Columbia",
+          "ar": "جبل كولومبيا",
+          "zh-CN": "哥伦比亚山"
+        },
+        {
+          "fr": "Mont Temple",
+          "en": "Mount Temple",
+          "es": "Monte Temple",
+          "pt": "Monte Temple",
+          "ht": "Mòn Temple",
+          "de": "Mount Temple",
+          "ar": "جبل تمبل",
+          "zh-CN": "坦普尔山"
+        },
+        {
+          "fr": "Mont Assiniboine",
+          "en": "Mount Assiniboine",
+          "es": "Monte Assiniboine",
+          "pt": "Monte Assiniboine",
+          "ht": "Mòn Assiniboine",
+          "de": "Mount Assiniboine",
+          "ar": "جبل أساينيبوين",
+          "zh-CN": "阿西尼博因山"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le mont Robson, en Colombie-Britannique, est le point culminant des Rocheuses canadiennes, avec environ 3 954 mètres.",
+        "en": "Mount Robson in British Columbia is the highest point in the Canadian Rockies, at about 3,954 metres.",
+        "es": "El monte Robson, en Columbia Británica, es el punto más alto de las Rocosas canadienses, con unos 3.954 metros.",
+        "pt": "O Monte Robson, na Colúmbia Britânica, é o ponto mais alto das Rochosas canadenses, com cerca de 3.954 metros.",
+        "ht": "Mòn Robson, nan Kolonbi Britanik, se pwen ki pi wo nan mòn Wòch Kanada yo, ak anviwon 3 954 mèt.",
+        "de": "Mount Robson in British Columbia ist mit etwa 3.954 Metern der höchste Punkt der kanadischen Rocky Mountains.",
+        "ar": "يُعد جبل روبسون في كولومبيا البريطانية أعلى نقطة في جبال روكي الكندية، بارتفاع نحو 3954 مترًا.",
+        "zh-CN": "位于不列颠哥伦比亚省的罗布森山海拔约3954米，是加拿大落基山脉的最高点。"
+      }
+    },
+    {
+      "id": "GEO-004-011",
+      "question": {
+        "fr": "Quel sommet est célèbre pour sa forme pyramidale et se trouve à la frontière entre la Suisse et l'Italie ?",
+        "en": "Which peak is famous for its pyramid shape and lies on the border between Switzerland and Italy?",
+        "es": "¿Qué cumbre es famosa por su forma piramidal y está en la frontera entre Suiza e Italia?",
+        "pt": "Qual pico é famoso por sua forma piramidal e fica na fronteira entre a Suíça e a Itália?",
+        "ht": "Ki somè ki popilè pou fòm piramid li epi ki sou fwontyè Swis ak Itali?",
+        "de": "Welcher Gipfel ist für seine Pyramidenform bekannt und liegt an der Grenze zwischen der Schweiz und Italien?",
+        "ar": "ما القمة المشهورة بشكلها الهرمي وتقع على الحدود بين سويسرا وإيطاليا؟",
+        "zh-CN": "哪座山峰以金字塔形外观闻名，并位于瑞士和意大利边界？"
+      },
+      "options": [
+        {
+          "fr": "Le Cervin",
+          "en": "The Matterhorn",
+          "es": "El Cervino",
+          "pt": "Matterhorn",
+          "ht": "Matterhorn",
+          "de": "Das Matterhorn",
+          "ar": "ماترهورن",
+          "zh-CN": "马特洪峰"
+        },
+        {
+          "fr": "Le mont Blanc",
+          "en": "Mont Blanc",
+          "es": "El Mont Blanc",
+          "pt": "Mont Blanc",
+          "ht": "Mòn Blan",
+          "de": "Mont Blanc",
+          "ar": "مون بلان",
+          "zh-CN": "勃朗峰"
+        },
+        {
+          "fr": "Le mont Elbrouz",
+          "en": "Mount Elbrus",
+          "es": "Elbrús",
+          "pt": "Monte Elbrus",
+          "ht": "Mòn Elbrus",
+          "de": "Elbrus",
+          "ar": "جبل إلبروس",
+          "zh-CN": "厄尔布鲁士山"
+        },
+        {
+          "fr": "Le mont Olympe",
+          "en": "Mount Olympus",
+          "es": "Monte Olimpo",
+          "pt": "Monte Olimpo",
+          "ht": "Mòn Olympus",
+          "de": "Olymp",
+          "ar": "جبل أوليمبوس",
+          "zh-CN": "奥林匹斯山"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Cervin, appelé Matterhorn en allemand, est reconnaissable à sa silhouette pyramidale dans les Alpes.",
+        "en": "The Matterhorn is recognizable by its pyramid-shaped silhouette in the Alps.",
+        "es": "El Cervino es reconocible por su silueta piramidal en los Alpes.",
+        "pt": "O Matterhorn é reconhecido por sua silhueta em forma de pirâmide nos Alpes.",
+        "ht": "Matterhorn fasil pou rekonèt ak fòm piramid li nan Alp yo.",
+        "de": "Das Matterhorn ist an seiner pyramidenförmigen Silhouette in den Alpen zu erkennen.",
+        "ar": "يمكن تمييز ماترهورن بسهولة بفضل شكله الهرمي في جبال الألب.",
+        "zh-CN": "马特洪峰以其独特的金字塔形山体轮廓而闻名。"
+      }
+    },
+    {
+      "id": "GEO-004-012",
+      "question": {
+        "fr": "Quel massif montagneux abrite le mont Olympe, associé à la mythologie grecque ?",
+        "en": "Which mountain massif contains Mount Olympus, associated with Greek mythology?",
+        "es": "¿Qué macizo montañoso alberga el monte Olimpo, asociado con la mitología griega?",
+        "pt": "Qual maciço montanhoso abriga o Monte Olimpo, associado à mitologia grega?",
+        "ht": "Nan ki masif mòn Mòn Olympus la ye, kote mitoloji grèk la asosye avè l?",
+        "de": "In welchem Gebirgsmassiv liegt der mit der griechischen Mythologie verbundene Olymp?",
+        "ar": "في أي كتلة جبلية يقع جبل أوليمبوس المرتبط بالأساطير اليونانية؟",
+        "zh-CN": "与希腊神话相关的奥林匹斯山位于哪个山地？"
+      },
+      "options": [
+        {
+          "fr": "Les Alpes",
+          "en": "The Alps",
+          "es": "Los Alpes",
+          "pt": "Os Alpes",
+          "ht": "Alp yo",
+          "de": "Die Alpen",
+          "ar": "جبال الألب",
+          "zh-CN": "阿尔卑斯山脉"
+        },
+        {
+          "fr": "Le massif de l'Olympe",
+          "en": "The Olympus massif",
+          "es": "El macizo del Olimpo",
+          "pt": "O maciço do Olimpo",
+          "ht": "Masif Olympus la",
+          "de": "Das Olympmassiv",
+          "ar": "كتلة أوليمبوس الجبلية",
+          "zh-CN": "奥林匹斯山地"
+        },
+        {
+          "fr": "Les Apennins",
+          "en": "The Apennines",
+          "es": "Los Apeninos",
+          "pt": "Os Apeninos",
+          "ht": "Apennin yo",
+          "de": "Der Apennin",
+          "ar": "جبال الأبينيني",
+          "zh-CN": "亚平宁山脉"
+        },
+        {
+          "fr": "Les Carpates",
+          "en": "The Carpathians",
+          "es": "Los Cárpatos",
+          "pt": "Os Cárpatos",
+          "ht": "Mòn Karpat yo",
+          "de": "Die Karpaten",
+          "ar": "جبال الكاربات",
+          "zh-CN": "喀尔巴阡山脉"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le mont Olympe est le point culminant du massif de l'Olympe, dans le nord de la Grèce.",
+        "en": "Mount Olympus is the highest point of the Olympus massif in northern Greece.",
+        "es": "El monte Olimpo es el punto más alto del macizo del Olimpo, en el norte de Grecia.",
+        "pt": "O Monte Olimpo é o ponto mais alto do maciço do Olimpo, no norte da Grécia.",
+        "ht": "Mòn Olympus se pwen ki pi wo nan masif Olympus la, nan nò Lagrès.",
+        "de": "Der Olymp ist der höchste Punkt des Olympmassivs im Norden Griechenlands.",
+        "ar": "جبل أوليمبوس هو أعلى نقطة في كتلة أوليمبوس الجبلية شمال اليونان.",
+        "zh-CN": "奥林匹斯山是希腊北部奥林匹斯山地的最高点。"
+      }
+    },
+    {
+      "id": "GEO-004-013",
+      "question": {
+        "fr": "Quel est le plus haut sommet des Pyrénées ?",
+        "en": "What is the highest peak in the Pyrenees?",
+        "es": "¿Cuál es la cumbre más alta de los Pirineos?",
+        "pt": "Qual é o pico mais alto dos Pireneus?",
+        "ht": "Ki somè ki pi wo nan Pirene yo?",
+        "de": "Welcher ist der höchste Gipfel der Pyrenäen?",
+        "ar": "ما أعلى قمة في جبال البرانس؟",
+        "zh-CN": "比利牛斯山脉的最高峰是哪一座？"
+      },
+      "options": [
+        {
+          "fr": "Aneto",
+          "en": "Aneto",
+          "es": "Aneto",
+          "pt": "Aneto",
+          "ht": "Aneto",
+          "de": "Aneto",
+          "ar": "أنيتو",
+          "zh-CN": "阿内托峰"
+        },
+        {
+          "fr": "Vignemale",
+          "en": "Vignemale",
+          "es": "Vignemale",
+          "pt": "Vignemale",
+          "ht": "Vignemale",
+          "de": "Vignemale",
+          "ar": "فينيامال",
+          "zh-CN": "维尼马勒峰"
+        },
+        {
+          "fr": "Monte Perdido",
+          "en": "Monte Perdido",
+          "es": "Monte Perdido",
+          "pt": "Monte Perdido",
+          "ht": "Monte Perdido",
+          "de": "Monte Perdido",
+          "ar": "مونتي بيرديدو",
+          "zh-CN": "失落山"
+        },
+        {
+          "fr": "Canigou",
+          "en": "Canigou",
+          "es": "Canigó",
+          "pt": "Canigou",
+          "ht": "Canigou",
+          "de": "Canigou",
+          "ar": "كانيغو",
+          "zh-CN": "卡尼古峰"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "L'Aneto, situé dans les Pyrénées espagnoles, atteint environ 3 404 mètres.",
+        "en": "Aneto, located in the Spanish Pyrenees, reaches about 3,404 metres.",
+        "es": "El Aneto, situado en los Pirineos españoles, alcanza unos 3.404 metros.",
+        "pt": "O Aneto, localizado nos Pireneus espanhóis, atinge cerca de 3.404 metros.",
+        "ht": "Aneto, ki nan Pirene espayòl yo, rive anviwon 3 404 mèt.",
+        "de": "Der Aneto in den spanischen Pyrenäen erreicht etwa 3.404 Meter.",
+        "ar": "يبلغ ارتفاع قمة أنيتو في جبال البرانس الإسبانية نحو 3404 أمتار.",
+        "zh-CN": "位于西班牙比利牛斯山脉的阿内托峰海拔约3404米。"
+      }
+    },
+    {
+      "id": "GEO-004-014",
+      "question": {
+        "fr": "Quel sommet volcanique domine l'île de la Réunion ?",
+        "en": "Which volcanic peak dominates Réunion Island?",
+        "es": "¿Qué cumbre volcánica domina la isla de Reunión?",
+        "pt": "Qual pico vulcânico domina a ilha da Reunião?",
+        "ht": "Ki somè vòlkanik ki domine zile Reyinyon an?",
+        "de": "Welcher Vulkangipfel prägt die Insel Réunion?",
+        "ar": "ما القمة البركانية التي تهيمن على جزيرة ريونيون؟",
+        "zh-CN": "留尼汪岛上著名的火山峰是哪一座？"
+      },
+      "options": [
+        {
+          "fr": "Piton des Neiges",
+          "en": "Piton des Neiges",
+          "es": "Piton des Neiges",
+          "pt": "Piton des Neiges",
+          "ht": "Piton des Neiges",
+          "de": "Piton des Neiges",
+          "ar": "بيتون دي نيج",
+          "zh-CN": "内日峰"
+        },
+        {
+          "fr": "Piton de la Fournaise",
+          "en": "Piton de la Fournaise",
+          "es": "Piton de la Fournaise",
+          "pt": "Piton de la Fournaise",
+          "ht": "Piton de la Fournaise",
+          "de": "Piton de la Fournaise",
+          "ar": "بيتون دو لا فورنيز",
+          "zh-CN": "富尔奈斯峰"
+        },
+        {
+          "fr": "Mont Pelée",
+          "en": "Mount Pelée",
+          "es": "Monte Pelée",
+          "pt": "Monte Pelée",
+          "ht": "Mòn Pelée",
+          "de": "Mont Pelée",
+          "ar": "جبل بيليه",
+          "zh-CN": "培雷山"
+        },
+        {
+          "fr": "Soufrière",
+          "en": "La Soufrière",
+          "es": "La Soufrière",
+          "pt": "La Soufrière",
+          "ht": "Soufrière",
+          "de": "La Soufrière",
+          "ar": "لا سوفريير",
+          "zh-CN": "苏弗里耶尔火山"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le Piton des Neiges est le point culminant de la Réunion. Le Piton de la Fournaise est son célèbre volcan actif.",
+        "en": "Piton des Neiges is Réunion's highest point. Piton de la Fournaise is its famous active volcano.",
+        "es": "El Piton des Neiges es el punto más alto de Reunión. El Piton de la Fournaise es su famoso volcán activo.",
+        "pt": "O Piton des Neiges é o ponto mais alto da Reunião. O Piton de la Fournaise é seu famoso vulcão ativo.",
+        "ht": "Piton des Neiges se pwen ki pi wo nan Reyinyon. Piton de la Fournaise se pi popilè vòlkan aktif li a.",
+        "de": "Der Piton des Neiges ist der höchste Punkt von Réunion. Der Piton de la Fournaise ist der berühmte aktive Vulkan der Insel.",
+        "ar": "بيتون دي نيج هو أعلى نقطة في ريونيون، أما بيتون دو لا فورنيز فهو بركانها النشط الشهير.",
+        "zh-CN": "内日峰是留尼汪岛的最高点，而富尔奈斯峰是岛上著名的活火山。"
+      }
+    },
+    {
+      "id": "GEO-004-015",
+      "question": {
+        "fr": "Quel sommet est le point culminant de l'Antarctique ?",
+        "en": "Which peak is the highest point in Antarctica?",
+        "es": "¿Qué cumbre es el punto más alto de la Antártida?",
+        "pt": "Qual pico é o ponto mais alto da Antártida?",
+        "ht": "Ki somè ki pi wo nan Antatik?",
+        "de": "Welcher Gipfel ist der höchste Punkt der Antarktis?",
+        "ar": "ما القمة التي تمثل أعلى نقطة في القارة القطبية الجنوبية؟",
+        "zh-CN": "南极洲的最高峰是哪一座？"
+      },
+      "options": [
+        {
+          "fr": "Mont Vinson",
+          "en": "Mount Vinson",
+          "es": "Monte Vinson",
+          "pt": "Monte Vinson",
+          "ht": "Mòn Vinson",
+          "de": "Mount Vinson",
+          "ar": "جبل فينسون",
+          "zh-CN": "文森山"
+        },
+        {
+          "fr": "Mont Erebus",
+          "en": "Mount Erebus",
+          "es": "Monte Erebus",
+          "pt": "Monte Erebus",
+          "ht": "Mòn Erebus",
+          "de": "Mount Erebus",
+          "ar": "جبل إريبس",
+          "zh-CN": "埃里伯斯山"
+        },
+        {
+          "fr": "Mont Sidley",
+          "en": "Mount Sidley",
+          "es": "Monte Sidley",
+          "pt": "Monte Sidley",
+          "ht": "Mòn Sidley",
+          "de": "Mount Sidley",
+          "ar": "جبل سيدلي",
+          "zh-CN": "西德利山"
+        },
+        {
+          "fr": "Mont Terror",
+          "en": "Mount Terror",
+          "es": "Monte Terror",
+          "pt": "Monte Terror",
+          "ht": "Mòn Terror",
+          "de": "Mount Terror",
+          "ar": "جبل تيرور",
+          "zh-CN": "特error山"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Le mont Vinson, dans la chaîne Sentinel, est le point culminant de l'Antarctique avec environ 4 892 mètres.",
+        "en": "Mount Vinson, in the Sentinel Range, is Antarctica's highest point at about 4,892 metres.",
+        "es": "El monte Vinson, en la cordillera Sentinel, es el punto más alto de la Antártida con unos 4.892 metros.",
+        "pt": "O Monte Vinson, na cordilheira Sentinel, é o ponto mais alto da Antártida, com cerca de 4.892 metros.",
+        "ht": "Mòn Vinson, nan chenn mòn Sentinel la, se pwen ki pi wo nan Antatik, ak anviwon 4 892 mèt.",
+        "de": "Mount Vinson in der Sentinel Range ist mit etwa 4.892 Metern der höchste Punkt der Antarktis.",
+        "ar": "يُعد جبل فينسون في سلسلة سنتينل أعلى نقطة في القارة القطبية الجنوبية، بارتفاع نحو 4892 مترًا.",
+        "zh-CN": "位于森蒂纳尔山脉的文森山海拔约4892米，是南极洲最高点。"
+      }
+    },
+    {
+      "id": "GEO-004-016",
+      "question": {
+        "fr": "Quel volcan est célèbre pour avoir détruit la ville de Pompéi lors de son éruption en 79 après J.-C. ?",
+        "en": "Which volcano is famous for destroying the city of Pompeii during its eruption in AD 79?",
+        "es": "¿Qué volcán es famoso por destruir la ciudad de Pompeya durante su erupción del año 79 d. C.?",
+        "pt": "Qual vulcão ficou famoso por destruir a cidade de Pompeia durante sua erupção no ano 79 d.C.?",
+        "ht": "Ki vòlkan ki popilè paske li te detwi vil Pompéi lè li te eklate nan ane 79 apre Jezikri?",
+        "de": "Welcher Vulkan ist dafür bekannt, Pompeji bei seinem Ausbruch im Jahr 79 n. Chr. zerstört zu haben?",
+        "ar": "أي بركان اشتهر بتدمير مدينة بومبي أثناء ثورانه عام 79 ميلاديًا؟",
+        "zh-CN": "哪座火山因公元79年的喷发摧毁庞贝古城而闻名？"
+      },
+      "options": [
+        {
+          "fr": "Etna",
+          "en": "Mount Etna",
+          "es": "Etna",
+          "pt": "Etna",
+          "ht": "Etna",
+          "de": "Ätna",
+          "ar": "إتنا",
+          "zh-CN": "埃特纳火山"
+        },
+        {
+          "fr": "Vésuve",
+          "en": "Mount Vesuvius",
+          "es": "Vesubio",
+          "pt": "Vesúvio",
+          "ht": "Vesiv",
+          "de": "Vesuv",
+          "ar": "فيزوف",
+          "zh-CN": "维苏威火山"
+        },
+        {
+          "fr": "Stromboli",
+          "en": "Stromboli",
+          "es": "Stromboli",
+          "pt": "Stromboli",
+          "ht": "Stromboli",
+          "de": "Stromboli",
+          "ar": "سترومبولي",
+          "zh-CN": "斯特龙博利火山"
+        },
+        {
+          "fr": "Hekla",
+          "en": "Hekla",
+          "es": "Hekla",
+          "pt": "Hekla",
+          "ht": "Hekla",
+          "de": "Hekla",
+          "ar": "هيكلا",
+          "zh-CN": "赫克拉火山"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le Vésuve, près de Naples en Italie, est entré en éruption en 79 après J.-C. et a enseveli Pompéi.",
+        "en": "Mount Vesuvius near Naples, Italy, erupted in AD 79 and buried Pompeii.",
+        "es": "El Vesubio, cerca de Nápoles en Italia, entró en erupción en el año 79 d. C. y sepultó Pompeya.",
+        "pt": "O Vesúvio, perto de Nápoles, na Itália, entrou em erupção em 79 d.C. e soterrou Pompeia.",
+        "ht": "Vesiv, toupre Nap, ann Itali, te eklate nan ane 79 apre Jezikri epi li te antere Pompéi.",
+        "de": "Der Vesuv bei Neapel in Italien brach im Jahr 79 n. Chr. aus und verschüttete Pompeji.",
+        "ar": "ثار بركان فيزوف قرب نابولي في إيطاليا عام 79 ميلاديًا ودفن مدينة بومبي.",
+        "zh-CN": "意大利那不勒斯附近的维苏威火山于公元79年喷发，掩埋了庞贝古城。"
+      }
+    },
+    {
+      "id": "GEO-004-017",
+      "question": {
+        "fr": "Quel massif montagneux est situé entre la France et l'Espagne ?",
+        "en": "Which mountain range lies between France and Spain?",
+        "es": "¿Qué cordillera se encuentra entre Francia y España?",
+        "pt": "Qual cordilheira fica entre a França e a Espanha?",
+        "ht": "Ki chenn mòn ki ant Lafrans ak Espay?",
+        "de": "Welches Gebirge liegt zwischen Frankreich und Spanien?",
+        "ar": "أي سلسلة جبلية تقع بين فرنسا وإسبانيا؟",
+        "zh-CN": "哪条山脉位于法国和西班牙之间？"
+      },
+      "options": [
+        {
+          "fr": "Les Pyrénées",
+          "en": "The Pyrenees",
+          "es": "Los Pirineos",
+          "pt": "Os Pireneus",
+          "ht": "Pirene yo",
+          "de": "Die Pyrenäen",
+          "ar": "جبال البرانس",
+          "zh-CN": "比利牛斯山脉"
+        },
+        {
+          "fr": "Les Alpes",
+          "en": "The Alps",
+          "es": "Los Alpes",
+          "pt": "Os Alpes",
+          "ht": "Alp yo",
+          "de": "Die Alpen",
+          "ar": "جبال الألب",
+          "zh-CN": "阿尔卑斯山脉"
+        },
+        {
+          "fr": "Les Carpates",
+          "en": "The Carpathians",
+          "es": "Los Cárpatos",
+          "pt": "Os Cárpatos",
+          "ht": "Mòn Karpat yo",
+          "de": "Die Karpaten",
+          "ar": "جبال الكاربات",
+          "zh-CN": "喀尔巴阡山脉"
+        },
+        {
+          "fr": "Les Apennins",
+          "en": "The Apennines",
+          "es": "Los Apeninos",
+          "pt": "Os Apeninos",
+          "ht": "Apennin yo",
+          "de": "Der Apennin",
+          "ar": "جبال الأبينيني",
+          "zh-CN": "亚平宁山脉"
+        }
+      ],
+      "correctIndex": 0,
+      "explanation": {
+        "fr": "Les Pyrénées forment une barrière montagneuse naturelle entre la France et l'Espagne.",
+        "en": "The Pyrenees form a natural mountain barrier between France and Spain.",
+        "es": "Los Pirineos forman una barrera montañosa natural entre Francia y España.",
+        "pt": "Os Pireneus formam uma barreira montanhosa natural entre a França e a Espanha.",
+        "ht": "Pirene yo fòme yon baryè natirèl an mòn ant Lafrans ak Espay.",
+        "de": "Die Pyrenäen bilden eine natürliche Gebirgsbarriere zwischen Frankreich und Spanien.",
+        "ar": "تشكل جبال البرانس حاجزًا جبليًا طبيعيًا بين فرنسا وإسبانيا.",
+        "zh-CN": "比利牛斯山脉构成了法国和西班牙之间的天然山地屏障。"
+      }
+    },
+    {
+      "id": "GEO-004-018",
+      "question": {
+        "fr": "Quel sommet est le point culminant de l'Europe selon la définition géographique qui inclut le Caucase ?",
+        "en": "Which peak is Europe's highest point under the geographic definition that includes the Caucasus?",
+        "es": "¿Qué cumbre es el punto más alto de Europa según la definición geográfica que incluye el Cáucaso?",
+        "pt": "Qual pico é o ponto mais alto da Europa segundo a definição geográfica que inclui o Cáucaso?",
+        "ht": "Ki somè ki pi wo ann Ewòp selon definisyon jeyografik ki gen ladan Kokas la?",
+        "de": "Welcher Gipfel ist nach der geografischen Definition mit dem Kaukasus Europas höchster Punkt?",
+        "ar": "ما القمة التي تُعد أعلى نقطة في أوروبا وفق التعريف الجغرافي الذي يشمل القوقاز؟",
+        "zh-CN": "按照包括高加索地区的地理划分，欧洲最高峰是哪一座？"
+      },
+      "options": [
+        {
+          "fr": "Mont Blanc",
+          "en": "Mont Blanc",
+          "es": "Mont Blanc",
+          "pt": "Mont Blanc",
+          "ht": "Mòn Blan",
+          "de": "Mont Blanc",
+          "ar": "مون بلان",
+          "zh-CN": "勃朗峰"
+        },
+        {
+          "fr": "Mont Elbrouz",
+          "en": "Mount Elbrus",
+          "es": "Elbrús",
+          "pt": "Monte Elbrus",
+          "ht": "Mòn Elbrus",
+          "de": "Elbrus",
+          "ar": "جبل إلبروس",
+          "zh-CN": "厄尔布鲁士山"
+        },
+        {
+          "fr": "Mont Olympe",
+          "en": "Mount Olympus",
+          "es": "Monte Olimpo",
+          "pt": "Monte Olimpo",
+          "ht": "Mòn Olympus",
+          "de": "Olymp",
+          "ar": "جبل أوليمبوس",
+          "zh-CN": "奥林匹斯山"
+        },
+        {
+          "fr": "Mont Kazbek",
+          "en": "Mount Kazbek",
+          "es": "Monte Kazbek",
+          "pt": "Monte Kazbek",
+          "ht": "Mòn Kazbek",
+          "de": "Kasbek",
+          "ar": "جبل كازبيك",
+          "zh-CN": "卡兹别克山"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le mont Elbrouz, dans le Caucase russe, culmine à environ 5 642 mètres. Certaines conventions géographiques définissent différemment la limite Europe-Asie.",
+        "en": "Mount Elbrus in the Russian Caucasus rises to about 5,642 metres. Geographic conventions differ on the Europe-Asia boundary.",
+        "es": "El monte Elbrús, en el Cáucaso ruso, alcanza unos 5.642 metros. Las convenciones geográficas varían sobre el límite entre Europa y Asia.",
+        "pt": "O Monte Elbrus, no Cáucaso russo, atinge cerca de 5.642 metros. As convenções geográficas variam quanto ao limite entre Europa e Ásia.",
+        "ht": "Mòn Elbrus, nan Kokas Ris la, rive anviwon 5 642 mèt. Gen diferan fason jeyograf yo defini limit Ewòp ak Azi.",
+        "de": "Der Elbrus im russischen Kaukasus erreicht etwa 5.642 Meter. Die geografischen Festlegungen der Grenze zwischen Europa und Asien unterscheiden sich.",
+        "ar": "يبلغ ارتفاع جبل إلبروس في القوقاز الروسي نحو 5642 مترًا. وتختلف المعايير الجغرافية في تحديد الحد بين أوروبا وآسيا.",
+        "zh-CN": "俄罗斯高加索地区的厄尔布鲁士山海拔约5642米。欧洲与亚洲的地理分界存在不同划分方式。"
+      }
+    },
+    {
+      "id": "GEO-004-019",
+      "question": {
+        "fr": "Quelle chaîne de montagnes est célèbre pour ses sommets enneigés dans l'ouest de l'Amérique du Nord ?",
+        "en": "Which mountain range is famous for its snow-covered peaks in western North America?",
+        "es": "¿Qué cordillera es famosa por sus cumbres nevadas en el oeste de América del Norte?",
+        "pt": "Qual cordilheira é famosa por seus picos nevados no oeste da América do Norte?",
+        "ht": "Ki chenn mòn ki popilè pou somè li yo ki kouvri ak nèj nan lwès Amerik di Nò?",
+        "de": "Welches Gebirge ist für seine schneebedeckten Gipfel im Westen Nordamerikas bekannt?",
+        "ar": "أي سلسلة جبلية تشتهر بقممها المغطاة بالثلوج في غرب أمريكا الشمالية؟",
+        "zh-CN": "北美洲西部哪条山脉以白雪覆盖的山峰而闻名？"
+      },
+      "options": [
+        {
+          "fr": "Les Appalaches",
+          "en": "The Appalachians",
+          "es": "Los Apalaches",
+          "pt": "Os Apalaches",
+          "ht": "Apalachen yo",
+          "de": "Die Appalachen",
+          "ar": "جبال الأبلاش",
+          "zh-CN": "阿巴拉契亚山脉"
+        },
+        {
+          "fr": "Les Rocheuses",
+          "en": "The Rocky Mountains",
+          "es": "Las Montañas Rocosas",
+          "pt": "As Montanhas Rochosas",
+          "ht": "Mòn Wòch yo",
+          "de": "Die Rocky Mountains",
+          "ar": "جبال روكي",
+          "zh-CN": "落基山脉"
+        },
+        {
+          "fr": "Les Vosges",
+          "en": "The Vosges",
+          "es": "Los Vosgos",
+          "pt": "Os Vosges",
+          "ht": "Vosj yo",
+          "de": "Die Vogesen",
+          "ar": "جبال فوج",
+          "zh-CN": "孚日山脉"
+        },
+        {
+          "fr": "Les monts Oural",
+          "en": "The Ural Mountains",
+          "es": "Los montes Urales",
+          "pt": "Os Montes Urais",
+          "ht": "Mòn Oural yo",
+          "de": "Das Uralgebirge",
+          "ar": "جبال الأورال",
+          "zh-CN": "乌拉尔山脉"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Les Rocheuses s'étendent sur plusieurs milliers de kilomètres dans l'ouest de l'Amérique du Nord.",
+        "en": "The Rocky Mountains extend for thousands of kilometres across western North America.",
+        "es": "Las Montañas Rocosas se extienden a lo largo de miles de kilómetros por el oeste de América del Norte.",
+        "pt": "As Montanhas Rochosas se estendem por milhares de quilômetros no oeste da América do Norte.",
+        "ht": "Mòn Wòch yo lonje sou plizyè milye kilomèt nan lwès Amerik di Nò.",
+        "de": "Die Rocky Mountains erstrecken sich über Tausende Kilometer im Westen Nordamerikas.",
+        "ar": "تمتد جبال روكي آلاف الكيلومترات في غرب أمريكا الشمالية.",
+        "zh-CN": "落基山脉在北美洲西部绵延数千公里。"
+      }
+    },
+    {
+      "id": "GEO-004-020",
+      "question": {
+        "fr": "Quel pays abrite le mont Kenya, deuxième plus haut sommet d'Afrique ?",
+        "en": "Which country is home to Mount Kenya, Africa's second-highest peak?",
+        "es": "¿Qué país alberga el monte Kenia, la segunda cumbre más alta de África?",
+        "pt": "Qual país abriga o Monte Quênia, o segundo pico mais alto da África?",
+        "ht": "Nan ki peyi Mòn Kenya a ye, dezyèm somè ki pi wo ann Afrik?",
+        "de": "In welchem Land liegt der Mount Kenya, Afrikas zweithöchster Gipfel?",
+        "ar": "في أي دولة يقع جبل كينيا، ثاني أعلى قمة في أفريقيا؟",
+        "zh-CN": "非洲第二高峰肯尼亚山位于哪个国家？"
+      },
+      "options": [
+        {
+          "fr": "Ouganda",
+          "en": "Uganda",
+          "es": "Uganda",
+          "pt": "Uganda",
+          "ht": "Uganda",
+          "de": "Uganda",
+          "ar": "أوغندا",
+          "zh-CN": "乌干达"
+        },
+        {
+          "fr": "Kenya",
+          "en": "Kenya",
+          "es": "Kenia",
+          "pt": "Quênia",
+          "ht": "Kenya",
+          "de": "Kenia",
+          "ar": "كينيا",
+          "zh-CN": "肯尼亚"
+        },
+        {
+          "fr": "Tanzanie",
+          "en": "Tanzania",
+          "es": "Tanzania",
+          "pt": "Tanzânia",
+          "ht": "Tanzani",
+          "de": "Tansania",
+          "ar": "تنزانيا",
+          "zh-CN": "坦桑尼亚"
+        },
+        {
+          "fr": "Éthiopie",
+          "en": "Ethiopia",
+          "es": "Etiopía",
+          "pt": "Etiópia",
+          "ht": "Etyopi",
+          "de": "Äthiopien",
+          "ar": "إثيوبيا",
+          "zh-CN": "埃塞俄比亚"
+        }
+      ],
+      "correctIndex": 1,
+      "explanation": {
+        "fr": "Le mont Kenya se trouve au Kenya et atteint environ 5 199 mètres. Il est le deuxième sommet le plus élevé d'Afrique.",
+        "en": "Mount Kenya is in Kenya and reaches about 5,199 metres. It is Africa's second-highest peak.",
+        "es": "El monte Kenia se encuentra en Kenia y alcanza unos 5.199 metros. Es la segunda cumbre más alta de África.",
+        "pt": "O Monte Quênia fica no Quênia e atinge cerca de 5.199 metros. É o segundo pico mais alto da África.",
+        "ht": "Mòn Kenya a nan peyi Kenya epi li rive anviwon 5 199 mèt. Se dezyèm somè ki pi wo ann Afrik.",
+        "de": "Der Mount Kenya liegt in Kenia und erreicht etwa 5.199 Meter. Er ist Afrikas zweithöchster Gipfel.",
+        "ar": "يقع جبل كينيا في دولة كينيا ويبلغ ارتفاعه نحو 5199 مترًا، وهو ثاني أعلى قمة في أفريقيا.",
+        "zh-CN": "肯尼亚山位于肯尼亚，海拔约5199米，是非洲第二高峰。"
+      }
+    }
+  ]
+}
