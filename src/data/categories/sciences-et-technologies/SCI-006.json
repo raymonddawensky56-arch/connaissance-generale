@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-006",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-006-001",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qui a créé la première version largement reconnue du tableau périodique ?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "Dmitri Mendeleïev",
+            "C": "Marie Curie",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Dmitri Mendeleïev a publié en 1869 une classification des éléments qui a servi de base au tableau périodique moderne."
+        },
+        "en": {
+          "question": "Who created the first widely recognized version of the periodic table?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "Dmitri Mendeleev",
+            "C": "Marie Curie",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Dmitri Mendeleev published a classification of elements in 1869 that became the basis of the modern periodic table."
+        },
+        "es": {
+          "question": "¿Quién creó la primera versión ampliamente reconocida de la tabla periódica?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "Dmitri Mendeléyev",
+            "C": "Marie Curie",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Dmitri Mendeléyev publicó en 1869 una clasificación de los elementos que sirvió de base para la tabla periódica moderna."
+        },
+        "pt": {
+          "question": "Quem criou a primeira versão amplamente reconhecida da tabela periódica?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "Dmitri Mendeleev",
+            "C": "Marie Curie",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Dmitri Mendeleev publicou em 1869 uma classificação dos elementos que serviu de base para a tabela periódica moderna."
+        },
+        "ht": {
+          "question": "Ki moun ki te kreye premye vèsyon tablo peryodik la ki te vin rekonèt anpil?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "Dmitri Mendeleïev",
+            "C": "Marie Curie",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Dmitri Mendeleïev te pibliye yon klasifikasyon eleman chimik an 1869, ki te sèvi kòm baz tablo peryodik modèn nan."
+        },
+        "de": {
+          "question": "Wer entwickelte die erste weithin anerkannte Version des Periodensystems?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "Dmitri Mendelejew",
+            "C": "Marie Curie",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Dmitri Mendelejew veröffentlichte 1869 eine Elementklassifikation, die zur Grundlage des modernen Periodensystems wurde."
+        },
+        "ar": {
+          "question": "من أنشأ أول نسخة معروفة على نطاق واسع من الجدول الدوري؟",
+          "options": {
+            "A": "أنطوان لافوازييه",
+            "B": "ديمتري مندليف",
+            "C": "ماري كوري",
+            "D": "نيلز بور"
+          },
+          "explanation": "نشر ديمتري مندليف عام 1869 تصنيفًا للعناصر أصبح أساسًا للجدول الدوري الحديث."
+        },
+        "zh-CN": {
+          "question": "谁创建了第一个广泛认可的元素周期表版本？",
+          "options": {
+            "A": "安托万·拉瓦锡",
+            "B": "德米特里·门捷列夫",
+            "C": "玛丽·居里",
+            "D": "尼尔斯·玻尔"
+          },
+          "explanation": "德米特里·门捷列夫于1869年发表了元素分类表，成为现代元素周期表的基础。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-002",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel est le symbole chimique de l'oxygène ?",
+          "options": {
+            "A": "O",
+            "B": "Ox",
+            "C": "Og",
+            "D": "Oy"
+          },
+          "explanation": "L'oxygène est représenté par la lettre O dans le tableau périodique."
+        },
+        "en": {
+          "question": "What is the chemical symbol for oxygen?",
+          "options": {
+            "A": "O",
+            "B": "Ox",
+            "C": "Og",
+            "D": "Oy"
+          },
+          "explanation": "Oxygen is represented by the letter O in the periodic table."
+        },
+        "es": {
+          "question": "¿Cuál es el símbolo químico del oxígeno?",
+          "options": {
+            "A": "O",
+            "B": "Ox",
+            "C": "Og",
+            "D": "Oy"
+          },
+          "explanation": "El oxígeno se representa con la letra O en la tabla periódica."
+        },
+        "pt": {
+          "question": "Qual é o símbolo químico do oxigênio?",
+          "options": {
+            "A": "O",
+            "B": "Ox",
+            "C": "Og",
+            "D": "Oy"
+          },
+          "explanation": "O oxigênio é representado pela letra O na tabela periódica."
+        },
+        "ht": {
+          "question": "Ki senbòl chimik oksijèn nan?",
+          "options": {
+            "A": "O",
+            "B": "Ox",
+            "C": "Og",
+            "D": "Oy"
+          },
+          "explanation": "Nan tablo peryodik la, yo reprezante oksijèn ak lèt O."
+        },
+        "de": {
+          "question": "Was ist das chemische Symbol für Sauerstoff?",
+          "options": {
+            "A": "O",
+            "B": "Ox",
+            "C": "Og",
+            "D": "Oy"
+          },
+          "explanation": "Sauerstoff wird im Periodensystem durch den Buchstaben O dargestellt."
+        },
+        "ar": {
+          "question": "ما الرمز الكيميائي للأكسجين؟",
+          "options": {
+            "A": "O",
+            "B": "Ox",
+            "C": "Og",
+            "D": "Oy"
+          },
+          "explanation": "يُمثَّل الأكسجين بالحرف O في الجدول الدوري."
+        },
+        "zh-CN": {
+          "question": "氧的化学符号是什么？",
+          "options": {
+            "A": "O",
+            "B": "Ox",
+            "C": "Og",
+            "D": "Oy"
+          },
+          "explanation": "氧在元素周期表中用字母O表示。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-003",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel élément possède le numéro atomique 1 ?",
+          "options": {
+            "A": "Hélium",
+            "B": "Lithium",
+            "C": "Hydrogène",
+            "D": "Carbone"
+          },
+          "explanation": "L'hydrogène possède un proton dans son noyau et porte le numéro atomique 1."
+        },
+        "en": {
+          "question": "Which element has atomic number 1?",
+          "options": {
+            "A": "Helium",
+            "B": "Lithium",
+            "C": "Hydrogen",
+            "D": "Carbon"
+          },
+          "explanation": "Hydrogen has one proton in its nucleus and has atomic number 1."
+        },
+        "es": {
+          "question": "¿Qué elemento tiene el número atómico 1?",
+          "options": {
+            "A": "Helio",
+            "B": "Litio",
+            "C": "Hidrógeno",
+            "D": "Carbono"
+          },
+          "explanation": "El hidrógeno tiene un protón en su núcleo y posee el número atómico 1."
+        },
+        "pt": {
+          "question": "Qual elemento possui número atômico 1?",
+          "options": {
+            "A": "Hélio",
+            "B": "Lítio",
+            "C": "Hidrogênio",
+            "D": "Carbono"
+          },
+          "explanation": "O hidrogênio possui um próton no núcleo e tem número atômico 1."
+        },
+        "ht": {
+          "question": "Ki eleman ki gen nimewo atomik 1?",
+          "options": {
+            "A": "Elyòm",
+            "B": "Lityòm",
+            "C": "Idwojèn",
+            "D": "Kabòn"
+          },
+          "explanation": "Idwojèn gen yon pwoton nan nwayo li epi nimewo atomik li se 1."
+        },
+        "de": {
+          "question": "Welches Element hat die Ordnungszahl 1?",
+          "options": {
+            "A": "Helium",
+            "B": "Lithium",
+            "C": "Wasserstoff",
+            "D": "Kohlenstoff"
+          },
+          "explanation": "Wasserstoff besitzt ein Proton im Atomkern und hat die Ordnungszahl 1."
+        },
+        "ar": {
+          "question": "أي عنصر يحمل العدد الذري 1؟",
+          "options": {
+            "A": "الهيليوم",
+            "B": "الليثيوم",
+            "C": "الهيدروجين",
+            "D": "الكربون"
+          },
+          "explanation": "تحتوي نواة ذرة الهيدروجين على بروتون واحد، وعددها الذري هو 1."
+        },
+        "zh-CN": {
+          "question": "哪种元素的原子序数是1？",
+          "options": {
+            "A": "氦",
+            "B": "锂",
+            "C": "氢",
+            "D": "碳"
+          },
+          "explanation": "氢原子的原子核中有一个质子，因此它的原子序数是1。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-004",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel est le symbole chimique du fer ?",
+          "options": {
+            "A": "F",
+            "B": "Fe₂",
+            "C": "Ir",
+            "D": "Fe"
+          },
+          "explanation": "Le symbole Fe vient du nom latin du fer, ferrum."
+        },
+        "en": {
+          "question": "What is the chemical symbol for iron?",
+          "options": {
+            "A": "F",
+            "B": "Fe₂",
+            "C": "Ir",
+            "D": "Fe"
+          },
+          "explanation": "The symbol Fe comes from the Latin name for iron, ferrum."
+        },
+        "es": {
+          "question": "¿Cuál es el símbolo químico del hierro?",
+          "options": {
+            "A": "F",
+            "B": "Fe₂",
+            "C": "Ir",
+            "D": "Fe"
+          },
+          "explanation": "El símbolo Fe proviene del nombre latino del hierro, ferrum."
+        },
+        "pt": {
+          "question": "Qual é o símbolo químico do ferro?",
+          "options": {
+            "A": "F",
+            "B": "Fe₂",
+            "C": "Ir",
+            "D": "Fe"
+          },
+          "explanation": "O símbolo Fe vem do nome latino do ferro, ferrum."
+        },
+        "ht": {
+          "question": "Ki senbòl chimik fè a?",
+          "options": {
+            "A": "F",
+            "B": "Fe₂",
+            "C": "Ir",
+            "D": "Fe"
+          },
+          "explanation": "Senbòl Fe a soti nan non laten fè a, ferrum."
+        },
+        "de": {
+          "question": "Was ist das chemische Symbol für Eisen?",
+          "options": {
+            "A": "F",
+            "B": "Fe₂",
+            "C": "Ir",
+            "D": "Fe"
+          },
+          "explanation": "Das Symbol Fe stammt vom lateinischen Namen für Eisen, ferrum."
+        },
+        "ar": {
+          "question": "ما الرمز الكيميائي للحديد؟",
+          "options": {
+            "A": "F",
+            "B": "Fe₂",
+            "C": "Ir",
+            "D": "Fe"
+          },
+          "explanation": "يأتي الرمز Fe من الاسم اللاتيني للحديد وهو ferrum."
+        },
+        "zh-CN": {
+          "question": "铁的化学符号是什么？",
+          "options": {
+            "A": "F",
+            "B": "Fe₂",
+            "C": "Ir",
+            "D": "Fe"
+          },
+          "explanation": "符号Fe来自铁的拉丁名称ferrum。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-005",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Combien d'éléments chimiques sont officiellement reconnus dans le tableau périodique actuel ?",
+          "options": {
+            "A": "108",
+            "B": "118",
+            "C": "120",
+            "D": "92"
+          },
+          "explanation": "Le tableau périodique compte actuellement 118 éléments officiellement reconnus."
+        },
+        "en": {
+          "question": "How many chemical elements are officially recognized in the current periodic table?",
+          "options": {
+            "A": "108",
+            "B": "118",
+            "C": "120",
+            "D": "92"
+          },
+          "explanation": "The periodic table currently contains 118 officially recognized elements."
+        },
+        "es": {
+          "question": "¿Cuántos elementos químicos están reconocidos oficialmente en la tabla periódica actual?",
+          "options": {
+            "A": "108",
+            "B": "118",
+            "C": "120",
+            "D": "92"
+          },
+          "explanation": "La tabla periódica contiene actualmente 118 elementos reconocidos oficialmente."
+        },
+        "pt": {
+          "question": "Quantos elementos químicos são oficialmente reconhecidos na tabela periódica atual?",
+          "options": {
+            "A": "108",
+            "B": "118",
+            "C": "120",
+            "D": "92"
+          },
+          "explanation": "A tabela periódica contém atualmente 118 elementos oficialmente reconhecidos."
+        },
+        "ht": {
+          "question": "Konbyen eleman chimik ki rekonèt ofisyèlman nan tablo peryodik aktyèl la?",
+          "options": {
+            "A": "108",
+            "B": "118",
+            "C": "120",
+            "D": "92"
+          },
+          "explanation": "Tablo peryodik la gen 118 eleman ki rekonèt ofisyèlman kounye a."
+        },
+        "de": {
+          "question": "Wie viele chemische Elemente sind im aktuellen Periodensystem offiziell anerkannt?",
+          "options": {
+            "A": "108",
+            "B": "118",
+            "C": "120",
+            "D": "92"
+          },
+          "explanation": "Das Periodensystem enthält derzeit 118 offiziell anerkannte Elemente."
+        },
+        "ar": {
+          "question": "كم عدد العناصر الكيميائية المعترف بها رسميًا في الجدول الدوري الحالي؟",
+          "options": {
+            "A": "108",
+            "B": "118",
+            "C": "120",
+            "D": "92"
+          },
+          "explanation": "يضم الجدول الدوري حاليًا 118 عنصرًا معترفًا بها رسميًا."
+        },
+        "zh-CN": {
+          "question": "目前的元素周期表中有多少种获得官方认可的化学元素？",
+          "options": {
+            "A": "108",
+            "B": "118",
+            "C": "120",
+            "D": "92"
+          },
+          "explanation": "目前元素周期表中有118种获得官方认可的元素。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-006",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel gaz noble est utilisé dans certaines enseignes lumineuses ?",
+          "options": {
+            "A": "Néon",
+            "B": "Oxygène",
+            "C": "Azote",
+            "D": "Chlore"
+          },
+          "explanation": "Le néon est un gaz noble qui peut produire une lumière rouge-orangée dans certains tubes lumineux."
+        },
+        "en": {
+          "question": "Which noble gas is used in some illuminated signs?",
+          "options": {
+            "A": "Neon",
+            "B": "Oxygen",
+            "C": "Nitrogen",
+            "D": "Chlorine"
+          },
+          "explanation": "Neon is a noble gas that can produce a red-orange glow in certain illuminated tubes."
+        },
+        "es": {
+          "question": "¿Qué gas noble se utiliza en algunos letreros luminosos?",
+          "options": {
+            "A": "Neón",
+            "B": "Oxígeno",
+            "C": "Nitrógeno",
+            "D": "Cloro"
+          },
+          "explanation": "El neón es un gas noble que puede producir una luz rojo-anaranjada en ciertos tubos luminosos."
+        },
+        "pt": {
+          "question": "Qual gás nobre é usado em algumas placas luminosas?",
+          "options": {
+            "A": "Neônio",
+            "B": "Oxigênio",
+            "C": "Nitrogênio",
+            "D": "Cloro"
+          },
+          "explanation": "O neônio é um gás nobre que pode produzir uma luz vermelho-alaranjada em certos tubos luminosos."
+        },
+        "ht": {
+          "question": "Ki gaz nòb yo itilize nan kèk pano ki klere?",
+          "options": {
+            "A": "Neyon",
+            "B": "Oksijèn",
+            "C": "Azòt",
+            "D": "Klò"
+          },
+          "explanation": "Neyon se yon gaz nòb ki ka bay yon limyè wouj-zoranj nan kèk tib limyè."
+        },
+        "de": {
+          "question": "Welches Edelgas wird in manchen Leuchtreklamen verwendet?",
+          "options": {
+            "A": "Neon",
+            "B": "Sauerstoff",
+            "C": "Stickstoff",
+            "D": "Chlor"
+          },
+          "explanation": "Neon ist ein Edelgas, das in bestimmten Leuchtröhren ein rot-oranges Licht erzeugen kann."
+        },
+        "ar": {
+          "question": "أي غاز نبيل يُستخدم في بعض اللافتات المضيئة؟",
+          "options": {
+            "A": "النيون",
+            "B": "الأكسجين",
+            "C": "النيتروجين",
+            "D": "الكلور"
+          },
+          "explanation": "النيون غاز نبيل يمكن أن ينتج ضوءًا أحمر مائلًا إلى البرتقالي في بعض الأنابيب المضيئة."
+        },
+        "zh-CN": {
+          "question": "哪种稀有气体用于某些发光招牌？",
+          "options": {
+            "A": "氖",
+            "B": "氧",
+            "C": "氮",
+            "D": "氯"
+          },
+          "explanation": "氖是一种稀有气体，在某些发光管中可以产生红橙色的光。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-007",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel élément chimique est essentiel à la formation des os et des dents ?",
+          "options": {
+            "A": "Sodium",
+            "B": "Hélium",
+            "C": "Calcium",
+            "D": "Argon"
+          },
+          "explanation": "Le calcium est un élément essentiel à la solidité et à la formation des os et des dents."
+        },
+        "en": {
+          "question": "Which chemical element is essential for the formation of bones and teeth?",
+          "options": {
+            "A": "Sodium",
+            "B": "Helium",
+            "C": "Calcium",
+            "D": "Argon"
+          },
+          "explanation": "Calcium is essential for the formation and strength of bones and teeth."
+        },
+        "es": {
+          "question": "¿Qué elemento químico es esencial para la formación de los huesos y los dientes?",
+          "options": {
+            "A": "Sodio",
+            "B": "Helio",
+            "C": "Calcio",
+            "D": "Argón"
+          },
+          "explanation": "El calcio es esencial para la formación y la resistencia de los huesos y los dientes."
+        },
+        "pt": {
+          "question": "Qual elemento químico é essencial para a formação dos ossos e dos dentes?",
+          "options": {
+            "A": "Sódio",
+            "B": "Hélio",
+            "C": "Cálcio",
+            "D": "Argônio"
+          },
+          "explanation": "O cálcio é essencial para a formação e a resistência dos ossos e dos dentes."
+        },
+        "ht": {
+          "question": "Ki eleman chimik ki enpòtan pou fòmasyon zo ak dan?",
+          "options": {
+            "A": "Sodyòm",
+            "B": "Elyòm",
+            "C": "Kalsyòm",
+            "D": "Agon"
+          },
+          "explanation": "Kalsyòm enpòtan pou fòmasyon ak solidite zo ak dan."
+        },
+        "de": {
+          "question": "Welches chemische Element ist für die Bildung von Knochen und Zähnen wichtig?",
+          "options": {
+            "A": "Natrium",
+            "B": "Helium",
+            "C": "Calcium",
+            "D": "Argon"
+          },
+          "explanation": "Calcium ist für den Aufbau und die Festigkeit von Knochen und Zähnen wichtig."
+        },
+        "ar": {
+          "question": "أي عنصر كيميائي ضروري لتكوين العظام والأسنان؟",
+          "options": {
+            "A": "الصوديوم",
+            "B": "الهيليوم",
+            "C": "الكالسيوم",
+            "D": "الأرجون"
+          },
+          "explanation": "الكالسيوم ضروري لتكوين العظام والأسنان والحفاظ على قوتها."
+        },
+        "zh-CN": {
+          "question": "哪种化学元素对骨骼和牙齿的形成至关重要？",
+          "options": {
+            "A": "钠",
+            "B": "氦",
+            "C": "钙",
+            "D": "氩"
+          },
+          "explanation": "钙对骨骼和牙齿的形成及坚固非常重要。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-008",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel est le symbole chimique de l'or ?",
+          "options": {
+            "A": "Ag",
+            "B": "Or",
+            "C": "Gd",
+            "D": "Au"
+          },
+          "explanation": "Le symbole Au vient du mot latin aurum, qui signifie or."
+        },
+        "en": {
+          "question": "What is the chemical symbol for gold?",
+          "options": {
+            "A": "Ag",
+            "B": "Or",
+            "C": "Gd",
+            "D": "Au"
+          },
+          "explanation": "The symbol Au comes from the Latin word aurum, meaning gold."
+        },
+        "es": {
+          "question": "¿Cuál es el símbolo químico del oro?",
+          "options": {
+            "A": "Ag",
+            "B": "Or",
+            "C": "Gd",
+            "D": "Au"
+          },
+          "explanation": "El símbolo Au proviene de la palabra latina aurum, que significa oro."
+        },
+        "pt": {
+          "question": "Qual é o símbolo químico do ouro?",
+          "options": {
+            "A": "Ag",
+            "B": "Or",
+            "C": "Gd",
+            "D": "Au"
+          },
+          "explanation": "O símbolo Au vem da palavra latina aurum, que significa ouro."
+        },
+        "ht": {
+          "question": "Ki senbòl chimik lò a?",
+          "options": {
+            "A": "Ag",
+            "B": "Or",
+            "C": "Gd",
+            "D": "Au"
+          },
+          "explanation": "Senbòl Au a soti nan mo laten aurum, ki vle di lò."
+        },
+        "de": {
+          "question": "Was ist das chemische Symbol für Gold?",
+          "options": {
+            "A": "Ag",
+            "B": "Or",
+            "C": "Gd",
+            "D": "Au"
+          },
+          "explanation": "Das Symbol Au stammt vom lateinischen Wort aurum, das Gold bedeutet."
+        },
+        "ar": {
+          "question": "ما الرمز الكيميائي للذهب؟",
+          "options": {
+            "A": "Ag",
+            "B": "Or",
+            "C": "Gd",
+            "D": "Au"
+          },
+          "explanation": "يأتي الرمز Au من الكلمة اللاتينية aurum التي تعني الذهب."
+        },
+        "zh-CN": {
+          "question": "金的化学符号是什么？",
+          "options": {
+            "A": "Ag",
+            "B": "Or",
+            "C": "Gd",
+            "D": "Au"
+          },
+          "explanation": "符号Au来自拉丁语aurum，意思是黄金。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-009",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Dans quelle partie du tableau périodique se trouvent les gaz nobles ?",
+          "options": {
+            "A": "Première colonne",
+            "B": "Dernière colonne",
+            "C": "Au centre",
+            "D": "Deuxième ligne uniquement"
+          },
+          "explanation": "Les gaz nobles occupent le groupe 18, situé dans la dernière colonne du tableau périodique."
+        },
+        "en": {
+          "question": "Where are the noble gases located in the periodic table?",
+          "options": {
+            "A": "First column",
+            "B": "Last column",
+            "C": "Center",
+            "D": "Second row only"
+          },
+          "explanation": "Noble gases occupy group 18, located in the last column of the periodic table."
+        },
+        "es": {
+          "question": "¿Dónde se encuentran los gases nobles en la tabla periódica?",
+          "options": {
+            "A": "Primera columna",
+            "B": "Última columna",
+            "C": "En el centro",
+            "D": "Solo en la segunda fila"
+          },
+          "explanation": "Los gases nobles ocupan el grupo 18, situado en la última columna de la tabla periódica."
+        },
+        "pt": {
+          "question": "Onde os gases nobres estão localizados na tabela periódica?",
+          "options": {
+            "A": "Primeira coluna",
+            "B": "Última coluna",
+            "C": "No centro",
+            "D": "Somente na segunda linha"
+          },
+          "explanation": "Os gases nobres ocupam o grupo 18, localizado na última coluna da tabela periódica."
+        },
+        "ht": {
+          "question": "Ki kote gaz nòb yo ye nan tablo peryodik la?",
+          "options": {
+            "A": "Premye kolòn nan",
+            "B": "Dènye kolòn nan",
+            "C": "Nan mitan an",
+            "D": "Nan dezyèm liy lan sèlman"
+          },
+          "explanation": "Gaz nòb yo nan gwoup 18, ki chita nan dènye kolòn tablo peryodik la."
+        },
+        "de": {
+          "question": "Wo befinden sich die Edelgase im Periodensystem?",
+          "options": {
+            "A": "In der ersten Spalte",
+            "B": "In der letzten Spalte",
+            "C": "In der Mitte",
+            "D": "Nur in der zweiten Zeile"
+          },
+          "explanation": "Die Edelgase stehen in Gruppe 18, der letzten Spalte des Periodensystems."
+        },
+        "ar": {
+          "question": "أين تقع الغازات النبيلة في الجدول الدوري؟",
+          "options": {
+            "A": "العمود الأول",
+            "B": "العمود الأخير",
+            "C": "في الوسط",
+            "D": "في الصف الثاني فقط"
+          },
+          "explanation": "تقع الغازات النبيلة في المجموعة 18، وهي العمود الأخير في الجدول الدوري."
+        },
+        "zh-CN": {
+          "question": "稀有气体位于元素周期表的哪个位置？",
+          "options": {
+            "A": "第一列",
+            "B": "最后一列",
+            "C": "中间",
+            "D": "仅在第二行"
+          },
+          "explanation": "稀有气体位于第18族，也就是元素周期表的最后一列。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-010",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel élément chimique est représenté par le symbole Na ?",
+          "options": {
+            "A": "Sodium",
+            "B": "Azote",
+            "C": "Néon",
+            "D": "Nickel"
+          },
+          "explanation": "Na est le symbole du sodium, dérivé de son nom latin natrium."
+        },
+        "en": {
+          "question": "Which chemical element is represented by the symbol Na?",
+          "options": {
+            "A": "Sodium",
+            "B": "Nitrogen",
+            "C": "Neon",
+            "D": "Nickel"
+          },
+          "explanation": "Na is the symbol for sodium, derived from its Latin name natrium."
+        },
+        "es": {
+          "question": "¿Qué elemento químico está representado por el símbolo Na?",
+          "options": {
+            "A": "Sodio",
+            "B": "Nitrógeno",
+            "C": "Neón",
+            "D": "Níquel"
+          },
+          "explanation": "Na es el símbolo del sodio y procede de su nombre latino natrium."
+        },
+        "pt": {
+          "question": "Qual elemento químico é representado pelo símbolo Na?",
+          "options": {
+            "A": "Sódio",
+            "B": "Nitrogênio",
+            "C": "Neônio",
+            "D": "Níquel"
+          },
+          "explanation": "Na é o símbolo do sódio, derivado de seu nome latino natrium."
+        },
+        "ht": {
+          "question": "Ki eleman chimik senbòl Na a reprezante?",
+          "options": {
+            "A": "Sodyòm",
+            "B": "Azòt",
+            "C": "Neyon",
+            "D": "Nikèl"
+          },
+          "explanation": "Na se senbòl sodyòm; li soti nan non laten li, natrium."
+        },
+        "de": {
+          "question": "Welches chemische Element wird durch das Symbol Na dargestellt?",
+          "options": {
+            "A": "Natrium",
+            "B": "Stickstoff",
+            "C": "Neon",
+            "D": "Nickel"
+          },
+          "explanation": "Na ist das Symbol für Natrium und leitet sich vom lateinischen Namen natrium ab."
+        },
+        "ar": {
+          "question": "أي عنصر كيميائي يمثله الرمز Na؟",
+          "options": {
+            "A": "الصوديوم",
+            "B": "النيتروجين",
+            "C": "النيون",
+            "D": "النيكل"
+          },
+          "explanation": "Na هو رمز الصوديوم، وهو مشتق من اسمه اللاتيني natrium."
+        },
+        "zh-CN": {
+          "question": "符号Na代表哪种化学元素？",
+          "options": {
+            "A": "钠",
+            "B": "氮",
+            "C": "氖",
+            "D": "镍"
+          },
+          "explanation": "Na是钠的化学符号，来源于它的拉丁名称natrium。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-011",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel est le numéro atomique du carbone ?",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "6",
+            "D": "12"
+          },
+          "explanation": "Le carbone possède six protons dans son noyau, ce qui lui donne le numéro atomique 6."
+        },
+        "en": {
+          "question": "What is the atomic number of carbon?",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "6",
+            "D": "12"
+          },
+          "explanation": "Carbon has six protons in its nucleus, giving it atomic number 6."
+        },
+        "es": {
+          "question": "¿Cuál es el número atómico del carbono?",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "6",
+            "D": "12"
+          },
+          "explanation": "El carbono tiene seis protones en su núcleo, por lo que su número atómico es 6."
+        },
+        "pt": {
+          "question": "Qual é o número atômico do carbono?",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "6",
+            "D": "12"
+          },
+          "explanation": "O carbono possui seis prótons no núcleo, por isso seu número atômico é 6."
+        },
+        "ht": {
+          "question": "Ki nimewo atomik kabòn nan?",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "6",
+            "D": "12"
+          },
+          "explanation": "Kabòn gen sis pwoton nan nwayo li, se poutèt sa nimewo atomik li se 6."
+        },
+        "de": {
+          "question": "Wie lautet die Ordnungszahl von Kohlenstoff?",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "6",
+            "D": "12"
+          },
+          "explanation": "Kohlenstoff besitzt sechs Protonen im Atomkern und hat daher die Ordnungszahl 6."
+        },
+        "ar": {
+          "question": "ما العدد الذري للكربون؟",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "6",
+            "D": "12"
+          },
+          "explanation": "تحتوي نواة الكربون على ستة بروتونات، ولذلك عدده الذري هو 6."
+        },
+        "zh-CN": {
+          "question": "碳的原子序数是多少？",
+          "options": {
+            "A": "4",
+            "B": "8",
+            "C": "6",
+            "D": "12"
+          },
+          "explanation": "碳原子的原子核中有六个质子，因此它的原子序数是6。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-012",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel élément est le principal constituant du Soleil avec l'hélium ?",
+          "options": {
+            "A": "Carbone",
+            "B": "Fer",
+            "C": "Oxygène",
+            "D": "Hydrogène"
+          },
+          "explanation": "Le Soleil est composé principalement d'hydrogène et d'hélium, l'hydrogène étant le plus abondant."
+        },
+        "en": {
+          "question": "Which element is the main constituent of the Sun alongside helium?",
+          "options": {
+            "A": "Carbon",
+            "B": "Iron",
+            "C": "Oxygen",
+            "D": "Hydrogen"
+          },
+          "explanation": "The Sun is composed mainly of hydrogen and helium, with hydrogen being the most abundant."
+        },
+        "es": {
+          "question": "¿Qué elemento es el principal componente del Sol junto con el helio?",
+          "options": {
+            "A": "Carbono",
+            "B": "Hierro",
+            "C": "Oxígeno",
+            "D": "Hidrógeno"
+          },
+          "explanation": "El Sol está compuesto principalmente de hidrógeno y helio, y el hidrógeno es el más abundante."
+        },
+        "pt": {
+          "question": "Qual elemento é o principal componente do Sol junto com o hélio?",
+          "options": {
+            "A": "Carbono",
+            "B": "Ferro",
+            "C": "Oxigênio",
+            "D": "Hidrogênio"
+          },
+          "explanation": "O Sol é composto principalmente de hidrogênio e hélio, sendo o hidrogênio o mais abundante."
+        },
+        "ht": {
+          "question": "Ki eleman ki fòme pi gwo pati nan Solèy la ansanm ak elyòm?",
+          "options": {
+            "A": "Kabòn",
+            "B": "Fè",
+            "C": "Oksijèn",
+            "D": "Idwojèn"
+          },
+          "explanation": "Solèy la fèt sitou ak idwojèn ak elyòm, epi idwojèn se eleman ki pi abondan an."
+        },
+        "de": {
+          "question": "Welches Element ist neben Helium der Hauptbestandteil der Sonne?",
+          "options": {
+            "A": "Kohlenstoff",
+            "B": "Eisen",
+            "C": "Sauerstoff",
+            "D": "Wasserstoff"
+          },
+          "explanation": "Die Sonne besteht hauptsächlich aus Wasserstoff und Helium, wobei Wasserstoff am häufigsten vorkommt."
+        },
+        "ar": {
+          "question": "ما العنصر الذي يشكل المكوّن الرئيسي للشمس إلى جانب الهيليوم؟",
+          "options": {
+            "A": "الكربون",
+            "B": "الحديد",
+            "C": "الأكسجين",
+            "D": "الهيدروجين"
+          },
+          "explanation": "تتكون الشمس أساسًا من الهيدروجين والهيليوم، والهيدروجين هو الأكثر وفرة."
+        },
+        "zh-CN": {
+          "question": "除了氦以外，太阳的主要组成元素是什么？",
+          "options": {
+            "A": "碳",
+            "B": "铁",
+            "C": "氧",
+            "D": "氢"
+          },
+          "explanation": "太阳主要由氢和氦组成，其中氢的含量最多。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-013",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on les lignes horizontales du tableau périodique ?",
+          "options": {
+            "A": "Groupes",
+            "B": "Périodes",
+            "C": "Familles",
+            "D": "Colonnes"
+          },
+          "explanation": "Les lignes horizontales du tableau périodique sont appelées périodes."
+        },
+        "en": {
+          "question": "What are the horizontal rows of the periodic table called?",
+          "options": {
+            "A": "Groups",
+            "B": "Periods",
+            "C": "Families",
+            "D": "Columns"
+          },
+          "explanation": "The horizontal rows of the periodic table are called periods."
+        },
+        "es": {
+          "question": "¿Cómo se llaman las filas horizontales de la tabla periódica?",
+          "options": {
+            "A": "Grupos",
+            "B": "Períodos",
+            "C": "Familias",
+            "D": "Columnas"
+          },
+          "explanation": "Las filas horizontales de la tabla periódica se llaman períodos."
+        },
+        "pt": {
+          "question": "Como são chamadas as linhas horizontais da tabela periódica?",
+          "options": {
+            "A": "Grupos",
+            "B": "Períodos",
+            "C": "Famílias",
+            "D": "Colunas"
+          },
+          "explanation": "As linhas horizontais da tabela periódica são chamadas de períodos."
+        },
+        "ht": {
+          "question": "Ki jan yo rele liy orizontal nan tablo peryodik la?",
+          "options": {
+            "A": "Gwoup",
+            "B": "Peryòd",
+            "C": "Fanmi",
+            "D": "Kolòn"
+          },
+          "explanation": "Yo rele liy orizontal nan tablo peryodik la peryòd."
+        },
+        "de": {
+          "question": "Wie nennt man die waagerechten Reihen im Periodensystem?",
+          "options": {
+            "A": "Gruppen",
+            "B": "Perioden",
+            "C": "Familien",
+            "D": "Spalten"
+          },
+          "explanation": "Die waagerechten Reihen im Periodensystem heißen Perioden."
+        },
+        "ar": {
+          "question": "ماذا تُسمّى الصفوف الأفقية في الجدول الدوري؟",
+          "options": {
+            "A": "المجموعات",
+            "B": "الدورات",
+            "C": "العائلات",
+            "D": "الأعمدة"
+          },
+          "explanation": "تُسمّى الصفوف الأفقية في الجدول الدوري بالدورات."
+        },
+        "zh-CN": {
+          "question": "元素周期表中的横行叫什么？",
+          "options": {
+            "A": "族",
+            "B": "周期",
+            "C": "家族",
+            "D": "列"
+          },
+          "explanation": "元素周期表中的横向行称为周期。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-014",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel métal est liquide à température ambiante ?",
+          "options": {
+            "A": "Mercure",
+            "B": "Cuivre",
+            "C": "Aluminium",
+            "D": "Zinc"
+          },
+          "explanation": "Le mercure est un métal qui reste liquide à température ambiante."
+        },
+        "en": {
+          "question": "Which metal is liquid at room temperature?",
+          "options": {
+            "A": "Mercury",
+            "B": "Copper",
+            "C": "Aluminium",
+            "D": "Zinc"
+          },
+          "explanation": "Mercury is a metal that remains liquid at room temperature."
+        },
+        "es": {
+          "question": "¿Qué metal es líquido a temperatura ambiente?",
+          "options": {
+            "A": "Mercurio",
+            "B": "Cobre",
+            "C": "Aluminio",
+            "D": "Zinc"
+          },
+          "explanation": "El mercurio es un metal que permanece líquido a temperatura ambiente."
+        },
+        "pt": {
+          "question": "Qual metal é líquido à temperatura ambiente?",
+          "options": {
+            "A": "Mercúrio",
+            "B": "Cobre",
+            "C": "Alumínio",
+            "D": "Zinco"
+          },
+          "explanation": "O mercúrio é um metal que permanece líquido à temperatura ambiente."
+        },
+        "ht": {
+          "question": "Ki metal ki likid nan tanperati nòmal?",
+          "options": {
+            "A": "Mèki",
+            "B": "Kuiv",
+            "C": "Aliminyòm",
+            "D": "Zenk"
+          },
+          "explanation": "Mèki se yon metal ki rete likid nan tanperati nòmal."
+        },
+        "de": {
+          "question": "Welches Metall ist bei Raumtemperatur flüssig?",
+          "options": {
+            "A": "Quecksilber",
+            "B": "Kupfer",
+            "C": "Aluminium",
+            "D": "Zink"
+          },
+          "explanation": "Quecksilber ist ein Metall, das bei Raumtemperatur flüssig bleibt."
+        },
+        "ar": {
+          "question": "أي معدن يكون سائلًا في درجة حرارة الغرفة؟",
+          "options": {
+            "A": "الزئبق",
+            "B": "النحاس",
+            "C": "الألومنيوم",
+            "D": "الزنك"
+          },
+          "explanation": "الزئبق معدن يظل سائلًا في درجة حرارة الغرفة."
+        },
+        "zh-CN": {
+          "question": "哪种金属在室温下呈液态？",
+          "options": {
+            "A": "汞",
+            "B": "铜",
+            "C": "铝",
+            "D": "锌"
+          },
+          "explanation": "汞是一种在室温下仍保持液态的金属。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-015",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel élément chimique est utilisé comme combustible dans de nombreuses centrales nucléaires ?",
+          "options": {
+            "A": "Silicium",
+            "B": "Calcium",
+            "C": "Uranium",
+            "D": "Argon"
+          },
+          "explanation": "L'uranium, notamment l'isotope uranium-235, est utilisé comme combustible dans de nombreux réacteurs nucléaires."
+        },
+        "en": {
+          "question": "Which chemical element is used as fuel in many nuclear power plants?",
+          "options": {
+            "A": "Silicon",
+            "B": "Calcium",
+            "C": "Uranium",
+            "D": "Argon"
+          },
+          "explanation": "Uranium, particularly the uranium-235 isotope, is used as fuel in many nuclear reactors."
+        },
+        "es": {
+          "question": "¿Qué elemento químico se utiliza como combustible en muchas centrales nucleares?",
+          "options": {
+            "A": "Silicio",
+            "B": "Calcio",
+            "C": "Uranio",
+            "D": "Argón"
+          },
+          "explanation": "El uranio, especialmente el isótopo uranio-235, se utiliza como combustible en muchos reactores nucleares."
+        },
+        "pt": {
+          "question": "Qual elemento químico é usado como combustível em muitas usinas nucleares?",
+          "options": {
+            "A": "Silício",
+            "B": "Cálcio",
+            "C": "Urânio",
+            "D": "Argônio"
+          },
+          "explanation": "O urânio, especialmente o isótopo urânio-235, é usado como combustível em muitos reatores nucleares."
+        },
+        "ht": {
+          "question": "Ki eleman chimik yo itilize kòm gaz nan anpil santral nikleyè?",
+          "options": {
+            "A": "Silisyòm",
+            "B": "Kalsyòm",
+            "C": "Iranyòm",
+            "D": "Agon"
+          },
+          "explanation": "Yo itilize iranyòm, sitou izotòp iranyòm-235 la, kòm gaz nan anpil reyaktè nikleyè."
+        },
+        "de": {
+          "question": "Welches chemische Element wird in vielen Kernkraftwerken als Brennstoff verwendet?",
+          "options": {
+            "A": "Silizium",
+            "B": "Calcium",
+            "C": "Uran",
+            "D": "Argon"
+          },
+          "explanation": "Uran, insbesondere das Isotop Uran-235, wird in vielen Kernreaktoren als Brennstoff verwendet."
+        },
+        "ar": {
+          "question": "أي عنصر كيميائي يُستخدم وقودًا في العديد من محطات الطاقة النووية؟",
+          "options": {
+            "A": "السيليكون",
+            "B": "الكالسيوم",
+            "C": "اليورانيوم",
+            "D": "الأرجون"
+          },
+          "explanation": "يُستخدم اليورانيوم، وخاصة النظير يورانيوم-235، وقودًا في العديد من المفاعلات النووية."
+        },
+        "zh-CN": {
+          "question": "许多核电站使用哪种化学元素作为燃料？",
+          "options": {
+            "A": "硅",
+            "B": "钙",
+            "C": "铀",
+            "D": "氩"
+          },
+          "explanation": "铀，特别是铀-235同位素，被用作许多核反应堆的燃料。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-016",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on les colonnes verticales du tableau périodique ?",
+          "options": {
+            "A": "Périodes",
+            "B": "Niveaux",
+            "C": "Couches",
+            "D": "Groupes"
+          },
+          "explanation": "Les colonnes verticales sont appelées groupes ou familles chimiques."
+        },
+        "en": {
+          "question": "What are the vertical columns of the periodic table called?",
+          "options": {
+            "A": "Periods",
+            "B": "Levels",
+            "C": "Shells",
+            "D": "Groups"
+          },
+          "explanation": "The vertical columns are called groups or chemical families."
+        },
+        "es": {
+          "question": "¿Cómo se llaman las columnas verticales de la tabla periódica?",
+          "options": {
+            "A": "Períodos",
+            "B": "Niveles",
+            "C": "Capas",
+            "D": "Grupos"
+          },
+          "explanation": "Las columnas verticales se llaman grupos o familias químicas."
+        },
+        "pt": {
+          "question": "Como são chamadas as colunas verticais da tabela periódica?",
+          "options": {
+            "A": "Períodos",
+            "B": "Níveis",
+            "C": "Camadas",
+            "D": "Grupos"
+          },
+          "explanation": "As colunas verticais são chamadas de grupos ou famílias químicas."
+        },
+        "ht": {
+          "question": "Ki jan yo rele kolòn vètikal nan tablo peryodik la?",
+          "options": {
+            "A": "Peryòd",
+            "B": "Nivo",
+            "C": "Kouch",
+            "D": "Gwoup"
+          },
+          "explanation": "Yo rele kolòn vètikal yo gwoup oswa fanmi chimik."
+        },
+        "de": {
+          "question": "Wie nennt man die senkrechten Spalten im Periodensystem?",
+          "options": {
+            "A": "Perioden",
+            "B": "Ebenen",
+            "C": "Schalen",
+            "D": "Gruppen"
+          },
+          "explanation": "Die senkrechten Spalten heißen Gruppen oder chemische Familien."
+        },
+        "ar": {
+          "question": "ماذا تُسمّى الأعمدة الرأسية في الجدول الدوري؟",
+          "options": {
+            "A": "الدورات",
+            "B": "المستويات",
+            "C": "الطبقات",
+            "D": "المجموعات"
+          },
+          "explanation": "تُسمّى الأعمدة الرأسية مجموعات أو عائلات كيميائية."
+        },
+        "zh-CN": {
+          "question": "元素周期表中的竖列叫什么？",
+          "options": {
+            "A": "周期",
+            "B": "能级",
+            "C": "电子层",
+            "D": "族"
+          },
+          "explanation": "元素周期表中的竖列称为族，也称化学元素家族。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-017",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel élément chimique est le plus abondant dans la croûte terrestre en masse ?",
+          "options": {
+            "A": "Fer",
+            "B": "Oxygène",
+            "C": "Silicium",
+            "D": "Aluminium"
+          },
+          "explanation": "L'oxygène est l'élément le plus abondant de la croûte terrestre en masse."
+        },
+        "en": {
+          "question": "Which chemical element is the most abundant by mass in Earth's crust?",
+          "options": {
+            "A": "Iron",
+            "B": "Oxygen",
+            "C": "Silicon",
+            "D": "Aluminium"
+          },
+          "explanation": "Oxygen is the most abundant element by mass in Earth's crust."
+        },
+        "es": {
+          "question": "¿Qué elemento químico es el más abundante en masa en la corteza terrestre?",
+          "options": {
+            "A": "Hierro",
+            "B": "Oxígeno",
+            "C": "Silicio",
+            "D": "Aluminio"
+          },
+          "explanation": "El oxígeno es el elemento más abundante en masa en la corteza terrestre."
+        },
+        "pt": {
+          "question": "Qual elemento químico é o mais abundante em massa na crosta terrestre?",
+          "options": {
+            "A": "Ferro",
+            "B": "Oxigênio",
+            "C": "Silício",
+            "D": "Alumínio"
+          },
+          "explanation": "O oxigênio é o elemento mais abundante em massa na crosta terrestre."
+        },
+        "ht": {
+          "question": "Ki eleman chimik ki pi abondan nan kwout Latè a selon mas li?",
+          "options": {
+            "A": "Fè",
+            "B": "Oksijèn",
+            "C": "Silisyòm",
+            "D": "Aliminyòm"
+          },
+          "explanation": "Oksijèn se eleman ki pi abondan nan kwout Latè a lè nou konsidere mas."
+        },
+        "de": {
+          "question": "Welches chemische Element ist nach Masse am häufigsten in der Erdkruste vorhanden?",
+          "options": {
+            "A": "Eisen",
+            "B": "Sauerstoff",
+            "C": "Silizium",
+            "D": "Aluminium"
+          },
+          "explanation": "Sauerstoff ist das nach Masse häufigste Element in der Erdkruste."
+        },
+        "ar": {
+          "question": "ما العنصر الكيميائي الأكثر وفرة من حيث الكتلة في القشرة الأرضية؟",
+          "options": {
+            "A": "الحديد",
+            "B": "الأكسجين",
+            "C": "السيليكون",
+            "D": "الألومنيوم"
+          },
+          "explanation": "الأكسجين هو العنصر الأكثر وفرة من حيث الكتلة في القشرة الأرضية."
+        },
+        "zh-CN": {
+          "question": "按质量计算，地壳中含量最多的化学元素是什么？",
+          "options": {
+            "A": "铁",
+            "B": "氧",
+            "C": "硅",
+            "D": "铝"
+          },
+          "explanation": "氧是地壳中按质量计算含量最多的元素。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-018",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel élément chimique est couramment utilisé dans la fabrication des puces électroniques ?",
+          "options": {
+            "A": "Silicium",
+            "B": "Soufre",
+            "C": "Brome",
+            "D": "Hélium"
+          },
+          "explanation": "Le silicium est un matériau semi-conducteur essentiel à la fabrication de nombreuses puces électroniques."
+        },
+        "en": {
+          "question": "Which chemical element is commonly used to manufacture electronic chips?",
+          "options": {
+            "A": "Silicon",
+            "B": "Sulfur",
+            "C": "Bromine",
+            "D": "Helium"
+          },
+          "explanation": "Silicon is a semiconductor material essential to the manufacture of many electronic chips."
+        },
+        "es": {
+          "question": "¿Qué elemento químico se utiliza habitualmente para fabricar chips electrónicos?",
+          "options": {
+            "A": "Silicio",
+            "B": "Azufre",
+            "C": "Bromo",
+            "D": "Helio"
+          },
+          "explanation": "El silicio es un material semiconductor esencial para fabricar muchos chips electrónicos."
+        },
+        "pt": {
+          "question": "Qual elemento químico é comumente usado na fabricação de chips eletrônicos?",
+          "options": {
+            "A": "Silício",
+            "B": "Enxofre",
+            "C": "Bromo",
+            "D": "Hélio"
+          },
+          "explanation": "O silício é um material semicondutor essencial para fabricar muitos chips eletrônicos."
+        },
+        "ht": {
+          "question": "Ki eleman chimik yo itilize souvan pou fabrike ti chip elektwonik?",
+          "options": {
+            "A": "Silisyòm",
+            "B": "Souf",
+            "C": "Bwòm",
+            "D": "Elyòm"
+          },
+          "explanation": "Silisyòm se yon materyèl semi-kondiktè ki enpòtan anpil pou fabrike anpil chip elektwonik."
+        },
+        "de": {
+          "question": "Welches chemische Element wird häufig zur Herstellung elektronischer Chips verwendet?",
+          "options": {
+            "A": "Silizium",
+            "B": "Schwefel",
+            "C": "Brom",
+            "D": "Helium"
+          },
+          "explanation": "Silizium ist ein Halbleitermaterial, das für die Herstellung vieler elektronischer Chips unverzichtbar ist."
+        },
+        "ar": {
+          "question": "أي عنصر كيميائي يُستخدم عادةً في صناعة الرقائق الإلكترونية؟",
+          "options": {
+            "A": "السيليكون",
+            "B": "الكبريت",
+            "C": "البروم",
+            "D": "الهيليوم"
+          },
+          "explanation": "السيليكون مادة شبه موصلة أساسية في تصنيع العديد من الرقائق الإلكترونية."
+        },
+        "zh-CN": {
+          "question": "制造电子芯片通常使用哪种化学元素？",
+          "options": {
+            "A": "硅",
+            "B": "硫",
+            "C": "溴",
+            "D": "氦"
+          },
+          "explanation": "硅是一种半导体材料，是制造许多电子芯片的重要原料。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-019",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel élément chimique porte le symbole K ?",
+          "options": {
+            "A": "Krypton",
+            "B": "Calcium",
+            "C": "Potassium",
+            "D": "Cobalt"
+          },
+          "explanation": "K est le symbole du potassium, dont le nom vient du latin kalium."
+        },
+        "en": {
+          "question": "Which chemical element has the symbol K?",
+          "options": {
+            "A": "Krypton",
+            "B": "Calcium",
+            "C": "Potassium",
+            "D": "Cobalt"
+          },
+          "explanation": "K is the symbol for potassium, whose name comes from the Latin kalium."
+        },
+        "es": {
+          "question": "¿Qué elemento químico tiene el símbolo K?",
+          "options": {
+            "A": "Criptón",
+            "B": "Calcio",
+            "C": "Potasio",
+            "D": "Cobalto"
+          },
+          "explanation": "K es el símbolo del potasio, cuyo nombre procede del latín kalium."
+        },
+        "pt": {
+          "question": "Qual elemento químico possui o símbolo K?",
+          "options": {
+            "A": "Criptônio",
+            "B": "Cálcio",
+            "C": "Potássio",
+            "D": "Cobalto"
+          },
+          "explanation": "K é o símbolo do potássio, cujo nome vem do latim kalium."
+        },
+        "ht": {
+          "question": "Ki eleman chimik ki gen senbòl K?",
+          "options": {
+            "A": "Kripton",
+            "B": "Kalsyòm",
+            "C": "Potasyòm",
+            "D": "Kobalt"
+          },
+          "explanation": "K se senbòl potasyòm; non li soti nan mo laten kalium."
+        },
+        "de": {
+          "question": "Welches chemische Element hat das Symbol K?",
+          "options": {
+            "A": "Krypton",
+            "B": "Calcium",
+            "C": "Kalium",
+            "D": "Cobalt"
+          },
+          "explanation": "K ist das Symbol für Kalium, dessen Name vom lateinischen Wort kalium stammt."
+        },
+        "ar": {
+          "question": "أي عنصر كيميائي يحمل الرمز K؟",
+          "options": {
+            "A": "الكريبتون",
+            "B": "الكالسيوم",
+            "C": "البوتاسيوم",
+            "D": "الكوبالت"
+          },
+          "explanation": "K هو رمز البوتاسيوم، واسمه مشتق من الكلمة اللاتينية kalium."
+        },
+        "zh-CN": {
+          "question": "哪种化学元素的符号是K？",
+          "options": {
+            "A": "氪",
+            "B": "钙",
+            "C": "钾",
+            "D": "钴"
+          },
+          "explanation": "K是钾的化学符号，其名称来源于拉丁语kalium。"
+        }
+      }
+    },
+    {
+      "id": "SCI-006-020",
+      "categoryId": "science",
+      "seriesId": "SCI-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique a contribué à la découverte du polonium et du radium ?",
+          "options": {
+            "A": "Isaac Newton",
+            "B": "Albert Einstein",
+            "C": "Dmitri Mendeleïev",
+            "D": "Marie Curie"
+          },
+          "explanation": "Marie Curie, avec Pierre Curie, a découvert le polonium et le radium en 1898."
+        },
+        "en": {
+          "question": "Which scientist contributed to the discovery of polonium and radium?",
+          "options": {
+            "A": "Isaac Newton",
+            "B": "Albert Einstein",
+            "C": "Dmitri Mendeleev",
+            "D": "Marie Curie"
+          },
+          "explanation": "Marie Curie, together with Pierre Curie, discovered polonium and radium in 1898."
+        },
+        "es": {
+          "question": "¿Qué científica contribuyó al descubrimiento del polonio y el radio?",
+          "options": {
+            "A": "Isaac Newton",
+            "B": "Albert Einstein",
+            "C": "Dmitri Mendeléyev",
+            "D": "Marie Curie"
+          },
+          "explanation": "Marie Curie, junto con Pierre Curie, descubrió el polonio y el radio en 1898."
+        },
+        "pt": {
+          "question": "Qual cientista contribuiu para a descoberta do polônio e do rádio?",
+          "options": {
+            "A": "Isaac Newton",
+            "B": "Albert Einstein",
+            "C": "Dmitri Mendeleev",
+            "D": "Marie Curie"
+          },
+          "explanation": "Marie Curie, junto com Pierre Curie, descobriu o polônio e o rádio em 1898."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te patisipe nan dekouvèt polonyòm ak radyòm?",
+          "options": {
+            "A": "Isaac Newton",
+            "B": "Albert Einstein",
+            "C": "Dmitri Mendeleïev",
+            "D": "Marie Curie"
+          },
+          "explanation": "Marie Curie ak Pierre Curie te dekouvri polonyòm ak radyòm an 1898."
+        },
+        "de": {
+          "question": "Welche Wissenschaftlerin war an der Entdeckung von Polonium und Radium beteiligt?",
+          "options": {
+            "A": "Isaac Newton",
+            "B": "Albert Einstein",
+            "C": "Dmitri Mendelejew",
+            "D": "Marie Curie"
+          },
+          "explanation": "Marie Curie entdeckte gemeinsam mit Pierre Curie im Jahr 1898 Polonium und Radium."
+        },
+        "ar": {
+          "question": "أي عالمة ساهمت في اكتشاف البولونيوم والراديوم؟",
+          "options": {
+            "A": "إسحاق نيوتن",
+            "B": "ألبرت أينشتاين",
+            "C": "ديمتري مندليف",
+            "D": "ماري كوري"
+          },
+          "explanation": "اكتشفت ماري كوري، بالتعاون مع بيير كوري، البولونيوم والراديوم عام 1898."
+        },
+        "zh-CN": {
+          "question": "哪位科学家参与发现了钋和镭？",
+          "options": {
+            "A": "艾萨克·牛顿",
+            "B": "阿尔伯特·爱因斯坦",
+            "C": "德米特里·门捷列夫",
+            "D": "玛丽·居里"
+          },
+          "explanation": "玛丽·居里与皮埃尔·居里于1898年发现了钋和镭。"
+        }
+      }
+    }
+  ]
+}

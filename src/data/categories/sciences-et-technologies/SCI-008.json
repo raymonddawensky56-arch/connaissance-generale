@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-008",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-008-001",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qu'est-ce que l'énergie ?",
+          "options": {
+            "A": "Une forme de matière",
+            "B": "La capacité de produire un changement ou un travail",
+            "C": "Une unité de longueur",
+            "D": "Une substance chimique"
+          },
+          "explanation": "L'énergie est la capacité d'un système à produire un changement ou à effectuer un travail."
+        },
+        "en": {
+          "question": "What is energy?",
+          "options": {
+            "A": "A form of matter",
+            "B": "The ability to produce change or do work",
+            "C": "A unit of length",
+            "D": "A chemical substance"
+          },
+          "explanation": "Energy is the ability of a system to produce change or do work."
+        },
+        "es": {
+          "question": "¿Qué es la energía?",
+          "options": {
+            "A": "Una forma de materia",
+            "B": "La capacidad de producir cambios o realizar trabajo",
+            "C": "Una unidad de longitud",
+            "D": "Una sustancia química"
+          },
+          "explanation": "La energía es la capacidad de un sistema para producir cambios o realizar trabajo."
+        },
+        "pt": {
+          "question": "O que é energia?",
+          "options": {
+            "A": "Uma forma de matéria",
+            "B": "A capacidade de produzir mudanças ou realizar trabalho",
+            "C": "Uma unidade de comprimento",
+            "D": "Uma substância química"
+          },
+          "explanation": "A energia é a capacidade de um sistema produzir mudanças ou realizar trabalho."
+        },
+        "ht": {
+          "question": "Kisa enèji ye?",
+          "options": {
+            "A": "Yon fòm matyè",
+            "B": "Kapasite pou pwodui chanjman oswa fè travay",
+            "C": "Yon inite longè",
+            "D": "Yon sibstans chimik"
+          },
+          "explanation": "Enèji se kapasite yon sistèm genyen pou pwodui chanjman oswa fè travay."
+        },
+        "de": {
+          "question": "Was ist Energie?",
+          "options": {
+            "A": "Eine Form von Materie",
+            "B": "Die Fähigkeit, Veränderungen hervorzurufen oder Arbeit zu verrichten",
+            "C": "Eine Längeneinheit",
+            "D": "Ein chemischer Stoff"
+          },
+          "explanation": "Energie ist die Fähigkeit eines Systems, Veränderungen hervorzurufen oder Arbeit zu verrichten."
+        },
+        "ar": {
+          "question": "ما الطاقة؟",
+          "options": {
+            "A": "شكل من أشكال المادة",
+            "B": "القدرة على إحداث تغيير أو إنجاز شغل",
+            "C": "وحدة طول",
+            "D": "مادة كيميائية"
+          },
+          "explanation": "الطاقة هي قدرة النظام على إحداث تغيير أو إنجاز شغل."
+        },
+        "zh-CN": {
+          "question": "什么是能量？",
+          "options": {
+            "A": "一种物质形态",
+            "B": "产生变化或做功的能力",
+            "C": "长度单位",
+            "D": "一种化学物质"
+          },
+          "explanation": "能量是一个系统产生变化或做功的能力。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-002",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle forme d'énergie est associée au mouvement d'un objet ?",
+          "options": {
+            "A": "L'énergie nucléaire",
+            "B": "L'énergie chimique",
+            "C": "L'énergie lumineuse",
+            "D": "L'énergie cinétique"
+          },
+          "explanation": "L'énergie cinétique est l'énergie qu'un objet possède en raison de son mouvement."
+        },
+        "en": {
+          "question": "Which form of energy is associated with the motion of an object?",
+          "options": {
+            "A": "Nuclear energy",
+            "B": "Chemical energy",
+            "C": "Light energy",
+            "D": "Kinetic energy"
+          },
+          "explanation": "Kinetic energy is the energy an object has because of its motion."
+        },
+        "es": {
+          "question": "¿Qué forma de energía está relacionada con el movimiento de un objeto?",
+          "options": {
+            "A": "Energía nuclear",
+            "B": "Energía química",
+            "C": "Energía luminosa",
+            "D": "Energía cinética"
+          },
+          "explanation": "La energía cinética es la energía que posee un objeto debido a su movimiento."
+        },
+        "pt": {
+          "question": "Que forma de energia está associada ao movimento de um objeto?",
+          "options": {
+            "A": "Energia nuclear",
+            "B": "Energia química",
+            "C": "Energia luminosa",
+            "D": "Energia cinética"
+          },
+          "explanation": "A energia cinética é a energia que um objeto possui devido ao seu movimento."
+        },
+        "ht": {
+          "question": "Ki fòm enèji ki gen rapò ak mouvman yon objè?",
+          "options": {
+            "A": "Enèji nikleyè",
+            "B": "Enèji chimik",
+            "C": "Enèji limyè",
+            "D": "Enèji sinetik"
+          },
+          "explanation": "Enèji sinetik se enèji yon objè genyen akoz mouvman li."
+        },
+        "de": {
+          "question": "Welche Energieform hängt mit der Bewegung eines Körpers zusammen?",
+          "options": {
+            "A": "Kernenergie",
+            "B": "Chemische Energie",
+            "C": "Lichtenergie",
+            "D": "Kinetische Energie"
+          },
+          "explanation": "Kinetische Energie ist die Energie, die ein Körper aufgrund seiner Bewegung besitzt."
+        },
+        "ar": {
+          "question": "ما شكل الطاقة المرتبط بحركة جسم؟",
+          "options": {
+            "A": "الطاقة النووية",
+            "B": "الطاقة الكيميائية",
+            "C": "الطاقة الضوئية",
+            "D": "الطاقة الحركية"
+          },
+          "explanation": "الطاقة الحركية هي الطاقة التي يمتلكها الجسم بسبب حركته."
+        },
+        "zh-CN": {
+          "question": "哪种能量与物体的运动有关？",
+          "options": {
+            "A": "核能",
+            "B": "化学能",
+            "C": "光能",
+            "D": "动能"
+          },
+          "explanation": "动能是物体由于运动而具有的能量。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-003",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on l'énergie liée à la position ou à la configuration d'un objet ?",
+          "options": {
+            "A": "L'énergie potentielle",
+            "B": "L'énergie sonore",
+            "C": "L'énergie électrique",
+            "D": "L'énergie lumineuse"
+          },
+          "explanation": "L'énergie potentielle dépend notamment de la position ou de la configuration d'un objet."
+        },
+        "en": {
+          "question": "What is the energy related to an object's position or configuration called?",
+          "options": {
+            "A": "Potential energy",
+            "B": "Sound energy",
+            "C": "Electrical energy",
+            "D": "Light energy"
+          },
+          "explanation": "Potential energy depends, among other things, on an object's position or configuration."
+        },
+        "es": {
+          "question": "¿Cómo se llama la energía relacionada con la posición o configuración de un objeto?",
+          "options": {
+            "A": "Energía potencial",
+            "B": "Energía sonora",
+            "C": "Energía eléctrica",
+            "D": "Energía luminosa"
+          },
+          "explanation": "La energía potencial depende, entre otras cosas, de la posición o configuración de un objeto."
+        },
+        "pt": {
+          "question": "Como se chama a energia relacionada com a posição ou configuração de um objeto?",
+          "options": {
+            "A": "Energia potencial",
+            "B": "Energia sonora",
+            "C": "Energia elétrica",
+            "D": "Energia luminosa"
+          },
+          "explanation": "A energia potencial depende, entre outros fatores, da posição ou configuração de um objeto."
+        },
+        "ht": {
+          "question": "Ki non enèji ki depann de pozisyon oswa konfigirasyon yon objè?",
+          "options": {
+            "A": "Enèji potansyèl",
+            "B": "Enèji son",
+            "C": "Enèji elektrik",
+            "D": "Enèji limyè"
+          },
+          "explanation": "Enèji potansyèl depann, pami lòt bagay, de pozisyon oswa konfigirasyon yon objè."
+        },
+        "de": {
+          "question": "Wie nennt man die Energie, die mit der Position oder Anordnung eines Körpers verbunden ist?",
+          "options": {
+            "A": "Potenzielle Energie",
+            "B": "Schallenergie",
+            "C": "Elektrische Energie",
+            "D": "Lichtenergie"
+          },
+          "explanation": "Potenzielle Energie hängt unter anderem von der Position oder Anordnung eines Körpers ab."
+        },
+        "ar": {
+          "question": "ما اسم الطاقة المرتبطة بموضع الجسم أو وضعه؟",
+          "options": {
+            "A": "طاقة الوضع",
+            "B": "الطاقة الصوتية",
+            "C": "الطاقة الكهربائية",
+            "D": "الطاقة الضوئية"
+          },
+          "explanation": "تعتمد طاقة الوضع، من بين أمور أخرى، على موضع الجسم أو وضعه."
+        },
+        "zh-CN": {
+          "question": "与物体的位置或构型有关的能量叫什么？",
+          "options": {
+            "A": "势能",
+            "B": "声能",
+            "C": "电能",
+            "D": "光能"
+          },
+          "explanation": "势能在一定程度上取决于物体的位置或构型。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-004",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la principale source d'énergie naturelle de la Terre ?",
+          "options": {
+            "A": "La Lune",
+            "B": "Les océans",
+            "C": "Le Soleil",
+            "D": "Les volcans"
+          },
+          "explanation": "Le Soleil fournit la majeure partie de l'énergie qui alimente les phénomènes naturels à la surface de la Terre."
+        },
+        "en": {
+          "question": "What is Earth's main natural energy source?",
+          "options": {
+            "A": "The Moon",
+            "B": "The oceans",
+            "C": "The Sun",
+            "D": "Volcanoes"
+          },
+          "explanation": "The Sun provides most of the energy that drives natural processes at Earth's surface."
+        },
+        "es": {
+          "question": "¿Cuál es la principal fuente natural de energía de la Tierra?",
+          "options": {
+            "A": "La Luna",
+            "B": "Los océanos",
+            "C": "El Sol",
+            "D": "Los volcanes"
+          },
+          "explanation": "El Sol proporciona la mayor parte de la energía que impulsa los procesos naturales en la superficie terrestre."
+        },
+        "pt": {
+          "question": "Qual é a principal fonte natural de energia da Terra?",
+          "options": {
+            "A": "A Lua",
+            "B": "Os oceanos",
+            "C": "O Sol",
+            "D": "Os vulcões"
+          },
+          "explanation": "O Sol fornece a maior parte da energia que impulsiona os processos naturais na superfície terrestre."
+        },
+        "ht": {
+          "question": "Ki pi gwo sous enèji natirèl Latè?",
+          "options": {
+            "A": "Lalin nan",
+            "B": "Oseyan yo",
+            "C": "Solèy la",
+            "D": "Volkan yo"
+          },
+          "explanation": "Solèy la bay pi fò nan enèji ki fè anpil pwosesis natirèl sou sifas Latè fèt."
+        },
+        "de": {
+          "question": "Was ist die wichtigste natürliche Energiequelle der Erde?",
+          "options": {
+            "A": "Der Mond",
+            "B": "Die Ozeane",
+            "C": "Die Sonne",
+            "D": "Die Vulkane"
+          },
+          "explanation": "Die Sonne liefert den größten Teil der Energie, die natürliche Prozesse an der Erdoberfläche antreibt."
+        },
+        "ar": {
+          "question": "ما المصدر الطبيعي الرئيسي للطاقة على الأرض؟",
+          "options": {
+            "A": "القمر",
+            "B": "المحيطات",
+            "C": "الشمس",
+            "D": "البراكين"
+          },
+          "explanation": "توفر الشمس معظم الطاقة التي تحرك العمليات الطبيعية على سطح الأرض."
+        },
+        "zh-CN": {
+          "question": "地球最主要的自然能源来源是什么？",
+          "options": {
+            "A": "月球",
+            "B": "海洋",
+            "C": "太阳",
+            "D": "火山"
+          },
+          "explanation": "太阳提供了地球表面大多数自然过程所需的能量。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-005",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle forme d'énergie est transportée par la lumière ?",
+          "options": {
+            "A": "L'énergie mécanique",
+            "B": "L'énergie lumineuse",
+            "C": "L'énergie chimique",
+            "D": "L'énergie nucléaire"
+          },
+          "explanation": "La lumière transporte de l'énergie sous forme de rayonnement électromagnétique."
+        },
+        "en": {
+          "question": "Which form of energy is carried by light?",
+          "options": {
+            "A": "Mechanical energy",
+            "B": "Light energy",
+            "C": "Chemical energy",
+            "D": "Nuclear energy"
+          },
+          "explanation": "Light carries energy in the form of electromagnetic radiation."
+        },
+        "es": {
+          "question": "¿Qué forma de energía transporta la luz?",
+          "options": {
+            "A": "Energía mecánica",
+            "B": "Energía luminosa",
+            "C": "Energía química",
+            "D": "Energía nuclear"
+          },
+          "explanation": "La luz transporta energía en forma de radiación electromagnética."
+        },
+        "pt": {
+          "question": "Que forma de energia é transportada pela luz?",
+          "options": {
+            "A": "Energia mecânica",
+            "B": "Energia luminosa",
+            "C": "Energia química",
+            "D": "Energia nuclear"
+          },
+          "explanation": "A luz transporta energia sob a forma de radiação eletromagnética."
+        },
+        "ht": {
+          "question": "Ki fòm enèji limyè a pote?",
+          "options": {
+            "A": "Enèji mekanik",
+            "B": "Enèji limyè",
+            "C": "Enèji chimik",
+            "D": "Enèji nikleyè"
+          },
+          "explanation": "Limyè pote enèji sou fòm radyasyon elektwomayetik."
+        },
+        "de": {
+          "question": "Welche Energieform wird durch Licht übertragen?",
+          "options": {
+            "A": "Mechanische Energie",
+            "B": "Lichtenergie",
+            "C": "Chemische Energie",
+            "D": "Kernenergie"
+          },
+          "explanation": "Licht transportiert Energie in Form elektromagnetischer Strahlung."
+        },
+        "ar": {
+          "question": "ما شكل الطاقة الذي ينقله الضوء؟",
+          "options": {
+            "A": "الطاقة الميكانيكية",
+            "B": "الطاقة الضوئية",
+            "C": "الطاقة الكيميائية",
+            "D": "الطاقة النووية"
+          },
+          "explanation": "ينقل الضوء الطاقة على شكل إشعاع كهرومغناطيسي."
+        },
+        "zh-CN": {
+          "question": "光传递的是哪种形式的能量？",
+          "options": {
+            "A": "机械能",
+            "B": "光能",
+            "C": "化学能",
+            "D": "核能"
+          },
+          "explanation": "光以电磁辐射的形式传递能量。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-006",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle forme d'énergie est associée à la température d'un corps ?",
+          "options": {
+            "A": "L'énergie sonore",
+            "B": "L'énergie électrique",
+            "C": "L'énergie nucléaire",
+            "D": "L'énergie thermique"
+          },
+          "explanation": "L'énergie thermique est liée à l'agitation microscopique des particules qui composent la matière."
+        },
+        "en": {
+          "question": "Which form of energy is associated with the temperature of a body?",
+          "options": {
+            "A": "Sound energy",
+            "B": "Electrical energy",
+            "C": "Nuclear energy",
+            "D": "Thermal energy"
+          },
+          "explanation": "Thermal energy is related to the microscopic motion of the particles that make up matter."
+        },
+        "es": {
+          "question": "¿Qué forma de energía está relacionada con la temperatura de un cuerpo?",
+          "options": {
+            "A": "Energía sonora",
+            "B": "Energía eléctrica",
+            "C": "Energía nuclear",
+            "D": "Energía térmica"
+          },
+          "explanation": "La energía térmica está relacionada con el movimiento microscópico de las partículas que forman la materia."
+        },
+        "pt": {
+          "question": "Que forma de energia está associada à temperatura de um corpo?",
+          "options": {
+            "A": "Energia sonora",
+            "B": "Energia elétrica",
+            "C": "Energia nuclear",
+            "D": "Energia térmica"
+          },
+          "explanation": "A energia térmica está relacionada com o movimento microscópico das partículas que constituem a matéria."
+        },
+        "ht": {
+          "question": "Ki fòm enèji ki gen rapò ak tanperati yon kò?",
+          "options": {
+            "A": "Enèji son",
+            "B": "Enèji elektrik",
+            "C": "Enèji nikleyè",
+            "D": "Enèji tèmik"
+          },
+          "explanation": "Enèji tèmik gen rapò ak mouvman mikwoskopik patikil ki fòme matyè a."
+        },
+        "de": {
+          "question": "Welche Energieform hängt mit der Temperatur eines Körpers zusammen?",
+          "options": {
+            "A": "Schallenergie",
+            "B": "Elektrische Energie",
+            "C": "Kernenergie",
+            "D": "Thermische Energie"
+          },
+          "explanation": "Thermische Energie hängt mit der mikroskopischen Bewegung der Teilchen zusammen, aus denen Materie besteht."
+        },
+        "ar": {
+          "question": "ما شكل الطاقة المرتبط بدرجة حرارة جسم؟",
+          "options": {
+            "A": "الطاقة الصوتية",
+            "B": "الطاقة الكهربائية",
+            "C": "الطاقة النووية",
+            "D": "الطاقة الحرارية"
+          },
+          "explanation": "ترتبط الطاقة الحرارية بالحركة المجهرية للجسيمات التي تتكون منها المادة."
+        },
+        "zh-CN": {
+          "question": "哪种能量与物体的温度有关？",
+          "options": {
+            "A": "声能",
+            "B": "电能",
+            "C": "核能",
+            "D": "热能"
+          },
+          "explanation": "热能与构成物质的粒子的微观运动有关。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-007",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Dans quel objet trouve-t-on de l'énergie chimique stockée ?",
+          "options": {
+            "A": "Une pile",
+            "B": "Un miroir",
+            "C": "Une pierre ordinaire",
+            "D": "Une lentille"
+          },
+          "explanation": "Une pile stocke de l'énergie chimique qu'elle transforme en énergie électrique lorsqu'elle fonctionne."
+        },
+        "en": {
+          "question": "In which object is chemical energy stored?",
+          "options": {
+            "A": "A battery",
+            "B": "A mirror",
+            "C": "An ordinary stone",
+            "D": "A lens"
+          },
+          "explanation": "A battery stores chemical energy and converts it into electrical energy when operating."
+        },
+        "es": {
+          "question": "¿En qué objeto se almacena energía química?",
+          "options": {
+            "A": "Una pila",
+            "B": "Un espejo",
+            "C": "Una piedra común",
+            "D": "Una lente"
+          },
+          "explanation": "Una pila almacena energía química y la transforma en energía eléctrica cuando funciona."
+        },
+        "pt": {
+          "question": "Em qual objeto existe energia química armazenada?",
+          "options": {
+            "A": "Uma pilha",
+            "B": "Um espelho",
+            "C": "Uma pedra comum",
+            "D": "Uma lente"
+          },
+          "explanation": "Uma pilha armazena energia química e transforma-a em energia elétrica durante o funcionamento."
+        },
+        "ht": {
+          "question": "Nan ki objè ki gen enèji chimik ki estoke?",
+          "options": {
+            "A": "Yon pil",
+            "B": "Yon glas",
+            "C": "Yon wòch òdinè",
+            "D": "Yon lantiy"
+          },
+          "explanation": "Yon pil estoke enèji chimik epi li transfòme l an enèji elektrik lè l ap fonksyone."
+        },
+        "de": {
+          "question": "In welchem Gegenstand ist chemische Energie gespeichert?",
+          "options": {
+            "A": "In einer Batterie",
+            "B": "In einem Spiegel",
+            "C": "In einem gewöhnlichen Stein",
+            "D": "In einer Linse"
+          },
+          "explanation": "Eine Batterie speichert chemische Energie und wandelt sie beim Betrieb in elektrische Energie um."
+        },
+        "ar": {
+          "question": "في أي جسم تُخزَّن الطاقة الكيميائية؟",
+          "options": {
+            "A": "البطارية",
+            "B": "المرآة",
+            "C": "حجر عادي",
+            "D": "العدسة"
+          },
+          "explanation": "تخزن البطارية الطاقة الكيميائية وتحولها إلى طاقة كهربائية أثناء عملها."
+        },
+        "zh-CN": {
+          "question": "哪种物品储存着化学能？",
+          "options": {
+            "A": "电池",
+            "B": "镜子",
+            "C": "普通石头",
+            "D": "透镜"
+          },
+          "explanation": "电池储存化学能，并在工作时将其转化为电能。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-008",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle énergie est transportée par les vibrations qui se propagent dans un milieu ?",
+          "options": {
+            "A": "L'énergie nucléaire",
+            "B": "L'énergie chimique",
+            "C": "L'énergie sonore",
+            "D": "L'énergie gravitationnelle"
+          },
+          "explanation": "Le son est une onde mécanique qui transporte de l'énergie à travers un milieu matériel."
+        },
+        "en": {
+          "question": "Which type of energy is carried by vibrations traveling through a medium?",
+          "options": {
+            "A": "Nuclear energy",
+            "B": "Chemical energy",
+            "C": "Sound energy",
+            "D": "Gravitational energy"
+          },
+          "explanation": "Sound is a mechanical wave that carries energy through a material medium."
+        },
+        "es": {
+          "question": "¿Qué tipo de energía transportan las vibraciones que se propagan por un medio?",
+          "options": {
+            "A": "Energía nuclear",
+            "B": "Energía química",
+            "C": "Energía sonora",
+            "D": "Energía gravitatoria"
+          },
+          "explanation": "El sonido es una onda mecánica que transporta energía a través de un medio material."
+        },
+        "pt": {
+          "question": "Que tipo de energia é transportada pelas vibrações que se propagam num meio?",
+          "options": {
+            "A": "Energia nuclear",
+            "B": "Energia química",
+            "C": "Energia sonora",
+            "D": "Energia gravitacional"
+          },
+          "explanation": "O som é uma onda mecânica que transporta energia através de um meio material."
+        },
+        "ht": {
+          "question": "Ki kalite enèji vibrasyon ki pwopaje nan yon mwayen pote?",
+          "options": {
+            "A": "Enèji nikleyè",
+            "B": "Enèji chimik",
+            "C": "Enèji son",
+            "D": "Enèji gravitasyonèl"
+          },
+          "explanation": "Son se yon ond mekanik ki transpòte enèji atravè yon mwayen materyèl."
+        },
+        "de": {
+          "question": "Welche Energie wird durch Schwingungen übertragen, die sich in einem Medium ausbreiten?",
+          "options": {
+            "A": "Kernenergie",
+            "B": "Chemische Energie",
+            "C": "Schallenergie",
+            "D": "Gravitationsenergie"
+          },
+          "explanation": "Schall ist eine mechanische Welle, die Energie durch ein materielles Medium überträgt."
+        },
+        "ar": {
+          "question": "ما نوع الطاقة التي تنقلها الاهتزازات المنتشرة في وسط مادي؟",
+          "options": {
+            "A": "الطاقة النووية",
+            "B": "الطاقة الكيميائية",
+            "C": "الطاقة الصوتية",
+            "D": "طاقة الجاذبية"
+          },
+          "explanation": "الصوت موجة ميكانيكية تنقل الطاقة عبر وسط مادي."
+        },
+        "zh-CN": {
+          "question": "在介质中传播的振动传递哪种能量？",
+          "options": {
+            "A": "核能",
+            "B": "化学能",
+            "C": "声能",
+            "D": "重力势能"
+          },
+          "explanation": "声音是一种机械波，可以通过物质介质传递能量。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-009",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle forme d'énergie est liée au déplacement des charges électriques ?",
+          "options": {
+            "A": "L'énergie thermique",
+            "B": "L'énergie électrique",
+            "C": "L'énergie sonore",
+            "D": "L'énergie lumineuse"
+          },
+          "explanation": "L'énergie électrique est associée aux charges électriques et à leur déplacement."
+        },
+        "en": {
+          "question": "Which form of energy is related to the movement of electric charges?",
+          "options": {
+            "A": "Thermal energy",
+            "B": "Electrical energy",
+            "C": "Sound energy",
+            "D": "Light energy"
+          },
+          "explanation": "Electrical energy is associated with electric charges and their movement."
+        },
+        "es": {
+          "question": "¿Qué forma de energía está relacionada con el movimiento de cargas eléctricas?",
+          "options": {
+            "A": "Energía térmica",
+            "B": "Energía eléctrica",
+            "C": "Energía sonora",
+            "D": "Energía luminosa"
+          },
+          "explanation": "La energía eléctrica está asociada con las cargas eléctricas y su movimiento."
+        },
+        "pt": {
+          "question": "Que forma de energia está relacionada com o movimento de cargas elétricas?",
+          "options": {
+            "A": "Energia térmica",
+            "B": "Energia elétrica",
+            "C": "Energia sonora",
+            "D": "Energia luminosa"
+          },
+          "explanation": "A energia elétrica está associada às cargas elétricas e ao seu movimento."
+        },
+        "ht": {
+          "question": "Ki fòm enèji ki gen rapò ak deplasman chaj elektrik yo?",
+          "options": {
+            "A": "Enèji tèmik",
+            "B": "Enèji elektrik",
+            "C": "Enèji son",
+            "D": "Enèji limyè"
+          },
+          "explanation": "Enèji elektrik gen rapò ak chaj elektrik yo ak mouvman yo."
+        },
+        "de": {
+          "question": "Welche Energieform hängt mit der Bewegung elektrischer Ladungen zusammen?",
+          "options": {
+            "A": "Thermische Energie",
+            "B": "Elektrische Energie",
+            "C": "Schallenergie",
+            "D": "Lichtenergie"
+          },
+          "explanation": "Elektrische Energie hängt mit elektrischen Ladungen und ihrer Bewegung zusammen."
+        },
+        "ar": {
+          "question": "ما شكل الطاقة المرتبط بحركة الشحنات الكهربائية؟",
+          "options": {
+            "A": "الطاقة الحرارية",
+            "B": "الطاقة الكهربائية",
+            "C": "الطاقة الصوتية",
+            "D": "الطاقة الضوئية"
+          },
+          "explanation": "ترتبط الطاقة الكهربائية بالشحنات الكهربائية وحركتها."
+        },
+        "zh-CN": {
+          "question": "哪种能量与电荷的移动有关？",
+          "options": {
+            "A": "热能",
+            "B": "电能",
+            "C": "声能",
+            "D": "光能"
+          },
+          "explanation": "电能与电荷及其运动有关。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-010",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle énergie est libérée lors de transformations au niveau du noyau atomique ?",
+          "options": {
+            "A": "L'énergie sonore",
+            "B": "L'énergie élastique",
+            "C": "L'énergie lumineuse uniquement",
+            "D": "L'énergie nucléaire"
+          },
+          "explanation": "L'énergie nucléaire est associée aux transformations qui concernent les noyaux des atomes."
+        },
+        "en": {
+          "question": "Which energy is released during transformations in the atomic nucleus?",
+          "options": {
+            "A": "Sound energy",
+            "B": "Elastic energy",
+            "C": "Light energy only",
+            "D": "Nuclear energy"
+          },
+          "explanation": "Nuclear energy is associated with transformations involving atomic nuclei."
+        },
+        "es": {
+          "question": "¿Qué energía se libera durante las transformaciones del núcleo atómico?",
+          "options": {
+            "A": "Energía sonora",
+            "B": "Energía elástica",
+            "C": "Solo energía luminosa",
+            "D": "Energía nuclear"
+          },
+          "explanation": "La energía nuclear está asociada con las transformaciones que afectan a los núcleos atómicos."
+        },
+        "pt": {
+          "question": "Que energia é libertada durante transformações no núcleo atómico?",
+          "options": {
+            "A": "Energia sonora",
+            "B": "Energia elástica",
+            "C": "Apenas energia luminosa",
+            "D": "Energia nuclear"
+          },
+          "explanation": "A energia nuclear está associada às transformações que envolvem os núcleos dos átomos."
+        },
+        "ht": {
+          "question": "Ki enèji ki degaje pandan transfòmasyon nan nwayo atòm nan?",
+          "options": {
+            "A": "Enèji son",
+            "B": "Enèji elastik",
+            "C": "Enèji limyè sèlman",
+            "D": "Enèji nikleyè"
+          },
+          "explanation": "Enèji nikleyè gen rapò ak transfòmasyon ki fèt nan nwayo atòm yo."
+        },
+        "de": {
+          "question": "Welche Energie wird bei Veränderungen im Atomkern freigesetzt?",
+          "options": {
+            "A": "Schallenergie",
+            "B": "Elastische Energie",
+            "C": "Nur Lichtenergie",
+            "D": "Kernenergie"
+          },
+          "explanation": "Kernenergie ist mit Veränderungen verbunden, die Atomkerne betreffen."
+        },
+        "ar": {
+          "question": "ما الطاقة التي تنطلق أثناء التحولات في نواة الذرة؟",
+          "options": {
+            "A": "الطاقة الصوتية",
+            "B": "الطاقة المرنة",
+            "C": "الطاقة الضوئية فقط",
+            "D": "الطاقة النووية"
+          },
+          "explanation": "ترتبط الطاقة النووية بالتحولات التي تحدث في نوى الذرات."
+        },
+        "zh-CN": {
+          "question": "原子核发生变化时释放的是哪种能量？",
+          "options": {
+            "A": "声能",
+            "B": "弹性势能",
+            "C": "仅有光能",
+            "D": "核能"
+          },
+          "explanation": "核能与原子核内部发生的变化有关。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-011",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel principe scientifique affirme que l'énergie ne peut être ni créée ni détruite ?",
+          "options": {
+            "A": "La conservation de l'énergie",
+            "B": "La loi de la gravitation",
+            "C": "La réflexion de la lumière",
+            "D": "La dilatation thermique"
+          },
+          "explanation": "Le principe de conservation indique que l'énergie totale reste constante dans un système isolé, même si elle change de forme."
+        },
+        "en": {
+          "question": "Which scientific principle states that energy cannot be created or destroyed?",
+          "options": {
+            "A": "Conservation of energy",
+            "B": "The law of gravity",
+            "C": "Reflection of light",
+            "D": "Thermal expansion"
+          },
+          "explanation": "The conservation principle states that total energy remains constant in an isolated system, even when it changes form."
+        },
+        "es": {
+          "question": "¿Qué principio científico afirma que la energía no se crea ni se destruye?",
+          "options": {
+            "A": "Conservación de la energía",
+            "B": "Ley de la gravedad",
+            "C": "Reflexión de la luz",
+            "D": "Dilatación térmica"
+          },
+          "explanation": "El principio de conservación establece que la energía total permanece constante en un sistema aislado, aunque cambie de forma."
+        },
+        "pt": {
+          "question": "Que princípio científico afirma que a energia não pode ser criada nem destruída?",
+          "options": {
+            "A": "Conservação da energia",
+            "B": "Lei da gravidade",
+            "C": "Reflexão da luz",
+            "D": "Dilatação térmica"
+          },
+          "explanation": "O princípio da conservação afirma que a energia total permanece constante num sistema isolado, mesmo quando muda de forma."
+        },
+        "ht": {
+          "question": "Ki prensip syantifik ki di enèji pa ka ni kreye ni detwi?",
+          "options": {
+            "A": "Konsèvasyon enèji",
+            "B": "Lwa gravite",
+            "C": "Refleksyon limyè",
+            "D": "Ekspansyon tèmik"
+          },
+          "explanation": "Prensip konsèvasyon an di enèji total la rete menm jan nan yon sistèm izole, menm lè fòm li chanje."
+        },
+        "de": {
+          "question": "Welches wissenschaftliche Prinzip besagt, dass Energie weder erzeugt noch vernichtet werden kann?",
+          "options": {
+            "A": "Energieerhaltung",
+            "B": "Gravitationsgesetz",
+            "C": "Lichtreflexion",
+            "D": "Wärmeausdehnung"
+          },
+          "explanation": "Der Energieerhaltungssatz besagt, dass die Gesamtenergie in einem abgeschlossenen System konstant bleibt, auch wenn sie ihre Form ändert."
+        },
+        "ar": {
+          "question": "ما المبدأ العلمي الذي ينص على أن الطاقة لا تُخلق ولا تُفنى؟",
+          "options": {
+            "A": "مبدأ حفظ الطاقة",
+            "B": "قانون الجاذبية",
+            "C": "انعكاس الضوء",
+            "D": "التمدد الحراري"
+          },
+          "explanation": "ينص مبدأ حفظ الطاقة على أن الطاقة الكلية تبقى ثابتة في نظام معزول حتى عندما يتغير شكلها."
+        },
+        "zh-CN": {
+          "question": "哪项科学原理指出能量既不能被创造，也不能被消灭？",
+          "options": {
+            "A": "能量守恒定律",
+            "B": "万有引力定律",
+            "C": "光的反射",
+            "D": "热膨胀"
+          },
+          "explanation": "能量守恒原理指出，在孤立系统中，总能量保持不变，即使能量形式发生改变。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-012",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle énergie possède un ressort comprimé ou étiré ?",
+          "options": {
+            "A": "L'énergie sonore",
+            "B": "L'énergie nucléaire",
+            "C": "L'énergie potentielle élastique",
+            "D": "L'énergie lumineuse"
+          },
+          "explanation": "Un ressort déformé stocke de l'énergie potentielle élastique."
+        },
+        "en": {
+          "question": "What type of energy does a compressed or stretched spring have?",
+          "options": {
+            "A": "Sound energy",
+            "B": "Nuclear energy",
+            "C": "Elastic potential energy",
+            "D": "Light energy"
+          },
+          "explanation": "A deformed spring stores elastic potential energy."
+        },
+        "es": {
+          "question": "¿Qué tipo de energía tiene un resorte comprimido o estirado?",
+          "options": {
+            "A": "Energía sonora",
+            "B": "Energía nuclear",
+            "C": "Energía potencial elástica",
+            "D": "Energía luminosa"
+          },
+          "explanation": "Un resorte deformado almacena energía potencial elástica."
+        },
+        "pt": {
+          "question": "Que tipo de energia possui uma mola comprimida ou esticada?",
+          "options": {
+            "A": "Energia sonora",
+            "B": "Energia nuclear",
+            "C": "Energia potencial elástica",
+            "D": "Energia luminosa"
+          },
+          "explanation": "Uma mola deformada armazena energia potencial elástica."
+        },
+        "ht": {
+          "question": "Ki kalite enèji yon ressort konprese oswa lonje genyen?",
+          "options": {
+            "A": "Enèji son",
+            "B": "Enèji nikleyè",
+            "C": "Enèji potansyèl elastik",
+            "D": "Enèji limyè"
+          },
+          "explanation": "Yon ressort ki defòme estoke enèji potansyèl elastik."
+        },
+        "de": {
+          "question": "Welche Energie besitzt eine zusammengedrückte oder gedehnte Feder?",
+          "options": {
+            "A": "Schallenergie",
+            "B": "Kernenergie",
+            "C": "Elastische potenzielle Energie",
+            "D": "Lichtenergie"
+          },
+          "explanation": "Eine verformte Feder speichert elastische potenzielle Energie."
+        },
+        "ar": {
+          "question": "ما نوع الطاقة التي يمتلكها نابض مضغوط أو مشدود؟",
+          "options": {
+            "A": "الطاقة الصوتية",
+            "B": "الطاقة النووية",
+            "C": "طاقة الوضع المرونية",
+            "D": "الطاقة الضوئية"
+          },
+          "explanation": "يخزن النابض المشوه طاقة وضع مرونية."
+        },
+        "zh-CN": {
+          "question": "被压缩或拉伸的弹簧具有哪种能量？",
+          "options": {
+            "A": "声能",
+            "B": "核能",
+            "C": "弹性势能",
+            "D": "光能"
+          },
+          "explanation": "发生形变的弹簧储存着弹性势能。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-013",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel appareil transforme directement l'énergie solaire en énergie électrique ?",
+          "options": {
+            "A": "Une turbine à vapeur",
+            "B": "Un panneau photovoltaïque",
+            "C": "Un moteur thermique",
+            "D": "Un haut-parleur"
+          },
+          "explanation": "Un panneau photovoltaïque convertit la lumière du Soleil en électricité grâce à des cellules photovoltaïques."
+        },
+        "en": {
+          "question": "Which device directly converts solar energy into electrical energy?",
+          "options": {
+            "A": "A steam turbine",
+            "B": "A photovoltaic panel",
+            "C": "A heat engine",
+            "D": "A loudspeaker"
+          },
+          "explanation": "A photovoltaic panel converts sunlight into electricity using photovoltaic cells."
+        },
+        "es": {
+          "question": "¿Qué dispositivo transforma directamente la energía solar en energía eléctrica?",
+          "options": {
+            "A": "Una turbina de vapor",
+            "B": "Un panel fotovoltaico",
+            "C": "Un motor térmico",
+            "D": "Un altavoz"
+          },
+          "explanation": "Un panel fotovoltaico convierte la luz solar en electricidad mediante células fotovoltaicas."
+        },
+        "pt": {
+          "question": "Que dispositivo transforma diretamente a energia solar em energia elétrica?",
+          "options": {
+            "A": "Uma turbina a vapor",
+            "B": "Um painel fotovoltaico",
+            "C": "Um motor térmico",
+            "D": "Um alto-falante"
+          },
+          "explanation": "Um painel fotovoltaico converte a luz solar em eletricidade por meio de células fotovoltaicas."
+        },
+        "ht": {
+          "question": "Ki aparèy ki transfòme enèji solèy la dirèkteman an enèji elektrik?",
+          "options": {
+            "A": "Yon turbin vapè",
+            "B": "Yon panèl fotovoltaik",
+            "C": "Yon motè tèmik",
+            "D": "Yon gwoopalè"
+          },
+          "explanation": "Yon panèl fotovoltaik transfòme limyè solèy la an elektrisite grasa selil fotovoltaik yo."
+        },
+        "de": {
+          "question": "Welches Gerät wandelt Sonnenenergie direkt in elektrische Energie um?",
+          "options": {
+            "A": "Eine Dampfturbine",
+            "B": "Ein Photovoltaikmodul",
+            "C": "Ein Wärmemotor",
+            "D": "Ein Lautsprecher"
+          },
+          "explanation": "Ein Photovoltaikmodul wandelt Sonnenlicht mithilfe von Solarzellen in Strom um."
+        },
+        "ar": {
+          "question": "أي جهاز يحول الطاقة الشمسية مباشرة إلى طاقة كهربائية؟",
+          "options": {
+            "A": "توربين بخاري",
+            "B": "لوح كهروضوئي",
+            "C": "محرك حراري",
+            "D": "مكبر صوت"
+          },
+          "explanation": "يحول اللوح الكهروضوئي ضوء الشمس إلى كهرباء باستخدام الخلايا الكهروضوئية."
+        },
+        "zh-CN": {
+          "question": "哪种设备可以直接将太阳能转化为电能？",
+          "options": {
+            "A": "蒸汽涡轮机",
+            "B": "光伏板",
+            "C": "热机",
+            "D": "扬声器"
+          },
+          "explanation": "光伏板通过光伏电池将太阳光转化为电能。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-014",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle énergie est principalement utilisée par une éolienne pour produire de l'électricité ?",
+          "options": {
+            "A": "L'énergie géothermique",
+            "B": "L'énergie chimique",
+            "C": "L'énergie nucléaire",
+            "D": "L'énergie cinétique du vent"
+          },
+          "explanation": "Le vent met les pales en mouvement. L'éolienne transforme cette énergie mécanique en énergie électrique."
+        },
+        "en": {
+          "question": "Which energy does a wind turbine mainly use to generate electricity?",
+          "options": {
+            "A": "Geothermal energy",
+            "B": "Chemical energy",
+            "C": "Nuclear energy",
+            "D": "The kinetic energy of wind"
+          },
+          "explanation": "Wind moves the blades. The turbine converts this mechanical energy into electrical energy."
+        },
+        "es": {
+          "question": "¿Qué energía utiliza principalmente un aerogenerador para producir electricidad?",
+          "options": {
+            "A": "Energía geotérmica",
+            "B": "Energía química",
+            "C": "Energía nuclear",
+            "D": "Energía cinética del viento"
+          },
+          "explanation": "El viento mueve las palas. El aerogenerador transforma esa energía mecánica en energía eléctrica."
+        },
+        "pt": {
+          "question": "Que energia um aerogerador utiliza principalmente para produzir eletricidade?",
+          "options": {
+            "A": "Energia geotérmica",
+            "B": "Energia química",
+            "C": "Energia nuclear",
+            "D": "Energia cinética do vento"
+          },
+          "explanation": "O vento movimenta as pás. O aerogerador transforma essa energia mecânica em energia elétrica."
+        },
+        "ht": {
+          "question": "Ki enèji yon turbin van itilize sitou pou pwodui elektrisite?",
+          "options": {
+            "A": "Enèji jewotèmik",
+            "B": "Enèji chimik",
+            "C": "Enèji nikleyè",
+            "D": "Enèji sinetik van an"
+          },
+          "explanation": "Van an fè lam yo deplase. Turbin nan transfòme enèji mekanik sa a an enèji elektrik."
+        },
+        "de": {
+          "question": "Welche Energie nutzt eine Windkraftanlage hauptsächlich zur Stromerzeugung?",
+          "options": {
+            "A": "Geothermische Energie",
+            "B": "Chemische Energie",
+            "C": "Kernenergie",
+            "D": "Kinetische Energie des Windes"
+          },
+          "explanation": "Der Wind bewegt die Rotorblätter. Die Anlage wandelt diese mechanische Energie in elektrische Energie um."
+        },
+        "ar": {
+          "question": "ما الطاقة التي تستخدمها توربينات الرياح أساسًا لإنتاج الكهرباء؟",
+          "options": {
+            "A": "الطاقة الحرارية الأرضية",
+            "B": "الطاقة الكيميائية",
+            "C": "الطاقة النووية",
+            "D": "الطاقة الحركية للرياح"
+          },
+          "explanation": "تحرك الرياح الشفرات، ثم تحول التوربينات هذه الطاقة الميكانيكية إلى طاقة كهربائية."
+        },
+        "zh-CN": {
+          "question": "风力发电机主要利用哪种能量发电？",
+          "options": {
+            "A": "地热能",
+            "B": "化学能",
+            "C": "核能",
+            "D": "风的动能"
+          },
+          "explanation": "风推动叶片转动，风力发电机再将这种机械能转化为电能。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-015",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on l'énergie provenant de la chaleur interne de la Terre ?",
+          "options": {
+            "A": "L'énergie géothermique",
+            "B": "L'énergie solaire",
+            "C": "L'énergie éolienne",
+            "D": "L'énergie marémotrice"
+          },
+          "explanation": "L'énergie géothermique utilise la chaleur naturellement présente à l'intérieur de la Terre."
+        },
+        "en": {
+          "question": "What is the energy from Earth's internal heat called?",
+          "options": {
+            "A": "Geothermal energy",
+            "B": "Solar energy",
+            "C": "Wind energy",
+            "D": "Tidal energy"
+          },
+          "explanation": "Geothermal energy uses the heat naturally present inside the Earth."
+        },
+        "es": {
+          "question": "¿Cómo se llama la energía procedente del calor interno de la Tierra?",
+          "options": {
+            "A": "Energía geotérmica",
+            "B": "Energía solar",
+            "C": "Energía eólica",
+            "D": "Energía mareomotriz"
+          },
+          "explanation": "La energía geotérmica aprovecha el calor que existe naturalmente en el interior de la Tierra."
+        },
+        "pt": {
+          "question": "Como se chama a energia proveniente do calor interno da Terra?",
+          "options": {
+            "A": "Energia geotérmica",
+            "B": "Energia solar",
+            "C": "Energia eólica",
+            "D": "Energia das marés"
+          },
+          "explanation": "A energia geotérmica utiliza o calor naturalmente presente no interior da Terra."
+        },
+        "ht": {
+          "question": "Ki non enèji ki soti nan chalè ki anndan Latè?",
+          "options": {
+            "A": "Enèji jewotèmik",
+            "B": "Enèji solè",
+            "C": "Enèji van",
+            "D": "Enèji mare"
+          },
+          "explanation": "Enèji jewotèmik sèvi ak chalè ki natirèlman prezan anndan Latè."
+        },
+        "de": {
+          "question": "Wie nennt man die Energie aus der inneren Wärme der Erde?",
+          "options": {
+            "A": "Geothermische Energie",
+            "B": "Solarenergie",
+            "C": "Windenergie",
+            "D": "Gezeitenenergie"
+          },
+          "explanation": "Geothermische Energie nutzt die natürlich im Erdinneren vorhandene Wärme."
+        },
+        "ar": {
+          "question": "ما اسم الطاقة الناتجة عن الحرارة الداخلية للأرض؟",
+          "options": {
+            "A": "الطاقة الحرارية الأرضية",
+            "B": "الطاقة الشمسية",
+            "C": "طاقة الرياح",
+            "D": "طاقة المد والجزر"
+          },
+          "explanation": "تستخدم الطاقة الحرارية الأرضية الحرارة الموجودة طبيعيًا داخل الأرض."
+        },
+        "zh-CN": {
+          "question": "来自地球内部热量的能源叫什么？",
+          "options": {
+            "A": "地热能",
+            "B": "太阳能",
+            "C": "风能",
+            "D": "潮汐能"
+          },
+          "explanation": "地热能利用地球内部自然存在的热量。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-016",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle transformation d'énergie se produit principalement dans une ampoule allumée ?",
+          "options": {
+            "A": "L'énergie sonore devient nucléaire",
+            "B": "L'énergie mécanique devient chimique",
+            "C": "L'énergie électrique devient lumineuse et thermique",
+            "D": "L'énergie solaire devient sonore"
+          },
+          "explanation": "Une ampoule transforme l'énergie électrique en lumière et en chaleur."
+        },
+        "en": {
+          "question": "Which energy transformation mainly occurs in a switched-on light bulb?",
+          "options": {
+            "A": "Sound energy becomes nuclear energy",
+            "B": "Mechanical energy becomes chemical energy",
+            "C": "Electrical energy becomes light and thermal energy",
+            "D": "Solar energy becomes sound energy"
+          },
+          "explanation": "A light bulb converts electrical energy into light and heat."
+        },
+        "es": {
+          "question": "¿Qué transformación de energía ocurre principalmente en una bombilla encendida?",
+          "options": {
+            "A": "La energía sonora se convierte en nuclear",
+            "B": "La energía mecánica se convierte en química",
+            "C": "La energía eléctrica se convierte en luminosa y térmica",
+            "D": "La energía solar se convierte en sonora"
+          },
+          "explanation": "Una bombilla transforma la energía eléctrica en luz y calor."
+        },
+        "pt": {
+          "question": "Que transformação de energia ocorre principalmente numa lâmpada acesa?",
+          "options": {
+            "A": "A energia sonora transforma-se em nuclear",
+            "B": "A energia mecânica transforma-se em química",
+            "C": "A energia elétrica transforma-se em luminosa e térmica",
+            "D": "A energia solar transforma-se em sonora"
+          },
+          "explanation": "Uma lâmpada transforma a energia elétrica em luz e calor."
+        },
+        "ht": {
+          "question": "Ki transfòmasyon enèji ki fèt sitou nan yon anpoul ki limen?",
+          "options": {
+            "A": "Enèji son vin enèji nikleyè",
+            "B": "Enèji mekanik vin enèji chimik",
+            "C": "Enèji elektrik vin enèji limyè ak enèji tèmik",
+            "D": "Enèji solè vin enèji son"
+          },
+          "explanation": "Yon anpoul transfòme enèji elektrik an limyè ak chalè."
+        },
+        "de": {
+          "question": "Welche Energieumwandlung findet hauptsächlich in einer eingeschalteten Glühlampe statt?",
+          "options": {
+            "A": "Schallenergie wird zu Kernenergie",
+            "B": "Mechanische Energie wird zu chemischer Energie",
+            "C": "Elektrische Energie wird zu Licht- und Wärmeenergie",
+            "D": "Solarenergie wird zu Schallenergie"
+          },
+          "explanation": "Eine Lampe wandelt elektrische Energie in Licht und Wärme um."
+        },
+        "ar": {
+          "question": "ما التحول الأساسي للطاقة الذي يحدث في مصباح مضاء؟",
+          "options": {
+            "A": "تتحول الطاقة الصوتية إلى نووية",
+            "B": "تتحول الطاقة الميكانيكية إلى كيميائية",
+            "C": "تتحول الطاقة الكهربائية إلى ضوئية وحرارية",
+            "D": "تتحول الطاقة الشمسية إلى صوتية"
+          },
+          "explanation": "يحول المصباح الطاقة الكهربائية إلى ضوء وحرارة."
+        },
+        "zh-CN": {
+          "question": "点亮的灯泡主要发生哪种能量转换？",
+          "options": {
+            "A": "声能转化为核能",
+            "B": "机械能转化为化学能",
+            "C": "电能转化为光能和热能",
+            "D": "太阳能转化为声能"
+          },
+          "explanation": "灯泡将电能转化为光能和热能。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-017",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle unité du Système international mesure l'énergie ?",
+          "options": {
+            "A": "Le watt",
+            "B": "Le joule",
+            "C": "Le volt",
+            "D": "Le mètre"
+          },
+          "explanation": "Le joule, symbole J, est l'unité officielle de mesure de l'énergie dans le Système international."
+        },
+        "en": {
+          "question": "Which International System unit measures energy?",
+          "options": {
+            "A": "Watt",
+            "B": "Joule",
+            "C": "Volt",
+            "D": "Meter"
+          },
+          "explanation": "The joule, symbol J, is the official energy unit in the International System."
+        },
+        "es": {
+          "question": "¿Qué unidad del Sistema Internacional mide la energía?",
+          "options": {
+            "A": "Vatio",
+            "B": "Julio",
+            "C": "Voltio",
+            "D": "Metro"
+          },
+          "explanation": "El julio, cuyo símbolo es J, es la unidad oficial de energía del Sistema Internacional."
+        },
+        "pt": {
+          "question": "Que unidade do Sistema Internacional mede a energia?",
+          "options": {
+            "A": "Watt",
+            "B": "Joule",
+            "C": "Volt",
+            "D": "Metro"
+          },
+          "explanation": "O joule, cujo símbolo é J, é a unidade oficial de energia do Sistema Internacional."
+        },
+        "ht": {
+          "question": "Ki inite Sistèm Entènasyonal la itilize pou mezire enèji?",
+          "options": {
+            "A": "Watt",
+            "B": "Joul",
+            "C": "Volt",
+            "D": "Mèt"
+          },
+          "explanation": "Joul la, ki gen senbòl J, se inite ofisyèl pou mezire enèji nan Sistèm Entènasyonal la."
+        },
+        "de": {
+          "question": "Welche Einheit des Internationalen Einheitensystems misst Energie?",
+          "options": {
+            "A": "Watt",
+            "B": "Joule",
+            "C": "Volt",
+            "D": "Meter"
+          },
+          "explanation": "Das Joule mit dem Symbol J ist die offizielle Energieeinheit im Internationalen Einheitensystem."
+        },
+        "ar": {
+          "question": "ما وحدة النظام الدولي المستخدمة لقياس الطاقة؟",
+          "options": {
+            "A": "الواط",
+            "B": "الجول",
+            "C": "الفولت",
+            "D": "المتر"
+          },
+          "explanation": "الجول، ورمزه J، هو وحدة قياس الطاقة الرسمية في النظام الدولي."
+        },
+        "zh-CN": {
+          "question": "国际单位制中用于测量能量的单位是什么？",
+          "options": {
+            "A": "瓦特",
+            "B": "焦耳",
+            "C": "伏特",
+            "D": "米"
+          },
+          "explanation": "焦耳，符号为 J，是国际单位制中的能量单位。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-018",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Que représente la puissance en physique ?",
+          "options": {
+            "A": "La quantité de matière",
+            "B": "La température d'un objet",
+            "C": "La distance parcourue",
+            "D": "L'énergie transférée ou le travail effectué par unité de temps"
+          },
+          "explanation": "La puissance mesure la rapidité avec laquelle un transfert d'énergie ou un travail est réalisé."
+        },
+        "en": {
+          "question": "What does power represent in physics?",
+          "options": {
+            "A": "The amount of matter",
+            "B": "The temperature of an object",
+            "C": "The distance traveled",
+            "D": "Energy transferred or work done per unit of time"
+          },
+          "explanation": "Power measures how quickly energy is transferred or work is done."
+        },
+        "es": {
+          "question": "¿Qué representa la potencia en física?",
+          "options": {
+            "A": "La cantidad de materia",
+            "B": "La temperatura de un objeto",
+            "C": "La distancia recorrida",
+            "D": "La energía transferida o el trabajo realizado por unidad de tiempo"
+          },
+          "explanation": "La potencia mide la rapidez con la que se transfiere energía o se realiza un trabajo."
+        },
+        "pt": {
+          "question": "O que representa a potência na física?",
+          "options": {
+            "A": "A quantidade de matéria",
+            "B": "A temperatura de um objeto",
+            "C": "A distância percorrida",
+            "D": "A energia transferida ou o trabalho realizado por unidade de tempo"
+          },
+          "explanation": "A potência mede a rapidez com que a energia é transferida ou o trabalho é realizado."
+        },
+        "ht": {
+          "question": "Kisa puisans reprezante nan fizik?",
+          "options": {
+            "A": "Kantite matyè",
+            "B": "Tanperati yon objè",
+            "C": "Distans yo fè",
+            "D": "Enèji ki transfere oswa travay ki fèt nan yon inite tan"
+          },
+          "explanation": "Puisans mezire vitès yon transfè enèji oswa yon travay fèt."
+        },
+        "de": {
+          "question": "Was beschreibt die Leistung in der Physik?",
+          "options": {
+            "A": "Die Menge an Materie",
+            "B": "Die Temperatur eines Körpers",
+            "C": "Die zurückgelegte Entfernung",
+            "D": "Die pro Zeiteinheit übertragene Energie oder verrichtete Arbeit"
+          },
+          "explanation": "Die Leistung gibt an, wie schnell Energie übertragen oder Arbeit verrichtet wird."
+        },
+        "ar": {
+          "question": "ماذا تمثل القدرة في الفيزياء؟",
+          "options": {
+            "A": "كمية المادة",
+            "B": "درجة حرارة جسم",
+            "C": "المسافة المقطوعة",
+            "D": "الطاقة المنقولة أو الشغل المنجز في وحدة الزمن"
+          },
+          "explanation": "تقيس القدرة مدى سرعة نقل الطاقة أو إنجاز الشغل."
+        },
+        "zh-CN": {
+          "question": "物理学中的功率表示什么？",
+          "options": {
+            "A": "物质的数量",
+            "B": "物体的温度",
+            "C": "经过的距离",
+            "D": "单位时间内传递的能量或完成的功"
+          },
+          "explanation": "功率表示能量传递或做功的快慢。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-019",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle source d'énergie est considérée comme renouvelable ?",
+          "options": {
+            "A": "L'énergie éolienne",
+            "B": "Le charbon",
+            "C": "Le pétrole",
+            "D": "Le gaz naturel"
+          },
+          "explanation": "Le vent se renouvelle naturellement et constitue une source d'énergie renouvelable."
+        },
+        "en": {
+          "question": "Which energy source is considered renewable?",
+          "options": {
+            "A": "Wind energy",
+            "B": "Coal",
+            "C": "Oil",
+            "D": "Natural gas"
+          },
+          "explanation": "Wind is naturally replenished and is a renewable energy source."
+        },
+        "es": {
+          "question": "¿Qué fuente de energía se considera renovable?",
+          "options": {
+            "A": "Energía eólica",
+            "B": "Carbón",
+            "C": "Petróleo",
+            "D": "Gas natural"
+          },
+          "explanation": "El viento se renueva naturalmente y constituye una fuente de energía renovable."
+        },
+        "pt": {
+          "question": "Que fonte de energia é considerada renovável?",
+          "options": {
+            "A": "Energia eólica",
+            "B": "Carvão",
+            "C": "Petróleo",
+            "D": "Gás natural"
+          },
+          "explanation": "O vento é naturalmente renovado e constitui uma fonte de energia renovável."
+        },
+        "ht": {
+          "question": "Ki sous enèji yo konsidere kòm renouvlab?",
+          "options": {
+            "A": "Enèji van",
+            "B": "Chabon",
+            "C": "Petwòl",
+            "D": "Gaz natirèl"
+          },
+          "explanation": "Van an renouvle natirèlman, se poutèt sa li se yon sous enèji renouvlab."
+        },
+        "de": {
+          "question": "Welche Energiequelle gilt als erneuerbar?",
+          "options": {
+            "A": "Windenergie",
+            "B": "Kohle",
+            "C": "Erdöl",
+            "D": "Erdgas"
+          },
+          "explanation": "Wind entsteht auf natürliche Weise immer wieder und ist eine erneuerbare Energiequelle."
+        },
+        "ar": {
+          "question": "أي مصدر للطاقة يُعد متجددًا؟",
+          "options": {
+            "A": "طاقة الرياح",
+            "B": "الفحم",
+            "C": "النفط",
+            "D": "الغاز الطبيعي"
+          },
+          "explanation": "تتجدد الرياح طبيعيًا، ولذلك تُعد مصدرًا للطاقة المتجددة."
+        },
+        "zh-CN": {
+          "question": "哪种能源被认为是可再生能源？",
+          "options": {
+            "A": "风能",
+            "B": "煤炭",
+            "C": "石油",
+            "D": "天然气"
+          },
+          "explanation": "风会自然形成，因此风能是一种可再生能源。"
+        }
+      }
+    },
+    {
+      "id": "SCI-008-020",
+      "categoryId": "science",
+      "seriesId": "SCI-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Que signifie le rendement énergétique d'un appareil ?",
+          "options": {
+            "A": "Sa masse totale",
+            "B": "Sa durée de fabrication",
+            "C": "La proportion d'énergie reçue convertie en énergie utile",
+            "D": "Sa température maximale"
+          },
+          "explanation": "Le rendement énergétique compare l'énergie utile obtenue à l'énergie totale reçue par un appareil."
+        },
+        "en": {
+          "question": "What does the energy efficiency of a device mean?",
+          "options": {
+            "A": "Its total mass",
+            "B": "Its manufacturing time",
+            "C": "The proportion of input energy converted into useful energy",
+            "D": "Its maximum temperature"
+          },
+          "explanation": "Energy efficiency compares the useful energy obtained with the total energy supplied to a device."
+        },
+        "es": {
+          "question": "¿Qué significa el rendimiento energético de un aparato?",
+          "options": {
+            "A": "Su masa total",
+            "B": "Su tiempo de fabricación",
+            "C": "La proporción de energía recibida que se convierte en energía útil",
+            "D": "Su temperatura máxima"
+          },
+          "explanation": "El rendimiento energético compara la energía útil obtenida con la energía total recibida por un aparato."
+        },
+        "pt": {
+          "question": "O que significa o rendimento energético de um aparelho?",
+          "options": {
+            "A": "A sua massa total",
+            "B": "O seu tempo de fabrico",
+            "C": "A proporção da energia recebida que é convertida em energia útil",
+            "D": "A sua temperatura máxima"
+          },
+          "explanation": "O rendimento energético compara a energia útil obtida com a energia total recebida por um aparelho."
+        },
+        "ht": {
+          "question": "Kisa randman enèji yon aparèy vle di?",
+          "options": {
+            "A": "Mas total li",
+            "B": "Tan li pran pou fabrike",
+            "C": "Pati nan enèji li resevwa ki vin tounen enèji itil",
+            "D": "Tanperati maksimòm li"
+          },
+          "explanation": "Randman enèji konpare enèji itil yon aparèy bay ak tout enèji li resevwa."
+        },
+        "de": {
+          "question": "Was bedeutet der energetische Wirkungsgrad eines Geräts?",
+          "options": {
+            "A": "Seine Gesamtmasse",
+            "B": "Seine Herstellungsdauer",
+            "C": "Der Anteil der aufgenommenen Energie, der in nutzbare Energie umgewandelt wird",
+            "D": "Seine Höchsttemperatur"
+          },
+          "explanation": "Der Wirkungsgrad vergleicht die nutzbare Energie mit der gesamten Energie, die ein Gerät aufnimmt."
+        },
+        "ar": {
+          "question": "ماذا تعني الكفاءة الطاقية لجهاز؟",
+          "options": {
+            "A": "كتلته الإجمالية",
+            "B": "مدة تصنيعه",
+            "C": "نسبة الطاقة المستقبلة التي تتحول إلى طاقة مفيدة",
+            "D": "درجة حرارته القصوى"
+          },
+          "explanation": "تقارن الكفاءة الطاقية بين الطاقة المفيدة الناتجة والطاقة الإجمالية التي يستقبلها الجهاز."
+        },
+        "zh-CN": {
+          "question": "设备的能量效率是什么意思？",
+          "options": {
+            "A": "设备的总质量",
+            "B": "设备的制造时间",
+            "C": "输入能量转化为有用能量的比例",
+            "D": "设备的最高温度"
+          },
+          "explanation": "能量效率是设备获得的有用能量与其接收的总能量之间的比较。"
+        }
+      }
+    }
+  ]
+}

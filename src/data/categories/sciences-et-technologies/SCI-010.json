@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-010",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-010-001",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qu'est-ce que la lumière ?",
+          "options": {
+            "A": "Une forme de matière",
+            "B": "Un rayonnement électromagnétique visible par l'œil humain",
+            "C": "Un type de son",
+            "D": "Une forme de gravité"
+          },
+          "explanation": "La lumière visible est un rayonnement électromagnétique que l'œil humain peut détecter."
+        },
+        "en": {
+          "question": "What is light?",
+          "options": {
+            "A": "A form of matter",
+            "B": "Electromagnetic radiation visible to the human eye",
+            "C": "A type of sound",
+            "D": "A form of gravity"
+          },
+          "explanation": "Visible light is electromagnetic radiation that the human eye can detect."
+        },
+        "es": {
+          "question": "¿Qué es la luz?",
+          "options": {
+            "A": "Una forma de materia",
+            "B": "Radiación electromagnética visible para el ojo humano",
+            "C": "Un tipo de sonido",
+            "D": "Una forma de gravedad"
+          },
+          "explanation": "La luz visible es una radiación electromagnética que puede detectar el ojo humano."
+        },
+        "pt": {
+          "question": "O que é a luz?",
+          "options": {
+            "A": "Uma forma de matéria",
+            "B": "Radiação eletromagnética visível ao olho humano",
+            "C": "Um tipo de som",
+            "D": "Uma forma de gravidade"
+          },
+          "explanation": "A luz visível é uma radiação eletromagnética que o olho humano consegue detectar."
+        },
+        "ht": {
+          "question": "Kisa limyè ye?",
+          "options": {
+            "A": "Yon fòm matyè",
+            "B": "Yon radyasyon elektwomayetik je moun ka wè",
+            "C": "Yon kalite son",
+            "D": "Yon fòm gravite"
+          },
+          "explanation": "Limyè vizib la se yon radyasyon elektwomayetik je moun ka detekte."
+        },
+        "de": {
+          "question": "Was ist Licht?",
+          "options": {
+            "A": "Eine Form von Materie",
+            "B": "Elektromagnetische Strahlung, die das menschliche Auge sehen kann",
+            "C": "Eine Art Schall",
+            "D": "Eine Form der Schwerkraft"
+          },
+          "explanation": "Sichtbares Licht ist elektromagnetische Strahlung, die das menschliche Auge wahrnehmen kann."
+        },
+        "ar": {
+          "question": "ما الضوء؟",
+          "options": {
+            "A": "شكل من أشكال المادة",
+            "B": "إشعاع كهرومغناطيسي تستطيع العين البشرية رؤيته",
+            "C": "نوع من الصوت",
+            "D": "شكل من أشكال الجاذبية"
+          },
+          "explanation": "الضوء المرئي هو إشعاع كهرومغناطيسي تستطيع العين البشرية اكتشافه."
+        },
+        "zh-CN": {
+          "question": "什么是光？",
+          "options": {
+            "A": "一种物质形态",
+            "B": "人眼能够看见的电磁辐射",
+            "C": "一种声音",
+            "D": "一种引力形式"
+          },
+          "explanation": "可见光是一种人眼能够感知的电磁辐射。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-002",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Dans quel milieu la lumière se propage-t-elle le plus rapidement ?",
+          "options": {
+            "A": "Dans l'eau",
+            "B": "Dans le verre",
+            "C": "Dans l'air",
+            "D": "Dans le vide"
+          },
+          "explanation": "Dans le vide, la lumière se déplace à environ 300 000 kilomètres par seconde."
+        },
+        "en": {
+          "question": "In which medium does light travel fastest?",
+          "options": {
+            "A": "In water",
+            "B": "In glass",
+            "C": "In air",
+            "D": "In a vacuum"
+          },
+          "explanation": "In a vacuum, light travels at about 300,000 kilometers per second."
+        },
+        "es": {
+          "question": "¿En qué medio viaja la luz más rápido?",
+          "options": {
+            "A": "En el agua",
+            "B": "En el vidrio",
+            "C": "En el aire",
+            "D": "En el vacío"
+          },
+          "explanation": "En el vacío, la luz viaja a unos 300 000 kilómetros por segundo."
+        },
+        "pt": {
+          "question": "Em qual meio a luz se propaga mais rapidamente?",
+          "options": {
+            "A": "Na água",
+            "B": "No vidro",
+            "C": "No ar",
+            "D": "No vácuo"
+          },
+          "explanation": "No vácuo, a luz viaja a aproximadamente 300 mil quilômetros por segundo."
+        },
+        "ht": {
+          "question": "Nan ki anviwònman limyè deplase pi vit?",
+          "options": {
+            "A": "Nan dlo",
+            "B": "Nan vè",
+            "C": "Nan lè",
+            "D": "Nan vid la"
+          },
+          "explanation": "Nan vid la, limyè deplase anviwon 300 000 kilomèt pa segonn."
+        },
+        "de": {
+          "question": "In welchem Medium breitet sich Licht am schnellsten aus?",
+          "options": {
+            "A": "In Wasser",
+            "B": "In Glas",
+            "C": "In Luft",
+            "D": "Im Vakuum"
+          },
+          "explanation": "Im Vakuum bewegt sich Licht mit etwa 300.000 Kilometern pro Sekunde."
+        },
+        "ar": {
+          "question": "في أي وسط ينتقل الضوء بأسرع سرعة؟",
+          "options": {
+            "A": "في الماء",
+            "B": "في الزجاج",
+            "C": "في الهواء",
+            "D": "في الفراغ"
+          },
+          "explanation": "ينتقل الضوء في الفراغ بسرعة تقارب 300 ألف كيلومتر في الثانية."
+        },
+        "zh-CN": {
+          "question": "光在哪种介质中传播得最快？",
+          "options": {
+            "A": "水中",
+            "B": "玻璃中",
+            "C": "空气中",
+            "D": "真空中"
+          },
+          "explanation": "光在真空中的速度约为每秒30万公里。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-003",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on le changement de direction de la lumière lorsqu'elle rencontre une surface réfléchissante ?",
+          "options": {
+            "A": "La réflexion",
+            "B": "La fusion",
+            "C": "La conduction",
+            "D": "La diffusion sonore"
+          },
+          "explanation": "La réflexion se produit lorsque la lumière rebondit sur une surface, comme un miroir."
+        },
+        "en": {
+          "question": "What is the change in direction of light when it meets a reflective surface called?",
+          "options": {
+            "A": "Reflection",
+            "B": "Melting",
+            "C": "Conduction",
+            "D": "Sound diffusion"
+          },
+          "explanation": "Reflection occurs when light bounces off a surface, such as a mirror."
+        },
+        "es": {
+          "question": "¿Cómo se llama el cambio de dirección de la luz cuando encuentra una superficie reflectante?",
+          "options": {
+            "A": "Reflexión",
+            "B": "Fusión",
+            "C": "Conducción",
+            "D": "Difusión sonora"
+          },
+          "explanation": "La reflexión ocurre cuando la luz rebota en una superficie, como un espejo."
+        },
+        "pt": {
+          "question": "Como se chama a mudança de direção da luz ao encontrar uma superfície refletora?",
+          "options": {
+            "A": "Reflexão",
+            "B": "Fusão",
+            "C": "Condução",
+            "D": "Difusão sonora"
+          },
+          "explanation": "A reflexão acontece quando a luz retorna ao encontrar uma superfície, como um espelho."
+        },
+        "ht": {
+          "question": "Kijan yo rele chanjman direksyon limyè lè li rankontre yon sifas ki reflete li?",
+          "options": {
+            "A": "Refleksyon",
+            "B": "Fizyon",
+            "C": "Kondiksyon",
+            "D": "Difizyon son"
+          },
+          "explanation": "Refleksyon fèt lè limyè rebondi sou yon sifas, tankou yon glas."
+        },
+        "de": {
+          "question": "Wie nennt man die Richtungsänderung des Lichts an einer reflektierenden Oberfläche?",
+          "options": {
+            "A": "Reflexion",
+            "B": "Schmelzen",
+            "C": "Wärmeleitung",
+            "D": "Schallausbreitung"
+          },
+          "explanation": "Bei der Reflexion wird Licht von einer Oberfläche zurückgeworfen, beispielsweise von einem Spiegel."
+        },
+        "ar": {
+          "question": "ماذا يُسمّى تغيّر اتجاه الضوء عندما يصطدم بسطح عاكس؟",
+          "options": {
+            "A": "الانعكاس",
+            "B": "الانصهار",
+            "C": "التوصيل",
+            "D": "انتشار الصوت"
+          },
+          "explanation": "يحدث الانعكاس عندما يرتد الضوء عن سطح مثل المرآة."
+        },
+        "zh-CN": {
+          "question": "光遇到反射表面时方向发生改变，这叫什么？",
+          "options": {
+            "A": "反射",
+            "B": "熔化",
+            "C": "传导",
+            "D": "声音扩散"
+          },
+          "explanation": "反射是光从表面反弹回来的现象，例如光照到镜子上。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-004",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel phénomène se produit lorsque la lumière change de direction en passant d'un milieu transparent à un autre ?",
+          "options": {
+            "A": "La combustion",
+            "B": "La condensation",
+            "C": "La réfraction",
+            "D": "La fermentation"
+          },
+          "explanation": "La réfraction est le changement de direction de la lumière lorsqu'elle passe entre deux milieux."
+        },
+        "en": {
+          "question": "What happens when light changes direction as it passes from one transparent medium to another?",
+          "options": {
+            "A": "Combustion",
+            "B": "Condensation",
+            "C": "Refraction",
+            "D": "Fermentation"
+          },
+          "explanation": "Refraction is the change in direction of light as it passes between two media."
+        },
+        "es": {
+          "question": "¿Qué fenómeno ocurre cuando la luz cambia de dirección al pasar de un medio transparente a otro?",
+          "options": {
+            "A": "Combustión",
+            "B": "Condensación",
+            "C": "Refracción",
+            "D": "Fermentación"
+          },
+          "explanation": "La refracción es el cambio de dirección de la luz al pasar entre dos medios."
+        },
+        "pt": {
+          "question": "Que fenômeno ocorre quando a luz muda de direção ao passar de um meio transparente para outro?",
+          "options": {
+            "A": "Combustão",
+            "B": "Condensação",
+            "C": "Refração",
+            "D": "Fermentação"
+          },
+          "explanation": "A refração é a mudança de direção da luz ao passar entre dois meios."
+        },
+        "ht": {
+          "question": "Ki fenomèn ki fèt lè limyè chanje direksyon pandan l ap pase soti nan yon materyèl transparan pou antre nan yon lòt?",
+          "options": {
+            "A": "Konbisyon",
+            "B": "Kondansasyon",
+            "C": "Refraksyon",
+            "D": "Fermentasyon"
+          },
+          "explanation": "Refraksyon se chanjman direksyon limyè lè li pase ant de materyèl diferan."
+        },
+        "de": {
+          "question": "Welches Phänomen tritt auf, wenn Licht beim Übergang zwischen transparenten Medien seine Richtung ändert?",
+          "options": {
+            "A": "Verbrennung",
+            "B": "Kondensation",
+            "C": "Brechung",
+            "D": "Gärung"
+          },
+          "explanation": "Brechung ist die Richtungsänderung des Lichts beim Übergang zwischen zwei Medien."
+        },
+        "ar": {
+          "question": "ما الظاهرة التي تحدث عندما يغيّر الضوء اتجاهه عند انتقاله بين وسطين شفافين؟",
+          "options": {
+            "A": "الاحتراق",
+            "B": "التكاثف",
+            "C": "الانكسار",
+            "D": "التخمّر"
+          },
+          "explanation": "الانكسار هو تغيّر اتجاه الضوء عند انتقاله بين وسطين."
+        },
+        "zh-CN": {
+          "question": "光从一种透明介质进入另一种介质时方向发生改变，这种现象叫什么？",
+          "options": {
+            "A": "燃烧",
+            "B": "凝结",
+            "C": "折射",
+            "D": "发酵"
+          },
+          "explanation": "折射是光在两种介质之间传播时发生的方向改变。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-005",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle couleur résulte de la combinaison de toutes les couleurs du spectre visible dans la lumière ?",
+          "options": {
+            "A": "Le noir",
+            "B": "Le blanc",
+            "C": "Le brun",
+            "D": "Le gris foncé"
+          },
+          "explanation": "La combinaison des différentes couleurs de la lumière visible peut produire une lumière blanche."
+        },
+        "en": {
+          "question": "What color results from combining all colors of the visible spectrum in light?",
+          "options": {
+            "A": "Black",
+            "B": "White",
+            "C": "Brown",
+            "D": "Dark gray"
+          },
+          "explanation": "Combining the different colors of visible light can produce white light."
+        },
+        "es": {
+          "question": "¿Qué color resulta de combinar todos los colores del espectro visible de la luz?",
+          "options": {
+            "A": "Negro",
+            "B": "Blanco",
+            "C": "Marrón",
+            "D": "Gris oscuro"
+          },
+          "explanation": "La combinación de los diferentes colores de la luz visible puede producir luz blanca."
+        },
+        "pt": {
+          "question": "Que cor resulta da combinação de todas as cores do espectro visível da luz?",
+          "options": {
+            "A": "Preto",
+            "B": "Branco",
+            "C": "Marrom",
+            "D": "Cinza-escuro"
+          },
+          "explanation": "A combinação das diferentes cores da luz visível pode produzir luz branca."
+        },
+        "ht": {
+          "question": "Ki koulè ki soti lè tout koulè limyè vizib yo melanje ansanm?",
+          "options": {
+            "A": "Nwa",
+            "B": "Blan",
+            "C": "Mawon",
+            "D": "Gri fonse"
+          },
+          "explanation": "Lè diferan koulè limyè vizib yo konbine, yo ka bay limyè blan."
+        },
+        "de": {
+          "question": "Welche Farbe entsteht durch die Kombination aller Farben des sichtbaren Lichtspektrums?",
+          "options": {
+            "A": "Schwarz",
+            "B": "Weiß",
+            "C": "Braun",
+            "D": "Dunkelgrau"
+          },
+          "explanation": "Die Kombination der verschiedenen Farben des sichtbaren Lichts kann weißes Licht ergeben."
+        },
+        "ar": {
+          "question": "ما اللون الناتج عن جمع جميع ألوان الطيف المرئي للضوء؟",
+          "options": {
+            "A": "الأسود",
+            "B": "الأبيض",
+            "C": "البني",
+            "D": "الرمادي الداكن"
+          },
+          "explanation": "يمكن أن يؤدي جمع ألوان الضوء المرئي المختلفة إلى إنتاج الضوء الأبيض."
+        },
+        "zh-CN": {
+          "question": "将可见光谱中的所有颜色的光组合起来，会产生什么颜色？",
+          "options": {
+            "A": "黑色",
+            "B": "白色",
+            "C": "棕色",
+            "D": "深灰色"
+          },
+          "explanation": "不同颜色的可见光组合起来可以形成白光。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-006",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel instrument permet de séparer la lumière blanche en différentes couleurs ?",
+          "options": {
+            "A": "Un thermomètre",
+            "B": "Un baromètre",
+            "C": "Un microscope",
+            "D": "Un prisme"
+          },
+          "explanation": "Un prisme peut disperser la lumière blanche en différentes couleurs."
+        },
+        "en": {
+          "question": "Which instrument can separate white light into different colors?",
+          "options": {
+            "A": "A thermometer",
+            "B": "A barometer",
+            "C": "A microscope",
+            "D": "A prism"
+          },
+          "explanation": "A prism can disperse white light into different colors."
+        },
+        "es": {
+          "question": "¿Qué instrumento puede separar la luz blanca en diferentes colores?",
+          "options": {
+            "A": "Un termómetro",
+            "B": "Un barómetro",
+            "C": "Un microscopio",
+            "D": "Un prisma"
+          },
+          "explanation": "Un prisma puede dispersar la luz blanca en diferentes colores."
+        },
+        "pt": {
+          "question": "Qual instrumento pode separar a luz branca em diferentes cores?",
+          "options": {
+            "A": "Um termômetro",
+            "B": "Um barômetro",
+            "C": "Um microscópio",
+            "D": "Um prisma"
+          },
+          "explanation": "Um prisma pode dispersar a luz branca em diferentes cores."
+        },
+        "ht": {
+          "question": "Ki enstriman ki kapab separe limyè blan an plizyè koulè?",
+          "options": {
+            "A": "Yon tèmomèt",
+            "B": "Yon bawomèt",
+            "C": "Yon mikwoskòp",
+            "D": "Yon prism"
+          },
+          "explanation": "Yon prism kapab separe limyè blan an plizyè koulè."
+        },
+        "de": {
+          "question": "Welches Instrument kann weißes Licht in verschiedene Farben aufteilen?",
+          "options": {
+            "A": "Ein Thermometer",
+            "B": "Ein Barometer",
+            "C": "Ein Mikroskop",
+            "D": "Ein Prisma"
+          },
+          "explanation": "Ein Prisma kann weißes Licht in verschiedene Farben zerlegen."
+        },
+        "ar": {
+          "question": "ما الأداة التي تستطيع فصل الضوء الأبيض إلى ألوان مختلفة؟",
+          "options": {
+            "A": "مقياس الحرارة",
+            "B": "مقياس الضغط الجوي",
+            "C": "المجهر",
+            "D": "المنشور الزجاجي"
+          },
+          "explanation": "يمكن للمنشور الزجاجي تحليل الضوء الأبيض إلى ألوان مختلفة."
+        },
+        "zh-CN": {
+          "question": "哪种仪器可以将白光分解成不同的颜色？",
+          "options": {
+            "A": "温度计",
+            "B": "气压计",
+            "C": "显微镜",
+            "D": "棱镜"
+          },
+          "explanation": "棱镜可以将白光分散成不同的颜色。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-007",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on une surface qui laisse passer presque toute la lumière et permet de voir clairement à travers ?",
+          "options": {
+            "A": "Transparente",
+            "B": "Opaque",
+            "C": "Métallique",
+            "D": "Magnétique"
+          },
+          "explanation": "Un matériau transparent laisse passer la lumière et permet de distinguer nettement les objets situés derrière lui."
+        },
+        "en": {
+          "question": "What do we call a surface that lets almost all light pass through and allows clear viewing?",
+          "options": {
+            "A": "Transparent",
+            "B": "Opaque",
+            "C": "Metallic",
+            "D": "Magnetic"
+          },
+          "explanation": "A transparent material lets light pass through so objects behind it can be seen clearly."
+        },
+        "es": {
+          "question": "¿Cómo se llama una superficie que deja pasar casi toda la luz y permite ver claramente a través de ella?",
+          "options": {
+            "A": "Transparente",
+            "B": "Opaca",
+            "C": "Metálica",
+            "D": "Magnética"
+          },
+          "explanation": "Un material transparente deja pasar la luz y permite ver claramente los objetos que están detrás."
+        },
+        "pt": {
+          "question": "Como se chama uma superfície que deixa passar quase toda a luz e permite enxergar claramente através dela?",
+          "options": {
+            "A": "Transparente",
+            "B": "Opaca",
+            "C": "Metálica",
+            "D": "Magnética"
+          },
+          "explanation": "Um material transparente deixa a luz passar e permite ver claramente os objetos atrás dele."
+        },
+        "ht": {
+          "question": "Kijan yo rele yon sifas ki kite prèske tout limyè pase epi ki pèmèt moun wè klè atravè li?",
+          "options": {
+            "A": "Transparan",
+            "B": "Opak",
+            "C": "Metalik",
+            "D": "Mayetik"
+          },
+          "explanation": "Yon materyèl transparan kite limyè pase epi li pèmèt moun wè objè ki dèyè li byen klè."
+        },
+        "de": {
+          "question": "Wie nennt man eine Oberfläche, die fast das gesamte Licht durchlässt und klare Sicht ermöglicht?",
+          "options": {
+            "A": "Transparent",
+            "B": "Undurchsichtig",
+            "C": "Metallisch",
+            "D": "Magnetisch"
+          },
+          "explanation": "Ein transparentes Material lässt Licht hindurch, sodass Gegenstände dahinter deutlich sichtbar sind."
+        },
+        "ar": {
+          "question": "كيف نسمّي سطحًا يسمح بمرور معظم الضوء ويتيح الرؤية بوضوح من خلاله؟",
+          "options": {
+            "A": "شفاف",
+            "B": "معتم",
+            "C": "معدني",
+            "D": "مغناطيسي"
+          },
+          "explanation": "تسمح المادة الشفافة بمرور الضوء ورؤية الأجسام الموجودة خلفها بوضوح."
+        },
+        "zh-CN": {
+          "question": "能够让几乎所有光线通过，并使人清楚看见后方物体的表面叫什么？",
+          "options": {
+            "A": "透明的",
+            "B": "不透明的",
+            "C": "金属的",
+            "D": "磁性的"
+          },
+          "explanation": "透明材料允许光线通过，因此能够清楚看到它后面的物体。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-008",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la principale source naturelle de lumière pour la Terre ?",
+          "options": {
+            "A": "La Lune",
+            "B": "Mars",
+            "C": "Le Soleil",
+            "D": "Les océans"
+          },
+          "explanation": "Le Soleil est l'étoile qui fournit à la Terre la majeure partie de sa lumière naturelle."
+        },
+        "en": {
+          "question": "What is Earth's main natural source of light?",
+          "options": {
+            "A": "The Moon",
+            "B": "Mars",
+            "C": "The Sun",
+            "D": "The oceans"
+          },
+          "explanation": "The Sun is the star that provides most of Earth's natural light."
+        },
+        "es": {
+          "question": "¿Cuál es la principal fuente natural de luz de la Tierra?",
+          "options": {
+            "A": "La Luna",
+            "B": "Marte",
+            "C": "El Sol",
+            "D": "Los océanos"
+          },
+          "explanation": "El Sol es la estrella que proporciona la mayor parte de la luz natural de la Tierra."
+        },
+        "pt": {
+          "question": "Qual é a principal fonte natural de luz da Terra?",
+          "options": {
+            "A": "A Lua",
+            "B": "Marte",
+            "C": "O Sol",
+            "D": "Os oceanos"
+          },
+          "explanation": "O Sol é a estrela que fornece a maior parte da luz natural da Terra."
+        },
+        "ht": {
+          "question": "Ki pi gwo sous natirèl limyè pou Latè?",
+          "options": {
+            "A": "Lalin nan",
+            "B": "Mas",
+            "C": "Solèy la",
+            "D": "Oseyan yo"
+          },
+          "explanation": "Solèy la se zetwal ki bay Latè pi fò nan limyè natirèl li."
+        },
+        "de": {
+          "question": "Was ist die wichtigste natürliche Lichtquelle der Erde?",
+          "options": {
+            "A": "Der Mond",
+            "B": "Der Mars",
+            "C": "Die Sonne",
+            "D": "Die Ozeane"
+          },
+          "explanation": "Die Sonne ist der Stern, der der Erde den größten Teil ihres natürlichen Lichts liefert."
+        },
+        "ar": {
+          "question": "ما المصدر الطبيعي الرئيسي للضوء على الأرض؟",
+          "options": {
+            "A": "القمر",
+            "B": "المريخ",
+            "C": "الشمس",
+            "D": "المحيطات"
+          },
+          "explanation": "الشمس هي النجم الذي يوفّر معظم الضوء الطبيعي للأرض."
+        },
+        "zh-CN": {
+          "question": "地球最主要的自然光源是什么？",
+          "options": {
+            "A": "月球",
+            "B": "火星",
+            "C": "太阳",
+            "D": "海洋"
+          },
+          "explanation": "太阳是为地球提供大部分自然光的恒星。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-009",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qu'est-ce qu'une onde sonore ?",
+          "options": {
+            "A": "Une onde lumineuse",
+            "B": "Une vibration qui se propage dans un milieu matériel",
+            "C": "Un rayon de lumière",
+            "D": "Un champ magnétique"
+          },
+          "explanation": "Le son est une onde mécanique produite par des vibrations et qui nécessite un milieu matériel pour se propager."
+        },
+        "en": {
+          "question": "What is a sound wave?",
+          "options": {
+            "A": "A light wave",
+            "B": "A vibration that travels through a material medium",
+            "C": "A beam of light",
+            "D": "A magnetic field"
+          },
+          "explanation": "Sound is a mechanical wave produced by vibrations and requires a material medium to travel."
+        },
+        "es": {
+          "question": "¿Qué es una onda sonora?",
+          "options": {
+            "A": "Una onda luminosa",
+            "B": "Una vibración que se propaga en un medio material",
+            "C": "Un rayo de luz",
+            "D": "Un campo magnético"
+          },
+          "explanation": "El sonido es una onda mecánica producida por vibraciones que necesita un medio material para propagarse."
+        },
+        "pt": {
+          "question": "O que é uma onda sonora?",
+          "options": {
+            "A": "Uma onda luminosa",
+            "B": "Uma vibração que se propaga em um meio material",
+            "C": "Um raio de luz",
+            "D": "Um campo magnético"
+          },
+          "explanation": "O som é uma onda mecânica produzida por vibrações e precisa de um meio material para se propagar."
+        },
+        "ht": {
+          "question": "Kisa yon onn son ye?",
+          "options": {
+            "A": "Yon onn limyè",
+            "B": "Yon vibrasyon ki deplase nan yon materyèl",
+            "C": "Yon reyon limyè",
+            "D": "Yon chan mayetik"
+          },
+          "explanation": "Son se yon onn mekanik vibrasyon pwodui, epi li bezwen yon materyèl pou li deplase."
+        },
+        "de": {
+          "question": "Was ist eine Schallwelle?",
+          "options": {
+            "A": "Eine Lichtwelle",
+            "B": "Eine Schwingung, die sich in einem Stoff ausbreitet",
+            "C": "Ein Lichtstrahl",
+            "D": "Ein Magnetfeld"
+          },
+          "explanation": "Schall ist eine mechanische Welle, die durch Schwingungen entsteht und ein Medium zur Ausbreitung benötigt."
+        },
+        "ar": {
+          "question": "ما الموجة الصوتية؟",
+          "options": {
+            "A": "موجة ضوئية",
+            "B": "اهتزاز ينتشر عبر وسط مادي",
+            "C": "شعاع ضوئي",
+            "D": "مجال مغناطيسي"
+          },
+          "explanation": "الصوت موجة ميكانيكية تنتج عن الاهتزازات وتحتاج إلى وسط مادي للانتشار."
+        },
+        "zh-CN": {
+          "question": "什么是声波？",
+          "options": {
+            "A": "光波",
+            "B": "在物质介质中传播的振动",
+            "C": "光线",
+            "D": "磁场"
+          },
+          "explanation": "声音是一种由振动产生的机械波，需要物质介质才能传播。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-010",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Le son peut-il se propager dans le vide ?",
+          "options": {
+            "A": "Oui, toujours",
+            "B": "Seulement la nuit",
+            "C": "Seulement à haute température",
+            "D": "Non, il a besoin d'un milieu matériel"
+          },
+          "explanation": "Le son a besoin de particules d'un milieu matériel pour transmettre ses vibrations. Le vide ne permet pas cette transmission."
+        },
+        "en": {
+          "question": "Can sound travel through a vacuum?",
+          "options": {
+            "A": "Yes, always",
+            "B": "Only at night",
+            "C": "Only at high temperatures",
+            "D": "No, it needs a material medium"
+          },
+          "explanation": "Sound needs particles in a material medium to transmit vibrations. A vacuum cannot provide this."
+        },
+        "es": {
+          "question": "¿Puede el sonido propagarse en el vacío?",
+          "options": {
+            "A": "Sí, siempre",
+            "B": "Solo de noche",
+            "C": "Solo a altas temperaturas",
+            "D": "No, necesita un medio material"
+          },
+          "explanation": "El sonido necesita partículas de un medio material para transmitir vibraciones. El vacío no permite esa transmisión."
+        },
+        "pt": {
+          "question": "O som pode se propagar no vácuo?",
+          "options": {
+            "A": "Sim, sempre",
+            "B": "Somente à noite",
+            "C": "Somente em altas temperaturas",
+            "D": "Não, precisa de um meio material"
+          },
+          "explanation": "O som precisa de partículas de um meio material para transmitir vibrações. O vácuo não permite essa transmissão."
+        },
+        "ht": {
+          "question": "Èske son ka deplase nan vid la?",
+          "options": {
+            "A": "Wi, tout tan",
+            "B": "Sèlman lannuit",
+            "C": "Sèlman lè tanperati a wo",
+            "D": "Non, li bezwen yon materyèl"
+          },
+          "explanation": "Son bezwen patikil nan yon materyèl pou transmèt vibrasyon. Vid la pa pèmèt sa fèt."
+        },
+        "de": {
+          "question": "Kann sich Schall im Vakuum ausbreiten?",
+          "options": {
+            "A": "Ja, immer",
+            "B": "Nur nachts",
+            "C": "Nur bei hohen Temperaturen",
+            "D": "Nein, er benötigt ein Medium"
+          },
+          "explanation": "Schall benötigt Teilchen in einem Medium, um Schwingungen zu übertragen. Im Vakuum ist das nicht möglich."
+        },
+        "ar": {
+          "question": "هل يستطيع الصوت الانتقال في الفراغ؟",
+          "options": {
+            "A": "نعم، دائمًا",
+            "B": "ليلًا فقط",
+            "C": "عند درجات الحرارة المرتفعة فقط",
+            "D": "لا، فهو يحتاج إلى وسط مادي"
+          },
+          "explanation": "يحتاج الصوت إلى جسيمات في وسط مادي لنقل الاهتزازات، ولا يستطيع الفراغ توفير ذلك."
+        },
+        "zh-CN": {
+          "question": "声音能在真空中传播吗？",
+          "options": {
+            "A": "可以，始终可以",
+            "B": "只能在夜间",
+            "C": "只能在高温下",
+            "D": "不能，声音需要物质介质"
+          },
+          "explanation": "声音需要物质介质中的粒子来传递振动，而真空无法提供这种条件。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-011",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle caractéristique du son détermine principalement s'il est grave ou aigu ?",
+          "options": {
+            "A": "La fréquence",
+            "B": "La couleur",
+            "C": "La masse",
+            "D": "La luminosité"
+          },
+          "explanation": "La hauteur d'un son dépend principalement de sa fréquence : une fréquence élevée donne un son aigu."
+        },
+        "en": {
+          "question": "Which characteristic of sound mainly determines whether it is low-pitched or high-pitched?",
+          "options": {
+            "A": "Frequency",
+            "B": "Color",
+            "C": "Mass",
+            "D": "Brightness"
+          },
+          "explanation": "Pitch mainly depends on frequency: a higher frequency produces a higher-pitched sound."
+        },
+        "es": {
+          "question": "¿Qué característica del sonido determina principalmente si es grave o agudo?",
+          "options": {
+            "A": "La frecuencia",
+            "B": "El color",
+            "C": "La masa",
+            "D": "El brillo"
+          },
+          "explanation": "La altura de un sonido depende principalmente de su frecuencia: una frecuencia alta produce un sonido agudo."
+        },
+        "pt": {
+          "question": "Qual característica do som determina principalmente se ele é grave ou agudo?",
+          "options": {
+            "A": "A frequência",
+            "B": "A cor",
+            "C": "A massa",
+            "D": "O brilho"
+          },
+          "explanation": "A altura do som depende principalmente da frequência: uma frequência alta produz um som agudo."
+        },
+        "ht": {
+          "question": "Ki karakteristik son ki detèmine sitou si son an grav oswa egi?",
+          "options": {
+            "A": "Frekans",
+            "B": "Koulè",
+            "C": "Mas",
+            "D": "Klète"
+          },
+          "explanation": "Wotè yon son depann sitou de frekans li. Yon frekans ki wo bay yon son egi."
+        },
+        "de": {
+          "question": "Welche Eigenschaft des Schalls bestimmt hauptsächlich, ob er tief oder hoch klingt?",
+          "options": {
+            "A": "Die Frequenz",
+            "B": "Die Farbe",
+            "C": "Die Masse",
+            "D": "Die Helligkeit"
+          },
+          "explanation": "Die Tonhöhe hängt hauptsächlich von der Frequenz ab: Eine höhere Frequenz erzeugt einen höheren Ton."
+        },
+        "ar": {
+          "question": "ما الخاصية التي تحدد بشكل أساسي ما إذا كان الصوت غليظًا أم حادًا؟",
+          "options": {
+            "A": "التردد",
+            "B": "اللون",
+            "C": "الكتلة",
+            "D": "السطوع"
+          },
+          "explanation": "تعتمد طبقة الصوت أساسًا على تردده؛ فالتردد الأعلى ينتج صوتًا أكثر حدة."
+        },
+        "zh-CN": {
+          "question": "声音的哪种特性主要决定它是低沉还是尖锐？",
+          "options": {
+            "A": "频率",
+            "B": "颜色",
+            "C": "质量",
+            "D": "亮度"
+          },
+          "explanation": "音调主要取决于频率：频率越高，音调通常越高。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-012",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle caractéristique physique est principalement liée au volume sonore, c'est-à-dire au fait qu'un son soit fort ou faible ?",
+          "options": {
+            "A": "La fréquence",
+            "B": "La longueur d'onde lumineuse",
+            "C": "L'amplitude",
+            "D": "La couleur"
+          },
+          "explanation": "L'amplitude des vibrations est liée à l'intensité sonore : une amplitude plus grande correspond généralement à un son plus fort."
+        },
+        "en": {
+          "question": "Which physical characteristic is mainly related to sound volume, meaning whether a sound is loud or quiet?",
+          "options": {
+            "A": "Frequency",
+            "B": "Light wavelength",
+            "C": "Amplitude",
+            "D": "Color"
+          },
+          "explanation": "Vibration amplitude is related to sound intensity: a greater amplitude generally corresponds to a louder sound."
+        },
+        "es": {
+          "question": "¿Qué característica física está relacionada principalmente con el volumen del sonido?",
+          "options": {
+            "A": "La frecuencia",
+            "B": "La longitud de onda de la luz",
+            "C": "La amplitud",
+            "D": "El color"
+          },
+          "explanation": "La amplitud de las vibraciones está relacionada con la intensidad sonora: una amplitud mayor suele producir un sonido más fuerte."
+        },
+        "pt": {
+          "question": "Qual característica física está principalmente relacionada com o volume do som?",
+          "options": {
+            "A": "A frequência",
+            "B": "O comprimento de onda da luz",
+            "C": "A amplitude",
+            "D": "A cor"
+          },
+          "explanation": "A amplitude das vibrações está relacionada à intensidade sonora: uma amplitude maior geralmente corresponde a um som mais forte."
+        },
+        "ht": {
+          "question": "Ki karakteristik fizik ki gen plis rapò ak fòs oswa feblès yon son?",
+          "options": {
+            "A": "Frekans",
+            "B": "Longè onn limyè",
+            "C": "Anplitid",
+            "D": "Koulè"
+          },
+          "explanation": "Anplitid vibrasyon yo gen rapò ak fòs son an. Anplitid ki pi gwo bay yon son ki jeneralman pi fò."
+        },
+        "de": {
+          "question": "Welche physikalische Eigenschaft hängt hauptsächlich mit der Lautstärke zusammen?",
+          "options": {
+            "A": "Die Frequenz",
+            "B": "Die Lichtwellenlänge",
+            "C": "Die Amplitude",
+            "D": "Die Farbe"
+          },
+          "explanation": "Die Schwingungsamplitude hängt mit der Schallintensität zusammen: Eine größere Amplitude bedeutet normalerweise einen lauteren Ton."
+        },
+        "ar": {
+          "question": "ما الخاصية الفيزيائية المرتبطة أساسًا بعلو الصوت أو انخفاضه؟",
+          "options": {
+            "A": "التردد",
+            "B": "الطول الموجي للضوء",
+            "C": "السعة",
+            "D": "اللون"
+          },
+          "explanation": "ترتبط سعة الاهتزازات بشدة الصوت؛ فالسعة الأكبر تعني عادةً صوتًا أعلى."
+        },
+        "zh-CN": {
+          "question": "哪种物理特性主要与声音的大小有关？",
+          "options": {
+            "A": "频率",
+            "B": "光的波长",
+            "C": "振幅",
+            "D": "颜色"
+          },
+          "explanation": "振动的振幅与声音强度有关：振幅越大，声音通常越响。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-013",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on le retour d'un son après qu'il a rencontré une surface éloignée ?",
+          "options": {
+            "A": "La réfraction",
+            "B": "L'écho",
+            "C": "La dispersion",
+            "D": "La diffraction"
+          },
+          "explanation": "Un écho est un son réfléchi qui revient vers l'auditeur après avoir rencontré une surface."
+        },
+        "en": {
+          "question": "What is the return of a sound after it hits a distant surface called?",
+          "options": {
+            "A": "Refraction",
+            "B": "Echo",
+            "C": "Dispersion",
+            "D": "Diffraction"
+          },
+          "explanation": "An echo is reflected sound that returns to the listener after hitting a surface."
+        },
+        "es": {
+          "question": "¿Cómo se llama el regreso de un sonido después de encontrar una superficie lejana?",
+          "options": {
+            "A": "Refracción",
+            "B": "Eco",
+            "C": "Dispersión",
+            "D": "Difracción"
+          },
+          "explanation": "Un eco es un sonido reflejado que regresa al oyente después de encontrar una superficie."
+        },
+        "pt": {
+          "question": "Como se chama o retorno de um som após encontrar uma superfície distante?",
+          "options": {
+            "A": "Refração",
+            "B": "Eco",
+            "C": "Dispersão",
+            "D": "Difração"
+          },
+          "explanation": "Um eco é um som refletido que retorna ao ouvinte após encontrar uma superfície."
+        },
+        "ht": {
+          "question": "Kijan yo rele son ki retounen apre li fin frape yon sifas ki lwen?",
+          "options": {
+            "A": "Refraksyon",
+            "B": "Eko",
+            "C": "Dispèsyon",
+            "D": "Difraksyon"
+          },
+          "explanation": "Eko se son ki reflete sou yon sifas epi ki retounen rive nan zòrèy moun."
+        },
+        "de": {
+          "question": "Wie nennt man die Rückkehr eines Schalls, nachdem er auf eine entfernte Oberfläche getroffen ist?",
+          "options": {
+            "A": "Brechung",
+            "B": "Echo",
+            "C": "Dispersion",
+            "D": "Beugung"
+          },
+          "explanation": "Ein Echo ist reflektierter Schall, der nach dem Auftreffen auf eine Oberfläche zum Zuhörer zurückkehrt."
+        },
+        "ar": {
+          "question": "ماذا يُسمّى رجوع الصوت بعد اصطدامه بسطح بعيد؟",
+          "options": {
+            "A": "الانكسار",
+            "B": "الصدى",
+            "C": "التشتت",
+            "D": "الحيود"
+          },
+          "explanation": "الصدى هو صوت منعكس يعود إلى المستمع بعد اصطدامه بسطح."
+        },
+        "zh-CN": {
+          "question": "声音遇到远处的表面后返回，这种现象叫什么？",
+          "options": {
+            "A": "折射",
+            "B": "回声",
+            "C": "色散",
+            "D": "衍射"
+          },
+          "explanation": "回声是声音遇到表面反射后返回听者耳中的现象。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-014",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle unité mesure la fréquence d'une onde ?",
+          "options": {
+            "A": "Le kilogramme",
+            "B": "Le mètre",
+            "C": "Le joule",
+            "D": "Le hertz"
+          },
+          "explanation": "Le hertz (Hz) mesure le nombre de cycles ou de vibrations par seconde."
+        },
+        "en": {
+          "question": "Which unit measures the frequency of a wave?",
+          "options": {
+            "A": "Kilogram",
+            "B": "Meter",
+            "C": "Joule",
+            "D": "Hertz"
+          },
+          "explanation": "The hertz (Hz) measures the number of cycles or vibrations per second."
+        },
+        "es": {
+          "question": "¿Qué unidad mide la frecuencia de una onda?",
+          "options": {
+            "A": "Kilogramo",
+            "B": "Metro",
+            "C": "Julio",
+            "D": "Hercio"
+          },
+          "explanation": "El hercio (Hz) mide el número de ciclos o vibraciones por segundo."
+        },
+        "pt": {
+          "question": "Qual unidade mede a frequência de uma onda?",
+          "options": {
+            "A": "Quilograma",
+            "B": "Metro",
+            "C": "Joule",
+            "D": "Hertz"
+          },
+          "explanation": "O hertz (Hz) mede o número de ciclos ou vibrações por segundo."
+        },
+        "ht": {
+          "question": "Ki inite ki mezire frekans yon onn?",
+          "options": {
+            "A": "Kilogram",
+            "B": "Mèt",
+            "C": "Joul",
+            "D": "Hèz"
+          },
+          "explanation": "Hèz (Hz) mezire kantite sik oswa vibrasyon ki fèt nan yon segonn."
+        },
+        "de": {
+          "question": "Welche Einheit misst die Frequenz einer Welle?",
+          "options": {
+            "A": "Kilogramm",
+            "B": "Meter",
+            "C": "Joule",
+            "D": "Hertz"
+          },
+          "explanation": "Hertz (Hz) misst die Anzahl der Schwingungen oder Zyklen pro Sekunde."
+        },
+        "ar": {
+          "question": "ما الوحدة التي تقيس تردد الموجة؟",
+          "options": {
+            "A": "الكيلوغرام",
+            "B": "المتر",
+            "C": "الجول",
+            "D": "الهرتز"
+          },
+          "explanation": "يقيس الهرتز (Hz) عدد الدورات أو الاهتزازات في الثانية."
+        },
+        "zh-CN": {
+          "question": "测量波的频率使用什么单位？",
+          "options": {
+            "A": "千克",
+            "B": "米",
+            "C": "焦耳",
+            "D": "赫兹"
+          },
+          "explanation": "赫兹（Hz）表示每秒发生的周期或振动次数。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-015",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on la distance entre deux crêtes successives d'une onde ?",
+          "options": {
+            "A": "La longueur d'onde",
+            "B": "L'amplitude",
+            "C": "La période sonore",
+            "D": "La vitesse du son"
+          },
+          "explanation": "La longueur d'onde est la distance entre deux points identiques consécutifs d'une onde, comme deux crêtes."
+        },
+        "en": {
+          "question": "What is the distance between two successive wave crests called?",
+          "options": {
+            "A": "Wavelength",
+            "B": "Amplitude",
+            "C": "Sound period",
+            "D": "Speed of sound"
+          },
+          "explanation": "Wavelength is the distance between two consecutive identical points on a wave, such as two crests."
+        },
+        "es": {
+          "question": "¿Cómo se llama la distancia entre dos crestas consecutivas de una onda?",
+          "options": {
+            "A": "Longitud de onda",
+            "B": "Amplitud",
+            "C": "Período sonoro",
+            "D": "Velocidad del sonido"
+          },
+          "explanation": "La longitud de onda es la distancia entre dos puntos idénticos consecutivos de una onda, como dos crestas."
+        },
+        "pt": {
+          "question": "Como se chama a distância entre duas cristas consecutivas de uma onda?",
+          "options": {
+            "A": "Comprimento de onda",
+            "B": "Amplitude",
+            "C": "Período sonoro",
+            "D": "Velocidade do som"
+          },
+          "explanation": "O comprimento de onda é a distância entre dois pontos consecutivos iguais de uma onda, como duas cristas."
+        },
+        "ht": {
+          "question": "Kijan yo rele distans ki genyen ant de tèt onn youn apre lòt?",
+          "options": {
+            "A": "Longèdonn",
+            "B": "Anplitid",
+            "C": "Peryòd son",
+            "D": "Vitès son"
+          },
+          "explanation": "Longèdonn se distans ant de pwen ki menm sou yon onn, tankou de tèt onn youn apre lòt."
+        },
+        "de": {
+          "question": "Wie nennt man den Abstand zwischen zwei aufeinanderfolgenden Wellenbergen?",
+          "options": {
+            "A": "Wellenlänge",
+            "B": "Amplitude",
+            "C": "Schallperiode",
+            "D": "Schallgeschwindigkeit"
+          },
+          "explanation": "Die Wellenlänge ist der Abstand zwischen zwei aufeinanderfolgenden gleichen Punkten einer Welle, etwa zwei Wellenbergen."
+        },
+        "ar": {
+          "question": "ماذا تُسمّى المسافة بين قمتين متتاليتين للموجة؟",
+          "options": {
+            "A": "الطول الموجي",
+            "B": "السعة",
+            "C": "الفترة الصوتية",
+            "D": "سرعة الصوت"
+          },
+          "explanation": "الطول الموجي هو المسافة بين نقطتين متماثلتين متتاليتين في الموجة، مثل قمتين."
+        },
+        "zh-CN": {
+          "question": "波中相邻两个波峰之间的距离叫什么？",
+          "options": {
+            "A": "波长",
+            "B": "振幅",
+            "C": "声周期",
+            "D": "声速"
+          },
+          "explanation": "波长是波上两个连续相同位置之间的距离，例如相邻两个波峰之间的距离。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-016",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel type d'onde est une onde lumineuse ?",
+          "options": {
+            "A": "Une onde mécanique uniquement",
+            "B": "Une onde sonore",
+            "C": "Une onde électromagnétique",
+            "D": "Une onde qui nécessite de l'eau"
+          },
+          "explanation": "La lumière est une onde électromagnétique qui peut se propager dans le vide."
+        },
+        "en": {
+          "question": "What type of wave is a light wave?",
+          "options": {
+            "A": "A purely mechanical wave",
+            "B": "A sound wave",
+            "C": "An electromagnetic wave",
+            "D": "A wave that requires water"
+          },
+          "explanation": "Light is an electromagnetic wave that can travel through a vacuum."
+        },
+        "es": {
+          "question": "¿Qué tipo de onda es una onda luminosa?",
+          "options": {
+            "A": "Una onda únicamente mecánica",
+            "B": "Una onda sonora",
+            "C": "Una onda electromagnética",
+            "D": "Una onda que necesita agua"
+          },
+          "explanation": "La luz es una onda electromagnética que puede propagarse en el vacío."
+        },
+        "pt": {
+          "question": "Que tipo de onda é uma onda luminosa?",
+          "options": {
+            "A": "Uma onda puramente mecânica",
+            "B": "Uma onda sonora",
+            "C": "Uma onda eletromagnética",
+            "D": "Uma onda que precisa de água"
+          },
+          "explanation": "A luz é uma onda eletromagnética que pode se propagar no vácuo."
+        },
+        "ht": {
+          "question": "Ki kalite onn yon onn limyè ye?",
+          "options": {
+            "A": "Yon onn ki sèlman mekanik",
+            "B": "Yon onn son",
+            "C": "Yon onn elektwomayetik",
+            "D": "Yon onn ki bezwen dlo"
+          },
+          "explanation": "Limyè se yon onn elektwomayetik ki kapab deplase nan vid la."
+        },
+        "de": {
+          "question": "Welche Art von Welle ist eine Lichtwelle?",
+          "options": {
+            "A": "Eine rein mechanische Welle",
+            "B": "Eine Schallwelle",
+            "C": "Eine elektromagnetische Welle",
+            "D": "Eine Welle, die Wasser benötigt"
+          },
+          "explanation": "Licht ist eine elektromagnetische Welle, die sich auch im Vakuum ausbreiten kann."
+        },
+        "ar": {
+          "question": "ما نوع الموجة التي تمثلها موجة الضوء؟",
+          "options": {
+            "A": "موجة ميكانيكية فقط",
+            "B": "موجة صوتية",
+            "C": "موجة كهرومغناطيسية",
+            "D": "موجة تحتاج إلى الماء"
+          },
+          "explanation": "الضوء موجة كهرومغناطيسية تستطيع الانتشار في الفراغ."
+        },
+        "zh-CN": {
+          "question": "光波属于哪种类型的波？",
+          "options": {
+            "A": "纯机械波",
+            "B": "声波",
+            "C": "电磁波",
+            "D": "需要水才能传播的波"
+          },
+          "explanation": "光是一种电磁波，可以在真空中传播。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-017",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on les ondes sonores dont la fréquence est supérieure à la limite de l'audition humaine ?",
+          "options": {
+            "A": "Les infrasons",
+            "B": "Les ultrasons",
+            "C": "Les ondes radio",
+            "D": "Les rayons X"
+          },
+          "explanation": "Les ultrasons ont une fréquence supérieure à environ 20 000 hertz, au-delà de la limite habituelle de l'audition humaine."
+        },
+        "en": {
+          "question": "What are sound waves with frequencies above the human hearing range called?",
+          "options": {
+            "A": "Infrasound",
+            "B": "Ultrasound",
+            "C": "Radio waves",
+            "D": "X-rays"
+          },
+          "explanation": "Ultrasound has frequencies above about 20,000 hertz, beyond the usual range of human hearing."
+        },
+        "es": {
+          "question": "¿Cómo se llaman las ondas sonoras con frecuencias superiores al límite de audición humana?",
+          "options": {
+            "A": "Infrasonidos",
+            "B": "Ultrasonidos",
+            "C": "Ondas de radio",
+            "D": "Rayos X"
+          },
+          "explanation": "Los ultrasonidos tienen frecuencias superiores a unos 20 000 hercios, por encima del límite habitual de audición humana."
+        },
+        "pt": {
+          "question": "Como são chamadas as ondas sonoras com frequências acima do limite da audição humana?",
+          "options": {
+            "A": "Infrassons",
+            "B": "Ultrassons",
+            "C": "Ondas de rádio",
+            "D": "Raios X"
+          },
+          "explanation": "Os ultrassons têm frequências superiores a cerca de 20 mil hertz, acima do limite habitual da audição humana."
+        },
+        "ht": {
+          "question": "Kijan yo rele onn son ki gen frekans ki depase limit zòrèy moun ka tande?",
+          "options": {
+            "A": "Enfrason",
+            "B": "Iltwason",
+            "C": "Onn radyo",
+            "D": "Reyon X"
+          },
+          "explanation": "Iltwason gen frekans ki depase anviwon 20 000 hèz, sa ki pi wo pase limit nòmal zòrèy moun."
+        },
+        "de": {
+          "question": "Wie nennt man Schallwellen mit Frequenzen oberhalb des menschlichen Hörbereichs?",
+          "options": {
+            "A": "Infraschall",
+            "B": "Ultraschall",
+            "C": "Radiowellen",
+            "D": "Röntgenstrahlen"
+          },
+          "explanation": "Ultraschall hat Frequenzen über etwa 20.000 Hertz und liegt damit oberhalb des üblichen menschlichen Hörbereichs."
+        },
+        "ar": {
+          "question": "ماذا تُسمّى الموجات الصوتية التي يتجاوز ترددها حد السمع البشري؟",
+          "options": {
+            "A": "تحت الصوتية",
+            "B": "فوق الصوتية",
+            "C": "موجات الراديو",
+            "D": "الأشعة السينية"
+          },
+          "explanation": "تزيد ترددات الموجات فوق الصوتية على نحو 20 ألف هرتز، أي فوق نطاق السمع البشري المعتاد."
+        },
+        "zh-CN": {
+          "question": "频率高于人类听觉范围的声波叫什么？",
+          "options": {
+            "A": "次声波",
+            "B": "超声波",
+            "C": "无线电波",
+            "D": "X射线"
+          },
+          "explanation": "超声波的频率高于约20,000赫兹，超过人类通常的听觉范围。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-018",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on les ondes sonores dont la fréquence est inférieure à la limite basse de l'audition humaine ?",
+          "options": {
+            "A": "Les ultrasons",
+            "B": "La lumière visible",
+            "C": "Les micro-ondes",
+            "D": "Les infrasons"
+          },
+          "explanation": "Les infrasons ont une fréquence inférieure à environ 20 hertz, en dessous de la limite habituelle de l'audition humaine."
+        },
+        "en": {
+          "question": "What are sound waves with frequencies below the lower limit of human hearing called?",
+          "options": {
+            "A": "Ultrasound",
+            "B": "Visible light",
+            "C": "Microwaves",
+            "D": "Infrasound"
+          },
+          "explanation": "Infrasound has frequencies below about 20 hertz, beneath the usual lower limit of human hearing."
+        },
+        "es": {
+          "question": "¿Cómo se llaman las ondas sonoras con frecuencias inferiores al límite mínimo de audición humana?",
+          "options": {
+            "A": "Ultrasonidos",
+            "B": "Luz visible",
+            "C": "Microondas",
+            "D": "Infrasonidos"
+          },
+          "explanation": "Los infrasonidos tienen frecuencias inferiores a unos 20 hercios, por debajo del límite habitual de audición humana."
+        },
+        "pt": {
+          "question": "Como são chamadas as ondas sonoras com frequências abaixo do limite inferior da audição humana?",
+          "options": {
+            "A": "Ultrassons",
+            "B": "Luz visível",
+            "C": "Micro-ondas",
+            "D": "Infrassons"
+          },
+          "explanation": "Os infrassons têm frequências inferiores a cerca de 20 hertz, abaixo do limite inferior habitual da audição humana."
+        },
+        "ht": {
+          "question": "Kijan yo rele onn son ki gen frekans ki pi ba pase limit zòrèy moun ka tande?",
+          "options": {
+            "A": "Iltwason",
+            "B": "Limyè vizib",
+            "C": "Mikwonn",
+            "D": "Enfrason"
+          },
+          "explanation": "Enfrason gen frekans ki pi ba pase anviwon 20 hèz, anba limit nòmal zòrèy moun."
+        },
+        "de": {
+          "question": "Wie nennt man Schallwellen mit Frequenzen unterhalb der unteren Grenze des menschlichen Hörbereichs?",
+          "options": {
+            "A": "Ultraschall",
+            "B": "Sichtbares Licht",
+            "C": "Mikrowellen",
+            "D": "Infraschall"
+          },
+          "explanation": "Infraschall hat Frequenzen unter etwa 20 Hertz und liegt damit unterhalb der üblichen menschlichen Hörgrenze."
+        },
+        "ar": {
+          "question": "ماذا تُسمّى الموجات الصوتية التي يقل ترددها عن الحد الأدنى لسمع الإنسان؟",
+          "options": {
+            "A": "فوق الصوتية",
+            "B": "الضوء المرئي",
+            "C": "الموجات الدقيقة",
+            "D": "تحت الصوتية"
+          },
+          "explanation": "تقل ترددات الموجات تحت الصوتية عن نحو 20 هرتز، أي أقل من الحد المعتاد لسمع الإنسان."
+        },
+        "zh-CN": {
+          "question": "频率低于人类听觉下限的声波叫什么？",
+          "options": {
+            "A": "超声波",
+            "B": "可见光",
+            "C": "微波",
+            "D": "次声波"
+          },
+          "explanation": "次声波的频率低于约20赫兹，低于人类通常的听觉下限。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-019",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel phénomène explique la formation d'un arc-en-ciel ?",
+          "options": {
+            "A": "La réfraction, la réflexion et la dispersion de la lumière dans les gouttes d'eau",
+            "B": "La transformation du son en lumière",
+            "C": "La fusion des nuages",
+            "D": "L'attraction magnétique de la pluie"
+          },
+          "explanation": "Dans les gouttes d'eau, la lumière solaire est réfractée, réfléchie et dispersée en différentes couleurs."
+        },
+        "en": {
+          "question": "Which phenomenon explains the formation of a rainbow?",
+          "options": {
+            "A": "Refraction, reflection, and dispersion of light in water droplets",
+            "B": "The transformation of sound into light",
+            "C": "The melting of clouds",
+            "D": "The magnetic attraction of rain"
+          },
+          "explanation": "Inside water droplets, sunlight is refracted, reflected, and dispersed into different colors."
+        },
+        "es": {
+          "question": "¿Qué fenómeno explica la formación de un arcoíris?",
+          "options": {
+            "A": "La refracción, reflexión y dispersión de la luz en las gotas de agua",
+            "B": "La transformación del sonido en luz",
+            "C": "La fusión de las nubes",
+            "D": "La atracción magnética de la lluvia"
+          },
+          "explanation": "Dentro de las gotas de agua, la luz solar se refracta, se refleja y se dispersa en diferentes colores."
+        },
+        "pt": {
+          "question": "Que fenômeno explica a formação de um arco-íris?",
+          "options": {
+            "A": "A refração, reflexão e dispersão da luz nas gotas de água",
+            "B": "A transformação do som em luz",
+            "C": "A fusão das nuvens",
+            "D": "A atração magnética da chuva"
+          },
+          "explanation": "Nas gotas de água, a luz solar sofre refração, reflexão e dispersão em diferentes cores."
+        },
+        "ht": {
+          "question": "Ki fenomèn ki esplike fòmasyon lakansyèl?",
+          "options": {
+            "A": "Refraksyon, refleksyon ak dispèsyon limyè nan gout dlo",
+            "B": "Transfòmasyon son an limyè",
+            "C": "Fizyon nyaj yo",
+            "D": "Atraksyon mayetik lapli"
+          },
+          "explanation": "Nan gout dlo yo, limyè solèy la refrakte, reflete epi separe an plizyè koulè."
+        },
+        "de": {
+          "question": "Welches Phänomen erklärt die Entstehung eines Regenbogens?",
+          "options": {
+            "A": "Brechung, Reflexion und Dispersion des Lichts in Wassertropfen",
+            "B": "Die Umwandlung von Schall in Licht",
+            "C": "Das Schmelzen der Wolken",
+            "D": "Die magnetische Anziehung des Regens"
+          },
+          "explanation": "In Wassertropfen wird Sonnenlicht gebrochen, reflektiert und in verschiedene Farben zerlegt."
+        },
+        "ar": {
+          "question": "ما الظاهرة التي تفسّر تكوّن قوس قزح؟",
+          "options": {
+            "A": "انكسار الضوء وانعكاسه وتشتته داخل قطرات الماء",
+            "B": "تحوّل الصوت إلى ضوء",
+            "C": "انصهار السحب",
+            "D": "الجذب المغناطيسي للمطر"
+          },
+          "explanation": "داخل قطرات الماء ينكسر ضوء الشمس وينعكس ويتشتت إلى ألوان مختلفة."
+        },
+        "zh-CN": {
+          "question": "彩虹的形成可以用什么现象来解释？",
+          "options": {
+            "A": "光在水滴中的折射、反射和色散",
+            "B": "声音转变成光",
+            "C": "云层融化",
+            "D": "雨水的磁性吸引"
+          },
+          "explanation": "阳光进入水滴后会发生折射、反射和色散，从而形成不同颜色。"
+        }
+      }
+    },
+    {
+      "id": "SCI-010-020",
+      "categoryId": "science",
+      "seriesId": "SCI-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle technologie utilise des ondes sonores pour créer des images de l'intérieur du corps humain ?",
+          "options": {
+            "A": "La radiographie classique",
+            "B": "La photographie infrarouge",
+            "C": "L'échographie",
+            "D": "La boussole"
+          },
+          "explanation": "L'échographie utilise des ultrasons et leurs échos pour produire des images de certaines structures internes du corps."
+        },
+        "en": {
+          "question": "Which technology uses sound waves to create images of the inside of the human body?",
+          "options": {
+            "A": "Standard X-ray imaging",
+            "B": "Infrared photography",
+            "C": "Ultrasound imaging",
+            "D": "A compass"
+          },
+          "explanation": "Ultrasound imaging uses high-frequency sound waves and their echoes to create images of internal body structures."
+        },
+        "es": {
+          "question": "¿Qué tecnología utiliza ondas sonoras para crear imágenes del interior del cuerpo humano?",
+          "options": {
+            "A": "La radiografía convencional",
+            "B": "La fotografía infrarroja",
+            "C": "La ecografía",
+            "D": "La brújula"
+          },
+          "explanation": "La ecografía utiliza ultrasonidos y sus ecos para producir imágenes de ciertas estructuras internas del cuerpo."
+        },
+        "pt": {
+          "question": "Qual tecnologia utiliza ondas sonoras para criar imagens do interior do corpo humano?",
+          "options": {
+            "A": "Radiografia convencional",
+            "B": "Fotografia infravermelha",
+            "C": "Ultrassonografia",
+            "D": "Bússola"
+          },
+          "explanation": "A ultrassonografia utiliza ultrassons e seus ecos para produzir imagens de estruturas internas do corpo."
+        },
+        "ht": {
+          "question": "Ki teknoloji ki sèvi ak onn son pou kreye imaj andedan kò moun?",
+          "options": {
+            "A": "Radyografi nòmal",
+            "B": "Fotografi enfrawouj",
+            "C": "Ekografi",
+            "D": "Bousòl"
+          },
+          "explanation": "Ekografi sèvi ak iltwason ak eko yo pou kreye imaj kèk pati ki anndan kò moun."
+        },
+        "de": {
+          "question": "Welche Technologie verwendet Schallwellen, um Bilder aus dem Inneren des menschlichen Körpers zu erzeugen?",
+          "options": {
+            "A": "Konventionelles Röntgen",
+            "B": "Infrarotfotografie",
+            "C": "Ultraschalluntersuchung",
+            "D": "Ein Kompass"
+          },
+          "explanation": "Eine Ultraschalluntersuchung verwendet Ultraschallwellen und ihre Echos, um Bilder innerer Körperstrukturen zu erzeugen."
+        },
+        "ar": {
+          "question": "ما التقنية التي تستخدم الموجات الصوتية لإنشاء صور لما داخل جسم الإنسان؟",
+          "options": {
+            "A": "التصوير بالأشعة السينية التقليدي",
+            "B": "التصوير بالأشعة تحت الحمراء",
+            "C": "التصوير بالموجات فوق الصوتية",
+            "D": "البوصلة"
+          },
+          "explanation": "يستخدم التصوير بالموجات فوق الصوتية هذه الموجات وأصداءها لإنتاج صور لبعض الأجزاء الداخلية من الجسم."
+        },
+        "zh-CN": {
+          "question": "哪种技术利用声波来生成身体内部的图像？",
+          "options": {
+            "A": "普通X光检查",
+            "B": "红外摄影",
+            "C": "超声检查",
+            "D": "指南针"
+          },
+          "explanation": "超声检查利用超声波及其回声，生成身体内部某些结构的图像。"
+        }
+      }
+    }
+  ]
+}

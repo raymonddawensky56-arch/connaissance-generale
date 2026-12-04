@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-009",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-009-001",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qu'est-ce que l'électricité ?",
+          "options": {
+            "A": "Une forme de matière",
+            "B": "Un ensemble de phénomènes liés aux charges électriques",
+            "C": "Une forme de gravité",
+            "D": "Une onde sonore"
+          },
+          "explanation": "L'électricité regroupe les phénomènes associés aux charges électriques, qu'elles soient au repos ou en mouvement."
+        },
+        "en": {
+          "question": "What is electricity?",
+          "options": {
+            "A": "A form of matter",
+            "B": "A group of phenomena related to electric charges",
+            "C": "A form of gravity",
+            "D": "A sound wave"
+          },
+          "explanation": "Electricity includes phenomena associated with electric charges, whether stationary or moving."
+        },
+        "es": {
+          "question": "¿Qué es la electricidad?",
+          "options": {
+            "A": "Una forma de materia",
+            "B": "Un conjunto de fenómenos relacionados con las cargas eléctricas",
+            "C": "Una forma de gravedad",
+            "D": "Una onda sonora"
+          },
+          "explanation": "La electricidad reúne los fenómenos asociados con las cargas eléctricas, tanto en reposo como en movimiento."
+        },
+        "pt": {
+          "question": "O que é a eletricidade?",
+          "options": {
+            "A": "Uma forma de matéria",
+            "B": "Um conjunto de fenómenos relacionados com cargas elétricas",
+            "C": "Uma forma de gravidade",
+            "D": "Uma onda sonora"
+          },
+          "explanation": "A eletricidade reúne os fenómenos associados às cargas elétricas, em repouso ou em movimento."
+        },
+        "ht": {
+          "question": "Kisa elektrisite ye?",
+          "options": {
+            "A": "Yon fòm matyè",
+            "B": "Yon seri fenomèn ki gen rapò ak chaj elektrik",
+            "C": "Yon fòm gravite",
+            "D": "Yon ond son"
+          },
+          "explanation": "Elektrisite gen ladan fenomèn ki gen rapò ak chaj elektrik, kit yo an repo kit y ap deplase."
+        },
+        "de": {
+          "question": "Was ist Elektrizität?",
+          "options": {
+            "A": "Eine Form von Materie",
+            "B": "Eine Gruppe von Phänomenen im Zusammenhang mit elektrischen Ladungen",
+            "C": "Eine Form der Schwerkraft",
+            "D": "Eine Schallwelle"
+          },
+          "explanation": "Elektrizität umfasst Phänomene, die mit ruhenden oder bewegten elektrischen Ladungen verbunden sind."
+        },
+        "ar": {
+          "question": "ما الكهرباء؟",
+          "options": {
+            "A": "شكل من أشكال المادة",
+            "B": "مجموعة من الظواهر المرتبطة بالشحنات الكهربائية",
+            "C": "شكل من أشكال الجاذبية",
+            "D": "موجة صوتية"
+          },
+          "explanation": "تشمل الكهرباء الظواهر المرتبطة بالشحنات الكهربائية سواء كانت ساكنة أو متحركة."
+        },
+        "zh-CN": {
+          "question": "什么是电？",
+          "options": {
+            "A": "一种物质形态",
+            "B": "一系列与电荷有关的现象",
+            "C": "一种引力形式",
+            "D": "声波"
+          },
+          "explanation": "电包括与静止或运动电荷有关的各种现象。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-002",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle particule porte une charge électrique négative ?",
+          "options": {
+            "A": "Le proton",
+            "B": "Le neutron",
+            "C": "Le photon",
+            "D": "L'électron"
+          },
+          "explanation": "L'électron est une particule subatomique qui porte une charge électrique négative."
+        },
+        "en": {
+          "question": "Which particle carries a negative electric charge?",
+          "options": {
+            "A": "The proton",
+            "B": "The neutron",
+            "C": "The photon",
+            "D": "The electron"
+          },
+          "explanation": "An electron is a subatomic particle with a negative electric charge."
+        },
+        "es": {
+          "question": "¿Qué partícula tiene una carga eléctrica negativa?",
+          "options": {
+            "A": "El protón",
+            "B": "El neutrón",
+            "C": "El fotón",
+            "D": "El electrón"
+          },
+          "explanation": "El electrón es una partícula subatómica que tiene carga eléctrica negativa."
+        },
+        "pt": {
+          "question": "Que partícula possui carga elétrica negativa?",
+          "options": {
+            "A": "O protão",
+            "B": "O neutrão",
+            "C": "O fotão",
+            "D": "O eletrão"
+          },
+          "explanation": "O eletrão é uma partícula subatómica que possui carga elétrica negativa."
+        },
+        "ht": {
+          "question": "Ki patikil ki pote yon chaj elektrik negatif?",
+          "options": {
+            "A": "Pwoton",
+            "B": "Netwon",
+            "C": "Foton",
+            "D": "Elektwon"
+          },
+          "explanation": "Elektwon an se yon patikil ki pi piti pase atòm nan epi ki pote yon chaj elektrik negatif."
+        },
+        "de": {
+          "question": "Welches Teilchen trägt eine negative elektrische Ladung?",
+          "options": {
+            "A": "Das Proton",
+            "B": "Das Neutron",
+            "C": "Das Photon",
+            "D": "Das Elektron"
+          },
+          "explanation": "Das Elektron ist ein subatomares Teilchen mit negativer elektrischer Ladung."
+        },
+        "ar": {
+          "question": "أي جسيم يحمل شحنة كهربائية سالبة؟",
+          "options": {
+            "A": "البروتون",
+            "B": "النيوترون",
+            "C": "الفوتون",
+            "D": "الإلكترون"
+          },
+          "explanation": "الإلكترون جسيم دون ذري يحمل شحنة كهربائية سالبة."
+        },
+        "zh-CN": {
+          "question": "哪种粒子带有负电荷？",
+          "options": {
+            "A": "质子",
+            "B": "中子",
+            "C": "光子",
+            "D": "电子"
+          },
+          "explanation": "电子是一种带负电荷的亚原子粒子。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-003",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle charge électrique possède un proton ?",
+          "options": {
+            "A": "Une charge positive",
+            "B": "Une charge négative",
+            "C": "Aucune charge",
+            "D": "Une charge variable"
+          },
+          "explanation": "Le proton porte une charge électrique positive, de même valeur absolue que celle de l'électron."
+        },
+        "en": {
+          "question": "What electric charge does a proton have?",
+          "options": {
+            "A": "A positive charge",
+            "B": "A negative charge",
+            "C": "No charge",
+            "D": "A variable charge"
+          },
+          "explanation": "A proton has a positive electric charge with the same magnitude as an electron's charge."
+        },
+        "es": {
+          "question": "¿Qué carga eléctrica tiene un protón?",
+          "options": {
+            "A": "Una carga positiva",
+            "B": "Una carga negativa",
+            "C": "Ninguna carga",
+            "D": "Una carga variable"
+          },
+          "explanation": "El protón tiene una carga eléctrica positiva del mismo valor absoluto que la del electrón."
+        },
+        "pt": {
+          "question": "Que carga elétrica possui um protão?",
+          "options": {
+            "A": "Uma carga positiva",
+            "B": "Uma carga negativa",
+            "C": "Nenhuma carga",
+            "D": "Uma carga variável"
+          },
+          "explanation": "O protão possui uma carga elétrica positiva com o mesmo valor absoluto da carga do eletrão."
+        },
+        "ht": {
+          "question": "Ki chaj elektrik yon pwoton genyen?",
+          "options": {
+            "A": "Yon chaj pozitif",
+            "B": "Yon chaj negatif",
+            "C": "Pa gen chaj",
+            "D": "Yon chaj ki chanje"
+          },
+          "explanation": "Pwoton an gen yon chaj elektrik pozitif ki gen menm valè ak chaj elektwon an, men nan sans opoze."
+        },
+        "de": {
+          "question": "Welche elektrische Ladung besitzt ein Proton?",
+          "options": {
+            "A": "Eine positive Ladung",
+            "B": "Eine negative Ladung",
+            "C": "Keine Ladung",
+            "D": "Eine veränderliche Ladung"
+          },
+          "explanation": "Ein Proton besitzt eine positive elektrische Ladung mit demselben Betrag wie die Ladung eines Elektrons."
+        },
+        "ar": {
+          "question": "ما الشحنة الكهربائية التي يحملها البروتون؟",
+          "options": {
+            "A": "شحنة موجبة",
+            "B": "شحنة سالبة",
+            "C": "لا يحمل شحنة",
+            "D": "شحنة متغيرة"
+          },
+          "explanation": "يحمل البروتون شحنة كهربائية موجبة تساوي مقدار شحنة الإلكترون وتعاكسها في الإشارة."
+        },
+        "zh-CN": {
+          "question": "质子带有什么电荷？",
+          "options": {
+            "A": "正电荷",
+            "B": "负电荷",
+            "C": "不带电荷",
+            "D": "可变电荷"
+          },
+          "explanation": "质子带正电，其电荷量与电子相同，但符号相反。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-004",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle particule de l'atome ne possède aucune charge électrique ?",
+          "options": {
+            "A": "L'électron",
+            "B": "Le proton",
+            "C": "Le neutron",
+            "D": "L'ion"
+          },
+          "explanation": "Le neutron est électriquement neutre et se trouve dans le noyau de l'atome."
+        },
+        "en": {
+          "question": "Which particle in an atom has no electric charge?",
+          "options": {
+            "A": "The electron",
+            "B": "The proton",
+            "C": "The neutron",
+            "D": "The ion"
+          },
+          "explanation": "The neutron is electrically neutral and is found in the atomic nucleus."
+        },
+        "es": {
+          "question": "¿Qué partícula del átomo no tiene carga eléctrica?",
+          "options": {
+            "A": "El electrón",
+            "B": "El protón",
+            "C": "El neutrón",
+            "D": "El ion"
+          },
+          "explanation": "El neutrón es eléctricamente neutro y se encuentra en el núcleo del átomo."
+        },
+        "pt": {
+          "question": "Que partícula do átomo não possui carga elétrica?",
+          "options": {
+            "A": "O eletrão",
+            "B": "O protão",
+            "C": "O neutrão",
+            "D": "O ião"
+          },
+          "explanation": "O neutrão é eletricamente neutro e encontra-se no núcleo do átomo."
+        },
+        "ht": {
+          "question": "Ki patikil nan atòm nan ki pa gen chaj elektrik?",
+          "options": {
+            "A": "Elektwon",
+            "B": "Pwoton",
+            "C": "Netwon",
+            "D": "Iyon"
+          },
+          "explanation": "Netwon an pa gen chaj elektrik epi li jwenn nan nwayo atòm nan."
+        },
+        "de": {
+          "question": "Welches Teilchen im Atom besitzt keine elektrische Ladung?",
+          "options": {
+            "A": "Das Elektron",
+            "B": "Das Proton",
+            "C": "Das Neutron",
+            "D": "Das Ion"
+          },
+          "explanation": "Das Neutron ist elektrisch neutral und befindet sich im Atomkern."
+        },
+        "ar": {
+          "question": "أي جسيم في الذرة لا يحمل شحنة كهربائية؟",
+          "options": {
+            "A": "الإلكترون",
+            "B": "البروتون",
+            "C": "النيوترون",
+            "D": "الأيون"
+          },
+          "explanation": "النيوترون متعادل كهربائيًا ويوجد في نواة الذرة."
+        },
+        "zh-CN": {
+          "question": "原子中哪种粒子不带电？",
+          "options": {
+            "A": "电子",
+            "B": "质子",
+            "C": "中子",
+            "D": "离子"
+          },
+          "explanation": "中子不带电，位于原子核中。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-005",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est l'unité de mesure de l'intensité du courant électrique ?",
+          "options": {
+            "A": "Le volt",
+            "B": "L'ampère",
+            "C": "Le watt",
+            "D": "L'ohm"
+          },
+          "explanation": "L'ampère, symbole A, est l'unité du Système international qui mesure l'intensité du courant électrique."
+        },
+        "en": {
+          "question": "What is the unit used to measure electric current?",
+          "options": {
+            "A": "Volt",
+            "B": "Ampere",
+            "C": "Watt",
+            "D": "Ohm"
+          },
+          "explanation": "The ampere, symbol A, is the International System unit for electric current."
+        },
+        "es": {
+          "question": "¿Cuál es la unidad de medida de la intensidad de corriente eléctrica?",
+          "options": {
+            "A": "Voltio",
+            "B": "Amperio",
+            "C": "Vatio",
+            "D": "Ohmio"
+          },
+          "explanation": "El amperio, símbolo A, es la unidad del Sistema Internacional para medir la corriente eléctrica."
+        },
+        "pt": {
+          "question": "Qual é a unidade de medida da intensidade da corrente elétrica?",
+          "options": {
+            "A": "Volt",
+            "B": "Ampere",
+            "C": "Watt",
+            "D": "Ohm"
+          },
+          "explanation": "O ampere, símbolo A, é a unidade do Sistema Internacional para medir a corrente elétrica."
+        },
+        "ht": {
+          "question": "Ki inite yo itilize pou mezire entansite kouran elektrik?",
+          "options": {
+            "A": "Volt",
+            "B": "Anpè",
+            "C": "Watt",
+            "D": "Om"
+          },
+          "explanation": "Anpè a, ki gen senbòl A, se inite Sistèm Entènasyonal la pou mezire kouran elektrik."
+        },
+        "de": {
+          "question": "Welche Einheit wird zur Messung der elektrischen Stromstärke verwendet?",
+          "options": {
+            "A": "Volt",
+            "B": "Ampere",
+            "C": "Watt",
+            "D": "Ohm"
+          },
+          "explanation": "Das Ampere mit dem Symbol A ist die SI-Einheit der elektrischen Stromstärke."
+        },
+        "ar": {
+          "question": "ما وحدة قياس شدة التيار الكهربائي؟",
+          "options": {
+            "A": "الفولت",
+            "B": "الأمبير",
+            "C": "الواط",
+            "D": "الأوم"
+          },
+          "explanation": "الأمبير، ورمزه A، هو وحدة النظام الدولي لقياس شدة التيار الكهربائي."
+        },
+        "zh-CN": {
+          "question": "电流强度的测量单位是什么？",
+          "options": {
+            "A": "伏特",
+            "B": "安培",
+            "C": "瓦特",
+            "D": "欧姆"
+          },
+          "explanation": "安培，符号为 A，是国际单位制中的电流强度单位。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-006",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle unité mesure la tension électrique ?",
+          "options": {
+            "A": "Le joule",
+            "B": "L'ampère",
+            "C": "Le tesla",
+            "D": "Le volt"
+          },
+          "explanation": "Le volt, symbole V, est l'unité utilisée pour mesurer la tension électrique."
+        },
+        "en": {
+          "question": "Which unit measures electrical voltage?",
+          "options": {
+            "A": "Joule",
+            "B": "Ampere",
+            "C": "Tesla",
+            "D": "Volt"
+          },
+          "explanation": "The volt, symbol V, is the unit used to measure electrical voltage."
+        },
+        "es": {
+          "question": "¿Qué unidad mide la tensión eléctrica?",
+          "options": {
+            "A": "Julio",
+            "B": "Amperio",
+            "C": "Tesla",
+            "D": "Voltio"
+          },
+          "explanation": "El voltio, símbolo V, es la unidad utilizada para medir la tensión eléctrica."
+        },
+        "pt": {
+          "question": "Que unidade mede a tensão elétrica?",
+          "options": {
+            "A": "Joule",
+            "B": "Ampere",
+            "C": "Tesla",
+            "D": "Volt"
+          },
+          "explanation": "O volt, símbolo V, é a unidade utilizada para medir a tensão elétrica."
+        },
+        "ht": {
+          "question": "Ki inite ki mezire vòltaj elektrik?",
+          "options": {
+            "A": "Joul",
+            "B": "Anpè",
+            "C": "Tesla",
+            "D": "Volt"
+          },
+          "explanation": "Volt la, ki gen senbòl V, se inite yo itilize pou mezire vòltaj elektrik."
+        },
+        "de": {
+          "question": "Welche Einheit misst die elektrische Spannung?",
+          "options": {
+            "A": "Joule",
+            "B": "Ampere",
+            "C": "Tesla",
+            "D": "Volt"
+          },
+          "explanation": "Das Volt mit dem Symbol V ist die Einheit zur Messung der elektrischen Spannung."
+        },
+        "ar": {
+          "question": "ما الوحدة التي تقيس الجهد الكهربائي؟",
+          "options": {
+            "A": "الجول",
+            "B": "الأمبير",
+            "C": "التسلا",
+            "D": "الفولت"
+          },
+          "explanation": "الفولت، ورمزه V، هو الوحدة المستخدمة لقياس الجهد الكهربائي."
+        },
+        "zh-CN": {
+          "question": "测量电压的单位是什么？",
+          "options": {
+            "A": "焦耳",
+            "B": "安培",
+            "C": "特斯拉",
+            "D": "伏特"
+          },
+          "explanation": "伏特，符号为 V，是测量电压的单位。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-007",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel matériau conduit généralement bien l'électricité ?",
+          "options": {
+            "A": "Le cuivre",
+            "B": "Le caoutchouc",
+            "C": "Le plastique",
+            "D": "Le verre"
+          },
+          "explanation": "Le cuivre est un bon conducteur électrique et est couramment utilisé dans les fils électriques."
+        },
+        "en": {
+          "question": "Which material generally conducts electricity well?",
+          "options": {
+            "A": "Copper",
+            "B": "Rubber",
+            "C": "Plastic",
+            "D": "Glass"
+          },
+          "explanation": "Copper is a good electrical conductor and is commonly used in electrical wires."
+        },
+        "es": {
+          "question": "¿Qué material conduce bien la electricidad generalmente?",
+          "options": {
+            "A": "Cobre",
+            "B": "Caucho",
+            "C": "Plástico",
+            "D": "Vidrio"
+          },
+          "explanation": "El cobre es un buen conductor eléctrico y se utiliza habitualmente en cables eléctricos."
+        },
+        "pt": {
+          "question": "Que material geralmente conduz bem a eletricidade?",
+          "options": {
+            "A": "Cobre",
+            "B": "Borracha",
+            "C": "Plástico",
+            "D": "Vidro"
+          },
+          "explanation": "O cobre é um bom condutor elétrico e é frequentemente utilizado em fios elétricos."
+        },
+        "ht": {
+          "question": "Ki materyèl ki konn byen kondui elektrisite?",
+          "options": {
+            "A": "Kwiv",
+            "B": "Kawotchou",
+            "C": "Plastik",
+            "D": "Vè"
+          },
+          "explanation": "Kwiv se yon bon kondiktè elektrik epi yo itilize l souvan nan fil elektrik."
+        },
+        "de": {
+          "question": "Welches Material leitet elektrischen Strom normalerweise gut?",
+          "options": {
+            "A": "Kupfer",
+            "B": "Gummi",
+            "C": "Kunststoff",
+            "D": "Glas"
+          },
+          "explanation": "Kupfer ist ein guter elektrischer Leiter und wird häufig in elektrischen Kabeln verwendet."
+        },
+        "ar": {
+          "question": "أي مادة توصل الكهرباء جيدًا عادةً؟",
+          "options": {
+            "A": "النحاس",
+            "B": "المطاط",
+            "C": "البلاستيك",
+            "D": "الزجاج"
+          },
+          "explanation": "النحاس موصل جيد للكهرباء ويُستخدم عادةً في الأسلاك الكهربائية."
+        },
+        "zh-CN": {
+          "question": "哪种材料通常具有良好的导电性？",
+          "options": {
+            "A": "铜",
+            "B": "橡胶",
+            "C": "塑料",
+            "D": "玻璃"
+          },
+          "explanation": "铜是良好的导体，常用于制造电线。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-008",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on un matériau qui limite fortement le passage du courant électrique ?",
+          "options": {
+            "A": "Un conducteur",
+            "B": "Un aimant",
+            "C": "Un isolant",
+            "D": "Un générateur"
+          },
+          "explanation": "Un isolant électrique s'oppose fortement au déplacement des charges électriques."
+        },
+        "en": {
+          "question": "What do we call a material that strongly limits the flow of electric current?",
+          "options": {
+            "A": "A conductor",
+            "B": "A magnet",
+            "C": "An insulator",
+            "D": "A generator"
+          },
+          "explanation": "An electrical insulator strongly resists the movement of electric charges."
+        },
+        "es": {
+          "question": "¿Cómo se llama un material que limita mucho el paso de la corriente eléctrica?",
+          "options": {
+            "A": "Un conductor",
+            "B": "Un imán",
+            "C": "Un aislante",
+            "D": "Un generador"
+          },
+          "explanation": "Un aislante eléctrico dificulta considerablemente el movimiento de las cargas eléctricas."
+        },
+        "pt": {
+          "question": "Como se chama um material que limita muito a passagem da corrente elétrica?",
+          "options": {
+            "A": "Um condutor",
+            "B": "Um íman",
+            "C": "Um isolante",
+            "D": "Um gerador"
+          },
+          "explanation": "Um isolante elétrico dificulta bastante o movimento das cargas elétricas."
+        },
+        "ht": {
+          "question": "Ki jan yo rele yon materyèl ki anpeche kouran elektrik pase fasil?",
+          "options": {
+            "A": "Yon kondiktè",
+            "B": "Yon leman",
+            "C": "Yon izolan",
+            "D": "Yon jeneratè"
+          },
+          "explanation": "Yon izolan elektrik anpeche chaj elektrik yo deplase fasil."
+        },
+        "de": {
+          "question": "Wie nennt man ein Material, das den elektrischen Strom stark behindert?",
+          "options": {
+            "A": "Einen Leiter",
+            "B": "Einen Magneten",
+            "C": "Einen Isolator",
+            "D": "Einen Generator"
+          },
+          "explanation": "Ein elektrischer Isolator behindert die Bewegung elektrischer Ladungen stark."
+        },
+        "ar": {
+          "question": "ماذا نسمي مادة تحد بشدة من مرور التيار الكهربائي؟",
+          "options": {
+            "A": "موصل",
+            "B": "مغناطيس",
+            "C": "عازل",
+            "D": "مولد"
+          },
+          "explanation": "تقاوم المادة العازلة الكهربائية حركة الشحنات الكهربائية بدرجة كبيرة."
+        },
+        "zh-CN": {
+          "question": "我们把强烈限制电流通过的材料称为什么？",
+          "options": {
+            "A": "导体",
+            "B": "磁铁",
+            "C": "绝缘体",
+            "D": "发电机"
+          },
+          "explanation": "电绝缘体会强烈阻碍电荷的移动。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-009",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel appareil transforme une autre forme d'énergie en énergie électrique ?",
+          "options": {
+            "A": "Un interrupteur",
+            "B": "Un générateur électrique",
+            "C": "Un isolant",
+            "D": "Un fusible uniquement"
+          },
+          "explanation": "Un générateur électrique convertit une autre forme d'énergie, comme l'énergie mécanique, en énergie électrique."
+        },
+        "en": {
+          "question": "Which device converts another form of energy into electrical energy?",
+          "options": {
+            "A": "A switch",
+            "B": "An electric generator",
+            "C": "An insulator",
+            "D": "A fuse only"
+          },
+          "explanation": "An electric generator converts another form of energy, such as mechanical energy, into electrical energy."
+        },
+        "es": {
+          "question": "¿Qué dispositivo transforma otra forma de energía en energía eléctrica?",
+          "options": {
+            "A": "Un interruptor",
+            "B": "Un generador eléctrico",
+            "C": "Un aislante",
+            "D": "Solo un fusible"
+          },
+          "explanation": "Un generador eléctrico convierte otra forma de energía, como la mecánica, en energía eléctrica."
+        },
+        "pt": {
+          "question": "Que dispositivo transforma outra forma de energia em energia elétrica?",
+          "options": {
+            "A": "Um interruptor",
+            "B": "Um gerador elétrico",
+            "C": "Um isolante",
+            "D": "Apenas um fusível"
+          },
+          "explanation": "Um gerador elétrico converte outra forma de energia, como a energia mecânica, em energia elétrica."
+        },
+        "ht": {
+          "question": "Ki aparèy ki transfòme yon lòt fòm enèji an enèji elektrik?",
+          "options": {
+            "A": "Yon entèwonptè",
+            "B": "Yon jeneratè elektrik",
+            "C": "Yon izolan",
+            "D": "Yon fizib sèlman"
+          },
+          "explanation": "Yon jeneratè elektrik transfòme yon lòt fòm enèji, tankou enèji mekanik, an enèji elektrik."
+        },
+        "de": {
+          "question": "Welches Gerät wandelt eine andere Energieform in elektrische Energie um?",
+          "options": {
+            "A": "Ein Schalter",
+            "B": "Ein elektrischer Generator",
+            "C": "Ein Isolator",
+            "D": "Nur eine Sicherung"
+          },
+          "explanation": "Ein elektrischer Generator wandelt eine andere Energieform, beispielsweise mechanische Energie, in elektrische Energie um."
+        },
+        "ar": {
+          "question": "أي جهاز يحول شكلًا آخر من الطاقة إلى طاقة كهربائية؟",
+          "options": {
+            "A": "مفتاح كهربائي",
+            "B": "مولد كهربائي",
+            "C": "عازل",
+            "D": "مصهر فقط"
+          },
+          "explanation": "يحول المولد الكهربائي شكلًا آخر من الطاقة، مثل الطاقة الميكانيكية، إلى طاقة كهربائية."
+        },
+        "zh-CN": {
+          "question": "哪种设备可以将其他形式的能量转化为电能？",
+          "options": {
+            "A": "开关",
+            "B": "发电机",
+            "C": "绝缘体",
+            "D": "仅仅是保险丝"
+          },
+          "explanation": "发电机可以将机械能等其他形式的能量转化为电能。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-010",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel est le rôle principal d'un interrupteur dans un circuit électrique ?",
+          "options": {
+            "A": "Produire de l'énergie",
+            "B": "Augmenter la résistance du fil",
+            "C": "Mesurer la tension",
+            "D": "Ouvrir ou fermer le circuit"
+          },
+          "explanation": "Un interrupteur permet de contrôler le passage du courant en ouvrant ou en fermant le circuit."
+        },
+        "en": {
+          "question": "What is the main role of a switch in an electrical circuit?",
+          "options": {
+            "A": "To produce energy",
+            "B": "To increase wire resistance",
+            "C": "To measure voltage",
+            "D": "To open or close the circuit"
+          },
+          "explanation": "A switch controls the flow of current by opening or closing the circuit."
+        },
+        "es": {
+          "question": "¿Cuál es la función principal de un interruptor en un circuito eléctrico?",
+          "options": {
+            "A": "Producir energía",
+            "B": "Aumentar la resistencia del cable",
+            "C": "Medir la tensión",
+            "D": "Abrir o cerrar el circuito"
+          },
+          "explanation": "Un interruptor controla el paso de la corriente al abrir o cerrar el circuito."
+        },
+        "pt": {
+          "question": "Qual é a principal função de um interruptor num circuito elétrico?",
+          "options": {
+            "A": "Produzir energia",
+            "B": "Aumentar a resistência do fio",
+            "C": "Medir a tensão",
+            "D": "Abrir ou fechar o circuito"
+          },
+          "explanation": "Um interruptor controla a passagem da corrente ao abrir ou fechar o circuito."
+        },
+        "ht": {
+          "question": "Ki wòl prensipal yon entèwonptè nan yon sikwi elektrik?",
+          "options": {
+            "A": "Pwodui enèji",
+            "B": "Ogmante rezistans fil la",
+            "C": "Mezire vòltaj",
+            "D": "Louvri oswa fèmen sikwi a"
+          },
+          "explanation": "Yon entèwonptè kontwole pasaj kouran an lè li louvri oswa fèmen sikwi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptaufgabe eines Schalters in einem Stromkreis?",
+          "options": {
+            "A": "Energie erzeugen",
+            "B": "Den Widerstand des Kabels erhöhen",
+            "C": "Die Spannung messen",
+            "D": "Den Stromkreis öffnen oder schließen"
+          },
+          "explanation": "Ein Schalter steuert den Stromfluss, indem er den Stromkreis öffnet oder schließt."
+        },
+        "ar": {
+          "question": "ما الدور الأساسي للمفتاح في الدائرة الكهربائية؟",
+          "options": {
+            "A": "إنتاج الطاقة",
+            "B": "زيادة مقاومة السلك",
+            "C": "قياس الجهد",
+            "D": "فتح الدائرة أو إغلاقها"
+          },
+          "explanation": "يتحكم المفتاح في مرور التيار من خلال فتح الدائرة أو إغلاقها."
+        },
+        "zh-CN": {
+          "question": "开关在电路中的主要作用是什么？",
+          "options": {
+            "A": "产生能量",
+            "B": "增加导线电阻",
+            "C": "测量电压",
+            "D": "接通或断开电路"
+          },
+          "explanation": "开关通过接通或断开电路来控制电流。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-011",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel instrument sert à mesurer l'intensité du courant électrique ?",
+          "options": {
+            "A": "Le thermomètre",
+            "B": "Le voltmètre",
+            "C": "L'ampèremètre",
+            "D": "Le baromètre"
+          },
+          "explanation": "L'ampèremètre mesure l'intensité du courant électrique, exprimée en ampères."
+        },
+        "en": {
+          "question": "Which instrument measures electric current?",
+          "options": {
+            "A": "Thermometer",
+            "B": "Voltmeter",
+            "C": "Ammeter",
+            "D": "Barometer"
+          },
+          "explanation": "An ammeter measures electric current, expressed in amperes."
+        },
+        "es": {
+          "question": "¿Qué instrumento mide la intensidad de la corriente eléctrica?",
+          "options": {
+            "A": "Termómetro",
+            "B": "Voltímetro",
+            "C": "Amperímetro",
+            "D": "Barómetro"
+          },
+          "explanation": "El amperímetro mide la intensidad de la corriente eléctrica, expresada en amperios."
+        },
+        "pt": {
+          "question": "Que instrumento mede a intensidade da corrente elétrica?",
+          "options": {
+            "A": "Termómetro",
+            "B": "Voltímetro",
+            "C": "Amperímetro",
+            "D": "Barómetro"
+          },
+          "explanation": "O amperímetro mede a intensidade da corrente elétrica, expressa em amperes."
+        },
+        "ht": {
+          "question": "Ki enstriman ki mezire entansite kouran elektrik?",
+          "options": {
+            "A": "Tèmomèt",
+            "B": "Volt mèt",
+            "C": "Anpèmèt",
+            "D": "Baromèt"
+          },
+          "explanation": "Anpèmèt la mezire entansite kouran elektrik la, ki eksprime an anpè."
+        },
+        "de": {
+          "question": "Welches Messgerät misst die elektrische Stromstärke?",
+          "options": {
+            "A": "Thermometer",
+            "B": "Voltmeter",
+            "C": "Amperemeter",
+            "D": "Barometer"
+          },
+          "explanation": "Ein Amperemeter misst die elektrische Stromstärke, die in Ampere angegeben wird."
+        },
+        "ar": {
+          "question": "أي جهاز يقيس شدة التيار الكهربائي؟",
+          "options": {
+            "A": "مقياس الحرارة",
+            "B": "الفولتميتر",
+            "C": "الأميتر",
+            "D": "البارومتر"
+          },
+          "explanation": "يقيس الأميتر شدة التيار الكهربائي التي تُعبّر بوحدة الأمبير."
+        },
+        "zh-CN": {
+          "question": "哪种仪器用于测量电流强度？",
+          "options": {
+            "A": "温度计",
+            "B": "电压表",
+            "C": "电流表",
+            "D": "气压计"
+          },
+          "explanation": "电流表用于测量电流强度，单位是安培。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-012",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel instrument mesure la tension électrique entre deux points ?",
+          "options": {
+            "A": "Le voltmètre",
+            "B": "L'ampèremètre",
+            "C": "Le chronomètre",
+            "D": "Le dynamomètre"
+          },
+          "explanation": "Le voltmètre mesure la différence de potentiel électrique entre deux points d'un circuit."
+        },
+        "en": {
+          "question": "Which instrument measures the voltage between two points?",
+          "options": {
+            "A": "Voltmeter",
+            "B": "Ammeter",
+            "C": "Stopwatch",
+            "D": "Dynamometer"
+          },
+          "explanation": "A voltmeter measures the electrical potential difference between two points in a circuit."
+        },
+        "es": {
+          "question": "¿Qué instrumento mide la tensión eléctrica entre dos puntos?",
+          "options": {
+            "A": "Voltímetro",
+            "B": "Amperímetro",
+            "C": "Cronómetro",
+            "D": "Dinamómetro"
+          },
+          "explanation": "El voltímetro mide la diferencia de potencial eléctrico entre dos puntos de un circuito."
+        },
+        "pt": {
+          "question": "Que instrumento mede a tensão elétrica entre dois pontos?",
+          "options": {
+            "A": "Voltímetro",
+            "B": "Amperímetro",
+            "C": "Cronómetro",
+            "D": "Dinamómetro"
+          },
+          "explanation": "O voltímetro mede a diferença de potencial elétrico entre dois pontos de um circuito."
+        },
+        "ht": {
+          "question": "Ki enstriman ki mezire vòltaj elektrik ant de pwen?",
+          "options": {
+            "A": "Volt mèt",
+            "B": "Anpèmèt",
+            "C": "Kwonomèt",
+            "D": "Dinamomèt"
+          },
+          "explanation": "Volt mèt la mezire diferans potansyèl elektrik ant de pwen nan yon sikwi."
+        },
+        "de": {
+          "question": "Welches Messgerät misst die elektrische Spannung zwischen zwei Punkten?",
+          "options": {
+            "A": "Voltmeter",
+            "B": "Amperemeter",
+            "C": "Stoppuhr",
+            "D": "Dynamometer"
+          },
+          "explanation": "Ein Voltmeter misst die elektrische Potenzialdifferenz zwischen zwei Punkten eines Stromkreises."
+        },
+        "ar": {
+          "question": "أي جهاز يقيس الجهد الكهربائي بين نقطتين؟",
+          "options": {
+            "A": "الفولتميتر",
+            "B": "الأميتر",
+            "C": "ساعة الإيقاف",
+            "D": "الدينامومتر"
+          },
+          "explanation": "يقيس الفولتميتر فرق الجهد الكهربائي بين نقطتين في الدائرة."
+        },
+        "zh-CN": {
+          "question": "哪种仪器测量两点之间的电压？",
+          "options": {
+            "A": "电压表",
+            "B": "电流表",
+            "C": "秒表",
+            "D": "测力计"
+          },
+          "explanation": "电压表测量电路中两点之间的电势差。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-013",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est l'unité de mesure de la résistance électrique ?",
+          "options": {
+            "A": "Le joule",
+            "B": "Le volt",
+            "C": "L'ampère",
+            "D": "L'ohm"
+          },
+          "explanation": "L'ohm, symbole Ω, est l'unité du Système international pour mesurer la résistance électrique."
+        },
+        "en": {
+          "question": "What is the unit of electrical resistance?",
+          "options": {
+            "A": "Joule",
+            "B": "Volt",
+            "C": "Ampere",
+            "D": "Ohm"
+          },
+          "explanation": "The ohm, symbol Ω, is the International System unit for electrical resistance."
+        },
+        "es": {
+          "question": "¿Cuál es la unidad de medida de la resistencia eléctrica?",
+          "options": {
+            "A": "Julio",
+            "B": "Voltio",
+            "C": "Amperio",
+            "D": "Ohmio"
+          },
+          "explanation": "El ohmio, símbolo Ω, es la unidad del Sistema Internacional para medir la resistencia eléctrica."
+        },
+        "pt": {
+          "question": "Qual é a unidade de medida da resistência elétrica?",
+          "options": {
+            "A": "Joule",
+            "B": "Volt",
+            "C": "Ampere",
+            "D": "Ohm"
+          },
+          "explanation": "O ohm, símbolo Ω, é a unidade do Sistema Internacional para medir a resistência elétrica."
+        },
+        "ht": {
+          "question": "Ki inite ki mezire rezistans elektrik?",
+          "options": {
+            "A": "Joul",
+            "B": "Volt",
+            "C": "Anpè",
+            "D": "Om"
+          },
+          "explanation": "Om nan, ki gen senbòl Ω, se inite Sistèm Entènasyonal la pou mezire rezistans elektrik."
+        },
+        "de": {
+          "question": "Welche Einheit wird für den elektrischen Widerstand verwendet?",
+          "options": {
+            "A": "Joule",
+            "B": "Volt",
+            "C": "Ampere",
+            "D": "Ohm"
+          },
+          "explanation": "Das Ohm mit dem Symbol Ω ist die SI-Einheit des elektrischen Widerstands."
+        },
+        "ar": {
+          "question": "ما وحدة قياس المقاومة الكهربائية؟",
+          "options": {
+            "A": "الجول",
+            "B": "الفولت",
+            "C": "الأمبير",
+            "D": "الأوم"
+          },
+          "explanation": "الأوم، ورمزه Ω، هو وحدة النظام الدولي لقياس المقاومة الكهربائية."
+        },
+        "zh-CN": {
+          "question": "电阻的测量单位是什么？",
+          "options": {
+            "A": "焦耳",
+            "B": "伏特",
+            "C": "安培",
+            "D": "欧姆"
+          },
+          "explanation": "欧姆，符号为 Ω，是国际单位制中的电阻单位。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-014",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Que se passe-t-il lorsque deux pôles magnétiques identiques se rapprochent ?",
+          "options": {
+            "A": "Ils s'attirent toujours",
+            "B": "Ils se repoussent",
+            "C": "Ils perdent leur masse",
+            "D": "Ils deviennent électriques"
+          },
+          "explanation": "Deux pôles nord ou deux pôles sud se repoussent. Des pôles opposés s'attirent."
+        },
+        "en": {
+          "question": "What happens when two identical magnetic poles are brought close together?",
+          "options": {
+            "A": "They always attract",
+            "B": "They repel each other",
+            "C": "They lose their mass",
+            "D": "They become electric"
+          },
+          "explanation": "Two north poles or two south poles repel each other. Opposite poles attract."
+        },
+        "es": {
+          "question": "¿Qué ocurre cuando se acercan dos polos magnéticos iguales?",
+          "options": {
+            "A": "Siempre se atraen",
+            "B": "Se repelen",
+            "C": "Pierden su masa",
+            "D": "Se vuelven eléctricos"
+          },
+          "explanation": "Dos polos norte o dos polos sur se repelen. Los polos opuestos se atraen."
+        },
+        "pt": {
+          "question": "O que acontece quando dois polos magnéticos iguais se aproximam?",
+          "options": {
+            "A": "Atraem-se sempre",
+            "B": "Repelem-se",
+            "C": "Perdem a sua massa",
+            "D": "Tornam-se elétricos"
+          },
+          "explanation": "Dois polos norte ou dois polos sul repelem-se. Polos opostos atraem-se."
+        },
+        "ht": {
+          "question": "Kisa k rive lè de poto mayetik ki menm jan pwoche youn lòt?",
+          "options": {
+            "A": "Yo toujou atire youn lòt",
+            "B": "Yo pouse youn lòt ale",
+            "C": "Yo pèdi mas yo",
+            "D": "Yo vin elektrik"
+          },
+          "explanation": "De poto nò oswa de poto sid pouse youn lòt ale. Poto ki opoze yo atire youn lòt."
+        },
+        "de": {
+          "question": "Was geschieht, wenn zwei gleiche Magnetpole einander nahekommen?",
+          "options": {
+            "A": "Sie ziehen sich immer an",
+            "B": "Sie stoßen sich ab",
+            "C": "Sie verlieren ihre Masse",
+            "D": "Sie werden elektrisch"
+          },
+          "explanation": "Zwei Nordpole oder zwei Südpole stoßen sich ab. Entgegengesetzte Pole ziehen sich an."
+        },
+        "ar": {
+          "question": "ماذا يحدث عندما يقترب قطبان مغناطيسيان متماثلان؟",
+          "options": {
+            "A": "يتجاذبان دائمًا",
+            "B": "يتنافران",
+            "C": "يفقدان كتلتهما",
+            "D": "يصبحان كهربائيين"
+          },
+          "explanation": "يتنافر قطبان شماليان أو قطبان جنوبيان، بينما يتجاذب القطبان المتعاكسان."
+        },
+        "zh-CN": {
+          "question": "两个相同的磁极靠近时会发生什么？",
+          "options": {
+            "A": "它们总是相互吸引",
+            "B": "它们相互排斥",
+            "C": "它们失去质量",
+            "D": "它们变成电荷"
+          },
+          "explanation": "两个北极或两个南极会相互排斥，而相反的磁极会相互吸引。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-015",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Combien de pôles possède un aimant ordinaire ?",
+          "options": {
+            "A": "Deux",
+            "B": "Un seul",
+            "C": "Trois",
+            "D": "Quatre"
+          },
+          "explanation": "Un aimant possède deux pôles, appelés pôle nord et pôle sud."
+        },
+        "en": {
+          "question": "How many poles does an ordinary magnet have?",
+          "options": {
+            "A": "Two",
+            "B": "One",
+            "C": "Three",
+            "D": "Four"
+          },
+          "explanation": "A magnet has two poles, called the north pole and the south pole."
+        },
+        "es": {
+          "question": "¿Cuántos polos tiene un imán común?",
+          "options": {
+            "A": "Dos",
+            "B": "Uno",
+            "C": "Tres",
+            "D": "Cuatro"
+          },
+          "explanation": "Un imán tiene dos polos, llamados polo norte y polo sur."
+        },
+        "pt": {
+          "question": "Quantos polos possui um íman comum?",
+          "options": {
+            "A": "Dois",
+            "B": "Um",
+            "C": "Três",
+            "D": "Quatro"
+          },
+          "explanation": "Um íman possui dois polos, chamados polo norte e polo sul."
+        },
+        "ht": {
+          "question": "Konbyen poto yon leman nòmal genyen?",
+          "options": {
+            "A": "De",
+            "B": "Youn",
+            "C": "Twa",
+            "D": "Kat"
+          },
+          "explanation": "Yon leman gen de poto: poto nò ak poto sid."
+        },
+        "de": {
+          "question": "Wie viele Pole hat ein gewöhnlicher Magnet?",
+          "options": {
+            "A": "Zwei",
+            "B": "Einen",
+            "C": "Drei",
+            "D": "Vier"
+          },
+          "explanation": "Ein Magnet hat zwei Pole, den Nordpol und den Südpol."
+        },
+        "ar": {
+          "question": "كم قطبًا يمتلك المغناطيس العادي؟",
+          "options": {
+            "A": "قطبان",
+            "B": "قطب واحد",
+            "C": "ثلاثة أقطاب",
+            "D": "أربعة أقطاب"
+          },
+          "explanation": "للمغناطيس قطبان يُسميان القطب الشمالي والقطب الجنوبي."
+        },
+        "zh-CN": {
+          "question": "普通磁铁有几个磁极？",
+          "options": {
+            "A": "两个",
+            "B": "一个",
+            "C": "三个",
+            "D": "四个"
+          },
+          "explanation": "磁铁有两个磁极，分别称为北极和南极。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-016",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel métal est fortement attiré par un aimant ordinaire ?",
+          "options": {
+            "A": "L'aluminium",
+            "B": "Le cuivre",
+            "C": "Le fer",
+            "D": "L'or"
+          },
+          "explanation": "Le fer est un matériau ferromagnétique qui est fortement attiré par les aimants."
+        },
+        "en": {
+          "question": "Which metal is strongly attracted to an ordinary magnet?",
+          "options": {
+            "A": "Aluminum",
+            "B": "Copper",
+            "C": "Iron",
+            "D": "Gold"
+          },
+          "explanation": "Iron is a ferromagnetic material that is strongly attracted to magnets."
+        },
+        "es": {
+          "question": "¿Qué metal es fuertemente atraído por un imán común?",
+          "options": {
+            "A": "Aluminio",
+            "B": "Cobre",
+            "C": "Hierro",
+            "D": "Oro"
+          },
+          "explanation": "El hierro es un material ferromagnético que es fuertemente atraído por los imanes."
+        },
+        "pt": {
+          "question": "Que metal é fortemente atraído por um íman comum?",
+          "options": {
+            "A": "Alumínio",
+            "B": "Cobre",
+            "C": "Ferro",
+            "D": "Ouro"
+          },
+          "explanation": "O ferro é um material ferromagnético fortemente atraído pelos ímanes."
+        },
+        "ht": {
+          "question": "Ki metal yon leman nòmal atire anpil?",
+          "options": {
+            "A": "Aliminyòm",
+            "B": "Kwiv",
+            "C": "Fè",
+            "D": "Lò"
+          },
+          "explanation": "Fè se yon materyèl feromayetik leman yo atire anpil."
+        },
+        "de": {
+          "question": "Welches Metall wird stark von einem gewöhnlichen Magneten angezogen?",
+          "options": {
+            "A": "Aluminium",
+            "B": "Kupfer",
+            "C": "Eisen",
+            "D": "Gold"
+          },
+          "explanation": "Eisen ist ein ferromagnetischer Stoff und wird stark von Magneten angezogen."
+        },
+        "ar": {
+          "question": "أي معدن ينجذب بقوة إلى المغناطيس العادي؟",
+          "options": {
+            "A": "الألومنيوم",
+            "B": "النحاس",
+            "C": "الحديد",
+            "D": "الذهب"
+          },
+          "explanation": "الحديد مادة مغناطيسية حديدية تنجذب بقوة إلى المغناطيس."
+        },
+        "zh-CN": {
+          "question": "哪种金属会被普通磁铁强烈吸引？",
+          "options": {
+            "A": "铝",
+            "B": "铜",
+            "C": "铁",
+            "D": "金"
+          },
+          "explanation": "铁是一种铁磁性材料，会受到磁铁的强烈吸引。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-017",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel instrument utilise le champ magnétique terrestre pour indiquer les directions ?",
+          "options": {
+            "A": "Le thermomètre",
+            "B": "Le baromètre",
+            "C": "Le chronomètre",
+            "D": "La boussole"
+          },
+          "explanation": "L'aiguille aimantée d'une boussole s'oriente selon le champ magnétique terrestre et aide à repérer le nord."
+        },
+        "en": {
+          "question": "Which instrument uses Earth's magnetic field to indicate directions?",
+          "options": {
+            "A": "Thermometer",
+            "B": "Barometer",
+            "C": "Stopwatch",
+            "D": "Compass"
+          },
+          "explanation": "A compass's magnetized needle aligns with Earth's magnetic field and helps identify north."
+        },
+        "es": {
+          "question": "¿Qué instrumento utiliza el campo magnético terrestre para indicar direcciones?",
+          "options": {
+            "A": "Termómetro",
+            "B": "Barómetro",
+            "C": "Cronómetro",
+            "D": "Brújula"
+          },
+          "explanation": "La aguja imantada de una brújula se orienta según el campo magnético terrestre y ayuda a localizar el norte."
+        },
+        "pt": {
+          "question": "Que instrumento utiliza o campo magnético terrestre para indicar direções?",
+          "options": {
+            "A": "Termómetro",
+            "B": "Barómetro",
+            "C": "Cronómetro",
+            "D": "Bússola"
+          },
+          "explanation": "A agulha magnetizada de uma bússola orienta-se pelo campo magnético terrestre e ajuda a localizar o norte."
+        },
+        "ht": {
+          "question": "Ki enstriman ki sèvi ak chan mayetik Latè pou montre direksyon?",
+          "options": {
+            "A": "Tèmomèt",
+            "B": "Baromèt",
+            "C": "Kwonomèt",
+            "D": "Bousòl"
+          },
+          "explanation": "Zegwi mayetize yon bousòl oryante selon chan mayetik Latè epi li ede jwenn direksyon nò."
+        },
+        "de": {
+          "question": "Welches Instrument nutzt das Erdmagnetfeld zur Anzeige von Richtungen?",
+          "options": {
+            "A": "Thermometer",
+            "B": "Barometer",
+            "C": "Stoppuhr",
+            "D": "Kompass"
+          },
+          "explanation": "Die magnetisierte Nadel eines Kompasses richtet sich am Erdmagnetfeld aus und hilft, Norden zu bestimmen."
+        },
+        "ar": {
+          "question": "أي أداة تستخدم المجال المغناطيسي للأرض لتحديد الاتجاهات؟",
+          "options": {
+            "A": "مقياس الحرارة",
+            "B": "البارومتر",
+            "C": "ساعة الإيقاف",
+            "D": "البوصلة"
+          },
+          "explanation": "تتجه إبرة البوصلة الممغنطة وفق المجال المغناطيسي للأرض وتساعد على تحديد الشمال."
+        },
+        "zh-CN": {
+          "question": "哪种仪器利用地球磁场来指示方向？",
+          "options": {
+            "A": "温度计",
+            "B": "气压计",
+            "C": "秒表",
+            "D": "指南针"
+          },
+          "explanation": "指南针的磁针会根据地球磁场定向，帮助人们辨认北方。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-018",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on un aimant créé grâce au passage d'un courant électrique dans une bobine ?",
+          "options": {
+            "A": "Un aimant permanent",
+            "B": "Un électroaimant",
+            "C": "Un isolant",
+            "D": "Un générateur solaire"
+          },
+          "explanation": "Un électroaimant produit un champ magnétique grâce au courant électrique qui traverse une bobine."
+        },
+        "en": {
+          "question": "What is a magnet created by passing electric current through a coil called?",
+          "options": {
+            "A": "A permanent magnet",
+            "B": "An electromagnet",
+            "C": "An insulator",
+            "D": "A solar generator"
+          },
+          "explanation": "An electromagnet produces a magnetic field through the electric current flowing in a coil."
+        },
+        "es": {
+          "question": "¿Cómo se llama un imán creado mediante el paso de corriente eléctrica por una bobina?",
+          "options": {
+            "A": "Imán permanente",
+            "B": "Electroimán",
+            "C": "Aislante",
+            "D": "Generador solar"
+          },
+          "explanation": "Un electroimán produce un campo magnético gracias a la corriente eléctrica que circula por una bobina."
+        },
+        "pt": {
+          "question": "Como se chama um íman criado pela passagem de corrente elétrica numa bobina?",
+          "options": {
+            "A": "Íman permanente",
+            "B": "Eletroíman",
+            "C": "Isolante",
+            "D": "Gerador solar"
+          },
+          "explanation": "Um eletroíman produz um campo magnético graças à corrente elétrica que atravessa uma bobina."
+        },
+        "ht": {
+          "question": "Ki non yon leman yo kreye lè kouran elektrik pase nan yon bobin?",
+          "options": {
+            "A": "Yon leman pèmanan",
+            "B": "Yon elektwoleman",
+            "C": "Yon izolan",
+            "D": "Yon jeneratè solè"
+          },
+          "explanation": "Yon elektwoleman pwodui yon chan mayetik grasa kouran elektrik ki pase nan yon bobin."
+        },
+        "de": {
+          "question": "Wie nennt man einen Magneten, der durch elektrischen Strom in einer Spule entsteht?",
+          "options": {
+            "A": "Dauermagnet",
+            "B": "Elektromagnet",
+            "C": "Isolator",
+            "D": "Solargenerator"
+          },
+          "explanation": "Ein Elektromagnet erzeugt durch den Strom in einer Spule ein Magnetfeld."
+        },
+        "ar": {
+          "question": "ماذا يسمى المغناطيس الذي يتكون بمرور تيار كهربائي في ملف؟",
+          "options": {
+            "A": "مغناطيس دائم",
+            "B": "مغناطيس كهربائي",
+            "C": "عازل",
+            "D": "مولد شمسي"
+          },
+          "explanation": "ينتج المغناطيس الكهربائي مجالًا مغناطيسيًا بفضل التيار المار في الملف."
+        },
+        "zh-CN": {
+          "question": "通过线圈中的电流产生的磁铁叫什么？",
+          "options": {
+            "A": "永磁体",
+            "B": "电磁铁",
+            "C": "绝缘体",
+            "D": "太阳能发电机"
+          },
+          "explanation": "电磁铁利用流过线圈的电流产生磁场。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-019",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel phénomène relie l'électricité et le magnétisme dans un moteur électrique ?",
+          "options": {
+            "A": "La photosynthèse",
+            "B": "La gravitation",
+            "C": "L'électromagnétisme",
+            "D": "La fusion chimique"
+          },
+          "explanation": "L'électromagnétisme décrit les interactions entre les phénomènes électriques et magnétiques, utilisées notamment dans les moteurs."
+        },
+        "en": {
+          "question": "Which phenomenon connects electricity and magnetism in an electric motor?",
+          "options": {
+            "A": "Photosynthesis",
+            "B": "Gravity",
+            "C": "Electromagnetism",
+            "D": "Chemical fusion"
+          },
+          "explanation": "Electromagnetism describes interactions between electrical and magnetic phenomena, which are used in motors."
+        },
+        "es": {
+          "question": "¿Qué fenómeno relaciona la electricidad y el magnetismo en un motor eléctrico?",
+          "options": {
+            "A": "Fotosíntesis",
+            "B": "Gravitación",
+            "C": "Electromagnetismo",
+            "D": "Fusión química"
+          },
+          "explanation": "El electromagnetismo describe las interacciones entre los fenómenos eléctricos y magnéticos, utilizadas en los motores."
+        },
+        "pt": {
+          "question": "Que fenómeno relaciona a eletricidade e o magnetismo num motor elétrico?",
+          "options": {
+            "A": "Fotossíntese",
+            "B": "Gravitação",
+            "C": "Eletromagnetismo",
+            "D": "Fusão química"
+          },
+          "explanation": "O eletromagnetismo descreve as interações entre fenómenos elétricos e magnéticos, utilizadas nos motores."
+        },
+        "ht": {
+          "question": "Ki fenomèn ki konekte elektrisite ak mayetis nan yon motè elektrik?",
+          "options": {
+            "A": "Fotosentèz",
+            "B": "Gravitasyon",
+            "C": "Elektwomayetis",
+            "D": "Fizyon chimik"
+          },
+          "explanation": "Elektwomayetis dekri entèraksyon ant fenomèn elektrik ak mayetik, ki sèvi nan motè yo."
+        },
+        "de": {
+          "question": "Welches Phänomen verbindet Elektrizität und Magnetismus in einem Elektromotor?",
+          "options": {
+            "A": "Photosynthese",
+            "B": "Gravitation",
+            "C": "Elektromagnetismus",
+            "D": "Chemische Fusion"
+          },
+          "explanation": "Der Elektromagnetismus beschreibt die Wechselwirkungen zwischen elektrischen und magnetischen Phänomenen, die in Motoren genutzt werden."
+        },
+        "ar": {
+          "question": "ما الظاهرة التي تربط الكهرباء والمغناطيسية في المحرك الكهربائي؟",
+          "options": {
+            "A": "البناء الضوئي",
+            "B": "الجاذبية",
+            "C": "الكهرومغناطيسية",
+            "D": "الاندماج الكيميائي"
+          },
+          "explanation": "تصف الكهرومغناطيسية التفاعلات بين الظواهر الكهربائية والمغناطيسية، وتُستخدم في المحركات."
+        },
+        "zh-CN": {
+          "question": "电动机中连接电与磁的现象是什么？",
+          "options": {
+            "A": "光合作用",
+            "B": "引力",
+            "C": "电磁学",
+            "D": "化学融合"
+          },
+          "explanation": "电磁学研究电现象与磁现象之间的相互作用，这些作用被应用于电动机。"
+        }
+      }
+    },
+    {
+      "id": "SCI-009-020",
+      "categoryId": "science",
+      "seriesId": "SCI-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique est célèbre pour ses travaux sur l'électromagnétisme et l'induction électromagnétique ?",
+          "options": {
+            "A": "Michael Faraday",
+            "B": "Charles Darwin",
+            "C": "Louis Pasteur",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Michael Faraday a réalisé des découvertes fondamentales sur l'induction électromagnétique, qui ont contribué au développement des générateurs électriques."
+        },
+        "en": {
+          "question": "Which scientist is famous for his work on electromagnetism and electromagnetic induction?",
+          "options": {
+            "A": "Michael Faraday",
+            "B": "Charles Darwin",
+            "C": "Louis Pasteur",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Michael Faraday made fundamental discoveries about electromagnetic induction that contributed to the development of electric generators."
+        },
+        "es": {
+          "question": "¿Qué científico es famoso por sus trabajos sobre el electromagnetismo y la inducción electromagnética?",
+          "options": {
+            "A": "Michael Faraday",
+            "B": "Charles Darwin",
+            "C": "Louis Pasteur",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Michael Faraday realizó descubrimientos fundamentales sobre la inducción electromagnética que contribuyeron al desarrollo de los generadores eléctricos."
+        },
+        "pt": {
+          "question": "Que cientista é famoso pelos seus trabalhos sobre eletromagnetismo e indução eletromagnética?",
+          "options": {
+            "A": "Michael Faraday",
+            "B": "Charles Darwin",
+            "C": "Louis Pasteur",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Michael Faraday fez descobertas fundamentais sobre a indução eletromagnética que contribuíram para o desenvolvimento dos geradores elétricos."
+        },
+        "ht": {
+          "question": "Ki syantifik ki popilè pou travay li sou elektwomayetis ak endiksyon elektwomayetik?",
+          "options": {
+            "A": "Michael Faraday",
+            "B": "Charles Darwin",
+            "C": "Louis Pasteur",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Michael Faraday te fè dekouvèt enpòtan sou endiksyon elektwomayetik ki te ede devlopman jeneratè elektrik yo."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler ist für seine Arbeiten zum Elektromagnetismus und zur elektromagnetischen Induktion bekannt?",
+          "options": {
+            "A": "Michael Faraday",
+            "B": "Charles Darwin",
+            "C": "Louis Pasteur",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Michael Faraday machte grundlegende Entdeckungen zur elektromagnetischen Induktion, die zur Entwicklung elektrischer Generatoren beitrugen."
+        },
+        "ar": {
+          "question": "أي عالم اشتهر بأبحاثه في الكهرومغناطيسية والحث الكهرومغناطيسي؟",
+          "options": {
+            "A": "مايكل فاراداي",
+            "B": "تشارلز داروين",
+            "C": "لويس باستور",
+            "D": "غريغور مندل"
+          },
+          "explanation": "حقق مايكل فاراداي اكتشافات أساسية في الحث الكهرومغناطيسي ساهمت في تطوير المولدات الكهربائية."
+        },
+        "zh-CN": {
+          "question": "哪位科学家因电磁学和电磁感应方面的研究而闻名？",
+          "options": {
+            "A": "迈克尔·法拉第",
+            "B": "查尔斯·达尔文",
+            "C": "路易·巴斯德",
+            "D": "格雷戈尔·孟德尔"
+          },
+          "explanation": "迈克尔·法拉第在电磁感应方面取得了重要发现，为发电机的发展作出了贡献。"
+        }
+      }
+    }
+  ]
+}

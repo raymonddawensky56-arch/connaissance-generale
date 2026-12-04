@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-005",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-005-001",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qu'est-ce qu'un atome ?",
+          "options": {
+            "A": "Un groupe de cellules",
+            "B": "Une unité fondamentale de la matière",
+            "C": "Un type d'énergie",
+            "D": "Un morceau de lumière"
+          },
+          "explanation": "Un atome est une unité fondamentale de la matière qui conserve les propriétés d'un élément chimique."
+        },
+        "en": {
+          "question": "What is an atom?",
+          "options": {
+            "A": "A group of cells",
+            "B": "A fundamental unit of matter",
+            "C": "A type of energy",
+            "D": "A piece of light"
+          },
+          "explanation": "An atom is a fundamental unit of matter that retains the properties of a chemical element."
+        },
+        "es": {
+          "question": "¿Qué es un átomo?",
+          "options": {
+            "A": "Un grupo de células",
+            "B": "Una unidad fundamental de la materia",
+            "C": "Un tipo de energía",
+            "D": "Un fragmento de luz"
+          },
+          "explanation": "Un átomo es una unidad fundamental de la materia que conserva las propiedades de un elemento químico."
+        },
+        "pt": {
+          "question": "O que é um átomo?",
+          "options": {
+            "A": "Um grupo de células",
+            "B": "Uma unidade fundamental da matéria",
+            "C": "Um tipo de energia",
+            "D": "Um pedaço de luz"
+          },
+          "explanation": "Um átomo é uma unidade fundamental da matéria que mantém as propriedades de um elemento químico."
+        },
+        "ht": {
+          "question": "Kisa yon atòm ye?",
+          "options": {
+            "A": "Yon gwoup selil",
+            "B": "Yon inite fondamantal nan matyè",
+            "C": "Yon kalite enèji",
+            "D": "Yon moso limyè"
+          },
+          "explanation": "Yon atòm se yon inite fondamantal nan matyè ki konsève pwopriyete yon eleman chimik."
+        },
+        "de": {
+          "question": "Was ist ein Atom?",
+          "options": {
+            "A": "Eine Gruppe von Zellen",
+            "B": "Eine grundlegende Einheit der Materie",
+            "C": "Eine Energieart",
+            "D": "Ein Stück Licht"
+          },
+          "explanation": "Ein Atom ist eine grundlegende Einheit der Materie, die die Eigenschaften eines chemischen Elements bewahrt."
+        },
+        "ar": {
+          "question": "ما هي الذرة؟",
+          "options": {
+            "A": "مجموعة من الخلايا",
+            "B": "وحدة أساسية من المادة",
+            "C": "نوع من الطاقة",
+            "D": "قطعة من الضوء"
+          },
+          "explanation": "الذرة وحدة أساسية من المادة تحتفظ بخصائص العنصر الكيميائي."
+        },
+        "zh-CN": {
+          "question": "什么是原子？",
+          "options": {
+            "A": "一组细胞",
+            "B": "物质的基本单位",
+            "C": "一种能量",
+            "D": "一块光"
+          },
+          "explanation": "原子是物质的基本单位，能够保留化学元素的性质。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-002",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelles sont les trois principales particules subatomiques d'un atome ?",
+          "options": {
+            "A": "Les cellules, les tissus et les organes",
+            "B": "Les molécules, les ions et les cristaux",
+            "C": "Les protons, les molécules et les neutrons",
+            "D": "Les protons, les neutrons et les électrons"
+          },
+          "explanation": "Un atome comprend des protons et des neutrons dans son noyau, ainsi que des électrons autour du noyau."
+        },
+        "en": {
+          "question": "What are the three main subatomic particles in an atom?",
+          "options": {
+            "A": "Cells, tissues, and organs",
+            "B": "Molecules, ions, and crystals",
+            "C": "Protons, molecules, and neutrons",
+            "D": "Protons, neutrons, and electrons"
+          },
+          "explanation": "An atom has protons and neutrons in its nucleus, with electrons around the nucleus."
+        },
+        "es": {
+          "question": "¿Cuáles son las tres partículas subatómicas principales de un átomo?",
+          "options": {
+            "A": "Células, tejidos y órganos",
+            "B": "Moléculas, iones y cristales",
+            "C": "Protones, moléculas y neutrones",
+            "D": "Protones, neutrones y electrones"
+          },
+          "explanation": "Un átomo tiene protones y neutrones en su núcleo, y electrones alrededor del núcleo."
+        },
+        "pt": {
+          "question": "Quais são as três principais partículas subatômicas de um átomo?",
+          "options": {
+            "A": "Células, tecidos e órgãos",
+            "B": "Moléculas, íons e cristais",
+            "C": "Prótons, moléculas e nêutrons",
+            "D": "Prótons, nêutrons e elétrons"
+          },
+          "explanation": "Um átomo possui prótons e nêutrons no núcleo e elétrons ao redor dele."
+        },
+        "ht": {
+          "question": "Ki twa prensipal patikil ki fòme yon atòm?",
+          "options": {
+            "A": "Selil, tisi ak ògàn",
+            "B": "Molekil, iyon ak kristal",
+            "C": "Pwoton, molekil ak netwon",
+            "D": "Pwoton, netwon ak elektwon"
+          },
+          "explanation": "Yon atòm gen pwoton ak netwon nan nwayo li, epi elektwon ki alantou nwayo a."
+        },
+        "de": {
+          "question": "Was sind die drei wichtigsten subatomaren Teilchen eines Atoms?",
+          "options": {
+            "A": "Zellen, Gewebe und Organe",
+            "B": "Moleküle, Ionen und Kristalle",
+            "C": "Protonen, Moleküle und Neutronen",
+            "D": "Protonen, Neutronen und Elektronen"
+          },
+          "explanation": "Ein Atom enthält Protonen und Neutronen im Kern sowie Elektronen um den Kern herum."
+        },
+        "ar": {
+          "question": "ما الجسيمات الثلاثة الرئيسية داخل الذرة؟",
+          "options": {
+            "A": "الخلايا والأنسجة والأعضاء",
+            "B": "الجزيئات والأيونات والبلورات",
+            "C": "البروتونات والجزيئات والنيوترونات",
+            "D": "البروتونات والنيوترونات والإلكترونات"
+          },
+          "explanation": "توجد البروتونات والنيوترونات في نواة الذرة، بينما توجد الإلكترونات حول النواة."
+        },
+        "zh-CN": {
+          "question": "原子中的三种主要亚原子粒子是什么？",
+          "options": {
+            "A": "细胞、组织和器官",
+            "B": "分子、离子和晶体",
+            "C": "质子、分子和中子",
+            "D": "质子、中子和电子"
+          },
+          "explanation": "原子核中有质子和中子，原子核周围有电子。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-003",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle particule porte une charge électrique positive ?",
+          "options": {
+            "A": "Le proton",
+            "B": "L'électron",
+            "C": "Le neutron",
+            "D": "Le photon"
+          },
+          "explanation": "Le proton porte une charge électrique positive."
+        },
+        "en": {
+          "question": "Which particle carries a positive electric charge?",
+          "options": {
+            "A": "The proton",
+            "B": "The electron",
+            "C": "The neutron",
+            "D": "The photon"
+          },
+          "explanation": "A proton carries a positive electric charge."
+        },
+        "es": {
+          "question": "¿Qué partícula tiene una carga eléctrica positiva?",
+          "options": {
+            "A": "El protón",
+            "B": "El electrón",
+            "C": "El neutrón",
+            "D": "El fotón"
+          },
+          "explanation": "El protón tiene una carga eléctrica positiva."
+        },
+        "pt": {
+          "question": "Qual partícula possui carga elétrica positiva?",
+          "options": {
+            "A": "O próton",
+            "B": "O elétron",
+            "C": "O nêutron",
+            "D": "O fóton"
+          },
+          "explanation": "O próton possui carga elétrica positiva."
+        },
+        "ht": {
+          "question": "Ki patikil ki gen chaj elektrik pozitif?",
+          "options": {
+            "A": "Pwoton an",
+            "B": "Elektwon an",
+            "C": "Netwon an",
+            "D": "Foton an"
+          },
+          "explanation": "Pwoton an gen yon chaj elektrik pozitif."
+        },
+        "de": {
+          "question": "Welches Teilchen trägt eine positive elektrische Ladung?",
+          "options": {
+            "A": "Das Proton",
+            "B": "Das Elektron",
+            "C": "Das Neutron",
+            "D": "Das Photon"
+          },
+          "explanation": "Ein Proton trägt eine positive elektrische Ladung."
+        },
+        "ar": {
+          "question": "أي جسيم يحمل شحنة كهربائية موجبة؟",
+          "options": {
+            "A": "البروتون",
+            "B": "الإلكترون",
+            "C": "النيوترون",
+            "D": "الفوتون"
+          },
+          "explanation": "يحمل البروتون شحنة كهربائية موجبة."
+        },
+        "zh-CN": {
+          "question": "哪种粒子带正电荷？",
+          "options": {
+            "A": "质子",
+            "B": "电子",
+            "C": "中子",
+            "D": "光子"
+          },
+          "explanation": "质子带有正电荷。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-004",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle particule subatomique porte une charge négative ?",
+          "options": {
+            "A": "Le proton",
+            "B": "Le neutron",
+            "C": "L'électron",
+            "D": "Le noyau"
+          },
+          "explanation": "L'électron porte une charge électrique négative."
+        },
+        "en": {
+          "question": "Which subatomic particle carries a negative charge?",
+          "options": {
+            "A": "The proton",
+            "B": "The neutron",
+            "C": "The electron",
+            "D": "The nucleus"
+          },
+          "explanation": "An electron carries a negative electric charge."
+        },
+        "es": {
+          "question": "¿Qué partícula subatómica tiene carga negativa?",
+          "options": {
+            "A": "El protón",
+            "B": "El neutrón",
+            "C": "El electrón",
+            "D": "El núcleo"
+          },
+          "explanation": "El electrón tiene una carga eléctrica negativa."
+        },
+        "pt": {
+          "question": "Qual partícula subatômica possui carga negativa?",
+          "options": {
+            "A": "O próton",
+            "B": "O nêutron",
+            "C": "O elétron",
+            "D": "O núcleo"
+          },
+          "explanation": "O elétron possui carga elétrica negativa."
+        },
+        "ht": {
+          "question": "Ki patikil ki gen chaj negatif?",
+          "options": {
+            "A": "Pwoton an",
+            "B": "Netwon an",
+            "C": "Elektwon an",
+            "D": "Nwayo a"
+          },
+          "explanation": "Elektwon an gen yon chaj elektrik negatif."
+        },
+        "de": {
+          "question": "Welches subatomare Teilchen trägt eine negative Ladung?",
+          "options": {
+            "A": "Das Proton",
+            "B": "Das Neutron",
+            "C": "Das Elektron",
+            "D": "Der Atomkern"
+          },
+          "explanation": "Ein Elektron trägt eine negative elektrische Ladung."
+        },
+        "ar": {
+          "question": "أي جسيم دون ذري يحمل شحنة سالبة؟",
+          "options": {
+            "A": "البروتون",
+            "B": "النيوترون",
+            "C": "الإلكترون",
+            "D": "النواة"
+          },
+          "explanation": "يحمل الإلكترون شحنة كهربائية سالبة."
+        },
+        "zh-CN": {
+          "question": "哪种亚原子粒子带负电荷？",
+          "options": {
+            "A": "质子",
+            "B": "中子",
+            "C": "电子",
+            "D": "原子核"
+          },
+          "explanation": "电子带有负电荷。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-005",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle particule subatomique ne possède aucune charge électrique ?",
+          "options": {
+            "A": "Le proton",
+            "B": "Le neutron",
+            "C": "L'électron",
+            "D": "L'ion"
+          },
+          "explanation": "Le neutron est électriquement neutre."
+        },
+        "en": {
+          "question": "Which subatomic particle has no electric charge?",
+          "options": {
+            "A": "The proton",
+            "B": "The neutron",
+            "C": "The electron",
+            "D": "The ion"
+          },
+          "explanation": "A neutron is electrically neutral."
+        },
+        "es": {
+          "question": "¿Qué partícula subatómica no tiene carga eléctrica?",
+          "options": {
+            "A": "El protón",
+            "B": "El neutrón",
+            "C": "El electrón",
+            "D": "El ion"
+          },
+          "explanation": "El neutrón es eléctricamente neutro."
+        },
+        "pt": {
+          "question": "Qual partícula subatômica não possui carga elétrica?",
+          "options": {
+            "A": "O próton",
+            "B": "O nêutron",
+            "C": "O elétron",
+            "D": "O íon"
+          },
+          "explanation": "O nêutron é eletricamente neutro."
+        },
+        "ht": {
+          "question": "Ki patikil ki pa gen okenn chaj elektrik?",
+          "options": {
+            "A": "Pwoton an",
+            "B": "Netwon an",
+            "C": "Elektwon an",
+            "D": "Iyon an"
+          },
+          "explanation": "Netwon an pa gen chaj elektrik."
+        },
+        "de": {
+          "question": "Welches subatomare Teilchen besitzt keine elektrische Ladung?",
+          "options": {
+            "A": "Das Proton",
+            "B": "Das Neutron",
+            "C": "Das Elektron",
+            "D": "Das Ion"
+          },
+          "explanation": "Ein Neutron ist elektrisch neutral."
+        },
+        "ar": {
+          "question": "أي جسيم دون ذري لا يحمل أي شحنة كهربائية؟",
+          "options": {
+            "A": "البروتون",
+            "B": "النيوترون",
+            "C": "الإلكترون",
+            "D": "الأيون"
+          },
+          "explanation": "النيوترون متعادل كهربائيًا."
+        },
+        "zh-CN": {
+          "question": "哪种亚原子粒子不带电荷？",
+          "options": {
+            "A": "质子",
+            "B": "中子",
+            "C": "电子",
+            "D": "离子"
+          },
+          "explanation": "中子不带电荷，呈电中性。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-006",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Où se trouvent les protons et les neutrons dans un atome ?",
+          "options": {
+            "A": "À l'extérieur de l'atome",
+            "B": "Dans les molécules voisines",
+            "C": "Dans les électrons",
+            "D": "Dans le noyau"
+          },
+          "explanation": "Les protons et les neutrons se trouvent dans le noyau central de l'atome."
+        },
+        "en": {
+          "question": "Where are protons and neutrons located in an atom?",
+          "options": {
+            "A": "Outside the atom",
+            "B": "In neighboring molecules",
+            "C": "Inside electrons",
+            "D": "In the nucleus"
+          },
+          "explanation": "Protons and neutrons are located in the central nucleus of an atom."
+        },
+        "es": {
+          "question": "¿Dónde se encuentran los protones y los neutrones en un átomo?",
+          "options": {
+            "A": "Fuera del átomo",
+            "B": "En las moléculas vecinas",
+            "C": "Dentro de los electrones",
+            "D": "En el núcleo"
+          },
+          "explanation": "Los protones y los neutrones se encuentran en el núcleo central del átomo."
+        },
+        "pt": {
+          "question": "Onde se encontram os prótons e os nêutrons em um átomo?",
+          "options": {
+            "A": "Fora do átomo",
+            "B": "Nas moléculas vizinhas",
+            "C": "Dentro dos elétrons",
+            "D": "No núcleo"
+          },
+          "explanation": "Os prótons e os nêutrons encontram-se no núcleo central do átomo."
+        },
+        "ht": {
+          "question": "Ki kote pwoton ak netwon yo ye nan yon atòm?",
+          "options": {
+            "A": "Deyò atòm nan",
+            "B": "Nan molekil ki toupre yo",
+            "C": "Anndan elektwon yo",
+            "D": "Nan nwayo a"
+          },
+          "explanation": "Pwoton ak netwon yo chita nan nwayo ki nan sant atòm nan."
+        },
+        "de": {
+          "question": "Wo befinden sich Protonen und Neutronen in einem Atom?",
+          "options": {
+            "A": "Außerhalb des Atoms",
+            "B": "In benachbarten Molekülen",
+            "C": "In den Elektronen",
+            "D": "Im Atomkern"
+          },
+          "explanation": "Protonen und Neutronen befinden sich im zentralen Atomkern."
+        },
+        "ar": {
+          "question": "أين توجد البروتونات والنيوترونات في الذرة؟",
+          "options": {
+            "A": "خارج الذرة",
+            "B": "في الجزيئات المجاورة",
+            "C": "داخل الإلكترونات",
+            "D": "في النواة"
+          },
+          "explanation": "توجد البروتونات والنيوترونات في نواة الذرة المركزية."
+        },
+        "zh-CN": {
+          "question": "原子中的质子和中子位于哪里？",
+          "options": {
+            "A": "原子外部",
+            "B": "相邻的分子中",
+            "C": "电子内部",
+            "D": "原子核中"
+          },
+          "explanation": "质子和中子位于原子的中心原子核中。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-007",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel élément détermine l'identité chimique d'un atome ?",
+          "options": {
+            "A": "Le nombre de neutrons",
+            "B": "La taille de l'atome",
+            "C": "Le nombre de protons",
+            "D": "La température"
+          },
+          "explanation": "Le nombre de protons, appelé numéro atomique, définit l'élément chimique."
+        },
+        "en": {
+          "question": "What determines the chemical identity of an atom?",
+          "options": {
+            "A": "The number of neutrons",
+            "B": "The size of the atom",
+            "C": "The number of protons",
+            "D": "The temperature"
+          },
+          "explanation": "The number of protons, called the atomic number, defines the chemical element."
+        },
+        "es": {
+          "question": "¿Qué determina la identidad química de un átomo?",
+          "options": {
+            "A": "El número de neutrones",
+            "B": "El tamaño del átomo",
+            "C": "El número de protones",
+            "D": "La temperatura"
+          },
+          "explanation": "El número de protones, llamado número atómico, define el elemento químico."
+        },
+        "pt": {
+          "question": "O que determina a identidade química de um átomo?",
+          "options": {
+            "A": "O número de nêutrons",
+            "B": "O tamanho do átomo",
+            "C": "O número de prótons",
+            "D": "A temperatura"
+          },
+          "explanation": "O número de prótons, chamado número atômico, define o elemento químico."
+        },
+        "ht": {
+          "question": "Kisa ki detèmine idantite chimik yon atòm?",
+          "options": {
+            "A": "Kantite netwon yo",
+            "B": "Gwosè atòm nan",
+            "C": "Kantite pwoton yo",
+            "D": "Tanperati a"
+          },
+          "explanation": "Kantite pwoton yo, yo rele nimewo atomik, defini eleman chimik la."
+        },
+        "de": {
+          "question": "Was bestimmt die chemische Identität eines Atoms?",
+          "options": {
+            "A": "Die Anzahl der Neutronen",
+            "B": "Die Größe des Atoms",
+            "C": "Die Anzahl der Protonen",
+            "D": "Die Temperatur"
+          },
+          "explanation": "Die Anzahl der Protonen, die Ordnungszahl genannt wird, bestimmt das chemische Element."
+        },
+        "ar": {
+          "question": "ما الذي يحدد الهوية الكيميائية للذرة؟",
+          "options": {
+            "A": "عدد النيوترونات",
+            "B": "حجم الذرة",
+            "C": "عدد البروتونات",
+            "D": "درجة الحرارة"
+          },
+          "explanation": "عدد البروتونات، ويسمى العدد الذري، هو الذي يحدد العنصر الكيميائي."
+        },
+        "zh-CN": {
+          "question": "什么决定了原子的化学身份？",
+          "options": {
+            "A": "中子的数量",
+            "B": "原子的大小",
+            "C": "质子的数量",
+            "D": "温度"
+          },
+          "explanation": "质子的数量称为原子序数，它决定了化学元素的种类。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-008",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Qu'est-ce qu'une molécule ?",
+          "options": {
+            "A": "Un ensemble d'atomes liés entre eux",
+            "B": "Une seule particule de lumière",
+            "C": "Un type de cellule",
+            "D": "Un noyau atomique isolé"
+          },
+          "explanation": "Une molécule est un ensemble d'au moins deux atomes liés chimiquement."
+        },
+        "en": {
+          "question": "What is a molecule?",
+          "options": {
+            "A": "A group of atoms bonded together",
+            "B": "A single particle of light",
+            "C": "A type of cell",
+            "D": "An isolated atomic nucleus"
+          },
+          "explanation": "A molecule is a group of at least two atoms chemically bonded together."
+        },
+        "es": {
+          "question": "¿Qué es una molécula?",
+          "options": {
+            "A": "Un conjunto de átomos unidos entre sí",
+            "B": "Una sola partícula de luz",
+            "C": "Un tipo de célula",
+            "D": "Un núcleo atómico aislado"
+          },
+          "explanation": "Una molécula es un conjunto de al menos dos átomos unidos químicamente."
+        },
+        "pt": {
+          "question": "O que é uma molécula?",
+          "options": {
+            "A": "Um conjunto de átomos ligados entre si",
+            "B": "Uma única partícula de luz",
+            "C": "Um tipo de célula",
+            "D": "Um núcleo atômico isolado"
+          },
+          "explanation": "Uma molécula é um conjunto de pelo menos dois átomos ligados quimicamente."
+        },
+        "ht": {
+          "question": "Kisa yon molekil ye?",
+          "options": {
+            "A": "Yon gwoup atòm ki kole ansanm",
+            "B": "Yon sèl patikil limyè",
+            "C": "Yon kalite selil",
+            "D": "Yon nwayo atòm ki poukont li"
+          },
+          "explanation": "Yon molekil se yon gwoup ki gen omwen de atòm ki mare ansanm chimikman."
+        },
+        "de": {
+          "question": "Was ist ein Molekül?",
+          "options": {
+            "A": "Eine Gruppe miteinander verbundener Atome",
+            "B": "Ein einzelnes Lichtteilchen",
+            "C": "Eine Art Zelle",
+            "D": "Ein isolierter Atomkern"
+          },
+          "explanation": "Ein Molekül besteht aus mindestens zwei chemisch miteinander verbundenen Atomen."
+        },
+        "ar": {
+          "question": "ما هو الجزيء؟",
+          "options": {
+            "A": "مجموعة من الذرات المرتبطة معًا",
+            "B": "جسيم واحد من الضوء",
+            "C": "نوع من الخلايا",
+            "D": "نواة ذرية منفردة"
+          },
+          "explanation": "الجزيء مجموعة تتكون من ذرتين على الأقل مرتبطتين كيميائيًا."
+        },
+        "zh-CN": {
+          "question": "什么是分子？",
+          "options": {
+            "A": "由相互结合的原子组成的集合",
+            "B": "一个光粒子",
+            "C": "一种细胞",
+            "D": "一个孤立的原子核"
+          },
+          "explanation": "分子是由至少两个通过化学键结合的原子组成的。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-009",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la formule chimique de l'eau ?",
+          "options": {
+            "A": "CO2",
+            "B": "O2",
+            "C": "NaCl",
+            "D": "H2O"
+          },
+          "explanation": "Une molécule d'eau contient deux atomes d'hydrogène et un atome d'oxygène."
+        },
+        "en": {
+          "question": "What is the chemical formula of water?",
+          "options": {
+            "A": "CO2",
+            "B": "O2",
+            "C": "NaCl",
+            "D": "H2O"
+          },
+          "explanation": "A water molecule contains two hydrogen atoms and one oxygen atom."
+        },
+        "es": {
+          "question": "¿Cuál es la fórmula química del agua?",
+          "options": {
+            "A": "CO2",
+            "B": "O2",
+            "C": "NaCl",
+            "D": "H2O"
+          },
+          "explanation": "Una molécula de agua contiene dos átomos de hidrógeno y uno de oxígeno."
+        },
+        "pt": {
+          "question": "Qual é a fórmula química da água?",
+          "options": {
+            "A": "CO2",
+            "B": "O2",
+            "C": "NaCl",
+            "D": "H2O"
+          },
+          "explanation": "Uma molécula de água contém dois átomos de hidrogênio e um de oxigênio."
+        },
+        "ht": {
+          "question": "Ki fòmil chimik dlo a?",
+          "options": {
+            "A": "CO2",
+            "B": "O2",
+            "C": "NaCl",
+            "D": "H2O"
+          },
+          "explanation": "Yon molekil dlo gen de atòm idwojèn ak yon atòm oksijèn."
+        },
+        "de": {
+          "question": "Wie lautet die chemische Formel von Wasser?",
+          "options": {
+            "A": "CO2",
+            "B": "O2",
+            "C": "NaCl",
+            "D": "H2O"
+          },
+          "explanation": "Ein Wassermolekül enthält zwei Wasserstoffatome und ein Sauerstoffatom."
+        },
+        "ar": {
+          "question": "ما الصيغة الكيميائية للماء؟",
+          "options": {
+            "A": "CO2",
+            "B": "O2",
+            "C": "NaCl",
+            "D": "H2O"
+          },
+          "explanation": "يتكون جزيء الماء من ذرتي هيدروجين وذرة أكسجين واحدة."
+        },
+        "zh-CN": {
+          "question": "水的化学式是什么？",
+          "options": {
+            "A": "CO2",
+            "B": "O2",
+            "C": "NaCl",
+            "D": "H2O"
+          },
+          "explanation": "一个水分子由两个氢原子和一个氧原子组成。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-010",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Combien d'atomes d'hydrogène contient une molécule d'eau ?",
+          "options": {
+            "A": "Un",
+            "B": "Deux",
+            "C": "Trois",
+            "D": "Quatre"
+          },
+          "explanation": "La formule H2O indique que chaque molécule d'eau contient deux atomes d'hydrogène."
+        },
+        "en": {
+          "question": "How many hydrogen atoms are in a water molecule?",
+          "options": {
+            "A": "One",
+            "B": "Two",
+            "C": "Three",
+            "D": "Four"
+          },
+          "explanation": "The formula H2O shows that each water molecule contains two hydrogen atoms."
+        },
+        "es": {
+          "question": "¿Cuántos átomos de hidrógeno contiene una molécula de agua?",
+          "options": {
+            "A": "Uno",
+            "B": "Dos",
+            "C": "Tres",
+            "D": "Cuatro"
+          },
+          "explanation": "La fórmula H2O indica que cada molécula de agua contiene dos átomos de hidrógeno."
+        },
+        "pt": {
+          "question": "Quantos átomos de hidrogênio há em uma molécula de água?",
+          "options": {
+            "A": "Um",
+            "B": "Dois",
+            "C": "Três",
+            "D": "Quatro"
+          },
+          "explanation": "A fórmula H2O mostra que cada molécula de água contém dois átomos de hidrogênio."
+        },
+        "ht": {
+          "question": "Konbyen atòm idwojèn ki nan yon molekil dlo?",
+          "options": {
+            "A": "Youn",
+            "B": "De",
+            "C": "Twa",
+            "D": "Kat"
+          },
+          "explanation": "Fòmil H2O a montre chak molekil dlo gen de atòm idwojèn."
+        },
+        "de": {
+          "question": "Wie viele Wasserstoffatome enthält ein Wassermolekül?",
+          "options": {
+            "A": "Eins",
+            "B": "Zwei",
+            "C": "Drei",
+            "D": "Vier"
+          },
+          "explanation": "Die Formel H2O zeigt, dass jedes Wassermolekül zwei Wasserstoffatome enthält."
+        },
+        "ar": {
+          "question": "كم عدد ذرات الهيدروجين في جزيء الماء؟",
+          "options": {
+            "A": "واحدة",
+            "B": "اثنتان",
+            "C": "ثلاث",
+            "D": "أربع"
+          },
+          "explanation": "توضح الصيغة H2O أن كل جزيء ماء يحتوي على ذرتي هيدروجين."
+        },
+        "zh-CN": {
+          "question": "一个水分子含有多少个氢原子？",
+          "options": {
+            "A": "一个",
+            "B": "两个",
+            "C": "三个",
+            "D": "四个"
+          },
+          "explanation": "化学式H2O表示每个水分子含有两个氢原子。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-011",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel est le symbole chimique de l'oxygène ?",
+          "options": {
+            "A": "Ox",
+            "B": "Og",
+            "C": "O",
+            "D": "X"
+          },
+          "explanation": "Le symbole chimique de l'oxygène est la lettre O."
+        },
+        "en": {
+          "question": "What is the chemical symbol for oxygen?",
+          "options": {
+            "A": "Ox",
+            "B": "Og",
+            "C": "O",
+            "D": "X"
+          },
+          "explanation": "The chemical symbol for oxygen is the letter O."
+        },
+        "es": {
+          "question": "¿Cuál es el símbolo químico del oxígeno?",
+          "options": {
+            "A": "Ox",
+            "B": "Og",
+            "C": "O",
+            "D": "X"
+          },
+          "explanation": "El símbolo químico del oxígeno es la letra O."
+        },
+        "pt": {
+          "question": "Qual é o símbolo químico do oxigênio?",
+          "options": {
+            "A": "Ox",
+            "B": "Og",
+            "C": "O",
+            "D": "X"
+          },
+          "explanation": "O símbolo químico do oxigênio é a letra O."
+        },
+        "ht": {
+          "question": "Ki senbòl chimik oksijèn nan?",
+          "options": {
+            "A": "Ox",
+            "B": "Og",
+            "C": "O",
+            "D": "X"
+          },
+          "explanation": "Senbòl chimik oksijèn nan se lèt O."
+        },
+        "de": {
+          "question": "Was ist das chemische Symbol für Sauerstoff?",
+          "options": {
+            "A": "Ox",
+            "B": "Og",
+            "C": "O",
+            "D": "X"
+          },
+          "explanation": "Das chemische Symbol für Sauerstoff ist der Buchstabe O."
+        },
+        "ar": {
+          "question": "ما الرمز الكيميائي للأكسجين؟",
+          "options": {
+            "A": "Ox",
+            "B": "Og",
+            "C": "O",
+            "D": "X"
+          },
+          "explanation": "الرمز الكيميائي للأكسجين هو الحرف O."
+        },
+        "zh-CN": {
+          "question": "氧的化学符号是什么？",
+          "options": {
+            "A": "Ox",
+            "B": "Og",
+            "C": "O",
+            "D": "X"
+          },
+          "explanation": "氧的化学符号是字母O。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-012",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on un atome qui a gagné ou perdu un ou plusieurs électrons ?",
+          "options": {
+            "A": "Un ion",
+            "B": "Une molécule neutre",
+            "C": "Un neutron",
+            "D": "Un isotope"
+          },
+          "explanation": "Un atome qui gagne ou perd des électrons devient un ion et porte une charge électrique."
+        },
+        "en": {
+          "question": "What is an atom called when it gains or loses one or more electrons?",
+          "options": {
+            "A": "An ion",
+            "B": "A neutral molecule",
+            "C": "A neutron",
+            "D": "An isotope"
+          },
+          "explanation": "An atom that gains or loses electrons becomes an ion and carries an electric charge."
+        },
+        "es": {
+          "question": "¿Cómo se llama un átomo que gana o pierde uno o varios electrones?",
+          "options": {
+            "A": "Un ion",
+            "B": "Una molécula neutra",
+            "C": "Un neutrón",
+            "D": "Un isótopo"
+          },
+          "explanation": "Un átomo que gana o pierde electrones se convierte en un ion y adquiere carga eléctrica."
+        },
+        "pt": {
+          "question": "Como se chama um átomo que ganha ou perde um ou mais elétrons?",
+          "options": {
+            "A": "Um íon",
+            "B": "Uma molécula neutra",
+            "C": "Um nêutron",
+            "D": "Um isótopo"
+          },
+          "explanation": "Um átomo que ganha ou perde elétrons torna-se um íon e adquire carga elétrica."
+        },
+        "ht": {
+          "question": "Kijan yo rele yon atòm ki pran oswa pèdi youn oubyen plizyè elektwon?",
+          "options": {
+            "A": "Yon iyon",
+            "B": "Yon molekil net",
+            "C": "Yon netwon",
+            "D": "Yon izotòp"
+          },
+          "explanation": "Yon atòm ki pran oswa pèdi elektwon vin tounen yon iyon ki gen chaj elektrik."
+        },
+        "de": {
+          "question": "Wie nennt man ein Atom, das ein oder mehrere Elektronen aufgenommen oder abgegeben hat?",
+          "options": {
+            "A": "Ein Ion",
+            "B": "Ein neutrales Molekül",
+            "C": "Ein Neutron",
+            "D": "Ein Isotop"
+          },
+          "explanation": "Ein Atom, das Elektronen aufnimmt oder abgibt, wird zu einem elektrisch geladenen Ion."
+        },
+        "ar": {
+          "question": "ماذا يسمى atom عندما يكتسب أو يفقد إلكترونًا أو أكثر؟",
+          "options": {
+            "A": "أيون",
+            "B": "جزيء متعادل",
+            "C": "نيوترون",
+            "D": "نظير"
+          },
+          "explanation": "عندما تكتسب الذرة إلكترونات أو تفقدها تصبح أيونًا ذا شحنة كهربائية."
+        },
+        "zh-CN": {
+          "question": "原子获得或失去一个或多个电子后叫什么？",
+          "options": {
+            "A": "离子",
+            "B": "中性分子",
+            "C": "中子",
+            "D": "同位素"
+          },
+          "explanation": "原子获得或失去电子后会变成带电的离子。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-013",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on des atomes d'un même élément ayant des nombres de neutrons différents ?",
+          "options": {
+            "A": "Des molécules",
+            "B": "Des ions",
+            "C": "Des composés",
+            "D": "Des isotopes"
+          },
+          "explanation": "Les isotopes sont des atomes d'un même élément qui ont le même nombre de protons, mais des nombres de neutrons différents."
+        },
+        "en": {
+          "question": "What are atoms of the same element with different numbers of neutrons called?",
+          "options": {
+            "A": "Molecules",
+            "B": "Ions",
+            "C": "Compounds",
+            "D": "Isotopes"
+          },
+          "explanation": "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons."
+        },
+        "es": {
+          "question": "¿Cómo se llaman los átomos del mismo elemento que tienen diferentes números de neutrones?",
+          "options": {
+            "A": "Moléculas",
+            "B": "Iones",
+            "C": "Compuestos",
+            "D": "Isótopos"
+          },
+          "explanation": "Los isótopos son átomos del mismo elemento con igual número de protones y diferente número de neutrones."
+        },
+        "pt": {
+          "question": "Como são chamados os átomos do mesmo elemento com diferentes números de nêutrons?",
+          "options": {
+            "A": "Moléculas",
+            "B": "Íons",
+            "C": "Compostos",
+            "D": "Isótopos"
+          },
+          "explanation": "Isótopos são átomos do mesmo elemento com o mesmo número de prótons e diferentes números de nêutrons."
+        },
+        "ht": {
+          "question": "Kijan yo rele atòm menm eleman ki gen kantite netwon diferan?",
+          "options": {
+            "A": "Molekil",
+            "B": "Iyon",
+            "C": "Konpoze",
+            "D": "Izotòp"
+          },
+          "explanation": "Izotòp yo se atòm menm eleman ki gen menm kantite pwoton, men kantite netwon yo diferan."
+        },
+        "de": {
+          "question": "Wie nennt man Atome desselben Elements mit unterschiedlicher Neutronenzahl?",
+          "options": {
+            "A": "Moleküle",
+            "B": "Ionen",
+            "C": "Verbindungen",
+            "D": "Isotope"
+          },
+          "explanation": "Isotope sind Atome desselben Elements mit gleicher Protonenzahl, aber unterschiedlicher Neutronenzahl."
+        },
+        "ar": {
+          "question": "ماذا تسمى ذرات العنصر نفسه التي تختلف في عدد النيوترونات؟",
+          "options": {
+            "A": "جزيئات",
+            "B": "أيونات",
+            "C": "مركبات",
+            "D": "نظائر"
+          },
+          "explanation": "النظائر ذرات للعنصر نفسه لها العدد نفسه من البروتونات وأعداد مختلفة من النيوترونات."
+        },
+        "zh-CN": {
+          "question": "同一种元素中中子数量不同的原子叫什么？",
+          "options": {
+            "A": "分子",
+            "B": "离子",
+            "C": "化合物",
+            "D": "同位素"
+          },
+          "explanation": "同位素是质子数相同但中子数不同的同一种元素的原子。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-014",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel type de liaison unit les atomes en partageant des électrons ?",
+          "options": {
+            "A": "La liaison ionique",
+            "B": "La liaison covalente",
+            "C": "La liaison magnétique",
+            "D": "La liaison thermique"
+          },
+          "explanation": "Une liaison covalente se forme lorsque des atomes partagent une ou plusieurs paires d'électrons."
+        },
+        "en": {
+          "question": "Which type of bond joins atoms by sharing electrons?",
+          "options": {
+            "A": "Ionic bond",
+            "B": "Covalent bond",
+            "C": "Magnetic bond",
+            "D": "Thermal bond"
+          },
+          "explanation": "A covalent bond forms when atoms share one or more pairs of electrons."
+        },
+        "es": {
+          "question": "¿Qué tipo de enlace une átomos al compartir electrones?",
+          "options": {
+            "A": "Enlace iónico",
+            "B": "Enlace covalente",
+            "C": "Enlace magnético",
+            "D": "Enlace térmico"
+          },
+          "explanation": "Un enlace covalente se forma cuando los átomos comparten uno o más pares de electrones."
+        },
+        "pt": {
+          "question": "Que tipo de ligação une átomos por meio do compartilhamento de elétrons?",
+          "options": {
+            "A": "Ligação iônica",
+            "B": "Ligação covalente",
+            "C": "Ligação magnética",
+            "D": "Ligação térmica"
+          },
+          "explanation": "Uma ligação covalente se forma quando os átomos compartilham um ou mais pares de elétrons."
+        },
+        "ht": {
+          "question": "Ki kalite lyen ki mare atòm yo lè yo pataje elektwon?",
+          "options": {
+            "A": "Lyen iyonik",
+            "B": "Lyen kovalan",
+            "C": "Lyen mayetik",
+            "D": "Lyen tèmik"
+          },
+          "explanation": "Yon lyen kovalan fòme lè atòm yo pataje youn oswa plizyè pè elektwon."
+        },
+        "de": {
+          "question": "Welche Bindungsart verbindet Atome durch das Teilen von Elektronen?",
+          "options": {
+            "A": "Ionenbindung",
+            "B": "Kovalente Bindung",
+            "C": "Magnetische Bindung",
+            "D": "Thermische Bindung"
+          },
+          "explanation": "Eine kovalente Bindung entsteht, wenn Atome ein oder mehrere Elektronenpaare gemeinsam nutzen."
+        },
+        "ar": {
+          "question": "أي نوع من الروابط يربط الذرات من خلال مشاركة الإلكترونات؟",
+          "options": {
+            "A": "الرابطة الأيونية",
+            "B": "الرابطة التساهمية",
+            "C": "الرابطة المغناطيسية",
+            "D": "الرابطة الحرارية"
+          },
+          "explanation": "تتكون الرابطة التساهمية عندما تتشارك الذرات زوجًا واحدًا أو أكثر من الإلكترونات."
+        },
+        "zh-CN": {
+          "question": "哪种化学键通过共享电子将原子连接起来？",
+          "options": {
+            "A": "离子键",
+            "B": "共价键",
+            "C": "磁键",
+            "D": "热键"
+          },
+          "explanation": "共价键是在原子之间共享一个或多个电子对时形成的。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-015",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel type de liaison résulte généralement de l'attraction entre des ions de charges opposées ?",
+          "options": {
+            "A": "La liaison covalente",
+            "B": "La liaison métallique",
+            "C": "La liaison ionique",
+            "D": "La liaison nucléaire"
+          },
+          "explanation": "La liaison ionique repose sur l'attraction électrostatique entre des ions positifs et négatifs."
+        },
+        "en": {
+          "question": "Which type of bond generally results from attraction between oppositely charged ions?",
+          "options": {
+            "A": "Covalent bond",
+            "B": "Metallic bond",
+            "C": "Ionic bond",
+            "D": "Nuclear bond"
+          },
+          "explanation": "An ionic bond is based on the electrostatic attraction between positive and negative ions."
+        },
+        "es": {
+          "question": "¿Qué tipo de enlace resulta generalmente de la atracción entre iones de cargas opuestas?",
+          "options": {
+            "A": "Enlace covalente",
+            "B": "Enlace metálico",
+            "C": "Enlace iónico",
+            "D": "Enlace nuclear"
+          },
+          "explanation": "El enlace iónico se basa en la atracción electrostática entre iones positivos y negativos."
+        },
+        "pt": {
+          "question": "Que tipo de ligação resulta geralmente da atração entre íons de cargas opostas?",
+          "options": {
+            "A": "Ligação covalente",
+            "B": "Ligação metálica",
+            "C": "Ligação iônica",
+            "D": "Ligação nuclear"
+          },
+          "explanation": "A ligação iônica baseia-se na atração eletrostática entre íons positivos e negativos."
+        },
+        "ht": {
+          "question": "Ki kalite lyen ki soti anjeneral nan atraksyon ant iyon ki gen chaj opoze?",
+          "options": {
+            "A": "Lyen kovalan",
+            "B": "Lyen metalik",
+            "C": "Lyen iyonik",
+            "D": "Lyen nikleyè"
+          },
+          "explanation": "Lyen iyonik la baze sou atraksyon elektrik ant iyon pozitif ak iyon negatif."
+        },
+        "de": {
+          "question": "Welche Bindungsart entsteht normalerweise durch die Anziehung entgegengesetzt geladener Ionen?",
+          "options": {
+            "A": "Kovalente Bindung",
+            "B": "Metallische Bindung",
+            "C": "Ionenbindung",
+            "D": "Kernbindung"
+          },
+          "explanation": "Eine Ionenbindung beruht auf der elektrostatischen Anziehung zwischen positiv und negativ geladenen Ionen."
+        },
+        "ar": {
+          "question": "أي نوع من الروابط ينتج عادةً عن التجاذب بين الأيونات ذات الشحنات المتعاكسة؟",
+          "options": {
+            "A": "الرابطة التساهمية",
+            "B": "الرابطة المعدنية",
+            "C": "الرابطة الأيونية",
+            "D": "الرابطة النووية"
+          },
+          "explanation": "تعتمد الرابطة الأيونية على التجاذب الكهربائي بين الأيونات الموجبة والسالبة."
+        },
+        "zh-CN": {
+          "question": "哪种化学键通常由带相反电荷的离子之间的吸引形成？",
+          "options": {
+            "A": "共价键",
+            "B": "金属键",
+            "C": "离子键",
+            "D": "核键"
+          },
+          "explanation": "离子键依靠正离子和负离子之间的静电吸引形成。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-016",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle molécule est constituée de deux atomes d'oxygène ?",
+          "options": {
+            "A": "O2",
+            "B": "H2O",
+            "C": "CO2",
+            "D": "CH4"
+          },
+          "explanation": "La molécule O2 est formée de deux atomes d'oxygène liés entre eux."
+        },
+        "en": {
+          "question": "Which molecule consists of two oxygen atoms?",
+          "options": {
+            "A": "O2",
+            "B": "H2O",
+            "C": "CO2",
+            "D": "CH4"
+          },
+          "explanation": "The O2 molecule consists of two oxygen atoms bonded together."
+        },
+        "es": {
+          "question": "¿Qué molécula está formada por dos átomos de oxígeno?",
+          "options": {
+            "A": "O2",
+            "B": "H2O",
+            "C": "CO2",
+            "D": "CH4"
+          },
+          "explanation": "La molécula O2 está formada por dos átomos de oxígeno unidos."
+        },
+        "pt": {
+          "question": "Qual molécula é formada por dois átomos de oxigênio?",
+          "options": {
+            "A": "O2",
+            "B": "H2O",
+            "C": "CO2",
+            "D": "CH4"
+          },
+          "explanation": "A molécula O2 é formada por dois átomos de oxigênio ligados."
+        },
+        "ht": {
+          "question": "Ki molekil ki fòme ak de atòm oksijèn?",
+          "options": {
+            "A": "O2",
+            "B": "H2O",
+            "C": "CO2",
+            "D": "CH4"
+          },
+          "explanation": "Molekil O2 a fòme ak de atòm oksijèn ki mare ansanm."
+        },
+        "de": {
+          "question": "Welches Molekül besteht aus zwei Sauerstoffatomen?",
+          "options": {
+            "A": "O2",
+            "B": "H2O",
+            "C": "CO2",
+            "D": "CH4"
+          },
+          "explanation": "Das O2-Molekül besteht aus zwei miteinander verbundenen Sauerstoffatomen."
+        },
+        "ar": {
+          "question": "أي جزيء يتكون من ذرتي أكسجين؟",
+          "options": {
+            "A": "O2",
+            "B": "H2O",
+            "C": "CO2",
+            "D": "CH4"
+          },
+          "explanation": "يتكون جزيء O2 من ذرتي أكسجين مرتبطتين معًا."
+        },
+        "zh-CN": {
+          "question": "哪个分子由两个氧原子组成？",
+          "options": {
+            "A": "O2",
+            "B": "H2O",
+            "C": "CO2",
+            "D": "CH4"
+          },
+          "explanation": "O2分子由两个相互结合的氧原子组成。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-017",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la formule chimique du dioxyde de carbone ?",
+          "options": {
+            "A": "CO",
+            "B": "O2",
+            "C": "H2O",
+            "D": "CO2"
+          },
+          "explanation": "Le dioxyde de carbone contient un atome de carbone et deux atomes d'oxygène."
+        },
+        "en": {
+          "question": "What is the chemical formula of carbon dioxide?",
+          "options": {
+            "A": "CO",
+            "B": "O2",
+            "C": "H2O",
+            "D": "CO2"
+          },
+          "explanation": "Carbon dioxide contains one carbon atom and two oxygen atoms."
+        },
+        "es": {
+          "question": "¿Cuál es la fórmula química del dióxido de carbono?",
+          "options": {
+            "A": "CO",
+            "B": "O2",
+            "C": "H2O",
+            "D": "CO2"
+          },
+          "explanation": "El dióxido de carbono contiene un átomo de carbono y dos de oxígeno."
+        },
+        "pt": {
+          "question": "Qual é a fórmula química do dióxido de carbono?",
+          "options": {
+            "A": "CO",
+            "B": "O2",
+            "C": "H2O",
+            "D": "CO2"
+          },
+          "explanation": "O dióxido de carbono contém um átomo de carbono e dois de oxigênio."
+        },
+        "ht": {
+          "question": "Ki fòmil chimik diyoksid kabòn nan?",
+          "options": {
+            "A": "CO",
+            "B": "O2",
+            "C": "H2O",
+            "D": "CO2"
+          },
+          "explanation": "Diyoksid kabòn gen yon atòm kabòn ak de atòm oksijèn."
+        },
+        "de": {
+          "question": "Wie lautet die chemische Formel von Kohlenstoffdioxid?",
+          "options": {
+            "A": "CO",
+            "B": "O2",
+            "C": "H2O",
+            "D": "CO2"
+          },
+          "explanation": "Kohlenstoffdioxid enthält ein Kohlenstoffatom und zwei Sauerstoffatome."
+        },
+        "ar": {
+          "question": "ما الصيغة الكيميائية لثاني أكسيد الكربون؟",
+          "options": {
+            "A": "CO",
+            "B": "O2",
+            "C": "H2O",
+            "D": "CO2"
+          },
+          "explanation": "يحتوي ثاني أكسيد الكربون على ذرة كربون واحدة وذرتي أكسجين."
+        },
+        "zh-CN": {
+          "question": "二氧化碳的化学式是什么？",
+          "options": {
+            "A": "CO",
+            "B": "O2",
+            "C": "H2O",
+            "D": "CO2"
+          },
+          "explanation": "二氧化碳由一个碳原子和两个氧原子组成。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-018",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel est le rôle principal des électrons dans la formation des liaisons chimiques ?",
+          "options": {
+            "A": "Ils deviennent des protons",
+            "B": "Ils remplacent les neutrons",
+            "C": "Ils peuvent être partagés ou transférés entre atomes",
+            "D": "Ils transforment les atomes en lumière"
+          },
+          "explanation": "Les électrons, notamment ceux de la couche externe, interviennent dans les liaisons chimiques en étant partagés ou transférés."
+        },
+        "en": {
+          "question": "What is the main role of electrons in forming chemical bonds?",
+          "options": {
+            "A": "They become protons",
+            "B": "They replace neutrons",
+            "C": "They can be shared or transferred between atoms",
+            "D": "They turn atoms into light"
+          },
+          "explanation": "Electrons, especially those in the outer shell, participate in chemical bonds by being shared or transferred."
+        },
+        "es": {
+          "question": "¿Cuál es el papel principal de los electrones en la formación de enlaces químicos?",
+          "options": {
+            "A": "Se convierten en protones",
+            "B": "Reemplazan a los neutrones",
+            "C": "Pueden compartirse o transferirse entre átomos",
+            "D": "Transforman los átomos en luz"
+          },
+          "explanation": "Los electrones, especialmente los de la capa externa, participan en los enlaces químicos al compartirse o transferirse."
+        },
+        "pt": {
+          "question": "Qual é o principal papel dos elétrons na formação de ligações químicas?",
+          "options": {
+            "A": "Eles se tornam prótons",
+            "B": "Eles substituem os nêutrons",
+            "C": "Podem ser compartilhados ou transferidos entre átomos",
+            "D": "Transformam átomos em luz"
+          },
+          "explanation": "Os elétrons, especialmente os da camada externa, participam das ligações químicas sendo compartilhados ou transferidos."
+        },
+        "ht": {
+          "question": "Ki wòl prensipal elektwon yo jwe nan fòmasyon lyen chimik?",
+          "options": {
+            "A": "Yo tounen pwoton",
+            "B": "Yo ranplase netwon yo",
+            "C": "Yo ka pataje oswa transfere ant atòm",
+            "D": "Yo transfòme atòm an limyè"
+          },
+          "explanation": "Elektwon yo, sitou sa ki nan kouch ekstèn nan, patisipe nan lyen chimik lè yo pataje oswa transfere."
+        },
+        "de": {
+          "question": "Welche Hauptrolle spielen Elektronen bei der Bildung chemischer Bindungen?",
+          "options": {
+            "A": "Sie werden zu Protonen",
+            "B": "Sie ersetzen Neutronen",
+            "C": "Sie können zwischen Atomen geteilt oder übertragen werden",
+            "D": "Sie verwandeln Atome in Licht"
+          },
+          "explanation": "Elektronen, insbesondere die der äußeren Schale, wirken an chemischen Bindungen mit, indem sie geteilt oder übertragen werden."
+        },
+        "ar": {
+          "question": "ما الدور الرئيسي للإلكترونات في تكوين الروابط الكيميائية؟",
+          "options": {
+            "A": "تتحول إلى بروتونات",
+            "B": "تحل محل النيوترونات",
+            "C": "يمكن مشاركتها أو نقلها بين الذرات",
+            "D": "تحول الذرات إلى ضوء"
+          },
+          "explanation": "تشارك الإلكترونات، وخاصة إلكترونات الغلاف الخارجي، في الروابط الكيميائية من خلال المشاركة أو الانتقال."
+        },
+        "zh-CN": {
+          "question": "电子在形成化学键时的主要作用是什么？",
+          "options": {
+            "A": "它们变成质子",
+            "B": "它们取代中子",
+            "C": "它们可以在原子之间共享或转移",
+            "D": "它们把原子变成光"
+          },
+          "explanation": "电子，尤其是最外层电子，可以通过共享或转移参与化学键的形成。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-019",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on une substance formée d'au moins deux éléments chimiques différents liés chimiquement ?",
+          "options": {
+            "A": "Un élément pur",
+            "B": "Un composé chimique",
+            "C": "Un isotope",
+            "D": "Un électron"
+          },
+          "explanation": "Un composé chimique contient au moins deux éléments différents liés chimiquement dans des proportions définies."
+        },
+        "en": {
+          "question": "What is a substance made of at least two different chemically bonded elements called?",
+          "options": {
+            "A": "A pure element",
+            "B": "A chemical compound",
+            "C": "An isotope",
+            "D": "An electron"
+          },
+          "explanation": "A chemical compound contains at least two different elements chemically bonded in definite proportions."
+        },
+        "es": {
+          "question": "¿Cómo se llama una sustancia formada por al menos dos elementos químicos diferentes unidos químicamente?",
+          "options": {
+            "A": "Un elemento puro",
+            "B": "Un compuesto químico",
+            "C": "Un isótopo",
+            "D": "Un electrón"
+          },
+          "explanation": "Un compuesto químico contiene al menos dos elementos diferentes unidos químicamente en proporciones definidas."
+        },
+        "pt": {
+          "question": "Como se chama uma substância formada por pelo menos dois elementos químicos diferentes ligados quimicamente?",
+          "options": {
+            "A": "Um elemento puro",
+            "B": "Um composto químico",
+            "C": "Um isótopo",
+            "D": "Um elétron"
+          },
+          "explanation": "Um composto químico contém pelo menos dois elementos diferentes ligados quimicamente em proporções definidas."
+        },
+        "ht": {
+          "question": "Kijan yo rele yon sibstans ki fòme ak omwen de eleman chimik diferan ki mare ansanm?",
+          "options": {
+            "A": "Yon eleman pi",
+            "B": "Yon konpoze chimik",
+            "C": "Yon izotòp",
+            "D": "Yon elektwon"
+          },
+          "explanation": "Yon konpoze chimik gen omwen de eleman diferan ki mare chimikman nan pwopòsyon ki defini."
+        },
+        "de": {
+          "question": "Wie nennt man einen Stoff aus mindestens zwei verschiedenen chemisch verbundenen Elementen?",
+          "options": {
+            "A": "Ein reines Element",
+            "B": "Eine chemische Verbindung",
+            "C": "Ein Isotop",
+            "D": "Ein Elektron"
+          },
+          "explanation": "Eine chemische Verbindung enthält mindestens zwei verschiedene Elemente, die in bestimmten Verhältnissen chemisch verbunden sind."
+        },
+        "ar": {
+          "question": "ماذا تسمى المادة المكونة من عنصرين كيميائيين مختلفين على الأقل مرتبطين كيميائيًا؟",
+          "options": {
+            "A": "عنصر نقي",
+            "B": "مركب كيميائي",
+            "C": "نظير",
+            "D": "إلكترون"
+          },
+          "explanation": "يحتوي المركب الكيميائي على عنصرين مختلفين على الأقل مرتبطين كيميائيًا بنسب محددة."
+        },
+        "zh-CN": {
+          "question": "由至少两种不同化学元素通过化学键结合形成的物质叫什么？",
+          "options": {
+            "A": "纯元素",
+            "B": "化合物",
+            "C": "同位素",
+            "D": "电子"
+          },
+          "explanation": "化合物由至少两种不同元素按一定比例通过化学键结合而成。"
+        }
+      }
+    },
+    {
+      "id": "SCI-005-020",
+      "categoryId": "science",
+      "seriesId": "SCI-005",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique est généralement associé à la découverte du noyau atomique grâce à l'expérience de la feuille d'or ?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Niels Bohr",
+            "C": "John Dalton",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Ernest Rutherford a interprété les résultats de l'expérience de la feuille d'or et proposé un modèle de l'atome avec un noyau central."
+        },
+        "en": {
+          "question": "Which scientist is generally associated with the discovery of the atomic nucleus through the gold foil experiment?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Niels Bohr",
+            "C": "John Dalton",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Ernest Rutherford interpreted the results of the gold foil experiment and proposed an atomic model with a central nucleus."
+        },
+        "es": {
+          "question": "¿Qué científico se asocia generalmente con el descubrimiento del núcleo atómico mediante el experimento de la lámina de oro?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Niels Bohr",
+            "C": "John Dalton",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Ernest Rutherford interpretó los resultados del experimento de la lámina de oro y propuso un modelo atómico con un núcleo central."
+        },
+        "pt": {
+          "question": "Qual cientista é geralmente associado à descoberta do núcleo atômico por meio da experiência da folha de ouro?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Niels Bohr",
+            "C": "John Dalton",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Ernest Rutherford interpretou os resultados da experiência da folha de ouro e propôs um modelo atômico com um núcleo central."
+        },
+        "ht": {
+          "question": "Ki syantifik yo asosye anjeneral ak dekouvèt nwayo atòm nan atravè eksperyans fèy lò a?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Niels Bohr",
+            "C": "John Dalton",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Ernest Rutherford te esplike rezilta eksperyans fèy lò a epi li te pwopoze yon modèl atòm ki gen yon nwayo nan sant li."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler wird gewöhnlich mit der Entdeckung des Atomkerns durch das Goldfolienexperiment verbunden?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Niels Bohr",
+            "C": "John Dalton",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Ernest Rutherford deutete die Ergebnisse des Goldfolienexperiments und schlug ein Atommodell mit einem zentralen Kern vor."
+        },
+        "ar": {
+          "question": "أي عالم يرتبط عادةً باكتشاف نواة الذرة من خلال تجربة صفيحة الذهب؟",
+          "options": {
+            "A": "ألبرت أينشتاين",
+            "B": "نيلز بور",
+            "C": "جون دالتون",
+            "D": "إرنست رذرفورد"
+          },
+          "explanation": "فسر إرنست رذرفورد نتائج تجربة صفيحة الذهب واقترح نموذجًا للذرة يحتوي على نواة مركزية."
+        },
+        "zh-CN": {
+          "question": "哪位科学家通常被认为通过金箔实验发现了原子核？",
+          "options": {
+            "A": "阿尔伯特·爱因斯坦",
+            "B": "尼尔斯·玻尔",
+            "C": "约翰·道尔顿",
+            "D": "欧内斯特·卢瑟福"
+          },
+          "explanation": "欧内斯特·卢瑟福解释了金箔实验的结果，并提出了具有中心原子核的原子模型。"
+        }
+      }
+    }
+  ]
+}

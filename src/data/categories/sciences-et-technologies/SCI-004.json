@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-004",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-004-001",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qu'est-ce que la matière ?",
+          "options": {
+            "A": "Tout ce qui produit de la lumière",
+            "B": "Tout ce qui possède une masse et occupe un volume",
+            "C": "Uniquement les objets solides",
+            "D": "Tout ce qui est invisible"
+          },
+          "explanation": "La matière possède une masse et occupe un espace."
+        },
+        "en": {
+          "question": "What is matter?",
+          "options": {
+            "A": "Everything that produces light",
+            "B": "Everything that has mass and occupies volume",
+            "C": "Only solid objects",
+            "D": "Everything that is invisible"
+          },
+          "explanation": "Matter has mass and occupies space."
+        },
+        "es": {
+          "question": "¿Qué es la materia?",
+          "options": {
+            "A": "Todo lo que produce luz",
+            "B": "Todo lo que tiene masa y ocupa un volumen",
+            "C": "Únicamente los objetos sólidos",
+            "D": "Todo lo que es invisible"
+          },
+          "explanation": "La materia tiene masa y ocupa espacio."
+        },
+        "pt": {
+          "question": "O que é a matéria?",
+          "options": {
+            "A": "Tudo o que produz luz",
+            "B": "Tudo o que tem massa e ocupa volume",
+            "C": "Apenas os objetos sólidos",
+            "D": "Tudo o que é invisível"
+          },
+          "explanation": "A matéria tem massa e ocupa espaço."
+        },
+        "ht": {
+          "question": "Kisa matyè ye?",
+          "options": {
+            "A": "Tout sa ki pwodui limyè",
+            "B": "Tout sa ki gen mas epi ki okipe espas",
+            "C": "Se sèlman objè ki solid",
+            "D": "Tout sa ki envizib"
+          },
+          "explanation": "Matyè gen mas epi li okipe espas."
+        },
+        "de": {
+          "question": "Was ist Materie?",
+          "options": {
+            "A": "Alles, was Licht erzeugt",
+            "B": "Alles, was Masse besitzt und Raum einnimmt",
+            "C": "Nur feste Gegenstände",
+            "D": "Alles, was unsichtbar ist"
+          },
+          "explanation": "Materie besitzt Masse und nimmt Raum ein."
+        },
+        "ar": {
+          "question": "ما هي المادة؟",
+          "options": {
+            "A": "كل ما ينتج الضوء",
+            "B": "كل ما له كتلة ويشغل حيزًا",
+            "C": "الأجسام الصلبة فقط",
+            "D": "كل ما هو غير مرئي"
+          },
+          "explanation": "للمادة كتلة وتشغل حيزًا من الفراغ."
+        },
+        "zh-CN": {
+          "question": "什么是物质？",
+          "options": {
+            "A": "所有能产生光的东西",
+            "B": "所有具有质量并占据空间的东西",
+            "C": "只有固体物体",
+            "D": "所有看不见的东西"
+          },
+          "explanation": "物质具有质量并占据空间。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-002",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est l'unité de masse dans le Système international ?",
+          "options": {
+            "A": "Le litre",
+            "B": "Le mètre",
+            "C": "Le newton",
+            "D": "Le kilogramme"
+          },
+          "explanation": "Le kilogramme est l'unité de base de la masse dans le Système international."
+        },
+        "en": {
+          "question": "What is the SI unit of mass?",
+          "options": {
+            "A": "The litre",
+            "B": "The metre",
+            "C": "The newton",
+            "D": "The kilogram"
+          },
+          "explanation": "The kilogram is the SI base unit of mass."
+        },
+        "es": {
+          "question": "¿Cuál es la unidad de masa del Sistema Internacional?",
+          "options": {
+            "A": "El litro",
+            "B": "El metro",
+            "C": "El newton",
+            "D": "El kilogramo"
+          },
+          "explanation": "El kilogramo es la unidad básica de masa del Sistema Internacional."
+        },
+        "pt": {
+          "question": "Qual é a unidade de massa do Sistema Internacional?",
+          "options": {
+            "A": "O litro",
+            "B": "O metro",
+            "C": "O newton",
+            "D": "O quilograma"
+          },
+          "explanation": "O quilograma é a unidade básica de massa do Sistema Internacional."
+        },
+        "ht": {
+          "question": "Ki inite ki sèvi pou mezire mas nan Sistèm entènasyonal la?",
+          "options": {
+            "A": "Lit",
+            "B": "Mèt",
+            "C": "Newton",
+            "D": "Kilogram"
+          },
+          "explanation": "Kilogram se inite baz pou mezire mas nan Sistèm entènasyonal la."
+        },
+        "de": {
+          "question": "Was ist die SI-Einheit der Masse?",
+          "options": {
+            "A": "Der Liter",
+            "B": "Der Meter",
+            "C": "Das Newton",
+            "D": "Das Kilogramm"
+          },
+          "explanation": "Das Kilogramm ist die SI-Basiseinheit der Masse."
+        },
+        "ar": {
+          "question": "ما وحدة قياس الكتلة في النظام الدولي؟",
+          "options": {
+            "A": "اللتر",
+            "B": "المتر",
+            "C": "النيوتن",
+            "D": "الكيلوغرام"
+          },
+          "explanation": "الكيلوغرام هو وحدة الكتلة الأساسية في النظام الدولي."
+        },
+        "zh-CN": {
+          "question": "国际单位制中的质量单位是什么？",
+          "options": {
+            "A": "升",
+            "B": "米",
+            "C": "牛顿",
+            "D": "千克"
+          },
+          "explanation": "千克是国际单位制中的质量基本单位。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-003",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle propriété permet de mesurer l'espace occupé par un objet ?",
+          "options": {
+            "A": "Le volume",
+            "B": "La température",
+            "C": "La dureté",
+            "D": "La couleur"
+          },
+          "explanation": "Le volume mesure l'espace occupé par un corps."
+        },
+        "en": {
+          "question": "Which property measures the space occupied by an object?",
+          "options": {
+            "A": "Volume",
+            "B": "Temperature",
+            "C": "Hardness",
+            "D": "Color"
+          },
+          "explanation": "Volume measures the space occupied by an object."
+        },
+        "es": {
+          "question": "¿Qué propiedad mide el espacio ocupado por un objeto?",
+          "options": {
+            "A": "El volumen",
+            "B": "La temperatura",
+            "C": "La dureza",
+            "D": "El color"
+          },
+          "explanation": "El volumen mide el espacio que ocupa un cuerpo."
+        },
+        "pt": {
+          "question": "Qual propriedade mede o espaço ocupado por um objeto?",
+          "options": {
+            "A": "O volume",
+            "B": "A temperatura",
+            "C": "A dureza",
+            "D": "A cor"
+          },
+          "explanation": "O volume mede o espaço ocupado por um corpo."
+        },
+        "ht": {
+          "question": "Ki pwopriyete ki mezire espas yon objè okipe?",
+          "options": {
+            "A": "Volim",
+            "B": "Tanperati",
+            "C": "Dite",
+            "D": "Koulè"
+          },
+          "explanation": "Volim mezire espas yon kò okipe."
+        },
+        "de": {
+          "question": "Welche Eigenschaft misst den Raum, den ein Gegenstand einnimmt?",
+          "options": {
+            "A": "Das Volumen",
+            "B": "Die Temperatur",
+            "C": "Die Härte",
+            "D": "Die Farbe"
+          },
+          "explanation": "Das Volumen misst den Raum, den ein Körper einnimmt."
+        },
+        "ar": {
+          "question": "ما الخاصية التي تقيس الحيز الذي يشغله جسم؟",
+          "options": {
+            "A": "الحجم",
+            "B": "درجة الحرارة",
+            "C": "الصلابة",
+            "D": "اللون"
+          },
+          "explanation": "يقيس الحجم الحيز الذي يشغله الجسم."
+        },
+        "zh-CN": {
+          "question": "哪种性质用于测量物体所占据的空间？",
+          "options": {
+            "A": "体积",
+            "B": "温度",
+            "C": "硬度",
+            "D": "颜色"
+          },
+          "explanation": "体积表示物体所占据的空间大小。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-004",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel est l'état de la matière qui possède une forme et un volume propres ?",
+          "options": {
+            "A": "L'état gazeux",
+            "B": "L'état liquide",
+            "C": "L'état solide",
+            "D": "L'état de vapeur"
+          },
+          "explanation": "Un solide conserve généralement sa forme et son volume."
+        },
+        "en": {
+          "question": "Which state of matter has a definite shape and volume?",
+          "options": {
+            "A": "Gas",
+            "B": "Liquid",
+            "C": "Solid",
+            "D": "Vapor"
+          },
+          "explanation": "A solid generally keeps its shape and volume."
+        },
+        "es": {
+          "question": "¿Qué estado de la materia tiene forma y volumen propios?",
+          "options": {
+            "A": "El estado gaseoso",
+            "B": "El estado líquido",
+            "C": "El estado sólido",
+            "D": "El vapor"
+          },
+          "explanation": "Un sólido generalmente conserva su forma y su volumen."
+        },
+        "pt": {
+          "question": "Qual estado da matéria possui forma e volume próprios?",
+          "options": {
+            "A": "O estado gasoso",
+            "B": "O estado líquido",
+            "C": "O estado sólido",
+            "D": "O vapor"
+          },
+          "explanation": "Um sólido geralmente mantém sua forma e seu volume."
+        },
+        "ht": {
+          "question": "Ki eta matyè ki gen fòm ak volim pa li?",
+          "options": {
+            "A": "Eta gaz",
+            "B": "Eta likid",
+            "C": "Eta solid",
+            "D": "Eta vapè"
+          },
+          "explanation": "Yon solid jeneralman kenbe fòm li ak volim li."
+        },
+        "de": {
+          "question": "Welcher Aggregatzustand hat eine feste Form und ein festes Volumen?",
+          "options": {
+            "A": "Gasförmig",
+            "B": "Flüssig",
+            "C": "Fest",
+            "D": "Dampf"
+          },
+          "explanation": "Ein Festkörper behält normalerweise seine Form und sein Volumen."
+        },
+        "ar": {
+          "question": "أي حالة من حالات المادة لها شكل وحجم ثابتان؟",
+          "options": {
+            "A": "الحالة الغازية",
+            "B": "الحالة السائلة",
+            "C": "الحالة الصلبة",
+            "D": "حالة البخار"
+          },
+          "explanation": "تحافظ المادة الصلبة عادةً على شكلها وحجمها."
+        },
+        "zh-CN": {
+          "question": "哪种物质状态具有固定的形状和体积？",
+          "options": {
+            "A": "气态",
+            "B": "液态",
+            "C": "固态",
+            "D": "蒸汽态"
+          },
+          "explanation": "固体通常保持自己的形状和体积。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-005",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la principale caractéristique d'un liquide ?",
+          "options": {
+            "A": "Il n'a ni masse ni volume",
+            "B": "Il prend la forme de son récipient",
+            "C": "Il conserve toujours sa forme",
+            "D": "Il ne peut pas s'écouler"
+          },
+          "explanation": "Un liquide possède un volume propre, mais prend la forme de son récipient."
+        },
+        "en": {
+          "question": "What is a main characteristic of a liquid?",
+          "options": {
+            "A": "It has no mass or volume",
+            "B": "It takes the shape of its container",
+            "C": "It always keeps its shape",
+            "D": "It cannot flow"
+          },
+          "explanation": "A liquid has a definite volume but takes the shape of its container."
+        },
+        "es": {
+          "question": "¿Cuál es una característica principal de un líquido?",
+          "options": {
+            "A": "No tiene masa ni volumen",
+            "B": "Adopta la forma de su recipiente",
+            "C": "Siempre conserva su forma",
+            "D": "No puede fluir"
+          },
+          "explanation": "Un líquido tiene volumen propio, pero adopta la forma de su recipiente."
+        },
+        "pt": {
+          "question": "Qual é uma característica principal de um líquido?",
+          "options": {
+            "A": "Não tem massa nem volume",
+            "B": "Assume a forma do recipiente",
+            "C": "Mantém sempre a sua forma",
+            "D": "Não pode escorrer"
+          },
+          "explanation": "Um líquido tem volume próprio, mas assume a forma do recipiente."
+        },
+        "ht": {
+          "question": "Ki youn nan prensipal karakteristik yon likid?",
+          "options": {
+            "A": "Li pa gen mas ni volim",
+            "B": "Li pran fòm veso ki kenbe l la",
+            "C": "Li toujou kenbe menm fòm li",
+            "D": "Li pa ka koule"
+          },
+          "explanation": "Yon likid gen volim pa li, men li pran fòm veso ki kenbe l la."
+        },
+        "de": {
+          "question": "Was ist eine wichtige Eigenschaft einer Flüssigkeit?",
+          "options": {
+            "A": "Sie hat weder Masse noch Volumen",
+            "B": "Sie nimmt die Form ihres Gefäßes an",
+            "C": "Sie behält immer ihre Form",
+            "D": "Sie kann nicht fließen"
+          },
+          "explanation": "Eine Flüssigkeit hat ein festes Volumen, nimmt aber die Form ihres Gefäßes an."
+        },
+        "ar": {
+          "question": "ما إحدى الخصائص الرئيسية للسائل؟",
+          "options": {
+            "A": "ليس له كتلة ولا حجم",
+            "B": "يأخذ شكل الوعاء الذي يحتويه",
+            "C": "يحافظ دائمًا على شكله",
+            "D": "لا يمكنه التدفق"
+          },
+          "explanation": "للسائل حجم ثابت، لكنه يأخذ شكل الوعاء الذي يحتويه."
+        },
+        "zh-CN": {
+          "question": "液体的一个主要特征是什么？",
+          "options": {
+            "A": "没有质量和体积",
+            "B": "会呈现容器的形状",
+            "C": "始终保持自己的形状",
+            "D": "不能流动"
+          },
+          "explanation": "液体具有固定体积，但会呈现容器的形状。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-006",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment se comporte généralement un gaz dans un récipient fermé ?",
+          "options": {
+            "A": "Il garde une forme fixe",
+            "B": "Il reste uniquement au fond",
+            "C": "Il garde un volume fixe",
+            "D": "Il occupe tout l'espace disponible"
+          },
+          "explanation": "Un gaz se répand pour occuper tout le volume disponible."
+        },
+        "en": {
+          "question": "How does a gas generally behave in a closed container?",
+          "options": {
+            "A": "It keeps a fixed shape",
+            "B": "It stays only at the bottom",
+            "C": "It keeps a fixed volume",
+            "D": "It fills all available space"
+          },
+          "explanation": "A gas spreads out to fill the available volume."
+        },
+        "es": {
+          "question": "¿Cómo se comporta generalmente un gas en un recipiente cerrado?",
+          "options": {
+            "A": "Mantiene una forma fija",
+            "B": "Permanece únicamente en el fondo",
+            "C": "Mantiene un volumen fijo",
+            "D": "Ocupa todo el espacio disponible"
+          },
+          "explanation": "Un gas se expande para ocupar todo el volumen disponible."
+        },
+        "pt": {
+          "question": "Como um gás geralmente se comporta em um recipiente fechado?",
+          "options": {
+            "A": "Mantém uma forma fixa",
+            "B": "Fica apenas no fundo",
+            "C": "Mantém um volume fixo",
+            "D": "Ocupa todo o espaço disponível"
+          },
+          "explanation": "Um gás se espalha para ocupar todo o volume disponível."
+        },
+        "ht": {
+          "question": "Ki jan yon gaz konpòte l anjeneral nan yon veso ki fèmen?",
+          "options": {
+            "A": "Li kenbe yon fòm fiks",
+            "B": "Li rete sèlman anba veso a",
+            "C": "Li kenbe yon volim fiks",
+            "D": "Li okipe tout espas ki disponib la"
+          },
+          "explanation": "Yon gaz gaye pou l okipe tout volim ki disponib la."
+        },
+        "de": {
+          "question": "Wie verhält sich ein Gas normalerweise in einem geschlossenen Behälter?",
+          "options": {
+            "A": "Es behält eine feste Form",
+            "B": "Es bleibt nur am Boden",
+            "C": "Es behält ein festes Volumen",
+            "D": "Es füllt den gesamten verfügbaren Raum"
+          },
+          "explanation": "Ein Gas breitet sich aus und füllt das verfügbare Volumen."
+        },
+        "ar": {
+          "question": "كيف يتصرف الغاز عادةً داخل وعاء مغلق؟",
+          "options": {
+            "A": "يحافظ على شكل ثابت",
+            "B": "يبقى في القاع فقط",
+            "C": "يحافظ على حجم ثابت",
+            "D": "يشغل كل الحيز المتاح"
+          },
+          "explanation": "ينتشر الغاز ليشغل كل الحجم المتاح."
+        },
+        "zh-CN": {
+          "question": "气体在密闭容器中通常如何表现？",
+          "options": {
+            "A": "保持固定形状",
+            "B": "只停留在容器底部",
+            "C": "保持固定体积",
+            "D": "占据所有可用空间"
+          },
+          "explanation": "气体会扩散并占据所有可用空间。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-007",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel changement d'état transforme un solide en liquide ?",
+          "options": {
+            "A": "La condensation",
+            "B": "La solidification",
+            "C": "La fusion",
+            "D": "La sublimation"
+          },
+          "explanation": "La fusion est le passage de l'état solide à l'état liquide."
+        },
+        "en": {
+          "question": "Which change of state turns a solid into a liquid?",
+          "options": {
+            "A": "Condensation",
+            "B": "Freezing",
+            "C": "Melting",
+            "D": "Sublimation"
+          },
+          "explanation": "Melting is the change from solid to liquid."
+        },
+        "es": {
+          "question": "¿Qué cambio de estado transforma un sólido en líquido?",
+          "options": {
+            "A": "La condensación",
+            "B": "La solidificación",
+            "C": "La fusión",
+            "D": "La sublimación"
+          },
+          "explanation": "La fusión es el paso del estado sólido al líquido."
+        },
+        "pt": {
+          "question": "Qual mudança de estado transforma um sólido em líquido?",
+          "options": {
+            "A": "A condensação",
+            "B": "A solidificação",
+            "C": "A fusão",
+            "D": "A sublimação"
+          },
+          "explanation": "A fusão é a passagem do estado sólido para o líquido."
+        },
+        "ht": {
+          "question": "Ki chanjman eta ki fè yon solid tounen likid?",
+          "options": {
+            "A": "Kondansasyon",
+            "B": "Solidifikasyon",
+            "C": "Fizyon",
+            "D": "Sublimasyon"
+          },
+          "explanation": "Fizyon se lè yon matyè pase nan eta solid pou l vin likid."
+        },
+        "de": {
+          "question": "Welcher Zustandswechsel verwandelt einen Feststoff in eine Flüssigkeit?",
+          "options": {
+            "A": "Kondensation",
+            "B": "Erstarren",
+            "C": "Schmelzen",
+            "D": "Sublimation"
+          },
+          "explanation": "Schmelzen ist der Übergang vom festen in den flüssigen Zustand."
+        },
+        "ar": {
+          "question": "ما التغير في الحالة الذي يحول المادة الصلبة إلى سائلة؟",
+          "options": {
+            "A": "التكاثف",
+            "B": "التجمد",
+            "C": "الانصهار",
+            "D": "التسامي"
+          },
+          "explanation": "الانصهار هو انتقال المادة من الحالة الصلبة إلى السائلة."
+        },
+        "zh-CN": {
+          "question": "哪种物态变化会使固体变成液体？",
+          "options": {
+            "A": "凝结",
+            "B": "凝固",
+            "C": "熔化",
+            "D": "升华"
+          },
+          "explanation": "熔化是物质从固态变为液态的过程。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-008",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on le passage d'un liquide à un gaz ?",
+          "options": {
+            "A": "La vaporisation",
+            "B": "La fusion",
+            "C": "La solidification",
+            "D": "La condensation"
+          },
+          "explanation": "La vaporisation transforme un liquide en gaz."
+        },
+        "en": {
+          "question": "What is the change from a liquid to a gas called?",
+          "options": {
+            "A": "Vaporization",
+            "B": "Melting",
+            "C": "Freezing",
+            "D": "Condensation"
+          },
+          "explanation": "Vaporization changes a liquid into a gas."
+        },
+        "es": {
+          "question": "¿Cómo se llama el paso de un líquido a un gas?",
+          "options": {
+            "A": "La vaporización",
+            "B": "La fusión",
+            "C": "La solidificación",
+            "D": "La condensación"
+          },
+          "explanation": "La vaporización transforma un líquido en gas."
+        },
+        "pt": {
+          "question": "Como se chama a passagem de um líquido para um gás?",
+          "options": {
+            "A": "Vaporização",
+            "B": "Fusão",
+            "C": "Solidificação",
+            "D": "Condensação"
+          },
+          "explanation": "A vaporização transforma um líquido em gás."
+        },
+        "ht": {
+          "question": "Kijan yo rele lè yon likid tounen gaz?",
+          "options": {
+            "A": "Vaporizasyon",
+            "B": "Fizyon",
+            "C": "Solidifikasyon",
+            "D": "Kondansasyon"
+          },
+          "explanation": "Vaporizasyon se lè yon likid tounen gaz."
+        },
+        "de": {
+          "question": "Wie nennt man den Übergang von einer Flüssigkeit zu einem Gas?",
+          "options": {
+            "A": "Verdampfung",
+            "B": "Schmelzen",
+            "C": "Erstarren",
+            "D": "Kondensation"
+          },
+          "explanation": "Bei der Verdampfung wird eine Flüssigkeit zu einem Gas."
+        },
+        "ar": {
+          "question": "ماذا يسمى تحول السائل إلى غاز؟",
+          "options": {
+            "A": "التبخر",
+            "B": "الانصهار",
+            "C": "التجمد",
+            "D": "التكاثف"
+          },
+          "explanation": "التبخر يحول السائل إلى غاز."
+        },
+        "zh-CN": {
+          "question": "液体变成气体的过程叫什么？",
+          "options": {
+            "A": "汽化",
+            "B": "熔化",
+            "C": "凝固",
+            "D": "凝结"
+          },
+          "explanation": "汽化是液体变成气体的过程。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-009",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel changement d'état transforme un gaz en liquide ?",
+          "options": {
+            "A": "La sublimation",
+            "B": "La condensation",
+            "C": "La fusion",
+            "D": "La vaporisation"
+          },
+          "explanation": "La condensation est le passage de l'état gazeux à l'état liquide."
+        },
+        "en": {
+          "question": "Which change of state turns a gas into a liquid?",
+          "options": {
+            "A": "Sublimation",
+            "B": "Condensation",
+            "C": "Melting",
+            "D": "Vaporization"
+          },
+          "explanation": "Condensation is the change from gas to liquid."
+        },
+        "es": {
+          "question": "¿Qué cambio de estado transforma un gas en líquido?",
+          "options": {
+            "A": "La sublimación",
+            "B": "La condensación",
+            "C": "La fusión",
+            "D": "La vaporización"
+          },
+          "explanation": "La condensación es el paso del estado gaseoso al líquido."
+        },
+        "pt": {
+          "question": "Qual mudança de estado transforma um gás em líquido?",
+          "options": {
+            "A": "Sublimação",
+            "B": "Condensação",
+            "C": "Fusão",
+            "D": "Vaporização"
+          },
+          "explanation": "A condensação é a passagem do estado gasoso para o líquido."
+        },
+        "ht": {
+          "question": "Ki chanjman eta ki fè yon gaz tounen likid?",
+          "options": {
+            "A": "Sublimasyon",
+            "B": "Kondansasyon",
+            "C": "Fizyon",
+            "D": "Vaporizasyon"
+          },
+          "explanation": "Kondansasyon se lè yon gaz tounen likid."
+        },
+        "de": {
+          "question": "Welcher Zustandswechsel verwandelt ein Gas in eine Flüssigkeit?",
+          "options": {
+            "A": "Sublimation",
+            "B": "Kondensation",
+            "C": "Schmelzen",
+            "D": "Verdampfung"
+          },
+          "explanation": "Kondensation ist der Übergang vom gasförmigen in den flüssigen Zustand."
+        },
+        "ar": {
+          "question": "ما التغير في الحالة الذي يحول الغاز إلى سائل؟",
+          "options": {
+            "A": "التسامي",
+            "B": "التكاثف",
+            "C": "الانصهار",
+            "D": "التبخر"
+          },
+          "explanation": "التكاثف هو انتقال المادة من الحالة الغازية إلى السائلة."
+        },
+        "zh-CN": {
+          "question": "哪种物态变化会使气体变成液体？",
+          "options": {
+            "A": "升华",
+            "B": "凝结",
+            "C": "熔化",
+            "D": "汽化"
+          },
+          "explanation": "凝结是物质从气态变为液态的过程。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-010",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle propriété décrit la résistance d'un matériau aux rayures ?",
+          "options": {
+            "A": "La transparence",
+            "B": "La densité",
+            "C": "La solubilité",
+            "D": "La dureté"
+          },
+          "explanation": "La dureté mesure notamment la résistance d'un matériau à la rayure."
+        },
+        "en": {
+          "question": "Which property describes a material's resistance to scratching?",
+          "options": {
+            "A": "Transparency",
+            "B": "Density",
+            "C": "Solubility",
+            "D": "Hardness"
+          },
+          "explanation": "Hardness describes, among other things, a material's resistance to scratching."
+        },
+        "es": {
+          "question": "¿Qué propiedad describe la resistencia de un material a los arañazos?",
+          "options": {
+            "A": "La transparencia",
+            "B": "La densidad",
+            "C": "La solubilidad",
+            "D": "La dureza"
+          },
+          "explanation": "La dureza describe, entre otras cosas, la resistencia de un material a los arañazos."
+        },
+        "pt": {
+          "question": "Qual propriedade descreve a resistência de um material a riscos?",
+          "options": {
+            "A": "A transparência",
+            "B": "A densidade",
+            "C": "A solubilidade",
+            "D": "A dureza"
+          },
+          "explanation": "A dureza descreve, entre outras coisas, a resistência de um material a riscos."
+        },
+        "ht": {
+          "question": "Ki pwopriyete ki dekri kapasite yon materyèl pou reziste kont grafouyen?",
+          "options": {
+            "A": "Transparans",
+            "B": "Dansite",
+            "C": "Solibilite",
+            "D": "Dite"
+          },
+          "explanation": "Dite mezire, pami lòt bagay, kapasite yon materyèl pou reziste kont grafouyen."
+        },
+        "de": {
+          "question": "Welche Eigenschaft beschreibt die Widerstandsfähigkeit eines Materials gegen Kratzer?",
+          "options": {
+            "A": "Transparenz",
+            "B": "Dichte",
+            "C": "Löslichkeit",
+            "D": "Härte"
+          },
+          "explanation": "Die Härte beschreibt unter anderem die Kratzfestigkeit eines Materials."
+        },
+        "ar": {
+          "question": "أي خاصية تصف مقاومة المادة للخدش؟",
+          "options": {
+            "A": "الشفافية",
+            "B": "الكثافة",
+            "C": "الذوبانية",
+            "D": "الصلابة"
+          },
+          "explanation": "تصف الصلابة، من بين أمور أخرى، مقاومة المادة للخدش."
+        },
+        "zh-CN": {
+          "question": "哪种性质描述材料抵抗刮擦的能力？",
+          "options": {
+            "A": "透明度",
+            "B": "密度",
+            "C": "溶解性",
+            "D": "硬度"
+          },
+          "explanation": "硬度可以描述材料抵抗刮擦的能力。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-011",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Que mesure la densité d'un matériau ?",
+          "options": {
+            "A": "Sa couleur",
+            "B": "Sa température de fusion",
+            "C": "Sa masse par unité de volume",
+            "D": "Sa capacité à produire de la lumière"
+          },
+          "explanation": "La masse volumique, souvent appelée densité dans le langage courant, correspond à la masse par unité de volume."
+        },
+        "en": {
+          "question": "What does the density of a material measure?",
+          "options": {
+            "A": "Its color",
+            "B": "Its melting temperature",
+            "C": "Its mass per unit volume",
+            "D": "Its ability to produce light"
+          },
+          "explanation": "Mass density is the mass per unit volume."
+        },
+        "es": {
+          "question": "¿Qué mide la densidad de un material?",
+          "options": {
+            "A": "Su color",
+            "B": "Su temperatura de fusión",
+            "C": "Su masa por unidad de volumen",
+            "D": "Su capacidad para producir luz"
+          },
+          "explanation": "La densidad de masa es la masa por unidad de volumen."
+        },
+        "pt": {
+          "question": "O que mede a densidade de um material?",
+          "options": {
+            "A": "A sua cor",
+            "B": "A sua temperatura de fusão",
+            "C": "A sua massa por unidade de volume",
+            "D": "A sua capacidade de produzir luz"
+          },
+          "explanation": "A massa volúmica corresponde à massa por unidade de volume."
+        },
+        "ht": {
+          "question": "Kisa dansite yon materyèl mezire?",
+          "options": {
+            "A": "Koulè li",
+            "B": "Tanperati li fonn",
+            "C": "Mas li pou chak inite volim",
+            "D": "Kapasite li pou pwodui limyè"
+          },
+          "explanation": "Dansite mas la se mas yon materyèl genyen pou chak inite volim."
+        },
+        "de": {
+          "question": "Was misst die Dichte eines Materials?",
+          "options": {
+            "A": "Seine Farbe",
+            "B": "Seine Schmelztemperatur",
+            "C": "Seine Masse pro Volumeneinheit",
+            "D": "Seine Fähigkeit, Licht zu erzeugen"
+          },
+          "explanation": "Die Massendichte ist die Masse pro Volumeneinheit."
+        },
+        "ar": {
+          "question": "ماذا تقيس كثافة المادة؟",
+          "options": {
+            "A": "لونها",
+            "B": "درجة انصهارها",
+            "C": "كتلتها لكل وحدة حجم",
+            "D": "قدرتها على إنتاج الضوء"
+          },
+          "explanation": "الكثافة الكتلية هي الكتلة لكل وحدة حجم."
+        },
+        "zh-CN": {
+          "question": "材料的密度测量的是什么？",
+          "options": {
+            "A": "它的颜色",
+            "B": "它的熔点",
+            "C": "单位体积的质量",
+            "D": "它产生光的能力"
+          },
+          "explanation": "质量密度表示单位体积所具有的质量。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-012",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel matériau est généralement un bon conducteur électrique ?",
+          "options": {
+            "A": "Le cuivre",
+            "B": "Le caoutchouc",
+            "C": "Le verre",
+            "D": "Le bois sec"
+          },
+          "explanation": "Le cuivre est un métal qui conduit très bien l'électricité."
+        },
+        "en": {
+          "question": "Which material is generally a good electrical conductor?",
+          "options": {
+            "A": "Copper",
+            "B": "Rubber",
+            "C": "Glass",
+            "D": "Dry wood"
+          },
+          "explanation": "Copper is a metal that conducts electricity very well."
+        },
+        "es": {
+          "question": "¿Qué material suele ser un buen conductor eléctrico?",
+          "options": {
+            "A": "El cobre",
+            "B": "El caucho",
+            "C": "El vidrio",
+            "D": "La madera seca"
+          },
+          "explanation": "El cobre es un metal que conduce muy bien la electricidad."
+        },
+        "pt": {
+          "question": "Qual material geralmente é um bom condutor elétrico?",
+          "options": {
+            "A": "O cobre",
+            "B": "A borracha",
+            "C": "O vidro",
+            "D": "A madeira seca"
+          },
+          "explanation": "O cobre é um metal que conduz muito bem a eletricidade."
+        },
+        "ht": {
+          "question": "Ki materyèl ki jeneralman bon kondiktè elektrisite?",
+          "options": {
+            "A": "Kuiv",
+            "B": "Kawotchou",
+            "C": "Vè",
+            "D": "Bwa sèk"
+          },
+          "explanation": "Kuiv se yon metal ki kondui elektrisite trè byen."
+        },
+        "de": {
+          "question": "Welches Material ist normalerweise ein guter elektrischer Leiter?",
+          "options": {
+            "A": "Kupfer",
+            "B": "Gummi",
+            "C": "Glas",
+            "D": "Trockenes Holz"
+          },
+          "explanation": "Kupfer ist ein Metall, das Strom sehr gut leitet."
+        },
+        "ar": {
+          "question": "أي مادة تُعد عادةً موصلًا جيدًا للكهرباء؟",
+          "options": {
+            "A": "النحاس",
+            "B": "المطاط",
+            "C": "الزجاج",
+            "D": "الخشب الجاف"
+          },
+          "explanation": "النحاس معدن يوصل الكهرباء جيدًا."
+        },
+        "zh-CN": {
+          "question": "哪种材料通常是良好的电导体？",
+          "options": {
+            "A": "铜",
+            "B": "橡胶",
+            "C": "玻璃",
+            "D": "干木头"
+          },
+          "explanation": "铜是一种导电性能很好的金属。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-013",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel matériau est généralement un isolant électrique ?",
+          "options": {
+            "A": "L'aluminium",
+            "B": "Le fer",
+            "C": "Le cuivre",
+            "D": "Le caoutchouc"
+          },
+          "explanation": "Le caoutchouc résiste au passage du courant électrique et sert souvent d'isolant."
+        },
+        "en": {
+          "question": "Which material is generally an electrical insulator?",
+          "options": {
+            "A": "Aluminum",
+            "B": "Iron",
+            "C": "Copper",
+            "D": "Rubber"
+          },
+          "explanation": "Rubber resists the flow of electric current and is often used as an insulator."
+        },
+        "es": {
+          "question": "¿Qué material suele ser un aislante eléctrico?",
+          "options": {
+            "A": "El aluminio",
+            "B": "El hierro",
+            "C": "El cobre",
+            "D": "El caucho"
+          },
+          "explanation": "El caucho dificulta el paso de la corriente eléctrica y suele utilizarse como aislante."
+        },
+        "pt": {
+          "question": "Qual material geralmente é um isolante elétrico?",
+          "options": {
+            "A": "O alumínio",
+            "B": "O ferro",
+            "C": "O cobre",
+            "D": "A borracha"
+          },
+          "explanation": "A borracha dificulta a passagem da corrente elétrica e é frequentemente usada como isolante."
+        },
+        "ht": {
+          "question": "Ki materyèl ki jeneralman yon izolan elektrik?",
+          "options": {
+            "A": "Aliminyòm",
+            "B": "Fè",
+            "C": "Kuiv",
+            "D": "Kawotchou"
+          },
+          "explanation": "Kawotchou anpeche kouran elektrik pase fasil epi yo itilize l kòm izolan."
+        },
+        "de": {
+          "question": "Welches Material ist normalerweise ein elektrischer Isolator?",
+          "options": {
+            "A": "Aluminium",
+            "B": "Eisen",
+            "C": "Kupfer",
+            "D": "Gummi"
+          },
+          "explanation": "Gummi hemmt den elektrischen Stromfluss und wird häufig als Isolator verwendet."
+        },
+        "ar": {
+          "question": "أي مادة تُعد عادةً عازلًا كهربائيًا؟",
+          "options": {
+            "A": "الألومنيوم",
+            "B": "الحديد",
+            "C": "النحاس",
+            "D": "المطاط"
+          },
+          "explanation": "يقاوم المطاط مرور التيار الكهربائي ويُستخدم غالبًا كعازل."
+        },
+        "zh-CN": {
+          "question": "哪种材料通常是电绝缘体？",
+          "options": {
+            "A": "铝",
+            "B": "铁",
+            "C": "铜",
+            "D": "橡胶"
+          },
+          "explanation": "橡胶不容易让电流通过，因此常被用作绝缘材料。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-014",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Que signifie la transparence d'un matériau ?",
+          "options": {
+            "A": "Il bloque toute lumière",
+            "B": "Il laisse passer la lumière et permet de voir clairement à travers",
+            "C": "Il produit de la chaleur",
+            "D": "Il attire les métaux"
+          },
+          "explanation": "Un matériau transparent laisse passer la lumière et permet de distinguer nettement les objets derrière lui."
+        },
+        "en": {
+          "question": "What does the transparency of a material mean?",
+          "options": {
+            "A": "It blocks all light",
+            "B": "It lets light pass through and allows clear vision",
+            "C": "It produces heat",
+            "D": "It attracts metals"
+          },
+          "explanation": "A transparent material lets light pass through so objects behind it can be seen clearly."
+        },
+        "es": {
+          "question": "¿Qué significa la transparencia de un material?",
+          "options": {
+            "A": "Bloquea toda la luz",
+            "B": "Deja pasar la luz y permite ver claramente a través de él",
+            "C": "Produce calor",
+            "D": "Atrae los metales"
+          },
+          "explanation": "Un material transparente deja pasar la luz y permite ver con claridad los objetos que hay detrás."
+        },
+        "pt": {
+          "question": "O que significa a transparência de um material?",
+          "options": {
+            "A": "Bloqueia toda a luz",
+            "B": "Deixa a luz passar e permite ver claramente através dele",
+            "C": "Produz calor",
+            "D": "Atrai metais"
+          },
+          "explanation": "Um material transparente deixa a luz passar e permite ver claramente os objetos atrás dele."
+        },
+        "ht": {
+          "question": "Kisa transparans yon materyèl vle di?",
+          "options": {
+            "A": "Li bloke tout limyè",
+            "B": "Li kite limyè pase epi li pèmèt moun wè klè atravè li",
+            "C": "Li pwodui chalè",
+            "D": "Li atire metal"
+          },
+          "explanation": "Yon materyèl transparan kite limyè pase epi li pèmèt moun wè objè ki dèyè li byen klè."
+        },
+        "de": {
+          "question": "Was bedeutet die Transparenz eines Materials?",
+          "options": {
+            "A": "Es blockiert sämtliches Licht",
+            "B": "Es lässt Licht durch und ermöglicht eine klare Sicht hindurch",
+            "C": "Es erzeugt Wärme",
+            "D": "Es zieht Metalle an"
+          },
+          "explanation": "Ein transparentes Material lässt Licht durch, sodass man Gegenstände dahinter klar sehen kann."
+        },
+        "ar": {
+          "question": "ماذا تعني شفافية المادة؟",
+          "options": {
+            "A": "أنها تحجب كل الضوء",
+            "B": "أنها تسمح بمرور الضوء والرؤية بوضوح من خلالها",
+            "C": "أنها تنتج الحرارة",
+            "D": "أنها تجذب المعادن"
+          },
+          "explanation": "تسمح المادة الشفافة بمرور الضوء ورؤية الأشياء خلفها بوضوح."
+        },
+        "zh-CN": {
+          "question": "材料的透明性是什么意思？",
+          "options": {
+            "A": "它阻挡所有光线",
+            "B": "它允许光线通过，并能清楚地看见另一侧",
+            "C": "它产生热量",
+            "D": "它吸引金属"
+          },
+          "explanation": "透明材料允许光线通过，因此可以清楚地看到后面的物体。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-015",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel phénomène se produit lorsqu'un matériau se dissout dans l'eau ?",
+          "options": {
+            "A": "La dissolution",
+            "B": "La combustion",
+            "C": "La solidification",
+            "D": "La fusion"
+          },
+          "explanation": "La dissolution se produit lorsqu'un soluté se répartit dans un solvant pour former une solution."
+        },
+        "en": {
+          "question": "What process occurs when a material dissolves in water?",
+          "options": {
+            "A": "Dissolution",
+            "B": "Combustion",
+            "C": "Freezing",
+            "D": "Melting"
+          },
+          "explanation": "Dissolution occurs when a solute disperses in a solvent to form a solution."
+        },
+        "es": {
+          "question": "¿Qué fenómeno ocurre cuando un material se disuelve en agua?",
+          "options": {
+            "A": "La disolución",
+            "B": "La combustión",
+            "C": "La solidificación",
+            "D": "La fusión"
+          },
+          "explanation": "La disolución ocurre cuando un soluto se dispersa en un disolvente para formar una solución."
+        },
+        "pt": {
+          "question": "Que fenômeno ocorre quando um material se dissolve na água?",
+          "options": {
+            "A": "A dissolução",
+            "B": "A combustão",
+            "C": "A solidificação",
+            "D": "A fusão"
+          },
+          "explanation": "A dissolução ocorre quando um soluto se dispersa em um solvente para formar uma solução."
+        },
+        "ht": {
+          "question": "Ki fenomèn ki fèt lè yon materyèl fonn nan dlo?",
+          "options": {
+            "A": "Dizolisyon",
+            "B": "Konbisyon",
+            "C": "Solidifikasyon",
+            "D": "Fizyon"
+          },
+          "explanation": "Dizolisyon fèt lè yon sibstans gaye nan yon likid pou fòme yon solisyon."
+        },
+        "de": {
+          "question": "Welcher Vorgang findet statt, wenn sich ein Stoff in Wasser auflöst?",
+          "options": {
+            "A": "Auflösung",
+            "B": "Verbrennung",
+            "C": "Erstarren",
+            "D": "Schmelzen"
+          },
+          "explanation": "Bei der Auflösung verteilt sich ein gelöster Stoff in einem Lösungsmittel und bildet eine Lösung."
+        },
+        "ar": {
+          "question": "ما العملية التي تحدث عندما تذوب مادة في الماء؟",
+          "options": {
+            "A": "الذوبان",
+            "B": "الاحتراق",
+            "C": "التجمد",
+            "D": "الانصهار"
+          },
+          "explanation": "يحدث الذوبان عندما تنتشر مادة مذابة في مذيب لتكوين محلول."
+        },
+        "zh-CN": {
+          "question": "当一种物质溶解在水中时，会发生什么现象？",
+          "options": {
+            "A": "溶解",
+            "B": "燃烧",
+            "C": "凝固",
+            "D": "熔化"
+          },
+          "explanation": "溶解是溶质分散在溶剂中并形成溶液的过程。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-016",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel exemple représente un mélange homogène ?",
+          "options": {
+            "A": "De l'eau et du sable",
+            "B": "De l'huile et de l'eau",
+            "C": "De l'eau salée bien mélangée",
+            "D": "Des cailloux et du gravier"
+          },
+          "explanation": "Dans l'eau salée, le sel dissous est réparti uniformément : le mélange paraît uniforme."
+        },
+        "en": {
+          "question": "Which example is a homogeneous mixture?",
+          "options": {
+            "A": "Water and sand",
+            "B": "Oil and water",
+            "C": "Well-mixed salt water",
+            "D": "Stones and gravel"
+          },
+          "explanation": "In salt water, dissolved salt is evenly distributed, making the mixture uniform."
+        },
+        "es": {
+          "question": "¿Qué ejemplo representa una mezcla homogénea?",
+          "options": {
+            "A": "Agua y arena",
+            "B": "Aceite y agua",
+            "C": "Agua salada bien mezclada",
+            "D": "Piedras y grava"
+          },
+          "explanation": "En el agua salada, la sal disuelta se distribuye uniformemente."
+        },
+        "pt": {
+          "question": "Qual exemplo representa uma mistura homogênea?",
+          "options": {
+            "A": "Água e areia",
+            "B": "Óleo e água",
+            "C": "Água salgada bem misturada",
+            "D": "Pedras e cascalho"
+          },
+          "explanation": "Na água salgada, o sal dissolvido fica distribuído uniformemente."
+        },
+        "ht": {
+          "question": "Ki egzanp ki reprezante yon melanj omojèn?",
+          "options": {
+            "A": "Dlo ak sab",
+            "B": "Lwil ak dlo",
+            "C": "Dlo sale ki byen melanje",
+            "D": "Wòch ak gravye"
+          },
+          "explanation": "Nan dlo sale, sèl ki fonn nan gaye yon fason regilye nan tout melanj lan."
+        },
+        "de": {
+          "question": "Welches Beispiel ist ein homogenes Gemisch?",
+          "options": {
+            "A": "Wasser und Sand",
+            "B": "Öl und Wasser",
+            "C": "Gut gemischtes Salzwasser",
+            "D": "Steine und Kies"
+          },
+          "explanation": "Im Salzwasser ist das gelöste Salz gleichmäßig verteilt."
+        },
+        "ar": {
+          "question": "أي مثال يمثل خليطًا متجانسًا؟",
+          "options": {
+            "A": "الماء والرمل",
+            "B": "الزيت والماء",
+            "C": "الماء المالح المخلوط جيدًا",
+            "D": "الحجارة والحصى"
+          },
+          "explanation": "في الماء المالح يتوزع الملح الذائب بشكل متجانس."
+        },
+        "zh-CN": {
+          "question": "哪个例子属于均匀混合物？",
+          "options": {
+            "A": "水和沙子",
+            "B": "油和水",
+            "C": "充分混合的盐水",
+            "D": "石块和碎石"
+          },
+          "explanation": "在盐水中，溶解的盐均匀分布在水里。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-017",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle propriété permet à certains matériaux de reprendre leur forme après une déformation ?",
+          "options": {
+            "A": "La fragilité",
+            "B": "La solubilité",
+            "C": "La conductivité",
+            "D": "L'élasticité"
+          },
+          "explanation": "L'élasticité est la capacité d'un matériau à retrouver sa forme après la suppression de la force qui l'a déformé, dans certaines limites."
+        },
+        "en": {
+          "question": "Which property allows some materials to return to their original shape after deformation?",
+          "options": {
+            "A": "Brittleness",
+            "B": "Solubility",
+            "C": "Conductivity",
+            "D": "Elasticity"
+          },
+          "explanation": "Elasticity is the ability of a material to return to its original shape after the deforming force is removed, within certain limits."
+        },
+        "es": {
+          "question": "¿Qué propiedad permite que algunos materiales recuperen su forma después de deformarse?",
+          "options": {
+            "A": "La fragilidad",
+            "B": "La solubilidad",
+            "C": "La conductividad",
+            "D": "La elasticidad"
+          },
+          "explanation": "La elasticidad permite recuperar la forma original cuando se retira la fuerza que produjo la deformación, dentro de ciertos límites."
+        },
+        "pt": {
+          "question": "Qual propriedade permite que alguns materiais recuperem a forma após uma deformação?",
+          "options": {
+            "A": "A fragilidade",
+            "B": "A solubilidade",
+            "C": "A condutividade",
+            "D": "A elasticidade"
+          },
+          "explanation": "A elasticidade permite recuperar a forma original após a retirada da força que causou a deformação, dentro de certos limites."
+        },
+        "ht": {
+          "question": "Ki pwopriyete ki pèmèt kèk materyèl reprann fòm yo apre yo fin defòme?",
+          "options": {
+            "A": "Fragilite",
+            "B": "Solibilite",
+            "C": "Konduktivite",
+            "D": "Elastisite"
+          },
+          "explanation": "Elastisite se kapasite yon materyèl pou reprann fòm li lè fòs ki te defòme l la disparèt, nan sèten limit."
+        },
+        "de": {
+          "question": "Welche Eigenschaft ermöglicht es manchen Materialien, nach einer Verformung ihre ursprüngliche Form wieder anzunehmen?",
+          "options": {
+            "A": "Sprödigkeit",
+            "B": "Löslichkeit",
+            "C": "Leitfähigkeit",
+            "D": "Elastizität"
+          },
+          "explanation": "Elastizität ist die Fähigkeit, nach Wegfall der verformenden Kraft innerhalb bestimmter Grenzen die ursprüngliche Form wieder anzunehmen."
+        },
+        "ar": {
+          "question": "أي خاصية تسمح لبعض المواد باستعادة شكلها بعد التشوه؟",
+          "options": {
+            "A": "الهشاشة",
+            "B": "الذوبانية",
+            "C": "التوصيلية",
+            "D": "المرونة"
+          },
+          "explanation": "المرونة هي قدرة المادة على استعادة شكلها بعد زوال القوة التي سببت التشوه، ضمن حدود معينة."
+        },
+        "zh-CN": {
+          "question": "哪种性质使某些材料在变形后能够恢复原来的形状？",
+          "options": {
+            "A": "脆性",
+            "B": "溶解性",
+            "C": "导电性",
+            "D": "弹性"
+          },
+          "explanation": "弹性是材料在一定范围内，去除使其变形的外力后恢复原形的能力。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-018",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel terme décrit un matériau qui se casse facilement sans beaucoup se déformer ?",
+          "options": {
+            "A": "Malléable",
+            "B": "Fragile",
+            "C": "Élastique",
+            "D": "Conducteur"
+          },
+          "explanation": "Un matériau fragile se casse facilement lorsqu'il subit un choc ou une contrainte."
+        },
+        "en": {
+          "question": "Which term describes a material that breaks easily without deforming much?",
+          "options": {
+            "A": "Malleable",
+            "B": "Brittle",
+            "C": "Elastic",
+            "D": "Conductive"
+          },
+          "explanation": "A brittle material breaks easily when subjected to impact or stress."
+        },
+        "es": {
+          "question": "¿Qué término describe un material que se rompe fácilmente sin deformarse mucho?",
+          "options": {
+            "A": "Maleable",
+            "B": "Frágil",
+            "C": "Elástico",
+            "D": "Conductor"
+          },
+          "explanation": "Un material frágil se rompe fácilmente cuando recibe un impacto o una tensión."
+        },
+        "pt": {
+          "question": "Que termo descreve um material que se quebra facilmente sem se deformar muito?",
+          "options": {
+            "A": "Maleável",
+            "B": "Frágil",
+            "C": "Elástico",
+            "D": "Condutor"
+          },
+          "explanation": "Um material frágil quebra-se facilmente quando sofre um impacto ou uma tensão."
+        },
+        "ht": {
+          "question": "Ki mo ki dekri yon materyèl ki kase fasil san li pa defòme anpil?",
+          "options": {
+            "A": "Maleab",
+            "B": "Fragil",
+            "C": "Elastik",
+            "D": "Kondiktè"
+          },
+          "explanation": "Yon materyèl fragil kase fasil lè li resevwa yon chòk oswa yon fòs."
+        },
+        "de": {
+          "question": "Welcher Begriff beschreibt ein Material, das leicht bricht, ohne sich stark zu verformen?",
+          "options": {
+            "A": "Verformbar",
+            "B": "Spröde",
+            "C": "Elastisch",
+            "D": "Leitfähig"
+          },
+          "explanation": "Ein sprödes Material bricht leicht, wenn es einem Stoß oder einer Belastung ausgesetzt wird."
+        },
+        "ar": {
+          "question": "ما المصطلح الذي يصف مادة تنكسر بسهولة دون أن تتشوه كثيرًا؟",
+          "options": {
+            "A": "قابلة للطرق",
+            "B": "هشة",
+            "C": "مرنة",
+            "D": "موصلة"
+          },
+          "explanation": "المادة الهشة تنكسر بسهولة عند تعرضها لصدمة أو إجهاد."
+        },
+        "zh-CN": {
+          "question": "哪个词描述一种不易变形但容易破裂的材料？",
+          "options": {
+            "A": "可锻的",
+            "B": "脆性的",
+            "C": "有弹性的",
+            "D": "导电的"
+          },
+          "explanation": "脆性材料受到冲击或应力时容易破裂。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-019",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle propriété permet à un métal d'être aplati en feuilles sans se casser ?",
+          "options": {
+            "A": "La malléabilité",
+            "B": "La fragilité",
+            "C": "La transparence",
+            "D": "La solubilité"
+          },
+          "explanation": "La malléabilité est la capacité d'un matériau à être aplati ou façonné sans se rompre."
+        },
+        "en": {
+          "question": "Which property allows a metal to be flattened into sheets without breaking?",
+          "options": {
+            "A": "Malleability",
+            "B": "Brittleness",
+            "C": "Transparency",
+            "D": "Solubility"
+          },
+          "explanation": "Malleability is the ability of a material to be flattened or shaped without breaking."
+        },
+        "es": {
+          "question": "¿Qué propiedad permite a un metal convertirse en láminas sin romperse?",
+          "options": {
+            "A": "La maleabilidad",
+            "B": "La fragilidad",
+            "C": "La transparencia",
+            "D": "La solubilidad"
+          },
+          "explanation": "La maleabilidad es la capacidad de un material para aplanarse o moldearse sin romperse."
+        },
+        "pt": {
+          "question": "Qual propriedade permite que um metal seja transformado em folhas sem se quebrar?",
+          "options": {
+            "A": "A maleabilidade",
+            "B": "A fragilidade",
+            "C": "A transparência",
+            "D": "A solubilidade"
+          },
+          "explanation": "A maleabilidade é a capacidade de um material ser achatado ou moldado sem se quebrar."
+        },
+        "ht": {
+          "question": "Ki pwopriyete ki pèmèt yo aplati yon metal pou fè fèy san li pa kase?",
+          "options": {
+            "A": "Maleabilite",
+            "B": "Fragilite",
+            "C": "Transparans",
+            "D": "Solibilite"
+          },
+          "explanation": "Maleabilite se kapasite yon materyèl pou yo aplati oswa fòme san li pa kase."
+        },
+        "de": {
+          "question": "Welche Eigenschaft ermöglicht es, ein Metall zu dünnen Blechen zu formen, ohne dass es bricht?",
+          "options": {
+            "A": "Verformbarkeit",
+            "B": "Sprödigkeit",
+            "C": "Transparenz",
+            "D": "Löslichkeit"
+          },
+          "explanation": "Verformbarkeit ist die Fähigkeit eines Materials, ohne Bruch abgeflacht oder geformt zu werden."
+        },
+        "ar": {
+          "question": "أي خاصية تسمح بتحويل المعدن إلى صفائح دون أن ينكسر؟",
+          "options": {
+            "A": "قابلية الطرق",
+            "B": "الهشاشة",
+            "C": "الشفافية",
+            "D": "الذوبانية"
+          },
+          "explanation": "قابلية الطرق هي قدرة المادة على التشكيل أو التسطيح دون أن تنكسر."
+        },
+        "zh-CN": {
+          "question": "哪种性质使金属能够被压成薄片而不断裂？",
+          "options": {
+            "A": "延展成片性",
+            "B": "脆性",
+            "C": "透明性",
+            "D": "溶解性"
+          },
+          "explanation": "延展成片性是材料能够被压扁或塑形而不断裂的能力。"
+        }
+      }
+    },
+    {
+      "id": "SCI-004-020",
+      "categoryId": "science",
+      "seriesId": "SCI-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Que devient généralement la plupart des matériaux lorsqu'on les chauffe ?",
+          "options": {
+            "A": "Leur masse disparaît",
+            "B": "Ils deviennent tous solides",
+            "C": "Leur température augmente",
+            "D": "Ils perdent automatiquement leur volume"
+          },
+          "explanation": "En recevant de la chaleur, la température de la plupart des matériaux augmente, sauf lors de certains changements d'état où elle peut rester constante."
+        },
+        "en": {
+          "question": "What generally happens to most materials when they are heated?",
+          "options": {
+            "A": "Their mass disappears",
+            "B": "They all become solid",
+            "C": "Their temperature increases",
+            "D": "They automatically lose their volume"
+          },
+          "explanation": "When most materials receive heat, their temperature rises, except during certain state changes when it may remain constant."
+        },
+        "es": {
+          "question": "¿Qué suele ocurrir con la mayoría de los materiales cuando se calientan?",
+          "options": {
+            "A": "Su masa desaparece",
+            "B": "Todos se vuelven sólidos",
+            "C": "Su temperatura aumenta",
+            "D": "Pierden automáticamente su volumen"
+          },
+          "explanation": "Al recibir calor, la temperatura de la mayoría de los materiales aumenta, excepto durante ciertos cambios de estado en los que puede permanecer constante."
+        },
+        "pt": {
+          "question": "O que geralmente acontece com a maioria dos materiais quando são aquecidos?",
+          "options": {
+            "A": "A sua massa desaparece",
+            "B": "Todos se tornam sólidos",
+            "C": "A sua temperatura aumenta",
+            "D": "Perdem automaticamente o volume"
+          },
+          "explanation": "Ao receber calor, a temperatura da maioria dos materiais aumenta, exceto durante certas mudanças de estado em que pode permanecer constante."
+        },
+        "ht": {
+          "question": "Kisa ki rive anjeneral pifò materyèl yo lè yo chofe?",
+          "options": {
+            "A": "Mas yo disparèt",
+            "B": "Yo tout vin solid",
+            "C": "Tanperati yo ogmante",
+            "D": "Yo pèdi volim yo otomatikman"
+          },
+          "explanation": "Lè pifò materyèl resevwa chalè, tanperati yo monte. Men, pandan kèk chanjman eta, tanperati a ka rete menm jan."
+        },
+        "de": {
+          "question": "Was geschieht normalerweise mit den meisten Materialien, wenn sie erhitzt werden?",
+          "options": {
+            "A": "Ihre Masse verschwindet",
+            "B": "Sie werden alle fest",
+            "C": "Ihre Temperatur steigt",
+            "D": "Sie verlieren automatisch ihr Volumen"
+          },
+          "explanation": "Bei den meisten Materialien steigt beim Erwärmen die Temperatur, außer bei bestimmten Zustandsänderungen, während derer sie konstant bleiben kann."
+        },
+        "ar": {
+          "question": "ماذا يحدث عادةً لمعظم المواد عند تسخينها؟",
+          "options": {
+            "A": "تختفي كتلتها",
+            "B": "تتحول كلها إلى مواد صلبة",
+            "C": "ترتفع درجة حرارتها",
+            "D": "تفقد حجمها تلقائيًا"
+          },
+          "explanation": "ترتفع درجة حرارة معظم المواد عند تسخينها، باستثناء بعض تغيرات الحالة التي قد تبقى خلالها ثابتة."
+        },
+        "zh-CN": {
+          "question": "大多数材料受热时通常会发生什么？",
+          "options": {
+            "A": "它们的质量消失",
+            "B": "它们全部变成固体",
+            "C": "它们的温度升高",
+            "D": "它们自动失去体积"
+          },
+          "explanation": "大多数材料受热后温度会升高，但在某些物态变化过程中，温度可能保持不变。"
+        }
+      }
+    }
+  ]
+}

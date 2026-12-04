@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-003",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-003-001",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qui a formulé les trois lois classiques du mouvement ?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Isaac Newton",
+            "C": "Galilée",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Isaac Newton a formulé trois lois fondamentales qui décrivent les relations entre les forces et le mouvement."
+        },
+        "en": {
+          "question": "Who formulated the three classical laws of motion?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Isaac Newton",
+            "C": "Galileo",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Isaac Newton formulated three fundamental laws describing the relationship between forces and motion."
+        },
+        "es": {
+          "question": "¿Quién formuló las tres leyes clásicas del movimiento?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Isaac Newton",
+            "C": "Galileo",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Isaac Newton formuló tres leyes fundamentales que describen la relación entre las fuerzas y el movimiento."
+        },
+        "pt": {
+          "question": "Quem formulou as três leis clássicas do movimento?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Isaac Newton",
+            "C": "Galileu",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Isaac Newton formulou três leis fundamentais que descrevem a relação entre as forças e o movimento."
+        },
+        "ht": {
+          "question": "Kilès ki te fòmile twa lwa klasik mouvman yo?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Isaac Newton",
+            "C": "Galile",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Isaac Newton te fòmile twa lwa fondamantal ki dekri relasyon ant fòs ak mouvman."
+        },
+        "de": {
+          "question": "Wer formulierte die drei klassischen Bewegungsgesetze?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Isaac Newton",
+            "C": "Galileo",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Isaac Newton formulierte drei grundlegende Gesetze, die den Zusammenhang zwischen Kräften und Bewegung beschreiben."
+        },
+        "ar": {
+          "question": "من صاغ قوانين الحركة الكلاسيكية الثلاثة؟",
+          "options": {
+            "A": "ألبرت أينشتاين",
+            "B": "إسحاق نيوتن",
+            "C": "غاليليو",
+            "D": "نيكولا تسلا"
+          },
+          "explanation": "صاغ إسحاق نيوتن ثلاثة قوانين أساسية تصف العلاقة بين القوى والحركة."
+        },
+        "zh-CN": {
+          "question": "谁提出了经典运动三定律？",
+          "options": {
+            "A": "阿尔伯特·爱因斯坦",
+            "B": "艾萨克·牛顿",
+            "C": "伽利略",
+            "D": "尼古拉·特斯拉"
+          },
+          "explanation": "艾萨克·牛顿提出了描述力与运动之间关系的三条基本定律。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-002",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Que décrit principalement la première loi de Newton ?",
+          "options": {
+            "A": "La conservation de l'énergie",
+            "B": "La propagation de la lumière",
+            "C": "Le principe d'inertie",
+            "D": "La dilatation thermique"
+          },
+          "explanation": "La première loi de Newton affirme qu'un objet conserve son état de repos ou de mouvement rectiligne uniforme si la force résultante est nulle."
+        },
+        "en": {
+          "question": "What does Newton's first law mainly describe?",
+          "options": {
+            "A": "Conservation of energy",
+            "B": "Propagation of light",
+            "C": "The principle of inertia",
+            "D": "Thermal expansion"
+          },
+          "explanation": "Newton's first law states that an object remains at rest or in uniform straight-line motion when the net force is zero."
+        },
+        "es": {
+          "question": "¿Qué describe principalmente la primera ley de Newton?",
+          "options": {
+            "A": "La conservación de la energía",
+            "B": "La propagación de la luz",
+            "C": "El principio de inercia",
+            "D": "La dilatación térmica"
+          },
+          "explanation": "La primera ley de Newton establece que un objeto permanece en reposo o en movimiento rectilíneo uniforme si la fuerza neta es cero."
+        },
+        "pt": {
+          "question": "O que descreve principalmente a primeira lei de Newton?",
+          "options": {
+            "A": "A conservação da energia",
+            "B": "A propagação da luz",
+            "C": "O princípio da inércia",
+            "D": "A dilatação térmica"
+          },
+          "explanation": "A primeira lei de Newton afirma que um objeto permanece em repouso ou em movimento retilíneo uniforme quando a força resultante é zero."
+        },
+        "ht": {
+          "question": "Kisa premye lwa Newton nan dekri sitou?",
+          "options": {
+            "A": "Konsèvasyon enèji",
+            "B": "Pwopagasyon limyè",
+            "C": "Prensip inèsi a",
+            "D": "Ekspansyon tèmik"
+          },
+          "explanation": "Premye lwa Newton nan di yon objè rete an repo oswa kontinye deplase dwat ak vitès konstan si fòs rezilta a egal zewo."
+        },
+        "de": {
+          "question": "Was beschreibt hauptsächlich das erste Newtonsche Gesetz?",
+          "options": {
+            "A": "Die Energieerhaltung",
+            "B": "Die Ausbreitung des Lichts",
+            "C": "Das Trägheitsprinzip",
+            "D": "Die Wärmeausdehnung"
+          },
+          "explanation": "Das erste Newtonsche Gesetz besagt, dass ein Körper in Ruhe oder gleichförmiger geradliniger Bewegung bleibt, wenn die resultierende Kraft null ist."
+        },
+        "ar": {
+          "question": "ماذا يصف قانون نيوتن الأول بشكل أساسي؟",
+          "options": {
+            "A": "حفظ الطاقة",
+            "B": "انتشار الضوء",
+            "C": "مبدأ القصور الذاتي",
+            "D": "التمدد الحراري"
+          },
+          "explanation": "ينص قانون نيوتن الأول على أن الجسم يبقى ساكنًا أو متحركًا بسرعة ثابتة في خط مستقيم إذا كانت محصلة القوى تساوي صفرًا."
+        },
+        "zh-CN": {
+          "question": "牛顿第一定律主要描述什么？",
+          "options": {
+            "A": "能量守恒",
+            "B": "光的传播",
+            "C": "惯性原理",
+            "D": "热膨胀"
+          },
+          "explanation": "牛顿第一定律指出，当合力为零时，物体保持静止或匀速直线运动状态。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-003",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle formule représente la deuxième loi de Newton ?",
+          "options": {
+            "A": "F = m × a",
+            "B": "E = m × c",
+            "C": "P = U × I",
+            "D": "V = d × t"
+          },
+          "explanation": "La deuxième loi de Newton relie la force résultante à la masse et à l'accélération d'un objet : F = m × a."
+        },
+        "en": {
+          "question": "Which formula represents Newton's second law?",
+          "options": {
+            "A": "F = m × a",
+            "B": "E = m × c",
+            "C": "P = U × I",
+            "D": "V = d × t"
+          },
+          "explanation": "Newton's second law relates the net force to an object's mass and acceleration: F = m × a."
+        },
+        "es": {
+          "question": "¿Qué fórmula representa la segunda ley de Newton?",
+          "options": {
+            "A": "F = m × a",
+            "B": "E = m × c",
+            "C": "P = U × I",
+            "D": "V = d × t"
+          },
+          "explanation": "La segunda ley de Newton relaciona la fuerza resultante con la masa y la aceleración de un objeto: F = m × a."
+        },
+        "pt": {
+          "question": "Qual fórmula representa a segunda lei de Newton?",
+          "options": {
+            "A": "F = m × a",
+            "B": "E = m × c",
+            "C": "P = U × I",
+            "D": "V = d × t"
+          },
+          "explanation": "A segunda lei de Newton relaciona a força resultante com a massa e a aceleração de um objeto: F = m × a."
+        },
+        "ht": {
+          "question": "Ki fòmil ki reprezante dezyèm lwa Newton nan?",
+          "options": {
+            "A": "F = m × a",
+            "B": "E = m × c",
+            "C": "P = U × I",
+            "D": "V = d × t"
+          },
+          "explanation": "Dezyèm lwa Newton nan montre relasyon ant fòs rezilta, mas ak akselerasyon yon objè: F = m × a."
+        },
+        "de": {
+          "question": "Welche Formel stellt das zweite Newtonsche Gesetz dar?",
+          "options": {
+            "A": "F = m × a",
+            "B": "E = m × c",
+            "C": "P = U × I",
+            "D": "V = d × t"
+          },
+          "explanation": "Das zweite Newtonsche Gesetz verknüpft die resultierende Kraft mit der Masse und Beschleunigung eines Körpers: F = m × a."
+        },
+        "ar": {
+          "question": "أي صيغة تمثل قانون نيوتن الثاني؟",
+          "options": {
+            "A": "F = m × a",
+            "B": "E = m × c",
+            "C": "P = U × I",
+            "D": "V = d × t"
+          },
+          "explanation": "يربط قانون نيوتن الثاني القوة المحصلة بكتلة الجسم وتسارعه: F = m × a."
+        },
+        "zh-CN": {
+          "question": "哪个公式表示牛顿第二定律？",
+          "options": {
+            "A": "F = m × a",
+            "B": "E = m × c",
+            "C": "P = U × I",
+            "D": "V = d × t"
+          },
+          "explanation": "牛顿第二定律将合力与物体的质量和加速度联系起来：F = m × a。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-004",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Que dit la troisième loi de Newton ?",
+          "options": {
+            "A": "La masse disparaît avec le mouvement",
+            "B": "La vitesse est toujours constante",
+            "C": "L'énergie ne peut pas être transférée",
+            "D": "Toute action entraîne une réaction égale et opposée"
+          },
+          "explanation": "La troisième loi de Newton affirme que les forces apparaissent par paires : elles sont égales en intensité et opposées en direction."
+        },
+        "en": {
+          "question": "What does Newton's third law state?",
+          "options": {
+            "A": "Mass disappears during motion",
+            "B": "Speed is always constant",
+            "C": "Energy cannot be transferred",
+            "D": "Every action has an equal and opposite reaction"
+          },
+          "explanation": "Newton's third law states that forces occur in pairs: they are equal in magnitude and opposite in direction."
+        },
+        "es": {
+          "question": "¿Qué establece la tercera ley de Newton?",
+          "options": {
+            "A": "La masa desaparece con el movimiento",
+            "B": "La velocidad siempre es constante",
+            "C": "La energía no puede transferirse",
+            "D": "Toda acción produce una reacción igual y opuesta"
+          },
+          "explanation": "La tercera ley de Newton establece que las fuerzas aparecen en pares iguales en magnitud y opuestos en dirección."
+        },
+        "pt": {
+          "question": "O que afirma a terceira lei de Newton?",
+          "options": {
+            "A": "A massa desaparece com o movimento",
+            "B": "A velocidade é sempre constante",
+            "C": "A energia não pode ser transferida",
+            "D": "Toda ação gera uma reação igual e oposta"
+          },
+          "explanation": "A terceira lei de Newton afirma que as forças surgem em pares de mesma intensidade e sentidos opostos."
+        },
+        "ht": {
+          "question": "Kisa twazyèm lwa Newton nan di?",
+          "options": {
+            "A": "Mas disparèt lè gen mouvman",
+            "B": "Vitès la toujou rete menm jan",
+            "C": "Enèji pa ka transfere",
+            "D": "Chak aksyon gen yon reyaksyon ki egal ak opoze"
+          },
+          "explanation": "Twazyèm lwa Newton nan di fòs yo parèt an pè: yo gen menm fòs men direksyon opoze."
+        },
+        "de": {
+          "question": "Was besagt das dritte Newtonsche Gesetz?",
+          "options": {
+            "A": "Masse verschwindet bei Bewegung",
+            "B": "Die Geschwindigkeit ist immer konstant",
+            "C": "Energie kann nicht übertragen werden",
+            "D": "Jede Aktion erzeugt eine gleich große entgegengesetzte Reaktion"
+          },
+          "explanation": "Das dritte Newtonsche Gesetz besagt, dass Kräfte paarweise auftreten: gleich groß und entgegengesetzt gerichtet."
+        },
+        "ar": {
+          "question": "ماذا ينص قانون نيوتن الثالث؟",
+          "options": {
+            "A": "تختفي الكتلة أثناء الحركة",
+            "B": "تظل السرعة ثابتة دائمًا",
+            "C": "لا يمكن نقل الطاقة",
+            "D": "لكل فعل رد فعل مساوٍ له ومعاكس في الاتجاه"
+          },
+          "explanation": "ينص قانون نيوتن الثالث على أن القوى تظهر في أزواج متساوية في المقدار ومتعاكسة في الاتجاه."
+        },
+        "zh-CN": {
+          "question": "牛顿第三定律说明了什么？",
+          "options": {
+            "A": "质量会随着运动消失",
+            "B": "速度始终不变",
+            "C": "能量不能传递",
+            "D": "每个作用力都有大小相等、方向相反的反作用力"
+          },
+          "explanation": "牛顿第三定律指出，力总是成对出现，大小相等、方向相反。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-005",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle loi affirme que l'énergie totale d'un système isolé reste constante ?",
+          "options": {
+            "A": "La loi de réflexion",
+            "B": "La loi de conservation de l'énergie",
+            "C": "La loi d'Ohm",
+            "D": "La loi de la gravitation"
+          },
+          "explanation": "La conservation de l'énergie signifie que l'énergie ne se crée ni ne disparaît : elle se transforme ou se transfère."
+        },
+        "en": {
+          "question": "Which law states that the total energy of an isolated system remains constant?",
+          "options": {
+            "A": "The law of reflection",
+            "B": "The law of conservation of energy",
+            "C": "Ohm's law",
+            "D": "The law of gravitation"
+          },
+          "explanation": "Energy conservation means energy is not created or destroyed; it is transformed or transferred."
+        },
+        "es": {
+          "question": "¿Qué ley afirma que la energía total de un sistema aislado permanece constante?",
+          "options": {
+            "A": "La ley de reflexión",
+            "B": "La ley de conservación de la energía",
+            "C": "La ley de Ohm",
+            "D": "La ley de gravitación"
+          },
+          "explanation": "La conservación de la energía significa que esta no se crea ni se destruye, sino que se transforma o se transfiere."
+        },
+        "pt": {
+          "question": "Qual lei afirma que a energia total de um sistema isolado permanece constante?",
+          "options": {
+            "A": "A lei da reflexão",
+            "B": "A lei da conservação da energia",
+            "C": "A lei de Ohm",
+            "D": "A lei da gravitação"
+          },
+          "explanation": "A conservação da energia significa que ela não é criada nem destruída, mas transformada ou transferida."
+        },
+        "ht": {
+          "question": "Ki lwa ki di enèji total yon sistèm izole rete konstan?",
+          "options": {
+            "A": "Lwa refleksyon",
+            "B": "Lwa konsèvasyon enèji",
+            "C": "Lwa Ohm",
+            "D": "Lwa gravitasyon"
+          },
+          "explanation": "Konsèvasyon enèji vle di enèji pa kreye ni detwi; li sèlman transfòme oswa transfere."
+        },
+        "de": {
+          "question": "Welches Gesetz besagt, dass die Gesamtenergie eines abgeschlossenen Systems konstant bleibt?",
+          "options": {
+            "A": "Das Reflexionsgesetz",
+            "B": "Der Energieerhaltungssatz",
+            "C": "Das Ohmsche Gesetz",
+            "D": "Das Gravitationsgesetz"
+          },
+          "explanation": "Energieerhaltung bedeutet, dass Energie weder erzeugt noch vernichtet, sondern umgewandelt oder übertragen wird."
+        },
+        "ar": {
+          "question": "أي قانون ينص على أن الطاقة الكلية لنظام معزول تبقى ثابتة؟",
+          "options": {
+            "A": "قانون الانعكاس",
+            "B": "قانون حفظ الطاقة",
+            "C": "قانون أوم",
+            "D": "قانون الجاذبية"
+          },
+          "explanation": "يعني حفظ الطاقة أنها لا تُخلق ولا تفنى، بل تتحول أو تنتقل."
+        },
+        "zh-CN": {
+          "question": "哪条定律指出孤立系统的总能量保持不变？",
+          "options": {
+            "A": "反射定律",
+            "B": "能量守恒定律",
+            "C": "欧姆定律",
+            "D": "万有引力定律"
+          },
+          "explanation": "能量守恒意味着能量既不会凭空产生，也不会凭空消失，只会转化或转移。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-006",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle loi décrit l'attraction gravitationnelle entre deux masses ?",
+          "options": {
+            "A": "La loi de Snell-Descartes",
+            "B": "La loi d'Ohm",
+            "C": "La loi de la gravitation universelle",
+            "D": "La loi de Hooke"
+          },
+          "explanation": "La loi de la gravitation universelle de Newton décrit l'attraction entre deux corps possédant une masse."
+        },
+        "en": {
+          "question": "Which law describes gravitational attraction between two masses?",
+          "options": {
+            "A": "Snell's law",
+            "B": "Ohm's law",
+            "C": "The law of universal gravitation",
+            "D": "Hooke's law"
+          },
+          "explanation": "Newton's law of universal gravitation describes the attraction between two bodies that have mass."
+        },
+        "es": {
+          "question": "¿Qué ley describe la atracción gravitatoria entre dos masas?",
+          "options": {
+            "A": "La ley de Snell",
+            "B": "La ley de Ohm",
+            "C": "La ley de gravitación universal",
+            "D": "La ley de Hooke"
+          },
+          "explanation": "La ley de gravitación universal de Newton describe la atracción entre dos cuerpos que tienen masa."
+        },
+        "pt": {
+          "question": "Qual lei descreve a atração gravitacional entre duas massas?",
+          "options": {
+            "A": "A lei de Snell",
+            "B": "A lei de Ohm",
+            "C": "A lei da gravitação universal",
+            "D": "A lei de Hooke"
+          },
+          "explanation": "A lei da gravitação universal de Newton descreve a atração entre dois corpos que possuem massa."
+        },
+        "ht": {
+          "question": "Ki lwa ki dekri atraksyon gravitasyonèl ant de mas?",
+          "options": {
+            "A": "Lwa Snell",
+            "B": "Lwa Ohm",
+            "C": "Lwa gravitasyon inivèsèl",
+            "D": "Lwa Hooke"
+          },
+          "explanation": "Lwa gravitasyon inivèsèl Newton nan dekri atraksyon ant de kò ki gen mas."
+        },
+        "de": {
+          "question": "Welches Gesetz beschreibt die Gravitationsanziehung zwischen zwei Massen?",
+          "options": {
+            "A": "Das Snelliussche Gesetz",
+            "B": "Das Ohmsche Gesetz",
+            "C": "Das Gesetz der universellen Gravitation",
+            "D": "Das Hookesche Gesetz"
+          },
+          "explanation": "Newtons Gesetz der universellen Gravitation beschreibt die Anziehung zwischen zwei Körpern mit Masse."
+        },
+        "ar": {
+          "question": "أي قانون يصف التجاذب الثقالي بين كتلتين؟",
+          "options": {
+            "A": "قانون سنيل",
+            "B": "قانون أوم",
+            "C": "قانون الجذب العام",
+            "D": "قانون هوك"
+          },
+          "explanation": "يصف قانون نيوتن للجذب العام التجاذب بين جسمين لهما كتلة."
+        },
+        "zh-CN": {
+          "question": "哪条定律描述两个质量之间的引力？",
+          "options": {
+            "A": "斯涅尔定律",
+            "B": "欧姆定律",
+            "C": "万有引力定律",
+            "D": "胡克定律"
+          },
+          "explanation": "牛顿万有引力定律描述了两个具有质量的物体之间的相互吸引。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-007",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle loi relie la tension, le courant et la résistance dans un circuit électrique ?",
+          "options": {
+            "A": "La loi de Pascal",
+            "B": "La loi de Boyle",
+            "C": "La loi de Hooke",
+            "D": "La loi d'Ohm"
+          },
+          "explanation": "La loi d'Ohm s'écrit U = R × I : la tension est égale à la résistance multipliée par l'intensité du courant."
+        },
+        "en": {
+          "question": "Which law relates voltage, current, and resistance in an electric circuit?",
+          "options": {
+            "A": "Pascal's law",
+            "B": "Boyle's law",
+            "C": "Hooke's law",
+            "D": "Ohm's law"
+          },
+          "explanation": "Ohm's law is written as U = R × I: voltage equals resistance multiplied by current."
+        },
+        "es": {
+          "question": "¿Qué ley relaciona el voltaje, la corriente y la resistencia en un circuito eléctrico?",
+          "options": {
+            "A": "La ley de Pascal",
+            "B": "La ley de Boyle",
+            "C": "La ley de Hooke",
+            "D": "La ley de Ohm"
+          },
+          "explanation": "La ley de Ohm se expresa como U = R × I: el voltaje es igual a la resistencia multiplicada por la corriente."
+        },
+        "pt": {
+          "question": "Qual lei relaciona tensão, corrente e resistência em um circuito elétrico?",
+          "options": {
+            "A": "A lei de Pascal",
+            "B": "A lei de Boyle",
+            "C": "A lei de Hooke",
+            "D": "A lei de Ohm"
+          },
+          "explanation": "A lei de Ohm é expressa por U = R × I: a tensão é igual à resistência multiplicada pela corrente."
+        },
+        "ht": {
+          "question": "Ki lwa ki konekte vòltaj, kouran ak rezistans nan yon sikwi elektrik?",
+          "options": {
+            "A": "Lwa Pascal",
+            "B": "Lwa Boyle",
+            "C": "Lwa Hooke",
+            "D": "Lwa Ohm"
+          },
+          "explanation": "Lwa Ohm ekri U = R × I: vòltaj egal rezistans miltipliye pa entansite kouran an."
+        },
+        "de": {
+          "question": "Welches Gesetz verbindet Spannung, Stromstärke und Widerstand in einem Stromkreis?",
+          "options": {
+            "A": "Das Pascalsche Gesetz",
+            "B": "Das Boyle-Mariotte-Gesetz",
+            "C": "Das Hookesche Gesetz",
+            "D": "Das Ohmsche Gesetz"
+          },
+          "explanation": "Das Ohmsche Gesetz lautet U = R × I: Spannung ist gleich Widerstand mal Stromstärke."
+        },
+        "ar": {
+          "question": "أي قانون يربط الجهد والتيار والمقاومة في الدائرة الكهربائية؟",
+          "options": {
+            "A": "قانون باسكال",
+            "B": "قانون بويل",
+            "C": "قانون هوك",
+            "D": "قانون أوم"
+          },
+          "explanation": "يُكتب قانون أوم على الصورة U = R × I، أي إن الجهد يساوي المقاومة مضروبة في شدة التيار."
+        },
+        "zh-CN": {
+          "question": "哪条定律描述电路中电压、电流和电阻之间的关系？",
+          "options": {
+            "A": "帕斯卡定律",
+            "B": "波义耳定律",
+            "C": "胡克定律",
+            "D": "欧姆定律"
+          },
+          "explanation": "欧姆定律表示为 U = R × I，即电压等于电阻乘以电流。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-008",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la relation correcte entre la puissance électrique, la tension et le courant ?",
+          "options": {
+            "A": "P = U × I",
+            "B": "P = U + I",
+            "C": "P = U ÷ I",
+            "D": "P = U − I"
+          },
+          "explanation": "Dans un circuit électrique, la puissance électrique se calcule en multipliant la tension par l'intensité du courant."
+        },
+        "en": {
+          "question": "What is the correct relationship between electrical power, voltage, and current?",
+          "options": {
+            "A": "P = U × I",
+            "B": "P = U + I",
+            "C": "P = U ÷ I",
+            "D": "P = U − I"
+          },
+          "explanation": "In an electric circuit, electrical power is calculated by multiplying voltage by current."
+        },
+        "es": {
+          "question": "¿Cuál es la relación correcta entre potencia eléctrica, voltaje y corriente?",
+          "options": {
+            "A": "P = U × I",
+            "B": "P = U + I",
+            "C": "P = U ÷ I",
+            "D": "P = U − I"
+          },
+          "explanation": "En un circuito eléctrico, la potencia se calcula multiplicando el voltaje por la corriente."
+        },
+        "pt": {
+          "question": "Qual é a relação correta entre potência elétrica, tensão e corrente?",
+          "options": {
+            "A": "P = U × I",
+            "B": "P = U + I",
+            "C": "P = U ÷ I",
+            "D": "P = U − I"
+          },
+          "explanation": "Em um circuito elétrico, a potência é calculada multiplicando a tensão pela corrente."
+        },
+        "ht": {
+          "question": "Ki relasyon ki kòrèk ant puisans elektrik, vòltaj ak kouran?",
+          "options": {
+            "A": "P = U × I",
+            "B": "P = U + I",
+            "C": "P = U ÷ I",
+            "D": "P = U − I"
+          },
+          "explanation": "Nan yon sikwi elektrik, ou jwenn puisans lan lè ou miltipliye vòltaj la pa entansite kouran an."
+        },
+        "de": {
+          "question": "Wie lautet die richtige Beziehung zwischen elektrischer Leistung, Spannung und Stromstärke?",
+          "options": {
+            "A": "P = U × I",
+            "B": "P = U + I",
+            "C": "P = U ÷ I",
+            "D": "P = U − I"
+          },
+          "explanation": "In einem Stromkreis berechnet man die elektrische Leistung durch Multiplikation von Spannung und Stromstärke."
+        },
+        "ar": {
+          "question": "ما العلاقة الصحيحة بين القدرة الكهربائية والجهد والتيار؟",
+          "options": {
+            "A": "P = U × I",
+            "B": "P = U + I",
+            "C": "P = U ÷ I",
+            "D": "P = U − I"
+          },
+          "explanation": "تحسب القدرة الكهربائية في الدائرة بضرب الجهد في شدة التيار."
+        },
+        "zh-CN": {
+          "question": "电功率、电压和电流之间的正确关系是什么？",
+          "options": {
+            "A": "P = U × I",
+            "B": "P = U + I",
+            "C": "P = U ÷ I",
+            "D": "P = U − I"
+          },
+          "explanation": "在电路中，电功率等于电压乘以电流。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-009",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle loi décrit la relation entre la pression et le volume d'un gaz à température constante ?",
+          "options": {
+            "A": "La loi de Faraday",
+            "B": "La loi de Boyle-Mariotte",
+            "C": "La loi de Coulomb",
+            "D": "La loi de Snell"
+          },
+          "explanation": "À température constante, la pression d'une quantité donnée de gaz est inversement proportionnelle à son volume."
+        },
+        "en": {
+          "question": "Which law describes the relationship between the pressure and volume of a gas at constant temperature?",
+          "options": {
+            "A": "Faraday's law",
+            "B": "Boyle's law",
+            "C": "Coulomb's law",
+            "D": "Snell's law"
+          },
+          "explanation": "At constant temperature, the pressure of a fixed amount of gas is inversely proportional to its volume."
+        },
+        "es": {
+          "question": "¿Qué ley describe la relación entre la presión y el volumen de un gas a temperatura constante?",
+          "options": {
+            "A": "La ley de Faraday",
+            "B": "La ley de Boyle-Mariotte",
+            "C": "La ley de Coulomb",
+            "D": "La ley de Snell"
+          },
+          "explanation": "A temperatura constante, la presión de una cantidad fija de gas es inversamente proporcional a su volumen."
+        },
+        "pt": {
+          "question": "Qual lei descreve a relação entre pressão e volume de um gás a temperatura constante?",
+          "options": {
+            "A": "A lei de Faraday",
+            "B": "A lei de Boyle-Mariotte",
+            "C": "A lei de Coulomb",
+            "D": "A lei de Snell"
+          },
+          "explanation": "A temperatura constante, a pressão de uma quantidade fixa de gás é inversamente proporcional ao seu volume."
+        },
+        "ht": {
+          "question": "Ki lwa ki dekri relasyon ant presyon ak volim yon gaz lè tanperati a rete konstan?",
+          "options": {
+            "A": "Lwa Faraday",
+            "B": "Lwa Boyle-Mariotte",
+            "C": "Lwa Coulomb",
+            "D": "Lwa Snell"
+          },
+          "explanation": "Lè tanperati a konstan, presyon yon kantite gaz fiks varye nan sans opoze ak volim li."
+        },
+        "de": {
+          "question": "Welches Gesetz beschreibt den Zusammenhang zwischen Druck und Volumen eines Gases bei konstanter Temperatur?",
+          "options": {
+            "A": "Das Faradaysche Gesetz",
+            "B": "Das Boyle-Mariotte-Gesetz",
+            "C": "Das Coulombsche Gesetz",
+            "D": "Das Snelliussche Gesetz"
+          },
+          "explanation": "Bei konstanter Temperatur ist der Druck einer festen Gasmenge umgekehrt proportional zu ihrem Volumen."
+        },
+        "ar": {
+          "question": "أي قانون يصف العلاقة بين ضغط الغاز وحجمه عند ثبات درجة الحرارة؟",
+          "options": {
+            "A": "قانون فاراداي",
+            "B": "قانون بويل وماريوط",
+            "C": "قانون كولوم",
+            "D": "قانون سنيل"
+          },
+          "explanation": "عند ثبات درجة الحرارة، يتناسب ضغط كمية محددة من الغاز عكسيًا مع حجمها."
+        },
+        "zh-CN": {
+          "question": "哪条定律描述气体在温度不变时压强与体积的关系？",
+          "options": {
+            "A": "法拉第定律",
+            "B": "波义耳定律",
+            "C": "库仑定律",
+            "D": "斯涅尔定律"
+          },
+          "explanation": "温度不变时，一定量气体的压强与体积成反比。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-010",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle loi relie la force exercée sur un ressort à son allongement, dans sa limite élastique ?",
+          "options": {
+            "A": "La loi d'Ohm",
+            "B": "La loi de Pascal",
+            "C": "La loi de Hooke",
+            "D": "La loi de Boyle"
+          },
+          "explanation": "La loi de Hooke indique que, dans sa limite élastique, l'allongement d'un ressort est proportionnel à la force appliquée."
+        },
+        "en": {
+          "question": "Which law relates the force applied to a spring to its extension within the elastic limit?",
+          "options": {
+            "A": "Ohm's law",
+            "B": "Pascal's law",
+            "C": "Hooke's law",
+            "D": "Boyle's law"
+          },
+          "explanation": "Hooke's law states that, within its elastic limit, a spring's extension is proportional to the applied force."
+        },
+        "es": {
+          "question": "¿Qué ley relaciona la fuerza aplicada a un resorte con su alargamiento dentro del límite elástico?",
+          "options": {
+            "A": "La ley de Ohm",
+            "B": "La ley de Pascal",
+            "C": "La ley de Hooke",
+            "D": "La ley de Boyle"
+          },
+          "explanation": "La ley de Hooke establece que, dentro del límite elástico, el alargamiento de un resorte es proporcional a la fuerza aplicada."
+        },
+        "pt": {
+          "question": "Qual lei relaciona a força aplicada a uma mola com seu alongamento dentro do limite elástico?",
+          "options": {
+            "A": "A lei de Ohm",
+            "B": "A lei de Pascal",
+            "C": "A lei de Hooke",
+            "D": "A lei de Boyle"
+          },
+          "explanation": "A lei de Hooke afirma que, dentro do limite elástico, o alongamento de uma mola é proporcional à força aplicada."
+        },
+        "ht": {
+          "question": "Ki lwa ki konekte fòs yo aplike sou yon resò ak kantite li lonje, nan limit elastik li?",
+          "options": {
+            "A": "Lwa Ohm",
+            "B": "Lwa Pascal",
+            "C": "Lwa Hooke",
+            "D": "Lwa Boyle"
+          },
+          "explanation": "Lwa Hooke di, nan limit elastik la, kantite yon resò lonje pwopòsyonèl ak fòs yo aplike sou li."
+        },
+        "de": {
+          "question": "Welches Gesetz beschreibt den Zusammenhang zwischen der Kraft auf eine Feder und ihrer Dehnung innerhalb der Elastizitätsgrenze?",
+          "options": {
+            "A": "Das Ohmsche Gesetz",
+            "B": "Das Pascalsche Gesetz",
+            "C": "Das Hookesche Gesetz",
+            "D": "Das Boyle-Mariotte-Gesetz"
+          },
+          "explanation": "Das Hookesche Gesetz besagt, dass die Dehnung einer Feder innerhalb der Elastizitätsgrenze proportional zur aufgebrachten Kraft ist."
+        },
+        "ar": {
+          "question": "أي قانون يربط القوة المؤثرة على نابض باستطالته ضمن حد المرونة؟",
+          "options": {
+            "A": "قانون أوم",
+            "B": "قانون باسكال",
+            "C": "قانون هوك",
+            "D": "قانون بويل"
+          },
+          "explanation": "ينص قانون هوك على أن استطالة النابض تتناسب مع القوة المؤثرة عليه ضمن حد المرونة."
+        },
+        "zh-CN": {
+          "question": "在弹性限度内，哪条定律描述弹簧受力与伸长量的关系？",
+          "options": {
+            "A": "欧姆定律",
+            "B": "帕斯卡定律",
+            "C": "胡克定律",
+            "D": "波义耳定律"
+          },
+          "explanation": "胡克定律指出，在弹性限度内，弹簧的伸长量与所受的力成正比。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-011",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Que stipule le principe de Pascal pour un fluide enfermé ?",
+          "options": {
+            "A": "Sa température reste toujours nulle",
+            "B": "Sa masse disparaît",
+            "C": "Sa pression ne peut jamais changer",
+            "D": "Une variation de pression se transmet dans toutes les directions"
+          },
+          "explanation": "Le principe de Pascal indique qu'une variation de pression appliquée à un fluide enfermé se transmet dans tout le fluide et aux parois."
+        },
+        "en": {
+          "question": "What does Pascal's principle state about an enclosed fluid?",
+          "options": {
+            "A": "Its temperature is always zero",
+            "B": "Its mass disappears",
+            "C": "Its pressure can never change",
+            "D": "A pressure change is transmitted in all directions"
+          },
+          "explanation": "Pascal's principle states that a pressure change applied to an enclosed fluid is transmitted throughout the fluid and to its walls."
+        },
+        "es": {
+          "question": "¿Qué establece el principio de Pascal para un fluido encerrado?",
+          "options": {
+            "A": "Su temperatura siempre es cero",
+            "B": "Su masa desaparece",
+            "C": "Su presión nunca puede cambiar",
+            "D": "Un cambio de presión se transmite en todas las direcciones"
+          },
+          "explanation": "El principio de Pascal establece que un cambio de presión aplicado a un fluido encerrado se transmite por todo el fluido y a sus paredes."
+        },
+        "pt": {
+          "question": "O que afirma o princípio de Pascal para um fluido confinado?",
+          "options": {
+            "A": "Sua temperatura é sempre zero",
+            "B": "Sua massa desaparece",
+            "C": "Sua pressão nunca pode mudar",
+            "D": "Uma variação de pressão é transmitida em todas as direções"
+          },
+          "explanation": "O princípio de Pascal afirma que uma variação de pressão aplicada a um fluido confinado é transmitida por todo o fluido e às suas paredes."
+        },
+        "ht": {
+          "question": "Kisa prensip Pascal la di sou yon likid ki fèmen nan yon resipyan?",
+          "options": {
+            "A": "Tanperati li toujou zewo",
+            "B": "Mas li disparèt",
+            "C": "Presyon li pa janm ka chanje",
+            "D": "Yon chanjman presyon transmèt nan tout direksyon"
+          },
+          "explanation": "Prensip Pascal la di yon chanjman presyon yo aplike sou yon likid ki fèmen transmèt nan tout likid la ak sou mi resipyan an."
+        },
+        "de": {
+          "question": "Was besagt das Pascalsche Prinzip für eine eingeschlossene Flüssigkeit?",
+          "options": {
+            "A": "Ihre Temperatur ist immer null",
+            "B": "Ihre Masse verschwindet",
+            "C": "Ihr Druck kann sich niemals ändern",
+            "D": "Eine Druckänderung wird in alle Richtungen übertragen"
+          },
+          "explanation": "Das Pascalsche Prinzip besagt, dass eine Druckänderung in einer eingeschlossenen Flüssigkeit überall und auf die Gefäßwände übertragen wird."
+        },
+        "ar": {
+          "question": "ماذا ينص مبدأ باسكال بشأن مائع محصور؟",
+          "options": {
+            "A": "درجة حرارته تساوي صفرًا دائمًا",
+            "B": "تختفي كتلته",
+            "C": "لا يمكن أن يتغير ضغطه أبدًا",
+            "D": "ينتقل تغير الضغط في جميع الاتجاهات"
+          },
+          "explanation": "ينص مبدأ باسكال على أن تغير الضغط المطبق على مائع محصور ينتقل عبر المائع كله وإلى جدران الوعاء."
+        },
+        "zh-CN": {
+          "question": "帕斯卡原理对密闭流体说明了什么？",
+          "options": {
+            "A": "它的温度始终为零",
+            "B": "它的质量会消失",
+            "C": "它的压强永远不会改变",
+            "D": "压强变化会向各个方向传递"
+          },
+          "explanation": "帕斯卡原理指出，施加在密闭流体上的压强变化会传递到流体各处以及容器壁。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-012",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel principe explique la poussée exercée sur un objet plongé dans un fluide ?",
+          "options": {
+            "A": "Le principe d'Archimède",
+            "B": "La loi d'Ohm",
+            "C": "La loi de Hooke",
+            "D": "Le principe d'inertie"
+          },
+          "explanation": "Le principe d'Archimède affirme qu'un objet plongé dans un fluide subit une poussée verticale vers le haut égale au poids du fluide déplacé."
+        },
+        "en": {
+          "question": "Which principle explains the buoyant force on an object immersed in a fluid?",
+          "options": {
+            "A": "Archimedes' principle",
+            "B": "Ohm's law",
+            "C": "Hooke's law",
+            "D": "The principle of inertia"
+          },
+          "explanation": "Archimedes' principle states that an immersed object experiences an upward buoyant force equal to the weight of the displaced fluid."
+        },
+        "es": {
+          "question": "¿Qué principio explica el empuje que actúa sobre un objeto sumergido en un fluido?",
+          "options": {
+            "A": "El principio de Arquímedes",
+            "B": "La ley de Ohm",
+            "C": "La ley de Hooke",
+            "D": "El principio de inercia"
+          },
+          "explanation": "El principio de Arquímedes establece que un objeto sumergido recibe un empuje hacia arriba igual al peso del fluido desplazado."
+        },
+        "pt": {
+          "question": "Qual princípio explica o empuxo sobre um objeto imerso em um fluido?",
+          "options": {
+            "A": "O princípio de Arquimedes",
+            "B": "A lei de Ohm",
+            "C": "A lei de Hooke",
+            "D": "O princípio da inércia"
+          },
+          "explanation": "O princípio de Arquimedes afirma que um objeto imerso recebe uma força de empuxo para cima igual ao peso do fluido deslocado."
+        },
+        "ht": {
+          "question": "Ki prensip ki eksplike fòs dlo oswa lòt likid egzèse sou yon objè ki plonje ladan l?",
+          "options": {
+            "A": "Prensip Achimèd",
+            "B": "Lwa Ohm",
+            "C": "Lwa Hooke",
+            "D": "Prensip inèsi"
+          },
+          "explanation": "Prensip Achimèd la di yon objè ki plonje nan yon likid resevwa yon fòs vètikal anlè ki egal ak pwa likid li deplase a."
+        },
+        "de": {
+          "question": "Welches Prinzip erklärt den Auftrieb eines in eine Flüssigkeit eingetauchten Körpers?",
+          "options": {
+            "A": "Das Archimedische Prinzip",
+            "B": "Das Ohmsche Gesetz",
+            "C": "Das Hookesche Gesetz",
+            "D": "Das Trägheitsprinzip"
+          },
+          "explanation": "Das Archimedische Prinzip besagt, dass ein eingetauchter Körper eine nach oben gerichtete Auftriebskraft erfährt, die dem Gewicht der verdrängten Flüssigkeit entspricht."
+        },
+        "ar": {
+          "question": "أي مبدأ يفسر قوة الطفو المؤثرة على جسم مغمور في مائع؟",
+          "options": {
+            "A": "مبدأ أرخميدس",
+            "B": "قانون أوم",
+            "C": "قانون هوك",
+            "D": "مبدأ القصور الذاتي"
+          },
+          "explanation": "ينص مبدأ أرخميدس على أن الجسم المغمور يتعرض لقوة طفو إلى أعلى تساوي وزن المائع الذي أزاحه."
+        },
+        "zh-CN": {
+          "question": "哪个原理解释了物体浸入流体时受到的浮力？",
+          "options": {
+            "A": "阿基米德原理",
+            "B": "欧姆定律",
+            "C": "胡克定律",
+            "D": "惯性原理"
+          },
+          "explanation": "阿基米德原理指出，浸入流体的物体受到向上的浮力，其大小等于被排开流体的重量。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-013",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle loi décrit la relation entre la longueur d'onde, la fréquence et la vitesse d'une onde ?",
+          "options": {
+            "A": "v = m × a",
+            "B": "v = λ × f",
+            "C": "U = R × I",
+            "D": "P = F ÷ S"
+          },
+          "explanation": "La vitesse d'une onde est égale au produit de sa longueur d'onde par sa fréquence : v = λ × f."
+        },
+        "en": {
+          "question": "Which equation relates wavelength, frequency, and wave speed?",
+          "options": {
+            "A": "v = m × a",
+            "B": "v = λ × f",
+            "C": "U = R × I",
+            "D": "P = F ÷ S"
+          },
+          "explanation": "Wave speed equals wavelength multiplied by frequency: v = λ × f."
+        },
+        "es": {
+          "question": "¿Qué ecuación relaciona la longitud de onda, la frecuencia y la velocidad de una onda?",
+          "options": {
+            "A": "v = m × a",
+            "B": "v = λ × f",
+            "C": "U = R × I",
+            "D": "P = F ÷ S"
+          },
+          "explanation": "La velocidad de una onda es igual al producto de su longitud de onda por su frecuencia: v = λ × f."
+        },
+        "pt": {
+          "question": "Qual equação relaciona o comprimento de onda, a frequência e a velocidade de uma onda?",
+          "options": {
+            "A": "v = m × a",
+            "B": "v = λ × f",
+            "C": "U = R × I",
+            "D": "P = F ÷ S"
+          },
+          "explanation": "A velocidade de uma onda é igual ao comprimento de onda multiplicado pela frequência: v = λ × f."
+        },
+        "ht": {
+          "question": "Ki ekwasyon ki konekte longèdonn, frekans ak vitès yon onn?",
+          "options": {
+            "A": "v = m × a",
+            "B": "v = λ × f",
+            "C": "U = R × I",
+            "D": "P = F ÷ S"
+          },
+          "explanation": "Vitès yon onn egal longèdonn li miltipliye pa frekans li: v = λ × f."
+        },
+        "de": {
+          "question": "Welche Gleichung verbindet Wellenlänge, Frequenz und Wellengeschwindigkeit?",
+          "options": {
+            "A": "v = m × a",
+            "B": "v = λ × f",
+            "C": "U = R × I",
+            "D": "P = F ÷ S"
+          },
+          "explanation": "Die Wellengeschwindigkeit ist das Produkt aus Wellenlänge und Frequenz: v = λ × f."
+        },
+        "ar": {
+          "question": "أي معادلة تربط بين الطول الموجي والتردد وسرعة الموجة؟",
+          "options": {
+            "A": "v = m × a",
+            "B": "v = λ × f",
+            "C": "U = R × I",
+            "D": "P = F ÷ S"
+          },
+          "explanation": "تساوي سرعة الموجة حاصل ضرب طولها الموجي في ترددها: v = λ × f."
+        },
+        "zh-CN": {
+          "question": "哪个公式描述波长、频率和波速之间的关系？",
+          "options": {
+            "A": "v = m × a",
+            "B": "v = λ × f",
+            "C": "U = R × I",
+            "D": "P = F ÷ S"
+          },
+          "explanation": "波速等于波长乘以频率：v = λ × f。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-014",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Que stipule la loi de Snell-Descartes pour la réfraction de la lumière ?",
+          "options": {
+            "A": "La lumière disparaît dans l'eau",
+            "B": "La lumière se transforme en chaleur uniquement",
+            "C": "Les angles et les indices des milieux sont liés par une relation mathématique",
+            "D": "La lumière ne change jamais de direction"
+          },
+          "explanation": "La loi de Snell-Descartes relie les indices de réfraction des deux milieux aux sinus des angles d'incidence et de réfraction."
+        },
+        "en": {
+          "question": "What does Snell's law state about the refraction of light?",
+          "options": {
+            "A": "Light disappears in water",
+            "B": "Light only turns into heat",
+            "C": "The angles and refractive indices are linked by a mathematical relationship",
+            "D": "Light never changes direction"
+          },
+          "explanation": "Snell's law relates the refractive indices of two media to the sines of the angles of incidence and refraction."
+        },
+        "es": {
+          "question": "¿Qué establece la ley de Snell-Descartes sobre la refracción de la luz?",
+          "options": {
+            "A": "La luz desaparece en el agua",
+            "B": "La luz se transforma únicamente en calor",
+            "C": "Los ángulos y los índices de los medios están relacionados matemáticamente",
+            "D": "La luz nunca cambia de dirección"
+          },
+          "explanation": "La ley de Snell-Descartes relaciona los índices de refracción de dos medios con los senos de los ángulos de incidencia y refracción."
+        },
+        "pt": {
+          "question": "O que estabelece a lei de Snell-Descartes sobre a refração da luz?",
+          "options": {
+            "A": "A luz desaparece na água",
+            "B": "A luz se transforma apenas em calor",
+            "C": "Os ângulos e os índices dos meios estão relacionados matematicamente",
+            "D": "A luz nunca muda de direção"
+          },
+          "explanation": "A lei de Snell-Descartes relaciona os índices de refração dos dois meios aos senos dos ângulos de incidência e refração."
+        },
+        "ht": {
+          "question": "Kisa lwa Snell-Descartes la di sou refraksyon limyè?",
+          "options": {
+            "A": "Limyè disparèt nan dlo",
+            "B": "Limyè tounen chalè sèlman",
+            "C": "Gen yon relasyon matematik ant ang yo ak endis refraksyon materyèl yo",
+            "D": "Limyè pa janm chanje direksyon"
+          },
+          "explanation": "Lwa Snell-Descartes la konekte endis refraksyon de materyèl yo ak sinis ang ensidans lan ak ang refraksyon an."
+        },
+        "de": {
+          "question": "Was besagt das Snelliussche Gesetz über die Lichtbrechung?",
+          "options": {
+            "A": "Licht verschwindet im Wasser",
+            "B": "Licht wird ausschließlich in Wärme umgewandelt",
+            "C": "Winkel und Brechungsindizes stehen in einer mathematischen Beziehung",
+            "D": "Licht ändert niemals seine Richtung"
+          },
+          "explanation": "Das Snelliussche Gesetz verknüpft die Brechungsindizes zweier Medien mit den Sinuswerten der Einfalls- und Brechungswinkel."
+        },
+        "ar": {
+          "question": "ماذا ينص قانون سنيل-ديكارت بشأن انكسار الضوء؟",
+          "options": {
+            "A": "يختفي الضوء في الماء",
+            "B": "يتحول الضوء إلى حرارة فقط",
+            "C": "ترتبط الزوايا ومعاملات الانكسار بعلاقة رياضية",
+            "D": "لا يغير الضوء اتجاهه أبدًا"
+          },
+          "explanation": "يربط قانون سنيل-ديكارت معاملي انكسار الوسطين بجيبي زاويتي السقوط والانكسار."
+        },
+        "zh-CN": {
+          "question": "斯涅尔定律对光的折射说明了什么？",
+          "options": {
+            "A": "光在水中会消失",
+            "B": "光只会转化为热",
+            "C": "角度与介质的折射率之间存在数学关系",
+            "D": "光永远不会改变方向"
+          },
+          "explanation": "斯涅尔定律将两种介质的折射率与入射角和折射角的正弦值联系起来。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-015",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle loi décrit la force électrique entre deux charges ponctuelles ?",
+          "options": {
+            "A": "La loi de Boyle",
+            "B": "La loi de Hooke",
+            "C": "La loi de Pascal",
+            "D": "La loi de Coulomb"
+          },
+          "explanation": "La loi de Coulomb décrit la force électrique d'attraction ou de répulsion entre deux charges ponctuelles."
+        },
+        "en": {
+          "question": "Which law describes the electric force between two point charges?",
+          "options": {
+            "A": "Boyle's law",
+            "B": "Hooke's law",
+            "C": "Pascal's law",
+            "D": "Coulomb's law"
+          },
+          "explanation": "Coulomb's law describes the attractive or repulsive electric force between two point charges."
+        },
+        "es": {
+          "question": "¿Qué ley describe la fuerza eléctrica entre dos cargas puntuales?",
+          "options": {
+            "A": "La ley de Boyle",
+            "B": "La ley de Hooke",
+            "C": "La ley de Pascal",
+            "D": "La ley de Coulomb"
+          },
+          "explanation": "La ley de Coulomb describe la fuerza eléctrica de atracción o repulsión entre dos cargas puntuales."
+        },
+        "pt": {
+          "question": "Qual lei descreve a força elétrica entre duas cargas puntiformes?",
+          "options": {
+            "A": "A lei de Boyle",
+            "B": "A lei de Hooke",
+            "C": "A lei de Pascal",
+            "D": "A lei de Coulomb"
+          },
+          "explanation": "A lei de Coulomb descreve a força elétrica de atração ou repulsão entre duas cargas puntiformes."
+        },
+        "ht": {
+          "question": "Ki lwa ki dekri fòs elektrik ant de chaj pwen?",
+          "options": {
+            "A": "Lwa Boyle",
+            "B": "Lwa Hooke",
+            "C": "Lwa Pascal",
+            "D": "Lwa Coulomb"
+          },
+          "explanation": "Lwa Coulomb dekri fòs elektrik ki ka atire oswa repouse ant de chaj pwen."
+        },
+        "de": {
+          "question": "Welches Gesetz beschreibt die elektrische Kraft zwischen zwei Punktladungen?",
+          "options": {
+            "A": "Das Boyle-Mariotte-Gesetz",
+            "B": "Das Hookesche Gesetz",
+            "C": "Das Pascalsche Gesetz",
+            "D": "Das Coulombsche Gesetz"
+          },
+          "explanation": "Das Coulombsche Gesetz beschreibt die elektrische Anziehungs- oder Abstoßungskraft zwischen zwei Punktladungen."
+        },
+        "ar": {
+          "question": "أي قانون يصف القوة الكهربائية بين شحنتين نقطيتين؟",
+          "options": {
+            "A": "قانون بويل",
+            "B": "قانون هوك",
+            "C": "قانون باسكال",
+            "D": "قانون كولوم"
+          },
+          "explanation": "يصف قانون كولوم قوة التجاذب أو التنافر الكهربائية بين شحنتين نقطيتين."
+        },
+        "zh-CN": {
+          "question": "哪条定律描述两个点电荷之间的电力？",
+          "options": {
+            "A": "波义耳定律",
+            "B": "胡克定律",
+            "C": "帕斯卡定律",
+            "D": "库仑定律"
+          },
+          "explanation": "库仑定律描述两个点电荷之间的静电吸引力或排斥力。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-016",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle loi indique que le courant total entrant dans un nœud électrique est égal au courant total qui en sort ?",
+          "options": {
+            "A": "La loi des nœuds de Kirchhoff",
+            "B": "La loi de Boyle",
+            "C": "La loi de Hooke",
+            "D": "La loi de gravitation"
+          },
+          "explanation": "La loi des nœuds de Kirchhoff exprime la conservation de la charge électrique dans un circuit."
+        },
+        "en": {
+          "question": "Which law states that the total current entering an electrical junction equals the total current leaving it?",
+          "options": {
+            "A": "Kirchhoff's current law",
+            "B": "Boyle's law",
+            "C": "Hooke's law",
+            "D": "The law of gravitation"
+          },
+          "explanation": "Kirchhoff's current law expresses the conservation of electric charge in a circuit."
+        },
+        "es": {
+          "question": "¿Qué ley establece que la corriente total que entra en un nodo eléctrico es igual a la que sale?",
+          "options": {
+            "A": "La ley de corrientes de Kirchhoff",
+            "B": "La ley de Boyle",
+            "C": "La ley de Hooke",
+            "D": "La ley de gravitación"
+          },
+          "explanation": "La ley de corrientes de Kirchhoff expresa la conservación de la carga eléctrica en un circuito."
+        },
+        "pt": {
+          "question": "Qual lei afirma que a corrente total que entra em um nó elétrico é igual à que sai?",
+          "options": {
+            "A": "A lei dos nós de Kirchhoff",
+            "B": "A lei de Boyle",
+            "C": "A lei de Hooke",
+            "D": "A lei da gravitação"
+          },
+          "explanation": "A lei dos nós de Kirchhoff expressa a conservação da carga elétrica em um circuito."
+        },
+        "ht": {
+          "question": "Ki lwa ki di total kouran ki antre nan yon ne elektrik egal ak total kouran ki soti ladan l?",
+          "options": {
+            "A": "Lwa nœud Kirchhoff",
+            "B": "Lwa Boyle",
+            "C": "Lwa Hooke",
+            "D": "Lwa gravitasyon"
+          },
+          "explanation": "Lwa nœud Kirchhoff la montre konsèvasyon chaj elektrik nan yon sikwi."
+        },
+        "de": {
+          "question": "Welches Gesetz besagt, dass der gesamte in einen elektrischen Knoten hineinfließende Strom dem herausfließenden Strom entspricht?",
+          "options": {
+            "A": "Die Knotenregel von Kirchhoff",
+            "B": "Das Boyle-Mariotte-Gesetz",
+            "C": "Das Hookesche Gesetz",
+            "D": "Das Gravitationsgesetz"
+          },
+          "explanation": "Die Knotenregel von Kirchhoff beschreibt die Erhaltung der elektrischen Ladung in einem Stromkreis."
+        },
+        "ar": {
+          "question": "أي قانون ينص على أن مجموع التيار الداخل إلى عقدة كهربائية يساوي مجموع التيار الخارج منها؟",
+          "options": {
+            "A": "قانون كيرشوف للتيار",
+            "B": "قانون بويل",
+            "C": "قانون هوك",
+            "D": "قانون الجاذبية"
+          },
+          "explanation": "يعبر قانون كيرشوف للتيار عن حفظ الشحنة الكهربائية في الدائرة."
+        },
+        "zh-CN": {
+          "question": "哪条定律指出流入电路节点的总电流等于流出的总电流？",
+          "options": {
+            "A": "基尔霍夫电流定律",
+            "B": "波义耳定律",
+            "C": "胡克定律",
+            "D": "万有引力定律"
+          },
+          "explanation": "基尔霍夫电流定律体现了电路中的电荷守恒。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-017",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel principe explique pourquoi la pression dans un liquide augmente avec la profondeur ?",
+          "options": {
+            "A": "Le principe d'inertie",
+            "B": "La loi fondamentale de l'hydrostatique",
+            "C": "La loi d'Ohm",
+            "D": "La loi de réflexion"
+          },
+          "explanation": "Dans un liquide au repos, la pression augmente avec la profondeur en raison du poids du liquide situé au-dessus."
+        },
+        "en": {
+          "question": "Which principle explains why pressure in a liquid increases with depth?",
+          "options": {
+            "A": "The principle of inertia",
+            "B": "The fundamental law of hydrostatics",
+            "C": "Ohm's law",
+            "D": "The law of reflection"
+          },
+          "explanation": "In a liquid at rest, pressure increases with depth because of the weight of the liquid above."
+        },
+        "es": {
+          "question": "¿Qué principio explica por qué la presión en un líquido aumenta con la profundidad?",
+          "options": {
+            "A": "El principio de inercia",
+            "B": "La ley fundamental de la hidrostática",
+            "C": "La ley de Ohm",
+            "D": "La ley de reflexión"
+          },
+          "explanation": "En un líquido en reposo, la presión aumenta con la profundidad debido al peso del líquido situado encima."
+        },
+        "pt": {
+          "question": "Qual princípio explica por que a pressão em um líquido aumenta com a profundidade?",
+          "options": {
+            "A": "O princípio da inércia",
+            "B": "A lei fundamental da hidrostática",
+            "C": "A lei de Ohm",
+            "D": "A lei da reflexão"
+          },
+          "explanation": "Em um líquido em repouso, a pressão aumenta com a profundidade devido ao peso do líquido que está acima."
+        },
+        "ht": {
+          "question": "Ki prensip ki esplike poukisa presyon nan yon likid ogmante lè pwofondè a ogmante?",
+          "options": {
+            "A": "Prensip inèsi",
+            "B": "Lwa fondamantal idwostatik",
+            "C": "Lwa Ohm",
+            "D": "Lwa refleksyon"
+          },
+          "explanation": "Nan yon likid ki an repo, presyon an ogmante ak pwofondè a akoz pwa likid ki anlè a."
+        },
+        "de": {
+          "question": "Welches Prinzip erklärt, warum der Druck in einer Flüssigkeit mit der Tiefe zunimmt?",
+          "options": {
+            "A": "Das Trägheitsprinzip",
+            "B": "Das Grundgesetz der Hydrostatik",
+            "C": "Das Ohmsche Gesetz",
+            "D": "Das Reflexionsgesetz"
+          },
+          "explanation": "In einer ruhenden Flüssigkeit steigt der Druck mit der Tiefe aufgrund des Gewichts der darüberliegenden Flüssigkeit."
+        },
+        "ar": {
+          "question": "أي مبدأ يفسر زيادة الضغط في السائل مع زيادة العمق؟",
+          "options": {
+            "A": "مبدأ القصور الذاتي",
+            "B": "القانون الأساسي للهيدروستاتيكا",
+            "C": "قانون أوم",
+            "D": "قانون الانعكاس"
+          },
+          "explanation": "في السائل الساكن يزداد الضغط مع العمق بسبب وزن السائل الموجود فوق النقطة."
+        },
+        "zh-CN": {
+          "question": "哪个原理解释了液体压强为什么随深度增加而增大？",
+          "options": {
+            "A": "惯性原理",
+            "B": "流体静力学基本定律",
+            "C": "欧姆定律",
+            "D": "反射定律"
+          },
+          "explanation": "静止液体中的压强会随深度增加，因为该点上方液体的重量更大。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-018",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Que signifie le principe de relativité de Galilée en mécanique classique ?",
+          "options": {
+            "A": "La lumière a toujours une vitesse nulle",
+            "B": "La gravité n'existe pas",
+            "C": "Les lois mécaniques sont les mêmes dans tous les référentiels inertiels",
+            "D": "La masse d'un objet est toujours nulle"
+          },
+          "explanation": "Le principe de relativité de Galilée affirme que les lois de la mécanique ont la même forme dans tous les référentiels inertiels."
+        },
+        "en": {
+          "question": "What does Galileo's principle of relativity mean in classical mechanics?",
+          "options": {
+            "A": "Light always has zero speed",
+            "B": "Gravity does not exist",
+            "C": "The laws of mechanics are the same in all inertial frames",
+            "D": "An object's mass is always zero"
+          },
+          "explanation": "Galileo's principle states that the laws of mechanics have the same form in all inertial reference frames."
+        },
+        "es": {
+          "question": "¿Qué significa el principio de relatividad de Galileo en la mecánica clásica?",
+          "options": {
+            "A": "La luz siempre tiene velocidad cero",
+            "B": "La gravedad no existe",
+            "C": "Las leyes de la mecánica son iguales en todos los sistemas de referencia inerciales",
+            "D": "La masa de un objeto siempre es cero"
+          },
+          "explanation": "El principio de Galileo establece que las leyes de la mecánica tienen la misma forma en todos los sistemas de referencia inerciales."
+        },
+        "pt": {
+          "question": "O que significa o princípio da relatividade de Galileu na mecânica clássica?",
+          "options": {
+            "A": "A luz sempre tem velocidade zero",
+            "B": "A gravidade não existe",
+            "C": "As leis da mecânica são iguais em todos os referenciais inerciais",
+            "D": "A massa de um objeto é sempre zero"
+          },
+          "explanation": "O princípio de Galileu afirma que as leis da mecânica têm a mesma forma em todos os referenciais inerciais."
+        },
+        "ht": {
+          "question": "Kisa prensip relativite Galile a vle di nan mekanik klasik?",
+          "options": {
+            "A": "Limyè toujou gen vitès zewo",
+            "B": "Gravite pa egziste",
+            "C": "Lwa mekanik yo menm nan tout sistèm referans inèsyèl",
+            "D": "Mas yon objè toujou egal zewo"
+          },
+          "explanation": "Prensip Galile a di lwa mekanik yo gen menm fòm nan tout sistèm referans inèsyèl."
+        },
+        "de": {
+          "question": "Was bedeutet das galileische Relativitätsprinzip in der klassischen Mechanik?",
+          "options": {
+            "A": "Licht hat immer die Geschwindigkeit null",
+            "B": "Gravitation existiert nicht",
+            "C": "Die mechanischen Gesetze sind in allen Inertialsystemen gleich",
+            "D": "Die Masse eines Körpers ist immer null"
+          },
+          "explanation": "Das galileische Prinzip besagt, dass die mechanischen Gesetze in allen Inertialsystemen dieselbe Form haben."
+        },
+        "ar": {
+          "question": "ماذا يعني مبدأ غاليليو النسبي في الميكانيكا الكلاسيكية؟",
+          "options": {
+            "A": "سرعة الضوء تساوي صفرًا دائمًا",
+            "B": "الجاذبية غير موجودة",
+            "C": "قوانين الميكانيكا متماثلة في جميع الأطر العطالية",
+            "D": "كتلة الجسم تساوي صفرًا دائمًا"
+          },
+          "explanation": "ينص مبدأ غاليليو على أن قوانين الميكانيكا لها الشكل نفسه في جميع الأطر المرجعية العطالية."
+        },
+        "zh-CN": {
+          "question": "伽利略相对性原理在经典力学中是什么意思？",
+          "options": {
+            "A": "光速始终为零",
+            "B": "引力不存在",
+            "C": "力学定律在所有惯性参考系中形式相同",
+            "D": "物体的质量始终为零"
+          },
+          "explanation": "伽利略相对性原理指出，力学定律在所有惯性参考系中都具有相同的形式。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-019",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle loi de la thermodynamique affirme que l'énergie se conserve lors des transformations ?",
+          "options": {
+            "A": "La loi de Snell",
+            "B": "La loi de Coulomb",
+            "C": "La loi de Hooke",
+            "D": "Le premier principe de la thermodynamique"
+          },
+          "explanation": "Le premier principe de la thermodynamique exprime la conservation de l'énergie en tenant compte des échanges de chaleur et de travail."
+        },
+        "en": {
+          "question": "Which law of thermodynamics states that energy is conserved during transformations?",
+          "options": {
+            "A": "Snell's law",
+            "B": "Coulomb's law",
+            "C": "Hooke's law",
+            "D": "The first law of thermodynamics"
+          },
+          "explanation": "The first law of thermodynamics expresses energy conservation while accounting for heat and work transfers."
+        },
+        "es": {
+          "question": "¿Qué ley de la termodinámica establece que la energía se conserva durante las transformaciones?",
+          "options": {
+            "A": "La ley de Snell",
+            "B": "La ley de Coulomb",
+            "C": "La ley de Hooke",
+            "D": "El primer principio de la termodinámica"
+          },
+          "explanation": "El primer principio de la termodinámica expresa la conservación de la energía teniendo en cuenta los intercambios de calor y trabajo."
+        },
+        "pt": {
+          "question": "Qual lei da termodinâmica afirma que a energia se conserva durante as transformações?",
+          "options": {
+            "A": "A lei de Snell",
+            "B": "A lei de Coulomb",
+            "C": "A lei de Hooke",
+            "D": "O primeiro princípio da termodinâmica"
+          },
+          "explanation": "O primeiro princípio da termodinâmica expressa a conservação da energia considerando as trocas de calor e trabalho."
+        },
+        "ht": {
+          "question": "Ki lwa nan tèm dinamik ki di enèji konsève pandan transfòmasyon yo?",
+          "options": {
+            "A": "Lwa Snell",
+            "B": "Lwa Coulomb",
+            "C": "Lwa Hooke",
+            "D": "Premye prensip tèm dinamik la"
+          },
+          "explanation": "Premye prensip tèm dinamik la montre konsèvasyon enèji pandan echanj chalè ak travay."
+        },
+        "de": {
+          "question": "Welcher Hauptsatz der Thermodynamik besagt, dass Energie bei Umwandlungen erhalten bleibt?",
+          "options": {
+            "A": "Das Snelliussche Gesetz",
+            "B": "Das Coulombsche Gesetz",
+            "C": "Das Hookesche Gesetz",
+            "D": "Der erste Hauptsatz der Thermodynamik"
+          },
+          "explanation": "Der erste Hauptsatz der Thermodynamik beschreibt die Energieerhaltung unter Berücksichtigung von Wärme- und Arbeitsübertragung."
+        },
+        "ar": {
+          "question": "أي قانون من قوانين الديناميكا الحرارية ينص على حفظ الطاقة أثناء التحولات؟",
+          "options": {
+            "A": "قانون سنيل",
+            "B": "قانون كولوم",
+            "C": "قانون هوك",
+            "D": "القانون الأول للديناميكا الحرارية"
+          },
+          "explanation": "يعبر القانون الأول للديناميكا الحرارية عن حفظ الطاقة مع مراعاة انتقال الحرارة والشغل."
+        },
+        "zh-CN": {
+          "question": "热力学哪一定律指出能量在变化过程中守恒？",
+          "options": {
+            "A": "斯涅尔定律",
+            "B": "库仑定律",
+            "C": "胡克定律",
+            "D": "热力学第一定律"
+          },
+          "explanation": "热力学第一定律描述了能量守恒，并考虑热量和功的传递。"
+        }
+      }
+    },
+    {
+      "id": "SCI-003-020",
+      "categoryId": "science",
+      "seriesId": "SCI-003",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Que décrit la deuxième loi de la thermodynamique pour un système isolé ?",
+          "options": {
+            "A": "L'entropie ne diminue pas au cours d'une transformation spontanée",
+            "B": "La masse disparaît toujours",
+            "C": "La température reste obligatoirement constante",
+            "D": "Toute énergie devient de la lumière"
+          },
+          "explanation": "La deuxième loi indique que l'entropie d'un système isolé ne peut pas diminuer lors d'une transformation spontanée."
+        },
+        "en": {
+          "question": "What does the second law of thermodynamics describe for an isolated system?",
+          "options": {
+            "A": "Entropy does not decrease during a spontaneous process",
+            "B": "Mass always disappears",
+            "C": "Temperature must always remain constant",
+            "D": "All energy becomes light"
+          },
+          "explanation": "The second law states that the entropy of an isolated system cannot decrease during a spontaneous process."
+        },
+        "es": {
+          "question": "¿Qué describe la segunda ley de la termodinámica para un sistema aislado?",
+          "options": {
+            "A": "La entropía no disminuye durante un proceso espontáneo",
+            "B": "La masa siempre desaparece",
+            "C": "La temperatura debe permanecer constante",
+            "D": "Toda la energía se convierte en luz"
+          },
+          "explanation": "La segunda ley establece que la entropía de un sistema aislado no puede disminuir durante un proceso espontáneo."
+        },
+        "pt": {
+          "question": "O que descreve a segunda lei da termodinâmica para um sistema isolado?",
+          "options": {
+            "A": "A entropia não diminui durante um processo espontâneo",
+            "B": "A massa sempre desaparece",
+            "C": "A temperatura deve permanecer constante",
+            "D": "Toda a energia se transforma em luz"
+          },
+          "explanation": "A segunda lei afirma que a entropia de um sistema isolado não pode diminuir durante um processo espontâneo."
+        },
+        "ht": {
+          "question": "Kisa dezyèm lwa tèm dinamik la dekri pou yon sistèm izole?",
+          "options": {
+            "A": "Antwopi a pa diminye pandan yon pwosesis espontane",
+            "B": "Mas la toujou disparèt",
+            "C": "Tanperati a dwe toujou rete konstan",
+            "D": "Tout enèji tounen limyè"
+          },
+          "explanation": "Dezyèm lwa a di antwopi yon sistèm izole pa ka diminye pandan yon pwosesis espontane."
+        },
+        "de": {
+          "question": "Was beschreibt der zweite Hauptsatz der Thermodynamik für ein isoliertes System?",
+          "options": {
+            "A": "Die Entropie nimmt bei einem spontanen Vorgang nicht ab",
+            "B": "Masse verschwindet immer",
+            "C": "Die Temperatur muss immer konstant bleiben",
+            "D": "Jede Energie wird zu Licht"
+          },
+          "explanation": "Der zweite Hauptsatz besagt, dass die Entropie eines isolierten Systems bei einem spontanen Vorgang nicht abnehmen kann."
+        },
+        "ar": {
+          "question": "ماذا يصف القانون الثاني للديناميكا الحرارية في نظام معزول؟",
+          "options": {
+            "A": "لا ينخفض الإنتروبيا أثناء عملية تلقائية",
+            "B": "تختفي الكتلة دائمًا",
+            "C": "يجب أن تبقى درجة الحرارة ثابتة دائمًا",
+            "D": "تتحول كل الطاقة إلى ضوء"
+          },
+          "explanation": "ينص القانون الثاني على أن إنتروبيا النظام المعزول لا يمكن أن تنخفض أثناء عملية تلقائية."
+        },
+        "zh-CN": {
+          "question": "热力学第二定律对孤立系统说明了什么？",
+          "options": {
+            "A": "自发过程中熵不会减少",
+            "B": "质量总会消失",
+            "C": "温度必须始终保持不变",
+            "D": "所有能量都会变成光"
+          },
+          "explanation": "热力学第二定律指出，孤立系统在自发过程中熵不会减少。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-007",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-007-001",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qu'est-ce qu'une réaction chimique ?",
+          "options": {
+            "A": "Un changement de forme sans transformation",
+            "B": "Une transformation qui produit de nouvelles substances",
+            "C": "Un simple changement de température",
+            "D": "Une séparation mécanique"
+          },
+          "explanation": "Une réaction chimique transforme des substances de départ en nouvelles substances aux propriétés différentes."
+        },
+        "en": {
+          "question": "What is a chemical reaction?",
+          "options": {
+            "A": "A change in shape without transformation",
+            "B": "A transformation that produces new substances",
+            "C": "A simple temperature change",
+            "D": "A mechanical separation"
+          },
+          "explanation": "A chemical reaction transforms starting substances into new substances with different properties."
+        },
+        "es": {
+          "question": "¿Qué es una reacción química?",
+          "options": {
+            "A": "Un cambio de forma sin transformación",
+            "B": "Una transformación que produce nuevas sustancias",
+            "C": "Un simple cambio de temperatura",
+            "D": "Una separación mecánica"
+          },
+          "explanation": "Una reacción química transforma sustancias iniciales en nuevas sustancias con propiedades diferentes."
+        },
+        "pt": {
+          "question": "O que é uma reação química?",
+          "options": {
+            "A": "Uma mudança de forma sem transformação",
+            "B": "Uma transformação que produz novas substâncias",
+            "C": "Uma simples mudança de temperatura",
+            "D": "Uma separação mecânica"
+          },
+          "explanation": "Uma reação química transforma substâncias iniciais em novas substâncias com propriedades diferentes."
+        },
+        "ht": {
+          "question": "Kisa yon reyaksyon chimik ye?",
+          "options": {
+            "A": "Yon chanjman fòm san transfòmasyon",
+            "B": "Yon transfòmasyon ki pwodui nouvo sibstans",
+            "C": "Yon senp chanjman tanperati",
+            "D": "Yon separasyon mekanik"
+          },
+          "explanation": "Yon reyaksyon chimik transfòme sibstans ki te la okòmansman an nouvo sibstans ki gen lòt pwopriyete."
+        },
+        "de": {
+          "question": "Was ist eine chemische Reaktion?",
+          "options": {
+            "A": "Eine Formänderung ohne Umwandlung",
+            "B": "Eine Umwandlung, bei der neue Stoffe entstehen",
+            "C": "Eine einfache Temperaturänderung",
+            "D": "Eine mechanische Trennung"
+          },
+          "explanation": "Bei einer chemischen Reaktion werden Ausgangsstoffe in neue Stoffe mit anderen Eigenschaften umgewandelt."
+        },
+        "ar": {
+          "question": "ما التفاعل الكيميائي؟",
+          "options": {
+            "A": "تغيير في الشكل دون تحول",
+            "B": "تحول ينتج عنه مواد جديدة",
+            "C": "تغير بسيط في درجة الحرارة",
+            "D": "فصل ميكانيكي"
+          },
+          "explanation": "يحوّل التفاعل الكيميائي المواد الأولية إلى مواد جديدة ذات خصائص مختلفة."
+        },
+        "zh-CN": {
+          "question": "什么是化学反应？",
+          "options": {
+            "A": "没有物质转化的形状变化",
+            "B": "产生新物质的转化过程",
+            "C": "简单的温度变化",
+            "D": "机械分离"
+          },
+          "explanation": "化学反应会将原有物质转化为具有不同性质的新物质。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-002",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on les substances présentes avant une réaction chimique ?",
+          "options": {
+            "A": "Les résidus",
+            "B": "Les solvants",
+            "C": "Les catalyseurs",
+            "D": "Les réactifs"
+          },
+          "explanation": "Les réactifs sont les substances de départ qui participent à une réaction chimique."
+        },
+        "en": {
+          "question": "What are the substances present before a chemical reaction called?",
+          "options": {
+            "A": "Residues",
+            "B": "Solvents",
+            "C": "Catalysts",
+            "D": "Reactants"
+          },
+          "explanation": "Reactants are the starting substances that take part in a chemical reaction."
+        },
+        "es": {
+          "question": "¿Cómo se llaman las sustancias presentes antes de una reacción química?",
+          "options": {
+            "A": "Residuos",
+            "B": "Disolventes",
+            "C": "Catalizadores",
+            "D": "Reactivos"
+          },
+          "explanation": "Los reactivos son las sustancias iniciales que participan en una reacción química."
+        },
+        "pt": {
+          "question": "Como são chamadas as substâncias presentes antes de uma reação química?",
+          "options": {
+            "A": "Resíduos",
+            "B": "Solventes",
+            "C": "Catalisadores",
+            "D": "Reagentes"
+          },
+          "explanation": "Os reagentes são as substâncias iniciais que participam de uma reação química."
+        },
+        "ht": {
+          "question": "Ki jan yo rele sibstans ki la anvan yon reyaksyon chimik?",
+          "options": {
+            "A": "Rezidi",
+            "B": "Solvan",
+            "C": "Katalizè",
+            "D": "Reyaktif"
+          },
+          "explanation": "Reyaktif yo se sibstans ki la okòmansman epi ki patisipe nan reyaksyon chimik la."
+        },
+        "de": {
+          "question": "Wie nennt man die Stoffe, die vor einer chemischen Reaktion vorhanden sind?",
+          "options": {
+            "A": "Rückstände",
+            "B": "Lösungsmittel",
+            "C": "Katalysatoren",
+            "D": "Edukte"
+          },
+          "explanation": "Edukte sind die Ausgangsstoffe, die an einer chemischen Reaktion teilnehmen."
+        },
+        "ar": {
+          "question": "ماذا تُسمّى المواد الموجودة قبل حدوث التفاعل الكيميائي؟",
+          "options": {
+            "A": "البقايا",
+            "B": "المذيبات",
+            "C": "العوامل الحفازة",
+            "D": "المتفاعلات"
+          },
+          "explanation": "المتفاعلات هي المواد الأولية التي تشارك في التفاعل الكيميائي."
+        },
+        "zh-CN": {
+          "question": "化学反应发生前存在的物质叫什么？",
+          "options": {
+            "A": "残留物",
+            "B": "溶剂",
+            "C": "催化剂",
+            "D": "反应物"
+          },
+          "explanation": "反应物是参与化学反应的初始物质。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-003",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on les substances formées à la fin d'une réaction chimique ?",
+          "options": {
+            "A": "Les produits",
+            "B": "Les réactifs",
+            "C": "Les éléments",
+            "D": "Les solvants"
+          },
+          "explanation": "Les produits sont les nouvelles substances obtenues après une réaction chimique."
+        },
+        "en": {
+          "question": "What are the substances formed at the end of a chemical reaction called?",
+          "options": {
+            "A": "Products",
+            "B": "Reactants",
+            "C": "Elements",
+            "D": "Solvents"
+          },
+          "explanation": "Products are the new substances formed after a chemical reaction."
+        },
+        "es": {
+          "question": "¿Cómo se llaman las sustancias formadas al final de una reacción química?",
+          "options": {
+            "A": "Productos",
+            "B": "Reactivos",
+            "C": "Elementos",
+            "D": "Disolventes"
+          },
+          "explanation": "Los productos son las nuevas sustancias obtenidas después de una reacción química."
+        },
+        "pt": {
+          "question": "Como são chamadas as substâncias formadas no final de uma reação química?",
+          "options": {
+            "A": "Produtos",
+            "B": "Reagentes",
+            "C": "Elementos",
+            "D": "Solventes"
+          },
+          "explanation": "Os produtos são as novas substâncias obtidas após uma reação química."
+        },
+        "ht": {
+          "question": "Ki jan yo rele sibstans ki fòme nan fen yon reyaksyon chimik?",
+          "options": {
+            "A": "Pwodui",
+            "B": "Reyaktif",
+            "C": "Eleman",
+            "D": "Solvan"
+          },
+          "explanation": "Pwodui yo se nouvo sibstans ki fòme apre yon reyaksyon chimik."
+        },
+        "de": {
+          "question": "Wie nennt man die Stoffe, die am Ende einer chemischen Reaktion entstehen?",
+          "options": {
+            "A": "Produkte",
+            "B": "Edukte",
+            "C": "Elemente",
+            "D": "Lösungsmittel"
+          },
+          "explanation": "Produkte sind die neuen Stoffe, die nach einer chemischen Reaktion entstehen."
+        },
+        "ar": {
+          "question": "ماذا تُسمّى المواد التي تتكوّن في نهاية التفاعل الكيميائي؟",
+          "options": {
+            "A": "النواتج",
+            "B": "المتفاعلات",
+            "C": "العناصر",
+            "D": "المذيبات"
+          },
+          "explanation": "النواتج هي المواد الجديدة التي تتكوّن بعد حدوث التفاعل الكيميائي."
+        },
+        "zh-CN": {
+          "question": "化学反应结束时形成的物质叫什么？",
+          "options": {
+            "A": "生成物",
+            "B": "反应物",
+            "C": "元素",
+            "D": "溶剂"
+          },
+          "explanation": "生成物是化学反应后形成的新物质。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-004",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel gaz est libéré lors de la réaction entre le vinaigre et le bicarbonate de sodium ?",
+          "options": {
+            "A": "Oxygène",
+            "B": "Hydrogène",
+            "C": "Dioxyde de carbone",
+            "D": "Azote"
+          },
+          "explanation": "La réaction entre le vinaigre et le bicarbonate de sodium libère du dioxyde de carbone, responsable des bulles."
+        },
+        "en": {
+          "question": "Which gas is released when vinegar reacts with baking soda?",
+          "options": {
+            "A": "Oxygen",
+            "B": "Hydrogen",
+            "C": "Carbon dioxide",
+            "D": "Nitrogen"
+          },
+          "explanation": "The reaction between vinegar and baking soda releases carbon dioxide, which causes the bubbles."
+        },
+        "es": {
+          "question": "¿Qué gas se libera cuando el vinagre reacciona con bicarbonato de sodio?",
+          "options": {
+            "A": "Oxígeno",
+            "B": "Hidrógeno",
+            "C": "Dióxido de carbono",
+            "D": "Nitrógeno"
+          },
+          "explanation": "La reacción entre el vinagre y el bicarbonato libera dióxido de carbono, responsable de las burbujas."
+        },
+        "pt": {
+          "question": "Qual gás é liberado quando o vinagre reage com bicarbonato de sódio?",
+          "options": {
+            "A": "Oxigênio",
+            "B": "Hidrogênio",
+            "C": "Dióxido de carbono",
+            "D": "Nitrogênio"
+          },
+          "explanation": "A reação entre vinagre e bicarbonato libera dióxido de carbono, responsável pelas bolhas."
+        },
+        "ht": {
+          "question": "Ki gaz ki soti lè vinèg reyaji ak bikabonat sodyòm?",
+          "options": {
+            "A": "Oksijèn",
+            "B": "Idwojèn",
+            "C": "Gaz kabonik",
+            "D": "Azòt"
+          },
+          "explanation": "Reyaksyon ant vinèg ak bikabonat sodyòm lage gaz kabonik, ki lakòz bul yo."
+        },
+        "de": {
+          "question": "Welches Gas entsteht bei der Reaktion von Essig mit Natron?",
+          "options": {
+            "A": "Sauerstoff",
+            "B": "Wasserstoff",
+            "C": "Kohlenstoffdioxid",
+            "D": "Stickstoff"
+          },
+          "explanation": "Bei der Reaktion von Essig und Natron entsteht Kohlenstoffdioxid, das die Bläschen verursacht."
+        },
+        "ar": {
+          "question": "أي غاز ينطلق عند تفاعل الخل مع بيكربونات الصوديوم؟",
+          "options": {
+            "A": "الأكسجين",
+            "B": "الهيدروجين",
+            "C": "ثاني أكسيد الكربون",
+            "D": "النيتروجين"
+          },
+          "explanation": "ينتج عن تفاعل الخل مع بيكربونات الصوديوم غاز ثاني أكسيد الكربون الذي يسبب ظهور الفقاعات."
+        },
+        "zh-CN": {
+          "question": "醋与小苏打反应时会释放哪种气体？",
+          "options": {
+            "A": "氧气",
+            "B": "氢气",
+            "C": "二氧化碳",
+            "D": "氮气"
+          },
+          "explanation": "醋和小苏打反应会释放二氧化碳，这些气体形成气泡。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-005",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on une réaction chimique qui libère de la chaleur ?",
+          "options": {
+            "A": "Endothermique",
+            "B": "Neutre",
+            "C": "Physique",
+            "D": "Exothermique"
+          },
+          "explanation": "Une réaction exothermique transfère de l'énergie thermique vers son environnement."
+        },
+        "en": {
+          "question": "What is a chemical reaction that releases heat called?",
+          "options": {
+            "A": "Endothermic",
+            "B": "Neutral",
+            "C": "Physical",
+            "D": "Exothermic"
+          },
+          "explanation": "An exothermic reaction transfers thermal energy to its surroundings."
+        },
+        "es": {
+          "question": "¿Cómo se llama una reacción química que libera calor?",
+          "options": {
+            "A": "Endotérmica",
+            "B": "Neutra",
+            "C": "Física",
+            "D": "Exotérmica"
+          },
+          "explanation": "Una reacción exotérmica transfiere energía térmica al entorno."
+        },
+        "pt": {
+          "question": "Como é chamada uma reação química que libera calor?",
+          "options": {
+            "A": "Endotérmica",
+            "B": "Neutra",
+            "C": "Física",
+            "D": "Exotérmica"
+          },
+          "explanation": "Uma reação exotérmica transfere energia térmica para o ambiente."
+        },
+        "ht": {
+          "question": "Ki jan yo rele yon reyaksyon chimik ki lage chalè?",
+          "options": {
+            "A": "Andotèmik",
+            "B": "Net",
+            "C": "Fizik",
+            "D": "Egzotèmik"
+          },
+          "explanation": "Yon reyaksyon egzotèmik transfere enèji chalè nan anviwònman li."
+        },
+        "de": {
+          "question": "Wie nennt man eine chemische Reaktion, die Wärme freisetzt?",
+          "options": {
+            "A": "Endotherm",
+            "B": "Neutral",
+            "C": "Physikalisch",
+            "D": "Exotherm"
+          },
+          "explanation": "Eine exotherme Reaktion gibt Wärmeenergie an ihre Umgebung ab."
+        },
+        "ar": {
+          "question": "ماذا يُسمّى التفاعل الكيميائي الذي يطلق الحرارة؟",
+          "options": {
+            "A": "ماص للحرارة",
+            "B": "متعادل",
+            "C": "فيزيائي",
+            "D": "طارد للحرارة"
+          },
+          "explanation": "ينقل التفاعل الطارد للحرارة الطاقة الحرارية إلى البيئة المحيطة."
+        },
+        "zh-CN": {
+          "question": "释放热量的化学反应叫什么？",
+          "options": {
+            "A": "吸热反应",
+            "B": "中性反应",
+            "C": "物理反应",
+            "D": "放热反应"
+          },
+          "explanation": "放热反应会向周围环境释放热能。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-006",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on une réaction qui absorbe de la chaleur ?",
+          "options": {
+            "A": "Endothermique",
+            "B": "Exothermique",
+            "C": "Combustion",
+            "D": "Oxydation"
+          },
+          "explanation": "Une réaction endothermique absorbe de l'énergie thermique depuis son environnement."
+        },
+        "en": {
+          "question": "What is a reaction that absorbs heat called?",
+          "options": {
+            "A": "Endothermic",
+            "B": "Exothermic",
+            "C": "Combustion",
+            "D": "Oxidation"
+          },
+          "explanation": "An endothermic reaction absorbs thermal energy from its surroundings."
+        },
+        "es": {
+          "question": "¿Cómo se llama una reacción que absorbe calor?",
+          "options": {
+            "A": "Endotérmica",
+            "B": "Exotérmica",
+            "C": "Combustión",
+            "D": "Oxidación"
+          },
+          "explanation": "Una reacción endotérmica absorbe energía térmica del entorno."
+        },
+        "pt": {
+          "question": "Como é chamada uma reação que absorve calor?",
+          "options": {
+            "A": "Endotérmica",
+            "B": "Exotérmica",
+            "C": "Combustão",
+            "D": "Oxidação"
+          },
+          "explanation": "Uma reação endotérmica absorve energia térmica do ambiente."
+        },
+        "ht": {
+          "question": "Ki jan yo rele yon reyaksyon ki absòbe chalè?",
+          "options": {
+            "A": "Andotèmik",
+            "B": "Egzotèmik",
+            "C": "Konbisyon",
+            "D": "Oksidasyon"
+          },
+          "explanation": "Yon reyaksyon andotèmik absòbe enèji chalè nan anviwònman li."
+        },
+        "de": {
+          "question": "Wie nennt man eine Reaktion, die Wärme aufnimmt?",
+          "options": {
+            "A": "Endotherm",
+            "B": "Exotherm",
+            "C": "Verbrennung",
+            "D": "Oxidation"
+          },
+          "explanation": "Eine endotherme Reaktion nimmt Wärmeenergie aus ihrer Umgebung auf."
+        },
+        "ar": {
+          "question": "ماذا يُسمّى التفاعل الذي يمتص الحرارة؟",
+          "options": {
+            "A": "ماص للحرارة",
+            "B": "طارد للحرارة",
+            "C": "احتراق",
+            "D": "أكسدة"
+          },
+          "explanation": "يمتص التفاعل الماص للحرارة الطاقة الحرارية من البيئة المحيطة."
+        },
+        "zh-CN": {
+          "question": "吸收热量的反应叫什么？",
+          "options": {
+            "A": "吸热反应",
+            "B": "放热反应",
+            "C": "燃烧",
+            "D": "氧化"
+          },
+          "explanation": "吸热反应会从周围环境吸收热能。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-007",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel phénomène chimique est responsable de la formation de la rouille sur le fer ?",
+          "options": {
+            "A": "La fusion",
+            "B": "La distillation",
+            "C": "La corrosion",
+            "D": "La dissolution"
+          },
+          "explanation": "La rouille se forme lorsque le fer réagit avec l'oxygène et l'humidité : c'est une forme de corrosion."
+        },
+        "en": {
+          "question": "Which chemical process is responsible for rust forming on iron?",
+          "options": {
+            "A": "Melting",
+            "B": "Distillation",
+            "C": "Corrosion",
+            "D": "Dissolution"
+          },
+          "explanation": "Rust forms when iron reacts with oxygen and moisture; this is a form of corrosion."
+        },
+        "es": {
+          "question": "¿Qué fenómeno químico es responsable de la formación de óxido en el hierro?",
+          "options": {
+            "A": "La fusión",
+            "B": "La destilación",
+            "C": "La corrosión",
+            "D": "La disolución"
+          },
+          "explanation": "El óxido se forma cuando el hierro reacciona con el oxígeno y la humedad; es una forma de corrosión."
+        },
+        "pt": {
+          "question": "Qual fenômeno químico é responsável pela formação de ferrugem no ferro?",
+          "options": {
+            "A": "Fusão",
+            "B": "Destilação",
+            "C": "Corrosão",
+            "D": "Dissolução"
+          },
+          "explanation": "A ferrugem se forma quando o ferro reage com oxigênio e umidade; é uma forma de corrosão."
+        },
+        "ht": {
+          "question": "Ki fenomèn chimik ki lakòz wouy fòme sou fè?",
+          "options": {
+            "A": "Fizyon",
+            "B": "Distilasyon",
+            "C": "Kowozyon",
+            "D": "Dizolisyon"
+          },
+          "explanation": "Wouy fòme lè fè reyaji ak oksijèn ak imidite; se yon fòm kowozyon."
+        },
+        "de": {
+          "question": "Welcher chemische Vorgang verursacht die Rostbildung auf Eisen?",
+          "options": {
+            "A": "Schmelzen",
+            "B": "Destillation",
+            "C": "Korrosion",
+            "D": "Auflösung"
+          },
+          "explanation": "Rost entsteht, wenn Eisen mit Sauerstoff und Feuchtigkeit reagiert; das ist eine Form der Korrosion."
+        },
+        "ar": {
+          "question": "ما الظاهرة الكيميائية المسؤولة عن تكوّن الصدأ على الحديد؟",
+          "options": {
+            "A": "الانصهار",
+            "B": "التقطير",
+            "C": "التآكل",
+            "D": "الذوبان"
+          },
+          "explanation": "يتكوّن الصدأ عندما يتفاعل الحديد مع الأكسجين والرطوبة، وهذا شكل من أشكال التآكل."
+        },
+        "zh-CN": {
+          "question": "铁表面生锈是由哪种化学现象造成的？",
+          "options": {
+            "A": "熔化",
+            "B": "蒸馏",
+            "C": "腐蚀",
+            "D": "溶解"
+          },
+          "explanation": "铁与氧气和水分反应会形成铁锈，这是一种腐蚀现象。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-008",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel gaz est nécessaire à la combustion de nombreux matériaux ?",
+          "options": {
+            "A": "Hélium",
+            "B": "Oxygène",
+            "C": "Néon",
+            "D": "Argon"
+          },
+          "explanation": "L'oxygène est un comburant essentiel à de nombreuses réactions de combustion."
+        },
+        "en": {
+          "question": "Which gas is necessary for the combustion of many materials?",
+          "options": {
+            "A": "Helium",
+            "B": "Oxygen",
+            "C": "Neon",
+            "D": "Argon"
+          },
+          "explanation": "Oxygen is an essential oxidizer in many combustion reactions."
+        },
+        "es": {
+          "question": "¿Qué gas es necesario para la combustión de muchos materiales?",
+          "options": {
+            "A": "Helio",
+            "B": "Oxígeno",
+            "C": "Neón",
+            "D": "Argón"
+          },
+          "explanation": "El oxígeno es un comburente esencial en muchas reacciones de combustión."
+        },
+        "pt": {
+          "question": "Qual gás é necessário para a combustão de muitos materiais?",
+          "options": {
+            "A": "Hélio",
+            "B": "Oxigênio",
+            "C": "Neônio",
+            "D": "Argônio"
+          },
+          "explanation": "O oxigênio é um comburente essencial em muitas reações de combustão."
+        },
+        "ht": {
+          "question": "Ki gaz ki nesesè pou konbisyon anpil materyèl?",
+          "options": {
+            "A": "Elyòm",
+            "B": "Oksijèn",
+            "C": "Neyon",
+            "D": "Agon"
+          },
+          "explanation": "Oksijèn se yon gaz ki nesesè nan anpil reyaksyon konbisyon."
+        },
+        "de": {
+          "question": "Welches Gas wird für die Verbrennung vieler Materialien benötigt?",
+          "options": {
+            "A": "Helium",
+            "B": "Sauerstoff",
+            "C": "Neon",
+            "D": "Argon"
+          },
+          "explanation": "Sauerstoff ist ein notwendiger Oxidationsstoff bei vielen Verbrennungsreaktionen."
+        },
+        "ar": {
+          "question": "أي غاز ضروري لاحتراق العديد من المواد؟",
+          "options": {
+            "A": "الهيليوم",
+            "B": "الأكسجين",
+            "C": "النيون",
+            "D": "الأرجون"
+          },
+          "explanation": "الأكسجين عامل مؤكسد أساسي في العديد من تفاعلات الاحتراق."
+        },
+        "zh-CN": {
+          "question": "许多物质燃烧时需要哪种气体？",
+          "options": {
+            "A": "氦气",
+            "B": "氧气",
+            "C": "氖气",
+            "D": "氩气"
+          },
+          "explanation": "氧气是许多燃烧反应所必需的助燃物。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-009",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel principe scientifique affirme que la matière n'est ni créée ni détruite lors d'une réaction chimique ordinaire ?",
+          "options": {
+            "A": "La loi de la gravitation",
+            "B": "La loi de Boyle",
+            "C": "La loi de la réflexion",
+            "D": "La loi de conservation de la masse"
+          },
+          "explanation": "La loi de conservation de la masse indique que la masse totale reste constante lors d'une réaction chimique ordinaire."
+        },
+        "en": {
+          "question": "Which scientific principle states that matter is neither created nor destroyed in an ordinary chemical reaction?",
+          "options": {
+            "A": "The law of gravitation",
+            "B": "Boyle's law",
+            "C": "The law of reflection",
+            "D": "The law of conservation of mass"
+          },
+          "explanation": "The law of conservation of mass states that total mass remains constant in an ordinary chemical reaction."
+        },
+        "es": {
+          "question": "¿Qué principio científico afirma que la materia no se crea ni se destruye en una reacción química ordinaria?",
+          "options": {
+            "A": "La ley de la gravitación",
+            "B": "La ley de Boyle",
+            "C": "La ley de la reflexión",
+            "D": "La ley de conservación de la masa"
+          },
+          "explanation": "La ley de conservación de la masa establece que la masa total permanece constante en una reacción química ordinaria."
+        },
+        "pt": {
+          "question": "Qual princípio científico afirma que a matéria não é criada nem destruída em uma reação química comum?",
+          "options": {
+            "A": "Lei da gravitação",
+            "B": "Lei de Boyle",
+            "C": "Lei da reflexão",
+            "D": "Lei da conservação da massa"
+          },
+          "explanation": "A lei da conservação da massa afirma que a massa total permanece constante em uma reação química comum."
+        },
+        "ht": {
+          "question": "Ki prensip syantifik ki di matyè pa kreye ni detwi nan yon reyaksyon chimik nòmal?",
+          "options": {
+            "A": "Lwa gravitasyon",
+            "B": "Lwa Boyle",
+            "C": "Lwa refleksyon",
+            "D": "Lwa konsèvasyon mas"
+          },
+          "explanation": "Lwa konsèvasyon mas la di mas total la rete menm jan pandan yon reyaksyon chimik nòmal."
+        },
+        "de": {
+          "question": "Welches wissenschaftliche Prinzip besagt, dass Materie bei einer gewöhnlichen chemischen Reaktion weder erzeugt noch vernichtet wird?",
+          "options": {
+            "A": "Gravitationsgesetz",
+            "B": "Boylesches Gesetz",
+            "C": "Reflexionsgesetz",
+            "D": "Gesetz der Massenerhaltung"
+          },
+          "explanation": "Das Gesetz der Massenerhaltung besagt, dass die Gesamtmasse bei einer gewöhnlichen chemischen Reaktion gleich bleibt."
+        },
+        "ar": {
+          "question": "أي مبدأ علمي ينص على أن المادة لا تُخلق ولا تفنى في التفاعل الكيميائي العادي؟",
+          "options": {
+            "A": "قانون الجاذبية",
+            "B": "قانون بويل",
+            "C": "قانون الانعكاس",
+            "D": "قانون حفظ الكتلة"
+          },
+          "explanation": "ينص قانون حفظ الكتلة على أن الكتلة الكلية تبقى ثابتة أثناء التفاعل الكيميائي العادي."
+        },
+        "zh-CN": {
+          "question": "哪项科学原理指出普通化学反应中物质不会被创造或消灭？",
+          "options": {
+            "A": "万有引力定律",
+            "B": "波义耳定律",
+            "C": "反射定律",
+            "D": "质量守恒定律"
+          },
+          "explanation": "质量守恒定律指出，在普通化学反应中，总质量保持不变。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-010",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel est le rôle principal d'un catalyseur dans une réaction chimique ?",
+          "options": {
+            "A": "Accélérer la réaction sans être consommé globalement",
+            "B": "Arrêter toutes les réactions",
+            "C": "Créer de nouveaux éléments chimiques",
+            "D": "Augmenter toujours la masse des produits"
+          },
+          "explanation": "Un catalyseur augmente la vitesse d'une réaction en offrant un chemin réactionnel différent, sans être consommé globalement."
+        },
+        "en": {
+          "question": "What is the main role of a catalyst in a chemical reaction?",
+          "options": {
+            "A": "Speed up the reaction without being consumed overall",
+            "B": "Stop all reactions",
+            "C": "Create new chemical elements",
+            "D": "Always increase the mass of products"
+          },
+          "explanation": "A catalyst increases reaction speed by providing an alternative reaction pathway without being consumed overall."
+        },
+        "es": {
+          "question": "¿Cuál es la función principal de un catalizador en una reacción química?",
+          "options": {
+            "A": "Acelerar la reacción sin consumirse globalmente",
+            "B": "Detener todas las reacciones",
+            "C": "Crear nuevos elementos químicos",
+            "D": "Aumentar siempre la masa de los productos"
+          },
+          "explanation": "Un catalizador aumenta la velocidad de una reacción al ofrecer una ruta alternativa sin consumirse globalmente."
+        },
+        "pt": {
+          "question": "Qual é a principal função de um catalisador em uma reação química?",
+          "options": {
+            "A": "Acelerar a reação sem ser consumido globalmente",
+            "B": "Interromper todas as reações",
+            "C": "Criar novos elementos químicos",
+            "D": "Sempre aumentar a massa dos produtos"
+          },
+          "explanation": "Um catalisador aumenta a velocidade da reação ao oferecer um caminho alternativo, sem ser consumido globalmente."
+        },
+        "ht": {
+          "question": "Ki wòl prensipal yon katalizè nan yon reyaksyon chimik?",
+          "options": {
+            "A": "Fè reyaksyon an pi rapid san li pa fini nèt",
+            "B": "Sispann tout reyaksyon",
+            "C": "Kreye nouvo eleman chimik",
+            "D": "Toujou ogmante mas pwodui yo"
+          },
+          "explanation": "Yon katalizè ogmante vitès yon reyaksyon lè li bay yon lòt chemen reyaksyon, san li pa konsome nèt."
+        },
+        "de": {
+          "question": "Welche Hauptaufgabe hat ein Katalysator bei einer chemischen Reaktion?",
+          "options": {
+            "A": "Die Reaktion beschleunigen, ohne insgesamt verbraucht zu werden",
+            "B": "Alle Reaktionen stoppen",
+            "C": "Neue chemische Elemente erzeugen",
+            "D": "Die Masse der Produkte immer erhöhen"
+          },
+          "explanation": "Ein Katalysator beschleunigt eine Reaktion durch einen alternativen Reaktionsweg, ohne insgesamt verbraucht zu werden."
+        },
+        "ar": {
+          "question": "ما الدور الرئيسي للعامل الحفاز في التفاعل الكيميائي؟",
+          "options": {
+            "A": "تسريع التفاعل دون استهلاكه كليًا",
+            "B": "إيقاف جميع التفاعلات",
+            "C": "إنشاء عناصر كيميائية جديدة",
+            "D": "زيادة كتلة النواتج دائمًا"
+          },
+          "explanation": "يزيد العامل الحفاز سرعة التفاعل من خلال توفير مسار بديل دون أن يُستهلك كليًا."
+        },
+        "zh-CN": {
+          "question": "催化剂在化学反应中的主要作用是什么？",
+          "options": {
+            "A": "加快反应速度，但总体上不被消耗",
+            "B": "停止所有反应",
+            "C": "创造新的化学元素",
+            "D": "总是增加生成物的质量"
+          },
+          "explanation": "催化剂通过提供另一条反应途径来加快反应速度，但总体上不会被消耗。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-011",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on une réaction entre un acide et une base qui forme généralement de l'eau et un sel ?",
+          "options": {
+            "A": "Combustion",
+            "B": "Polymérisation",
+            "C": "Neutralisation",
+            "D": "Évaporation"
+          },
+          "explanation": "Une réaction de neutralisation se produit généralement entre un acide et une base et forme de l'eau et un sel."
+        },
+        "en": {
+          "question": "What is a reaction between an acid and a base that generally forms water and a salt called?",
+          "options": {
+            "A": "Combustion",
+            "B": "Polymerization",
+            "C": "Neutralization",
+            "D": "Evaporation"
+          },
+          "explanation": "A neutralization reaction generally occurs between an acid and a base and forms water and a salt."
+        },
+        "es": {
+          "question": "¿Cómo se llama una reacción entre un ácido y una base que generalmente forma agua y una sal?",
+          "options": {
+            "A": "Combustión",
+            "B": "Polimerización",
+            "C": "Neutralización",
+            "D": "Evaporación"
+          },
+          "explanation": "Una reacción de neutralización ocurre generalmente entre un ácido y una base y forma agua y una sal."
+        },
+        "pt": {
+          "question": "Como se chama uma reação entre um ácido e uma base que geralmente forma água e um sal?",
+          "options": {
+            "A": "Combustão",
+            "B": "Polimerização",
+            "C": "Neutralização",
+            "D": "Evaporação"
+          },
+          "explanation": "Uma reação de neutralização geralmente ocorre entre um ácido e uma base e forma água e um sal."
+        },
+        "ht": {
+          "question": "Ki jan yo rele yon reyaksyon ant yon asid ak yon baz ki anjeneral fòme dlo ak sèl?",
+          "options": {
+            "A": "Konbisyon",
+            "B": "Polimerizasyon",
+            "C": "Netralizasyon",
+            "D": "Evaporasyon"
+          },
+          "explanation": "Yon reyaksyon netralizasyon fèt anjeneral ant yon asid ak yon baz, epi li fòme dlo ak yon sèl."
+        },
+        "de": {
+          "question": "Wie nennt man eine Reaktion zwischen einer Säure und einer Base, bei der meist Wasser und ein Salz entstehen?",
+          "options": {
+            "A": "Verbrennung",
+            "B": "Polymerisation",
+            "C": "Neutralisation",
+            "D": "Verdampfung"
+          },
+          "explanation": "Bei einer Neutralisation reagieren meist eine Säure und eine Base zu Wasser und einem Salz."
+        },
+        "ar": {
+          "question": "ماذا يُسمّى التفاعل بين حمض وقاعدة الذي ينتج عادةً الماء والملح؟",
+          "options": {
+            "A": "الاحتراق",
+            "B": "البلمرة",
+            "C": "التعادل",
+            "D": "التبخر"
+          },
+          "explanation": "يحدث تفاعل التعادل عادةً بين حمض وقاعدة وينتج الماء والملح."
+        },
+        "zh-CN": {
+          "question": "酸和碱反应通常生成水和盐，这种反应叫什么？",
+          "options": {
+            "A": "燃烧",
+            "B": "聚合",
+            "C": "中和",
+            "D": "蒸发"
+          },
+          "explanation": "中和反应通常发生在酸和碱之间，生成水和盐。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-012",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel phénomène permet de reconnaître souvent une réaction chimique grâce à l'apparition de bulles ?",
+          "options": {
+            "A": "La solidification",
+            "B": "Le dégagement de gaz",
+            "C": "La condensation",
+            "D": "La fusion"
+          },
+          "explanation": "L'apparition de bulles peut indiquer qu'un gaz est produit pendant une réaction chimique."
+        },
+        "en": {
+          "question": "Which phenomenon can often indicate a chemical reaction through the appearance of bubbles?",
+          "options": {
+            "A": "Freezing",
+            "B": "Gas production",
+            "C": "Condensation",
+            "D": "Melting"
+          },
+          "explanation": "The appearance of bubbles can indicate that a gas is being produced during a chemical reaction."
+        },
+        "es": {
+          "question": "¿Qué fenómeno puede indicar una reacción química mediante la aparición de burbujas?",
+          "options": {
+            "A": "Solidificación",
+            "B": "Desprendimiento de gas",
+            "C": "Condensación",
+            "D": "Fusión"
+          },
+          "explanation": "La aparición de burbujas puede indicar que se produce un gas durante una reacción química."
+        },
+        "pt": {
+          "question": "Qual fenômeno pode indicar uma reação química pelo aparecimento de bolhas?",
+          "options": {
+            "A": "Solidificação",
+            "B": "Liberação de gás",
+            "C": "Condensação",
+            "D": "Fusão"
+          },
+          "explanation": "O aparecimento de bolhas pode indicar que um gás está sendo produzido durante uma reação química."
+        },
+        "ht": {
+          "question": "Ki fenomèn ki ka montre gen yon reyaksyon chimik lè bul parèt?",
+          "options": {
+            "A": "Solidifikasyon",
+            "B": "Degajman gaz",
+            "C": "Kondansasyon",
+            "D": "Fizyon"
+          },
+          "explanation": "Lè bul parèt, sa ka vle di yon gaz ap pwodui pandan reyaksyon chimik la."
+        },
+        "de": {
+          "question": "Welcher Vorgang kann durch das Auftreten von Bläschen auf eine chemische Reaktion hinweisen?",
+          "options": {
+            "A": "Erstarren",
+            "B": "Gasentwicklung",
+            "C": "Kondensation",
+            "D": "Schmelzen"
+          },
+          "explanation": "Bläschen können darauf hinweisen, dass während einer chemischen Reaktion ein Gas entsteht."
+        },
+        "ar": {
+          "question": "أي ظاهرة قد تشير إلى حدوث تفاعل كيميائي عند ظهور فقاعات؟",
+          "options": {
+            "A": "التجمد",
+            "B": "انطلاق الغاز",
+            "C": "التكاثف",
+            "D": "الانصهار"
+          },
+          "explanation": "قد يشير ظهور الفقاعات إلى إنتاج غاز أثناء التفاعل الكيميائي."
+        },
+        "zh-CN": {
+          "question": "气泡的出现通常可能表明发生了哪种化学现象？",
+          "options": {
+            "A": "凝固",
+            "B": "气体释放",
+            "C": "凝结",
+            "D": "熔化"
+          },
+          "explanation": "气泡的出现可能说明化学反应过程中产生了气体。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-013",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel type de réaction se produit lorsqu'une substance réagit avec l'oxygène en libérant de l'énergie ?",
+          "options": {
+            "A": "Neutralisation",
+            "B": "Dissolution",
+            "C": "Condensation",
+            "D": "Combustion"
+          },
+          "explanation": "La combustion est une réaction chimique avec un comburant, souvent l'oxygène, qui libère de l'énergie."
+        },
+        "en": {
+          "question": "What type of reaction occurs when a substance reacts with oxygen and releases energy?",
+          "options": {
+            "A": "Neutralization",
+            "B": "Dissolution",
+            "C": "Condensation",
+            "D": "Combustion"
+          },
+          "explanation": "Combustion is a chemical reaction with an oxidizer, often oxygen, that releases energy."
+        },
+        "es": {
+          "question": "¿Qué tipo de reacción ocurre cuando una sustancia reacciona con oxígeno y libera energía?",
+          "options": {
+            "A": "Neutralización",
+            "B": "Disolución",
+            "C": "Condensación",
+            "D": "Combustión"
+          },
+          "explanation": "La combustión es una reacción química con un comburente, a menudo oxígeno, que libera energía."
+        },
+        "pt": {
+          "question": "Que tipo de reação ocorre quando uma substância reage com oxigênio e libera energia?",
+          "options": {
+            "A": "Neutralização",
+            "B": "Dissolução",
+            "C": "Condensação",
+            "D": "Combustão"
+          },
+          "explanation": "A combustão é uma reação química com um comburente, geralmente oxigênio, que libera energia."
+        },
+        "ht": {
+          "question": "Ki kalite reyaksyon ki fèt lè yon sibstans reyaji ak oksijèn epi li lage enèji?",
+          "options": {
+            "A": "Netralizasyon",
+            "B": "Dizolisyon",
+            "C": "Kondansasyon",
+            "D": "Konbisyon"
+          },
+          "explanation": "Konbisyon se yon reyaksyon chimik ak yon sibstans ki sipòte boule, souvan oksijèn, ki lage enèji."
+        },
+        "de": {
+          "question": "Welche Reaktionsart tritt auf, wenn ein Stoff mit Sauerstoff reagiert und Energie freisetzt?",
+          "options": {
+            "A": "Neutralisation",
+            "B": "Auflösung",
+            "C": "Kondensation",
+            "D": "Verbrennung"
+          },
+          "explanation": "Verbrennung ist eine chemische Reaktion mit einem Oxidationsmittel, häufig Sauerstoff, bei der Energie frei wird."
+        },
+        "ar": {
+          "question": "ما نوع التفاعل الذي يحدث عندما تتفاعل مادة مع الأكسجين وتطلق طاقة؟",
+          "options": {
+            "A": "التعادل",
+            "B": "الذوبان",
+            "C": "التكاثف",
+            "D": "الاحتراق"
+          },
+          "explanation": "الاحتراق تفاعل كيميائي مع عامل مؤكسد، غالبًا الأكسجين، وينتج عنه إطلاق طاقة."
+        },
+        "zh-CN": {
+          "question": "当一种物质与氧气反应并释放能量时，这种反应叫什么？",
+          "options": {
+            "A": "中和反应",
+            "B": "溶解",
+            "C": "凝结",
+            "D": "燃烧"
+          },
+          "explanation": "燃烧是一种与助氧化剂（通常是氧气）发生并释放能量的化学反应。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-014",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Que représente une équation chimique équilibrée ?",
+          "options": {
+            "A": "Le même nombre d'atomes de chaque élément des deux côtés",
+            "B": "Une quantité égale de molécules de chaque côté",
+            "C": "Une température identique",
+            "D": "Une réaction sans produits"
+          },
+          "explanation": "Une équation équilibrée respecte la conservation des atomes : chaque élément possède le même nombre d'atomes avant et après la réaction."
+        },
+        "en": {
+          "question": "What does a balanced chemical equation represent?",
+          "options": {
+            "A": "The same number of atoms of each element on both sides",
+            "B": "An equal number of molecules on each side",
+            "C": "An identical temperature",
+            "D": "A reaction without products"
+          },
+          "explanation": "A balanced equation respects atom conservation: each element has the same number of atoms before and after the reaction."
+        },
+        "es": {
+          "question": "¿Qué representa una ecuación química equilibrada?",
+          "options": {
+            "A": "El mismo número de átomos de cada elemento en ambos lados",
+            "B": "La misma cantidad de moléculas en ambos lados",
+            "C": "Una temperatura idéntica",
+            "D": "Una reacción sin productos"
+          },
+          "explanation": "Una ecuación equilibrada respeta la conservación de los átomos: cada elemento tiene el mismo número de átomos antes y después de la reacción."
+        },
+        "pt": {
+          "question": "O que representa uma equação química balanceada?",
+          "options": {
+            "A": "O mesmo número de átomos de cada elemento nos dois lados",
+            "B": "A mesma quantidade de moléculas nos dois lados",
+            "C": "Uma temperatura idêntica",
+            "D": "Uma reação sem produtos"
+          },
+          "explanation": "Uma equação balanceada respeita a conservação dos átomos: cada elemento tem o mesmo número de átomos antes e depois da reação."
+        },
+        "ht": {
+          "question": "Kisa yon ekwasyon chimik ekilibre reprezante?",
+          "options": {
+            "A": "Menm kantite atòm chak eleman sou toude bò yo",
+            "B": "Menm kantite molekil sou toude bò yo",
+            "C": "Menm tanperati",
+            "D": "Yon reyaksyon san pwodui"
+          },
+          "explanation": "Yon ekwasyon ekilibre respekte konsèvasyon atòm yo: chak eleman gen menm kantite atòm anvan ak apre reyaksyon an."
+        },
+        "de": {
+          "question": "Was stellt eine ausgeglichene chemische Gleichung dar?",
+          "options": {
+            "A": "Die gleiche Anzahl von Atomen jedes Elements auf beiden Seiten",
+            "B": "Die gleiche Anzahl von Molekülen auf beiden Seiten",
+            "C": "Eine identische Temperatur",
+            "D": "Eine Reaktion ohne Produkte"
+          },
+          "explanation": "Eine ausgeglichene Gleichung berücksichtigt die Erhaltung der Atome: Jedes Element hat vor und nach der Reaktion gleich viele Atome."
+        },
+        "ar": {
+          "question": "ماذا تمثل المعادلة الكيميائية الموزونة؟",
+          "options": {
+            "A": "العدد نفسه من ذرات كل عنصر على الجانبين",
+            "B": "العدد نفسه من الجزيئات على الجانبين",
+            "C": "درجة حرارة متطابقة",
+            "D": "تفاعلًا بلا نواتج"
+          },
+          "explanation": "تحترم المعادلة الموزونة حفظ الذرات، إذ يبقى عدد ذرات كل عنصر متساويًا قبل التفاعل وبعده."
+        },
+        "zh-CN": {
+          "question": "配平的化学方程式表示什么？",
+          "options": {
+            "A": "方程式两边每种元素的原子数相同",
+            "B": "方程式两边的分子数量相同",
+            "C": "温度完全相同",
+            "D": "反应没有生成物"
+          },
+          "explanation": "配平的方程式遵守原子守恒：反应前后每种元素的原子数量相同。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-015",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel changement est un signe possible d'une réaction chimique ?",
+          "options": {
+            "A": "Un objet qui change seulement de position",
+            "B": "Un liquide versé dans un autre récipient",
+            "C": "L'apparition d'un nouveau solide dans un liquide",
+            "D": "Un papier plié"
+          },
+          "explanation": "La formation d'un nouveau solide, appelé précipité, peut être un indice de réaction chimique."
+        },
+        "en": {
+          "question": "Which change can be a sign of a chemical reaction?",
+          "options": {
+            "A": "An object changing only its position",
+            "B": "A liquid poured into another container",
+            "C": "A new solid appearing in a liquid",
+            "D": "A folded sheet of paper"
+          },
+          "explanation": "The formation of a new solid, called a precipitate, can be evidence of a chemical reaction."
+        },
+        "es": {
+          "question": "¿Qué cambio puede ser una señal de una reacción química?",
+          "options": {
+            "A": "Un objeto que solo cambia de posición",
+            "B": "Un líquido vertido en otro recipiente",
+            "C": "La aparición de un nuevo sólido en un líquido",
+            "D": "Un papel doblado"
+          },
+          "explanation": "La formación de un nuevo sólido, llamado precipitado, puede ser una señal de reacción química."
+        },
+        "pt": {
+          "question": "Qual mudança pode ser um sinal de uma reação química?",
+          "options": {
+            "A": "Um objeto que muda apenas de posição",
+            "B": "Um líquido despejado em outro recipiente",
+            "C": "O aparecimento de um novo sólido em um líquido",
+            "D": "Um papel dobrado"
+          },
+          "explanation": "A formação de um novo sólido, chamado precipitado, pode indicar uma reação química."
+        },
+        "ht": {
+          "question": "Ki chanjman ki ka montre gen yon reyaksyon chimik?",
+          "options": {
+            "A": "Yon objè ki sèlman chanje plas",
+            "B": "Yon likid vide nan yon lòt veso",
+            "C": "Yon nouvo solid parèt nan yon likid",
+            "D": "Yon papye pliye"
+          },
+          "explanation": "Lè yon nouvo solid, yo rele presipite, fòme, sa ka montre gen yon reyaksyon chimik."
+        },
+        "de": {
+          "question": "Welche Veränderung kann ein Anzeichen für eine chemische Reaktion sein?",
+          "options": {
+            "A": "Ein Gegenstand ändert nur seine Position",
+            "B": "Eine Flüssigkeit wird in ein anderes Gefäß gegossen",
+            "C": "In einer Flüssigkeit entsteht ein neuer Feststoff",
+            "D": "Ein Blatt Papier wird gefaltet"
+          },
+          "explanation": "Die Bildung eines neuen Feststoffs, eines sogenannten Niederschlags, kann auf eine chemische Reaktion hinweisen."
+        },
+        "ar": {
+          "question": "أي تغير يمكن أن يكون علامة على حدوث تفاعل كيميائي؟",
+          "options": {
+            "A": "تغير موضع جسم فقط",
+            "B": "سكب سائل في وعاء آخر",
+            "C": "ظهور مادة صلبة جديدة في سائل",
+            "D": "طي ورقة"
+          },
+          "explanation": "قد يشير تكوّن مادة صلبة جديدة تُسمّى راسبًا إلى حدوث تفاعل كيميائي."
+        },
+        "zh-CN": {
+          "question": "哪种变化可能是发生化学反应的迹象？",
+          "options": {
+            "A": "物体只是改变位置",
+            "B": "把液体倒入另一个容器",
+            "C": "液体中出现新的固体",
+            "D": "折叠一张纸"
+          },
+          "explanation": "一种称为沉淀的新固体形成，可能是发生化学反应的证据。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-016",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel type de réaction combine plusieurs substances pour former un seul produit ?",
+          "options": {
+            "A": "Décomposition",
+            "B": "Synthèse",
+            "C": "Neutralisation",
+            "D": "Évaporation"
+          },
+          "explanation": "Une réaction de synthèse combine deux ou plusieurs réactifs pour former un produit composé."
+        },
+        "en": {
+          "question": "Which type of reaction combines several substances to form a single product?",
+          "options": {
+            "A": "Decomposition",
+            "B": "Synthesis",
+            "C": "Neutralization",
+            "D": "Evaporation"
+          },
+          "explanation": "A synthesis reaction combines two or more reactants to form a compound product."
+        },
+        "es": {
+          "question": "¿Qué tipo de reacción combina varias sustancias para formar un solo producto?",
+          "options": {
+            "A": "Descomposición",
+            "B": "Síntesis",
+            "C": "Neutralización",
+            "D": "Evaporación"
+          },
+          "explanation": "Una reacción de síntesis combina dos o más reactivos para formar un producto compuesto."
+        },
+        "pt": {
+          "question": "Que tipo de reação combina várias substâncias para formar um único produto?",
+          "options": {
+            "A": "Decomposição",
+            "B": "Síntese",
+            "C": "Neutralização",
+            "D": "Evaporação"
+          },
+          "explanation": "Uma reação de síntese combina dois ou mais reagentes para formar um produto composto."
+        },
+        "ht": {
+          "question": "Ki kalite reyaksyon ki mete plizyè sibstans ansanm pou fòme yon sèl pwodui?",
+          "options": {
+            "A": "Dekonpozisyon",
+            "B": "Sentèz",
+            "C": "Netralizasyon",
+            "D": "Evaporasyon"
+          },
+          "explanation": "Yon reyaksyon sentèz mete de oswa plis reyaktif ansanm pou fòme yon pwodui konpoze."
+        },
+        "de": {
+          "question": "Welche Reaktionsart verbindet mehrere Stoffe zu einem einzigen Produkt?",
+          "options": {
+            "A": "Zersetzung",
+            "B": "Synthese",
+            "C": "Neutralisation",
+            "D": "Verdampfung"
+          },
+          "explanation": "Bei einer Synthesereaktion verbinden sich zwei oder mehr Edukte zu einem zusammengesetzten Produkt."
+        },
+        "ar": {
+          "question": "أي نوع من التفاعلات يجمع عدة مواد لتكوين ناتج واحد؟",
+          "options": {
+            "A": "التحلل",
+            "B": "التكوين",
+            "C": "التعادل",
+            "D": "التبخر"
+          },
+          "explanation": "يجمع تفاعل التكوين مادتين متفاعلتين أو أكثر لتكوين ناتج مركب واحد."
+        },
+        "zh-CN": {
+          "question": "哪种反应将多种物质结合形成一种生成物？",
+          "options": {
+            "A": "分解反应",
+            "B": "合成反应",
+            "C": "中和反应",
+            "D": "蒸发"
+          },
+          "explanation": "合成反应将两种或多种反应物结合，形成一种化合物生成物。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-017",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel type de réaction transforme un composé en substances plus simples ?",
+          "options": {
+            "A": "Synthèse",
+            "B": "Neutralisation",
+            "C": "Combinaison",
+            "D": "Décomposition"
+          },
+          "explanation": "Une réaction de décomposition sépare un composé en deux ou plusieurs substances plus simples."
+        },
+        "en": {
+          "question": "Which type of reaction transforms a compound into simpler substances?",
+          "options": {
+            "A": "Synthesis",
+            "B": "Neutralization",
+            "C": "Combination",
+            "D": "Decomposition"
+          },
+          "explanation": "A decomposition reaction separates a compound into two or more simpler substances."
+        },
+        "es": {
+          "question": "¿Qué tipo de reacción transforma un compuesto en sustancias más simples?",
+          "options": {
+            "A": "Síntesis",
+            "B": "Neutralización",
+            "C": "Combinación",
+            "D": "Descomposición"
+          },
+          "explanation": "Una reacción de descomposición separa un compuesto en dos o más sustancias más simples."
+        },
+        "pt": {
+          "question": "Que tipo de reação transforma um composto em substâncias mais simples?",
+          "options": {
+            "A": "Síntese",
+            "B": "Neutralização",
+            "C": "Combinação",
+            "D": "Decomposição"
+          },
+          "explanation": "Uma reação de decomposição separa um composto em duas ou mais substâncias mais simples."
+        },
+        "ht": {
+          "question": "Ki kalite reyaksyon ki transfòme yon konpoze an sibstans ki pi senp?",
+          "options": {
+            "A": "Sentèz",
+            "B": "Netralizasyon",
+            "C": "Konbinezon",
+            "D": "Dekonpozisyon"
+          },
+          "explanation": "Yon reyaksyon dekonpozisyon separe yon konpoze an de oswa plizyè sibstans ki pi senp."
+        },
+        "de": {
+          "question": "Welche Reaktionsart wandelt eine Verbindung in einfachere Stoffe um?",
+          "options": {
+            "A": "Synthese",
+            "B": "Neutralisation",
+            "C": "Verbindung",
+            "D": "Zersetzung"
+          },
+          "explanation": "Bei einer Zersetzungsreaktion wird eine Verbindung in zwei oder mehrere einfachere Stoffe zerlegt."
+        },
+        "ar": {
+          "question": "أي نوع من التفاعلات يحوّل مركبًا إلى مواد أبسط؟",
+          "options": {
+            "A": "التكوين",
+            "B": "التعادل",
+            "C": "الاتحاد",
+            "D": "التحلل"
+          },
+          "explanation": "يفصل تفاعل التحلل المركب إلى مادتين أبسط أو أكثر."
+        },
+        "zh-CN": {
+          "question": "哪种反应会将一种化合物转变成更简单的物质？",
+          "options": {
+            "A": "合成反应",
+            "B": "中和反应",
+            "C": "化合反应",
+            "D": "分解反应"
+          },
+          "explanation": "分解反应会将一种化合物分解成两种或更多更简单的物质。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-018",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel est l'effet général d'une augmentation de température sur la vitesse de nombreuses réactions chimiques ?",
+          "options": {
+            "A": "Elle augmente généralement la vitesse",
+            "B": "Elle arrête toujours la réaction",
+            "C": "Elle transforme toujours les produits en gaz",
+            "D": "Elle ne peut jamais avoir d'effet"
+          },
+          "explanation": "Une température plus élevée augmente généralement l'énergie et la fréquence des collisions entre particules, ce qui accélère de nombreuses réactions."
+        },
+        "en": {
+          "question": "What is the general effect of increasing temperature on the rate of many chemical reactions?",
+          "options": {
+            "A": "It generally increases the rate",
+            "B": "It always stops the reaction",
+            "C": "It always turns products into gases",
+            "D": "It can never have an effect"
+          },
+          "explanation": "Higher temperature generally increases particle energy and collision frequency, speeding up many reactions."
+        },
+        "es": {
+          "question": "¿Cuál es el efecto general de aumentar la temperatura sobre la velocidad de muchas reacciones químicas?",
+          "options": {
+            "A": "Generalmente aumenta la velocidad",
+            "B": "Siempre detiene la reacción",
+            "C": "Siempre transforma los productos en gases",
+            "D": "Nunca puede tener efecto"
+          },
+          "explanation": "Una temperatura más alta generalmente aumenta la energía y la frecuencia de las colisiones entre partículas, acelerando muchas reacciones."
+        },
+        "pt": {
+          "question": "Qual é o efeito geral do aumento da temperatura sobre a velocidade de muitas reações químicas?",
+          "options": {
+            "A": "Geralmente aumenta a velocidade",
+            "B": "Sempre interrompe a reação",
+            "C": "Sempre transforma os produtos em gases",
+            "D": "Nunca pode ter efeito"
+          },
+          "explanation": "Uma temperatura mais alta geralmente aumenta a energia e a frequência das colisões entre partículas, acelerando muitas reações."
+        },
+        "ht": {
+          "question": "Ki efè jeneral yon ogmantasyon tanperati genyen sou vitès anpil reyaksyon chimik?",
+          "options": {
+            "A": "Anjeneral li ogmante vitès la",
+            "B": "Li toujou kanpe reyaksyon an",
+            "C": "Li toujou transfòme pwodui yo an gaz",
+            "D": "Li pa janm gen okenn efè"
+          },
+          "explanation": "Lè tanperati a pi wo, patikil yo gen plis enèji epi yo fè plis kolizyon, sa ki akselere anpil reyaksyon."
+        },
+        "de": {
+          "question": "Welche allgemeine Wirkung hat eine Temperaturerhöhung auf die Geschwindigkeit vieler chemischer Reaktionen?",
+          "options": {
+            "A": "Sie erhöht normalerweise die Geschwindigkeit",
+            "B": "Sie stoppt die Reaktion immer",
+            "C": "Sie verwandelt Produkte immer in Gase",
+            "D": "Sie kann niemals eine Wirkung haben"
+          },
+          "explanation": "Eine höhere Temperatur erhöht normalerweise die Energie und Häufigkeit der Teilchenstöße und beschleunigt dadurch viele Reaktionen."
+        },
+        "ar": {
+          "question": "ما التأثير العام لارتفاع درجة الحرارة على سرعة العديد من التفاعلات الكيميائية؟",
+          "options": {
+            "A": "يزيد السرعة عادةً",
+            "B": "يوقف التفاعل دائمًا",
+            "C": "يحوّل النواتج دائمًا إلى غازات",
+            "D": "لا يمكن أن يكون له أي تأثير"
+          },
+          "explanation": "تزيد درجة الحرارة المرتفعة عادةً طاقة الجسيمات وتكرار تصادمها، مما يسرّع العديد من التفاعلات."
+        },
+        "zh-CN": {
+          "question": "升高温度通常会对许多化学反应的速率产生什么影响？",
+          "options": {
+            "A": "通常会加快反应速率",
+            "B": "总是使反应停止",
+            "C": "总是使生成物变成气体",
+            "D": "绝不会产生影响"
+          },
+          "explanation": "温度升高通常会增加粒子的能量和碰撞频率，从而加快许多反应。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-019",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel est le rôle de la lumière dans certaines réactions chimiques, comme la photosynthèse ?",
+          "options": {
+            "A": "Elle remplace tous les réactifs",
+            "B": "Elle détruit les atomes",
+            "C": "Elle fournit l'énergie nécessaire à la réaction",
+            "D": "Elle empêche toute transformation"
+          },
+          "explanation": "Dans la photosynthèse, l'énergie lumineuse est absorbée et utilisée pour permettre les transformations chimiques."
+        },
+        "en": {
+          "question": "What is the role of light in some chemical reactions, such as photosynthesis?",
+          "options": {
+            "A": "It replaces all reactants",
+            "B": "It destroys atoms",
+            "C": "It provides the energy needed for the reaction",
+            "D": "It prevents all transformations"
+          },
+          "explanation": "In photosynthesis, light energy is absorbed and used to enable chemical transformations."
+        },
+        "es": {
+          "question": "¿Cuál es el papel de la luz en algunas reacciones químicas, como la fotosíntesis?",
+          "options": {
+            "A": "Reemplaza todos los reactivos",
+            "B": "Destruye los átomos",
+            "C": "Proporciona la energía necesaria para la reacción",
+            "D": "Impide toda transformación"
+          },
+          "explanation": "En la fotosíntesis, la energía luminosa se absorbe y se utiliza para permitir las transformaciones químicas."
+        },
+        "pt": {
+          "question": "Qual é o papel da luz em algumas reações químicas, como a fotossíntese?",
+          "options": {
+            "A": "Substitui todos os reagentes",
+            "B": "Destrói os átomos",
+            "C": "Fornece a energia necessária para a reação",
+            "D": "Impede toda transformação"
+          },
+          "explanation": "Na fotossíntese, a energia luminosa é absorvida e utilizada para permitir as transformações químicas."
+        },
+        "ht": {
+          "question": "Ki wòl limyè jwe nan kèk reyaksyon chimik, tankou fotosentèz?",
+          "options": {
+            "A": "Li ranplase tout reyaktif yo",
+            "B": "Li detwi atòm yo",
+            "C": "Li bay enèji reyaksyon an bezwen",
+            "D": "Li anpeche tout transfòmasyon"
+          },
+          "explanation": "Nan fotosentèz, plant yo absòbe enèji limyè epi sèvi avè l pou pèmèt transfòmasyon chimik yo fèt."
+        },
+        "de": {
+          "question": "Welche Rolle spielt Licht bei bestimmten chemischen Reaktionen wie der Fotosynthese?",
+          "options": {
+            "A": "Es ersetzt alle Ausgangsstoffe",
+            "B": "Es zerstört Atome",
+            "C": "Es liefert die für die Reaktion benötigte Energie",
+            "D": "Es verhindert jede Umwandlung"
+          },
+          "explanation": "Bei der Fotosynthese wird Lichtenergie aufgenommen und für chemische Umwandlungen genutzt."
+        },
+        "ar": {
+          "question": "ما دور الضوء في بعض التفاعلات الكيميائية مثل البناء الضوئي؟",
+          "options": {
+            "A": "يحل محل جميع المتفاعلات",
+            "B": "يدمر الذرات",
+            "C": "يوفر الطاقة اللازمة للتفاعل",
+            "D": "يمنع كل التحولات"
+          },
+          "explanation": "في البناء الضوئي، تُمتص الطاقة الضوئية وتُستخدم لتمكين التحولات الكيميائية."
+        },
+        "zh-CN": {
+          "question": "光在光合作用等某些化学反应中起什么作用？",
+          "options": {
+            "A": "替代所有反应物",
+            "B": "摧毁原子",
+            "C": "提供反应所需的能量",
+            "D": "阻止所有转化"
+          },
+          "explanation": "在光合作用中，光能被吸收并用于推动化学转化。"
+        }
+      }
+    },
+    {
+      "id": "SCI-007-020",
+      "categoryId": "science",
+      "seriesId": "SCI-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Pourquoi faut-il équilibrer une équation chimique ?",
+          "options": {
+            "A": "Pour changer les éléments présents",
+            "B": "Pour respecter la conservation des atomes",
+            "C": "Pour rendre la réaction toujours plus rapide",
+            "D": "Pour supprimer les produits"
+          },
+          "explanation": "L'équilibrage garantit que chaque élément possède le même nombre d'atomes dans les réactifs et dans les produits."
+        },
+        "en": {
+          "question": "Why must a chemical equation be balanced?",
+          "options": {
+            "A": "To change the elements present",
+            "B": "To respect the conservation of atoms",
+            "C": "To always make the reaction faster",
+            "D": "To remove the products"
+          },
+          "explanation": "Balancing ensures that each element has the same number of atoms in the reactants and products."
+        },
+        "es": {
+          "question": "¿Por qué es necesario equilibrar una ecuación química?",
+          "options": {
+            "A": "Para cambiar los elementos presentes",
+            "B": "Para respetar la conservación de los átomos",
+            "C": "Para acelerar siempre la reacción",
+            "D": "Para eliminar los productos"
+          },
+          "explanation": "El equilibrio garantiza que cada elemento tenga el mismo número de átomos en los reactivos y en los productos."
+        },
+        "pt": {
+          "question": "Por que é necessário balancear uma equação química?",
+          "options": {
+            "A": "Para mudar os elementos presentes",
+            "B": "Para respeitar a conservação dos átomos",
+            "C": "Para sempre acelerar a reação",
+            "D": "Para eliminar os produtos"
+          },
+          "explanation": "O balanceamento garante que cada elemento tenha o mesmo número de átomos nos reagentes e nos produtos."
+        },
+        "ht": {
+          "question": "Poukisa li nesesè pou ekilibre yon ekwasyon chimik?",
+          "options": {
+            "A": "Pou chanje eleman ki ladan l yo",
+            "B": "Pou respekte konsèvasyon atòm yo",
+            "C": "Pou toujou fè reyaksyon an pi rapid",
+            "D": "Pou retire pwodui yo"
+          },
+          "explanation": "Lè nou ekilibre ekwasyon an, chak eleman gen menm kantite atòm nan reyaktif yo ak nan pwodui yo."
+        },
+        "de": {
+          "question": "Warum muss eine chemische Gleichung ausgeglichen werden?",
+          "options": {
+            "A": "Um die vorhandenen Elemente zu verändern",
+            "B": "Um die Erhaltung der Atome zu beachten",
+            "C": "Um die Reaktion immer zu beschleunigen",
+            "D": "Um die Produkte zu entfernen"
+          },
+          "explanation": "Das Ausgleichen stellt sicher, dass jedes Element auf der Edukt- und Produktseite gleich viele Atome besitzt."
+        },
+        "ar": {
+          "question": "لماذا يجب موازنة المعادلة الكيميائية؟",
+          "options": {
+            "A": "لتغيير العناصر الموجودة",
+            "B": "لاحترام مبدأ حفظ الذرات",
+            "C": "لتسريع التفاعل دائمًا",
+            "D": "لإزالة النواتج"
+          },
+          "explanation": "تضمن الموازنة وجود العدد نفسه من ذرات كل عنصر في المتفاعلات والنواتج."
+        },
+        "zh-CN": {
+          "question": "为什么必须配平化学方程式？",
+          "options": {
+            "A": "为了改变其中的元素",
+            "B": "为了遵守原子守恒",
+            "C": "为了总是加快反应",
+            "D": "为了删除生成物"
+          },
+          "explanation": "配平可以确保反应物和生成物中每种元素的原子数量相同。"
+        }
+      }
+    }
+  ]
+}

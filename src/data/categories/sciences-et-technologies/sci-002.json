@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-002",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-002-001",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Que cherche principalement à étudier la physique ?",
+          "options": {
+            "A": "Les êtres vivants",
+            "B": "La matière, l'énergie et leurs interactions",
+            "C": "Les langues humaines",
+            "D": "Les événements historiques"
+          },
+          "explanation": "La physique étudie la matière, l'énergie, le mouvement et les interactions qui existent dans la nature."
+        },
+        "en": {
+          "question": "What does physics primarily study?",
+          "options": {
+            "A": "Living organisms",
+            "B": "Matter, energy, and their interactions",
+            "C": "Human languages",
+            "D": "Historical events"
+          },
+          "explanation": "Physics studies matter, energy, motion, and the interactions found in nature."
+        },
+        "es": {
+          "question": "¿Qué estudia principalmente la física?",
+          "options": {
+            "A": "Los seres vivos",
+            "B": "La materia, la energía y sus interacciones",
+            "C": "Los idiomas humanos",
+            "D": "Los acontecimientos históricos"
+          },
+          "explanation": "La física estudia la materia, la energía, el movimiento y las interacciones que existen en la naturaleza."
+        },
+        "pt": {
+          "question": "O que a física estuda principalmente?",
+          "options": {
+            "A": "Os seres vivos",
+            "B": "A matéria, a energia e suas interações",
+            "C": "As línguas humanas",
+            "D": "Os acontecimentos históricos"
+          },
+          "explanation": "A física estuda a matéria, a energia, o movimento e as interações que existem na natureza."
+        },
+        "ht": {
+          "question": "Ki sa fizik etidye sitou?",
+          "options": {
+            "A": "Èt vivan yo",
+            "B": "Matyè, enèji ak entèraksyon yo",
+            "C": "Lang moun pale",
+            "D": "Evènman istorik yo"
+          },
+          "explanation": "Fizik etidye matyè, enèji, mouvman ak entèraksyon ki egziste nan lanati."
+        },
+        "de": {
+          "question": "Was untersucht die Physik hauptsächlich?",
+          "options": {
+            "A": "Lebewesen",
+            "B": "Materie, Energie und ihre Wechselwirkungen",
+            "C": "Menschliche Sprachen",
+            "D": "Historische Ereignisse"
+          },
+          "explanation": "Die Physik untersucht Materie, Energie, Bewegung und die Wechselwirkungen in der Natur."
+        },
+        "ar": {
+          "question": "ماذا يدرس علم الفيزياء بشكل أساسي؟",
+          "options": {
+            "A": "الكائنات الحية",
+            "B": "المادة والطاقة والتفاعلات بينهما",
+            "C": "اللغات البشرية",
+            "D": "الأحداث التاريخية"
+          },
+          "explanation": "تدرس الفيزياء المادة والطاقة والحركة والتفاعلات الموجودة في الطبيعة."
+        },
+        "zh-CN": {
+          "question": "物理学主要研究什么？",
+          "options": {
+            "A": "生物",
+            "B": "物质、能量及其相互作用",
+            "C": "人类语言",
+            "D": "历史事件"
+          },
+          "explanation": "物理学研究物质、能量、运动以及自然界中的相互作用。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-002",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est l'unité de mesure de la masse dans le Système international ?",
+          "options": {
+            "A": "Le litre",
+            "B": "Le newton",
+            "C": "Le kilogramme",
+            "D": "Le mètre"
+          },
+          "explanation": "Le kilogramme, de symbole kg, est l'unité de base de la masse dans le Système international."
+        },
+        "en": {
+          "question": "What is the SI unit of mass?",
+          "options": {
+            "A": "The litre",
+            "B": "The newton",
+            "C": "The kilogram",
+            "D": "The metre"
+          },
+          "explanation": "The kilogram, symbol kg, is the SI base unit of mass."
+        },
+        "es": {
+          "question": "¿Cuál es la unidad de masa en el Sistema Internacional?",
+          "options": {
+            "A": "El litro",
+            "B": "El newton",
+            "C": "El kilogramo",
+            "D": "El metro"
+          },
+          "explanation": "El kilogramo, cuyo símbolo es kg, es la unidad básica de masa del Sistema Internacional."
+        },
+        "pt": {
+          "question": "Qual é a unidade de massa no Sistema Internacional?",
+          "options": {
+            "A": "O litro",
+            "B": "O newton",
+            "C": "O quilograma",
+            "D": "O metro"
+          },
+          "explanation": "O quilograma, cujo símbolo é kg, é a unidade básica de massa do Sistema Internacional."
+        },
+        "ht": {
+          "question": "Ki inite ki sèvi pou mezire mas nan Sistèm Entènasyonal la?",
+          "options": {
+            "A": "Lèt",
+            "B": "Newton",
+            "C": "Kilogram",
+            "D": "Mèt"
+          },
+          "explanation": "Kilogram, ki gen senbòl kg, se inite debaz pou mezire mas nan Sistèm Entènasyonal la."
+        },
+        "de": {
+          "question": "Was ist die SI-Einheit der Masse?",
+          "options": {
+            "A": "Der Liter",
+            "B": "Das Newton",
+            "C": "Das Kilogramm",
+            "D": "Der Meter"
+          },
+          "explanation": "Das Kilogramm mit dem Symbol kg ist die SI-Basiseinheit der Masse."
+        },
+        "ar": {
+          "question": "ما وحدة قياس الكتلة في النظام الدولي؟",
+          "options": {
+            "A": "اللتر",
+            "B": "النيوتن",
+            "C": "الكيلوغرام",
+            "D": "المتر"
+          },
+          "explanation": "الكيلوغرام، ورمزه kg، هو الوحدة الأساسية للكتلة في النظام الدولي."
+        },
+        "zh-CN": {
+          "question": "国际单位制中质量的单位是什么？",
+          "options": {
+            "A": "升",
+            "B": "牛顿",
+            "C": "千克",
+            "D": "米"
+          },
+          "explanation": "千克，符号为 kg，是国际单位制中的质量基本单位。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-003",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est l'unité de mesure de la force ?",
+          "options": {
+            "A": "Le newton",
+            "B": "Le kilogramme",
+            "C": "Le joule",
+            "D": "Le watt"
+          },
+          "explanation": "Le newton, symbole N, est l'unité de mesure de la force dans le Système international."
+        },
+        "en": {
+          "question": "What is the unit of force?",
+          "options": {
+            "A": "The newton",
+            "B": "The kilogram",
+            "C": "The joule",
+            "D": "The watt"
+          },
+          "explanation": "The newton, symbol N, is the SI unit of force."
+        },
+        "es": {
+          "question": "¿Cuál es la unidad de medida de la fuerza?",
+          "options": {
+            "A": "El newton",
+            "B": "El kilogramo",
+            "C": "El julio",
+            "D": "El vatio"
+          },
+          "explanation": "El newton, símbolo N, es la unidad de fuerza del Sistema Internacional."
+        },
+        "pt": {
+          "question": "Qual é a unidade de medida da força?",
+          "options": {
+            "A": "O newton",
+            "B": "O quilograma",
+            "C": "O joule",
+            "D": "O watt"
+          },
+          "explanation": "O newton, símbolo N, é a unidade de força do Sistema Internacional."
+        },
+        "ht": {
+          "question": "Ki inite ki sèvi pou mezire fòs?",
+          "options": {
+            "A": "Newton",
+            "B": "Kilogram",
+            "C": "Joul",
+            "D": "Watt"
+          },
+          "explanation": "Newton, ki gen senbòl N, se inite pou mezire fòs nan Sistèm Entènasyonal la."
+        },
+        "de": {
+          "question": "Was ist die Maßeinheit der Kraft?",
+          "options": {
+            "A": "Das Newton",
+            "B": "Das Kilogramm",
+            "C": "Das Joule",
+            "D": "Das Watt"
+          },
+          "explanation": "Das Newton mit dem Symbol N ist die SI-Einheit der Kraft."
+        },
+        "ar": {
+          "question": "ما وحدة قياس القوة؟",
+          "options": {
+            "A": "النيوتن",
+            "B": "الكيلوغرام",
+            "C": "الجول",
+            "D": "الواط"
+          },
+          "explanation": "النيوتن، ورمزه N، هو وحدة قياس القوة في النظام الدولي."
+        },
+        "zh-CN": {
+          "question": "力的计量单位是什么？",
+          "options": {
+            "A": "牛顿",
+            "B": "千克",
+            "C": "焦耳",
+            "D": "瓦特"
+          },
+          "explanation": "牛顿，符号为 N，是国际单位制中的力的单位。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-004",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est l'unité de mesure de la vitesse dans le Système international ?",
+          "options": {
+            "A": "Le kilomètre",
+            "B": "Le kilogramme",
+            "C": "Le litre par seconde",
+            "D": "Le mètre par seconde"
+          },
+          "explanation": "La vitesse s'exprime en mètres par seconde, avec le symbole m/s, dans le Système international."
+        },
+        "en": {
+          "question": "What is the SI unit of speed?",
+          "options": {
+            "A": "The kilometre",
+            "B": "The kilogram",
+            "C": "The litre per second",
+            "D": "The metre per second"
+          },
+          "explanation": "Speed is measured in metres per second, symbol m/s, in the SI system."
+        },
+        "es": {
+          "question": "¿Cuál es la unidad de velocidad en el Sistema Internacional?",
+          "options": {
+            "A": "El kilómetro",
+            "B": "El kilogramo",
+            "C": "El litro por segundo",
+            "D": "El metro por segundo"
+          },
+          "explanation": "La velocidad se expresa en metros por segundo, con el símbolo m/s, en el Sistema Internacional."
+        },
+        "pt": {
+          "question": "Qual é a unidade de velocidade no Sistema Internacional?",
+          "options": {
+            "A": "O quilômetro",
+            "B": "O quilograma",
+            "C": "O litro por segundo",
+            "D": "O metro por segundo"
+          },
+          "explanation": "A velocidade é expressa em metros por segundo, com o símbolo m/s, no Sistema Internacional."
+        },
+        "ht": {
+          "question": "Ki inite ki sèvi pou mezire vitès nan Sistèm Entènasyonal la?",
+          "options": {
+            "A": "Kilomèt",
+            "B": "Kilogram",
+            "C": "Lèt pa segonn",
+            "D": "Mèt pa segonn"
+          },
+          "explanation": "Nan Sistèm Entènasyonal la, yo mezire vitès an mèt pa segonn, avèk senbòl m/s."
+        },
+        "de": {
+          "question": "Was ist die SI-Einheit der Geschwindigkeit?",
+          "options": {
+            "A": "Der Kilometer",
+            "B": "Das Kilogramm",
+            "C": "Der Liter pro Sekunde",
+            "D": "Der Meter pro Sekunde"
+          },
+          "explanation": "Die Geschwindigkeit wird im SI-System in Metern pro Sekunde angegeben, mit dem Symbol m/s."
+        },
+        "ar": {
+          "question": "ما وحدة قياس السرعة في النظام الدولي؟",
+          "options": {
+            "A": "الكيلومتر",
+            "B": "الكيلوغرام",
+            "C": "اللتر في الثانية",
+            "D": "المتر في الثانية"
+          },
+          "explanation": "تقاس السرعة في النظام الدولي بالمتر في الثانية، ورمزها m/s."
+        },
+        "zh-CN": {
+          "question": "国际单位制中速度的单位是什么？",
+          "options": {
+            "A": "千米",
+            "B": "千克",
+            "C": "升每秒",
+            "D": "米每秒"
+          },
+          "explanation": "在国际单位制中，速度的单位是米每秒，符号为 m/s。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-005",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle force attire les objets vers la Terre ?",
+          "options": {
+            "A": "La force magnétique",
+            "B": "La gravité",
+            "C": "La force électrique",
+            "D": "La force de frottement"
+          },
+          "explanation": "La gravité est l'interaction qui attire les objets ayant une masse les uns vers les autres."
+        },
+        "en": {
+          "question": "Which force attracts objects toward Earth?",
+          "options": {
+            "A": "Magnetic force",
+            "B": "Gravity",
+            "C": "Electric force",
+            "D": "Friction"
+          },
+          "explanation": "Gravity is the interaction that attracts objects with mass toward one another."
+        },
+        "es": {
+          "question": "¿Qué fuerza atrae los objetos hacia la Tierra?",
+          "options": {
+            "A": "La fuerza magnética",
+            "B": "La gravedad",
+            "C": "La fuerza eléctrica",
+            "D": "La fuerza de fricción"
+          },
+          "explanation": "La gravedad es la interacción que atrae entre sí a los objetos que tienen masa."
+        },
+        "pt": {
+          "question": "Qual força atrai os objetos em direção à Terra?",
+          "options": {
+            "A": "A força magnética",
+            "B": "A gravidade",
+            "C": "A força elétrica",
+            "D": "A força de atrito"
+          },
+          "explanation": "A gravidade é a interação que atrai objetos com massa uns em direção aos outros."
+        },
+        "ht": {
+          "question": "Ki fòs ki atire objè yo nan direksyon Latè?",
+          "options": {
+            "A": "Fòs mayetik",
+            "B": "Gravite",
+            "C": "Fòs elektrik",
+            "D": "Fòs friksyon"
+          },
+          "explanation": "Gravite se entèraksyon ki fè objè ki gen mas atire youn lòt."
+        },
+        "de": {
+          "question": "Welche Kraft zieht Gegenstände zur Erde?",
+          "options": {
+            "A": "Magnetische Kraft",
+            "B": "Schwerkraft",
+            "C": "Elektrische Kraft",
+            "D": "Reibungskraft"
+          },
+          "explanation": "Die Schwerkraft ist die Wechselwirkung, durch die sich Körper mit Masse gegenseitig anziehen."
+        },
+        "ar": {
+          "question": "ما القوة التي تجذب الأجسام نحو الأرض؟",
+          "options": {
+            "A": "القوة المغناطيسية",
+            "B": "الجاذبية",
+            "C": "القوة الكهربائية",
+            "D": "قوة الاحتكاك"
+          },
+          "explanation": "الجاذبية هي التفاعل الذي يجذب الأجسام التي لها كتلة بعضها نحو بعض."
+        },
+        "zh-CN": {
+          "question": "哪种力会将物体吸引向地球？",
+          "options": {
+            "A": "磁力",
+            "B": "重力",
+            "C": "电力",
+            "D": "摩擦力"
+          },
+          "explanation": "重力是一种使具有质量的物体相互吸引的相互作用。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-006",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la formule de la vitesse moyenne ?",
+          "options": {
+            "A": "La masse divisée par le volume",
+            "B": "La force multipliée par le temps",
+            "C": "La distance parcourue divisée par la durée",
+            "D": "La température divisée par la masse"
+          },
+          "explanation": "La vitesse moyenne se calcule en divisant la distance parcourue par la durée du déplacement."
+        },
+        "en": {
+          "question": "What is the formula for average speed?",
+          "options": {
+            "A": "Mass divided by volume",
+            "B": "Force multiplied by time",
+            "C": "Distance travelled divided by time",
+            "D": "Temperature divided by mass"
+          },
+          "explanation": "Average speed is calculated by dividing the distance travelled by the time taken."
+        },
+        "es": {
+          "question": "¿Cuál es la fórmula de la velocidad media?",
+          "options": {
+            "A": "La masa dividida por el volumen",
+            "B": "La fuerza multiplicada por el tiempo",
+            "C": "La distancia recorrida dividida por el tiempo",
+            "D": "La temperatura dividida por la masa"
+          },
+          "explanation": "La velocidad media se calcula dividiendo la distancia recorrida entre el tiempo empleado."
+        },
+        "pt": {
+          "question": "Qual é a fórmula da velocidade média?",
+          "options": {
+            "A": "A massa dividida pelo volume",
+            "B": "A força multiplicada pelo tempo",
+            "C": "A distância percorrida dividida pelo tempo",
+            "D": "A temperatura dividida pela massa"
+          },
+          "explanation": "A velocidade média é calculada dividindo a distância percorrida pelo tempo gasto."
+        },
+        "ht": {
+          "question": "Ki fòmil ki sèvi pou kalkile vitès mwayèn?",
+          "options": {
+            "A": "Mas divize pa volim",
+            "B": "Fòs miltipliye pa tan",
+            "C": "Distans lan divize pa dire a",
+            "D": "Tanperati divize pa mas"
+          },
+          "explanation": "Pou kalkile vitès mwayèn, ou divize distans lan pa tan li pran pou fè deplasman an."
+        },
+        "de": {
+          "question": "Wie lautet die Formel für die Durchschnittsgeschwindigkeit?",
+          "options": {
+            "A": "Masse geteilt durch Volumen",
+            "B": "Kraft mal Zeit",
+            "C": "Zurückgelegte Strecke geteilt durch Zeit",
+            "D": "Temperatur geteilt durch Masse"
+          },
+          "explanation": "Die Durchschnittsgeschwindigkeit berechnet man, indem man die zurückgelegte Strecke durch die benötigte Zeit teilt."
+        },
+        "ar": {
+          "question": "ما صيغة حساب السرعة المتوسطة؟",
+          "options": {
+            "A": "الكتلة مقسومة على الحجم",
+            "B": "القوة مضروبة في الزمن",
+            "C": "المسافة المقطوعة مقسومة على الزمن",
+            "D": "درجة الحرارة مقسومة على الكتلة"
+          },
+          "explanation": "تحسب السرعة المتوسطة بقسمة المسافة المقطوعة على الزمن المستغرق."
+        },
+        "zh-CN": {
+          "question": "平均速度的计算公式是什么？",
+          "options": {
+            "A": "质量除以体积",
+            "B": "力乘以时间",
+            "C": "行驶距离除以所用时间",
+            "D": "温度除以质量"
+          },
+          "explanation": "平均速度等于物体经过的距离除以所用的时间。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-007",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on l'énergie qu'un objet possède en raison de son mouvement ?",
+          "options": {
+            "A": "L'énergie chimique",
+            "B": "L'énergie nucléaire",
+            "C": "L'énergie thermique",
+            "D": "L'énergie cinétique"
+          },
+          "explanation": "L'énergie cinétique est l'énergie qu'un objet possède lorsqu'il est en mouvement."
+        },
+        "en": {
+          "question": "What is the energy an object has because of its motion called?",
+          "options": {
+            "A": "Chemical energy",
+            "B": "Nuclear energy",
+            "C": "Thermal energy",
+            "D": "Kinetic energy"
+          },
+          "explanation": "Kinetic energy is the energy an object possesses because it is moving."
+        },
+        "es": {
+          "question": "¿Cómo se llama la energía que tiene un objeto debido a su movimiento?",
+          "options": {
+            "A": "Energía química",
+            "B": "Energía nuclear",
+            "C": "Energía térmica",
+            "D": "Energía cinética"
+          },
+          "explanation": "La energía cinética es la energía que posee un objeto debido a su movimiento."
+        },
+        "pt": {
+          "question": "Como se chama a energia que um objeto possui devido ao seu movimento?",
+          "options": {
+            "A": "Energia química",
+            "B": "Energia nuclear",
+            "C": "Energia térmica",
+            "D": "Energia cinética"
+          },
+          "explanation": "A energia cinética é a energia que um objeto possui por estar em movimento."
+        },
+        "ht": {
+          "question": "Ki non yo bay enèji yon objè genyen akoz mouvman li?",
+          "options": {
+            "A": "Enèji chimik",
+            "B": "Enèji nikleyè",
+            "C": "Enèji tèmik",
+            "D": "Enèji sinetik"
+          },
+          "explanation": "Enèji sinetik se enèji yon objè genyen paske li an mouvman."
+        },
+        "de": {
+          "question": "Wie nennt man die Energie, die ein Körper aufgrund seiner Bewegung besitzt?",
+          "options": {
+            "A": "Chemische Energie",
+            "B": "Kernenergie",
+            "C": "Wärmeenergie",
+            "D": "Kinetische Energie"
+          },
+          "explanation": "Kinetische Energie ist die Energie, die ein Körper aufgrund seiner Bewegung besitzt."
+        },
+        "ar": {
+          "question": "ماذا تسمى الطاقة التي يمتلكها الجسم بسبب حركته؟",
+          "options": {
+            "A": "الطاقة الكيميائية",
+            "B": "الطاقة النووية",
+            "C": "الطاقة الحرارية",
+            "D": "الطاقة الحركية"
+          },
+          "explanation": "الطاقة الحركية هي الطاقة التي يمتلكها الجسم نتيجة حركته."
+        },
+        "zh-CN": {
+          "question": "物体因运动而具有的能量叫什么？",
+          "options": {
+            "A": "化学能",
+            "B": "核能",
+            "C": "热能",
+            "D": "动能"
+          },
+          "explanation": "动能是物体由于运动而具有的能量。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-008",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est l'unité de mesure de l'énergie ?",
+          "options": {
+            "A": "Le joule",
+            "B": "Le watt",
+            "C": "Le pascal",
+            "D": "Le tesla"
+          },
+          "explanation": "Le joule, symbole J, est l'unité de mesure de l'énergie et du travail dans le Système international."
+        },
+        "en": {
+          "question": "What is the unit of energy?",
+          "options": {
+            "A": "The joule",
+            "B": "The watt",
+            "C": "The pascal",
+            "D": "The tesla"
+          },
+          "explanation": "The joule, symbol J, is the SI unit of energy and work."
+        },
+        "es": {
+          "question": "¿Cuál es la unidad de medida de la energía?",
+          "options": {
+            "A": "El julio",
+            "B": "El vatio",
+            "C": "El pascal",
+            "D": "El tesla"
+          },
+          "explanation": "El julio, símbolo J, es la unidad de energía y trabajo del Sistema Internacional."
+        },
+        "pt": {
+          "question": "Qual é a unidade de medida da energia?",
+          "options": {
+            "A": "O joule",
+            "B": "O watt",
+            "C": "O pascal",
+            "D": "O tesla"
+          },
+          "explanation": "O joule, símbolo J, é a unidade de energia e trabalho do Sistema Internacional."
+        },
+        "ht": {
+          "question": "Ki inite ki sèvi pou mezire enèji?",
+          "options": {
+            "A": "Joul",
+            "B": "Watt",
+            "C": "Paskal",
+            "D": "Tesla"
+          },
+          "explanation": "Joul, ki gen senbòl J, se inite pou mezire enèji ak travay nan Sistèm Entènasyonal la."
+        },
+        "de": {
+          "question": "Was ist die Maßeinheit der Energie?",
+          "options": {
+            "A": "Das Joule",
+            "B": "Das Watt",
+            "C": "Das Pascal",
+            "D": "Das Tesla"
+          },
+          "explanation": "Das Joule mit dem Symbol J ist die SI-Einheit für Energie und Arbeit."
+        },
+        "ar": {
+          "question": "ما وحدة قياس الطاقة؟",
+          "options": {
+            "A": "الجول",
+            "B": "الواط",
+            "C": "الباسكال",
+            "D": "التسلا"
+          },
+          "explanation": "الجول، ورمزه J، هو وحدة قياس الطاقة والشغل في النظام الدولي."
+        },
+        "zh-CN": {
+          "question": "能量的计量单位是什么？",
+          "options": {
+            "A": "焦耳",
+            "B": "瓦特",
+            "C": "帕斯卡",
+            "D": "特斯拉"
+          },
+          "explanation": "焦耳，符号为 J，是国际单位制中的能量和功的单位。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-009",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Que mesure la température ?",
+          "options": {
+            "A": "La quantité de matière",
+            "B": "L'état thermique d'un corps",
+            "C": "La distance parcourue",
+            "D": "La force exercée"
+          },
+          "explanation": "La température indique l'état thermique d'un corps et permet notamment de savoir s'il est plus chaud ou plus froid qu'un autre."
+        },
+        "en": {
+          "question": "What does temperature measure?",
+          "options": {
+            "A": "The amount of matter",
+            "B": "The thermal state of a body",
+            "C": "The distance travelled",
+            "D": "The force applied"
+          },
+          "explanation": "Temperature indicates the thermal state of a body and helps compare how hot or cold objects are."
+        },
+        "es": {
+          "question": "¿Qué mide la temperatura?",
+          "options": {
+            "A": "La cantidad de materia",
+            "B": "El estado térmico de un cuerpo",
+            "C": "La distancia recorrida",
+            "D": "La fuerza aplicada"
+          },
+          "explanation": "La temperatura indica el estado térmico de un cuerpo y permite comparar qué tan caliente o frío está."
+        },
+        "pt": {
+          "question": "O que a temperatura mede?",
+          "options": {
+            "A": "A quantidade de matéria",
+            "B": "O estado térmico de um corpo",
+            "C": "A distância percorrida",
+            "D": "A força aplicada"
+          },
+          "explanation": "A temperatura indica o estado térmico de um corpo e permite comparar o quanto ele está quente ou frio."
+        },
+        "ht": {
+          "question": "Kisa tanperati mezire?",
+          "options": {
+            "A": "Kantite matyè",
+            "B": "Eta tèmik yon kò",
+            "C": "Distans yo fè",
+            "D": "Fòs yo aplike"
+          },
+          "explanation": "Tanperati montre eta tèmik yon kò epi li ede nou konnen si yon bagay pi cho oswa pi frèt pase yon lòt."
+        },
+        "de": {
+          "question": "Was misst die Temperatur?",
+          "options": {
+            "A": "Die Menge der Materie",
+            "B": "Den thermischen Zustand eines Körpers",
+            "C": "Die zurückgelegte Strecke",
+            "D": "Die ausgeübte Kraft"
+          },
+          "explanation": "Die Temperatur gibt den thermischen Zustand eines Körpers an und ermöglicht den Vergleich, wie warm oder kalt er ist."
+        },
+        "ar": {
+          "question": "ماذا تقيس درجة الحرارة؟",
+          "options": {
+            "A": "كمية المادة",
+            "B": "الحالة الحرارية لجسم",
+            "C": "المسافة المقطوعة",
+            "D": "القوة المؤثرة"
+          },
+          "explanation": "توضح درجة الحرارة الحالة الحرارية للجسم وتساعد على معرفة مدى سخونته أو برودته مقارنة بجسم آخر."
+        },
+        "zh-CN": {
+          "question": "温度测量的是什么？",
+          "options": {
+            "A": "物质的数量",
+            "B": "物体的热状态",
+            "C": "经过的距离",
+            "D": "施加的力"
+          },
+          "explanation": "温度表示物体的热状态，并可以用来比较物体的冷热程度。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-010",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel instrument sert à mesurer la température ?",
+          "options": {
+            "A": "Le baromètre",
+            "B": "Le dynamomètre",
+            "C": "Le thermomètre",
+            "D": "Le chronomètre"
+          },
+          "explanation": "Le thermomètre est un instrument conçu pour mesurer la température."
+        },
+        "en": {
+          "question": "Which instrument is used to measure temperature?",
+          "options": {
+            "A": "The barometer",
+            "B": "The dynamometer",
+            "C": "The thermometer",
+            "D": "The stopwatch"
+          },
+          "explanation": "A thermometer is an instrument designed to measure temperature."
+        },
+        "es": {
+          "question": "¿Qué instrumento se utiliza para medir la temperatura?",
+          "options": {
+            "A": "El barómetro",
+            "B": "El dinamómetro",
+            "C": "El termómetro",
+            "D": "El cronómetro"
+          },
+          "explanation": "El termómetro es un instrumento diseñado para medir la temperatura."
+        },
+        "pt": {
+          "question": "Qual instrumento é usado para medir a temperatura?",
+          "options": {
+            "A": "O barômetro",
+            "B": "O dinamômetro",
+            "C": "O termômetro",
+            "D": "O cronômetro"
+          },
+          "explanation": "O termômetro é um instrumento criado para medir a temperatura."
+        },
+        "ht": {
+          "question": "Ki enstriman yo itilize pou mezire tanperati?",
+          "options": {
+            "A": "Baromèt",
+            "B": "Dinamomèt",
+            "C": "Tèmomèt",
+            "D": "Kwonomèt"
+          },
+          "explanation": "Tèmomèt se yon enstriman yo itilize pou mezire tanperati."
+        },
+        "de": {
+          "question": "Welches Instrument wird zur Temperaturmessung verwendet?",
+          "options": {
+            "A": "Das Barometer",
+            "B": "Das Dynamometer",
+            "C": "Das Thermometer",
+            "D": "Die Stoppuhr"
+          },
+          "explanation": "Ein Thermometer ist ein Instrument zur Messung der Temperatur."
+        },
+        "ar": {
+          "question": "ما الأداة المستخدمة لقياس درجة الحرارة؟",
+          "options": {
+            "A": "البارومتر",
+            "B": "الدينامومتر",
+            "C": "مقياس الحرارة",
+            "D": "ساعة الإيقاف"
+          },
+          "explanation": "مقياس الحرارة هو أداة مصممة لقياس درجة الحرارة."
+        },
+        "zh-CN": {
+          "question": "哪种仪器用于测量温度？",
+          "options": {
+            "A": "气压计",
+            "B": "测力计",
+            "C": "温度计",
+            "D": "秒表"
+          },
+          "explanation": "温度计是一种用于测量温度的仪器。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-011",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on la force qui s'oppose au mouvement entre deux surfaces en contact ?",
+          "options": {
+            "A": "La poussée",
+            "B": "La gravité",
+            "C": "La tension",
+            "D": "Le frottement"
+          },
+          "explanation": "La force de frottement s'oppose au mouvement relatif entre des surfaces en contact."
+        },
+        "en": {
+          "question": "What is the force that opposes motion between two surfaces in contact called?",
+          "options": {
+            "A": "Thrust",
+            "B": "Gravity",
+            "C": "Tension",
+            "D": "Friction"
+          },
+          "explanation": "Friction opposes relative motion between surfaces that are in contact."
+        },
+        "es": {
+          "question": "¿Cómo se llama la fuerza que se opone al movimiento entre dos superficies en contacto?",
+          "options": {
+            "A": "El empuje",
+            "B": "La gravedad",
+            "C": "La tensión",
+            "D": "La fricción"
+          },
+          "explanation": "La fuerza de fricción se opone al movimiento relativo entre superficies en contacto."
+        },
+        "pt": {
+          "question": "Como se chama a força que se opõe ao movimento entre duas superfícies em contato?",
+          "options": {
+            "A": "O impulso",
+            "B": "A gravidade",
+            "C": "A tensão",
+            "D": "O atrito"
+          },
+          "explanation": "A força de atrito se opõe ao movimento relativo entre superfícies em contato."
+        },
+        "ht": {
+          "question": "Ki non fòs ki opoze ak mouvman ant de sifas ki an kontak?",
+          "options": {
+            "A": "Pouse",
+            "B": "Gravite",
+            "C": "Tansyon",
+            "D": "Friksyon"
+          },
+          "explanation": "Fòs friksyon opoze ak mouvman ant de sifas ki touche youn ak lòt."
+        },
+        "de": {
+          "question": "Wie heißt die Kraft, die der Bewegung zwischen zwei sich berührenden Oberflächen entgegenwirkt?",
+          "options": {
+            "A": "Schubkraft",
+            "B": "Schwerkraft",
+            "C": "Spannung",
+            "D": "Reibung"
+          },
+          "explanation": "Die Reibungskraft wirkt der relativen Bewegung zwischen sich berührenden Oberflächen entgegen."
+        },
+        "ar": {
+          "question": "ما اسم القوة التي تعارض الحركة بين سطحين متلامسين؟",
+          "options": {
+            "A": "قوة الدفع",
+            "B": "الجاذبية",
+            "C": "قوة الشد",
+            "D": "الاحتكاك"
+          },
+          "explanation": "تعارض قوة الاحتكاك الحركة النسبية بين الأسطح المتلامسة."
+        },
+        "zh-CN": {
+          "question": "两个接触表面之间阻碍运动的力叫什么？",
+          "options": {
+            "A": "推力",
+            "B": "重力",
+            "C": "拉力",
+            "D": "摩擦力"
+          },
+          "explanation": "摩擦力会阻碍相互接触的表面之间的相对运动。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-012",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel est le rôle principal d'une force sur un objet ?",
+          "options": {
+            "A": "Modifier son mouvement ou le déformer",
+            "B": "Changer automatiquement sa composition chimique",
+            "C": "Augmenter toujours sa masse",
+            "D": "Supprimer sa température"
+          },
+          "explanation": "Une force peut modifier le mouvement d'un objet, changer sa vitesse ou sa direction, ou provoquer une déformation."
+        },
+        "en": {
+          "question": "What is the main effect a force can have on an object?",
+          "options": {
+            "A": "Change its motion or deform it",
+            "B": "Automatically change its chemical composition",
+            "C": "Always increase its mass",
+            "D": "Remove its temperature"
+          },
+          "explanation": "A force can change an object's motion, speed, or direction, or cause it to deform."
+        },
+        "es": {
+          "question": "¿Cuál es el efecto principal que una fuerza puede tener sobre un objeto?",
+          "options": {
+            "A": "Modificar su movimiento o deformarlo",
+            "B": "Cambiar automáticamente su composición química",
+            "C": "Aumentar siempre su masa",
+            "D": "Eliminar su temperatura"
+          },
+          "explanation": "Una fuerza puede cambiar el movimiento, la velocidad o la dirección de un objeto, o deformarlo."
+        },
+        "pt": {
+          "question": "Qual é o principal efeito que uma força pode ter sobre um objeto?",
+          "options": {
+            "A": "Alterar seu movimento ou deformá-lo",
+            "B": "Mudar automaticamente sua composição química",
+            "C": "Aumentar sempre sua massa",
+            "D": "Eliminar sua temperatura"
+          },
+          "explanation": "Uma força pode alterar o movimento, a velocidade ou a direção de um objeto, ou provocar sua deformação."
+        },
+        "ht": {
+          "question": "Ki pi gwo efè yon fòs ka genyen sou yon objè?",
+          "options": {
+            "A": "Chanje mouvman li oswa defòme li",
+            "B": "Chanje konpozisyon chimik li otomatikman",
+            "C": "Toujou ogmante mas li",
+            "D": "Retire tanperati li"
+          },
+          "explanation": "Yon fòs ka chanje mouvman, vitès oswa direksyon yon objè, oubyen li ka defòme objè a."
+        },
+        "de": {
+          "question": "Welche Hauptwirkung kann eine Kraft auf einen Körper haben?",
+          "options": {
+            "A": "Seine Bewegung ändern oder ihn verformen",
+            "B": "Automatisch seine chemische Zusammensetzung ändern",
+            "C": "Immer seine Masse erhöhen",
+            "D": "Seine Temperatur beseitigen"
+          },
+          "explanation": "Eine Kraft kann die Bewegung, Geschwindigkeit oder Richtung eines Körpers ändern oder ihn verformen."
+        },
+        "ar": {
+          "question": "ما التأثير الأساسي الذي يمكن أن تحدثه القوة على جسم؟",
+          "options": {
+            "A": "تغيير حركته أو تشويهه",
+            "B": "تغيير تركيبه الكيميائي تلقائيًا",
+            "C": "زيادة كتلته دائمًا",
+            "D": "إزالة درجة حرارته"
+          },
+          "explanation": "يمكن للقوة أن تغير حركة الجسم أو سرعته أو اتجاهه، كما يمكنها أن تسبب تشوهه."
+        },
+        "zh-CN": {
+          "question": "力对物体的主要作用是什么？",
+          "options": {
+            "A": "改变物体的运动状态或使其变形",
+            "B": "自动改变物体的化学成分",
+            "C": "总是增加物体的质量",
+            "D": "消除物体的温度"
+          },
+          "explanation": "力可以改变物体的运动、速度或方向，也可以使物体发生形变。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-013",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est l'unité de mesure de la puissance ?",
+          "options": {
+            "A": "Le joule",
+            "B": "Le watt",
+            "C": "Le newton",
+            "D": "Le kilogramme"
+          },
+          "explanation": "Le watt, symbole W, mesure la puissance, c'est-à-dire le rythme auquel un travail est effectué ou une énergie transférée."
+        },
+        "en": {
+          "question": "What is the unit of power?",
+          "options": {
+            "A": "The joule",
+            "B": "The watt",
+            "C": "The newton",
+            "D": "The kilogram"
+          },
+          "explanation": "The watt, symbol W, measures power, or the rate at which work is done or energy is transferred."
+        },
+        "es": {
+          "question": "¿Cuál es la unidad de medida de la potencia?",
+          "options": {
+            "A": "El julio",
+            "B": "El vatio",
+            "C": "El newton",
+            "D": "El kilogramo"
+          },
+          "explanation": "El vatio, símbolo W, mide la potencia, es decir, la rapidez con la que se realiza un trabajo o se transfiere energía."
+        },
+        "pt": {
+          "question": "Qual é a unidade de medida da potência?",
+          "options": {
+            "A": "O joule",
+            "B": "O watt",
+            "C": "O newton",
+            "D": "O quilograma"
+          },
+          "explanation": "O watt, símbolo W, mede a potência, ou seja, a rapidez com que um trabalho é realizado ou a energia é transferida."
+        },
+        "ht": {
+          "question": "Ki inite ki sèvi pou mezire puisans?",
+          "options": {
+            "A": "Joul",
+            "B": "Watt",
+            "C": "Newton",
+            "D": "Kilogram"
+          },
+          "explanation": "Watt, ki gen senbòl W, mezire puisans, sa vle di vitès yon travay fèt oswa enèji transfere."
+        },
+        "de": {
+          "question": "Was ist die Maßeinheit der Leistung?",
+          "options": {
+            "A": "Das Joule",
+            "B": "Das Watt",
+            "C": "Das Newton",
+            "D": "Das Kilogramm"
+          },
+          "explanation": "Das Watt mit dem Symbol W misst die Leistung, also wie schnell Arbeit verrichtet oder Energie übertragen wird."
+        },
+        "ar": {
+          "question": "ما وحدة قياس القدرة؟",
+          "options": {
+            "A": "الجول",
+            "B": "الواط",
+            "C": "النيوتن",
+            "D": "الكيلوغرام"
+          },
+          "explanation": "الواط، ورمزه W، هو وحدة قياس القدرة، أي معدل إنجاز الشغل أو انتقال الطاقة."
+        },
+        "zh-CN": {
+          "question": "功率的计量单位是什么？",
+          "options": {
+            "A": "焦耳",
+            "B": "瓦特",
+            "C": "牛顿",
+            "D": "千克"
+          },
+          "explanation": "瓦特，符号为 W，用来测量功率，即做功或能量传递的快慢。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-014",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on la quantité de matière contenue dans un objet ?",
+          "options": {
+            "A": "Le volume",
+            "B": "La densité",
+            "C": "La masse",
+            "D": "La pression"
+          },
+          "explanation": "La masse est une grandeur physique qui caractérise la quantité de matière d'un objet."
+        },
+        "en": {
+          "question": "What is the quantity of matter in an object called?",
+          "options": {
+            "A": "Volume",
+            "B": "Density",
+            "C": "Mass",
+            "D": "Pressure"
+          },
+          "explanation": "Mass is a physical quantity that describes the amount of matter in an object."
+        },
+        "es": {
+          "question": "¿Cómo se llama la cantidad de materia que contiene un objeto?",
+          "options": {
+            "A": "El volumen",
+            "B": "La densidad",
+            "C": "La masa",
+            "D": "La presión"
+          },
+          "explanation": "La masa es una magnitud física que caracteriza la cantidad de materia de un objeto."
+        },
+        "pt": {
+          "question": "Como se chama a quantidade de matéria contida em um objeto?",
+          "options": {
+            "A": "O volume",
+            "B": "A densidade",
+            "C": "A massa",
+            "D": "A pressão"
+          },
+          "explanation": "A massa é uma grandeza física que caracteriza a quantidade de matéria de um objeto."
+        },
+        "ht": {
+          "question": "Ki non yo bay kantite matyè ki nan yon objè?",
+          "options": {
+            "A": "Volim",
+            "B": "Dansite",
+            "C": "Mas",
+            "D": "Presyon"
+          },
+          "explanation": "Mas se yon mezi fizik ki montre kantite matyè yon objè genyen."
+        },
+        "de": {
+          "question": "Wie nennt man die Menge an Materie in einem Körper?",
+          "options": {
+            "A": "Volumen",
+            "B": "Dichte",
+            "C": "Masse",
+            "D": "Druck"
+          },
+          "explanation": "Die Masse ist eine physikalische Größe, die die Menge an Materie eines Körpers beschreibt."
+        },
+        "ar": {
+          "question": "ماذا تسمى كمية المادة الموجودة في جسم؟",
+          "options": {
+            "A": "الحجم",
+            "B": "الكثافة",
+            "C": "الكتلة",
+            "D": "الضغط"
+          },
+          "explanation": "الكتلة هي كمية فيزيائية تصف مقدار المادة الموجودة في الجسم."
+        },
+        "zh-CN": {
+          "question": "物体所含物质的多少叫什么？",
+          "options": {
+            "A": "体积",
+            "B": "密度",
+            "C": "质量",
+            "D": "压强"
+          },
+          "explanation": "质量是描述物体所含物质多少的物理量。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-015",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est l'unité de mesure de la pression ?",
+          "options": {
+            "A": "Le joule",
+            "B": "Le watt",
+            "C": "Le mètre",
+            "D": "Le pascal"
+          },
+          "explanation": "Le pascal, symbole Pa, est l'unité de pression dans le Système international."
+        },
+        "en": {
+          "question": "What is the unit of pressure?",
+          "options": {
+            "A": "The joule",
+            "B": "The watt",
+            "C": "The metre",
+            "D": "The pascal"
+          },
+          "explanation": "The pascal, symbol Pa, is the SI unit of pressure."
+        },
+        "es": {
+          "question": "¿Cuál es la unidad de medida de la presión?",
+          "options": {
+            "A": "El julio",
+            "B": "El vatio",
+            "C": "El metro",
+            "D": "El pascal"
+          },
+          "explanation": "El pascal, símbolo Pa, es la unidad de presión del Sistema Internacional."
+        },
+        "pt": {
+          "question": "Qual é a unidade de medida da pressão?",
+          "options": {
+            "A": "O joule",
+            "B": "O watt",
+            "C": "O metro",
+            "D": "O pascal"
+          },
+          "explanation": "O pascal, símbolo Pa, é a unidade de pressão do Sistema Internacional."
+        },
+        "ht": {
+          "question": "Ki inite ki sèvi pou mezire presyon?",
+          "options": {
+            "A": "Joul",
+            "B": "Watt",
+            "C": "Mèt",
+            "D": "Paskal"
+          },
+          "explanation": "Paskal, ki gen senbòl Pa, se inite pou mezire presyon nan Sistèm Entènasyonal la."
+        },
+        "de": {
+          "question": "Was ist die Maßeinheit des Drucks?",
+          "options": {
+            "A": "Das Joule",
+            "B": "Das Watt",
+            "C": "Der Meter",
+            "D": "Das Pascal"
+          },
+          "explanation": "Das Pascal mit dem Symbol Pa ist die SI-Einheit des Drucks."
+        },
+        "ar": {
+          "question": "ما وحدة قياس الضغط؟",
+          "options": {
+            "A": "الجول",
+            "B": "الواط",
+            "C": "المتر",
+            "D": "الباسكال"
+          },
+          "explanation": "الباسكال، ورمزه Pa، هو وحدة قياس الضغط في النظام الدولي."
+        },
+        "zh-CN": {
+          "question": "压强的计量单位是什么？",
+          "options": {
+            "A": "焦耳",
+            "B": "瓦特",
+            "C": "米",
+            "D": "帕斯卡"
+          },
+          "explanation": "帕斯卡，符号为 Pa，是国际单位制中的压强单位。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-016",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Dans quel milieu le son ne peut-il pas se propager ?",
+          "options": {
+            "A": "Le vide",
+            "B": "L'air",
+            "C": "L'eau",
+            "D": "L'acier"
+          },
+          "explanation": "Le son est une onde mécanique qui a besoin d'un milieu matériel pour se propager. Il ne se propage donc pas dans le vide."
+        },
+        "en": {
+          "question": "In which environment can sound not travel?",
+          "options": {
+            "A": "A vacuum",
+            "B": "Air",
+            "C": "Water",
+            "D": "Steel"
+          },
+          "explanation": "Sound is a mechanical wave that needs a material medium to travel, so it cannot propagate through a vacuum."
+        },
+        "es": {
+          "question": "¿En qué medio no puede propagarse el sonido?",
+          "options": {
+            "A": "El vacío",
+            "B": "El aire",
+            "C": "El agua",
+            "D": "El acero"
+          },
+          "explanation": "El sonido es una onda mecánica que necesita un medio material para propagarse, por lo que no puede viajar en el vacío."
+        },
+        "pt": {
+          "question": "Em qual meio o som não pode se propagar?",
+          "options": {
+            "A": "O vácuo",
+            "B": "O ar",
+            "C": "A água",
+            "D": "O aço"
+          },
+          "explanation": "O som é uma onda mecânica que precisa de um meio material para se propagar. Por isso, não se propaga no vácuo."
+        },
+        "ht": {
+          "question": "Nan ki anviwònman son pa ka pwopaje?",
+          "options": {
+            "A": "Vid la",
+            "B": "Lè a",
+            "C": "Dlo a",
+            "D": "Asye a"
+          },
+          "explanation": "Son se yon onn mekanik ki bezwen yon materyèl pou li pwopaje. Se poutèt sa li pa ka pwopaje nan vid la."
+        },
+        "de": {
+          "question": "In welchem Medium kann sich Schall nicht ausbreiten?",
+          "options": {
+            "A": "Im Vakuum",
+            "B": "In Luft",
+            "C": "In Wasser",
+            "D": "In Stahl"
+          },
+          "explanation": "Schall ist eine mechanische Welle und benötigt ein materielles Medium. Deshalb kann er sich nicht im Vakuum ausbreiten."
+        },
+        "ar": {
+          "question": "في أي وسط لا يستطيع الصوت الانتشار؟",
+          "options": {
+            "A": "الفراغ",
+            "B": "الهواء",
+            "C": "الماء",
+            "D": "الفولاذ"
+          },
+          "explanation": "الصوت موجة ميكانيكية تحتاج إلى وسط مادي للانتشار، لذلك لا ينتقل في الفراغ."
+        },
+        "zh-CN": {
+          "question": "声音在哪种环境中无法传播？",
+          "options": {
+            "A": "真空",
+            "B": "空气",
+            "C": "水",
+            "D": "钢铁"
+          },
+          "explanation": "声音是一种机械波，需要介质才能传播，因此无法在真空中传播。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-017",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on le nombre d'oscillations d'une onde par seconde ?",
+          "options": {
+            "A": "L'amplitude",
+            "B": "La fréquence",
+            "C": "La longueur",
+            "D": "La vitesse moyenne"
+          },
+          "explanation": "La fréquence correspond au nombre de cycles ou d'oscillations effectués chaque seconde. Elle se mesure en hertz."
+        },
+        "en": {
+          "question": "What is the number of wave oscillations per second called?",
+          "options": {
+            "A": "Amplitude",
+            "B": "Frequency",
+            "C": "Length",
+            "D": "Average speed"
+          },
+          "explanation": "Frequency is the number of cycles or oscillations occurring each second. It is measured in hertz."
+        },
+        "es": {
+          "question": "¿Cómo se llama el número de oscilaciones de una onda por segundo?",
+          "options": {
+            "A": "La amplitud",
+            "B": "La frecuencia",
+            "C": "La longitud",
+            "D": "La velocidad media"
+          },
+          "explanation": "La frecuencia es el número de ciclos u oscilaciones que ocurren cada segundo. Se mide en hercios."
+        },
+        "pt": {
+          "question": "Como se chama o número de oscilações de uma onda por segundo?",
+          "options": {
+            "A": "A amplitude",
+            "B": "A frequência",
+            "C": "O comprimento",
+            "D": "A velocidade média"
+          },
+          "explanation": "A frequência corresponde ao número de ciclos ou oscilações que ocorrem a cada segundo. É medida em hertz."
+        },
+        "ht": {
+          "question": "Ki non yo bay kantite osilasyon yon onn fè nan yon segonn?",
+          "options": {
+            "A": "Anplitid",
+            "B": "Frekans",
+            "C": "Longè",
+            "D": "Vitès mwayèn"
+          },
+          "explanation": "Frekans se kantite sik oswa osilasyon yon onn fè chak segonn. Yo mezire li an hètz."
+        },
+        "de": {
+          "question": "Wie nennt man die Anzahl der Schwingungen einer Welle pro Sekunde?",
+          "options": {
+            "A": "Amplitude",
+            "B": "Frequenz",
+            "C": "Länge",
+            "D": "Durchschnittsgeschwindigkeit"
+          },
+          "explanation": "Die Frequenz gibt an, wie viele Schwingungen oder Zyklen pro Sekunde stattfinden. Sie wird in Hertz gemessen."
+        },
+        "ar": {
+          "question": "ماذا يسمى عدد اهتزازات الموجة في الثانية؟",
+          "options": {
+            "A": "السعة",
+            "B": "التردد",
+            "C": "الطول",
+            "D": "السرعة المتوسطة"
+          },
+          "explanation": "التردد هو عدد الدورات أو الاهتزازات التي تحدث في كل ثانية، ويقاس بالهرتز."
+        },
+        "zh-CN": {
+          "question": "波每秒振动的次数叫什么？",
+          "options": {
+            "A": "振幅",
+            "B": "频率",
+            "C": "长度",
+            "D": "平均速度"
+          },
+          "explanation": "频率是波每秒完成的周期或振动次数，单位是赫兹。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-018",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Que se passe-t-il lorsqu'un rayon lumineux se réfléchit sur un miroir plan ?",
+          "options": {
+            "A": "Il disparaît",
+            "B": "Il devient du son",
+            "C": "Il repart dans une autre direction",
+            "D": "Il perd toute son énergie"
+          },
+          "explanation": "La réflexion est le changement de direction de la lumière lorsqu'elle rencontre une surface, comme un miroir."
+        },
+        "en": {
+          "question": "What happens when a light ray reflects off a plane mirror?",
+          "options": {
+            "A": "It disappears",
+            "B": "It becomes sound",
+            "C": "It travels in another direction",
+            "D": "It loses all its energy"
+          },
+          "explanation": "Reflection is the change in direction of light when it encounters a surface such as a mirror."
+        },
+        "es": {
+          "question": "¿Qué ocurre cuando un rayo de luz se refleja en un espejo plano?",
+          "options": {
+            "A": "Desaparece",
+            "B": "Se convierte en sonido",
+            "C": "Cambia de dirección",
+            "D": "Pierde toda su energía"
+          },
+          "explanation": "La reflexión es el cambio de dirección de la luz cuando encuentra una superficie, como un espejo."
+        },
+        "pt": {
+          "question": "O que acontece quando um raio de luz é refletido em um espelho plano?",
+          "options": {
+            "A": "Ele desaparece",
+            "B": "Transforma-se em som",
+            "C": "Segue em outra direção",
+            "D": "Perde toda a sua energia"
+          },
+          "explanation": "A reflexão é a mudança de direção da luz quando ela encontra uma superfície, como um espelho."
+        },
+        "ht": {
+          "question": "Kisa k rive lè yon reyon limyè reflete sou yon glas plat?",
+          "options": {
+            "A": "Li disparèt",
+            "B": "Li tounen son",
+            "C": "Li pran yon lòt direksyon",
+            "D": "Li pèdi tout enèji li"
+          },
+          "explanation": "Refleksyon se chanjman direksyon limyè lè li rankontre yon sifas tankou yon glas."
+        },
+        "de": {
+          "question": "Was geschieht, wenn ein Lichtstrahl an einem ebenen Spiegel reflektiert wird?",
+          "options": {
+            "A": "Er verschwindet",
+            "B": "Er wird zu Schall",
+            "C": "Er bewegt sich in eine andere Richtung",
+            "D": "Er verliert seine gesamte Energie"
+          },
+          "explanation": "Reflexion ist die Richtungsänderung des Lichts, wenn es auf eine Oberfläche wie einen Spiegel trifft."
+        },
+        "ar": {
+          "question": "ماذا يحدث عندما ينعكس شعاع ضوئي على مرآة مستوية؟",
+          "options": {
+            "A": "يختفي",
+            "B": "يتحول إلى صوت",
+            "C": "يتجه في اتجاه آخر",
+            "D": "يفقد كل طاقته"
+          },
+          "explanation": "الانعكاس هو تغير اتجاه الضوء عندما يصطدم بسطح مثل المرآة."
+        },
+        "zh-CN": {
+          "question": "光线在平面镜上反射时会发生什么？",
+          "options": {
+            "A": "它会消失",
+            "B": "它会变成声音",
+            "C": "它会改变传播方向",
+            "D": "它会失去全部能量"
+          },
+          "explanation": "反射是光遇到镜子等表面时传播方向发生改变的现象。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-019",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel phénomène explique qu'un crayon semble plié lorsqu'il est plongé dans l'eau ?",
+          "options": {
+            "A": "La réflexion",
+            "B": "La diffraction",
+            "C": "L'absorption",
+            "D": "La réfraction"
+          },
+          "explanation": "La réfraction est le changement de direction de la lumière lorsqu'elle passe d'un milieu transparent à un autre."
+        },
+        "en": {
+          "question": "Which phenomenon explains why a pencil appears bent when placed in water?",
+          "options": {
+            "A": "Reflection",
+            "B": "Diffraction",
+            "C": "Absorption",
+            "D": "Refraction"
+          },
+          "explanation": "Refraction is the change in direction of light as it passes from one transparent medium to another."
+        },
+        "es": {
+          "question": "¿Qué fenómeno explica que un lápiz parezca doblado al introducirlo en el agua?",
+          "options": {
+            "A": "La reflexión",
+            "B": "La difracción",
+            "C": "La absorción",
+            "D": "La refracción"
+          },
+          "explanation": "La refracción es el cambio de dirección de la luz cuando pasa de un medio transparente a otro."
+        },
+        "pt": {
+          "question": "Qual fenômeno explica por que um lápis parece dobrado quando é colocado na água?",
+          "options": {
+            "A": "A reflexão",
+            "B": "A difração",
+            "C": "A absorção",
+            "D": "A refração"
+          },
+          "explanation": "A refração é a mudança de direção da luz ao passar de um meio transparente para outro."
+        },
+        "ht": {
+          "question": "Ki fenomèn ki fè yon kreyon sanble pliye lè ou mete l nan dlo?",
+          "options": {
+            "A": "Refleksyon",
+            "B": "Difraksyon",
+            "C": "Absòpsyon",
+            "D": "Refraksyon"
+          },
+          "explanation": "Refraksyon se chanjman direksyon limyè lè li pase soti nan yon materyèl transparan pou antre nan yon lòt."
+        },
+        "de": {
+          "question": "Welches Phänomen erklärt, warum ein Bleistift im Wasser geknickt aussieht?",
+          "options": {
+            "A": "Reflexion",
+            "B": "Beugung",
+            "C": "Absorption",
+            "D": "Brechung"
+          },
+          "explanation": "Brechung ist die Richtungsänderung des Lichts beim Übergang von einem transparenten Medium in ein anderes."
+        },
+        "ar": {
+          "question": "ما الظاهرة التي تفسر ظهور القلم وكأنه منحني عند وضعه في الماء؟",
+          "options": {
+            "A": "الانعكاس",
+            "B": "الحيود",
+            "C": "الامتصاص",
+            "D": "الانكسار"
+          },
+          "explanation": "الانكسار هو تغير اتجاه الضوء عند انتقاله من وسط شفاف إلى وسط شفاف آخر."
+        },
+        "zh-CN": {
+          "question": "铅笔插入水中时看起来弯曲，这种现象叫什么？",
+          "options": {
+            "A": "反射",
+            "B": "衍射",
+            "C": "吸收",
+            "D": "折射"
+          },
+          "explanation": "折射是光从一种透明介质进入另一种透明介质时传播方向发生改变的现象。"
+        }
+      }
+    },
+    {
+      "id": "SCI-002-020",
+      "categoryId": "science",
+      "seriesId": "SCI-002",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on la tendance d'un objet à conserver son état de repos ou de mouvement rectiligne uniforme ?",
+          "options": {
+            "A": "L'inertie",
+            "B": "La pression",
+            "C": "La réfraction",
+            "D": "La conductivité"
+          },
+          "explanation": "L'inertie est la propriété d'un corps qui tend à conserver son état de repos ou de mouvement rectiligne uniforme lorsqu'aucune force résultante ne le modifie."
+        },
+        "en": {
+          "question": "What is the tendency of an object to maintain its state of rest or uniform straight-line motion called?",
+          "options": {
+            "A": "Inertia",
+            "B": "Pressure",
+            "C": "Refraction",
+            "D": "Conductivity"
+          },
+          "explanation": "Inertia is the property of an object that makes it tend to maintain its state of rest or uniform straight-line motion unless acted upon by a net force."
+        },
+        "es": {
+          "question": "¿Cómo se llama la tendencia de un objeto a mantener su estado de reposo o movimiento rectilíneo uniforme?",
+          "options": {
+            "A": "La inercia",
+            "B": "La presión",
+            "C": "La refracción",
+            "D": "La conductividad"
+          },
+          "explanation": "La inercia es la propiedad de un cuerpo que tiende a conservar su estado de reposo o de movimiento rectilíneo uniforme si ninguna fuerza resultante lo modifica."
+        },
+        "pt": {
+          "question": "Como se chama a tendência de um objeto de manter seu estado de repouso ou movimento retilíneo uniforme?",
+          "options": {
+            "A": "A inércia",
+            "B": "A pressão",
+            "C": "A refração",
+            "D": "A condutividade"
+          },
+          "explanation": "A inércia é a propriedade de um corpo que tende a manter seu estado de repouso ou movimento retilíneo uniforme quando nenhuma força resultante o altera."
+        },
+        "ht": {
+          "question": "Ki non yo bay tandans yon objè genyen pou l kenbe eta repo li oswa mouvman dwat ak vitès konstan li?",
+          "options": {
+            "A": "Inèsi",
+            "B": "Presyon",
+            "C": "Refraksyon",
+            "D": "Konduktivite"
+          },
+          "explanation": "Inèsi se pwopriyete yon kò genyen ki fè li gen tandans kenbe eta repo li oswa mouvman dwat ak vitès konstan li, sof si yon fòs rezilta chanje eta sa a."
+        },
+        "de": {
+          "question": "Wie nennt man die Tendenz eines Körpers, seinen Ruhezustand oder seine gleichförmige geradlinige Bewegung beizubehalten?",
+          "options": {
+            "A": "Trägheit",
+            "B": "Druck",
+            "C": "Brechung",
+            "D": "Leitfähigkeit"
+          },
+          "explanation": "Trägheit ist die Eigenschaft eines Körpers, seinen Ruhezustand oder seine gleichförmige geradlinige Bewegung beizubehalten, solange keine resultierende Kraft ihn verändert."
+        },
+        "ar": {
+          "question": "ماذا تسمى خاصية الجسم التي تجعله يميل إلى المحافظة على حالة السكون أو الحركة المستقيمة المنتظمة؟",
+          "options": {
+            "A": "القصور الذاتي",
+            "B": "الضغط",
+            "C": "الانكسار",
+            "D": "التوصيلية"
+          },
+          "explanation": "القصور الذاتي هو خاصية الجسم التي تجعله يميل إلى المحافظة على سكونه أو حركته المستقيمة المنتظمة ما لم تؤثر فيه قوة محصلة تغير حالته."
+        },
+        "zh-CN": {
+          "question": "物体保持静止或匀速直线运动状态的倾向叫什么？",
+          "options": {
+            "A": "惯性",
+            "B": "压强",
+            "C": "折射",
+            "D": "导电性"
+          },
+          "explanation": "惯性是物体保持静止或匀速直线运动状态的性质，除非受到合力作用而改变状态。"
+        }
+      }
+    }
+  ]
+}
