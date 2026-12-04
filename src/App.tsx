@@ -468,6 +468,17 @@ export default function App() {
 
             <h2>{currentText.question}</h2>
 
+            {(current.categoryId === "people" ||
+              current.categoryId === "flags") &&
+              current.imageUrl && (
+                <img
+                  src={current.imageUrl}
+                  alt={current.imageAlt ?? ""}
+                  className="question-image"
+                  loading="lazy"
+                />
+              )}
+
             <div className="answers">
               {Object.entries(currentText.options).map(([id, value]) => (
                 <button
@@ -660,5 +671,5 @@ export default function App() {
       </footer>
     </div>
   );
-                            }
-  
+  }
+    
