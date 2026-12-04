@@ -1,0 +1,1766 @@
+{
+  "seriesId": "ART-009",
+  "categoryId": "arts",
+  "questions": [
+    {
+      "id": "ART-009-001",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Dans quelle ville se trouve le musée du Louvre ?",
+          "options": {
+            "A": "Rome",
+            "B": "Paris",
+            "C": "Madrid",
+            "D": "Londres"
+          },
+          "explanation": "Le musée du Louvre est situé à Paris, en France. Il est l'un des musées les plus visités au monde."
+        },
+        "en": {
+          "question": "In which city is the Louvre Museum located?",
+          "options": {
+            "A": "Rome",
+            "B": "Paris",
+            "C": "Madrid",
+            "D": "London"
+          },
+          "explanation": "The Louvre Museum is located in Paris, France. It is one of the most visited museums in the world."
+        },
+        "es": {
+          "question": "¿En qué ciudad se encuentra el Museo del Louvre?",
+          "options": {
+            "A": "Roma",
+            "B": "París",
+            "C": "Madrid",
+            "D": "Londres"
+          },
+          "explanation": "El Museo del Louvre se encuentra en París, Francia. Es uno de los museos más visitados del mundo."
+        },
+        "pt": {
+          "question": "Em que cidade fica o Museu do Louvre?",
+          "options": {
+            "A": "Roma",
+            "B": "Paris",
+            "C": "Madri",
+            "D": "Londres"
+          },
+          "explanation": "O Museu do Louvre fica em Paris, na França. É um dos museus mais visitados do mundo."
+        },
+        "ht": {
+          "question": "Nan ki vil Mize Louvre la ye?",
+          "options": {
+            "A": "Wòm",
+            "B": "Pari",
+            "C": "Madrid",
+            "D": "Lonn"
+          },
+          "explanation": "Mize Louvre la sitiye nan Pari, an Frans. Se youn nan mize ki resevwa plis vizitè nan mond lan."
+        },
+        "de": {
+          "question": "In welcher Stadt befindet sich das Louvre-Museum?",
+          "options": {
+            "A": "Rom",
+            "B": "Paris",
+            "C": "Madrid",
+            "D": "London"
+          },
+          "explanation": "Das Louvre-Museum befindet sich in Paris, Frankreich. Es ist eines der meistbesuchten Museen der Welt."
+        },
+        "ar": {
+          "question": "في أي مدينة يقع متحف اللوفر؟",
+          "options": {
+            "A": "روما",
+            "B": "باريس",
+            "C": "مدريد",
+            "D": "لندن"
+          },
+          "explanation": "يقع متحف اللوفر في باريس بفرنسا، وهو من أكثر المتاحف زيارة في العالم."
+        },
+        "zh-CN": {
+          "question": "卢浮宫博物馆位于哪座城市？",
+          "options": {
+            "A": "罗马",
+            "B": "巴黎",
+            "C": "马德里",
+            "D": "伦敦"
+          },
+          "explanation": "卢浮宫博物馆位于法国巴黎，是世界上参观人数最多的博物馆之一。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-002",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel célèbre tableau de Léonard de Vinci est conservé au Louvre ?",
+          "options": {
+            "A": "La Nuit étoilée",
+            "B": "Guernica",
+            "C": "La Joconde",
+            "D": "Les Nymphéas"
+          },
+          "explanation": "La Joconde, également appelée Mona Lisa, est l'une des œuvres les plus célèbres du musée du Louvre."
+        },
+        "en": {
+          "question": "Which famous painting by Leonardo da Vinci is kept at the Louvre?",
+          "options": {
+            "A": "The Starry Night",
+            "B": "Guernica",
+            "C": "Mona Lisa",
+            "D": "Water Lilies"
+          },
+          "explanation": "The Mona Lisa is one of the most famous works displayed at the Louvre."
+        },
+        "es": {
+          "question": "¿Qué famoso cuadro de Leonardo da Vinci se conserva en el Louvre?",
+          "options": {
+            "A": "La noche estrellada",
+            "B": "Guernica",
+            "C": "La Mona Lisa",
+            "D": "Los nenúfares"
+          },
+          "explanation": "La Mona Lisa es una de las obras más famosas expuestas en el Louvre."
+        },
+        "pt": {
+          "question": "Qual famosa pintura de Leonardo da Vinci está no Louvre?",
+          "options": {
+            "A": "A Noite Estrelada",
+            "B": "Guernica",
+            "C": "Mona Lisa",
+            "D": "Nenúfares"
+          },
+          "explanation": "A Mona Lisa é uma das obras mais famosas expostas no Louvre."
+        },
+        "ht": {
+          "question": "Ki tablo Leonardo da Vinci ki pi popilè ki konsève nan Louvre?",
+          "options": {
+            "A": "Nwit zetwal yo",
+            "B": "Guernica",
+            "C": "Mona Lisa",
+            "D": "Nénufar yo"
+          },
+          "explanation": "Mona Lisa se youn nan zèv ki pi popilè nan Mize Louvre."
+        },
+        "de": {
+          "question": "Welches berühmte Gemälde von Leonardo da Vinci befindet sich im Louvre?",
+          "options": {
+            "A": "Die Sternennacht",
+            "B": "Guernica",
+            "C": "Mona Lisa",
+            "D": "Die Seerosen"
+          },
+          "explanation": "Die Mona Lisa ist eines der berühmtesten Werke im Louvre."
+        },
+        "ar": {
+          "question": "أي لوحة شهيرة لليوناردو دافنشي محفوظة في متحف اللوفر؟",
+          "options": {
+            "A": "ليلة النجوم",
+            "B": "غيرنيكا",
+            "C": "الموناليزا",
+            "D": "زنابق الماء"
+          },
+          "explanation": "الموناليزا من أشهر الأعمال الفنية المعروضة في متحف اللوفر."
+        },
+        "zh-CN": {
+          "question": "达·芬奇的哪幅著名画作收藏于卢浮宫？",
+          "options": {
+            "A": "星月夜",
+            "B": "格尔尼卡",
+            "C": "蒙娜丽莎",
+            "D": "睡莲"
+          },
+          "explanation": "《蒙娜丽莎》是卢浮宫收藏的最著名作品之一。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-003",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Dans quel musée peut-on admirer la célèbre pierre de Rosette ?",
+          "options": {
+            "A": "British Museum",
+            "B": "Musée d'Orsay",
+            "C": "Musée du Prado",
+            "D": "Musée du Vatican"
+          },
+          "explanation": "La pierre de Rosette est conservée au British Museum de Londres. Elle a joué un rôle essentiel dans le déchiffrement des hiéroglyphes."
+        },
+        "en": {
+          "question": "In which museum can visitors see the famous Rosetta Stone?",
+          "options": {
+            "A": "British Museum",
+            "B": "Musée d'Orsay",
+            "C": "Prado Museum",
+            "D": "Vatican Museums"
+          },
+          "explanation": "The Rosetta Stone is kept at the British Museum in London. It played a key role in deciphering Egyptian hieroglyphs."
+        },
+        "es": {
+          "question": "¿En qué museo se puede admirar la famosa Piedra de Rosetta?",
+          "options": {
+            "A": "Museo Británico",
+            "B": "Museo de Orsay",
+            "C": "Museo del Prado",
+            "D": "Museos Vaticanos"
+          },
+          "explanation": "La Piedra de Rosetta se conserva en el Museo Británico de Londres. Fue fundamental para descifrar los jeroglíficos egipcios."
+        },
+        "pt": {
+          "question": "Em qual museu é possível admirar a famosa Pedra de Roseta?",
+          "options": {
+            "A": "Museu Britânico",
+            "B": "Museu de Orsay",
+            "C": "Museu do Prado",
+            "D": "Museus do Vaticano"
+          },
+          "explanation": "A Pedra de Roseta está no Museu Britânico, em Londres. Ela foi essencial para decifrar os hieróglifos egípcios."
+        },
+        "ht": {
+          "question": "Nan ki mize moun ka admire pi popilè Wòch Rosèt la?",
+          "options": {
+            "A": "British Museum",
+            "B": "Mize Orsay",
+            "C": "Mize Prado",
+            "D": "Mize Vatikan"
+          },
+          "explanation": "Wòch Rosèt la konsève nan British Museum nan Lond. Li te ede anpil nan dechifre yeroglif peyi Lejip yo."
+        },
+        "de": {
+          "question": "In welchem Museum kann man den berühmten Stein von Rosetta bewundern?",
+          "options": {
+            "A": "British Museum",
+            "B": "Musée d'Orsay",
+            "C": "Prado-Museum",
+            "D": "Vatikanische Museen"
+          },
+          "explanation": "Der Stein von Rosetta wird im British Museum in London aufbewahrt. Er war entscheidend für die Entzifferung der ägyptischen Hieroglyphen."
+        },
+        "ar": {
+          "question": "في أي متحف يمكن مشاهدة حجر رشيد الشهير؟",
+          "options": {
+            "A": "المتحف البريطاني",
+            "B": "متحف أورسيه",
+            "C": "متحف برادو",
+            "D": "متاحف الفاتيكان"
+          },
+          "explanation": "يُحفظ حجر رشيد في المتحف البريطاني بلندن، وقد ساعد بشكل أساسي في فك رموز الكتابة الهيروغليفية المصرية."
+        },
+        "zh-CN": {
+          "question": "在哪座博物馆可以欣赏著名的罗塞塔石碑？",
+          "options": {
+            "A": "大英博物馆",
+            "B": "奥赛博物馆",
+            "C": "普拉多博物馆",
+            "D": "梵蒂冈博物馆"
+          },
+          "explanation": "罗塞塔石碑收藏于伦敦的大英博物馆。它在破解古埃及象形文字方面发挥了关键作用。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-004",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Dans quelle ville se trouve le musée du Prado ?",
+          "options": {
+            "A": "Lisbonne",
+            "B": "Athènes",
+            "C": "Vienne",
+            "D": "Madrid"
+          },
+          "explanation": "Le musée du Prado se trouve à Madrid, en Espagne. Il possède une importante collection de peintures européennes."
+        },
+        "en": {
+          "question": "In which city is the Prado Museum located?",
+          "options": {
+            "A": "Lisbon",
+            "B": "Athens",
+            "C": "Vienna",
+            "D": "Madrid"
+          },
+          "explanation": "The Prado Museum is in Madrid, Spain. It has an important collection of European paintings."
+        },
+        "es": {
+          "question": "¿En qué ciudad se encuentra el Museo del Prado?",
+          "options": {
+            "A": "Lisboa",
+            "B": "Atenas",
+            "C": "Viena",
+            "D": "Madrid"
+          },
+          "explanation": "El Museo del Prado está en Madrid, España. Posee una importante colección de pintura europea."
+        },
+        "pt": {
+          "question": "Em que cidade fica o Museu do Prado?",
+          "options": {
+            "A": "Lisboa",
+            "B": "Atenas",
+            "C": "Viena",
+            "D": "Madri"
+          },
+          "explanation": "O Museu do Prado fica em Madri, na Espanha. Possui uma importante coleção de pinturas europeias."
+        },
+        "ht": {
+          "question": "Nan ki vil Mize Prado a ye?",
+          "options": {
+            "A": "Lisbon",
+            "B": "Atèn",
+            "C": "Vyèn",
+            "D": "Madrid"
+          },
+          "explanation": "Mize Prado a sitiye nan Madrid, ann Espay. Li gen yon gwo koleksyon penti Ewopeyen."
+        },
+        "de": {
+          "question": "In welcher Stadt befindet sich das Prado-Museum?",
+          "options": {
+            "A": "Lissabon",
+            "B": "Athen",
+            "C": "Wien",
+            "D": "Madrid"
+          },
+          "explanation": "Das Prado-Museum befindet sich in Madrid, Spanien. Es besitzt eine bedeutende Sammlung europäischer Gemälde."
+        },
+        "ar": {
+          "question": "في أي مدينة يقع متحف برادو؟",
+          "options": {
+            "A": "لشبونة",
+            "B": "أثينا",
+            "C": "فيينا",
+            "D": "مدريد"
+          },
+          "explanation": "يقع متحف برادو في مدريد بإسبانيا، ويضم مجموعة مهمة من اللوحات الأوروبية."
+        },
+        "zh-CN": {
+          "question": "普拉多博物馆位于哪座城市？",
+          "options": {
+            "A": "里斯本",
+            "B": "雅典",
+            "C": "维也纳",
+            "D": "马德里"
+          },
+          "explanation": "普拉多博物馆位于西班牙马德里，收藏了大量重要的欧洲绘画作品。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-005",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel musée parisien est particulièrement connu pour ses collections d'art impressionniste ?",
+          "options": {
+            "A": "Musée Rodin",
+            "B": "Musée d'Orsay",
+            "C": "Musée Guimet",
+            "D": "Musée de l'Armée"
+          },
+          "explanation": "Le musée d'Orsay abrite une remarquable collection d'œuvres impressionnistes et postimpressionnistes."
+        },
+        "en": {
+          "question": "Which Paris museum is especially known for its Impressionist art collection?",
+          "options": {
+            "A": "Rodin Museum",
+            "B": "Musée d'Orsay",
+            "C": "Guimet Museum",
+            "D": "Army Museum"
+          },
+          "explanation": "The Musée d'Orsay houses a remarkable collection of Impressionist and Post-Impressionist works."
+        },
+        "es": {
+          "question": "¿Qué museo de París es especialmente conocido por su colección de arte impresionista?",
+          "options": {
+            "A": "Museo Rodin",
+            "B": "Museo de Orsay",
+            "C": "Museo Guimet",
+            "D": "Museo del Ejército"
+          },
+          "explanation": "El Museo de Orsay alberga una destacada colección de obras impresionistas y postimpresionistas."
+        },
+        "pt": {
+          "question": "Qual museu de Paris é especialmente conhecido por sua coleção de arte impressionista?",
+          "options": {
+            "A": "Museu Rodin",
+            "B": "Museu de Orsay",
+            "C": "Museu Guimet",
+            "D": "Museu do Exército"
+          },
+          "explanation": "O Museu de Orsay abriga uma importante coleção de obras impressionistas e pós-impressionistas."
+        },
+        "ht": {
+          "question": "Ki mize nan Pari ki pi popilè pou koleksyon atizay enpresyonis li?",
+          "options": {
+            "A": "Mize Rodin",
+            "B": "Mize Orsay",
+            "C": "Mize Guimet",
+            "D": "Mize Lame"
+          },
+          "explanation": "Mize Orsay genyen yon bèl koleksyon zèv enpresyonis ak pòs-enpresyonis."
+        },
+        "de": {
+          "question": "Welches Pariser Museum ist besonders für seine impressionistische Kunstsammlung bekannt?",
+          "options": {
+            "A": "Musée Rodin",
+            "B": "Musée d'Orsay",
+            "C": "Musée Guimet",
+            "D": "Armeemuseum"
+          },
+          "explanation": "Das Musée d'Orsay beherbergt eine bemerkenswerte Sammlung impressionistischer und postimpressionistischer Werke."
+        },
+        "ar": {
+          "question": "أي متحف في باريس يشتهر بشكل خاص بمجموعته من الفن الانطباعي؟",
+          "options": {
+            "A": "متحف رودان",
+            "B": "متحف أورسيه",
+            "C": "متحف غيميه",
+            "D": "متحف الجيش"
+          },
+          "explanation": "يضم متحف أورسيه مجموعة بارزة من الأعمال الانطباعية وما بعد الانطباعية."
+        },
+        "zh-CN": {
+          "question": "巴黎哪座博物馆尤其以印象派艺术收藏闻名？",
+          "options": {
+            "A": "罗丹博物馆",
+            "B": "奥赛博物馆",
+            "C": "吉美博物馆",
+            "D": "陆军博物馆"
+          },
+          "explanation": "奥赛博物馆收藏了大量重要的印象派和后印象派作品。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-006",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel musée abrite le célèbre plafond peint par Michel-Ange dans la chapelle Sixtine ?",
+          "options": {
+            "A": "Le Louvre",
+            "B": "Le British Museum",
+            "C": "Les musées du Vatican",
+            "D": "Le musée du Prado"
+          },
+          "explanation": "La chapelle Sixtine fait partie du complexe des musées du Vatican, à Rome. Son plafond a été peint par Michel-Ange."
+        },
+        "en": {
+          "question": "Which museum complex includes the famous ceiling painted by Michelangelo in the Sistine Chapel?",
+          "options": {
+            "A": "The Louvre",
+            "B": "The British Museum",
+            "C": "The Vatican Museums",
+            "D": "The Prado Museum"
+          },
+          "explanation": "The Sistine Chapel is part of the Vatican Museums complex in Rome. Its ceiling was painted by Michelangelo."
+        },
+        "es": {
+          "question": "¿Qué complejo museístico incluye el famoso techo pintado por Miguel Ángel en la Capilla Sixtina?",
+          "options": {
+            "A": "El Louvre",
+            "B": "El Museo Británico",
+            "C": "Los Museos Vaticanos",
+            "D": "El Museo del Prado"
+          },
+          "explanation": "La Capilla Sixtina forma parte de los Museos Vaticanos, en Roma. Su techo fue pintado por Miguel Ángel."
+        },
+        "pt": {
+          "question": "Qual complexo de museus inclui o famoso teto pintado por Michelangelo na Capela Sistina?",
+          "options": {
+            "A": "O Louvre",
+            "B": "O Museu Britânico",
+            "C": "Os Museus do Vaticano",
+            "D": "O Museu do Prado"
+          },
+          "explanation": "A Capela Sistina faz parte do complexo dos Museus do Vaticano, em Roma. Seu teto foi pintado por Michelangelo."
+        },
+        "ht": {
+          "question": "Ki konplèks mize ki gen plafon pi popilè Michelangelo te pentire nan Chapèl Sistin nan?",
+          "options": {
+            "A": "Louvre",
+            "B": "British Museum",
+            "C": "Mize Vatikan yo",
+            "D": "Mize Prado"
+          },
+          "explanation": "Chapèl Sistin nan fè pati konplèks Mize Vatikan yo nan Wòm. Michelangelo te pentire plafon li."
+        },
+        "de": {
+          "question": "Zu welchem Museumskomplex gehört die berühmte, von Michelangelo bemalte Decke der Sixtinischen Kapelle?",
+          "options": {
+            "A": "Zum Louvre",
+            "B": "Zum British Museum",
+            "C": "Zu den Vatikanischen Museen",
+            "D": "Zum Prado-Museum"
+          },
+          "explanation": "Die Sixtinische Kapelle gehört zum Komplex der Vatikanischen Museen in Rom. Ihre Decke wurde von Michelangelo bemalt."
+        },
+        "ar": {
+          "question": "أي مجمع متاحف يضم السقف الشهير الذي رسمه مايكل أنجلو في كنيسة سيستينا؟",
+          "options": {
+            "A": "متحف اللوفر",
+            "B": "المتحف البريطاني",
+            "C": "متاحف الفاتيكان",
+            "D": "متحف برادو"
+          },
+          "explanation": "تقع كنيسة سيستينا ضمن مجمع متاحف الفاتيكان في روما، وقد رسم مايكل أنجلو سقفها."
+        },
+        "zh-CN": {
+          "question": "哪个博物馆群包含西斯廷礼拜堂中由米开朗基罗绘制的著名天花板？",
+          "options": {
+            "A": "卢浮宫",
+            "B": "大英博物馆",
+            "C": "梵蒂冈博物馆",
+            "D": "普拉多博物馆"
+          },
+          "explanation": "西斯廷礼拜堂属于罗马梵蒂冈博物馆群，其天花板由米开朗基罗绘制。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-007",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel musée new-yorkais est célèbre pour sa collection d'art moderne ?",
+          "options": {
+            "A": "Museum of Modern Art (MoMA)",
+            "B": "Musée du Louvre",
+            "C": "Musée du Prado",
+            "D": "Musée d'Orsay"
+          },
+          "explanation": "Le MoMA, situé à New York, est une institution majeure consacrée à l'art moderne et contemporain."
+        },
+        "en": {
+          "question": "Which New York museum is famous for its modern art collection?",
+          "options": {
+            "A": "Museum of Modern Art (MoMA)",
+            "B": "Louvre Museum",
+            "C": "Prado Museum",
+            "D": "Musée d'Orsay"
+          },
+          "explanation": "The MoMA in New York is a major institution devoted to modern and contemporary art."
+        },
+        "es": {
+          "question": "¿Qué museo de Nueva York es famoso por su colección de arte moderno?",
+          "options": {
+            "A": "Museo de Arte Moderno (MoMA)",
+            "B": "Museo del Louvre",
+            "C": "Museo del Prado",
+            "D": "Museo de Orsay"
+          },
+          "explanation": "El MoMA de Nueva York es una institución importante dedicada al arte moderno y contemporáneo."
+        },
+        "pt": {
+          "question": "Qual museu de Nova York é famoso por sua coleção de arte moderna?",
+          "options": {
+            "A": "Museu de Arte Moderna (MoMA)",
+            "B": "Museu do Louvre",
+            "C": "Museu do Prado",
+            "D": "Museu de Orsay"
+          },
+          "explanation": "O MoMA, em Nova York, é uma instituição importante dedicada à arte moderna e contemporânea."
+        },
+        "ht": {
+          "question": "Ki mize nan Nouyòk ki popilè pou koleksyon atizay modèn li?",
+          "options": {
+            "A": "Mize Atizay Modèn (MoMA)",
+            "B": "Mize Louvre",
+            "C": "Mize Prado",
+            "D": "Mize Orsay"
+          },
+          "explanation": "MoMA nan Nouyòk se yon gwo enstitisyon ki konsakre ak atizay modèn ak kontanporen."
+        },
+        "de": {
+          "question": "Welches New Yorker Museum ist für seine Sammlung moderner Kunst bekannt?",
+          "options": {
+            "A": "Museum of Modern Art (MoMA)",
+            "B": "Louvre",
+            "C": "Prado-Museum",
+            "D": "Musée d'Orsay"
+          },
+          "explanation": "Das MoMA in New York ist eine bedeutende Institution für moderne und zeitgenössische Kunst."
+        },
+        "ar": {
+          "question": "أي متحف في نيويورك يشتهر بمجموعته من الفن الحديث؟",
+          "options": {
+            "A": "متحف الفن الحديث (موما)",
+            "B": "متحف اللوفر",
+            "C": "متحف برادو",
+            "D": "متحف أورسيه"
+          },
+          "explanation": "يُعد متحف موما في نيويورك مؤسسة بارزة مخصصة للفن الحديث والمعاصر."
+        },
+        "zh-CN": {
+          "question": "纽约哪座博物馆以现代艺术收藏而闻名？",
+          "options": {
+            "A": "现代艺术博物馆（MoMA）",
+            "B": "卢浮宫",
+            "C": "普拉多博物馆",
+            "D": "奥赛博物馆"
+          },
+          "explanation": "纽约现代艺术博物馆是专注于现代艺术和当代艺术的重要机构。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-008",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Dans quel pays se trouve le musée de l'Ermitage ?",
+          "options": {
+            "A": "Italie",
+            "B": "Japon",
+            "C": "Égypte",
+            "D": "Russie"
+          },
+          "explanation": "Le musée de l'Ermitage se trouve à Saint-Pétersbourg, en Russie. Il possède de vastes collections d'art et d'histoire."
+        },
+        "en": {
+          "question": "In which country is the Hermitage Museum located?",
+          "options": {
+            "A": "Italy",
+            "B": "Japan",
+            "C": "Egypt",
+            "D": "Russia"
+          },
+          "explanation": "The Hermitage Museum is in Saint Petersburg, Russia. It has extensive art and historical collections."
+        },
+        "es": {
+          "question": "¿En qué país se encuentra el Museo del Hermitage?",
+          "options": {
+            "A": "Italia",
+            "B": "Japón",
+            "C": "Egipto",
+            "D": "Rusia"
+          },
+          "explanation": "El Museo del Hermitage está en San Petersburgo, Rusia. Posee amplias colecciones de arte e historia."
+        },
+        "pt": {
+          "question": "Em que país fica o Museu Hermitage?",
+          "options": {
+            "A": "Itália",
+            "B": "Japão",
+            "C": "Egito",
+            "D": "Rússia"
+          },
+          "explanation": "O Museu Hermitage fica em São Petersburgo, na Rússia. Possui vastas coleções de arte e história."
+        },
+        "ht": {
+          "question": "Nan ki peyi Mize Ermitaj la ye?",
+          "options": {
+            "A": "Itali",
+            "B": "Japon",
+            "C": "Ejip",
+            "D": "Larisi"
+          },
+          "explanation": "Mize Ermitaj la sitiye nan Sen-Pyèbèg, nan Larisi. Li gen anpil koleksyon atizay ak istwa."
+        },
+        "de": {
+          "question": "In welchem Land befindet sich das Eremitage-Museum?",
+          "options": {
+            "A": "Italien",
+            "B": "Japan",
+            "C": "Ägypten",
+            "D": "Russland"
+          },
+          "explanation": "Das Eremitage-Museum befindet sich in Sankt Petersburg, Russland. Es besitzt umfangreiche Kunst- und Geschichtssammlungen."
+        },
+        "ar": {
+          "question": "في أي دولة يقع متحف الإرميتاج؟",
+          "options": {
+            "A": "إيطاليا",
+            "B": "اليابان",
+            "C": "مصر",
+            "D": "روسيا"
+          },
+          "explanation": "يقع متحف الإرميتاج في سانت بطرسبرغ بروسيا، ويضم مجموعات واسعة من الفن والتاريخ."
+        },
+        "zh-CN": {
+          "question": "冬宫博物馆位于哪个国家？",
+          "options": {
+            "A": "意大利",
+            "B": "日本",
+            "C": "埃及",
+            "D": "俄罗斯"
+          },
+          "explanation": "冬宫博物馆位于俄罗斯圣彼得堡，拥有丰富的艺术和历史藏品。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-009",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel musée du Caire est historiquement connu pour ses collections d'antiquités égyptiennes ?",
+          "options": {
+            "A": "Musée du Prado",
+            "B": "Musée égyptien du Caire",
+            "C": "Musée d'Orsay",
+            "D": "Rijksmuseum"
+          },
+          "explanation": "Le musée égyptien du Caire est célèbre pour ses nombreuses antiquités de l'Égypte ancienne."
+        },
+        "en": {
+          "question": "Which Cairo museum is historically known for its collections of Egyptian antiquities?",
+          "options": {
+            "A": "Prado Museum",
+            "B": "Egyptian Museum in Cairo",
+            "C": "Musée d'Orsay",
+            "D": "Rijksmuseum"
+          },
+          "explanation": "The Egyptian Museum in Cairo is famous for its many antiquities from ancient Egypt."
+        },
+        "es": {
+          "question": "¿Qué museo de El Cairo es conocido históricamente por sus colecciones de antigüedades egipcias?",
+          "options": {
+            "A": "Museo del Prado",
+            "B": "Museo Egipcio de El Cairo",
+            "C": "Museo de Orsay",
+            "D": "Rijksmuseum"
+          },
+          "explanation": "El Museo Egipcio de El Cairo es famoso por sus numerosas antigüedades del antiguo Egipto."
+        },
+        "pt": {
+          "question": "Qual museu do Cairo é historicamente conhecido por suas coleções de antiguidades egípcias?",
+          "options": {
+            "A": "Museu do Prado",
+            "B": "Museu Egípcio do Cairo",
+            "C": "Museu de Orsay",
+            "D": "Rijksmuseum"
+          },
+          "explanation": "O Museu Egípcio do Cairo é famoso por suas numerosas antiguidades do Egito Antigo."
+        },
+        "ht": {
+          "question": "Ki mize nan K ap viv ki istorikman popilè pou koleksyon ansyen objè Ejipsyen li yo?",
+          "options": {
+            "A": "Mize Prado",
+            "B": "Mize Ejipsyen nan K ap viv",
+            "C": "Mize Orsay",
+            "D": "Rijksmuseum"
+          },
+          "explanation": "Mize Ejipsyen nan K ap viv la popilè pou anpil ansyen objè ki soti nan Ejip tan lontan."
+        },
+        "de": {
+          "question": "Welches Museum in Kairo ist historisch für seine Sammlungen ägyptischer Altertümer bekannt?",
+          "options": {
+            "A": "Prado-Museum",
+            "B": "Ägyptisches Museum Kairo",
+            "C": "Musée d'Orsay",
+            "D": "Rijksmuseum"
+          },
+          "explanation": "Das Ägyptische Museum in Kairo ist für seine zahlreichen Altertümer aus dem alten Ägypten bekannt."
+        },
+        "ar": {
+          "question": "أي متحف في القاهرة اشتهر تاريخيًا بمجموعاته من الآثار المصرية؟",
+          "options": {
+            "A": "متحف برادو",
+            "B": "المتحف المصري بالقاهرة",
+            "C": "متحف أورسيه",
+            "D": "متحف ريكز"
+          },
+          "explanation": "يشتهر المتحف المصري بالقاهرة بالعديد من آثار مصر القديمة."
+        },
+        "zh-CN": {
+          "question": "开罗哪座博物馆因收藏埃及古代文物而闻名？",
+          "options": {
+            "A": "普拉多博物馆",
+            "B": "开罗埃及博物馆",
+            "C": "奥赛博物馆",
+            "D": "荷兰国立博物馆"
+          },
+          "explanation": "开罗埃及博物馆以收藏大量古埃及文物而闻名。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-010",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel musée d'Amsterdam est particulièrement célèbre pour ses œuvres de Rembrandt et de Vermeer ?",
+          "options": {
+            "A": "Musée Van Gogh",
+            "B": "Musée d'Orsay",
+            "C": "Rijksmuseum",
+            "D": "Musée du Louvre"
+          },
+          "explanation": "Le Rijksmuseum possède des œuvres majeures de l'histoire de l'art néerlandais, notamment de Rembrandt et de Vermeer."
+        },
+        "en": {
+          "question": "Which Amsterdam museum is especially famous for works by Rembrandt and Vermeer?",
+          "options": {
+            "A": "Van Gogh Museum",
+            "B": "Musée d'Orsay",
+            "C": "Rijksmuseum",
+            "D": "Louvre Museum"
+          },
+          "explanation": "The Rijksmuseum holds major works from Dutch art history, including paintings by Rembrandt and Vermeer."
+        },
+        "es": {
+          "question": "¿Qué museo de Ámsterdam es especialmente famoso por las obras de Rembrandt y Vermeer?",
+          "options": {
+            "A": "Museo Van Gogh",
+            "B": "Museo de Orsay",
+            "C": "Rijksmuseum",
+            "D": "Museo del Louvre"
+          },
+          "explanation": "El Rijksmuseum conserva obras importantes de la historia del arte neerlandés, incluidas pinturas de Rembrandt y Vermeer."
+        },
+        "pt": {
+          "question": "Qual museu de Amsterdã é especialmente famoso pelas obras de Rembrandt e Vermeer?",
+          "options": {
+            "A": "Museu Van Gogh",
+            "B": "Museu de Orsay",
+            "C": "Rijksmuseum",
+            "D": "Museu do Louvre"
+          },
+          "explanation": "O Rijksmuseum possui obras importantes da história da arte neerlandesa, incluindo pinturas de Rembrandt e Vermeer."
+        },
+        "ht": {
+          "question": "Ki mize nan Amstèdam ki pi popilè pou zèv Rembrandt ak Vermeer yo?",
+          "options": {
+            "A": "Mize Van Gogh",
+            "B": "Mize Orsay",
+            "C": "Rijksmuseum",
+            "D": "Mize Louvre"
+          },
+          "explanation": "Rijksmuseum genyen gwo zèv nan istwa atizay Neyèlandè a, tankou penti Rembrandt ak Vermeer."
+        },
+        "de": {
+          "question": "Welches Museum in Amsterdam ist besonders für Werke von Rembrandt und Vermeer bekannt?",
+          "options": {
+            "A": "Van-Gogh-Museum",
+            "B": "Musée d'Orsay",
+            "C": "Rijksmuseum",
+            "D": "Louvre"
+          },
+          "explanation": "Das Rijksmuseum besitzt bedeutende Werke der niederländischen Kunstgeschichte, darunter Gemälde von Rembrandt und Vermeer."
+        },
+        "ar": {
+          "question": "أي متحف في أمستردام يشتهر بشكل خاص بأعمال رامبرانت وفيرمير؟",
+          "options": {
+            "A": "متحف فان غوخ",
+            "B": "متحف أورسيه",
+            "C": "متحف ريكز",
+            "D": "متحف اللوفر"
+          },
+          "explanation": "يضم متحف ريكز أعمالًا مهمة من تاريخ الفن الهولندي، منها لوحات لرامبرانت وفيرمير."
+        },
+        "zh-CN": {
+          "question": "阿姆斯特丹哪座博物馆尤其以伦勃朗和维米尔的作品闻名？",
+          "options": {
+            "A": "梵高博物馆",
+            "B": "奥赛博物馆",
+            "C": "荷兰国立博物馆",
+            "D": "卢浮宫"
+          },
+          "explanation": "荷兰国立博物馆收藏了荷兰艺术史上的重要作品，包括伦勃朗和维米尔的绘画。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-011",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel musée est consacré principalement à l'œuvre de Vincent van Gogh ?",
+          "options": {
+            "A": "Musée Picasso",
+            "B": "Musée Rodin",
+            "C": "Musée du Prado",
+            "D": "Musée Van Gogh"
+          },
+          "explanation": "Le musée Van Gogh, à Amsterdam, conserve une grande collection de peintures et de dessins de l'artiste."
+        },
+        "en": {
+          "question": "Which museum is mainly dedicated to the work of Vincent van Gogh?",
+          "options": {
+            "A": "Picasso Museum",
+            "B": "Rodin Museum",
+            "C": "Prado Museum",
+            "D": "Van Gogh Museum"
+          },
+          "explanation": "The Van Gogh Museum in Amsterdam holds a large collection of the artist's paintings and drawings."
+        },
+        "es": {
+          "question": "¿Qué museo está dedicado principalmente a la obra de Vincent van Gogh?",
+          "options": {
+            "A": "Museo Picasso",
+            "B": "Museo Rodin",
+            "C": "Museo del Prado",
+            "D": "Museo Van Gogh"
+          },
+          "explanation": "El Museo Van Gogh de Ámsterdam conserva una amplia colección de pinturas y dibujos del artista."
+        },
+        "pt": {
+          "question": "Qual museu é dedicado principalmente à obra de Vincent van Gogh?",
+          "options": {
+            "A": "Museu Picasso",
+            "B": "Museu Rodin",
+            "C": "Museu do Prado",
+            "D": "Museu Van Gogh"
+          },
+          "explanation": "O Museu Van Gogh, em Amsterdã, conserva uma grande coleção de pinturas e desenhos do artista."
+        },
+        "ht": {
+          "question": "Ki mize ki konsakre sitou ak travay Vincent van Gogh yo?",
+          "options": {
+            "A": "Mize Picasso",
+            "B": "Mize Rodin",
+            "C": "Mize Prado",
+            "D": "Mize Van Gogh"
+          },
+          "explanation": "Mize Van Gogh nan Amstèdam konsève anpil penti ak desen atis la."
+        },
+        "de": {
+          "question": "Welches Museum ist hauptsächlich dem Werk von Vincent van Gogh gewidmet?",
+          "options": {
+            "A": "Picasso-Museum",
+            "B": "Rodin-Museum",
+            "C": "Prado-Museum",
+            "D": "Van-Gogh-Museum"
+          },
+          "explanation": "Das Van-Gogh-Museum in Amsterdam bewahrt eine große Sammlung von Gemälden und Zeichnungen des Künstlers."
+        },
+        "ar": {
+          "question": "أي متحف مخصص بشكل أساسي لأعمال فينسنت فان غوخ؟",
+          "options": {
+            "A": "متحف بيكاسو",
+            "B": "متحف رودان",
+            "C": "متحف برادو",
+            "D": "متحف فان غوخ"
+          },
+          "explanation": "يحتفظ متحف فان غوخ في أمستردام بمجموعة كبيرة من لوحات الفنان ورسوماته."
+        },
+        "zh-CN": {
+          "question": "哪座博物馆主要致力于展示文森特·梵高的作品？",
+          "options": {
+            "A": "毕加索博物馆",
+            "B": "罗丹博物馆",
+            "C": "普拉多博物馆",
+            "D": "梵高博物馆"
+          },
+          "explanation": "阿姆斯特丹的梵高博物馆收藏了大量这位艺术家的绘画和素描作品。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-012",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel musée de Paris est consacré à l'art et aux civilisations d'Afrique, d'Asie, d'Océanie et des Amériques ?",
+          "options": {
+            "A": "Musée du quai Branly - Jacques Chirac",
+            "B": "Musée d'Orsay",
+            "C": "Musée Rodin",
+            "D": "Musée de l'Orangerie"
+          },
+          "explanation": "Le musée du quai Branly - Jacques Chirac présente des collections d'arts et de cultures de plusieurs régions du monde."
+        },
+        "en": {
+          "question": "Which Paris museum is dedicated to the arts and civilizations of Africa, Asia, Oceania and the Americas?",
+          "options": {
+            "A": "Musée du quai Branly - Jacques Chirac",
+            "B": "Musée d'Orsay",
+            "C": "Rodin Museum",
+            "D": "Musée de l'Orangerie"
+          },
+          "explanation": "The Musée du quai Branly - Jacques Chirac presents art and cultural collections from several world regions."
+        },
+        "es": {
+          "question": "¿Qué museo de París está dedicado a las artes y civilizaciones de África, Asia, Oceanía y América?",
+          "options": {
+            "A": "Museo del quai Branly - Jacques Chirac",
+            "B": "Museo de Orsay",
+            "C": "Museo Rodin",
+            "D": "Museo de la Orangerie"
+          },
+          "explanation": "El Museo del quai Branly - Jacques Chirac presenta colecciones artísticas y culturales de varias regiones del mundo."
+        },
+        "pt": {
+          "question": "Qual museu de Paris é dedicado às artes e civilizações da África, Ásia, Oceania e Américas?",
+          "options": {
+            "A": "Museu do quai Branly - Jacques Chirac",
+            "B": "Museu de Orsay",
+            "C": "Museu Rodin",
+            "D": "Museu da Orangerie"
+          },
+          "explanation": "O Museu do quai Branly - Jacques Chirac apresenta coleções de arte e cultura de várias regiões do mundo."
+        },
+        "ht": {
+          "question": "Ki mize nan Pari ki konsakre ak atizay ak sivilizasyon Afrik, Azi, Oseyani ak Amerik yo?",
+          "options": {
+            "A": "Mize quai Branly - Jacques Chirac",
+            "B": "Mize Orsay",
+            "C": "Mize Rodin",
+            "D": "Mize Oranjri"
+          },
+          "explanation": "Mize quai Branly - Jacques Chirac prezante koleksyon atizay ak kilti ki soti nan plizyè rejyon nan mond lan."
+        },
+        "de": {
+          "question": "Welches Pariser Museum widmet sich den Künsten und Zivilisationen Afrikas, Asiens, Ozeaniens und Amerikas?",
+          "options": {
+            "A": "Musée du quai Branly - Jacques Chirac",
+            "B": "Musée d'Orsay",
+            "C": "Musée Rodin",
+            "D": "Musée de l'Orangerie"
+          },
+          "explanation": "Das Musée du quai Branly - Jacques Chirac zeigt Kunst- und Kultursammlungen aus verschiedenen Weltregionen."
+        },
+        "ar": {
+          "question": "أي متحف في باريس مخصص لفنون وحضارات أفريقيا وآسيا وأوقيانوسيا والأمريكتين؟",
+          "options": {
+            "A": "متحف كي برانلي - جاك شيراك",
+            "B": "متحف أورسيه",
+            "C": "متحف رودان",
+            "D": "متحف الأورانجيري"
+          },
+          "explanation": "يعرض متحف كي برانلي - جاك شيراك مجموعات فنية وثقافية من مناطق مختلفة من العالم."
+        },
+        "zh-CN": {
+          "question": "巴黎哪座博物馆专门展示非洲、亚洲、大洋洲和美洲的艺术与文明？",
+          "options": {
+            "A": "雅克·希拉克凯布朗利博物馆",
+            "B": "奥赛博物馆",
+            "C": "罗丹博物馆",
+            "D": "橘园美术馆"
+          },
+          "explanation": "雅克·希拉克凯布朗利博物馆展示来自世界多个地区的艺术和文化藏品。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-013",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel est le rôle principal d'un musée d'art ?",
+          "options": {
+            "A": "Fabriquer des œuvres à la chaîne",
+            "B": "Vendre uniquement des tableaux",
+            "C": "Conserver, étudier et présenter des œuvres",
+            "D": "Remplacer les écoles d'art"
+          },
+          "explanation": "Un musée d'art conserve les œuvres, les étudie et les présente au public afin de transmettre le patrimoine artistique."
+        },
+        "en": {
+          "question": "What is the main role of an art museum?",
+          "options": {
+            "A": "Mass-produce artworks",
+            "B": "Sell paintings only",
+            "C": "Preserve, study and display artworks",
+            "D": "Replace art schools"
+          },
+          "explanation": "An art museum preserves, studies and displays artworks to share artistic heritage with the public."
+        },
+        "es": {
+          "question": "¿Cuál es la función principal de un museo de arte?",
+          "options": {
+            "A": "Fabricar obras en serie",
+            "B": "Vender únicamente cuadros",
+            "C": "Conservar, estudiar y presentar obras",
+            "D": "Reemplazar las escuelas de arte"
+          },
+          "explanation": "Un museo de arte conserva, estudia y presenta obras al público para transmitir el patrimonio artístico."
+        },
+        "pt": {
+          "question": "Qual é a principal função de um museu de arte?",
+          "options": {
+            "A": "Produzir obras em série",
+            "B": "Vender apenas pinturas",
+            "C": "Conservar, estudar e apresentar obras",
+            "D": "Substituir escolas de arte"
+          },
+          "explanation": "Um museu de arte conserva, estuda e apresenta obras ao público para transmitir o patrimônio artístico."
+        },
+        "ht": {
+          "question": "Ki wòl prensipal yon mize atizay?",
+          "options": {
+            "A": "Pwodui zèv an gwo kantite",
+            "B": "Vann penti sèlman",
+            "C": "Konsève, etidye epi prezante zèv",
+            "D": "Ranplase lekòl atizay yo"
+          },
+          "explanation": "Yon mize atizay konsève zèv yo, etidye yo epi prezante yo bay piblik la pou transmèt eritaj atistik la."
+        },
+        "de": {
+          "question": "Was ist die Hauptaufgabe eines Kunstmuseums?",
+          "options": {
+            "A": "Kunstwerke in Massen herstellen",
+            "B": "Ausschließlich Gemälde verkaufen",
+            "C": "Kunstwerke bewahren, erforschen und ausstellen",
+            "D": "Kunstschulen ersetzen"
+          },
+          "explanation": "Ein Kunstmuseum bewahrt, erforscht und präsentiert Kunstwerke, um das künstlerische Erbe weiterzugeben."
+        },
+        "ar": {
+          "question": "ما الدور الرئيسي لمتحف الفن؟",
+          "options": {
+            "A": "إنتاج الأعمال الفنية بكميات كبيرة",
+            "B": "بيع اللوحات فقط",
+            "C": "حفظ الأعمال الفنية ودراستها وعرضها",
+            "D": "استبدال مدارس الفن"
+          },
+          "explanation": "يحفظ متحف الفن الأعمال ويدرسها ويعرضها للجمهور من أجل نقل التراث الفني."
+        },
+        "zh-CN": {
+          "question": "艺术博物馆的主要作用是什么？",
+          "options": {
+            "A": "批量制作艺术品",
+            "B": "只出售绘画作品",
+            "C": "保存、研究和展示艺术品",
+            "D": "取代艺术学校"
+          },
+          "explanation": "艺术博物馆通过保存、研究和展示艺术品，向公众传承艺术遗产。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-014",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on une exposition qui présente des œuvres pour une durée limitée ?",
+          "options": {
+            "A": "Une collection permanente",
+            "B": "Une exposition temporaire",
+            "C": "Une réserve fermée",
+            "D": "Un atelier privé"
+          },
+          "explanation": "Une exposition temporaire est organisée pour une période limitée, contrairement à une collection permanente."
+        },
+        "en": {
+          "question": "What is an exhibition called when it displays artworks for a limited period?",
+          "options": {
+            "A": "A permanent collection",
+            "B": "A temporary exhibition",
+            "C": "A closed storage room",
+            "D": "A private studio"
+          },
+          "explanation": "A temporary exhibition is organized for a limited period, unlike a permanent collection."
+        },
+        "es": {
+          "question": "¿Cómo se llama una exposición que presenta obras durante un tiempo limitado?",
+          "options": {
+            "A": "Una colección permanente",
+            "B": "Una exposición temporal",
+            "C": "Un depósito cerrado",
+            "D": "Un taller privado"
+          },
+          "explanation": "Una exposición temporal se organiza durante un período limitado, a diferencia de una colección permanente."
+        },
+        "pt": {
+          "question": "Como se chama uma exposição que apresenta obras por um período limitado?",
+          "options": {
+            "A": "Uma coleção permanente",
+            "B": "Uma exposição temporária",
+            "C": "Um depósito fechado",
+            "D": "Um ateliê privado"
+          },
+          "explanation": "Uma exposição temporária é organizada por um período limitado, ao contrário de uma coleção permanente."
+        },
+        "ht": {
+          "question": "Ki non yo bay yon ekspozisyon ki prezante zèv pandan yon tan limite?",
+          "options": {
+            "A": "Yon koleksyon pèmanan",
+            "B": "Yon ekspozisyon tanporè",
+            "C": "Yon depo fèmen",
+            "D": "Yon atelye prive"
+          },
+          "explanation": "Yon ekspozisyon tanporè fèt pou yon peryòd ki limite, kontrèman ak yon koleksyon pèmanan."
+        },
+        "de": {
+          "question": "Wie nennt man eine Ausstellung, die Kunstwerke nur für eine begrenzte Zeit zeigt?",
+          "options": {
+            "A": "Eine Dauerausstellung",
+            "B": "Eine Wechselausstellung",
+            "C": "Ein geschlossenes Lager",
+            "D": "Ein privates Atelier"
+          },
+          "explanation": "Eine Wechselausstellung wird nur für einen begrenzten Zeitraum organisiert, anders als eine Dauerausstellung."
+        },
+        "ar": {
+          "question": "ماذا تسمى المعرض الذي يعرض الأعمال الفنية لفترة محدودة؟",
+          "options": {
+            "A": "مجموعة دائمة",
+            "B": "معرض مؤقت",
+            "C": "مخزن مغلق",
+            "D": "ورشة خاصة"
+          },
+          "explanation": "يُنظم المعرض المؤقت لفترة محدودة، بخلاف المجموعة الدائمة."
+        },
+        "zh-CN": {
+          "question": "展示艺术品时间有限的展览叫什么？",
+          "options": {
+            "A": "永久收藏展",
+            "B": "临时展览",
+            "C": "封闭储藏室",
+            "D": "私人工作室"
+          },
+          "explanation": "临时展览只在限定时间内举办，与长期展出的永久收藏不同。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-015",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel matériau est traditionnellement utilisé pour fabriquer de nombreuses sculptures antiques grecques ?",
+          "options": {
+            "A": "Le plastique",
+            "B": "Le papier",
+            "C": "Le caoutchouc",
+            "D": "Le marbre"
+          },
+          "explanation": "Le marbre était largement utilisé par les sculpteurs de la Grèce antique pour réaliser des statues et des reliefs."
+        },
+        "en": {
+          "question": "Which material was traditionally used to make many ancient Greek sculptures?",
+          "options": {
+            "A": "Plastic",
+            "B": "Paper",
+            "C": "Rubber",
+            "D": "Marble"
+          },
+          "explanation": "Marble was widely used by ancient Greek sculptors to create statues and reliefs."
+        },
+        "es": {
+          "question": "¿Qué material se utilizaba tradicionalmente para fabricar muchas esculturas de la antigua Grecia?",
+          "options": {
+            "A": "Plástico",
+            "B": "Papel",
+            "C": "Caucho",
+            "D": "Mármol"
+          },
+          "explanation": "El mármol fue ampliamente utilizado por los escultores de la antigua Grecia para crear estatuas y relieves."
+        },
+        "pt": {
+          "question": "Qual material era tradicionalmente usado para produzir muitas esculturas da Grécia Antiga?",
+          "options": {
+            "A": "Plástico",
+            "B": "Papel",
+            "C": "Borracha",
+            "D": "Mármore"
+          },
+          "explanation": "O mármore era amplamente utilizado pelos escultores da Grécia Antiga para criar estátuas e relevos."
+        },
+        "ht": {
+          "question": "Ki materyèl yo te konn itilize tradisyonèlman pou fè anpil eskilti nan ansyen Grès?",
+          "options": {
+            "A": "Plastik",
+            "B": "Papye",
+            "C": "Kawoutchou",
+            "D": "Marb"
+          },
+          "explanation": "Eskiltè ansyen Grès yo te itilize marb anpil pou fè estati ak eskilti an relief."
+        },
+        "de": {
+          "question": "Welches Material wurde traditionell für viele Skulpturen des antiken Griechenlands verwendet?",
+          "options": {
+            "A": "Kunststoff",
+            "B": "Papier",
+            "C": "Gummi",
+            "D": "Marmor"
+          },
+          "explanation": "Marmor wurde von Bildhauern im antiken Griechenland häufig für Statuen und Reliefs verwendet."
+        },
+        "ar": {
+          "question": "أي مادة استُخدمت تقليديًا لصنع العديد من منحوتات اليونان القديمة؟",
+          "options": {
+            "A": "البلاستيك",
+            "B": "الورق",
+            "C": "المطاط",
+            "D": "الرخام"
+          },
+          "explanation": "استخدم نحاتو اليونان القديمة الرخام على نطاق واسع لصنع التماثيل والنقوش البارزة."
+        },
+        "zh-CN": {
+          "question": "古希腊的许多雕塑传统上使用什么材料制作？",
+          "options": {
+            "A": "塑料",
+            "B": "纸张",
+            "C": "橡胶",
+            "D": "大理石"
+          },
+          "explanation": "古希腊雕塑家广泛使用大理石制作雕像和浮雕。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-016",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel musée abrite le célèbre buste de Néfertiti ?",
+          "options": {
+            "A": "Neues Museum de Berlin",
+            "B": "Musée du Louvre",
+            "C": "Musée du Prado",
+            "D": "Musée Van Gogh"
+          },
+          "explanation": "Le buste de Néfertiti est conservé au Neues Museum, à Berlin, en Allemagne."
+        },
+        "en": {
+          "question": "Which museum houses the famous bust of Nefertiti?",
+          "options": {
+            "A": "Neues Museum in Berlin",
+            "B": "Louvre Museum",
+            "C": "Prado Museum",
+            "D": "Van Gogh Museum"
+          },
+          "explanation": "The bust of Nefertiti is kept at the Neues Museum in Berlin, Germany."
+        },
+        "es": {
+          "question": "¿Qué museo alberga el famoso busto de Nefertiti?",
+          "options": {
+            "A": "Neues Museum de Berlín",
+            "B": "Museo del Louvre",
+            "C": "Museo del Prado",
+            "D": "Museo Van Gogh"
+          },
+          "explanation": "El busto de Nefertiti se conserva en el Neues Museum de Berlín, Alemania."
+        },
+        "pt": {
+          "question": "Qual museu abriga o famoso busto de Nefertiti?",
+          "options": {
+            "A": "Neues Museum de Berlim",
+            "B": "Museu do Louvre",
+            "C": "Museu do Prado",
+            "D": "Museu Van Gogh"
+          },
+          "explanation": "O busto de Nefertiti está conservado no Neues Museum, em Berlim, na Alemanha."
+        },
+        "ht": {
+          "question": "Ki mize ki konsève pi popilè jarèt Nefertiti a?",
+          "options": {
+            "A": "Neues Museum nan Bèlen",
+            "B": "Mize Louvre",
+            "C": "Mize Prado",
+            "D": "Mize Van Gogh"
+          },
+          "explanation": "Jarèt Nefertiti a konsève nan Neues Museum nan Bèlen, nan peyi Almay."
+        },
+        "de": {
+          "question": "Welches Museum beherbergt die berühmte Büste der Nofretete?",
+          "options": {
+            "A": "Neues Museum in Berlin",
+            "B": "Louvre",
+            "C": "Prado-Museum",
+            "D": "Van-Gogh-Museum"
+          },
+          "explanation": "Die Büste der Nofretete wird im Neuen Museum in Berlin aufbewahrt."
+        },
+        "ar": {
+          "question": "أي متحف يضم التمثال النصفي الشهير لنفرتيتي؟",
+          "options": {
+            "A": "المتحف الجديد في برلين",
+            "B": "متحف اللوفر",
+            "C": "متحف برادو",
+            "D": "متحف فان غوخ"
+          },
+          "explanation": "يُحفظ التمثال النصفي لنفرتيتي في المتحف الجديد في برلين بألمانيا."
+        },
+        "zh-CN": {
+          "question": "哪座博物馆收藏着著名的娜芙蒂蒂半身像？",
+          "options": {
+            "A": "柏林新博物馆",
+            "B": "卢浮宫",
+            "C": "普拉多博物馆",
+            "D": "梵高博物馆"
+          },
+          "explanation": "娜芙蒂蒂半身像收藏于德国柏林的新博物馆。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-017",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel musée de Florence est célèbre pour ses collections de peintures de la Renaissance ?",
+          "options": {
+            "A": "Musée du Prado",
+            "B": "Musée Van Gogh",
+            "C": "Galerie des Offices",
+            "D": "British Museum"
+          },
+          "explanation": "La Galerie des Offices, à Florence, possède une collection exceptionnelle de peintures de la Renaissance italienne."
+        },
+        "en": {
+          "question": "Which museum in Florence is famous for its collections of Renaissance paintings?",
+          "options": {
+            "A": "Prado Museum",
+            "B": "Van Gogh Museum",
+            "C": "Uffizi Gallery",
+            "D": "British Museum"
+          },
+          "explanation": "The Uffizi Gallery in Florence has an exceptional collection of Italian Renaissance paintings."
+        },
+        "es": {
+          "question": "¿Qué museo de Florencia es famoso por sus colecciones de pinturas del Renacimiento?",
+          "options": {
+            "A": "Museo del Prado",
+            "B": "Museo Van Gogh",
+            "C": "Galería Uffizi",
+            "D": "Museo Británico"
+          },
+          "explanation": "La Galería Uffizi de Florencia posee una colección excepcional de pinturas del Renacimiento italiano."
+        },
+        "pt": {
+          "question": "Qual museu de Florença é famoso por suas coleções de pinturas renascentistas?",
+          "options": {
+            "A": "Museu do Prado",
+            "B": "Museu Van Gogh",
+            "C": "Galeria Uffizi",
+            "D": "Museu Britânico"
+          },
+          "explanation": "A Galeria Uffizi, em Florença, possui uma coleção excepcional de pinturas do Renascimento italiano."
+        },
+        "ht": {
+          "question": "Ki mize nan Florans ki popilè pou koleksyon penti Renesans li yo?",
+          "options": {
+            "A": "Mize Prado",
+            "B": "Mize Van Gogh",
+            "C": "Galri Uffizi",
+            "D": "British Museum"
+          },
+          "explanation": "Galri Uffizi nan Florans genyen yon koleksyon eksepsyonèl penti Renesans italyen."
+        },
+        "de": {
+          "question": "Welches Museum in Florenz ist für seine Sammlungen von Gemälden der Renaissance bekannt?",
+          "options": {
+            "A": "Prado-Museum",
+            "B": "Van-Gogh-Museum",
+            "C": "Uffizien",
+            "D": "British Museum"
+          },
+          "explanation": "Die Uffizien in Florenz besitzen eine außergewöhnliche Sammlung italienischer Renaissancegemälde."
+        },
+        "ar": {
+          "question": "أي متحف في فلورنسا يشتهر بمجموعاته من لوحات عصر النهضة؟",
+          "options": {
+            "A": "متحف برادو",
+            "B": "متحف فان غوخ",
+            "C": "معرض أوفيزي",
+            "D": "المتحف البريطاني"
+          },
+          "explanation": "يضم معرض أوفيزي في فلورنسا مجموعة استثنائية من لوحات عصر النهضة الإيطالية."
+        },
+        "zh-CN": {
+          "question": "佛罗伦萨哪座博物馆以文艺复兴时期绘画收藏闻名？",
+          "options": {
+            "A": "普拉多博物馆",
+            "B": "梵高博物馆",
+            "C": "乌菲兹美术馆",
+            "D": "大英博物馆"
+          },
+          "explanation": "佛罗伦萨的乌菲兹美术馆收藏了大量杰出的意大利文艺复兴绘画作品。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-018",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel musée de Washington est célèbre pour conserver le portrait de George Washington peint par Gilbert Stuart, appelé le Lansdowne Portrait ?",
+          "options": {
+            "A": "National Gallery of Art",
+            "B": "Smithsonian National Portrait Gallery",
+            "C": "Musée d'Orsay",
+            "D": "Metropolitan Museum of Art"
+          },
+          "explanation": "La National Portrait Gallery du Smithsonian conserve le célèbre Lansdowne Portrait de George Washington."
+        },
+        "en": {
+          "question": "Which Washington museum is famous for holding Gilbert Stuart's portrait of George Washington known as the Lansdowne Portrait?",
+          "options": {
+            "A": "National Gallery of Art",
+            "B": "Smithsonian National Portrait Gallery",
+            "C": "Musée d'Orsay",
+            "D": "Metropolitan Museum of Art"
+          },
+          "explanation": "The Smithsonian National Portrait Gallery holds the famous Lansdowne Portrait of George Washington."
+        },
+        "es": {
+          "question": "¿Qué museo de Washington es famoso por conservar el retrato de George Washington pintado por Gilbert Stuart, conocido como el Retrato Lansdowne?",
+          "options": {
+            "A": "Galería Nacional de Arte",
+            "B": "Galería Nacional de Retratos del Smithsonian",
+            "C": "Museo de Orsay",
+            "D": "Museo Metropolitano de Arte"
+          },
+          "explanation": "La Galería Nacional de Retratos del Smithsonian conserva el famoso Retrato Lansdowne de George Washington."
+        },
+        "pt": {
+          "question": "Qual museu de Washington é conhecido por conservar o retrato de George Washington pintado por Gilbert Stuart, chamado Retrato Lansdowne?",
+          "options": {
+            "A": "Galeria Nacional de Arte",
+            "B": "Galeria Nacional de Retratos do Smithsonian",
+            "C": "Museu de Orsay",
+            "D": "Museu Metropolitano de Arte"
+          },
+          "explanation": "A Galeria Nacional de Retratos do Smithsonian conserva o famoso Retrato Lansdowne de George Washington."
+        },
+        "ht": {
+          "question": "Ki mize nan Washington ki konsève pòtrè George Washington Gilbert Stuart te pentire a, yo rele Lansdowne Portrait?",
+          "options": {
+            "A": "National Gallery of Art",
+            "B": "Smithsonian National Portrait Gallery",
+            "C": "Mize Orsay",
+            "D": "Metropolitan Museum of Art"
+          },
+          "explanation": "Smithsonian National Portrait Gallery konsève pi popilè pòtrè Lansdowne George Washington lan."
+        },
+        "de": {
+          "question": "Welches Museum in Washington bewahrt das von Gilbert Stuart gemalte Porträt George Washingtons auf, das als Lansdowne-Porträt bekannt ist?",
+          "options": {
+            "A": "National Gallery of Art",
+            "B": "Smithsonian National Portrait Gallery",
+            "C": "Musée d'Orsay",
+            "D": "Metropolitan Museum of Art"
+          },
+          "explanation": "Die Smithsonian National Portrait Gallery bewahrt das berühmte Lansdowne-Porträt von George Washington auf."
+        },
+        "ar": {
+          "question": "أي متحف في واشنطن يشتهر بحفظ صورة جورج واشنطن التي رسمها جيلبرت ستيوارت والمعروفة باسم صورة لانسداون؟",
+          "options": {
+            "A": "المعرض الوطني للفنون",
+            "B": "المعرض الوطني للصور التابع لمؤسسة سميثسونيان",
+            "C": "متحف أورسيه",
+            "D": "متحف المتروبوليتان للفنون"
+          },
+          "explanation": "يحفظ المعرض الوطني للصور التابع لسميثسونيان صورة لانسداون الشهيرة لجورج واشنطن."
+        },
+        "zh-CN": {
+          "question": "华盛顿哪座博物馆收藏着吉尔伯特·斯图亚特绘制的乔治·华盛顿肖像《兰斯当肖像》？",
+          "options": {
+            "A": "国家美术馆",
+            "B": "史密森尼国家肖像馆",
+            "C": "奥赛博物馆",
+            "D": "大都会艺术博物馆"
+          },
+          "explanation": "史密森尼国家肖像馆收藏着著名的乔治·华盛顿《兰斯当肖像》。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-019",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on l'ensemble des objets et œuvres conservés par un musée ?",
+          "options": {
+            "A": "Un atelier",
+            "B": "Une billetterie",
+            "C": "Une scène",
+            "D": "Une collection"
+          },
+          "explanation": "Une collection est un ensemble d'objets, d'œuvres ou de documents réunis et conservés par une institution."
+        },
+        "en": {
+          "question": "What is the group of objects and artworks kept by a museum called?",
+          "options": {
+            "A": "A studio",
+            "B": "A ticket office",
+            "C": "A stage",
+            "D": "A collection"
+          },
+          "explanation": "A collection is a group of objects, artworks or documents gathered and preserved by an institution."
+        },
+        "es": {
+          "question": "¿Cómo se llama el conjunto de objetos y obras conservados por un museo?",
+          "options": {
+            "A": "Un taller",
+            "B": "Una taquilla",
+            "C": "Un escenario",
+            "D": "Una colección"
+          },
+          "explanation": "Una colección es un conjunto de objetos, obras o documentos reunidos y conservados por una institución."
+        },
+        "pt": {
+          "question": "Como se chama o conjunto de objetos e obras conservados por um museu?",
+          "options": {
+            "A": "Um ateliê",
+            "B": "Uma bilheteria",
+            "C": "Um palco",
+            "D": "Uma coleção"
+          },
+          "explanation": "Uma coleção é um conjunto de objetos, obras ou documentos reunidos e conservados por uma instituição."
+        },
+        "ht": {
+          "question": "Ki non yo bay ansanm objè ak zèv yon mize konsève?",
+          "options": {
+            "A": "Yon atelye",
+            "B": "Yon biwo tikè",
+            "C": "Yon sèn",
+            "D": "Yon koleksyon"
+          },
+          "explanation": "Yon koleksyon se yon ansanm objè, zèv oswa dokiman yon enstitisyon rasanble epi konsève."
+        },
+        "de": {
+          "question": "Wie nennt man die Gesamtheit der Objekte und Kunstwerke, die ein Museum aufbewahrt?",
+          "options": {
+            "A": "Ein Atelier",
+            "B": "Ein Kartenverkauf",
+            "C": "Eine Bühne",
+            "D": "Eine Sammlung"
+          },
+          "explanation": "Eine Sammlung ist eine Gruppe von Objekten, Kunstwerken oder Dokumenten, die eine Institution zusammengetragen hat und bewahrt."
+        },
+        "ar": {
+          "question": "ماذا تسمى مجموعة الأشياء والأعمال الفنية التي يحتفظ بها المتحف؟",
+          "options": {
+            "A": "ورشة",
+            "B": "شباك التذاكر",
+            "C": "منصة",
+            "D": "مجموعة"
+          },
+          "explanation": "المجموعة هي مجموعة من الأشياء أو الأعمال الفنية أو الوثائق التي تجمعها مؤسسة وتحافظ عليها."
+        },
+        "zh-CN": {
+          "question": "博物馆保存的物品和艺术作品总称为什么？",
+          "options": {
+            "A": "工作室",
+            "B": "售票处",
+            "C": "舞台",
+            "D": "藏品"
+          },
+          "explanation": "藏品是由某个机构收集并保存的一组物品、艺术品或文献。"
+        }
+      }
+    },
+    {
+      "id": "ART-009-020",
+      "categoryId": "arts",
+      "seriesId": "ART-009",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel est le nom du grand musée d'art situé à New York, souvent appelé simplement le Met ?",
+          "options": {
+            "A": "Le MoMA",
+            "B": "Le musée Guggenheim de Bilbao",
+            "C": "Le Metropolitan Museum of Art",
+            "D": "Le musée du Prado"
+          },
+          "explanation": "Le Metropolitan Museum of Art, surnommé le Met, est l'un des grands musées d'art de New York."
+        },
+        "en": {
+          "question": "What is the name of the major art museum in New York often simply called the Met?",
+          "options": {
+            "A": "MoMA",
+            "B": "Guggenheim Museum Bilbao",
+            "C": "The Metropolitan Museum of Art",
+            "D": "The Prado Museum"
+          },
+          "explanation": "The Metropolitan Museum of Art, nicknamed the Met, is one of New York's major art museums."
+        },
+        "es": {
+          "question": "¿Cuál es el nombre del gran museo de arte de Nueva York conocido simplemente como el Met?",
+          "options": {
+            "A": "El MoMA",
+            "B": "El Museo Guggenheim de Bilbao",
+            "C": "El Museo Metropolitano de Arte",
+            "D": "El Museo del Prado"
+          },
+          "explanation": "El Museo Metropolitano de Arte, apodado el Met, es uno de los grandes museos de arte de Nueva York."
+        },
+        "pt": {
+          "question": "Qual é o nome do grande museu de arte de Nova York conhecido simplesmente como Met?",
+          "options": {
+            "A": "O MoMA",
+            "B": "Museu Guggenheim de Bilbao",
+            "C": "Museu Metropolitano de Arte",
+            "D": "Museu do Prado"
+          },
+          "explanation": "O Museu Metropolitano de Arte, apelidado de Met, é um dos grandes museus de arte de Nova York."
+        },
+        "ht": {
+          "question": "Ki non gwo mize atizay nan Nouyòk yo rele souvan Met la?",
+          "options": {
+            "A": "MoMA",
+            "B": "Mize Guggenheim Bilbao",
+            "C": "Metropolitan Museum of Art",
+            "D": "Mize Prado"
+          },
+          "explanation": "Metropolitan Museum of Art, yo rele Met la, se youn nan gwo mize atizay nan Nouyòk."
+        },
+        "de": {
+          "question": "Wie heißt das große Kunstmuseum in New York, das oft einfach Met genannt wird?",
+          "options": {
+            "A": "MoMA",
+            "B": "Guggenheim-Museum Bilbao",
+            "C": "Metropolitan Museum of Art",
+            "D": "Prado-Museum"
+          },
+          "explanation": "Das Metropolitan Museum of Art, auch Met genannt, ist eines der großen Kunstmuseen New Yorks."
+        },
+        "ar": {
+          "question": "ما اسم متحف الفن الكبير في نيويورك الذي يُعرف غالبًا باسم «الميت»؟",
+          "options": {
+            "A": "موما",
+            "B": "متحف غوغنهايم بلباو",
+            "C": "متحف المتروبوليتان للفنون",
+            "D": "متحف برادو"
+          },
+          "explanation": "يُعد متحف المتروبوليتان للفنون، المعروف باسم الميت، أحد أكبر متاحف الفن في نيويورك."
+        },
+        "zh-CN": {
+          "question": "纽约那座通常简称为“大都会”的大型艺术博物馆全名是什么？",
+          "options": {
+            "A": "现代艺术博物馆",
+            "B": "毕尔巴鄂古根海姆博物馆",
+            "C": "大都会艺术博物馆",
+            "D": "普拉多博物馆"
+          },
+          "explanation": "大都会艺术博物馆通常简称为Met，是纽约重要的艺术博物馆之一。"
+        }
+      }
+    }
+  ]
+}

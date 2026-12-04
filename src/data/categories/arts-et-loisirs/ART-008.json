@@ -1,0 +1,1766 @@
+{
+  "seriesId": "ART-008",
+  "categoryId": "arts",
+  "questions": [
+    {
+      "id": "ART-008-001",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste est considéré comme l'un des fondateurs du cubisme ?",
+          "options": {
+            "A": "Claude Monet",
+            "B": "Pablo Picasso",
+            "C": "Vincent van Gogh",
+            "D": "Salvador Dalí"
+          },
+          "explanation": "Pablo Picasso et Georges Braque ont joué un rôle essentiel dans le développement du cubisme."
+        },
+        "en": {
+          "question": "Which artist is considered one of the founders of Cubism?",
+          "options": {
+            "A": "Claude Monet",
+            "B": "Pablo Picasso",
+            "C": "Vincent van Gogh",
+            "D": "Salvador Dalí"
+          },
+          "explanation": "Pablo Picasso and Georges Braque played an essential role in developing Cubism."
+        },
+        "es": {
+          "question": "¿Qué artista es considerado uno de los fundadores del cubismo?",
+          "options": {
+            "A": "Claude Monet",
+            "B": "Pablo Picasso",
+            "C": "Vincent van Gogh",
+            "D": "Salvador Dalí"
+          },
+          "explanation": "Pablo Picasso y Georges Braque desempeñaron un papel esencial en el desarrollo del cubismo."
+        },
+        "pt": {
+          "question": "Qual artista é considerado um dos fundadores do cubismo?",
+          "options": {
+            "A": "Claude Monet",
+            "B": "Pablo Picasso",
+            "C": "Vincent van Gogh",
+            "D": "Salvador Dalí"
+          },
+          "explanation": "Pablo Picasso e Georges Braque tiveram um papel essencial no desenvolvimento do cubismo."
+        },
+        "ht": {
+          "question": "Ki atis yo konsidere kòm youn nan fondatè kibis la?",
+          "options": {
+            "A": "Claude Monet",
+            "B": "Pablo Picasso",
+            "C": "Vincent van Gogh",
+            "D": "Salvador Dalí"
+          },
+          "explanation": "Pablo Picasso ak Georges Braque te jwe yon wòl enpòtan nan devlopman kibis la."
+        },
+        "de": {
+          "question": "Welcher Künstler gilt als einer der Begründer des Kubismus?",
+          "options": {
+            "A": "Claude Monet",
+            "B": "Pablo Picasso",
+            "C": "Vincent van Gogh",
+            "D": "Salvador Dalí"
+          },
+          "explanation": "Pablo Picasso und Georges Braque spielten eine wesentliche Rolle bei der Entwicklung des Kubismus."
+        },
+        "ar": {
+          "question": "أي فنان يُعدّ من مؤسسي التكعيبية؟",
+          "options": {
+            "A": "كلود مونيه",
+            "B": "بابلو بيكاسو",
+            "C": "فنسنت فان غوخ",
+            "D": "سلفادور دالي"
+          },
+          "explanation": "لعب بابلو بيكاسو وجورج براك دورًا أساسيًا في تطوير التكعيبية."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家被认为是立体主义的创始人之一？",
+          "options": {
+            "A": "克劳德·莫奈",
+            "B": "巴勃罗·毕加索",
+            "C": "文森特·梵高",
+            "D": "萨尔瓦多·达利"
+          },
+          "explanation": "巴勃罗·毕加索和乔治·布拉克在立体主义的发展中发挥了重要作用。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-002",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel mouvement artistique est associé à Claude Monet et à son tableau Impression, soleil levant ?",
+          "options": {
+            "A": "Le surréalisme",
+            "B": "Le cubisme",
+            "C": "Le futurisme",
+            "D": "L'impressionnisme"
+          },
+          "explanation": "Le tableau de Monet a contribué à donner son nom au mouvement impressionniste."
+        },
+        "en": {
+          "question": "Which art movement is associated with Claude Monet and his painting Impression, Sunrise?",
+          "options": {
+            "A": "Surrealism",
+            "B": "Cubism",
+            "C": "Futurism",
+            "D": "Impressionism"
+          },
+          "explanation": "Monet's painting helped give the Impressionist movement its name."
+        },
+        "es": {
+          "question": "¿Qué movimiento artístico se asocia con Claude Monet y su cuadro Impresión, sol naciente?",
+          "options": {
+            "A": "El surrealismo",
+            "B": "El cubismo",
+            "C": "El futurismo",
+            "D": "El impresionismo"
+          },
+          "explanation": "La pintura de Monet contribuyó a dar nombre al movimiento impresionista."
+        },
+        "pt": {
+          "question": "Qual movimento artístico está associado a Claude Monet e à sua pintura Impressão, nascer do sol?",
+          "options": {
+            "A": "O surrealismo",
+            "B": "O cubismo",
+            "C": "O futurismo",
+            "D": "O impressionismo"
+          },
+          "explanation": "A pintura de Monet ajudou a dar nome ao movimento impressionista."
+        },
+        "ht": {
+          "question": "Ki mouvman atistik ki asosye ak Claude Monet ak tablo li Enpresyon, solèy leve?",
+          "options": {
+            "A": "Sipreyalis",
+            "B": "Kibis",
+            "C": "Fitiis",
+            "D": "Enpresyonis"
+          },
+          "explanation": "Tablo Monet la te ede bay mouvman enpresyonis la non li."
+        },
+        "de": {
+          "question": "Welche Kunstrichtung ist mit Claude Monet und seinem Gemälde Impression, Sonnenaufgang verbunden?",
+          "options": {
+            "A": "Surrealismus",
+            "B": "Kubismus",
+            "C": "Futurismus",
+            "D": "Impressionismus"
+          },
+          "explanation": "Monets Gemälde trug dazu bei, der impressionistischen Bewegung ihren Namen zu geben."
+        },
+        "ar": {
+          "question": "ما الحركة الفنية المرتبطة بكلود مونيه ولوحته انطباع، شروق الشمس؟",
+          "options": {
+            "A": "السريالية",
+            "B": "التكعيبية",
+            "C": "المستقبلية",
+            "D": "الانطباعية"
+          },
+          "explanation": "ساهمت لوحة مونيه في إطلاق اسم الحركة الانطباعية."
+        },
+        "zh-CN": {
+          "question": "哪种艺术运动与克劳德·莫奈及其画作《日出·印象》有关？",
+          "options": {
+            "A": "超现实主义",
+            "B": "立体主义",
+            "C": "未来主义",
+            "D": "印象主义"
+          },
+          "explanation": "莫奈的这幅画促成了印象主义这一名称的形成。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-003",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste a peint La Nuit étoilée en 1889 ?",
+          "options": {
+            "A": "Vincent van Gogh",
+            "B": "Paul Cézanne",
+            "C": "Henri Matisse",
+            "D": "Edvard Munch"
+          },
+          "explanation": "Vincent van Gogh a peint La Nuit étoilée en 1889."
+        },
+        "en": {
+          "question": "Which artist painted The Starry Night in 1889?",
+          "options": {
+            "A": "Vincent van Gogh",
+            "B": "Paul Cézanne",
+            "C": "Henri Matisse",
+            "D": "Edvard Munch"
+          },
+          "explanation": "Vincent van Gogh painted The Starry Night in 1889."
+        },
+        "es": {
+          "question": "¿Qué artista pintó La noche estrellada en 1889?",
+          "options": {
+            "A": "Vincent van Gogh",
+            "B": "Paul Cézanne",
+            "C": "Henri Matisse",
+            "D": "Edvard Munch"
+          },
+          "explanation": "Vincent van Gogh pintó La noche estrellada en 1889."
+        },
+        "pt": {
+          "question": "Qual artista pintou A Noite Estrelada em 1889?",
+          "options": {
+            "A": "Vincent van Gogh",
+            "B": "Paul Cézanne",
+            "C": "Henri Matisse",
+            "D": "Edvard Munch"
+          },
+          "explanation": "Vincent van Gogh pintou A Noite Estrelada em 1889."
+        },
+        "ht": {
+          "question": "Ki atis ki te pentire Tablo Lannuit Zetwal la an 1889?",
+          "options": {
+            "A": "Vincent van Gogh",
+            "B": "Paul Cézanne",
+            "C": "Henri Matisse",
+            "D": "Edvard Munch"
+          },
+          "explanation": "Vincent van Gogh te pentire Tablo Lannuit Zetwal la nan ane 1889."
+        },
+        "de": {
+          "question": "Welcher Künstler malte Die Sternennacht im Jahr 1889?",
+          "options": {
+            "A": "Vincent van Gogh",
+            "B": "Paul Cézanne",
+            "C": "Henri Matisse",
+            "D": "Edvard Munch"
+          },
+          "explanation": "Vincent van Gogh malte Die Sternennacht im Jahr 1889."
+        },
+        "ar": {
+          "question": "أي فنان رسم لوحة ليلة النجوم عام 1889؟",
+          "options": {
+            "A": "فنسنت فان غوخ",
+            "B": "بول سيزان",
+            "C": "هنري ماتيس",
+            "D": "إدفارد مونك"
+          },
+          "explanation": "رسم فنسنت فان غوخ لوحة ليلة النجوم عام 1889."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家于1889年创作了《星月夜》？",
+          "options": {
+            "A": "文森特·梵高",
+            "B": "保罗·塞尚",
+            "C": "亨利·马蒂斯",
+            "D": "爱德华·蒙克"
+          },
+          "explanation": "文森特·梵高于1889年创作了《星月夜》。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-004",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste est célèbre pour le tableau La Persistance de la mémoire, avec ses montres déformées ?",
+          "options": {
+            "A": "Wassily Kandinsky",
+            "B": "Jackson Pollock",
+            "C": "Salvador Dalí",
+            "D": "Auguste Renoir"
+          },
+          "explanation": "Salvador Dalí est un représentant majeur du surréalisme."
+        },
+        "en": {
+          "question": "Which artist is famous for The Persistence of Memory, featuring distorted clocks?",
+          "options": {
+            "A": "Wassily Kandinsky",
+            "B": "Jackson Pollock",
+            "C": "Salvador Dalí",
+            "D": "Auguste Renoir"
+          },
+          "explanation": "Salvador Dalí is a major representative of Surrealism."
+        },
+        "es": {
+          "question": "¿Qué artista es famoso por La persistencia de la memoria, con sus relojes deformados?",
+          "options": {
+            "A": "Wassily Kandinsky",
+            "B": "Jackson Pollock",
+            "C": "Salvador Dalí",
+            "D": "Auguste Renoir"
+          },
+          "explanation": "Salvador Dalí es un representante destacado del surrealismo."
+        },
+        "pt": {
+          "question": "Qual artista é famoso por A Persistência da Memória, com seus relógios deformados?",
+          "options": {
+            "A": "Wassily Kandinsky",
+            "B": "Jackson Pollock",
+            "C": "Salvador Dalí",
+            "D": "Auguste Renoir"
+          },
+          "explanation": "Salvador Dalí é um importante representante do surrealismo."
+        },
+        "ht": {
+          "question": "Ki atis ki renome pou tablo Pèsistans memwa a, kote mont yo parèt defòme?",
+          "options": {
+            "A": "Wassily Kandinsky",
+            "B": "Jackson Pollock",
+            "C": "Salvador Dalí",
+            "D": "Auguste Renoir"
+          },
+          "explanation": "Salvador Dalí se youn nan gwo reprezantan sipreyalis la."
+        },
+        "de": {
+          "question": "Welcher Künstler ist für Die Beständigkeit der Erinnerung mit den verformten Uhren bekannt?",
+          "options": {
+            "A": "Wassily Kandinsky",
+            "B": "Jackson Pollock",
+            "C": "Salvador Dalí",
+            "D": "Auguste Renoir"
+          },
+          "explanation": "Salvador Dalí ist ein bedeutender Vertreter des Surrealismus."
+        },
+        "ar": {
+          "question": "أي فنان اشتهر بلوحة إصرار الذاكرة التي تظهر فيها ساعات مشوهة؟",
+          "options": {
+            "A": "فاسيلي كاندينسكي",
+            "B": "جاكسون بولوك",
+            "C": "سلفادور دالي",
+            "D": "أوغست رينوار"
+          },
+          "explanation": "يُعد سلفادور دالي من أبرز ممثلي السريالية."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家以描绘变形时钟的《记忆的永恒》而闻名？",
+          "options": {
+            "A": "瓦西里·康定斯基",
+            "B": "杰克逊·波洛克",
+            "C": "萨尔瓦多·达利",
+            "D": "奥古斯特·雷诺阿"
+          },
+          "explanation": "萨尔瓦多·达利是超现实主义的重要代表。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-005",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel type d'art ne cherche pas nécessairement à représenter fidèlement des objets reconnaissables ?",
+          "options": {
+            "A": "Le réalisme",
+            "B": "L'art abstrait",
+            "C": "Le naturalisme",
+            "D": "Le portrait classique"
+          },
+          "explanation": "L'art abstrait privilégie les formes, les couleurs, les lignes et les compositions non figuratives."
+        },
+        "en": {
+          "question": "Which type of art does not necessarily aim to depict recognizable objects realistically?",
+          "options": {
+            "A": "Realism",
+            "B": "Abstract art",
+            "C": "Naturalism",
+            "D": "Classical portraiture"
+          },
+          "explanation": "Abstract art emphasizes forms, colors, lines, and non-representational compositions."
+        },
+        "es": {
+          "question": "¿Qué tipo de arte no busca necesariamente representar fielmente objetos reconocibles?",
+          "options": {
+            "A": "El realismo",
+            "B": "El arte abstracto",
+            "C": "El naturalismo",
+            "D": "El retrato clásico"
+          },
+          "explanation": "El arte abstracto destaca las formas, los colores, las líneas y las composiciones no figurativas."
+        },
+        "pt": {
+          "question": "Que tipo de arte não procura necessariamente representar fielmente objetos reconhecíveis?",
+          "options": {
+            "A": "O realismo",
+            "B": "A arte abstrata",
+            "C": "O naturalismo",
+            "D": "O retrato clássico"
+          },
+          "explanation": "A arte abstrata valoriza formas, cores, linhas e composições não figurativas."
+        },
+        "ht": {
+          "question": "Ki kalite atizay ki pa oblije reprezante objè moun ka rekonèt yon fason reyalis?",
+          "options": {
+            "A": "Reyalis",
+            "B": "Atizay abstrè",
+            "C": "Natiralis",
+            "D": "Pòtrè klasik"
+          },
+          "explanation": "Atizay abstrè mete aksan sou fòm, koulè, liy ak konpozisyon ki pa reprezante objè dirèkteman."
+        },
+        "de": {
+          "question": "Welche Kunstform versucht nicht unbedingt, erkennbare Gegenstände wirklichkeitsgetreu darzustellen?",
+          "options": {
+            "A": "Realismus",
+            "B": "Abstrakte Kunst",
+            "C": "Naturalismus",
+            "D": "Klassische Porträtmalerei"
+          },
+          "explanation": "Abstrakte Kunst betont Formen, Farben, Linien und nicht gegenständliche Kompositionen."
+        },
+        "ar": {
+          "question": "أي نوع من الفن لا يسعى بالضرورة إلى تصوير الأشياء المعروفة بصورة واقعية؟",
+          "options": {
+            "A": "الواقعية",
+            "B": "الفن التجريدي",
+            "C": "الطبيعية",
+            "D": "رسم الصور الشخصية الكلاسيكي"
+          },
+          "explanation": "يركز الفن التجريدي على الأشكال والألوان والخطوط والتكوينات غير التصويرية."
+        },
+        "zh-CN": {
+          "question": "哪种艺术不一定追求逼真地描绘可识别的物体？",
+          "options": {
+            "A": "现实主义",
+            "B": "抽象艺术",
+            "C": "自然主义",
+            "D": "古典肖像画"
+          },
+          "explanation": "抽象艺术强调形状、色彩、线条和非具象构图。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-006",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel peintre russe est considéré comme un pionnier de l'art abstrait ?",
+          "options": {
+            "A": "Gustav Klimt",
+            "B": "René Magritte",
+            "C": "Édouard Manet",
+            "D": "Wassily Kandinsky"
+          },
+          "explanation": "Wassily Kandinsky est l'un des pionniers majeurs de la peinture abstraite."
+        },
+        "en": {
+          "question": "Which Russian painter is considered a pioneer of abstract art?",
+          "options": {
+            "A": "Gustav Klimt",
+            "B": "René Magritte",
+            "C": "Édouard Manet",
+            "D": "Wassily Kandinsky"
+          },
+          "explanation": "Wassily Kandinsky is one of the major pioneers of abstract painting."
+        },
+        "es": {
+          "question": "¿Qué pintor ruso es considerado un pionero del arte abstracto?",
+          "options": {
+            "A": "Gustav Klimt",
+            "B": "René Magritte",
+            "C": "Édouard Manet",
+            "D": "Wassily Kandinsky"
+          },
+          "explanation": "Wassily Kandinsky es uno de los grandes pioneros de la pintura abstracta."
+        },
+        "pt": {
+          "question": "Qual pintor russo é considerado um pioneiro da arte abstrata?",
+          "options": {
+            "A": "Gustav Klimt",
+            "B": "René Magritte",
+            "C": "Édouard Manet",
+            "D": "Wassily Kandinsky"
+          },
+          "explanation": "Wassily Kandinsky é um dos principais pioneiros da pintura abstrata."
+        },
+        "ht": {
+          "question": "Ki pent ris yo konsidere kòm youn nan pyonye atizay abstrè?",
+          "options": {
+            "A": "Gustav Klimt",
+            "B": "René Magritte",
+            "C": "Édouard Manet",
+            "D": "Wassily Kandinsky"
+          },
+          "explanation": "Wassily Kandinsky se youn nan gwo pyonye penti abstrè."
+        },
+        "de": {
+          "question": "Welcher russische Maler gilt als Pionier der abstrakten Kunst?",
+          "options": {
+            "A": "Gustav Klimt",
+            "B": "René Magritte",
+            "C": "Édouard Manet",
+            "D": "Wassily Kandinsky"
+          },
+          "explanation": "Wassily Kandinsky gehört zu den bedeutenden Pionieren der abstrakten Malerei."
+        },
+        "ar": {
+          "question": "أي رسام روسي يُعد من رواد الفن التجريدي؟",
+          "options": {
+            "A": "غوستاف كليمت",
+            "B": "رينيه ماغريت",
+            "C": "إدوار مانيه",
+            "D": "فاسيلي كاندينسكي"
+          },
+          "explanation": "يُعد فاسيلي كاندينسكي من أبرز رواد الرسم التجريدي."
+        },
+        "zh-CN": {
+          "question": "哪位俄罗斯画家被认为是抽象艺术的先驱？",
+          "options": {
+            "A": "古斯塔夫·克里姆特",
+            "B": "勒内·马格里特",
+            "C": "爱德华·马奈",
+            "D": "瓦西里·康定斯基"
+          },
+          "explanation": "瓦西里·康定斯基是抽象绘画的重要先驱之一。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-007",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel mouvement artistique privilégie l'expression subjective des émotions ?",
+          "options": {
+            "A": "Le classicisme",
+            "B": "Le minimalisme",
+            "C": "L'expressionnisme",
+            "D": "Le néoclassicisme"
+          },
+          "explanation": "L'expressionnisme met l'accent sur les émotions et l'expérience subjective de l'artiste."
+        },
+        "en": {
+          "question": "Which art movement emphasizes the subjective expression of emotions?",
+          "options": {
+            "A": "Classicism",
+            "B": "Minimalism",
+            "C": "Expressionism",
+            "D": "Neoclassicism"
+          },
+          "explanation": "Expressionism emphasizes emotions and the artist's subjective experience."
+        },
+        "es": {
+          "question": "¿Qué movimiento artístico da prioridad a la expresión subjetiva de las emociones?",
+          "options": {
+            "A": "El clasicismo",
+            "B": "El minimalismo",
+            "C": "El expresionismo",
+            "D": "El neoclasicismo"
+          },
+          "explanation": "El expresionismo destaca las emociones y la experiencia subjetiva del artista."
+        },
+        "pt": {
+          "question": "Qual movimento artístico valoriza a expressão subjetiva das emoções?",
+          "options": {
+            "A": "O classicismo",
+            "B": "O minimalismo",
+            "C": "O expressionismo",
+            "D": "O neoclassicismo"
+          },
+          "explanation": "O expressionismo enfatiza as emoções e a experiência subjetiva do artista."
+        },
+        "ht": {
+          "question": "Ki mouvman atistik ki mete aksan sou fason pèsonèl pou eksprime emosyon?",
+          "options": {
+            "A": "Klasisis",
+            "B": "Minimalis",
+            "C": "Ekspresyonis",
+            "D": "Neoklasisis"
+          },
+          "explanation": "Ekspresyonis mete aksan sou emosyon ak eksperyans pèsonèl atis la."
+        },
+        "de": {
+          "question": "Welche Kunstrichtung betont den subjektiven Ausdruck von Gefühlen?",
+          "options": {
+            "A": "Klassizismus",
+            "B": "Minimalismus",
+            "C": "Expressionismus",
+            "D": "Neoklassizismus"
+          },
+          "explanation": "Der Expressionismus betont Gefühle und die subjektive Erfahrung des Künstlers."
+        },
+        "ar": {
+          "question": "أي حركة فنية تركز على التعبير الذاتي عن المشاعر؟",
+          "options": {
+            "A": "الكلاسيكية",
+            "B": "التقليلية",
+            "C": "التعبيرية",
+            "D": "الكلاسيكية الجديدة"
+          },
+          "explanation": "تركز التعبيرية على المشاعر والتجربة الذاتية للفنان."
+        },
+        "zh-CN": {
+          "question": "哪种艺术运动强调对情感的主观表达？",
+          "options": {
+            "A": "古典主义",
+            "B": "极简主义",
+            "C": "表现主义",
+            "D": "新古典主义"
+          },
+          "explanation": "表现主义强调情感以及艺术家的主观体验。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-008",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Qui a créé le célèbre tableau Le Cri ?",
+          "options": {
+            "A": "Edvard Munch",
+            "B": "Piet Mondrian",
+            "C": "Paul Gauguin",
+            "D": "Joan Miró"
+          },
+          "explanation": "Edvard Munch a réalisé plusieurs versions du Cri, œuvre majeure de l'art moderne."
+        },
+        "en": {
+          "question": "Who created the famous painting The Scream?",
+          "options": {
+            "A": "Edvard Munch",
+            "B": "Piet Mondrian",
+            "C": "Paul Gauguin",
+            "D": "Joan Miró"
+          },
+          "explanation": "Edvard Munch created several versions of The Scream, a major work of modern art."
+        },
+        "es": {
+          "question": "¿Quién creó el famoso cuadro El grito?",
+          "options": {
+            "A": "Edvard Munch",
+            "B": "Piet Mondrian",
+            "C": "Paul Gauguin",
+            "D": "Joan Miró"
+          },
+          "explanation": "Edvard Munch creó varias versiones de El grito, una obra importante del arte moderno."
+        },
+        "pt": {
+          "question": "Quem criou a famosa pintura O Grito?",
+          "options": {
+            "A": "Edvard Munch",
+            "B": "Piet Mondrian",
+            "C": "Paul Gauguin",
+            "D": "Joan Miró"
+          },
+          "explanation": "Edvard Munch criou várias versões de O Grito, uma obra importante da arte moderna."
+        },
+        "ht": {
+          "question": "Ki moun ki te kreye tablo pi popilè Rèl la?",
+          "options": {
+            "A": "Edvard Munch",
+            "B": "Piet Mondrian",
+            "C": "Paul Gauguin",
+            "D": "Joan Miró"
+          },
+          "explanation": "Edvard Munch te kreye plizyè vèsyon Rèl la, yon gwo zèv atizay modèn."
+        },
+        "de": {
+          "question": "Wer schuf das berühmte Gemälde Der Schrei?",
+          "options": {
+            "A": "Edvard Munch",
+            "B": "Piet Mondrian",
+            "C": "Paul Gauguin",
+            "D": "Joan Miró"
+          },
+          "explanation": "Edvard Munch schuf mehrere Versionen des Schreis, eines bedeutenden Werks der modernen Kunst."
+        },
+        "ar": {
+          "question": "من رسم اللوحة الشهيرة الصرخة؟",
+          "options": {
+            "A": "إدفارد مونك",
+            "B": "بيت موندريان",
+            "C": "بول غوغان",
+            "D": "خوان ميرو"
+          },
+          "explanation": "أنشأ إدفارد مونك عدة نسخ من لوحة الصرخة، وهي من الأعمال المهمة في الفن الحديث."
+        },
+        "zh-CN": {
+          "question": "谁创作了著名画作《呐喊》？",
+          "options": {
+            "A": "爱德华·蒙克",
+            "B": "皮特·蒙德里安",
+            "C": "保罗·高更",
+            "D": "胡安·米罗"
+          },
+          "explanation": "爱德华·蒙克创作了多个版本的《呐喊》，这是现代艺术的重要作品。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-009",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste est une figure majeure du pop art ?",
+          "options": {
+            "A": "Michel-Ange",
+            "B": "Johannes Vermeer",
+            "C": "Rembrandt",
+            "D": "Andy Warhol"
+          },
+          "explanation": "Andy Warhol a utilisé des images de la culture populaire et de la publicité dans ses œuvres."
+        },
+        "en": {
+          "question": "Which artist is a major figure of Pop Art?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Johannes Vermeer",
+            "C": "Rembrandt",
+            "D": "Andy Warhol"
+          },
+          "explanation": "Andy Warhol used images from popular culture and advertising in his artworks."
+        },
+        "es": {
+          "question": "¿Qué artista es una figura destacada del arte pop?",
+          "options": {
+            "A": "Miguel Ángel",
+            "B": "Johannes Vermeer",
+            "C": "Rembrandt",
+            "D": "Andy Warhol"
+          },
+          "explanation": "Andy Warhol utilizó imágenes de la cultura popular y la publicidad en sus obras."
+        },
+        "pt": {
+          "question": "Qual artista é uma figura importante da pop art?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Johannes Vermeer",
+            "C": "Rembrandt",
+            "D": "Andy Warhol"
+          },
+          "explanation": "Andy Warhol utilizou imagens da cultura popular e da publicidade em suas obras."
+        },
+        "ht": {
+          "question": "Ki atis ki se youn nan gwo figi atizay pop la?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Johannes Vermeer",
+            "C": "Rembrandt",
+            "D": "Andy Warhol"
+          },
+          "explanation": "Andy Warhol te sèvi ak imaj kilti popilè ak piblisite nan zèv li yo."
+        },
+        "de": {
+          "question": "Welcher Künstler ist eine bedeutende Figur der Pop-Art?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Johannes Vermeer",
+            "C": "Rembrandt",
+            "D": "Andy Warhol"
+          },
+          "explanation": "Andy Warhol verwendete Bilder aus Popkultur und Werbung in seinen Kunstwerken."
+        },
+        "ar": {
+          "question": "أي فنان يُعد من أبرز شخصيات فن البوب؟",
+          "options": {
+            "A": "مايكل أنجلو",
+            "B": "يوهانس فيرمير",
+            "C": "رامبرانت",
+            "D": "آندي وارهول"
+          },
+          "explanation": "استخدم آندي وارهول صور الثقافة الشعبية والإعلانات في أعماله الفنية."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家是波普艺术的重要代表？",
+          "options": {
+            "A": "米开朗基罗",
+            "B": "约翰内斯·维米尔",
+            "C": "伦勃朗",
+            "D": "安迪·沃霍尔"
+          },
+          "explanation": "安迪·沃霍尔在作品中使用了大众文化和广告的图像。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-010",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel mouvement artistique né en Italie au début du XXe siècle célèbre la vitesse et la technologie ?",
+          "options": {
+            "A": "Le baroque",
+            "B": "Le futurisme",
+            "C": "Le rococo",
+            "D": "Le symbolisme"
+          },
+          "explanation": "Le futurisme valorise la vitesse, le mouvement, les machines et la modernité."
+        },
+        "en": {
+          "question": "Which art movement, born in Italy in the early 20th century, celebrates speed and technology?",
+          "options": {
+            "A": "Baroque",
+            "B": "Futurism",
+            "C": "Rococo",
+            "D": "Symbolism"
+          },
+          "explanation": "Futurism celebrates speed, movement, machines, and modernity."
+        },
+        "es": {
+          "question": "¿Qué movimiento artístico nacido en Italia a principios del siglo XX celebra la velocidad y la tecnología?",
+          "options": {
+            "A": "El barroco",
+            "B": "El futurismo",
+            "C": "El rococó",
+            "D": "El simbolismo"
+          },
+          "explanation": "El futurismo valora la velocidad, el movimiento, las máquinas y la modernidad."
+        },
+        "pt": {
+          "question": "Qual movimento artístico, surgido na Itália no início do século XX, celebra a velocidade e a tecnologia?",
+          "options": {
+            "A": "O barroco",
+            "B": "O futurismo",
+            "C": "O rococó",
+            "D": "O simbolismo"
+          },
+          "explanation": "O futurismo valoriza a velocidade, o movimento, as máquinas e a modernidade."
+        },
+        "ht": {
+          "question": "Ki mouvman atistik ki te parèt ann Itali nan kòmansman 20yèm syèk la epi ki selebre vitès ak teknoloji?",
+          "options": {
+            "A": "Barok",
+            "B": "Fitiis",
+            "C": "Rokoko",
+            "D": "Senbolis"
+          },
+          "explanation": "Fitiis bay vitès, mouvman, machin ak lavi modèn anpil valè."
+        },
+        "de": {
+          "question": "Welche Kunstrichtung entstand Anfang des 20. Jahrhunderts in Italien und feiert Geschwindigkeit und Technik?",
+          "options": {
+            "A": "Barock",
+            "B": "Futurismus",
+            "C": "Rokoko",
+            "D": "Symbolismus"
+          },
+          "explanation": "Der Futurismus schätzt Geschwindigkeit, Bewegung, Maschinen und Modernität."
+        },
+        "ar": {
+          "question": "أي حركة فنية ظهرت في إيطاليا في أوائل القرن العشرين واحتفت بالسرعة والتكنولوجيا؟",
+          "options": {
+            "A": "الباروك",
+            "B": "المستقبلية",
+            "C": "الروكوكو",
+            "D": "الرمزية"
+          },
+          "explanation": "تُقدّر المستقبلية السرعة والحركة والآلات والحداثة."
+        },
+        "zh-CN": {
+          "question": "哪种艺术运动于20世纪初诞生于意大利，并赞颂速度与技术？",
+          "options": {
+            "A": "巴洛克风格",
+            "B": "未来主义",
+            "C": "洛可可风格",
+            "D": "象征主义"
+          },
+          "explanation": "未来主义推崇速度、运动、机器和现代性。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-011",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel peintre néerlandais est connu pour ses compositions géométriques avec des lignes noires et des couleurs primaires ?",
+          "options": {
+            "A": "Piet Mondrian",
+            "B": "Rembrandt",
+            "C": "Jan Vermeer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Piet Mondrian est associé au néoplasticisme et à ses compositions géométriques."
+        },
+        "en": {
+          "question": "Which Dutch painter is known for geometric compositions with black lines and primary colors?",
+          "options": {
+            "A": "Piet Mondrian",
+            "B": "Rembrandt",
+            "C": "Jan Vermeer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Piet Mondrian is associated with Neo-Plasticism and geometric compositions."
+        },
+        "es": {
+          "question": "¿Qué pintor neerlandés es conocido por sus composiciones geométricas con líneas negras y colores primarios?",
+          "options": {
+            "A": "Piet Mondrian",
+            "B": "Rembrandt",
+            "C": "Jan Vermeer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Piet Mondrian está asociado con el neoplasticismo y las composiciones geométricas."
+        },
+        "pt": {
+          "question": "Qual pintor neerlandês é conhecido por composições geométricas com linhas pretas e cores primárias?",
+          "options": {
+            "A": "Piet Mondrian",
+            "B": "Rembrandt",
+            "C": "Jan Vermeer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Piet Mondrian está associado ao neoplasticismo e às composições geométricas."
+        },
+        "ht": {
+          "question": "Ki pent neyelandè ki renome pou konpozisyon jewometrik ak liy nwa ak koulè prensipal?",
+          "options": {
+            "A": "Piet Mondrian",
+            "B": "Rembrandt",
+            "C": "Jan Vermeer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Piet Mondrian asosye ak neoplastisis ak konpozisyon jewometrik."
+        },
+        "de": {
+          "question": "Welcher niederländische Maler ist für geometrische Kompositionen mit schwarzen Linien und Grundfarben bekannt?",
+          "options": {
+            "A": "Piet Mondrian",
+            "B": "Rembrandt",
+            "C": "Jan Vermeer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Piet Mondrian wird mit dem Neoplastizismus und geometrischen Kompositionen verbunden."
+        },
+        "ar": {
+          "question": "أي رسام هولندي اشتهر بتكويناته الهندسية ذات الخطوط السوداء والألوان الأساسية؟",
+          "options": {
+            "A": "بيت موندريان",
+            "B": "رامبرانت",
+            "C": "يان فيرمير",
+            "D": "هيرونيموس بوش"
+          },
+          "explanation": "يرتبط بيت موندريان بالحركة النيو بلاستيكية والتكوينات الهندسية."
+        },
+        "zh-CN": {
+          "question": "哪位荷兰画家以黑线和原色构成的几何作品而闻名？",
+          "options": {
+            "A": "皮特·蒙德里安",
+            "B": "伦勃朗",
+            "C": "扬·维米尔",
+            "D": "希罗尼穆斯·博斯"
+          },
+          "explanation": "皮特·蒙德里安与新造型主义及几何构图有关。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-012",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste espagnol a joué un rôle central dans la naissance du cubisme avec Georges Braque ?",
+          "options": {
+            "A": "Francisco de Goya",
+            "B": "Joan Miró",
+            "C": "Pablo Picasso",
+            "D": "Diego Velázquez"
+          },
+          "explanation": "Pablo Picasso et Georges Braque sont les deux artistes les plus étroitement associés à la naissance du cubisme."
+        },
+        "en": {
+          "question": "Which Spanish artist played a central role in the birth of Cubism with Georges Braque?",
+          "options": {
+            "A": "Francisco de Goya",
+            "B": "Joan Miró",
+            "C": "Pablo Picasso",
+            "D": "Diego Velázquez"
+          },
+          "explanation": "Pablo Picasso and Georges Braque are the two artists most closely associated with the birth of Cubism."
+        },
+        "es": {
+          "question": "¿Qué artista español desempeñó un papel central en el nacimiento del cubismo junto con Georges Braque?",
+          "options": {
+            "A": "Francisco de Goya",
+            "B": "Joan Miró",
+            "C": "Pablo Picasso",
+            "D": "Diego Velázquez"
+          },
+          "explanation": "Pablo Picasso y Georges Braque son los dos artistas más vinculados al nacimiento del cubismo."
+        },
+        "pt": {
+          "question": "Qual artista espanhol teve papel central no nascimento do cubismo com Georges Braque?",
+          "options": {
+            "A": "Francisco de Goya",
+            "B": "Joan Miró",
+            "C": "Pablo Picasso",
+            "D": "Diego Velázquez"
+          },
+          "explanation": "Pablo Picasso e Georges Braque são os dois artistas mais associados ao nascimento do cubismo."
+        },
+        "ht": {
+          "question": "Ki atis panyòl ki te jwe yon wòl santral nan nesans kibis la ansanm ak Georges Braque?",
+          "options": {
+            "A": "Francisco de Goya",
+            "B": "Joan Miró",
+            "C": "Pablo Picasso",
+            "D": "Diego Velázquez"
+          },
+          "explanation": "Pablo Picasso ak Georges Braque se de atis ki pi asosye ak nesans kibis la."
+        },
+        "de": {
+          "question": "Welcher spanische Künstler spielte zusammen mit Georges Braque eine zentrale Rolle bei der Entstehung des Kubismus?",
+          "options": {
+            "A": "Francisco de Goya",
+            "B": "Joan Miró",
+            "C": "Pablo Picasso",
+            "D": "Diego Velázquez"
+          },
+          "explanation": "Pablo Picasso und Georges Braque sind die beiden Künstler, die am engsten mit der Entstehung des Kubismus verbunden sind."
+        },
+        "ar": {
+          "question": "أي فنان إسباني لعب دورًا محوريًا في نشأة التكعيبية مع جورج براك؟",
+          "options": {
+            "A": "فرانسيسكو غويا",
+            "B": "خوان ميرو",
+            "C": "بابلو بيكاسو",
+            "D": "دييغو فيلاسكيز"
+          },
+          "explanation": "يُعد بابلو بيكاسو وجورج براك أكثر فنانين ارتباطًا بنشأة التكعيبية."
+        },
+        "zh-CN": {
+          "question": "哪位西班牙艺术家与乔治·布拉克共同在立体主义诞生中发挥了核心作用？",
+          "options": {
+            "A": "弗朗西斯科·戈雅",
+            "B": "胡安·米罗",
+            "C": "巴勃罗·毕加索",
+            "D": "迭戈·委拉斯开兹"
+          },
+          "explanation": "巴勃罗·毕加索和乔治·布拉克是与立体主义诞生关系最密切的两位艺术家。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-013",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel mouvement artistique explore les rêves et l'inconscient ?",
+          "options": {
+            "A": "Le réalisme",
+            "B": "Le surréalisme",
+            "C": "Le néoclassicisme",
+            "D": "L'impressionnisme"
+          },
+          "explanation": "Le surréalisme s'intéresse aux rêves, à l'imagination et aux mécanismes de l'inconscient."
+        },
+        "en": {
+          "question": "Which art movement explores dreams and the unconscious?",
+          "options": {
+            "A": "Realism",
+            "B": "Surrealism",
+            "C": "Neoclassicism",
+            "D": "Impressionism"
+          },
+          "explanation": "Surrealism explores dreams, imagination, and the workings of the unconscious."
+        },
+        "es": {
+          "question": "¿Qué movimiento artístico explora los sueños y el inconsciente?",
+          "options": {
+            "A": "El realismo",
+            "B": "El surrealismo",
+            "C": "El neoclasicismo",
+            "D": "El impresionismo"
+          },
+          "explanation": "El surrealismo explora los sueños, la imaginación y los mecanismos del inconsciente."
+        },
+        "pt": {
+          "question": "Qual movimento artístico explora os sonhos e o inconsciente?",
+          "options": {
+            "A": "O realismo",
+            "B": "O surrealismo",
+            "C": "O neoclassicismo",
+            "D": "O impressionismo"
+          },
+          "explanation": "O surrealismo explora os sonhos, a imaginação e os mecanismos do inconsciente."
+        },
+        "ht": {
+          "question": "Ki mouvman atistik ki eksplore rèv ak sa ki nan enkonsyan an?",
+          "options": {
+            "A": "Reyalis",
+            "B": "Sipreyalis",
+            "C": "Neoklasisis",
+            "D": "Enpresyonis"
+          },
+          "explanation": "Sipreyalis enterese nan rèv, imajinasyon ak sa k ap pase nan enkonsyan an."
+        },
+        "de": {
+          "question": "Welche Kunstrichtung erforscht Träume und das Unbewusste?",
+          "options": {
+            "A": "Realismus",
+            "B": "Surrealismus",
+            "C": "Neoklassizismus",
+            "D": "Impressionismus"
+          },
+          "explanation": "Der Surrealismus beschäftigt sich mit Träumen, Fantasie und den Vorgängen des Unbewussten."
+        },
+        "ar": {
+          "question": "أي حركة فنية تستكشف الأحلام واللاوعي؟",
+          "options": {
+            "A": "الواقعية",
+            "B": "السريالية",
+            "C": "الكلاسيكية الجديدة",
+            "D": "الانطباعية"
+          },
+          "explanation": "تهتم السريالية بالأحلام والخيال وآليات اللاوعي."
+        },
+        "zh-CN": {
+          "question": "哪种艺术运动探索梦境和潜意识？",
+          "options": {
+            "A": "现实主义",
+            "B": "超现实主义",
+            "C": "新古典主义",
+            "D": "印象主义"
+          },
+          "explanation": "超现实主义关注梦境、想象力以及潜意识的活动。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-014",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste américain est connu pour sa technique de peinture appelée dripping ?",
+          "options": {
+            "A": "Edward Hopper",
+            "B": "Roy Lichtenstein",
+            "C": "Georgia O'Keeffe",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Jackson Pollock est associé à l'expressionnisme abstrait et à la technique du dripping."
+        },
+        "en": {
+          "question": "Which American artist is known for the painting technique called dripping?",
+          "options": {
+            "A": "Edward Hopper",
+            "B": "Roy Lichtenstein",
+            "C": "Georgia O'Keeffe",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Jackson Pollock is associated with Abstract Expressionism and the dripping technique."
+        },
+        "es": {
+          "question": "¿Qué artista estadounidense es conocido por la técnica pictórica llamada dripping?",
+          "options": {
+            "A": "Edward Hopper",
+            "B": "Roy Lichtenstein",
+            "C": "Georgia O'Keeffe",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Jackson Pollock está asociado con el expresionismo abstracto y la técnica del dripping."
+        },
+        "pt": {
+          "question": "Qual artista americano é conhecido pela técnica de pintura chamada dripping?",
+          "options": {
+            "A": "Edward Hopper",
+            "B": "Roy Lichtenstein",
+            "C": "Georgia O'Keeffe",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Jackson Pollock está associado ao expressionismo abstrato e à técnica do dripping."
+        },
+        "ht": {
+          "question": "Ki atis ameriken ki renome pou teknik penti yo rele dripping lan?",
+          "options": {
+            "A": "Edward Hopper",
+            "B": "Roy Lichtenstein",
+            "C": "Georgia O'Keeffe",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Jackson Pollock asosye ak ekspresyonis abstrè ak teknik dripping lan."
+        },
+        "de": {
+          "question": "Welcher amerikanische Künstler ist für die Maltechnik Dripping bekannt?",
+          "options": {
+            "A": "Edward Hopper",
+            "B": "Roy Lichtenstein",
+            "C": "Georgia O'Keeffe",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Jackson Pollock wird mit dem Abstrakten Expressionismus und der Dripping-Technik verbunden."
+        },
+        "ar": {
+          "question": "أي فنان أمريكي اشتهر بتقنية الرسم المعروفة باسم التنقيط؟",
+          "options": {
+            "A": "إدوارد هوبر",
+            "B": "روي ليختنشتاين",
+            "C": "جورجيا أوكيف",
+            "D": "جاكسون بولوك"
+          },
+          "explanation": "يرتبط جاكسون بولوك بالتعبيرية التجريدية وتقنية التنقيط."
+        },
+        "zh-CN": {
+          "question": "哪位美国艺术家以滴画技法而闻名？",
+          "options": {
+            "A": "爱德华·霍珀",
+            "B": "罗伊·利希滕斯坦",
+            "C": "乔治亚·欧姬芙",
+            "D": "杰克逊·波洛克"
+          },
+          "explanation": "杰克逊·波洛克与抽象表现主义及滴画技法有关。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-015",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel peintre belge est célèbre pour ses images énigmatiques et ses hommes au chapeau melon ?",
+          "options": {
+            "A": "René Magritte",
+            "B": "Paul Delvaux",
+            "C": "James Ensor",
+            "D": "Constant Permeke"
+          },
+          "explanation": "René Magritte est un peintre surréaliste belge connu pour ses images mystérieuses."
+        },
+        "en": {
+          "question": "Which Belgian painter is famous for enigmatic images and men wearing bowler hats?",
+          "options": {
+            "A": "René Magritte",
+            "B": "Paul Delvaux",
+            "C": "James Ensor",
+            "D": "Constant Permeke"
+          },
+          "explanation": "René Magritte was a Belgian surrealist painter known for mysterious images."
+        },
+        "es": {
+          "question": "¿Qué pintor belga es famoso por sus imágenes enigmáticas y sus hombres con bombín?",
+          "options": {
+            "A": "René Magritte",
+            "B": "Paul Delvaux",
+            "C": "James Ensor",
+            "D": "Constant Permeke"
+          },
+          "explanation": "René Magritte fue un pintor surrealista belga conocido por sus imágenes misteriosas."
+        },
+        "pt": {
+          "question": "Qual pintor belga é famoso por suas imagens enigmáticas e homens com chapéu-coco?",
+          "options": {
+            "A": "René Magritte",
+            "B": "Paul Delvaux",
+            "C": "James Ensor",
+            "D": "Constant Permeke"
+          },
+          "explanation": "René Magritte foi um pintor surrealista belga conhecido por suas imagens misteriosas."
+        },
+        "ht": {
+          "question": "Ki pent bèlj ki renome pou imaj misterye li yo ak mesye ki mete chapo won?",
+          "options": {
+            "A": "René Magritte",
+            "B": "Paul Delvaux",
+            "C": "James Ensor",
+            "D": "Constant Permeke"
+          },
+          "explanation": "René Magritte se yon pent sipreyalis bèlj ki te renome pou imaj misterye li yo."
+        },
+        "de": {
+          "question": "Welcher belgische Maler ist für rätselhafte Bilder und Männer mit Melone bekannt?",
+          "options": {
+            "A": "René Magritte",
+            "B": "Paul Delvaux",
+            "C": "James Ensor",
+            "D": "Constant Permeke"
+          },
+          "explanation": "René Magritte war ein belgischer surrealistischer Maler, bekannt für geheimnisvolle Bilder."
+        },
+        "ar": {
+          "question": "أي رسام بلجيكي اشتهر بصوره الغامضة والرجال الذين يرتدون القبعات المستديرة؟",
+          "options": {
+            "A": "رينيه ماغريت",
+            "B": "بول ديلفو",
+            "C": "جيمس إنسور",
+            "D": "كونستانت بيرميكه"
+          },
+          "explanation": "كان رينيه ماغريت رسامًا سرياليًا بلجيكيًا اشتهر بصوره الغامضة."
+        },
+        "zh-CN": {
+          "question": "哪位比利时画家以神秘图像和戴圆顶礼帽的男子而闻名？",
+          "options": {
+            "A": "勒内·马格里特",
+            "B": "保罗·德尔沃",
+            "C": "詹姆斯·恩索尔",
+            "D": "康斯坦特·佩尔梅克"
+          },
+          "explanation": "勒内·马格里特是比利时超现实主义画家，以神秘图像闻名。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-016",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel mouvement artistique cherche à réduire une œuvre à ses éléments essentiels ?",
+          "options": {
+            "A": "Le rococo",
+            "B": "Le romantisme",
+            "C": "Le minimalisme",
+            "D": "Le baroque"
+          },
+          "explanation": "Le minimalisme privilégie la simplicité et la réduction des formes et des éléments."
+        },
+        "en": {
+          "question": "Which art movement seeks to reduce an artwork to its essential elements?",
+          "options": {
+            "A": "Rococo",
+            "B": "Romanticism",
+            "C": "Minimalism",
+            "D": "Baroque"
+          },
+          "explanation": "Minimalism emphasizes simplicity and the reduction of forms and elements."
+        },
+        "es": {
+          "question": "¿Qué movimiento artístico busca reducir una obra a sus elementos esenciales?",
+          "options": {
+            "A": "El rococó",
+            "B": "El romanticismo",
+            "C": "El minimalismo",
+            "D": "El barroco"
+          },
+          "explanation": "El minimalismo destaca la simplicidad y la reducción de formas y elementos."
+        },
+        "pt": {
+          "question": "Qual movimento artístico procura reduzir uma obra aos seus elementos essenciais?",
+          "options": {
+            "A": "O rococó",
+            "B": "O romantismo",
+            "C": "O minimalismo",
+            "D": "O barroco"
+          },
+          "explanation": "O minimalismo valoriza a simplicidade e a redução de formas e elementos."
+        },
+        "ht": {
+          "question": "Ki mouvman atistik ki chèche redui yon zèv ak eleman ki pi nesesè yo?",
+          "options": {
+            "A": "Rokoko",
+            "B": "Romantis",
+            "C": "Minimalis",
+            "D": "Barok"
+          },
+          "explanation": "Minimalis mete aksan sou senplisite ak rediksyon fòm ak eleman."
+        },
+        "de": {
+          "question": "Welche Kunstrichtung versucht, ein Kunstwerk auf seine wesentlichen Elemente zu reduzieren?",
+          "options": {
+            "A": "Rokoko",
+            "B": "Romantik",
+            "C": "Minimalismus",
+            "D": "Barock"
+          },
+          "explanation": "Der Minimalismus betont Einfachheit und die Reduzierung von Formen und Elementen."
+        },
+        "ar": {
+          "question": "أي حركة فنية تسعى إلى اختزال العمل الفني في عناصره الأساسية؟",
+          "options": {
+            "A": "الروكوكو",
+            "B": "الرومانسية",
+            "C": "التقليلية",
+            "D": "الباروك"
+          },
+          "explanation": "تركز التقليلية على البساطة وتقليل الأشكال والعناصر."
+        },
+        "zh-CN": {
+          "question": "哪种艺术运动试图将作品简化为基本元素？",
+          "options": {
+            "A": "洛可可风格",
+            "B": "浪漫主义",
+            "C": "极简主义",
+            "D": "巴洛克风格"
+          },
+          "explanation": "极简主义强调简洁以及对形状和元素的精简。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-017",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste a réalisé une célèbre série d'œuvres représentant des boîtes de soupe Campbell ?",
+          "options": {
+            "A": "Mark Rothko",
+            "B": "Andy Warhol",
+            "C": "Willem de Kooning",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Andy Warhol a transformé des images de produits de consommation en œuvres emblématiques du pop art."
+        },
+        "en": {
+          "question": "Which artist created a famous series of works depicting Campbell's Soup cans?",
+          "options": {
+            "A": "Mark Rothko",
+            "B": "Andy Warhol",
+            "C": "Willem de Kooning",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Andy Warhol transformed images of consumer products into iconic Pop Art works."
+        },
+        "es": {
+          "question": "¿Qué artista creó una famosa serie de obras que representan latas de sopa Campbell?",
+          "options": {
+            "A": "Mark Rothko",
+            "B": "Andy Warhol",
+            "C": "Willem de Kooning",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Andy Warhol convirtió imágenes de productos de consumo en obras emblemáticas del arte pop."
+        },
+        "pt": {
+          "question": "Qual artista criou uma famosa série de obras que representam latas de sopa Campbell?",
+          "options": {
+            "A": "Mark Rothko",
+            "B": "Andy Warhol",
+            "C": "Willem de Kooning",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Andy Warhol transformou imagens de produtos de consumo em obras emblemáticas da pop art."
+        },
+        "ht": {
+          "question": "Ki atis ki te kreye yon seri zèv popilè ki montre bwat soup Campbell?",
+          "options": {
+            "A": "Mark Rothko",
+            "B": "Andy Warhol",
+            "C": "Willem de Kooning",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Andy Warhol te transfòme imaj pwodwi konsomatè an gwo zèv atizay pop."
+        },
+        "de": {
+          "question": "Welcher Künstler schuf eine berühmte Werkserie mit Campbell's-Suppendosen?",
+          "options": {
+            "A": "Mark Rothko",
+            "B": "Andy Warhol",
+            "C": "Willem de Kooning",
+            "D": "Jackson Pollock"
+          },
+          "explanation": "Andy Warhol verwandelte Bilder von Konsumprodukten in ikonische Pop-Art-Werke."
+        },
+        "ar": {
+          "question": "أي فنان أنشأ سلسلة شهيرة من الأعمال التي تصور علب حساء كامبل؟",
+          "options": {
+            "A": "مارك روثكو",
+            "B": "آندي وارهول",
+            "C": "ويليم دي كونينغ",
+            "D": "جاكسون بولوك"
+          },
+          "explanation": "حوّل آندي وارهول صور المنتجات الاستهلاكية إلى أعمال بارزة في فن البوب."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家创作了描绘金宝汤罐头的著名系列作品？",
+          "options": {
+            "A": "马克·罗斯科",
+            "B": "安迪·沃霍尔",
+            "C": "威廉·德·库宁",
+            "D": "杰克逊·波洛克"
+          },
+          "explanation": "安迪·沃霍尔将消费品图像转化为标志性的波普艺术作品。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-018",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel courant artistique place l'idée ou le concept au centre de l'œuvre ?",
+          "options": {
+            "A": "L'art conceptuel",
+            "B": "L'art gothique",
+            "C": "Le rococo",
+            "D": "Le maniérisme"
+          },
+          "explanation": "Dans l'art conceptuel, l'idée derrière l'œuvre est souvent plus importante que sa forme matérielle."
+        },
+        "en": {
+          "question": "Which art movement places the idea or concept at the center of the artwork?",
+          "options": {
+            "A": "Conceptual art",
+            "B": "Gothic art",
+            "C": "Rococo",
+            "D": "Mannerism"
+          },
+          "explanation": "In conceptual art, the idea behind the work is often more important than its physical form."
+        },
+        "es": {
+          "question": "¿Qué corriente artística sitúa la idea o el concepto en el centro de la obra?",
+          "options": {
+            "A": "El arte conceptual",
+            "B": "El arte gótico",
+            "C": "El rococó",
+            "D": "El manierismo"
+          },
+          "explanation": "En el arte conceptual, la idea detrás de la obra suele ser más importante que su forma material."
+        },
+        "pt": {
+          "question": "Qual corrente artística coloca a ideia ou o conceito no centro da obra?",
+          "options": {
+            "A": "A arte conceitual",
+            "B": "A arte gótica",
+            "C": "O rococó",
+            "D": "O maneirismo"
+          },
+          "explanation": "Na arte conceitual, a ideia por trás da obra costuma ser mais importante que sua forma material."
+        },
+        "ht": {
+          "question": "Ki kouran atistik ki mete lide oswa konsèp la nan sant zèv la?",
+          "options": {
+            "A": "Atizay konseptyèl",
+            "B": "Atizay gotik",
+            "C": "Rokoko",
+            "D": "Manyeris"
+          },
+          "explanation": "Nan atizay konseptyèl, lide ki dèyè zèv la souvan pi enpòtan pase fòm fizik li."
+        },
+        "de": {
+          "question": "Welche Kunstrichtung stellt die Idee oder das Konzept in den Mittelpunkt des Kunstwerks?",
+          "options": {
+            "A": "Konzeptkunst",
+            "B": "Gotik",
+            "C": "Rokoko",
+            "D": "Manierismus"
+          },
+          "explanation": "In der Konzeptkunst ist die Idee hinter dem Werk oft wichtiger als seine materielle Form."
+        },
+        "ar": {
+          "question": "أي تيار فني يضع الفكرة أو المفهوم في مركز العمل الفني؟",
+          "options": {
+            "A": "الفن المفاهيمي",
+            "B": "الفن القوطي",
+            "C": "الروكوكو",
+            "D": "المانيرية"
+          },
+          "explanation": "في الفن المفاهيمي تكون الفكرة وراء العمل غالبًا أهم من شكله المادي."
+        },
+        "zh-CN": {
+          "question": "哪种艺术流派将思想或概念置于作品的核心？",
+          "options": {
+            "A": "观念艺术",
+            "B": "哥特艺术",
+            "C": "洛可可风格",
+            "D": "矫饰主义"
+          },
+          "explanation": "在观念艺术中，作品背后的思想通常比其物质形式更重要。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-019",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle artiste japonaise est connue pour ses installations immersives avec des miroirs et des motifs de pois ?",
+          "options": {
+            "A": "Hiroshige",
+            "B": "Taro Okamoto",
+            "C": "Takashi Murakami",
+            "D": "Yayoi Kusama"
+          },
+          "explanation": "Yayoi Kusama est connue pour ses installations immersives, ses miroirs et ses motifs de pois répétés."
+        },
+        "en": {
+          "question": "Which Japanese artist is known for immersive installations with mirrors and polka-dot patterns?",
+          "options": {
+            "A": "Hiroshige",
+            "B": "Taro Okamoto",
+            "C": "Takashi Murakami",
+            "D": "Yayoi Kusama"
+          },
+          "explanation": "Yayoi Kusama is known for immersive installations, mirrors, and repeated polka-dot patterns."
+        },
+        "es": {
+          "question": "¿Qué artista japonesa es conocida por sus instalaciones inmersivas con espejos y motivos de puntos?",
+          "options": {
+            "A": "Hiroshige",
+            "B": "Taro Okamoto",
+            "C": "Takashi Murakami",
+            "D": "Yayoi Kusama"
+          },
+          "explanation": "Yayoi Kusama es conocida por sus instalaciones inmersivas, espejos y patrones repetidos de puntos."
+        },
+        "pt": {
+          "question": "Qual artista japonesa é conhecida por suas instalações imersivas com espelhos e padrões de bolinhas?",
+          "options": {
+            "A": "Hiroshige",
+            "B": "Taro Okamoto",
+            "C": "Takashi Murakami",
+            "D": "Yayoi Kusama"
+          },
+          "explanation": "Yayoi Kusama é conhecida por suas instalações imersivas, espelhos e padrões repetidos de bolinhas."
+        },
+        "ht": {
+          "question": "Ki atis japonèz ki renome pou enstalasyon li yo ak glas ak desen pwen?",
+          "options": {
+            "A": "Hiroshige",
+            "B": "Taro Okamoto",
+            "C": "Takashi Murakami",
+            "D": "Yayoi Kusama"
+          },
+          "explanation": "Yayoi Kusama renome pou enstalasyon kote moun ka antre, glas ak desen pwen ki repete."
+        },
+        "de": {
+          "question": "Welche japanische Künstlerin ist für immersive Installationen mit Spiegeln und Punktmustern bekannt?",
+          "options": {
+            "A": "Hiroshige",
+            "B": "Taro Okamoto",
+            "C": "Takashi Murakami",
+            "D": "Yayoi Kusama"
+          },
+          "explanation": "Yayoi Kusama ist für immersive Installationen, Spiegel und wiederholte Punktmuster bekannt."
+        },
+        "ar": {
+          "question": "أي فنانة يابانية اشتهرت بالتركيبات الفنية الغامرة التي تستخدم المرايا وأنماط النقاط؟",
+          "options": {
+            "A": "هيروشيغه",
+            "B": "تارو أوكاموتو",
+            "C": "تاكاشي موراكامي",
+            "D": "يايوي كوساما"
+          },
+          "explanation": "تشتهر يايوي كوساما بتركيباتها الغامرة ومراياها وأنماط النقاط المتكررة."
+        },
+        "zh-CN": {
+          "question": "哪位日本艺术家以使用镜子和圆点图案的沉浸式装置作品而闻名？",
+          "options": {
+            "A": "歌川广重",
+            "B": "冈本太郎",
+            "C": "村上隆",
+            "D": "草间弥生"
+          },
+          "explanation": "草间弥生以沉浸式装置、镜子和重复的圆点图案而闻名。"
+        }
+      }
+    },
+    {
+      "id": "ART-008-020",
+      "categoryId": "arts",
+      "seriesId": "ART-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on une œuvre créée spécialement pour un lieu précis ?",
+          "options": {
+            "A": "Une nature morte",
+            "B": "Un portrait",
+            "C": "Une œuvre in situ",
+            "D": "Une gravure"
+          },
+          "explanation": "Une œuvre in situ est conçue en fonction de son emplacement et de son environnement."
+        },
+        "en": {
+          "question": "What do we call an artwork created specifically for a particular location?",
+          "options": {
+            "A": "A still life",
+            "B": "A portrait",
+            "C": "A site-specific artwork",
+            "D": "An engraving"
+          },
+          "explanation": "A site-specific artwork is designed in relation to its location and surroundings."
+        },
+        "es": {
+          "question": "¿Cómo se llama una obra creada especialmente para un lugar determinado?",
+          "options": {
+            "A": "Un bodegón",
+            "B": "Un retrato",
+            "C": "Una obra in situ",
+            "D": "Un grabado"
+          },
+          "explanation": "Una obra in situ se diseña teniendo en cuenta su ubicación y su entorno."
+        },
+        "pt": {
+          "question": "Como se chama uma obra criada especialmente para um local específico?",
+          "options": {
+            "A": "Uma natureza-morta",
+            "B": "Um retrato",
+            "C": "Uma obra in situ",
+            "D": "Uma gravura"
+          },
+          "explanation": "Uma obra in situ é concebida em relação ao seu local e ao ambiente ao redor."
+        },
+        "ht": {
+          "question": "Ki jan yo rele yon zèv atistik yo kreye espesyalman pou yon kote presi?",
+          "options": {
+            "A": "Yon nati mò",
+            "B": "Yon pòtrè",
+            "C": "Yon zèv in situ",
+            "D": "Yon gravur"
+          },
+          "explanation": "Yo kreye yon zèv in situ selon kote li ye a ak anviwònman li."
+        },
+        "de": {
+          "question": "Wie nennt man ein Kunstwerk, das speziell für einen bestimmten Ort geschaffen wurde?",
+          "options": {
+            "A": "Ein Stillleben",
+            "B": "Ein Porträt",
+            "C": "Ein ortsspezifisches Kunstwerk",
+            "D": "Ein Stich"
+          },
+          "explanation": "Ein ortsspezifisches Kunstwerk wird in Bezug auf seinen Standort und seine Umgebung entworfen."
+        },
+        "ar": {
+          "question": "ما اسم العمل الفني الذي يُنشأ خصيصًا لموقع محدد؟",
+          "options": {
+            "A": "طبيعة صامتة",
+            "B": "صورة شخصية",
+            "C": "عمل فني موقعي",
+            "D": "حفر فني"
+          },
+          "explanation": "يُصمم العمل الفني الموقعي بما يتناسب مع مكانه والبيئة المحيطة به."
+        },
+        "zh-CN": {
+          "question": "专门为某个特定地点创作的艺术作品叫什么？",
+          "options": {
+            "A": "静物画",
+            "B": "肖像画",
+            "C": "场域特定艺术作品",
+            "D": "版画"
+          },
+          "explanation": "场域特定艺术作品是根据其所在地点及周围环境专门设计的。"
+        }
+      }
+    }
+  ]
+}

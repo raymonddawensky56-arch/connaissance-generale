@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ART-003-001",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel matériau était très utilisé dans la sculpture de la Grèce antique ?",
+        "options": {
+          "A": "Le marbre",
+          "B": "Le plastique",
+          "C": "Le béton armé",
+          "D": "L'aluminium"
+        },
+        "explanation": "Les sculpteurs grecs utilisaient largement le marbre pour représenter les dieux, les héros et les athlètes."
+      },
+      "en": {
+        "question": "Which material was widely used in sculpture in ancient Greece?",
+        "options": {
+          "A": "Marble",
+          "B": "Plastic",
+          "C": "Reinforced concrete",
+          "D": "Aluminum"
+        },
+        "explanation": "Greek sculptors widely used marble to represent gods, heroes, and athletes."
+      },
+      "es": {
+        "question": "¿Qué material se utilizaba mucho en la escultura de la antigua Grecia?",
+        "options": {
+          "A": "Mármol",
+          "B": "Plástico",
+          "C": "Hormigón armado",
+          "D": "Aluminio"
+        },
+        "explanation": "Los escultores griegos utilizaban mucho el mármol para representar dioses, héroes y atletas."
+      },
+      "pt": {
+        "question": "Qual material era muito utilizado na escultura da Grécia Antiga?",
+        "options": {
+          "A": "Mármore",
+          "B": "Plástico",
+          "C": "Concreto armado",
+          "D": "Alumínio"
+        },
+        "explanation": "Os escultores gregos utilizavam amplamente o mármore para representar deuses, heróis e atletas."
+      },
+      "ht": {
+        "question": "Ki materyèl yo te itilize anpil nan eskilti nan ansyen Grès?",
+        "options": {
+          "A": "Marb",
+          "B": "Plastik",
+          "C": "Beton ame",
+          "D": "Aliminyòm"
+        },
+        "explanation": "Eskiltè grèk yo te itilize marb anpil pou reprezante dye, ewo ak atlèt."
+      },
+      "de": {
+        "question": "Welches Material wurde in der Bildhauerei des antiken Griechenlands häufig verwendet?",
+        "options": {
+          "A": "Marmor",
+          "B": "Kunststoff",
+          "C": "Stahlbeton",
+          "D": "Aluminium"
+        },
+        "explanation": "Griechische Bildhauer verwendeten häufig Marmor für Darstellungen von Göttern, Helden und Athleten."
+      },
+      "ar": {
+        "question": "ما المادة التي استُخدمت كثيرًا في النحت في اليونان القديمة؟",
+        "options": {
+          "A": "الرخام",
+          "B": "البلاستيك",
+          "C": "الخرسانة المسلحة",
+          "D": "الألومنيوم"
+        },
+        "explanation": "استخدم النحاتون اليونانيون الرخام على نطاق واسع لتصوير الآلهة والأبطال والرياضيين."
+      },
+      "zh-CN": {
+        "question": "古希腊雕塑中广泛使用哪种材料？",
+        "options": {
+          "A": "大理石",
+          "B": "塑料",
+          "C": "钢筋混凝土",
+          "D": "铝"
+        },
+        "explanation": "古希腊雕塑家广泛使用大理石塑造神祇、英雄和运动员形象。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-002",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel sculpteur grec est associé à la statue de Zeus à Olympie ?",
+        "options": {
+          "A": "Praxitèle",
+          "B": "Myron",
+          "C": "Phidias",
+          "D": "Lysippe"
+        },
+        "explanation": "Phidias est traditionnellement associé à la réalisation de la statue monumentale de Zeus à Olympie."
+      },
+      "en": {
+        "question": "Which Greek sculptor is associated with the statue of Zeus at Olympia?",
+        "options": {
+          "A": "Praxiteles",
+          "B": "Myron",
+          "C": "Phidias",
+          "D": "Lysippos"
+        },
+        "explanation": "Phidias is traditionally associated with the creation of the monumental statue of Zeus at Olympia."
+      },
+      "es": {
+        "question": "¿Qué escultor griego está asociado con la estatua de Zeus en Olimpia?",
+        "options": {
+          "A": "Praxíteles",
+          "B": "Mirón",
+          "C": "Fidias",
+          "D": "Lisipo"
+        },
+        "explanation": "Fidias está tradicionalmente asociado con la creación de la monumental estatua de Zeus en Olimpia."
+      },
+      "pt": {
+        "question": "Qual escultor grego está associado à estátua de Zeus em Olímpia?",
+        "options": {
+          "A": "Praxíteles",
+          "B": "Míron",
+          "C": "Fídias",
+          "D": "Lisipo"
+        },
+        "explanation": "Fídias é tradicionalmente associado à criação da estátua monumental de Zeus em Olímpia."
+      },
+      "ht": {
+        "question": "Ki eskiltè grèk yo asosye ak estati Zeyis nan Olympia a?",
+        "options": {
+          "A": "Praxitèle",
+          "B": "Myron",
+          "C": "Phidias",
+          "D": "Lysippe"
+        },
+        "explanation": "Yo asosye Phidias tradisyonèlman ak kreyasyon gwo estati Zeyis nan Olympia a."
+      },
+      "de": {
+        "question": "Welcher griechische Bildhauer wird mit der Zeusstatue in Olympia verbunden?",
+        "options": {
+          "A": "Praxiteles",
+          "B": "Myron",
+          "C": "Phidias",
+          "D": "Lysippos"
+        },
+        "explanation": "Phidias wird traditionell mit der Schaffung der monumentalen Zeusstatue in Olympia verbunden."
+      },
+      "ar": {
+        "question": "أي نحات يوناني ارتبط بتمثال زيوس في أولمبيا؟",
+        "options": {
+          "A": "براكسيتليس",
+          "B": "ميرون",
+          "C": "فيدياس",
+          "D": "ليسيبوس"
+        },
+        "explanation": "يرتبط فيدياس تقليديًا بصنع تمثال زيوس الضخم في أولمبيا."
+      },
+      "zh-CN": {
+        "question": "哪位希腊雕塑家与奥林匹亚的宙斯雕像有关？",
+        "options": {
+          "A": "普拉克西特列斯",
+          "B": "米隆",
+          "C": "菲迪亚斯",
+          "D": "利西波斯"
+        },
+        "explanation": "传统上认为菲迪亚斯与奥林匹亚大型宙斯雕像的创作有关。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-003",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quelle civilisation a construit les célèbres statues monumentales des moaï ?",
+        "options": {
+          "A": "Les Incas",
+          "B": "Les Rapa Nui",
+          "C": "Les Aztèques",
+          "D": "Les Romains"
+        },
+        "explanation": "Les moaï ont été sculptés par le peuple Rapa Nui sur l'île de Pâques."
+      },
+      "en": {
+        "question": "Which civilization created the famous monumental moai statues?",
+        "options": {
+          "A": "The Incas",
+          "B": "The Rapa Nui",
+          "C": "The Aztecs",
+          "D": "The Romans"
+        },
+        "explanation": "The moai were carved by the Rapa Nui people on Easter Island."
+      },
+      "es": {
+        "question": "¿Qué civilización creó las famosas estatuas monumentales moái?",
+        "options": {
+          "A": "Los incas",
+          "B": "Los rapanui",
+          "C": "Los aztecas",
+          "D": "Los romanos"
+        },
+        "explanation": "Los moáis fueron tallados por el pueblo rapanui en la isla de Pascua."
+      },
+      "pt": {
+        "question": "Qual povo criou as famosas estátuas monumentais moai?",
+        "options": {
+          "A": "Os incas",
+          "B": "Os Rapa Nui",
+          "C": "Os astecas",
+          "D": "Os romanos"
+        },
+        "explanation": "Os moais foram esculpidos pelo povo Rapa Nui na Ilha de Páscoa."
+      },
+      "ht": {
+        "question": "Ki pèp ki te kreye gwo estati moaï yo?",
+        "options": {
+          "A": "Enka yo",
+          "B": "Rapa Nui yo",
+          "C": "Aztèk yo",
+          "D": "Women yo"
+        },
+        "explanation": "Se pèp Rapa Nui a ki te skilte moaï yo sou zile Pak la."
+      },
+      "de": {
+        "question": "Welche Kultur schuf die berühmten monumentalen Moai-Statuen?",
+        "options": {
+          "A": "Die Inka",
+          "B": "Die Rapa Nui",
+          "C": "Die Azteken",
+          "D": "Die Römer"
+        },
+        "explanation": "Die Moai wurden vom Volk der Rapa Nui auf der Osterinsel geschaffen."
+      },
+      "ar": {
+        "question": "أي شعب صنع تماثيل المواي الضخمة الشهيرة؟",
+        "options": {
+          "A": "الإنكا",
+          "B": "رابا نوي",
+          "C": "الأزتيك",
+          "D": "الرومان"
+        },
+        "explanation": "نحت شعب رابا نوي تماثيل المواي في جزيرة القيامة."
+      },
+      "zh-CN": {
+        "question": "哪个民族创造了著名的大型摩艾石像？",
+        "options": {
+          "A": "印加人",
+          "B": "拉帕努伊人",
+          "C": "阿兹特克人",
+          "D": "罗马人"
+        },
+        "explanation": "摩艾石像由拉帕努伊人在复活节岛上雕刻而成。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-004",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel sculpteur a réalisé le David de la Renaissance conservé à Florence ?",
+        "options": {
+          "A": "Donatello",
+          "B": "Bernin",
+          "C": "Canova",
+          "D": "Michel-Ange"
+        },
+        "explanation": "Michel-Ange a sculpté son célèbre David entre 1501 et 1504."
+      },
+      "en": {
+        "question": "Which sculptor created the Renaissance David kept in Florence?",
+        "options": {
+          "A": "Donatello",
+          "B": "Bernini",
+          "C": "Canova",
+          "D": "Michelangelo"
+        },
+        "explanation": "Michelangelo sculpted his famous David between 1501 and 1504."
+      },
+      "es": {
+        "question": "¿Qué escultor realizó el David renacentista conservado en Florencia?",
+        "options": {
+          "A": "Donatello",
+          "B": "Bernini",
+          "C": "Canova",
+          "D": "Miguel Ángel"
+        },
+        "explanation": "Miguel Ángel esculpió su famoso David entre 1501 y 1504."
+      },
+      "pt": {
+        "question": "Qual escultor criou o David renascentista conservado em Florença?",
+        "options": {
+          "A": "Donatello",
+          "B": "Bernini",
+          "C": "Canova",
+          "D": "Michelangelo"
+        },
+        "explanation": "Michelangelo esculpiu seu famoso David entre 1501 e 1504."
+      },
+      "ht": {
+        "question": "Ki eskiltè ki te kreye David Renesans lan ki konsève nan Florence?",
+        "options": {
+          "A": "Donatello",
+          "B": "Bernini",
+          "C": "Canova",
+          "D": "Michelangelo"
+        },
+        "explanation": "Michelangelo te skilte David li a ant 1501 ak 1504."
+      },
+      "de": {
+        "question": "Welcher Bildhauer schuf den in Florenz aufbewahrten David der Renaissance?",
+        "options": {
+          "A": "Donatello",
+          "B": "Bernini",
+          "C": "Canova",
+          "D": "Michelangelo"
+        },
+        "explanation": "Michelangelo schuf seinen berühmten David zwischen 1501 und 1504."
+      },
+      "ar": {
+        "question": "أي نحات صنع تمثال داود من عصر النهضة المحفوظ في فلورنسا؟",
+        "options": {
+          "A": "دوناتيلو",
+          "B": "برنيني",
+          "C": "كانوفا",
+          "D": "مايكل أنجلو"
+        },
+        "explanation": "نحت مايكل أنجلو تمثاله الشهير داود بين عامي 1501 و1504."
+      },
+      "zh-CN": {
+        "question": "哪位雕塑家创作了收藏于佛罗伦萨的文艺复兴时期《大卫》？",
+        "options": {
+          "A": "多纳太罗",
+          "B": "贝尼尼",
+          "C": "卡诺瓦",
+          "D": "米开朗基罗"
+        },
+        "explanation": "米开朗基罗于1501年至1504年间雕刻了著名的《大卫》。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-005",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel sculpteur est célèbre pour Le Penseur ?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Antoine Bourdelle",
+          "C": "Camille Claudel",
+          "D": "Jean-Baptiste Carpeaux"
+        },
+        "explanation": "Auguste Rodin a créé Le Penseur, l'une des sculptures les plus connues de l'art moderne."
+      },
+      "en": {
+        "question": "Which sculptor is famous for The Thinker?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Antoine Bourdelle",
+          "C": "Camille Claudel",
+          "D": "Jean-Baptiste Carpeaux"
+        },
+        "explanation": "Auguste Rodin created The Thinker, one of the best-known sculptures of modern art."
+      },
+      "es": {
+        "question": "¿Qué escultor es famoso por El pensador?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Antoine Bourdelle",
+          "C": "Camille Claudel",
+          "D": "Jean-Baptiste Carpeaux"
+        },
+        "explanation": "Auguste Rodin creó El pensador, una de las esculturas más conocidas del arte moderno."
+      },
+      "pt": {
+        "question": "Qual escultor é famoso por O Pensador?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Antoine Bourdelle",
+          "C": "Camille Claudel",
+          "D": "Jean-Baptiste Carpeaux"
+        },
+        "explanation": "Auguste Rodin criou O Pensador, uma das esculturas mais conhecidas da arte moderna."
+      },
+      "ht": {
+        "question": "Ki eskiltè ki pi popilè pou Moun k ap reflechi a?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Antoine Bourdelle",
+          "C": "Camille Claudel",
+          "D": "Jean-Baptiste Carpeaux"
+        },
+        "explanation": "Auguste Rodin te kreye Moun k ap reflechi a, youn nan eskilti ki pi popilè nan atizay modèn."
+      },
+      "de": {
+        "question": "Welcher Bildhauer ist für Der Denker berühmt?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Antoine Bourdelle",
+          "C": "Camille Claudel",
+          "D": "Jean-Baptiste Carpeaux"
+        },
+        "explanation": "Auguste Rodin schuf Der Denker, eine der bekanntesten Skulpturen der modernen Kunst."
+      },
+      "ar": {
+        "question": "أي نحات اشتهر بتمثال المفكر؟",
+        "options": {
+          "A": "أوغست رودان",
+          "B": "أنطوان بورديل",
+          "C": "كاميل كلوديل",
+          "D": "جان باتيست كاربو"
+        },
+        "explanation": "أنشأ أوغست رودان تمثال المفكر، وهو من أشهر منحوتات الفن الحديث."
+      },
+      "zh-CN": {
+        "question": "哪位雕塑家以《思想者》闻名？",
+        "options": {
+          "A": "奥古斯特·罗丹",
+          "B": "安托万·布德尔",
+          "C": "卡米耶·克洛岱尔",
+          "D": "让-巴蒂斯特·卡尔波"
+        },
+        "explanation": "奥古斯特·罗丹创作了《思想者》，这是现代艺术中最著名的雕塑之一。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-006",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quelle technique consiste à retirer de la matière pour faire apparaître une sculpture ?",
+        "options": {
+          "A": "Le moulage",
+          "B": "L'assemblage",
+          "C": "La taille",
+          "D": "Le tissage"
+        },
+        "explanation": "La taille consiste à enlever de la matière, par exemple dans la pierre ou le bois, pour créer une forme."
+      },
+      "en": {
+        "question": "Which technique involves removing material to create a sculpture?",
+        "options": {
+          "A": "Casting",
+          "B": "Assembly",
+          "C": "Carving",
+          "D": "Weaving"
+        },
+        "explanation": "Carving removes material, such as stone or wood, to create a form."
+      },
+      "es": {
+        "question": "¿Qué técnica consiste en quitar material para crear una escultura?",
+        "options": {
+          "A": "El moldeado",
+          "B": "El ensamblaje",
+          "C": "La talla",
+          "D": "El tejido"
+        },
+        "explanation": "La talla consiste en retirar material, como piedra o madera, para crear una forma."
+      },
+      "pt": {
+        "question": "Qual técnica consiste em retirar material para criar uma escultura?",
+        "options": {
+          "A": "Moldagem",
+          "B": "Montagem",
+          "C": "Talha",
+          "D": "Tecelagem"
+        },
+        "explanation": "A talha consiste em retirar material, como pedra ou madeira, para criar uma forma."
+      },
+      "ht": {
+        "question": "Ki teknik ki mande retire materyèl pou fòme yon eskilti?",
+        "options": {
+          "A": "Moulaj",
+          "B": "Asanblaj",
+          "C": "Eskilti pa tay",
+          "D": "Tise"
+        },
+        "explanation": "Tay la se lè yo retire materyèl tankou wòch oswa bwa pou bay yon fòm."
+      },
+      "de": {
+        "question": "Bei welcher Technik wird Material entfernt, um eine Skulptur zu schaffen?",
+        "options": {
+          "A": "Gießen",
+          "B": "Zusammenfügen",
+          "C": "Behauen",
+          "D": "Weben"
+        },
+        "explanation": "Beim Behauen wird Material wie Stein oder Holz entfernt, um eine Form zu schaffen."
+      },
+      "ar": {
+        "question": "أي تقنية تعتمد على إزالة المادة لتكوين منحوتة؟",
+        "options": {
+          "A": "الصب",
+          "B": "التجميع",
+          "C": "النحت بالحذف",
+          "D": "النسيج"
+        },
+        "explanation": "تعتمد تقنية النحت بالحذف على إزالة جزء من الحجر أو الخشب لتشكيل العمل."
+      },
+      "zh-CN": {
+        "question": "哪种技法是通过去除材料来创作雕塑？",
+        "options": {
+          "A": "铸造",
+          "B": "组装",
+          "C": "雕刻",
+          "D": "编织"
+        },
+        "explanation": "雕刻是通过去除石头或木材等材料来塑造形体。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-007",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel matériau est souvent utilisé pour réaliser des sculptures par modelage ?",
+        "options": {
+          "A": "Le verre trempé",
+          "B": "Le granit uniquement",
+          "C": "Le fer forgé uniquement",
+          "D": "L'argile"
+        },
+        "explanation": "L'argile est souple et permet au sculpteur de modeler progressivement les formes."
+      },
+      "en": {
+        "question": "Which material is often used to create sculptures by modeling?",
+        "options": {
+          "A": "Tempered glass",
+          "B": "Granite only",
+          "C": "Wrought iron only",
+          "D": "Clay"
+        },
+        "explanation": "Clay is flexible and allows sculptors to shape forms gradually."
+      },
+      "es": {
+        "question": "¿Qué material se utiliza a menudo para crear esculturas mediante modelado?",
+        "options": {
+          "A": "Vidrio templado",
+          "B": "Solo granito",
+          "C": "Solo hierro forjado",
+          "D": "Arcilla"
+        },
+        "explanation": "La arcilla es flexible y permite al escultor modelar las formas progresivamente."
+      },
+      "pt": {
+        "question": "Qual material é frequentemente usado para criar esculturas por modelagem?",
+        "options": {
+          "A": "Vidro temperado",
+          "B": "Somente granito",
+          "C": "Somente ferro forjado",
+          "D": "Argila"
+        },
+        "explanation": "A argila é flexível e permite ao escultor modelar as formas gradualmente."
+      },
+      "ht": {
+        "question": "Ki materyèl yo itilize souvan pou fòme eskilti ak men?",
+        "options": {
+          "A": "Vè trete",
+          "B": "Granit sèlman",
+          "C": "Fè fòje sèlman",
+          "D": "Ajil"
+        },
+        "explanation": "Ajil la fleksib epi li pèmèt eskiltè a fòme figi yo piti piti."
+      },
+      "de": {
+        "question": "Welches Material wird häufig für modellierte Skulpturen verwendet?",
+        "options": {
+          "A": "Sicherheitsglas",
+          "B": "Nur Granit",
+          "C": "Nur Schmiedeeisen",
+          "D": "Ton"
+        },
+        "explanation": "Ton ist formbar und ermöglicht es Bildhauern, Formen schrittweise zu gestalten."
+      },
+      "ar": {
+        "question": "ما المادة التي تُستخدم كثيرًا لصنع المنحوتات بالتشكيل؟",
+        "options": {
+          "A": "الزجاج المقسى",
+          "B": "الجرانيت فقط",
+          "C": "الحديد المطاوع فقط",
+          "D": "الطين"
+        },
+        "explanation": "الطين مادة مرنة تتيح للنحات تشكيل الأشكال تدريجيًا."
+      },
+      "zh-CN": {
+        "question": "制作塑形雕塑时经常使用哪种材料？",
+        "options": {
+          "A": "钢化玻璃",
+          "B": "仅花岗岩",
+          "C": "仅锻铁",
+          "D": "黏土"
+        },
+        "explanation": "黏土具有可塑性，雕塑家可以逐步塑造各种形体。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-008",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Comment appelle-t-on une sculpture fixée à un mur et qui se détache peu du fond ?",
+        "options": {
+          "A": "Une statue équestre",
+          "B": "Un bas-relief",
+          "C": "Un mobile",
+          "D": "Un buste"
+        },
+        "explanation": "Le bas-relief est une sculpture en faible saillie sur une surface de fond."
+      },
+      "en": {
+        "question": "What is a sculpture attached to a wall and projecting only slightly from its background called?",
+        "options": {
+          "A": "An equestrian statue",
+          "B": "A bas-relief",
+          "C": "A mobile",
+          "D": "A bust"
+        },
+        "explanation": "A bas-relief is a sculpture that projects only slightly from a background surface."
+      },
+      "es": {
+        "question": "¿Cómo se llama una escultura unida a un muro que sobresale poco del fondo?",
+        "options": {
+          "A": "Una estatua ecuestre",
+          "B": "Un bajorrelieve",
+          "C": "Un móvil",
+          "D": "Un busto"
+        },
+        "explanation": "El bajorrelieve es una escultura que sobresale ligeramente de una superficie."
+      },
+      "pt": {
+        "question": "Como se chama uma escultura presa a uma parede que se projeta pouco do fundo?",
+        "options": {
+          "A": "Estátua equestre",
+          "B": "Baixo-relevo",
+          "C": "Móbile",
+          "D": "Busto"
+        },
+        "explanation": "O baixo-relevo é uma escultura que se projeta pouco de uma superfície."
+      },
+      "ht": {
+        "question": "Ki non yo bay yon eskilti ki kole sou yon miray epi ki soti yon ti kras nan fon an?",
+        "options": {
+          "A": "Estati cheval",
+          "B": "Bas-relief",
+          "C": "Mobile",
+          "D": "Bist"
+        },
+        "explanation": "Bas-relief se yon eskilti ki soti yon ti kras sou sifas kote li ye a."
+      },
+      "de": {
+        "question": "Wie nennt man eine Skulptur an einer Wand, die nur wenig aus dem Hintergrund hervortritt?",
+        "options": {
+          "A": "Reiterstandbild",
+          "B": "Flachrelief",
+          "C": "Mobile",
+          "D": "Büste"
+        },
+        "explanation": "Ein Flachrelief ist eine Skulptur, die nur leicht aus einer Fläche hervortritt."
+      },
+      "ar": {
+        "question": "ماذا تسمى المنحوتة المثبتة على جدار وتبرز قليلًا عن الخلفية؟",
+        "options": {
+          "A": "تمثال الفروسية",
+          "B": "النقش البارز المنخفض",
+          "C": "المجسم المتحرك",
+          "D": "التمثال النصفي"
+        },
+        "explanation": "النقش البارز المنخفض هو منحوتة تبرز قليلًا من سطح الخلفية."
+      },
+      "zh-CN": {
+        "question": "固定在墙面上且仅略微突出背景的雕塑叫什么？",
+        "options": {
+          "A": "骑马雕像",
+          "B": "浅浮雕",
+          "C": "动态雕塑",
+          "D": "胸像"
+        },
+        "explanation": "浅浮雕是一种从背景表面轻微凸起的雕塑形式。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-009",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel sculpteur italien est connu pour ses œuvres baroques comme L'Extase de sainte Thérèse ?",
+        "options": {
+          "A": "Donatello",
+          "B": "Lorenzo Ghiberti",
+          "C": "Le Bernin",
+          "D": "Andrea del Verrocchio"
+        },
+        "explanation": "Le Bernin est l'une des grandes figures de la sculpture baroque italienne."
+      },
+      "en": {
+        "question": "Which Italian sculptor is known for Baroque works such as The Ecstasy of Saint Teresa?",
+        "options": {
+          "A": "Donatello",
+          "B": "Lorenzo Ghiberti",
+          "C": "Bernini",
+          "D": "Andrea del Verrocchio"
+        },
+        "explanation": "Bernini is one of the major figures of Italian Baroque sculpture."
+      },
+      "es": {
+        "question": "¿Qué escultor italiano es conocido por obras barrocas como El éxtasis de Santa Teresa?",
+        "options": {
+          "A": "Donatello",
+          "B": "Lorenzo Ghiberti",
+          "C": "Bernini",
+          "D": "Andrea del Verrocchio"
+        },
+        "explanation": "Bernini es una de las grandes figuras de la escultura barroca italiana."
+      },
+      "pt": {
+        "question": "Qual escultor italiano é conhecido por obras barrocas como O Êxtase de Santa Teresa?",
+        "options": {
+          "A": "Donatello",
+          "B": "Lorenzo Ghiberti",
+          "C": "Bernini",
+          "D": "Andrea del Verrocchio"
+        },
+        "explanation": "Bernini é uma das grandes figuras da escultura barroca italiana."
+      },
+      "ht": {
+        "question": "Ki eskiltè italyen ki popilè pou zèv baròk tankou Ekstaz Sent Tereza a?",
+        "options": {
+          "A": "Donatello",
+          "B": "Lorenzo Ghiberti",
+          "C": "Bernini",
+          "D": "Andrea del Verrocchio"
+        },
+        "explanation": "Bernini se youn nan pi gwo reprezantan eskilti baròk italyen an."
+      },
+      "de": {
+        "question": "Welcher italienische Bildhauer ist für Barockwerke wie Die Verzückung der heiligen Theresa bekannt?",
+        "options": {
+          "A": "Donatello",
+          "B": "Lorenzo Ghiberti",
+          "C": "Bernini",
+          "D": "Andrea del Verrocchio"
+        },
+        "explanation": "Bernini gehört zu den bedeutendsten Vertretern der italienischen Barockskulptur."
+      },
+      "ar": {
+        "question": "أي نحات إيطالي اشتهر بأعمال باروكية مثل نشوة القديسة تريزا؟",
+        "options": {
+          "A": "دوناتيلو",
+          "B": "لورينزو غيبرتي",
+          "C": "برنيني",
+          "D": "أندريا ديل فيروكيو"
+        },
+        "explanation": "يُعد برنيني أحد أبرز أعلام النحت الباروكي الإيطالي."
+      },
+      "zh-CN": {
+        "question": "哪位意大利雕塑家以《圣特蕾莎的狂喜》等巴洛克作品闻名？",
+        "options": {
+          "A": "多纳太罗",
+          "B": "洛伦佐·吉贝尔蒂",
+          "C": "贝尼尼",
+          "D": "安德烈亚·德尔·委罗基奥"
+        },
+        "explanation": "贝尼尼是意大利巴洛克雕塑的重要代表人物之一。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-010",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel sculpteur français a créé Les Bourgeois de Calais ?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Jean Goujon",
+          "C": "François Rude",
+          "D": "Jean-Antoine Houdon"
+        },
+        "explanation": "Auguste Rodin a réalisé ce groupe sculpté consacré à un épisode de la guerre de Cent Ans."
+      },
+      "en": {
+        "question": "Which French sculptor created The Burghers of Calais?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Jean Goujon",
+          "C": "François Rude",
+          "D": "Jean-Antoine Houdon"
+        },
+        "explanation": "Auguste Rodin created this sculptural group based on an episode of the Hundred Years' War."
+      },
+      "es": {
+        "question": "¿Qué escultor francés creó Los burgueses de Calais?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Jean Goujon",
+          "C": "François Rude",
+          "D": "Jean-Antoine Houdon"
+        },
+        "explanation": "Auguste Rodin realizó este grupo escultórico dedicado a un episodio de la guerra de los Cien Años."
+      },
+      "pt": {
+        "question": "Qual escultor francês criou Os Burgueses de Calais?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Jean Goujon",
+          "C": "François Rude",
+          "D": "Jean-Antoine Houdon"
+        },
+        "explanation": "Auguste Rodin criou esse grupo escultórico dedicado a um episódio da Guerra dos Cem Anos."
+      },
+      "ht": {
+        "question": "Ki eskiltè franse ki te kreye Boujwa Kalè yo?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Jean Goujon",
+          "C": "François Rude",
+          "D": "Jean-Antoine Houdon"
+        },
+        "explanation": "Auguste Rodin te kreye gwoup eskilti sa a sou yon epizòd nan Lagè San Ane a."
+      },
+      "de": {
+        "question": "Welcher französische Bildhauer schuf Die Bürger von Calais?",
+        "options": {
+          "A": "Auguste Rodin",
+          "B": "Jean Goujon",
+          "C": "François Rude",
+          "D": "Jean-Antoine Houdon"
+        },
+        "explanation": "Auguste Rodin schuf diese Skulpturengruppe zu einer Episode des Hundertjährigen Krieges."
+      },
+      "ar": {
+        "question": "أي نحات فرنسي أنشأ تمثال مواطني كاليه؟",
+        "options": {
+          "A": "أوغست رودان",
+          "B": "جان غوجون",
+          "C": "فرانسوا رود",
+          "D": "جان أنطوان هودون"
+        },
+        "explanation": "أنشأ أوغست رودان هذه المجموعة النحتية المستوحاة من حدث في حرب المئة عام."
+      },
+      "zh-CN": {
+        "question": "哪位法国雕塑家创作了《加莱义民》？",
+        "options": {
+          "A": "奥古斯特·罗丹",
+          "B": "让·古戎",
+          "C": "弗朗索瓦·吕德",
+          "D": "让-安托万·乌东"
+        },
+        "explanation": "奥古斯特·罗丹创作了这组以百年战争时期事件为主题的雕塑。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-011",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel artiste est considéré comme une pionnière de la sculpture abstraite moderne ?",
+        "options": {
+          "A": "Berthe Morisot",
+          "B": "Mary Cassatt",
+          "C": "Rosa Bonheur",
+          "D": "Barbara Hepworth"
+        },
+        "explanation": "Barbara Hepworth est une figure majeure de la sculpture abstraite britannique du XXe siècle."
+      },
+      "en": {
+        "question": "Which artist is considered a pioneer of modern abstract sculpture?",
+        "options": {
+          "A": "Berthe Morisot",
+          "B": "Mary Cassatt",
+          "C": "Rosa Bonheur",
+          "D": "Barbara Hepworth"
+        },
+        "explanation": "Barbara Hepworth was a major figure in 20th-century British abstract sculpture."
+      },
+      "es": {
+        "question": "¿Qué artista es considerada pionera de la escultura abstracta moderna?",
+        "options": {
+          "A": "Berthe Morisot",
+          "B": "Mary Cassatt",
+          "C": "Rosa Bonheur",
+          "D": "Barbara Hepworth"
+        },
+        "explanation": "Barbara Hepworth fue una figura importante de la escultura abstracta británica del siglo XX."
+      },
+      "pt": {
+        "question": "Qual artista é considerada pioneira da escultura abstrata moderna?",
+        "options": {
+          "A": "Berthe Morisot",
+          "B": "Mary Cassatt",
+          "C": "Rosa Bonheur",
+          "D": "Barbara Hepworth"
+        },
+        "explanation": "Barbara Hepworth foi uma figura importante da escultura abstrata britânica do século XX."
+      },
+      "ht": {
+        "question": "Ki atis yo konsidere kòm yon pyonye nan eskilti abstrè modèn?",
+        "options": {
+          "A": "Berthe Morisot",
+          "B": "Mary Cassatt",
+          "C": "Rosa Bonheur",
+          "D": "Barbara Hepworth"
+        },
+        "explanation": "Barbara Hepworth te yon gwo pèsonalite nan eskilti abstrè britanik nan 20yèm syèk la."
+      },
+      "de": {
+        "question": "Welche Künstlerin gilt als Pionierin der modernen abstrakten Bildhauerei?",
+        "options": {
+          "A": "Berthe Morisot",
+          "B": "Mary Cassatt",
+          "C": "Rosa Bonheur",
+          "D": "Barbara Hepworth"
+        },
+        "explanation": "Barbara Hepworth war eine bedeutende Vertreterin der britischen abstrakten Bildhauerei des 20. Jahrhunderts."
+      },
+      "ar": {
+        "question": "أي فنانة تُعد من رائدات النحت التجريدي الحديث؟",
+        "options": {
+          "A": "بيرت موريسو",
+          "B": "ماري كاسات",
+          "C": "روزا بونهور",
+          "D": "باربرا هيبورث"
+        },
+        "explanation": "كانت باربرا هيبورث من أبرز رموز النحت التجريدي البريطاني في القرن العشرين."
+      },
+      "zh-CN": {
+        "question": "哪位艺术家被认为是现代抽象雕塑的先驱之一？",
+        "options": {
+          "A": "贝尔特·莫里索",
+          "B": "玛丽·卡萨特",
+          "C": "罗莎·博纳尔",
+          "D": "芭芭拉·赫普沃斯"
+        },
+        "explanation": "芭芭拉·赫普沃斯是20世纪英国抽象雕塑的重要代表人物。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-012",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel matériau est souvent associé aux sculptures de bronze ?",
+        "options": {
+          "A": "Le papier",
+          "B": "Un alliage de cuivre et d'étain",
+          "C": "Le coton",
+          "D": "Le plâtre uniquement"
+        },
+        "explanation": "Le bronze est généralement un alliage de cuivre et d'étain, utilisé depuis l'Antiquité pour les sculptures."
+      },
+      "en": {
+        "question": "Which material is commonly associated with bronze sculptures?",
+        "options": {
+          "A": "Paper",
+          "B": "An alloy of copper and tin",
+          "C": "Cotton",
+          "D": "Plaster only"
+        },
+        "explanation": "Bronze is generally an alloy of copper and tin, used for sculptures since ancient times."
+      },
+      "es": {
+        "question": "¿Qué materiales se asocian comúnmente con las esculturas de bronce?",
+        "options": {
+          "A": "Papel",
+          "B": "Una aleación de cobre y estaño",
+          "C": "Algodón",
+          "D": "Solo yeso"
+        },
+        "explanation": "El bronce suele ser una aleación de cobre y estaño, utilizada en esculturas desde la Antigüedad."
+      },
+      "pt": {
+        "question": "Quais materiais estão associados às esculturas de bronze?",
+        "options": {
+          "A": "Papel",
+          "B": "Uma liga de cobre e estanho",
+          "C": "Algodão",
+          "D": "Somente gesso"
+        },
+        "explanation": "O bronze é geralmente uma liga de cobre e estanho, utilizada em esculturas desde a Antiguidade."
+      },
+      "ht": {
+        "question": "Ki materyèl yo jwenn souvan nan eskilti an bwonz?",
+        "options": {
+          "A": "Papye",
+          "B": "Yon melanj kwiv ak eten",
+          "C": "Koton",
+          "D": "Platr sèlman"
+        },
+        "explanation": "Bwonz se anjeneral yon alyaj kwiv ak eten, yo itilize li pou eskilti depi nan tan lontan."
+      },
+      "de": {
+        "question": "Welche Materialien bilden üblicherweise Bronze für Skulpturen?",
+        "options": {
+          "A": "Papier",
+          "B": "Eine Legierung aus Kupfer und Zinn",
+          "C": "Baumwolle",
+          "D": "Nur Gips"
+        },
+        "explanation": "Bronze ist in der Regel eine Legierung aus Kupfer und Zinn und wird seit der Antike für Skulpturen verwendet."
+      },
+      "ar": {
+        "question": "ما المواد المرتبطة عادةً بالمنحوتات البرونزية؟",
+        "options": {
+          "A": "الورق",
+          "B": "سبيكة من النحاس والقصدير",
+          "C": "القطن",
+          "D": "الجبس فقط"
+        },
+        "explanation": "البرونز سبيكة تتكون عادةً من النحاس والقصدير، وقد استُخدمت في النحت منذ العصور القديمة."
+      },
+      "zh-CN": {
+        "question": "青铜雕塑通常使用哪种材料制成的合金？",
+        "options": {
+          "A": "纸",
+          "B": "铜和锡的合金",
+          "C": "棉花",
+          "D": "仅石膏"
+        },
+        "explanation": "青铜通常是铜和锡的合金，自古以来就被用于雕塑创作。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-013",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel sculpteur a réalisé la statue équestre de Marc Aurèle à Rome ?",
+        "options": {
+          "A": "Un artiste romain antique inconnu",
+          "B": "Michel-Ange",
+          "C": "Le Bernin",
+          "D": "Donatello"
+        },
+        "explanation": "La statue équestre antique de Marc Aurèle est conservée au Capitole de Rome et son auteur n'est pas connu."
+      },
+      "en": {
+        "question": "Who created the ancient equestrian statue of Marcus Aurelius in Rome?",
+        "options": {
+          "A": "An unknown ancient Roman artist",
+          "B": "Michelangelo",
+          "C": "Bernini",
+          "D": "Donatello"
+        },
+        "explanation": "The ancient equestrian statue of Marcus Aurelius is preserved in Rome's Capitoline Museums, and its creator is unknown."
+      },
+      "es": {
+        "question": "¿Quién realizó la antigua estatua ecuestre de Marco Aurelio en Roma?",
+        "options": {
+          "A": "Un artista romano antiguo desconocido",
+          "B": "Miguel Ángel",
+          "C": "Bernini",
+          "D": "Donatello"
+        },
+        "explanation": "La antigua estatua ecuestre de Marco Aurelio se conserva en los Museos Capitolinos de Roma y su autor es desconocido."
+      },
+      "pt": {
+        "question": "Quem criou a antiga estátua equestre de Marco Aurélio em Roma?",
+        "options": {
+          "A": "Um artista romano antigo desconhecido",
+          "B": "Michelangelo",
+          "C": "Bernini",
+          "D": "Donatello"
+        },
+        "explanation": "A antiga estátua equestre de Marco Aurélio está preservada nos Museus Capitolinos de Roma e seu autor é desconhecido."
+      },
+      "ht": {
+        "question": "Ki moun ki te kreye ansyen estati Mak Orel sou cheval la nan Wòm?",
+        "options": {
+          "A": "Yon atis women nan tan lontan yo pa konnen",
+          "B": "Michelangelo",
+          "C": "Bernini",
+          "D": "Donatello"
+        },
+        "explanation": "Ansyen estati Mak Orel sou cheval la konsève nan Mize Kapitòl Wòm, men yo pa konnen kiyès ki te kreye li."
+      },
+      "de": {
+        "question": "Wer schuf das antike Reiterstandbild von Mark Aurel in Rom?",
+        "options": {
+          "A": "Ein unbekannter antiker römischer Künstler",
+          "B": "Michelangelo",
+          "C": "Bernini",
+          "D": "Donatello"
+        },
+        "explanation": "Das antike Reiterstandbild von Mark Aurel befindet sich in den Kapitolinischen Museen in Rom; sein Schöpfer ist unbekannt."
+      },
+      "ar": {
+        "question": "من صنع التمثال الفروسي القديم لماركوس أوريليوس في روما؟",
+        "options": {
+          "A": "فنان روماني قديم مجهول",
+          "B": "مايكل أنجلو",
+          "C": "برنيني",
+          "D": "دوناتيلو"
+        },
+        "explanation": "يُحفظ التمثال الفروسي القديم لماركوس أوريليوس في متاحف الكابيتولين بروما، ولا يُعرف صانعه."
+      },
+      "zh-CN": {
+        "question": "罗马的古代马可·奥勒留骑马雕像是谁创作的？",
+        "options": {
+          "A": "一位身份不详的古罗马艺术家",
+          "B": "米开朗基罗",
+          "C": "贝尼尼",
+          "D": "多纳太罗"
+        },
+        "explanation": "这座古代马可·奥勒留骑马雕像收藏于罗马卡比托利欧博物馆，作者身份不详。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-014",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Comment appelle-t-on une sculpture représentant principalement la tête et le haut du torse ?",
+        "options": {
+          "A": "Une fresque",
+          "B": "Une mosaïque",
+          "C": "Un buste",
+          "D": "Une gravure"
+        },
+        "explanation": "Un buste représente généralement la tête, les épaules et une partie du torse."
+      },
+      "en": {
+        "question": "What is a sculpture depicting mainly the head and upper torso called?",
+        "options": {
+          "A": "A fresco",
+          "B": "A mosaic",
+          "C": "A bust",
+          "D": "An engraving"
+        },
+        "explanation": "A bust generally depicts the head, shoulders, and part of the torso."
+      },
+      "es": {
+        "question": "¿Cómo se llama una escultura que representa principalmente la cabeza y la parte superior del torso?",
+        "options": {
+          "A": "Un fresco",
+          "B": "Un mosaico",
+          "C": "Un busto",
+          "D": "Un grabado"
+        },
+        "explanation": "Un busto representa generalmente la cabeza, los hombros y parte del torso."
+      },
+      "pt": {
+        "question": "Como se chama uma escultura que representa principalmente a cabeça e a parte superior do tronco?",
+        "options": {
+          "A": "Afresco",
+          "B": "Mosaico",
+          "C": "Busto",
+          "D": "Gravura"
+        },
+        "explanation": "Um busto geralmente representa a cabeça, os ombros e parte do tronco."
+      },
+      "ht": {
+        "question": "Ki non yo bay yon eskilti ki reprezante sitou tèt ak pati anlè kò a?",
+        "options": {
+          "A": "Fresk",
+          "B": "Mozayik",
+          "C": "Bist",
+          "D": "Gravur"
+        },
+        "explanation": "Yon bist reprezante anjeneral tèt, zepòl ak yon pati nan kò a."
+      },
+      "de": {
+        "question": "Wie nennt man eine Skulptur, die hauptsächlich Kopf und Oberkörper darstellt?",
+        "options": {
+          "A": "Fresko",
+          "B": "Mosaik",
+          "C": "Büste",
+          "D": "Gravur"
+        },
+        "explanation": "Eine Büste zeigt gewöhnlich den Kopf, die Schultern und einen Teil des Oberkörpers."
+      },
+      "ar": {
+        "question": "ماذا تسمى المنحوتة التي تمثل الرأس والجزء العلوي من الجسم أساسًا؟",
+        "options": {
+          "A": "لوحة جدارية",
+          "B": "فسيفساء",
+          "C": "تمثال نصفي",
+          "D": "نقش"
+        },
+        "explanation": "يمثل التمثال النصفي عادةً الرأس والكتفين وجزءًا من الجذع."
+      },
+      "zh-CN": {
+        "question": "主要表现头部和上半身的雕塑叫什么？",
+        "options": {
+          "A": "壁画",
+          "B": "马赛克",
+          "C": "胸像",
+          "D": "版画"
+        },
+        "explanation": "胸像通常表现人物的头部、肩部和部分躯干。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-015",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel artiste a créé les mobiles, des sculptures qui bougent avec l'air ?",
+        "options": {
+          "A": "Constantin Brâncuși",
+          "B": "Henry Moore",
+          "C": "Alberto Giacometti",
+          "D": "Alexander Calder"
+        },
+        "explanation": "Alexander Calder est célèbre pour ses mobiles, sculptures composées d'éléments suspendus et mobiles."
+      },
+      "en": {
+        "question": "Which artist created mobiles, sculptures that move with the air?",
+        "options": {
+          "A": "Constantin Brâncuși",
+          "B": "Henry Moore",
+          "C": "Alberto Giacometti",
+          "D": "Alexander Calder"
+        },
+        "explanation": "Alexander Calder is famous for mobiles, sculptures made of suspended moving elements."
+      },
+      "es": {
+        "question": "¿Qué artista creó los móviles, esculturas que se mueven con el aire?",
+        "options": {
+          "A": "Constantin Brâncuși",
+          "B": "Henry Moore",
+          "C": "Alberto Giacometti",
+          "D": "Alexander Calder"
+        },
+        "explanation": "Alexander Calder es famoso por sus móviles, esculturas formadas por elementos suspendidos que se mueven."
+      },
+      "pt": {
+        "question": "Qual artista criou os móbiles, esculturas que se movem com o ar?",
+        "options": {
+          "A": "Constantin Brâncuși",
+          "B": "Henry Moore",
+          "C": "Alberto Giacometti",
+          "D": "Alexander Calder"
+        },
+        "explanation": "Alexander Calder é famoso por seus móbiles, esculturas feitas de elementos suspensos e móveis."
+      },
+      "ht": {
+        "question": "Ki atis ki te kreye eskilti mobil yo ki deplase ak van an?",
+        "options": {
+          "A": "Constantin Brâncuși",
+          "B": "Henry Moore",
+          "C": "Alberto Giacometti",
+          "D": "Alexander Calder"
+        },
+        "explanation": "Alexander Calder te vin popilè pou eskilti mobil li yo ki fèt ak eleman ki pandye epi ki deplase."
+      },
+      "de": {
+        "question": "Welcher Künstler schuf Mobiles, Skulpturen, die sich durch Luftbewegung bewegen?",
+        "options": {
+          "A": "Constantin Brâncuși",
+          "B": "Henry Moore",
+          "C": "Alberto Giacometti",
+          "D": "Alexander Calder"
+        },
+        "explanation": "Alexander Calder ist für Mobiles bekannt, Skulpturen aus aufgehängten beweglichen Elementen."
+      },
+      "ar": {
+        "question": "أي فنان ابتكر المنحوتات المتحركة التي تتحرك مع الهواء؟",
+        "options": {
+          "A": "قسطنطين برانكوزي",
+          "B": "هنري مور",
+          "C": "ألبرتو جياكوميتي",
+          "D": "ألكسندر كالدر"
+        },
+        "explanation": "اشتهر ألكسندر كالدر بمنحوتاته المتحركة المصنوعة من عناصر معلقة قابلة للحركة."
+      },
+      "zh-CN": {
+        "question": "哪位艺术家创作了能随空气流动而 움직的动态雕塑？",
+        "options": {
+          "A": "康斯坦丁·布朗库西",
+          "B": "亨利·摩尔",
+          "C": "阿尔贝托·贾科梅蒂",
+          "D": "亚历山大·考尔德"
+        },
+        "explanation": "亚历山大·考尔德以由悬挂活动部件组成的动态雕塑闻名。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-016",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel sculpteur roumain est connu pour la sculpture La Colonne sans fin ?",
+        "options": {
+          "A": "Henry Moore",
+          "B": "Constantin Brâncuși",
+          "C": "Auguste Rodin",
+          "D": "Jean Arp"
+        },
+        "explanation": "Constantin Brâncuși a créé la Colonne sans fin, une œuvre majeure de la sculpture moderne."
+      },
+      "en": {
+        "question": "Which Romanian sculptor is known for the Endless Column?",
+        "options": {
+          "A": "Henry Moore",
+          "B": "Constantin Brâncuși",
+          "C": "Auguste Rodin",
+          "D": "Jean Arp"
+        },
+        "explanation": "Constantin Brâncuși created the Endless Column, a major work of modern sculpture."
+      },
+      "es": {
+        "question": "¿Qué escultor rumano es conocido por la Columna sin fin?",
+        "options": {
+          "A": "Henry Moore",
+          "B": "Constantin Brâncuși",
+          "C": "Auguste Rodin",
+          "D": "Jean Arp"
+        },
+        "explanation": "Constantin Brâncuși creó la Columna sin fin, una obra importante de la escultura moderna."
+      },
+      "pt": {
+        "question": "Qual escultor romeno é conhecido pela Coluna sem Fim?",
+        "options": {
+          "A": "Henry Moore",
+          "B": "Constantin Brâncuși",
+          "C": "Auguste Rodin",
+          "D": "Jean Arp"
+        },
+        "explanation": "Constantin Brâncuși criou a Coluna sem Fim, uma obra importante da escultura moderna."
+      },
+      "ht": {
+        "question": "Ki eskiltè womenyen ki popilè pou Kolòn san fen an?",
+        "options": {
+          "A": "Henry Moore",
+          "B": "Constantin Brâncuși",
+          "C": "Auguste Rodin",
+          "D": "Jean Arp"
+        },
+        "explanation": "Constantin Brâncuși te kreye Kolòn san fen an, yon gwo zèv eskilti modèn."
+      },
+      "de": {
+        "question": "Welcher rumänische Bildhauer ist für die Endlose Säule bekannt?",
+        "options": {
+          "A": "Henry Moore",
+          "B": "Constantin Brâncuși",
+          "C": "Auguste Rodin",
+          "D": "Jean Arp"
+        },
+        "explanation": "Constantin Brâncuși schuf die Endlose Säule, ein bedeutendes Werk der modernen Bildhauerei."
+      },
+      "ar": {
+        "question": "أي نحات روماني اشتهر بعمل العمود اللانهائي؟",
+        "options": {
+          "A": "هنري مور",
+          "B": "قسطنطين برانكوزي",
+          "C": "أوغست رودان",
+          "D": "جان آرب"
+        },
+        "explanation": "أنشأ قسطنطين برانكوزي العمود اللانهائي، وهو عمل بارز في النحت الحديث."
+      },
+      "zh-CN": {
+        "question": "哪位罗马尼亚雕塑家以《无尽之柱》闻名？",
+        "options": {
+          "A": "亨利·摩尔",
+          "B": "康斯坦丁·布朗库西",
+          "C": "奥古斯特·罗丹",
+          "D": "让·阿尔普"
+        },
+        "explanation": "康斯坦丁·布朗库西创作了《无尽之柱》，这是现代雕塑的重要作品。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-017",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel artiste suisse est célèbre pour ses figures humaines très allongées ?",
+        "options": {
+          "A": "Paul Klee",
+          "B": "Ferdinand Hodler",
+          "C": "Alberto Giacometti",
+          "D": "Jean Tinguely"
+        },
+        "explanation": "Alberto Giacometti est connu pour ses sculptures de figures humaines minces et allongées."
+      },
+      "en": {
+        "question": "Which Swiss artist is famous for his very elongated human figures?",
+        "options": {
+          "A": "Paul Klee",
+          "B": "Ferdinand Hodler",
+          "C": "Alberto Giacometti",
+          "D": "Jean Tinguely"
+        },
+        "explanation": "Alberto Giacometti is known for sculptures of thin, elongated human figures."
+      },
+      "es": {
+        "question": "¿Qué artista suizo es famoso por sus figuras humanas muy alargadas?",
+        "options": {
+          "A": "Paul Klee",
+          "B": "Ferdinand Hodler",
+          "C": "Alberto Giacometti",
+          "D": "Jean Tinguely"
+        },
+        "explanation": "Alberto Giacometti es conocido por sus esculturas de figuras humanas delgadas y alargadas."
+      },
+      "pt": {
+        "question": "Qual artista suíço é famoso por suas figuras humanas muito alongadas?",
+        "options": {
+          "A": "Paul Klee",
+          "B": "Ferdinand Hodler",
+          "C": "Alberto Giacometti",
+          "D": "Jean Tinguely"
+        },
+        "explanation": "Alberto Giacometti é conhecido por suas esculturas de figuras humanas finas e alongadas."
+      },
+      "ht": {
+        "question": "Ki atis swis ki popilè pou figi moun ki long anpil nan eskilti li yo?",
+        "options": {
+          "A": "Paul Klee",
+          "B": "Ferdinand Hodler",
+          "C": "Alberto Giacometti",
+          "D": "Jean Tinguely"
+        },
+        "explanation": "Alberto Giacometti te vin popilè pou eskilti figi moun ki mens epi ki long."
+      },
+      "de": {
+        "question": "Welcher Schweizer Künstler ist für seine sehr langgestreckten menschlichen Figuren bekannt?",
+        "options": {
+          "A": "Paul Klee",
+          "B": "Ferdinand Hodler",
+          "C": "Alberto Giacometti",
+          "D": "Jean Tinguely"
+        },
+        "explanation": "Alberto Giacometti ist für seine dünnen, langgestreckten menschlichen Figuren bekannt."
+      },
+      "ar": {
+        "question": "أي فنان سويسري اشتهر بأشكاله البشرية الطويلة والنحيلة جدًا؟",
+        "options": {
+          "A": "بول كلي",
+          "B": "فرديناند هودلر",
+          "C": "ألبرتو جياكوميتي",
+          "D": "جان تينغلي"
+        },
+        "explanation": "اشتهر ألبرتو جياكوميتي بمنحوتاته التي تصور أشكالًا بشرية نحيلة وممدودة."
+      },
+      "zh-CN": {
+        "question": "哪位瑞士艺术家以细长的人物雕塑闻名？",
+        "options": {
+          "A": "保罗·克利",
+          "B": "费迪南德·霍德勒",
+          "C": "阿尔贝托·贾科梅蒂",
+          "D": "让·丁格利"
+        },
+        "explanation": "阿尔贝托·贾科梅蒂以细长的人物雕塑而闻名。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-018",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel est le nom de la célèbre statue de marbre représentant une femme sans bras conservée au Louvre ?",
+        "options": {
+          "A": "La Vénus de Milo",
+          "B": "La Victoire de Samothrace",
+          "C": "La Pietà",
+          "D": "La Danaïde"
+        },
+        "explanation": "La Vénus de Milo est une sculpture grecque antique célèbre, découverte sur l'île de Milos."
+      },
+      "en": {
+        "question": "What is the name of the famous marble statue of a woman without arms kept at the Louvre?",
+        "options": {
+          "A": "Venus de Milo",
+          "B": "Winged Victory of Samothrace",
+          "C": "Pietà",
+          "D": "Danaïde"
+        },
+        "explanation": "The Venus de Milo is a famous ancient Greek sculpture discovered on the island of Milos."
+      },
+      "es": {
+        "question": "¿Cómo se llama la famosa estatua de mármol de una mujer sin brazos conservada en el Louvre?",
+        "options": {
+          "A": "Venus de Milo",
+          "B": "Victoria alada de Samotracia",
+          "C": "Piedad",
+          "D": "Danaide"
+        },
+        "explanation": "La Venus de Milo es una famosa escultura griega antigua descubierta en la isla de Milos."
+      },
+      "pt": {
+        "question": "Qual é o nome da famosa estátua de mármore de uma mulher sem braços conservada no Louvre?",
+        "options": {
+          "A": "Vênus de Milo",
+          "B": "Vitória de Samotrácia",
+          "C": "Pietà",
+          "D": "Danaide"
+        },
+        "explanation": "A Vênus de Milo é uma famosa escultura grega antiga, descoberta na ilha de Milos."
+      },
+      "ht": {
+        "question": "Ki non estati mab fanm san bra ki pi popilè nan mize Louvre la?",
+        "options": {
+          "A": "Venis Milo",
+          "B": "Viktwa Samotras",
+          "C": "Pietà",
+          "D": "Danaïde"
+        },
+        "explanation": "Venis Milo se yon eskilti ansyen Grès ki pi popilè, yo te dekouvri li sou zile Milos."
+      },
+      "de": {
+        "question": "Wie heißt die berühmte Marmorstatue einer Frau ohne Arme im Louvre?",
+        "options": {
+          "A": "Venus von Milo",
+          "B": "Nike von Samothrake",
+          "C": "Pietà",
+          "D": "Danaïde"
+        },
+        "explanation": "Die Venus von Milo ist eine berühmte antike griechische Skulptur, die auf der Insel Milos entdeckt wurde."
+      },
+      "ar": {
+        "question": "ما اسم التمثال الرخامي الشهير لامرأة بلا ذراعين المحفوظ في متحف اللوفر؟",
+        "options": {
+          "A": "فينوس دي ميلو",
+          "B": "النصر المجنح في ساموثراكي",
+          "C": "بييتا",
+          "D": "داناييد"
+        },
+        "explanation": "فينوس دي ميلو منحوتة يونانية قديمة شهيرة اكتُشفت في جزيرة ميلوس."
+      },
+      "zh-CN": {
+        "question": "收藏于卢浮宫的著名断臂大理石女性雕像叫什么？",
+        "options": {
+          "A": "米洛的维纳斯",
+          "B": "萨莫色雷斯的胜利女神",
+          "C": "圣殇",
+          "D": "达那伊得"
+        },
+        "explanation": "米洛的维纳斯是一尊著名的古希腊雕塑，发现于米洛斯岛。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-019",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quelle sculpture de Michel-Ange représente Marie tenant Jésus après la crucifixion ?",
+        "options": {
+          "A": "Le David",
+          "B": "Moïse",
+          "C": "Le Jour",
+          "D": "La Pietà"
+        },
+        "explanation": "La Pietà représente Marie tenant le corps de Jésus après sa crucifixion."
+      },
+      "en": {
+        "question": "Which sculpture by Michelangelo shows Mary holding Jesus after the crucifixion?",
+        "options": {
+          "A": "David",
+          "B": "Moses",
+          "C": "Day",
+          "D": "Pietà"
+        },
+        "explanation": "The Pietà depicts Mary holding the body of Jesus after his crucifixion."
+      },
+      "es": {
+        "question": "¿Qué escultura de Miguel Ángel representa a María sosteniendo a Jesús después de la crucifixión?",
+        "options": {
+          "A": "David",
+          "B": "Moisés",
+          "C": "El Día",
+          "D": "La Piedad"
+        },
+        "explanation": "La Piedad representa a María sosteniendo el cuerpo de Jesús después de la crucifixión."
+      },
+      "pt": {
+        "question": "Qual escultura de Michelangelo representa Maria segurando Jesus após a crucificação?",
+        "options": {
+          "A": "David",
+          "B": "Moisés",
+          "C": "O Dia",
+          "D": "Pietà"
+        },
+        "explanation": "A Pietà representa Maria segurando o corpo de Jesus após a crucificação."
+      },
+      "ht": {
+        "question": "Ki eskilti Michelangelo ki montre Mari k ap kenbe Jezi apre yo te kloure l sou kwa?",
+        "options": {
+          "A": "David",
+          "B": "Moyiz",
+          "C": "Jounen an",
+          "D": "Pietà"
+        },
+        "explanation": "Pietà montre Mari k ap kenbe kò Jezi apre yo te kloure l sou kwa."
+      },
+      "de": {
+        "question": "Welche Skulptur Michelangelos zeigt Maria mit Jesus nach der Kreuzigung?",
+        "options": {
+          "A": "David",
+          "B": "Moses",
+          "C": "Der Tag",
+          "D": "Pietà"
+        },
+        "explanation": "Die Pietà zeigt Maria, die den Körper Jesu nach der Kreuzigung hält."
+      },
+      "ar": {
+        "question": "أي منحوتة لمايكل أنجلو تصور مريم وهي تحمل يسوع بعد الصلب؟",
+        "options": {
+          "A": "داود",
+          "B": "موسى",
+          "C": "النهار",
+          "D": "بييتا"
+        },
+        "explanation": "تصور منحوتة بييتا مريم وهي تحمل جسد يسوع بعد صلبه."
+      },
+      "zh-CN": {
+        "question": "米开朗基罗的哪件雕塑表现了耶稣受难后玛利亚抱着他的场景？",
+        "options": {
+          "A": "大卫",
+          "B": "摩西",
+          "C": "白昼",
+          "D": "圣殇"
+        },
+        "explanation": "《圣殇》表现了耶稣受难后玛利亚抱着他的身体。"
+      }
+    }
+  },
+  {
+    "id": "ART-003-020",
+    "categoryId": "arts",
+    "seriesId": "ART-003",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique du XXe siècle a largement utilisé des objets assemblés pour créer des sculptures ?",
+        "options": {
+          "A": "Le classicisme",
+          "B": "L'art assemblage",
+          "C": "Le néoclassicisme",
+          "D": "L'art byzantin"
+        },
+        "explanation": "L'assemblage consiste à réunir différents objets ou matériaux pour former une œuvre en trois dimensions."
+      },
+      "en": {
+        "question": "Which 20th-century artistic approach widely used assembled objects to create sculptures?",
+        "options": {
+          "A": "Classicism",
+          "B": "Assemblage art",
+          "C": "Neoclassicism",
+          "D": "Byzantine art"
+        },
+        "explanation": "Assemblage involves bringing different objects or materials together to form a three-dimensional artwork."
+      },
+      "es": {
+        "question": "¿Qué corriente artística del siglo XX utilizó ampliamente objetos ensamblados para crear esculturas?",
+        "options": {
+          "A": "Clasicismo",
+          "B": "Arte de ensamblaje",
+          "C": "Neoclasicismo",
+          "D": "Arte bizantino"
+        },
+        "explanation": "El ensamblaje consiste en reunir distintos objetos o materiales para formar una obra tridimensional."
+      },
+      "pt": {
+        "question": "Qual abordagem artística do século XX utilizou amplamente objetos reunidos para criar esculturas?",
+        "options": {
+          "A": "Classicismo",
+          "B": "Arte de assemblage",
+          "C": "Neoclassicismo",
+          "D": "Arte bizantina"
+        },
+        "explanation": "A assemblage reúne diferentes objetos ou materiais para formar uma obra tridimensional."
+      },
+      "ht": {
+        "question": "Ki apwòch atistik nan 20yèm syèk la ki te itilize anpil objè rasanble pou kreye eskilti?",
+        "options": {
+          "A": "Klasisism",
+          "B": "Atizay asanblaj",
+          "C": "Neoklasisism",
+          "D": "Atizay bizanten"
+        },
+        "explanation": "Asanblaj se lè yo mete plizyè objè oswa materyèl ansanm pou fòme yon zèv ki gen twa dimansyon."
+      },
+      "de": {
+        "question": "Welche künstlerische Richtung des 20. Jahrhunderts verwendete häufig zusammengesetzte Gegenstände für Skulpturen?",
+        "options": {
+          "A": "Klassizismus",
+          "B": "Assemblage-Kunst",
+          "C": "Neoklassizismus",
+          "D": "Byzantinische Kunst"
+        },
+        "explanation": "Bei der Assemblage werden verschiedene Gegenstände oder Materialien zu einem dreidimensionalen Kunstwerk zusammengefügt."
+      },
+      "ar": {
+        "question": "أي اتجاه فني في القرن العشرين استخدم الأشياء المجمعة على نطاق واسع لصنع المنحوتات؟",
+        "options": {
+          "A": "الكلاسيكية",
+          "B": "فن التجميع",
+          "C": "الكلاسيكية الجديدة",
+          "D": "الفن البيزنطي"
+        },
+        "explanation": "يقوم فن التجميع على ضم أشياء أو مواد مختلفة لتكوين عمل فني ثلاثي الأبعاد."
+      },
+      "zh-CN": {
+        "question": "20世纪哪种艺术方式广泛使用组合物件来创作雕塑？",
+        "options": {
+          "A": "古典主义",
+          "B": "组合艺术",
+          "C": "新古典主义",
+          "D": "拜占庭艺术"
+        },
+        "explanation": "组合艺术通过结合不同物件或材料来形成三维艺术作品。"
+      }
+    }
+  }
+]

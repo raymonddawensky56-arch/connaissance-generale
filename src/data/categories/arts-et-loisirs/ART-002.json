@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ART-002-001",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Qui a peint La Joconde ?",
+        "options": {
+          "A": "Vincent van Gogh",
+          "B": "Léonard de Vinci",
+          "C": "Pablo Picasso",
+          "D": "Claude Monet"
+        },
+        "explanation": "Léonard de Vinci a peint La Joconde, célèbre portrait conservé au musée du Louvre."
+      },
+      "en": {
+        "question": "Who painted the Mona Lisa?",
+        "options": {
+          "A": "Vincent van Gogh",
+          "B": "Leonardo da Vinci",
+          "C": "Pablo Picasso",
+          "D": "Claude Monet"
+        },
+        "explanation": "Leonardo da Vinci painted the Mona Lisa, a famous portrait kept at the Louvre Museum."
+      },
+      "es": {
+        "question": "¿Quién pintó la Mona Lisa?",
+        "options": {
+          "A": "Vincent van Gogh",
+          "B": "Leonardo da Vinci",
+          "C": "Pablo Picasso",
+          "D": "Claude Monet"
+        },
+        "explanation": "Leonardo da Vinci pintó la Mona Lisa, un famoso retrato conservado en el Museo del Louvre."
+      },
+      "pt": {
+        "question": "Quem pintou a Mona Lisa?",
+        "options": {
+          "A": "Vincent van Gogh",
+          "B": "Leonardo da Vinci",
+          "C": "Pablo Picasso",
+          "D": "Claude Monet"
+        },
+        "explanation": "Leonardo da Vinci pintou a Mona Lisa, um famoso retrato conservado no Museu do Louvre."
+      },
+      "ht": {
+        "question": "Ki moun ki te pentire La Joconde?",
+        "options": {
+          "A": "Vincent van Gogh",
+          "B": "Leonardo da Vinci",
+          "C": "Pablo Picasso",
+          "D": "Claude Monet"
+        },
+        "explanation": "Leonardo da Vinci te pentire La Joconde, yon pòtrè ki pi popilè e ki konsève nan mize Louvre la."
+      },
+      "de": {
+        "question": "Wer malte die Mona Lisa?",
+        "options": {
+          "A": "Vincent van Gogh",
+          "B": "Leonardo da Vinci",
+          "C": "Pablo Picasso",
+          "D": "Claude Monet"
+        },
+        "explanation": "Leonardo da Vinci malte die Mona Lisa, ein berühmtes Porträt im Louvre-Museum."
+      },
+      "ar": {
+        "question": "من رسم لوحة الموناليزا؟",
+        "options": {
+          "A": "فنسنت فان غوخ",
+          "B": "ليوناردو دافنشي",
+          "C": "بابلو بيكاسو",
+          "D": "كلود مونيه"
+        },
+        "explanation": "رسم ليوناردو دافنشي لوحة الموناليزا، وهي صورة شهيرة محفوظة في متحف اللوفر."
+      },
+      "zh-CN": {
+        "question": "《蒙娜丽莎》是谁画的？",
+        "options": {
+          "A": "文森特·梵高",
+          "B": "列奥纳多·达·芬奇",
+          "C": "巴勃罗·毕加索",
+          "D": "克劳德·莫奈"
+        },
+        "explanation": "列奥纳多·达·芬奇创作了《蒙娜丽莎》，这幅著名肖像画收藏于卢浮宫。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-002",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre est célèbre pour La Nuit étoilée ?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Édouard Manet",
+          "C": "Vincent van Gogh",
+          "D": "Paul Cézanne"
+        },
+        "explanation": "Vincent van Gogh a peint La Nuit étoilée en 1889."
+      },
+      "en": {
+        "question": "Which painter is famous for The Starry Night?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Édouard Manet",
+          "C": "Vincent van Gogh",
+          "D": "Paul Cézanne"
+        },
+        "explanation": "Vincent van Gogh painted The Starry Night in 1889."
+      },
+      "es": {
+        "question": "¿Qué pintor es famoso por La noche estrellada?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Édouard Manet",
+          "C": "Vincent van Gogh",
+          "D": "Paul Cézanne"
+        },
+        "explanation": "Vincent van Gogh pintó La noche estrellada en 1889."
+      },
+      "pt": {
+        "question": "Qual pintor é famoso por A Noite Estrelada?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Édouard Manet",
+          "C": "Vincent van Gogh",
+          "D": "Paul Cézanne"
+        },
+        "explanation": "Vincent van Gogh pintou A Noite Estrelada em 1889."
+      },
+      "ht": {
+        "question": "Ki pent ki pi popilè pou tablo Lannuit Zetwal la?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Édouard Manet",
+          "C": "Vincent van Gogh",
+          "D": "Paul Cézanne"
+        },
+        "explanation": "Vincent van Gogh te pentire Lannuit Zetwal la an 1889."
+      },
+      "de": {
+        "question": "Welcher Maler ist für Die Sternennacht berühmt?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Édouard Manet",
+          "C": "Vincent van Gogh",
+          "D": "Paul Cézanne"
+        },
+        "explanation": "Vincent van Gogh malte Die Sternennacht im Jahr 1889."
+      },
+      "ar": {
+        "question": "أي رسام اشتهر بلوحة ليلة النجوم؟",
+        "options": {
+          "A": "سلفادور دالي",
+          "B": "إدوار مانيه",
+          "C": "فنسنت فان غوخ",
+          "D": "بول سيزان"
+        },
+        "explanation": "رسم فنسنت فان غوخ لوحة ليلة النجوم عام 1889."
+      },
+      "zh-CN": {
+        "question": "哪位画家以《星月夜》闻名？",
+        "options": {
+          "A": "萨尔瓦多·达利",
+          "B": "爱德华·马奈",
+          "C": "文森特·梵高",
+          "D": "保罗·塞尚"
+        },
+        "explanation": "文森特·梵高于1889年创作了《星月夜》。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-003",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Qui a peint Guernica ?",
+        "options": {
+          "A": "Pablo Picasso",
+          "B": "Joan Miró",
+          "C": "Henri Matisse",
+          "D": "Francisco de Goya"
+        },
+        "explanation": "Pablo Picasso a réalisé Guernica en 1937 pour dénoncer les horreurs de la guerre."
+      },
+      "en": {
+        "question": "Who painted Guernica?",
+        "options": {
+          "A": "Pablo Picasso",
+          "B": "Joan Miró",
+          "C": "Henri Matisse",
+          "D": "Francisco de Goya"
+        },
+        "explanation": "Pablo Picasso created Guernica in 1937 to condemn the horrors of war."
+      },
+      "es": {
+        "question": "¿Quién pintó Guernica?",
+        "options": {
+          "A": "Pablo Picasso",
+          "B": "Joan Miró",
+          "C": "Henri Matisse",
+          "D": "Francisco de Goya"
+        },
+        "explanation": "Pablo Picasso creó Guernica en 1937 para denunciar los horrores de la guerra."
+      },
+      "pt": {
+        "question": "Quem pintou Guernica?",
+        "options": {
+          "A": "Pablo Picasso",
+          "B": "Joan Miró",
+          "C": "Henri Matisse",
+          "D": "Francisco de Goya"
+        },
+        "explanation": "Pablo Picasso criou Guernica em 1937 para denunciar os horrores da guerra."
+      },
+      "ht": {
+        "question": "Ki moun ki te pentire Guernica?",
+        "options": {
+          "A": "Pablo Picasso",
+          "B": "Joan Miró",
+          "C": "Henri Matisse",
+          "D": "Francisco de Goya"
+        },
+        "explanation": "Pablo Picasso te kreye Guernica an 1937 pou denonse laterè lagè."
+      },
+      "de": {
+        "question": "Wer malte Guernica?",
+        "options": {
+          "A": "Pablo Picasso",
+          "B": "Joan Miró",
+          "C": "Henri Matisse",
+          "D": "Francisco de Goya"
+        },
+        "explanation": "Pablo Picasso schuf Guernica 1937, um die Schrecken des Krieges anzuprangern."
+      },
+      "ar": {
+        "question": "من رسم لوحة غيرنيكا؟",
+        "options": {
+          "A": "بابلو بيكاسو",
+          "B": "خوان ميرو",
+          "C": "هنري ماتيس",
+          "D": "فرانسيسكو غويا"
+        },
+        "explanation": "أنجز بابلو بيكاسو لوحة غيرنيكا عام 1937 للتنديد بأهوال الحرب."
+      },
+      "zh-CN": {
+        "question": "《格尔尼卡》是谁创作的？",
+        "options": {
+          "A": "巴勃罗·毕加索",
+          "B": "胡安·米罗",
+          "C": "亨利·马蒂斯",
+          "D": "弗朗西斯科·戈雅"
+        },
+        "explanation": "巴勃罗·毕加索于1937年创作《格尔尼卡》，以谴责战争的恐怖。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-004",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre a réalisé Les Nymphéas ?",
+        "options": {
+          "A": "Auguste Renoir",
+          "B": "Edgar Degas",
+          "C": "Paul Gauguin",
+          "D": "Claude Monet"
+        },
+        "explanation": "Claude Monet a consacré une grande partie de sa carrière à la série des Nymphéas."
+      },
+      "en": {
+        "question": "Which painter created the Water Lilies series?",
+        "options": {
+          "A": "Auguste Renoir",
+          "B": "Edgar Degas",
+          "C": "Paul Gauguin",
+          "D": "Claude Monet"
+        },
+        "explanation": "Claude Monet devoted a large part of his career to the Water Lilies series."
+      },
+      "es": {
+        "question": "¿Qué pintor creó la serie de Los nenúfares?",
+        "options": {
+          "A": "Auguste Renoir",
+          "B": "Edgar Degas",
+          "C": "Paul Gauguin",
+          "D": "Claude Monet"
+        },
+        "explanation": "Claude Monet dedicó gran parte de su carrera a la serie de Los nenúfares."
+      },
+      "pt": {
+        "question": "Qual pintor criou a série das Ninféias?",
+        "options": {
+          "A": "Auguste Renoir",
+          "B": "Edgar Degas",
+          "C": "Paul Gauguin",
+          "D": "Claude Monet"
+        },
+        "explanation": "Claude Monet dedicou grande parte de sua carreira à série das Ninféias."
+      },
+      "ht": {
+        "question": "Ki pent ki te kreye seri tablo Nènifè yo?",
+        "options": {
+          "A": "Auguste Renoir",
+          "B": "Edgar Degas",
+          "C": "Paul Gauguin",
+          "D": "Claude Monet"
+        },
+        "explanation": "Claude Monet te pase yon gwo pati nan karyè li ap travay sou seri tablo Nènifè yo."
+      },
+      "de": {
+        "question": "Welcher Maler schuf die Seerosen-Serie?",
+        "options": {
+          "A": "Auguste Renoir",
+          "B": "Edgar Degas",
+          "C": "Paul Gauguin",
+          "D": "Claude Monet"
+        },
+        "explanation": "Claude Monet widmete einen großen Teil seiner Laufbahn der Seerosen-Serie."
+      },
+      "ar": {
+        "question": "أي رسام أنجز سلسلة زنابق الماء؟",
+        "options": {
+          "A": "أوغست رينوار",
+          "B": "إدغار ديغا",
+          "C": "بول غوغان",
+          "D": "كلود مونيه"
+        },
+        "explanation": "كرّس كلود مونيه جزءًا كبيرًا من مسيرته الفنية لسلسلة زنابق الماء."
+      },
+      "zh-CN": {
+        "question": "哪位画家创作了《睡莲》系列？",
+        "options": {
+          "A": "奥古斯特·雷诺阿",
+          "B": "埃德加·德加",
+          "C": "保罗·高更",
+          "D": "克劳德·莫奈"
+        },
+        "explanation": "克劳德·莫奈将其艺术生涯中的很大一部分投入到《睡莲》系列创作中。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-005",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Qui a peint La Persistance de la mémoire, avec ses célèbres montres molles ?",
+        "options": {
+          "A": "René Magritte",
+          "B": "Salvador Dalí",
+          "C": "Max Ernst",
+          "D": "Joan Miró"
+        },
+        "explanation": "Salvador Dalí a peint cette œuvre surréaliste en 1931."
+      },
+      "en": {
+        "question": "Who painted The Persistence of Memory, featuring famous melting clocks?",
+        "options": {
+          "A": "René Magritte",
+          "B": "Salvador Dalí",
+          "C": "Max Ernst",
+          "D": "Joan Miró"
+        },
+        "explanation": "Salvador Dalí painted this surrealist work in 1931."
+      },
+      "es": {
+        "question": "¿Quién pintó La persistencia de la memoria, con sus famosos relojes blandos?",
+        "options": {
+          "A": "René Magritte",
+          "B": "Salvador Dalí",
+          "C": "Max Ernst",
+          "D": "Joan Miró"
+        },
+        "explanation": "Salvador Dalí pintó esta obra surrealista en 1931."
+      },
+      "pt": {
+        "question": "Quem pintou A Persistência da Memória, com seus famosos relógios derretidos?",
+        "options": {
+          "A": "René Magritte",
+          "B": "Salvador Dalí",
+          "C": "Max Ernst",
+          "D": "Joan Miró"
+        },
+        "explanation": "Salvador Dalí pintou esta obra surrealista em 1931."
+      },
+      "ht": {
+        "question": "Ki moun ki te pentire Pèsistans memwa a, ak mont ki sanble ap fonn yo?",
+        "options": {
+          "A": "René Magritte",
+          "B": "Salvador Dalí",
+          "C": "Max Ernst",
+          "D": "Joan Miró"
+        },
+        "explanation": "Salvador Dalí te pentire zèv sirem reyalis sa a an 1931."
+      },
+      "de": {
+        "question": "Wer malte Die Beständigkeit der Erinnerung mit den berühmten weichen Uhren?",
+        "options": {
+          "A": "René Magritte",
+          "B": "Salvador Dalí",
+          "C": "Max Ernst",
+          "D": "Joan Miró"
+        },
+        "explanation": "Salvador Dalí malte dieses surrealistische Werk im Jahr 1931."
+      },
+      "ar": {
+        "question": "من رسم لوحة إصرار الذاكرة التي تظهر فيها الساعات الذائبة الشهيرة؟",
+        "options": {
+          "A": "رينيه ماغريت",
+          "B": "سلفادور دالي",
+          "C": "ماكس إرنست",
+          "D": "خوان ميرو"
+        },
+        "explanation": "رسم سلفادور دالي هذا العمل السريالي عام 1931."
+      },
+      "zh-CN": {
+        "question": "《记忆的永恒》中著名的软化时钟是谁画的？",
+        "options": {
+          "A": "勒内·马格里特",
+          "B": "萨尔瓦多·达利",
+          "C": "马克斯·恩斯特",
+          "D": "胡安·米罗"
+        },
+        "explanation": "萨尔瓦多·达利于1931年创作了这幅超现实主义作品。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-006",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel artiste a peint Le Cri ?",
+        "options": {
+          "A": "Gustav Klimt",
+          "B": "Egon Schiele",
+          "C": "Edvard Munch",
+          "D": "Wassily Kandinsky"
+        },
+        "explanation": "Edvard Munch est l'auteur du Cri, une œuvre emblématique de l'expressionnisme."
+      },
+      "en": {
+        "question": "Which artist painted The Scream?",
+        "options": {
+          "A": "Gustav Klimt",
+          "B": "Egon Schiele",
+          "C": "Edvard Munch",
+          "D": "Wassily Kandinsky"
+        },
+        "explanation": "Edvard Munch created The Scream, an iconic work associated with expressionism."
+      },
+      "es": {
+        "question": "¿Qué artista pintó El grito?",
+        "options": {
+          "A": "Gustav Klimt",
+          "B": "Egon Schiele",
+          "C": "Edvard Munch",
+          "D": "Wassily Kandinsky"
+        },
+        "explanation": "Edvard Munch es el autor de El grito, una obra emblemática del expresionismo."
+      },
+      "pt": {
+        "question": "Qual artista pintou O Grito?",
+        "options": {
+          "A": "Gustav Klimt",
+          "B": "Egon Schiele",
+          "C": "Edvard Munch",
+          "D": "Wassily Kandinsky"
+        },
+        "explanation": "Edvard Munch é o autor de O Grito, uma obra emblemática do expressionismo."
+      },
+      "ht": {
+        "question": "Ki atis ki te pentire Rèl la?",
+        "options": {
+          "A": "Gustav Klimt",
+          "B": "Egon Schiele",
+          "C": "Edvard Munch",
+          "D": "Wassily Kandinsky"
+        },
+        "explanation": "Edvard Munch se atis ki te kreye Rèl la, yon zèv ki reprezante ekspresyonis."
+      },
+      "de": {
+        "question": "Welcher Künstler malte Der Schrei?",
+        "options": {
+          "A": "Gustav Klimt",
+          "B": "Egon Schiele",
+          "C": "Edvard Munch",
+          "D": "Wassily Kandinsky"
+        },
+        "explanation": "Edvard Munch schuf Der Schrei, ein bedeutendes Werk des Expressionismus."
+      },
+      "ar": {
+        "question": "أي فنان رسم لوحة الصرخة؟",
+        "options": {
+          "A": "غوستاف كليمت",
+          "B": "إيغون شيليه",
+          "C": "إدفارد مونك",
+          "D": "فاسيلي كاندينسكي"
+        },
+        "explanation": "إدفارد مونك هو صاحب لوحة الصرخة، وهي عمل بارز مرتبط بالتعبيرية."
+      },
+      "zh-CN": {
+        "question": "哪位艺术家创作了《呐喊》？",
+        "options": {
+          "A": "古斯塔夫·克里姆特",
+          "B": "埃贡·席勒",
+          "C": "爱德华·蒙克",
+          "D": "瓦西里·康定斯基"
+        },
+        "explanation": "爱德华·蒙克创作了《呐喊》，这是一幅具有代表性的表现主义作品。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-007",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Qui a peint La Jeune Fille à la perle ?",
+        "options": {
+          "A": "Rembrandt",
+          "B": "Peter Paul Rubens",
+          "C": "Jan van Eyck",
+          "D": "Johannes Vermeer"
+        },
+        "explanation": "Johannes Vermeer a réalisé ce célèbre portrait au XVIIe siècle."
+      },
+      "en": {
+        "question": "Who painted Girl with a Pearl Earring?",
+        "options": {
+          "A": "Rembrandt",
+          "B": "Peter Paul Rubens",
+          "C": "Jan van Eyck",
+          "D": "Johannes Vermeer"
+        },
+        "explanation": "Johannes Vermeer created this famous portrait in the 17th century."
+      },
+      "es": {
+        "question": "¿Quién pintó La joven de la perla?",
+        "options": {
+          "A": "Rembrandt",
+          "B": "Peter Paul Rubens",
+          "C": "Jan van Eyck",
+          "D": "Johannes Vermeer"
+        },
+        "explanation": "Johannes Vermeer realizó este famoso retrato en el siglo XVII."
+      },
+      "pt": {
+        "question": "Quem pintou Moça com Brinco de Pérola?",
+        "options": {
+          "A": "Rembrandt",
+          "B": "Peter Paul Rubens",
+          "C": "Jan van Eyck",
+          "D": "Johannes Vermeer"
+        },
+        "explanation": "Johannes Vermeer criou este famoso retrato no século XVII."
+      },
+      "ht": {
+        "question": "Ki moun ki te pentire Jèn fi ki gen zanno pèl la?",
+        "options": {
+          "A": "Rembrandt",
+          "B": "Peter Paul Rubens",
+          "C": "Jan van Eyck",
+          "D": "Johannes Vermeer"
+        },
+        "explanation": "Johannes Vermeer te kreye pòtrè popilè sa a nan 17yèm syèk la."
+      },
+      "de": {
+        "question": "Wer malte Das Mädchen mit dem Perlenohrring?",
+        "options": {
+          "A": "Rembrandt",
+          "B": "Peter Paul Rubens",
+          "C": "Jan van Eyck",
+          "D": "Johannes Vermeer"
+        },
+        "explanation": "Johannes Vermeer schuf dieses berühmte Porträt im 17. Jahrhundert."
+      },
+      "ar": {
+        "question": "من رسم لوحة الفتاة ذات القرط اللؤلؤي؟",
+        "options": {
+          "A": "رامبرانت",
+          "B": "بيتر بول روبنز",
+          "C": "يان فان آيك",
+          "D": "يوهانس فيرمير"
+        },
+        "explanation": "أنجز يوهانس فيرمير هذه اللوحة الشهيرة في القرن السابع عشر."
+      },
+      "zh-CN": {
+        "question": "《戴珍珠耳环的少女》是谁画的？",
+        "options": {
+          "A": "伦勃朗",
+          "B": "彼得·保罗·鲁本斯",
+          "C": "扬·凡·艾克",
+          "D": "约翰内斯·维米尔"
+        },
+        "explanation": "约翰内斯·维米尔于17世纪创作了这幅著名肖像画。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-008",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre espagnol est connu pour Les Ménines ?",
+        "options": {
+          "A": "Diego Velázquez",
+          "B": "El Greco",
+          "C": "Francisco de Zurbarán",
+          "D": "Bartolomé Esteban Murillo"
+        },
+        "explanation": "Diego Velázquez a peint Les Ménines en 1656."
+      },
+      "en": {
+        "question": "Which Spanish painter is known for Las Meninas?",
+        "options": {
+          "A": "Diego Velázquez",
+          "B": "El Greco",
+          "C": "Francisco de Zurbarán",
+          "D": "Bartolomé Esteban Murillo"
+        },
+        "explanation": "Diego Velázquez painted Las Meninas in 1656."
+      },
+      "es": {
+        "question": "¿Qué pintor español es conocido por Las meninas?",
+        "options": {
+          "A": "Diego Velázquez",
+          "B": "El Greco",
+          "C": "Francisco de Zurbarán",
+          "D": "Bartolomé Esteban Murillo"
+        },
+        "explanation": "Diego Velázquez pintó Las meninas en 1656."
+      },
+      "pt": {
+        "question": "Qual pintor espanhol é conhecido por As Meninas?",
+        "options": {
+          "A": "Diego Velázquez",
+          "B": "El Greco",
+          "C": "Francisco de Zurbarán",
+          "D": "Bartolomé Esteban Murillo"
+        },
+        "explanation": "Diego Velázquez pintou As Meninas em 1656."
+      },
+      "ht": {
+        "question": "Ki pent panyòl ki pi popilè pou tablo Las Meninas la?",
+        "options": {
+          "A": "Diego Velázquez",
+          "B": "El Greco",
+          "C": "Francisco de Zurbarán",
+          "D": "Bartolomé Esteban Murillo"
+        },
+        "explanation": "Diego Velázquez te pentire Las Meninas an 1656."
+      },
+      "de": {
+        "question": "Welcher spanische Maler ist für Las Meninas bekannt?",
+        "options": {
+          "A": "Diego Velázquez",
+          "B": "El Greco",
+          "C": "Francisco de Zurbarán",
+          "D": "Bartolomé Esteban Murillo"
+        },
+        "explanation": "Diego Velázquez malte Las Meninas im Jahr 1656."
+      },
+      "ar": {
+        "question": "أي رسام إسباني اشتهر بلوحة وصيفات الشرف؟",
+        "options": {
+          "A": "دييغو فيلاثكيث",
+          "B": "إل غريكو",
+          "C": "فرانسيسكو دي زورباران",
+          "D": "بارتولومي إستيبان موريو"
+        },
+        "explanation": "رسم دييغو فيلاثكيث لوحة وصيفات الشرف عام 1656."
+      },
+      "zh-CN": {
+        "question": "哪位西班牙画家以《宫娥》闻名？",
+        "options": {
+          "A": "迭戈·委拉斯开兹",
+          "B": "埃尔·格列柯",
+          "C": "弗朗西斯科·苏巴朗",
+          "D": "巴托洛梅·埃斯特万·穆里略"
+        },
+        "explanation": "迭戈·委拉斯开兹于1656年创作了《宫娥》。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-009",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre a réalisé Le Baiser, œuvre ornée de feuilles d'or ?",
+        "options": {
+          "A": "Egon Schiele",
+          "B": "Gustav Klimt",
+          "C": "Alphonse Mucha",
+          "D": "Oskar Kokoschka"
+        },
+        "explanation": "Gustav Klimt a peint Le Baiser entre 1907 et 1908."
+      },
+      "en": {
+        "question": "Which painter created The Kiss, a work decorated with gold leaf?",
+        "options": {
+          "A": "Egon Schiele",
+          "B": "Gustav Klimt",
+          "C": "Alphonse Mucha",
+          "D": "Oskar Kokoschka"
+        },
+        "explanation": "Gustav Klimt painted The Kiss between 1907 and 1908."
+      },
+      "es": {
+        "question": "¿Qué pintor realizó El beso, una obra decorada con pan de oro?",
+        "options": {
+          "A": "Egon Schiele",
+          "B": "Gustav Klimt",
+          "C": "Alphonse Mucha",
+          "D": "Oskar Kokoschka"
+        },
+        "explanation": "Gustav Klimt pintó El beso entre 1907 y 1908."
+      },
+      "pt": {
+        "question": "Qual pintor criou O Beijo, uma obra decorada com folhas de ouro?",
+        "options": {
+          "A": "Egon Schiele",
+          "B": "Gustav Klimt",
+          "C": "Alphonse Mucha",
+          "D": "Oskar Kokoschka"
+        },
+        "explanation": "Gustav Klimt pintou O Beijo entre 1907 e 1908."
+      },
+      "ht": {
+        "question": "Ki pent ki te kreye Bo a, yon tablo ki dekore ak fèy lò?",
+        "options": {
+          "A": "Egon Schiele",
+          "B": "Gustav Klimt",
+          "C": "Alphonse Mucha",
+          "D": "Oskar Kokoschka"
+        },
+        "explanation": "Gustav Klimt te pentire Bo a ant 1907 ak 1908."
+      },
+      "de": {
+        "question": "Welcher Maler schuf Der Kuss, ein mit Blattgold verziertes Werk?",
+        "options": {
+          "A": "Egon Schiele",
+          "B": "Gustav Klimt",
+          "C": "Alphonse Mucha",
+          "D": "Oskar Kokoschka"
+        },
+        "explanation": "Gustav Klimt malte Der Kuss zwischen 1907 und 1908."
+      },
+      "ar": {
+        "question": "أي رسام أنجز لوحة القبلة المزينة بأوراق الذهب؟",
+        "options": {
+          "A": "إيغون شيليه",
+          "B": "غوستاف كليمت",
+          "C": "ألفونس موخا",
+          "D": "أوسكار كوكوشكا"
+        },
+        "explanation": "رسم غوستاف كليمت لوحة القبلة بين عامي 1907 و1908."
+      },
+      "zh-CN": {
+        "question": "哪位画家创作了装饰有金箔的《吻》？",
+        "options": {
+          "A": "埃贡·席勒",
+          "B": "古斯塔夫·克里姆特",
+          "C": "阿尔丰斯·穆夏",
+          "D": "奥斯卡·科科施卡"
+        },
+        "explanation": "古斯塔夫·克里姆特于1907年至1908年间创作了《吻》。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-010",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Qui a peint La Grande Vague de Kanagawa ?",
+        "options": {
+          "A": "Kitagawa Utamaro",
+          "B": "Tōshūsai Sharaku",
+          "C": "Katsushika Hokusai",
+          "D": "Utagawa Hiroshige"
+        },
+        "explanation": "Katsushika Hokusai a créé cette célèbre estampe japonaise au début du XIXe siècle."
+      },
+      "en": {
+        "question": "Who created The Great Wave off Kanagawa?",
+        "options": {
+          "A": "Kitagawa Utamaro",
+          "B": "Tōshūsai Sharaku",
+          "C": "Katsushika Hokusai",
+          "D": "Utagawa Hiroshige"
+        },
+        "explanation": "Katsushika Hokusai created this famous Japanese print in the early 19th century."
+      },
+      "es": {
+        "question": "¿Quién creó La gran ola de Kanagawa?",
+        "options": {
+          "A": "Kitagawa Utamaro",
+          "B": "Tōshūsai Sharaku",
+          "C": "Katsushika Hokusai",
+          "D": "Utagawa Hiroshige"
+        },
+        "explanation": "Katsushika Hokusai creó esta famosa estampa japonesa a comienzos del siglo XIX."
+      },
+      "pt": {
+        "question": "Quem criou A Grande Onda de Kanagawa?",
+        "options": {
+          "A": "Kitagawa Utamaro",
+          "B": "Tōshūsai Sharaku",
+          "C": "Katsushika Hokusai",
+          "D": "Utagawa Hiroshige"
+        },
+        "explanation": "Katsushika Hokusai criou esta famosa gravura japonesa no início do século XIX."
+      },
+      "ht": {
+        "question": "Ki moun ki te kreye Gwo Vag Kanagawa a?",
+        "options": {
+          "A": "Kitagawa Utamaro",
+          "B": "Tōshūsai Sharaku",
+          "C": "Katsushika Hokusai",
+          "D": "Utagawa Hiroshige"
+        },
+        "explanation": "Katsushika Hokusai te kreye gravur japonèz popilè sa a nan kòmansman 19yèm syèk la."
+      },
+      "de": {
+        "question": "Wer schuf Die große Welle vor Kanagawa?",
+        "options": {
+          "A": "Kitagawa Utamaro",
+          "B": "Tōshūsai Sharaku",
+          "C": "Katsushika Hokusai",
+          "D": "Utagawa Hiroshige"
+        },
+        "explanation": "Katsushika Hokusai schuf diesen berühmten japanischen Farbholzschnitt zu Beginn des 19. Jahrhunderts."
+      },
+      "ar": {
+        "question": "من ابتكر لوحة الموجة العظيمة قبالة كاناغاوا؟",
+        "options": {
+          "A": "كيتاغاوا أوتامارو",
+          "B": "توشوساي شاراكو",
+          "C": "كاتسوشيكا هوكوساي",
+          "D": "أوتاغاوا هيروشيغه"
+        },
+        "explanation": "ابتكر كاتسوشيكا هوكوساي هذه المطبوعة اليابانية الشهيرة في أوائل القرن التاسع عشر."
+      },
+      "zh-CN": {
+        "question": "《神奈川冲浪里》是谁创作的？",
+        "options": {
+          "A": "喜多川歌麿",
+          "B": "东洲斋写乐",
+          "C": "葛饰北斋",
+          "D": "歌川广重"
+        },
+        "explanation": "葛饰北斋于19世纪初创作了这幅著名的日本版画。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-011",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre mexicain est célèbre pour ses grandes fresques murales ?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Rufino Tamayo",
+          "C": "José Clemente Orozco",
+          "D": "Diego Rivera"
+        },
+        "explanation": "Diego Rivera est connu pour ses grandes fresques qui représentent notamment l'histoire et la société mexicaines."
+      },
+      "en": {
+        "question": "Which Mexican painter is famous for his large murals?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Rufino Tamayo",
+          "C": "José Clemente Orozco",
+          "D": "Diego Rivera"
+        },
+        "explanation": "Diego Rivera is known for large murals depicting Mexican history and society."
+      },
+      "es": {
+        "question": "¿Qué pintor mexicano es famoso por sus grandes murales?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Rufino Tamayo",
+          "C": "José Clemente Orozco",
+          "D": "Diego Rivera"
+        },
+        "explanation": "Diego Rivera es conocido por sus grandes murales sobre la historia y la sociedad mexicanas."
+      },
+      "pt": {
+        "question": "Qual pintor mexicano é famoso por seus grandes murais?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Rufino Tamayo",
+          "C": "José Clemente Orozco",
+          "D": "Diego Rivera"
+        },
+        "explanation": "Diego Rivera é conhecido por seus grandes murais que retratam a história e a sociedade mexicanas."
+      },
+      "ht": {
+        "question": "Ki pent meksiken ki pi popilè pou gwo penti mural li yo?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Rufino Tamayo",
+          "C": "José Clemente Orozco",
+          "D": "Diego Rivera"
+        },
+        "explanation": "Diego Rivera te vin popilè pou gwo penti mural li yo ki montre istwa ak sosyete Meksik."
+      },
+      "de": {
+        "question": "Welcher mexikanische Maler ist für seine großen Wandgemälde bekannt?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Rufino Tamayo",
+          "C": "José Clemente Orozco",
+          "D": "Diego Rivera"
+        },
+        "explanation": "Diego Rivera ist für große Wandgemälde bekannt, die unter anderem die mexikanische Geschichte und Gesellschaft darstellen."
+      },
+      "ar": {
+        "question": "أي رسام مكسيكي اشتهر بلوحاته الجدارية الكبيرة؟",
+        "options": {
+          "A": "فريدا كاهلو",
+          "B": "روفينو تامايو",
+          "C": "خوسيه كليمنتي أوروزكو",
+          "D": "دييغو ريفيرا"
+        },
+        "explanation": "اشتهر دييغو ريفيرا بلوحاته الجدارية الكبيرة التي تصور تاريخ المجتمع المكسيكي."
+      },
+      "zh-CN": {
+        "question": "哪位墨西哥画家以大型壁画闻名？",
+        "options": {
+          "A": "弗里达·卡罗",
+          "B": "鲁菲诺·塔马约",
+          "C": "何塞·克莱门特·奥罗斯科",
+          "D": "迭戈·里维拉"
+        },
+        "explanation": "迭戈·里维拉以描绘墨西哥历史和社会的大型壁画而闻名。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-012",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quelle artiste mexicaine a peint de nombreux autoportraits ?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Remedios Varo",
+          "C": "Leonora Carrington",
+          "D": "María Izquierdo"
+        },
+        "explanation": "Frida Kahlo est particulièrement connue pour ses autoportraits qui explorent son identité et son expérience personnelle."
+      },
+      "en": {
+        "question": "Which Mexican artist painted many self-portraits?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Remedios Varo",
+          "C": "Leonora Carrington",
+          "D": "María Izquierdo"
+        },
+        "explanation": "Frida Kahlo is especially known for self-portraits exploring her identity and personal experiences."
+      },
+      "es": {
+        "question": "¿Qué artista mexicana pintó numerosos autorretratos?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Remedios Varo",
+          "C": "Leonora Carrington",
+          "D": "María Izquierdo"
+        },
+        "explanation": "Frida Kahlo es especialmente conocida por sus autorretratos sobre su identidad y experiencia personal."
+      },
+      "pt": {
+        "question": "Qual artista mexicana pintou muitos autorretratos?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Remedios Varo",
+          "C": "Leonora Carrington",
+          "D": "María Izquierdo"
+        },
+        "explanation": "Frida Kahlo é especialmente conhecida por seus autorretratos que exploram sua identidade e experiência pessoal."
+      },
+      "ht": {
+        "question": "Ki atis meksikèn ki te pentire anpil pòtrè tèt li?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Remedios Varo",
+          "C": "Leonora Carrington",
+          "D": "María Izquierdo"
+        },
+        "explanation": "Frida Kahlo te vin espesyalman popilè pou pòtrè tèt li kote li eksplore idantite ak eksperyans pèsonèl li."
+      },
+      "de": {
+        "question": "Welche mexikanische Künstlerin malte zahlreiche Selbstporträts?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Remedios Varo",
+          "C": "Leonora Carrington",
+          "D": "María Izquierdo"
+        },
+        "explanation": "Frida Kahlo ist besonders für Selbstporträts bekannt, in denen sie ihre Identität und persönlichen Erfahrungen erforscht."
+      },
+      "ar": {
+        "question": "أي فنانة مكسيكية رسمت العديد من الصور الذاتية؟",
+        "options": {
+          "A": "فريدا كاهلو",
+          "B": "ريميديوس فارو",
+          "C": "ليونورا كارينغتون",
+          "D": "ماريا إيثكييردو"
+        },
+        "explanation": "اشتهرت فريدا كاهلو بصورها الذاتية التي تستكشف هويتها وتجاربها الشخصية."
+      },
+      "zh-CN": {
+        "question": "哪位墨西哥女艺术家创作了许多自画像？",
+        "options": {
+          "A": "弗里达·卡罗",
+          "B": "雷梅迪奥斯·瓦罗",
+          "C": "莱奥诺拉·卡林顿",
+          "D": "玛丽亚·伊斯基耶多"
+        },
+        "explanation": "弗里达·卡罗尤其以探索自身身份和个人经历的自画像而闻名。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-013",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Qui a peint La Naissance de Vénus ?",
+        "options": {
+          "A": "Le Caravage",
+          "B": "Sandro Botticelli",
+          "C": "Raphaël",
+          "D": "Titien"
+        },
+        "explanation": "Sandro Botticelli a peint La Naissance de Vénus à la Renaissance italienne."
+      },
+      "en": {
+        "question": "Who painted The Birth of Venus?",
+        "options": {
+          "A": "Caravaggio",
+          "B": "Sandro Botticelli",
+          "C": "Raphael",
+          "D": "Titian"
+        },
+        "explanation": "Sandro Botticelli painted The Birth of Venus during the Italian Renaissance."
+      },
+      "es": {
+        "question": "¿Quién pintó El nacimiento de Venus?",
+        "options": {
+          "A": "Caravaggio",
+          "B": "Sandro Botticelli",
+          "C": "Rafael",
+          "D": "Tiziano"
+        },
+        "explanation": "Sandro Botticelli pintó El nacimiento de Venus durante el Renacimiento italiano."
+      },
+      "pt": {
+        "question": "Quem pintou O Nascimento de Vênus?",
+        "options": {
+          "A": "Caravaggio",
+          "B": "Sandro Botticelli",
+          "C": "Rafael",
+          "D": "Ticiano"
+        },
+        "explanation": "Sandro Botticelli pintou O Nascimento de Vênus durante o Renascimento italiano."
+      },
+      "ht": {
+        "question": "Ki moun ki te pentire Nesans Venis la?",
+        "options": {
+          "A": "Caravaggio",
+          "B": "Sandro Botticelli",
+          "C": "Raphaël",
+          "D": "Titien"
+        },
+        "explanation": "Sandro Botticelli te pentire Nesans Venis la pandan Renesans Italyen an."
+      },
+      "de": {
+        "question": "Wer malte Die Geburt der Venus?",
+        "options": {
+          "A": "Caravaggio",
+          "B": "Sandro Botticelli",
+          "C": "Raffael",
+          "D": "Tizian"
+        },
+        "explanation": "Sandro Botticelli malte Die Geburt der Venus während der italienischen Renaissance."
+      },
+      "ar": {
+        "question": "من رسم لوحة ميلاد فينوس؟",
+        "options": {
+          "A": "كارافاجيو",
+          "B": "ساندرو بوتيتشيلي",
+          "C": "رافائيل",
+          "D": "تيتيان"
+        },
+        "explanation": "رسم ساندرو بوتيتشيلي لوحة ميلاد فينوس خلال عصر النهضة الإيطالية."
+      },
+      "zh-CN": {
+        "question": "《维纳斯的诞生》是谁画的？",
+        "options": {
+          "A": "卡拉瓦乔",
+          "B": "桑德罗·波提切利",
+          "C": "拉斐尔",
+          "D": "提香"
+        },
+        "explanation": "桑德罗·波提切利在意大利文艺复兴时期创作了《维纳斯的诞生》。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-014",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre a réalisé La Ronde de nuit ?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Jacob van Ruisdael"
+        },
+        "explanation": "Rembrandt a peint La Ronde de nuit en 1642."
+      },
+      "en": {
+        "question": "Which painter created The Night Watch?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Jacob van Ruisdael"
+        },
+        "explanation": "Rembrandt painted The Night Watch in 1642."
+      },
+      "es": {
+        "question": "¿Qué pintor creó La ronda de noche?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Jacob van Ruisdael"
+        },
+        "explanation": "Rembrandt pintó La ronda de noche en 1642."
+      },
+      "pt": {
+        "question": "Qual pintor criou A Ronda Noturna?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Jacob van Ruisdael"
+        },
+        "explanation": "Rembrandt pintou A Ronda Noturna em 1642."
+      },
+      "ht": {
+        "question": "Ki pent ki te kreye Gad lannuit la?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Jacob van Ruisdael"
+        },
+        "explanation": "Rembrandt te pentire Gad lannuit la an 1642."
+      },
+      "de": {
+        "question": "Welcher Maler schuf Die Nachtwache?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Jacob van Ruisdael"
+        },
+        "explanation": "Rembrandt malte Die Nachtwache im Jahr 1642."
+      },
+      "ar": {
+        "question": "أي رسام أنجز لوحة الحراسة الليلية؟",
+        "options": {
+          "A": "يوهانس فيرمير",
+          "B": "فرانس هالس",
+          "C": "رامبرانت",
+          "D": "ياكوب فان رويسدال"
+        },
+        "explanation": "رسم رامبرانت لوحة الحراسة الليلية عام 1642."
+      },
+      "zh-CN": {
+        "question": "《夜巡》是哪位画家创作的？",
+        "options": {
+          "A": "约翰内斯·维米尔",
+          "B": "弗兰斯·哈尔斯",
+          "C": "伦勃朗",
+          "D": "雅各布·范·雷斯达尔"
+        },
+        "explanation": "伦勃朗于1642年创作了《夜巡》。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-015",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Qui a peint Le Déjeuner sur l'herbe ?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Edgar Degas",
+          "C": "Camille Pissarro",
+          "D": "Édouard Manet"
+        },
+        "explanation": "Édouard Manet a présenté Le Déjeuner sur l'herbe en 1863."
+      },
+      "en": {
+        "question": "Who painted Luncheon on the Grass?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Edgar Degas",
+          "C": "Camille Pissarro",
+          "D": "Édouard Manet"
+        },
+        "explanation": "Édouard Manet presented Luncheon on the Grass in 1863."
+      },
+      "es": {
+        "question": "¿Quién pintó Almuerzo sobre la hierba?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Edgar Degas",
+          "C": "Camille Pissarro",
+          "D": "Édouard Manet"
+        },
+        "explanation": "Édouard Manet presentó Almuerzo sobre la hierba en 1863."
+      },
+      "pt": {
+        "question": "Quem pintou Almoço na Relva?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Edgar Degas",
+          "C": "Camille Pissarro",
+          "D": "Édouard Manet"
+        },
+        "explanation": "Édouard Manet apresentou Almoço na Relva em 1863."
+      },
+      "ht": {
+        "question": "Ki moun ki te pentire Dejene sou zèb la?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Edgar Degas",
+          "C": "Camille Pissarro",
+          "D": "Édouard Manet"
+        },
+        "explanation": "Édouard Manet te prezante Dejene sou zèb la an 1863."
+      },
+      "de": {
+        "question": "Wer malte Das Frühstück im Grünen?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Edgar Degas",
+          "C": "Camille Pissarro",
+          "D": "Édouard Manet"
+        },
+        "explanation": "Édouard Manet präsentierte Das Frühstück im Grünen im Jahr 1863."
+      },
+      "ar": {
+        "question": "من رسم لوحة غداء على العشب؟",
+        "options": {
+          "A": "كلود مونيه",
+          "B": "إدغار ديغا",
+          "C": "كاميل بيسارو",
+          "D": "إدوار مانيه"
+        },
+        "explanation": "عرض إدوار مانيه لوحة غداء على العشب عام 1863."
+      },
+      "zh-CN": {
+        "question": "《草地上的午餐》是谁画的？",
+        "options": {
+          "A": "克劳德·莫奈",
+          "B": "埃德加·德加",
+          "C": "卡米耶·毕沙罗",
+          "D": "爱德华·马奈"
+        },
+        "explanation": "爱德华·马奈于1863年展出了《草地上的午餐》。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-016",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre est connu pour ses danseuses de ballet ?",
+        "options": {
+          "A": "Edgar Degas",
+          "B": "Gustave Courbet",
+          "C": "Paul Signac",
+          "D": "Georges Seurat"
+        },
+        "explanation": "Edgar Degas a souvent représenté les danseuses et les coulisses de l'Opéra de Paris."
+      },
+      "en": {
+        "question": "Which painter is known for his ballet dancers?",
+        "options": {
+          "A": "Edgar Degas",
+          "B": "Gustave Courbet",
+          "C": "Paul Signac",
+          "D": "Georges Seurat"
+        },
+        "explanation": "Edgar Degas often depicted ballet dancers and the backstage world of the Paris Opera."
+      },
+      "es": {
+        "question": "¿Qué pintor es conocido por sus bailarinas de ballet?",
+        "options": {
+          "A": "Edgar Degas",
+          "B": "Gustave Courbet",
+          "C": "Paul Signac",
+          "D": "Georges Seurat"
+        },
+        "explanation": "Edgar Degas representó con frecuencia a bailarinas y los bastidores de la Ópera de París."
+      },
+      "pt": {
+        "question": "Qual pintor é conhecido por suas bailarinas?",
+        "options": {
+          "A": "Edgar Degas",
+          "B": "Gustave Courbet",
+          "C": "Paul Signac",
+          "D": "Georges Seurat"
+        },
+        "explanation": "Edgar Degas frequentemente retratou bailarinas e os bastidores da Ópera de Paris."
+      },
+      "ht": {
+        "question": "Ki pent ki pi popilè pou penti dansè balè li yo?",
+        "options": {
+          "A": "Edgar Degas",
+          "B": "Gustave Courbet",
+          "C": "Paul Signac",
+          "D": "Georges Seurat"
+        },
+        "explanation": "Edgar Degas te konn reprezante dansè balè yo ak sa k ap pase dèyè sèn nan Opéra de Paris."
+      },
+      "de": {
+        "question": "Welcher Maler ist für seine Balletttänzerinnen bekannt?",
+        "options": {
+          "A": "Edgar Degas",
+          "B": "Gustave Courbet",
+          "C": "Paul Signac",
+          "D": "Georges Seurat"
+        },
+        "explanation": "Edgar Degas stellte häufig Balletttänzerinnen und den Blick hinter die Kulissen der Pariser Oper dar."
+      },
+      "ar": {
+        "question": "أي رسام اشتهر بلوحات راقصات الباليه؟",
+        "options": {
+          "A": "إدغار ديغا",
+          "B": "غوستاف كوربيه",
+          "C": "بول سينياك",
+          "D": "جورج سورا"
+        },
+        "explanation": "كثيرًا ما صوّر إدغار ديغا راقصات الباليه وكواليس أوبرا باريس."
+      },
+      "zh-CN": {
+        "question": "哪位画家以芭蕾舞女题材闻名？",
+        "options": {
+          "A": "埃德加·德加",
+          "B": "古斯塔夫·库尔贝",
+          "C": "保罗·西涅克",
+          "D": "乔治·修拉"
+        },
+        "explanation": "埃德加·德加经常描绘芭蕾舞女以及巴黎歌剧院的后台场景。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-017",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Qui a peint Le Jardin des délices ?",
+        "options": {
+          "A": "Pieter Bruegel l'Ancien",
+          "B": "Jérôme Bosch",
+          "C": "Albrecht Dürer",
+          "D": "Jan van Eyck"
+        },
+        "explanation": "Jérôme Bosch a réalisé ce célèbre triptyque à la fin du XVe ou au début du XVIe siècle."
+      },
+      "en": {
+        "question": "Who painted The Garden of Earthly Delights?",
+        "options": {
+          "A": "Pieter Bruegel the Elder",
+          "B": "Hieronymus Bosch",
+          "C": "Albrecht Dürer",
+          "D": "Jan van Eyck"
+        },
+        "explanation": "Hieronymus Bosch created this famous triptych in the late 15th or early 16th century."
+      },
+      "es": {
+        "question": "¿Quién pintó El jardín de las delicias?",
+        "options": {
+          "A": "Pieter Bruegel el Viejo",
+          "B": "El Bosco",
+          "C": "Albrecht Dürer",
+          "D": "Jan van Eyck"
+        },
+        "explanation": "El Bosco realizó este famoso tríptico a finales del siglo XV o principios del XVI."
+      },
+      "pt": {
+        "question": "Quem pintou O Jardim das Delícias Terrenas?",
+        "options": {
+          "A": "Pieter Bruegel, o Velho",
+          "B": "Hieronymus Bosch",
+          "C": "Albrecht Dürer",
+          "D": "Jan van Eyck"
+        },
+        "explanation": "Hieronymus Bosch criou este famoso tríptico no final do século XV ou início do século XVI."
+      },
+      "ht": {
+        "question": "Ki moun ki te pentire Jaden plezi sou latè a?",
+        "options": {
+          "A": "Pieter Bruegel Ansyen an",
+          "B": "Jérôme Bosch",
+          "C": "Albrecht Dürer",
+          "D": "Jan van Eyck"
+        },
+        "explanation": "Jérôme Bosch te kreye triptik popilè sa a nan fen 15yèm syèk la oswa kòmansman 16yèm syèk la."
+      },
+      "de": {
+        "question": "Wer malte Der Garten der Lüste?",
+        "options": {
+          "A": "Pieter Bruegel der Ältere",
+          "B": "Hieronymus Bosch",
+          "C": "Albrecht Dürer",
+          "D": "Jan van Eyck"
+        },
+        "explanation": "Hieronymus Bosch schuf dieses berühmte Triptychon Ende des 15. oder Anfang des 16. Jahrhunderts."
+      },
+      "ar": {
+        "question": "من رسم لوحة حديقة المباهج؟",
+        "options": {
+          "A": "بيتر بروغل الأكبر",
+          "B": "جيروم بوش",
+          "C": "ألبريشت دورر",
+          "D": "يان فان آيك"
+        },
+        "explanation": "أنجز جيروم بوش هذه اللوحة الثلاثية الشهيرة في أواخر القرن الخامس عشر أو أوائل السادس عشر."
+      },
+      "zh-CN": {
+        "question": "《人间乐园》是谁创作的？",
+        "options": {
+          "A": "老彼得·勃鲁盖尔",
+          "B": "耶罗尼米斯·博斯",
+          "C": "阿尔布雷希特·丢勒",
+          "D": "扬·凡·艾克"
+        },
+        "explanation": "耶罗尼米斯·博斯在15世纪末或16世纪初创作了这幅著名的三联画。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-018",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre français est connu pour Le Radeau de la Méduse ?",
+        "options": {
+          "A": "Eugène Delacroix",
+          "B": "Jacques-Louis David",
+          "C": "Théodore Géricault",
+          "D": "Jean-Auguste-Dominique Ingres"
+        },
+        "explanation": "Théodore Géricault a peint Le Radeau de la Méduse, présenté au Salon de 1819."
+      },
+      "en": {
+        "question": "Which French painter is known for The Raft of the Medusa?",
+        "options": {
+          "A": "Eugène Delacroix",
+          "B": "Jacques-Louis David",
+          "C": "Théodore Géricault",
+          "D": "Jean-Auguste-Dominique Ingres"
+        },
+        "explanation": "Théodore Géricault painted The Raft of the Medusa, exhibited at the Salon of 1819."
+      },
+      "es": {
+        "question": "¿Qué pintor francés es conocido por La balsa de la Medusa?",
+        "options": {
+          "A": "Eugène Delacroix",
+          "B": "Jacques-Louis David",
+          "C": "Théodore Géricault",
+          "D": "Jean-Auguste-Dominique Ingres"
+        },
+        "explanation": "Théodore Géricault pintó La balsa de la Medusa, presentada en el Salón de 1819."
+      },
+      "pt": {
+        "question": "Qual pintor francês é conhecido por A Balsa da Medusa?",
+        "options": {
+          "A": "Eugène Delacroix",
+          "B": "Jacques-Louis David",
+          "C": "Théodore Géricault",
+          "D": "Jean-Auguste-Dominique Ingres"
+        },
+        "explanation": "Théodore Géricault pintou A Balsa da Medusa, apresentada no Salão de 1819."
+      },
+      "ht": {
+        "question": "Ki pent franse ki pi popilè pou Kannòt Mediz la?",
+        "options": {
+          "A": "Eugène Delacroix",
+          "B": "Jacques-Louis David",
+          "C": "Théodore Géricault",
+          "D": "Jean-Auguste-Dominique Ingres"
+        },
+        "explanation": "Théodore Géricault te pentire Kannòt Mediz la, yo te ekspoze l nan Salon an an 1819."
+      },
+      "de": {
+        "question": "Welcher französische Maler ist für Das Floß der Medusa bekannt?",
+        "options": {
+          "A": "Eugène Delacroix",
+          "B": "Jacques-Louis David",
+          "C": "Théodore Géricault",
+          "D": "Jean-Auguste-Dominique Ingres"
+        },
+        "explanation": "Théodore Géricault malte Das Floß der Medusa, das 1819 im Salon ausgestellt wurde."
+      },
+      "ar": {
+        "question": "أي رسام فرنسي اشتهر بلوحة طوافة ميدوسا؟",
+        "options": {
+          "A": "أوجين دولاكروا",
+          "B": "جاك لويس دافيد",
+          "C": "تيودور جيريكو",
+          "D": "جان أوغست دومينيك آنغر"
+        },
+        "explanation": "رسم تيودور جيريكو لوحة طوافة ميدوسا التي عُرضت في صالون عام 1819."
+      },
+      "zh-CN": {
+        "question": "哪位法国画家以《梅杜萨之筏》闻名？",
+        "options": {
+          "A": "欧仁·德拉克罗瓦",
+          "B": "雅克-路易·大卫",
+          "C": "泰奥多尔·籍里柯",
+          "D": "让-奥古斯特-多米尼克·安格尔"
+        },
+        "explanation": "泰奥多尔·籍里柯创作了《梅杜萨之筏》，该作品于1819年在沙龙展出。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-019",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel artiste a peint Les Tournesols dans sa célèbre série de tableaux ?",
+        "options": {
+          "A": "Paul Gauguin",
+          "B": "Henri Rousseau",
+          "C": "Paul Cézanne",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Vincent van Gogh a réalisé plusieurs tableaux représentant des tournesols, notamment à Arles."
+      },
+      "en": {
+        "question": "Which artist painted Sunflowers in his famous series of works?",
+        "options": {
+          "A": "Paul Gauguin",
+          "B": "Henri Rousseau",
+          "C": "Paul Cézanne",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Vincent van Gogh created several paintings of sunflowers, especially in Arles."
+      },
+      "es": {
+        "question": "¿Qué artista pintó Los girasoles en su famosa serie de obras?",
+        "options": {
+          "A": "Paul Gauguin",
+          "B": "Henri Rousseau",
+          "C": "Paul Cézanne",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Vincent van Gogh realizó varios cuadros de girasoles, especialmente en Arlés."
+      },
+      "pt": {
+        "question": "Qual artista pintou Os Girassóis em sua famosa série de obras?",
+        "options": {
+          "A": "Paul Gauguin",
+          "B": "Henri Rousseau",
+          "C": "Paul Cézanne",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Vincent van Gogh criou várias pinturas de girassóis, especialmente em Arles."
+      },
+      "ht": {
+        "question": "Ki atis ki te pentire Tounsòl yo nan seri tablo popilè li a?",
+        "options": {
+          "A": "Paul Gauguin",
+          "B": "Henri Rousseau",
+          "C": "Paul Cézanne",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Vincent van Gogh te kreye plizyè tablo ki montre tounsòl, sitou nan vil Arles."
+      },
+      "de": {
+        "question": "Welcher Künstler malte die Sonnenblumen in seiner berühmten Bilderserie?",
+        "options": {
+          "A": "Paul Gauguin",
+          "B": "Henri Rousseau",
+          "C": "Paul Cézanne",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Vincent van Gogh schuf mehrere Sonnenblumenbilder, insbesondere in Arles."
+      },
+      "ar": {
+        "question": "أي فنان رسم سلسلة لوحات عباد الشمس الشهيرة؟",
+        "options": {
+          "A": "بول غوغان",
+          "B": "هنري روسو",
+          "C": "بول سيزان",
+          "D": "فنسنت فان غوخ"
+        },
+        "explanation": "أنجز فنسنت فان غوخ عدة لوحات لزهور عباد الشمس، وخاصة في آرل."
+      },
+      "zh-CN": {
+        "question": "哪位艺术家创作了著名的《向日葵》系列？",
+        "options": {
+          "A": "保罗·高更",
+          "B": "亨利·卢梭",
+          "C": "保罗·塞尚",
+          "D": "文森特·梵高"
+        },
+        "explanation": "文森特·梵高创作了多幅向日葵题材的画作，其中一些是在阿尔勒完成的。"
+      }
+    }
+  },
+  {
+    "id": "ART-002-020",
+    "categoryId": "arts",
+    "seriesId": "ART-002",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre a réalisé Les Demoiselles d'Avignon, une œuvre importante du cubisme ?",
+        "options": {
+          "A": "Georges Braque",
+          "B": "Pablo Picasso",
+          "C": "Fernand Léger",
+          "D": "Juan Gris"
+        },
+        "explanation": "Pablo Picasso a peint Les Demoiselles d'Avignon en 1907, une œuvre majeure dans le développement du cubisme."
+      },
+      "en": {
+        "question": "Which painter created Les Demoiselles d'Avignon, an important work in cubism?",
+        "options": {
+          "A": "Georges Braque",
+          "B": "Pablo Picasso",
+          "C": "Fernand Léger",
+          "D": "Juan Gris"
+        },
+        "explanation": "Pablo Picasso painted Les Demoiselles d'Avignon in 1907, a major work in the development of cubism."
+      },
+      "es": {
+        "question": "¿Qué pintor creó Las señoritas de Aviñón, una obra importante del cubismo?",
+        "options": {
+          "A": "Georges Braque",
+          "B": "Pablo Picasso",
+          "C": "Fernand Léger",
+          "D": "Juan Gris"
+        },
+        "explanation": "Pablo Picasso pintó Las señoritas de Aviñón en 1907, una obra fundamental para el desarrollo del cubismo."
+      },
+      "pt": {
+        "question": "Qual pintor criou As Senhoritas de Avignon, uma obra importante do cubismo?",
+        "options": {
+          "A": "Georges Braque",
+          "B": "Pablo Picasso",
+          "C": "Fernand Léger",
+          "D": "Juan Gris"
+        },
+        "explanation": "Pablo Picasso pintou As Senhoritas de Avignon em 1907, uma obra importante para o desenvolvimento do cubismo."
+      },
+      "ht": {
+        "question": "Ki pent ki te kreye Jèn fi Avinyon yo, yon zèv enpòtan nan kibis la?",
+        "options": {
+          "A": "Georges Braque",
+          "B": "Pablo Picasso",
+          "C": "Fernand Léger",
+          "D": "Juan Gris"
+        },
+        "explanation": "Pablo Picasso te pentire Jèn fi Avinyon yo an 1907. Se yon zèv enpòtan nan devlopman kibis la."
+      },
+      "de": {
+        "question": "Welcher Maler schuf Les Demoiselles d'Avignon, ein bedeutendes Werk des Kubismus?",
+        "options": {
+          "A": "Georges Braque",
+          "B": "Pablo Picasso",
+          "C": "Fernand Léger",
+          "D": "Juan Gris"
+        },
+        "explanation": "Pablo Picasso malte Les Demoiselles d'Avignon 1907, ein wichtiges Werk für die Entwicklung des Kubismus."
+      },
+      "ar": {
+        "question": "أي رسام أنجز لوحة فتيات أفينيون، وهي عمل مهم في التكعيبية؟",
+        "options": {
+          "A": "جورج براك",
+          "B": "بابلو بيكاسو",
+          "C": "فرنان ليجيه",
+          "D": "خوان غريس"
+        },
+        "explanation": "رسم بابلو بيكاسو لوحة فتيات أفينيون عام 1907، وهي من الأعمال المهمة في تطور التكعيبية."
+      },
+      "zh-CN": {
+        "question": "哪位画家创作了立体主义重要作品《亚维农少女》？",
+        "options": {
+          "A": "乔治·布拉克",
+          "B": "巴勃罗·毕加索",
+          "C": "费尔南·莱热",
+          "D": "胡安·格里斯"
+        },
+        "explanation": "巴勃罗·毕加索于1907年创作了《亚维农少女》，这是立体主义发展过程中的重要作品。"
+      }
+    }
+  }
+]

@@ -1,0 +1,1766 @@
+{
+  "seriesId": "ART-006",
+  "categoryId": "arts",
+  "questions": [
+    {
+      "id": "ART-006-001",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Dans quel pays la Renaissance artistique est-elle née ?",
+          "options": {
+            "A": "France",
+            "B": "Italie",
+            "C": "Espagne",
+            "D": "Allemagne"
+          },
+          "explanation": "La Renaissance artistique est née en Italie, notamment dans les villes de Florence, Rome et Venise."
+        },
+        "en": {
+          "question": "In which country did the artistic Renaissance begin?",
+          "options": {
+            "A": "France",
+            "B": "Italy",
+            "C": "Spain",
+            "D": "Germany"
+          },
+          "explanation": "The artistic Renaissance began in Italy, especially in Florence, Rome and Venice."
+        },
+        "es": {
+          "question": "¿En qué país nació el Renacimiento artístico?",
+          "options": {
+            "A": "Francia",
+            "B": "Italia",
+            "C": "España",
+            "D": "Alemania"
+          },
+          "explanation": "El Renacimiento artístico nació en Italia, especialmente en Florencia, Roma y Venecia."
+        },
+        "pt": {
+          "question": "Em que país nasceu o Renascimento artístico?",
+          "options": {
+            "A": "França",
+            "B": "Itália",
+            "C": "Espanha",
+            "D": "Alemanha"
+          },
+          "explanation": "O Renascimento artístico nasceu na Itália, especialmente em Florença, Roma e Veneza."
+        },
+        "ht": {
+          "question": "Nan ki peyi Renesans atistik la te kòmanse?",
+          "options": {
+            "A": "Lafrans",
+            "B": "Itali",
+            "C": "Espay",
+            "D": "Almay"
+          },
+          "explanation": "Renesans atistik la te kòmanse ann Itali, sitou nan vil Florence, Wòm ak Veniz."
+        },
+        "de": {
+          "question": "In welchem Land begann die künstlerische Renaissance?",
+          "options": {
+            "A": "Frankreich",
+            "B": "Italien",
+            "C": "Spanien",
+            "D": "Deutschland"
+          },
+          "explanation": "Die künstlerische Renaissance begann in Italien, besonders in Florenz, Rom und Venedig."
+        },
+        "ar": {
+          "question": "في أي بلد بدأت النهضة الفنية؟",
+          "options": {
+            "A": "فرنسا",
+            "B": "إيطاليا",
+            "C": "إسبانيا",
+            "D": "ألمانيا"
+          },
+          "explanation": "بدأت النهضة الفنية في إيطاليا، وخاصة في فلورنسا وروما والبندقية."
+        },
+        "zh-CN": {
+          "question": "文艺复兴艺术起源于哪个国家？",
+          "options": {
+            "A": "法国",
+            "B": "意大利",
+            "C": "西班牙",
+            "D": "德国"
+          },
+          "explanation": "文艺复兴艺术起源于意大利，尤其是在佛罗伦萨、罗马和威尼斯。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-002",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste a peint la célèbre Joconde ?",
+          "options": {
+            "A": "Michel-Ange",
+            "B": "Raphaël",
+            "C": "Léonard de Vinci",
+            "D": "Donatello"
+          },
+          "explanation": "Léonard de Vinci a réalisé le portrait de la Joconde, également connu sous le nom de Mona Lisa."
+        },
+        "en": {
+          "question": "Which artist painted the famous Mona Lisa?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Raphael",
+            "C": "Leonardo da Vinci",
+            "D": "Donatello"
+          },
+          "explanation": "Leonardo da Vinci painted the portrait known as the Mona Lisa."
+        },
+        "es": {
+          "question": "¿Qué artista pintó la famosa Mona Lisa?",
+          "options": {
+            "A": "Miguel Ángel",
+            "B": "Rafael",
+            "C": "Leonardo da Vinci",
+            "D": "Donatello"
+          },
+          "explanation": "Leonardo da Vinci realizó el retrato conocido como la Mona Lisa."
+        },
+        "pt": {
+          "question": "Qual artista pintou a famosa Mona Lisa?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Rafael",
+            "C": "Leonardo da Vinci",
+            "D": "Donatello"
+          },
+          "explanation": "Leonardo da Vinci pintou o retrato conhecido como Mona Lisa."
+        },
+        "ht": {
+          "question": "Ki atis ki te pentire pòtrè Mona Lisa ki pi popilè a?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Raphael",
+            "C": "Leonardo da Vinci",
+            "D": "Donatello"
+          },
+          "explanation": "Leonardo da Vinci te pentire pòtrè yo rele Mona Lisa a."
+        },
+        "de": {
+          "question": "Welcher Künstler malte die berühmte Mona Lisa?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Raffael",
+            "C": "Leonardo da Vinci",
+            "D": "Donatello"
+          },
+          "explanation": "Leonardo da Vinci schuf das Porträt, das als Mona Lisa bekannt ist."
+        },
+        "ar": {
+          "question": "أي فنان رسم لوحة الموناليزا الشهيرة؟",
+          "options": {
+            "A": "ميكيلانجيلو",
+            "B": "رافائيل",
+            "C": "ليوناردو دافنشي",
+            "D": "دوناتيلو"
+          },
+          "explanation": "رسم ليوناردو دافنشي اللوحة المعروفة باسم الموناليزا."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家绘制了著名的《蒙娜丽莎》？",
+          "options": {
+            "A": "米开朗基罗",
+            "B": "拉斐尔",
+            "C": "列奥纳多·达·芬奇",
+            "D": "多纳太罗"
+          },
+          "explanation": "列奥纳多·达·芬奇创作了这幅著名的肖像画。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-003",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle ville italienne est souvent considérée comme le berceau de la Renaissance ?",
+          "options": {
+            "A": "Florence",
+            "B": "Naples",
+            "C": "Palerme",
+            "D": "Gênes"
+          },
+          "explanation": "Florence a joué un rôle majeur dans les débuts de la Renaissance grâce à ses artistes et à ses mécènes."
+        },
+        "en": {
+          "question": "Which Italian city is often considered the birthplace of the Renaissance?",
+          "options": {
+            "A": "Florence",
+            "B": "Naples",
+            "C": "Palermo",
+            "D": "Genoa"
+          },
+          "explanation": "Florence played a major role in the early Renaissance through its artists and patrons."
+        },
+        "es": {
+          "question": "¿Qué ciudad italiana suele considerarse la cuna del Renacimiento?",
+          "options": {
+            "A": "Florencia",
+            "B": "Nápoles",
+            "C": "Palermo",
+            "D": "Génova"
+          },
+          "explanation": "Florencia tuvo un papel fundamental en los inicios del Renacimiento gracias a sus artistas y mecenas."
+        },
+        "pt": {
+          "question": "Qual cidade italiana é frequentemente considerada o berço do Renascimento?",
+          "options": {
+            "A": "Florença",
+            "B": "Nápoles",
+            "C": "Palermo",
+            "D": "Gênova"
+          },
+          "explanation": "Florença teve um papel importante no início do Renascimento graças aos seus artistas e mecenas."
+        },
+        "ht": {
+          "question": "Ki vil ann Itali yo souvan konsidere kòm bèso Renesans lan?",
+          "options": {
+            "A": "Florence",
+            "B": "Nap",
+            "C": "Palèmo",
+            "D": "Jèn"
+          },
+          "explanation": "Florence te jwe yon gwo wòl nan kòmansman Renesans lan grasa atis ak moun ki te soutni yo."
+        },
+        "de": {
+          "question": "Welche italienische Stadt gilt oft als Wiege der Renaissance?",
+          "options": {
+            "A": "Florenz",
+            "B": "Neapel",
+            "C": "Palermo",
+            "D": "Genua"
+          },
+          "explanation": "Florenz spielte durch seine Künstler und Förderer eine wichtige Rolle zu Beginn der Renaissance."
+        },
+        "ar": {
+          "question": "أي مدينة إيطالية تُعد غالبًا مهد عصر النهضة؟",
+          "options": {
+            "A": "فلورنسا",
+            "B": "نابولي",
+            "C": "باليرمو",
+            "D": "جنوة"
+          },
+          "explanation": "كان لفلورنسا دور مهم في بدايات النهضة بفضل فنانيها ورعاتهم."
+        },
+        "zh-CN": {
+          "question": "哪座意大利城市通常被认为是文艺复兴的发源地？",
+          "options": {
+            "A": "佛罗伦萨",
+            "B": "那不勒斯",
+            "C": "巴勒莫",
+            "D": "热那亚"
+          },
+          "explanation": "佛罗伦萨凭借艺术家和赞助人的支持，在文艺复兴早期发挥了重要作用。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-004",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste a peint le plafond de la chapelle Sixtine ?",
+          "options": {
+            "A": "Botticelli",
+            "B": "Titien",
+            "C": "Le Caravage",
+            "D": "Michel-Ange"
+          },
+          "explanation": "Michel-Ange a peint le célèbre plafond de la chapelle Sixtine au Vatican."
+        },
+        "en": {
+          "question": "Which artist painted the ceiling of the Sistine Chapel?",
+          "options": {
+            "A": "Botticelli",
+            "B": "Titian",
+            "C": "Caravaggio",
+            "D": "Michelangelo"
+          },
+          "explanation": "Michelangelo painted the famous ceiling of the Sistine Chapel in the Vatican."
+        },
+        "es": {
+          "question": "¿Qué artista pintó el techo de la Capilla Sixtina?",
+          "options": {
+            "A": "Botticelli",
+            "B": "Tiziano",
+            "C": "Caravaggio",
+            "D": "Miguel Ángel"
+          },
+          "explanation": "Miguel Ángel pintó el famoso techo de la Capilla Sixtina en el Vaticano."
+        },
+        "pt": {
+          "question": "Qual artista pintou o teto da Capela Sistina?",
+          "options": {
+            "A": "Botticelli",
+            "B": "Ticiano",
+            "C": "Caravaggio",
+            "D": "Michelangelo"
+          },
+          "explanation": "Michelangelo pintou o famoso teto da Capela Sistina, no Vaticano."
+        },
+        "ht": {
+          "question": "Ki atis ki te pentire plafon Chapèl Sistin nan?",
+          "options": {
+            "A": "Botticelli",
+            "B": "Titien",
+            "C": "Caravaggio",
+            "D": "Michelangelo"
+          },
+          "explanation": "Michelangelo te pentire plafon pi popilè Chapèl Sistin nan, nan Vatikan."
+        },
+        "de": {
+          "question": "Welcher Künstler malte die Decke der Sixtinischen Kapelle?",
+          "options": {
+            "A": "Botticelli",
+            "B": "Tizian",
+            "C": "Caravaggio",
+            "D": "Michelangelo"
+          },
+          "explanation": "Michelangelo malte die berühmte Decke der Sixtinischen Kapelle im Vatikan."
+        },
+        "ar": {
+          "question": "أي فنان رسم سقف كنيسة سيستينا؟",
+          "options": {
+            "A": "بوتيتشيلي",
+            "B": "تيتيان",
+            "C": "كارافاجيو",
+            "D": "ميكيلانجيلو"
+          },
+          "explanation": "رسم ميكيلانجيلو السقف الشهير لكنيسة سيستينا في الفاتيكان."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家绘制了西斯廷教堂的天顶画？",
+          "options": {
+            "A": "波提切利",
+            "B": "提香",
+            "C": "卡拉瓦乔",
+            "D": "米开朗基罗"
+          },
+          "explanation": "米开朗基罗绘制了梵蒂冈西斯廷教堂著名的天顶画。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-005",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel mouvement intellectuel a fortement influencé la Renaissance ?",
+          "options": {
+            "A": "Le romantisme",
+            "B": "L'humanisme",
+            "C": "Le surréalisme",
+            "D": "Le futurisme"
+          },
+          "explanation": "L'humanisme a remis l'être humain, son savoir et ses capacités au centre de la réflexion."
+        },
+        "en": {
+          "question": "Which intellectual movement strongly influenced the Renaissance?",
+          "options": {
+            "A": "Romanticism",
+            "B": "Humanism",
+            "C": "Surrealism",
+            "D": "Futurism"
+          },
+          "explanation": "Humanism placed human beings, their knowledge and abilities at the center of thought."
+        },
+        "es": {
+          "question": "¿Qué movimiento intelectual influyó profundamente en el Renacimiento?",
+          "options": {
+            "A": "El romanticismo",
+            "B": "El humanismo",
+            "C": "El surrealismo",
+            "D": "El futurismo"
+          },
+          "explanation": "El humanismo situó al ser humano, su conocimiento y sus capacidades en el centro de la reflexión."
+        },
+        "pt": {
+          "question": "Qual movimento intelectual influenciou fortemente o Renascimento?",
+          "options": {
+            "A": "Romantismo",
+            "B": "Humanismo",
+            "C": "Surrealismo",
+            "D": "Futurismo"
+          },
+          "explanation": "O humanismo colocou o ser humano, seu conhecimento e suas capacidades no centro da reflexão."
+        },
+        "ht": {
+          "question": "Ki mouvman entelektyèl ki te gen gwo enfliyans sou Renesans lan?",
+          "options": {
+            "A": "Romantis",
+            "B": "Imanis",
+            "C": "Sipreyalis",
+            "D": "Fitiwis"
+          },
+          "explanation": "Imanis te mete moun, konesans li ak kapasite li nan sant refleksyon an."
+        },
+        "de": {
+          "question": "Welche geistige Bewegung beeinflusste die Renaissance stark?",
+          "options": {
+            "A": "Romantik",
+            "B": "Humanismus",
+            "C": "Surrealismus",
+            "D": "Futurismus"
+          },
+          "explanation": "Der Humanismus stellte den Menschen, sein Wissen und seine Fähigkeiten in den Mittelpunkt."
+        },
+        "ar": {
+          "question": "ما الحركة الفكرية التي أثرت بقوة في عصر النهضة؟",
+          "options": {
+            "A": "الرومانسية",
+            "B": "الإنسانية",
+            "C": "السريالية",
+            "D": "المستقبلية"
+          },
+          "explanation": "وضعت النزعة الإنسانية الإنسان ومعرفته وقدراته في مركز التفكير."
+        },
+        "zh-CN": {
+          "question": "哪一种思想运动对文艺复兴产生了重要影响？",
+          "options": {
+            "A": "浪漫主义",
+            "B": "人文主义",
+            "C": "超现实主义",
+            "D": "未来主义"
+          },
+          "explanation": "人文主义将人、人的知识和能力置于思想讨论的中心。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-006",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle technique picturale permet de créer une impression de profondeur grâce aux lignes convergentes ?",
+          "options": {
+            "A": "La mosaïque",
+            "B": "La gravure",
+            "C": "La perspective linéaire",
+            "D": "Le collage"
+          },
+          "explanation": "La perspective linéaire utilise des lignes qui convergent vers un ou plusieurs points de fuite pour représenter la profondeur."
+        },
+        "en": {
+          "question": "Which painting technique creates depth through converging lines?",
+          "options": {
+            "A": "Mosaic",
+            "B": "Engraving",
+            "C": "Linear perspective",
+            "D": "Collage"
+          },
+          "explanation": "Linear perspective uses lines that converge toward one or more vanishing points to represent depth."
+        },
+        "es": {
+          "question": "¿Qué técnica pictórica crea profundidad mediante líneas convergentes?",
+          "options": {
+            "A": "El mosaico",
+            "B": "El grabado",
+            "C": "La perspectiva lineal",
+            "D": "El collage"
+          },
+          "explanation": "La perspectiva lineal utiliza líneas que convergen en uno o varios puntos de fuga para representar la profundidad."
+        },
+        "pt": {
+          "question": "Qual técnica de pintura cria profundidade por meio de linhas convergentes?",
+          "options": {
+            "A": "Mosaico",
+            "B": "Gravura",
+            "C": "Perspectiva linear",
+            "D": "Colagem"
+          },
+          "explanation": "A perspectiva linear utiliza linhas que convergem para um ou mais pontos de fuga para representar a profundidade."
+        },
+        "ht": {
+          "question": "Ki teknik penti ki bay yon sans pwofondè ak liy ki rankontre nan menm direksyon?",
+          "options": {
+            "A": "Mozayik",
+            "B": "Graviy",
+            "C": "Pèspektiv lineyè",
+            "D": "Kolaj"
+          },
+          "explanation": "Pèspektiv lineyè sèvi ak liy ki konvèje nan youn oswa plizyè pwen pou montre pwofondè."
+        },
+        "de": {
+          "question": "Welche Maltechnik erzeugt durch zusammenlaufende Linien einen Tiefeneindruck?",
+          "options": {
+            "A": "Mosaik",
+            "B": "Gravur",
+            "C": "Linearperspektive",
+            "D": "Collage"
+          },
+          "explanation": "Die Linearperspektive verwendet Linien, die zu einem oder mehreren Fluchtpunkten zusammenlaufen."
+        },
+        "ar": {
+          "question": "ما التقنية الفنية التي تخلق إحساسًا بالعمق باستخدام خطوط متلاقية؟",
+          "options": {
+            "A": "الفسيفساء",
+            "B": "الحفر",
+            "C": "المنظور الخطي",
+            "D": "الكولاج"
+          },
+          "explanation": "يستخدم المنظور الخطي خطوطًا تتلاقى عند نقطة أو أكثر من نقاط التلاشي لإظهار العمق."
+        },
+        "zh-CN": {
+          "question": "哪种绘画技法通过汇聚的线条营造空间深度？",
+          "options": {
+            "A": "马赛克",
+            "B": "版画",
+            "C": "线性透视法",
+            "D": "拼贴画"
+          },
+          "explanation": "线性透视法利用汇聚到一个或多个消失点的线条来表现空间深度。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-007",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste a peint La Naissance de Vénus ?",
+          "options": {
+            "A": "Sandro Botticelli",
+            "B": "Léonard de Vinci",
+            "C": "Raphaël",
+            "D": "Giotto"
+          },
+          "explanation": "Sandro Botticelli a peint La Naissance de Vénus, une œuvre majeure de la Renaissance italienne."
+        },
+        "en": {
+          "question": "Which artist painted The Birth of Venus?",
+          "options": {
+            "A": "Sandro Botticelli",
+            "B": "Leonardo da Vinci",
+            "C": "Raphael",
+            "D": "Giotto"
+          },
+          "explanation": "Sandro Botticelli painted The Birth of Venus, a major work of the Italian Renaissance."
+        },
+        "es": {
+          "question": "¿Qué artista pintó El nacimiento de Venus?",
+          "options": {
+            "A": "Sandro Botticelli",
+            "B": "Leonardo da Vinci",
+            "C": "Rafael",
+            "D": "Giotto"
+          },
+          "explanation": "Sandro Botticelli pintó El nacimiento de Venus, una obra destacada del Renacimiento italiano."
+        },
+        "pt": {
+          "question": "Qual artista pintou O Nascimento de Vênus?",
+          "options": {
+            "A": "Sandro Botticelli",
+            "B": "Leonardo da Vinci",
+            "C": "Rafael",
+            "D": "Giotto"
+          },
+          "explanation": "Sandro Botticelli pintou O Nascimento de Vênus, uma obra importante do Renascimento italiano."
+        },
+        "ht": {
+          "question": "Ki atis ki te pentire Zansèt Venis la?",
+          "options": {
+            "A": "Sandro Botticelli",
+            "B": "Leonardo da Vinci",
+            "C": "Raphael",
+            "D": "Giotto"
+          },
+          "explanation": "Sandro Botticelli te pentire Zansèt Venis la, yon gwo zèv Renesans Italyen an."
+        },
+        "de": {
+          "question": "Welcher Künstler malte Die Geburt der Venus?",
+          "options": {
+            "A": "Sandro Botticelli",
+            "B": "Leonardo da Vinci",
+            "C": "Raffael",
+            "D": "Giotto"
+          },
+          "explanation": "Sandro Botticelli malte Die Geburt der Venus, ein bedeutendes Werk der italienischen Renaissance."
+        },
+        "ar": {
+          "question": "أي فنان رسم لوحة ولادة فينوس؟",
+          "options": {
+            "A": "ساندرو بوتيتشيلي",
+            "B": "ليوناردو دافنشي",
+            "C": "رافائيل",
+            "D": "جوتو"
+          },
+          "explanation": "رسم ساندرو بوتيتشيلي لوحة ولادة فينوس، وهي من أبرز أعمال النهضة الإيطالية."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家创作了《维纳斯的诞生》？",
+          "options": {
+            "A": "桑德罗·波提切利",
+            "B": "列奥纳多·达·芬奇",
+            "C": "拉斐尔",
+            "D": "乔托"
+          },
+          "explanation": "桑德罗·波提切利创作了这幅意大利文艺复兴时期的重要作品。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-008",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste est l'auteur de la sculpture David conservée à Florence ?",
+          "options": {
+            "A": "Bernin",
+            "B": "Donatello",
+            "C": "Verrocchio",
+            "D": "Michel-Ange"
+          },
+          "explanation": "Michel-Ange a sculpté son célèbre David au début du XVIe siècle. L'œuvre est conservée à Florence."
+        },
+        "en": {
+          "question": "Which artist created the sculpture David housed in Florence?",
+          "options": {
+            "A": "Bernini",
+            "B": "Donatello",
+            "C": "Verrocchio",
+            "D": "Michelangelo"
+          },
+          "explanation": "Michelangelo sculpted his famous David in the early sixteenth century. The work is kept in Florence."
+        },
+        "es": {
+          "question": "¿Qué artista creó la escultura David conservada en Florencia?",
+          "options": {
+            "A": "Bernini",
+            "B": "Donatello",
+            "C": "Verrocchio",
+            "D": "Miguel Ángel"
+          },
+          "explanation": "Miguel Ángel esculpió su famoso David a comienzos del siglo XVI. La obra se conserva en Florencia."
+        },
+        "pt": {
+          "question": "Qual artista criou a escultura David conservada em Florença?",
+          "options": {
+            "A": "Bernini",
+            "B": "Donatello",
+            "C": "Verrocchio",
+            "D": "Michelangelo"
+          },
+          "explanation": "Michelangelo esculpiu seu famoso David no início do século XVI. A obra está em Florença."
+        },
+        "ht": {
+          "question": "Ki atis ki te kreye eskilti David la ki nan Florence?",
+          "options": {
+            "A": "Bernini",
+            "B": "Donatello",
+            "C": "Verrocchio",
+            "D": "Michelangelo"
+          },
+          "explanation": "Michelangelo te skilte David ki pi popilè li a nan kòmansman 16yèm syèk la. Zèv la nan Florence."
+        },
+        "de": {
+          "question": "Welcher Künstler schuf die in Florenz aufbewahrte Skulptur David?",
+          "options": {
+            "A": "Bernini",
+            "B": "Donatello",
+            "C": "Verrocchio",
+            "D": "Michelangelo"
+          },
+          "explanation": "Michelangelo schuf seinen berühmten David zu Beginn des 16. Jahrhunderts. Das Werk befindet sich in Florenz."
+        },
+        "ar": {
+          "question": "أي فنان نحت تمثال داود المحفوظ في فلورنسا؟",
+          "options": {
+            "A": "برنيني",
+            "B": "دوناتيلو",
+            "C": "فيروكيو",
+            "D": "ميكيلانجيلو"
+          },
+          "explanation": "نحت ميكيلانجيلو تمثاله الشهير داود في أوائل القرن السادس عشر، وهو محفوظ في فلورنسا."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家创作了收藏于佛罗伦萨的《大卫》雕像？",
+          "options": {
+            "A": "贝尔尼尼",
+            "B": "多纳太罗",
+            "C": "韦罗基奥",
+            "D": "米开朗基罗"
+          },
+          "explanation": "米开朗基罗在16世纪初创作了著名的《大卫》雕像，该作品收藏于佛罗伦萨。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-009",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel peintre italien est connu pour L'École d'Athènes ?",
+          "options": {
+            "A": "Titien",
+            "B": "Raphaël",
+            "C": "Botticelli",
+            "D": "Masaccio"
+          },
+          "explanation": "Raphaël a réalisé L'École d'Athènes, une fresque représentant plusieurs philosophes de l'Antiquité."
+        },
+        "en": {
+          "question": "Which Italian painter is known for The School of Athens?",
+          "options": {
+            "A": "Titian",
+            "B": "Raphael",
+            "C": "Botticelli",
+            "D": "Masaccio"
+          },
+          "explanation": "Raphael created The School of Athens, a fresco depicting several philosophers from antiquity."
+        },
+        "es": {
+          "question": "¿Qué pintor italiano es conocido por La escuela de Atenas?",
+          "options": {
+            "A": "Tiziano",
+            "B": "Rafael",
+            "C": "Botticelli",
+            "D": "Masaccio"
+          },
+          "explanation": "Rafael creó La escuela de Atenas, un fresco que representa a varios filósofos de la Antigüedad."
+        },
+        "pt": {
+          "question": "Qual pintor italiano é conhecido por A Escola de Atenas?",
+          "options": {
+            "A": "Ticiano",
+            "B": "Rafael",
+            "C": "Botticelli",
+            "D": "Masaccio"
+          },
+          "explanation": "Rafael criou A Escola de Atenas, um afresco que representa vários filósofos da Antiguidade."
+        },
+        "ht": {
+          "question": "Ki pent ki soti Itali yo konnen pou zèv Lekòl Atèn nan?",
+          "options": {
+            "A": "Titien",
+            "B": "Raphael",
+            "C": "Botticelli",
+            "D": "Masaccio"
+          },
+          "explanation": "Raphael te kreye Lekòl Atèn nan, yon fresk ki montre plizyè filozòf nan tan lontan."
+        },
+        "de": {
+          "question": "Welcher italienische Maler ist für Die Schule von Athen bekannt?",
+          "options": {
+            "A": "Tizian",
+            "B": "Raffael",
+            "C": "Botticelli",
+            "D": "Masaccio"
+          },
+          "explanation": "Raffael schuf Die Schule von Athen, ein Fresko mit mehreren Philosophen der Antike."
+        },
+        "ar": {
+          "question": "أي رسام إيطالي اشتهر بلوحة مدرسة أثينا؟",
+          "options": {
+            "A": "تيتيان",
+            "B": "رافائيل",
+            "C": "بوتيتشيلي",
+            "D": "مازاتشو"
+          },
+          "explanation": "أنجز رافائيل لوحة مدرسة أثينا، وهي لوحة جدارية تصور عددًا من فلاسفة العصور القديمة."
+        },
+        "zh-CN": {
+          "question": "哪位意大利画家以《雅典学院》闻名？",
+          "options": {
+            "A": "提香",
+            "B": "拉斐尔",
+            "C": "波提切利",
+            "D": "马萨乔"
+          },
+          "explanation": "拉斐尔创作了《雅典学院》壁画，画中描绘了多位古代哲学家。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-010",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel matériau était très utilisé par les sculpteurs de la Renaissance italienne ?",
+          "options": {
+            "A": "Le plastique",
+            "B": "Le béton armé",
+            "C": "Le marbre",
+            "D": "L'aluminium"
+          },
+          "explanation": "Le marbre était largement utilisé, notamment pour réaliser des sculptures inspirées de l'Antiquité."
+        },
+        "en": {
+          "question": "Which material was widely used by Italian Renaissance sculptors?",
+          "options": {
+            "A": "Plastic",
+            "B": "Reinforced concrete",
+            "C": "Marble",
+            "D": "Aluminum"
+          },
+          "explanation": "Marble was widely used, especially for sculptures inspired by antiquity."
+        },
+        "es": {
+          "question": "¿Qué material utilizaban mucho los escultores del Renacimiento italiano?",
+          "options": {
+            "A": "Plástico",
+            "B": "Hormigón armado",
+            "C": "Mármol",
+            "D": "Aluminio"
+          },
+          "explanation": "El mármol se utilizaba ampliamente, especialmente en esculturas inspiradas en la Antigüedad."
+        },
+        "pt": {
+          "question": "Qual material era muito utilizado pelos escultores do Renascimento italiano?",
+          "options": {
+            "A": "Plástico",
+            "B": "Concreto armado",
+            "C": "Mármore",
+            "D": "Alumínio"
+          },
+          "explanation": "O mármore era muito utilizado, especialmente em esculturas inspiradas na Antiguidade."
+        },
+        "ht": {
+          "question": "Ki materyèl eskiltè Renesans Italyen yo te itilize anpil?",
+          "options": {
+            "A": "Plastik",
+            "B": "Bèton ame",
+            "C": "Mab",
+            "D": "Aliminyòm"
+          },
+          "explanation": "Yo te itilize mab anpil, sitou pou eskilti ki te pran enspirasyon nan Atikite."
+        },
+        "de": {
+          "question": "Welches Material verwendeten Bildhauer der italienischen Renaissance häufig?",
+          "options": {
+            "A": "Kunststoff",
+            "B": "Stahlbeton",
+            "C": "Marmor",
+            "D": "Aluminium"
+          },
+          "explanation": "Marmor wurde häufig verwendet, besonders für Skulpturen, die von der Antike inspiriert waren."
+        },
+        "ar": {
+          "question": "ما المادة التي استخدمها نحاتو عصر النهضة الإيطالية بكثرة؟",
+          "options": {
+            "A": "البلاستيك",
+            "B": "الخرسانة المسلحة",
+            "C": "الرخام",
+            "D": "الألومنيوم"
+          },
+          "explanation": "استُخدم الرخام على نطاق واسع، خاصة في المنحوتات المستوحاة من العصور القديمة."
+        },
+        "zh-CN": {
+          "question": "意大利文艺复兴时期的雕塑家经常使用哪种材料？",
+          "options": {
+            "A": "塑料",
+            "B": "钢筋混凝土",
+            "C": "大理石",
+            "D": "铝"
+          },
+          "explanation": "大理石被广泛使用，尤其用于创作受古代艺术启发的雕塑。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-011",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel mécène a joué un rôle majeur dans le développement artistique de Florence ?",
+          "options": {
+            "A": "La famille Médicis",
+            "B": "La famille Tudor",
+            "C": "La famille Bourbon",
+            "D": "La famille Habsbourg"
+          },
+          "explanation": "La famille Médicis a soutenu de nombreux artistes et contribué au rayonnement culturel de Florence."
+        },
+        "en": {
+          "question": "Which patron family played a major role in Florence's artistic development?",
+          "options": {
+            "A": "The Medici family",
+            "B": "The Tudor family",
+            "C": "The Bourbon family",
+            "D": "The Habsburg family"
+          },
+          "explanation": "The Medici family supported many artists and helped Florence become a major cultural center."
+        },
+        "es": {
+          "question": "¿Qué familia mecenas tuvo un papel importante en el desarrollo artístico de Florencia?",
+          "options": {
+            "A": "La familia Médici",
+            "B": "La familia Tudor",
+            "C": "La familia Borbón",
+            "D": "La familia Habsburgo"
+          },
+          "explanation": "La familia Médici apoyó a numerosos artistas y contribuyó al prestigio cultural de Florencia."
+        },
+        "pt": {
+          "question": "Qual família de mecenas teve um papel importante no desenvolvimento artístico de Florença?",
+          "options": {
+            "A": "A família Médici",
+            "B": "A família Tudor",
+            "C": "A família Bourbon",
+            "D": "A família Habsburgo"
+          },
+          "explanation": "A família Médici apoiou muitos artistas e contribuiu para o prestígio cultural de Florença."
+        },
+        "ht": {
+          "question": "Ki fanmi ki te soutni atis yo epi ki te jwe yon gwo wòl nan devlopman atistik Florence?",
+          "options": {
+            "A": "Fanmi Medici",
+            "B": "Fanmi Tudor",
+            "C": "Fanmi Bourbon",
+            "D": "Fanmi Habsbourg"
+          },
+          "explanation": "Fanmi Medici te soutni anpil atis epi li te ede Florence vin yon gwo sant kiltirèl."
+        },
+        "de": {
+          "question": "Welche Mäzenenfamilie spielte eine wichtige Rolle für die Kunstentwicklung in Florenz?",
+          "options": {
+            "A": "Die Familie Medici",
+            "B": "Die Familie Tudor",
+            "C": "Die Familie Bourbon",
+            "D": "Die Familie Habsburg"
+          },
+          "explanation": "Die Familie Medici förderte zahlreiche Künstler und trug zum kulturellen Ansehen von Florenz bei."
+        },
+        "ar": {
+          "question": "أي عائلة راعية للفنون أدت دورًا مهمًا في التطور الفني لفلورنسا؟",
+          "options": {
+            "A": "عائلة ميديشي",
+            "B": "عائلة تيودور",
+            "C": "عائلة بوربون",
+            "D": "عائلة هابسبورغ"
+          },
+          "explanation": "دعمت عائلة ميديشي العديد من الفنانين وأسهمت في المكانة الثقافية لفلورنسا."
+        },
+        "zh-CN": {
+          "question": "哪个赞助艺术的家族对佛罗伦萨的艺术发展发挥了重要作用？",
+          "options": {
+            "A": "美第奇家族",
+            "B": "都铎家族",
+            "C": "波旁家族",
+            "D": "哈布斯堡家族"
+          },
+          "explanation": "美第奇家族资助了许多艺术家，推动了佛罗伦萨的文化发展。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-012",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel procédé consiste à peindre sur un enduit frais appliqué sur un mur ?",
+          "options": {
+            "A": "La lithographie",
+            "B": "La gravure",
+            "C": "La peinture à l'huile",
+            "D": "La fresque"
+          },
+          "explanation": "La fresque est réalisée sur un enduit encore humide, ce qui permet aux pigments de se fixer dans le mur."
+        },
+        "en": {
+          "question": "Which technique involves painting on fresh plaster applied to a wall?",
+          "options": {
+            "A": "Lithography",
+            "B": "Engraving",
+            "C": "Oil painting",
+            "D": "Fresco"
+          },
+          "explanation": "A fresco is painted on wet plaster, allowing pigments to become fixed in the wall."
+        },
+        "es": {
+          "question": "¿Qué técnica consiste en pintar sobre un revestimiento fresco aplicado a una pared?",
+          "options": {
+            "A": "Litografía",
+            "B": "Grabado",
+            "C": "Pintura al óleo",
+            "D": "Fresco"
+          },
+          "explanation": "El fresco se pinta sobre yeso húmedo, lo que permite que los pigmentos queden fijados en la pared."
+        },
+        "pt": {
+          "question": "Qual técnica consiste em pintar sobre um reboco fresco aplicado à parede?",
+          "options": {
+            "A": "Litografia",
+            "B": "Gravura",
+            "C": "Pintura a óleo",
+            "D": "Afresco"
+          },
+          "explanation": "O afresco é pintado sobre reboco ainda úmido, permitindo que os pigmentos se fixem na parede."
+        },
+        "ht": {
+          "question": "Ki teknik ki konsiste nan pentire sou andui ki poko sèch sou yon miray?",
+          "options": {
+            "A": "Litografi",
+            "B": "Graviy",
+            "C": "Penti ak lwil",
+            "D": "Fresk"
+          },
+          "explanation": "Yo fè fresk sou andui ki mouye toujou, konsa koulè yo ka fikse nan miray la."
+        },
+        "de": {
+          "question": "Bei welcher Technik wird auf frischen Putz an einer Wand gemalt?",
+          "options": {
+            "A": "Lithografie",
+            "B": "Gravur",
+            "C": "Ölmalerei",
+            "D": "Fresko"
+          },
+          "explanation": "Ein Fresko wird auf feuchten Putz gemalt, sodass sich die Pigmente mit der Wand verbinden."
+        },
+        "ar": {
+          "question": "ما التقنية التي تعتمد على الرسم فوق طبقة جص رطبة على الجدار؟",
+          "options": {
+            "A": "الطباعة الحجرية",
+            "B": "الحفر",
+            "C": "الرسم الزيتي",
+            "D": "الفريسكو"
+          },
+          "explanation": "تُنفذ الفريسكو على جص رطب، مما يساعد الأصباغ على الثبات في الجدار."
+        },
+        "zh-CN": {
+          "question": "哪种技法是在墙面尚未干燥的灰泥上作画？",
+          "options": {
+            "A": "石版画",
+            "B": "雕版",
+            "C": "油画",
+            "D": "湿壁画"
+          },
+          "explanation": "湿壁画绘制在潮湿的灰泥上，使颜料能够与墙面结合。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-013",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste de la Renaissance est également connu pour ses études scientifiques et ses inventions ?",
+          "options": {
+            "A": "Fra Angelico",
+            "B": "Léonard de Vinci",
+            "C": "Botticelli",
+            "D": "Piero della Francesca"
+          },
+          "explanation": "Léonard de Vinci était peintre, ingénieur, inventeur et observateur scientifique."
+        },
+        "en": {
+          "question": "Which Renaissance artist was also known for scientific studies and inventions?",
+          "options": {
+            "A": "Fra Angelico",
+            "B": "Leonardo da Vinci",
+            "C": "Botticelli",
+            "D": "Piero della Francesca"
+          },
+          "explanation": "Leonardo da Vinci was a painter, engineer, inventor and scientific observer."
+        },
+        "es": {
+          "question": "¿Qué artista del Renacimiento también fue conocido por sus estudios científicos e inventos?",
+          "options": {
+            "A": "Fra Angelico",
+            "B": "Leonardo da Vinci",
+            "C": "Botticelli",
+            "D": "Piero della Francesca"
+          },
+          "explanation": "Leonardo da Vinci fue pintor, ingeniero, inventor y observador científico."
+        },
+        "pt": {
+          "question": "Qual artista do Renascimento também era conhecido por seus estudos científicos e invenções?",
+          "options": {
+            "A": "Fra Angelico",
+            "B": "Leonardo da Vinci",
+            "C": "Botticelli",
+            "D": "Piero della Francesca"
+          },
+          "explanation": "Leonardo da Vinci foi pintor, engenheiro, inventor e observador científico."
+        },
+        "ht": {
+          "question": "Ki atis Renesans lan te konnen tou pou etid syantifik ak envansyon li yo?",
+          "options": {
+            "A": "Fra Angelico",
+            "B": "Leonardo da Vinci",
+            "C": "Botticelli",
+            "D": "Piero della Francesca"
+          },
+          "explanation": "Leonardo da Vinci te yon pent, enjenyè, envantè ak obsèvatè syantifik."
+        },
+        "de": {
+          "question": "Welcher Renaissance-Künstler war auch für seine wissenschaftlichen Studien und Erfindungen bekannt?",
+          "options": {
+            "A": "Fra Angelico",
+            "B": "Leonardo da Vinci",
+            "C": "Botticelli",
+            "D": "Piero della Francesca"
+          },
+          "explanation": "Leonardo da Vinci war Maler, Ingenieur, Erfinder und wissenschaftlicher Beobachter."
+        },
+        "ar": {
+          "question": "أي فنان من عصر النهضة اشتهر أيضًا بدراساته العلمية واختراعاته؟",
+          "options": {
+            "A": "فرا أنجيليكو",
+            "B": "ليوناردو دافنشي",
+            "C": "بوتيتشيلي",
+            "D": "بييرو ديلا فرانشيسكا"
+          },
+          "explanation": "كان ليوناردو دافنشي رسامًا ومهندسًا ومخترعًا ومراقبًا علميًا."
+        },
+        "zh-CN": {
+          "question": "哪位文艺复兴艺术家也以科学研究和发明闻名？",
+          "options": {
+            "A": "弗拉·安杰利科",
+            "B": "列奥纳多·达·芬奇",
+            "C": "波提切利",
+            "D": "皮耶罗·德拉·弗朗切斯卡"
+          },
+          "explanation": "列奥纳多·达·芬奇既是画家，也是工程师、发明家和科学观察者。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-014",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel thème devient particulièrement important dans l'art de la Renaissance ?",
+          "options": {
+            "A": "Les machines industrielles",
+            "B": "Les paysages extraterrestres",
+            "C": "Le corps humain et l'anatomie",
+            "D": "Les villes futuristes"
+          },
+          "explanation": "Les artistes de la Renaissance étudient le corps humain pour représenter les proportions et les mouvements avec davantage de réalisme."
+        },
+        "en": {
+          "question": "Which subject became especially important in Renaissance art?",
+          "options": {
+            "A": "Industrial machines",
+            "B": "Alien landscapes",
+            "C": "The human body and anatomy",
+            "D": "Futuristic cities"
+          },
+          "explanation": "Renaissance artists studied the human body to represent proportions and movement more realistically."
+        },
+        "es": {
+          "question": "¿Qué tema adquirió especial importancia en el arte renacentista?",
+          "options": {
+            "A": "Las máquinas industriales",
+            "B": "Los paisajes extraterrestres",
+            "C": "El cuerpo humano y la anatomía",
+            "D": "Las ciudades futuristas"
+          },
+          "explanation": "Los artistas renacentistas estudiaron el cuerpo humano para representar las proporciones y los movimientos con mayor realismo."
+        },
+        "pt": {
+          "question": "Qual tema ganhou especial importância na arte renascentista?",
+          "options": {
+            "A": "Máquinas industriais",
+            "B": "Paisagens extraterrestres",
+            "C": "O corpo humano e a anatomia",
+            "D": "Cidades futuristas"
+          },
+          "explanation": "Os artistas renascentistas estudaram o corpo humano para representar proporções e movimentos com mais realismo."
+        },
+        "ht": {
+          "question": "Ki sijè ki te vin gen anpil enpòtans nan atizay Renesans lan?",
+          "options": {
+            "A": "Machin endistriyèl",
+            "B": "Peyizaj lòt planèt",
+            "C": "Kò moun ak anatomi",
+            "D": "Vil lavni"
+          },
+          "explanation": "Atis Renesans yo te etidye kò moun pou reprezante pwopòsyon ak mouvman pi byen."
+        },
+        "de": {
+          "question": "Welches Thema wurde in der Kunst der Renaissance besonders wichtig?",
+          "options": {
+            "A": "Industriemaschinen",
+            "B": "Außerirdische Landschaften",
+            "C": "Der menschliche Körper und die Anatomie",
+            "D": "Futuristische Städte"
+          },
+          "explanation": "Renaissance-Künstler untersuchten den menschlichen Körper, um Proportionen und Bewegungen realistischer darzustellen."
+        },
+        "ar": {
+          "question": "أي موضوع أصبح مهمًا بشكل خاص في فن عصر النهضة؟",
+          "options": {
+            "A": "الآلات الصناعية",
+            "B": "المناظر الفضائية",
+            "C": "جسم الإنسان وعلم التشريح",
+            "D": "المدن المستقبلية"
+          },
+          "explanation": "درس فنانو النهضة جسم الإنسان لتمثيل النسب والحركات بصورة أكثر واقعية."
+        },
+        "zh-CN": {
+          "question": "哪一主题在文艺复兴艺术中变得尤为重要？",
+          "options": {
+            "A": "工业机器",
+            "B": "外星景观",
+            "C": "人体与解剖学",
+            "D": "未来城市"
+          },
+          "explanation": "文艺复兴艺术家研究人体，以更真实地表现身体比例和动作。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-015",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste est associé à la peinture de la fresque Le Jugement dernier dans la chapelle Sixtine ?",
+          "options": {
+            "A": "Michel-Ange",
+            "B": "Raphaël",
+            "C": "Botticelli",
+            "D": "Titien"
+          },
+          "explanation": "Michel-Ange a peint Le Jugement dernier sur le mur de l'autel de la chapelle Sixtine."
+        },
+        "en": {
+          "question": "Which artist is associated with the fresco The Last Judgment in the Sistine Chapel?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Raphael",
+            "C": "Botticelli",
+            "D": "Titian"
+          },
+          "explanation": "Michelangelo painted The Last Judgment on the altar wall of the Sistine Chapel."
+        },
+        "es": {
+          "question": "¿Qué artista realizó el fresco El juicio final en la Capilla Sixtina?",
+          "options": {
+            "A": "Miguel Ángel",
+            "B": "Rafael",
+            "C": "Botticelli",
+            "D": "Tiziano"
+          },
+          "explanation": "Miguel Ángel pintó El juicio final en el muro del altar de la Capilla Sixtina."
+        },
+        "pt": {
+          "question": "Qual artista realizou o afresco O Juízo Final na Capela Sistina?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Rafael",
+            "C": "Botticelli",
+            "D": "Ticiano"
+          },
+          "explanation": "Michelangelo pintou O Juízo Final na parede do altar da Capela Sistina."
+        },
+        "ht": {
+          "question": "Ki atis ki te pentire fresk Jijman Dènye a nan Chapèl Sistin nan?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Raphael",
+            "C": "Botticelli",
+            "D": "Titien"
+          },
+          "explanation": "Michelangelo te pentire Jijman Dènye a sou miray lotèl Chapèl Sistin nan."
+        },
+        "de": {
+          "question": "Welcher Künstler schuf das Fresko Das Jüngste Gericht in der Sixtinischen Kapelle?",
+          "options": {
+            "A": "Michelangelo",
+            "B": "Raffael",
+            "C": "Botticelli",
+            "D": "Tizian"
+          },
+          "explanation": "Michelangelo malte Das Jüngste Gericht an die Altarwand der Sixtinischen Kapelle."
+        },
+        "ar": {
+          "question": "أي فنان رسم لوحة الدينونة الأخيرة في كنيسة سيستينا؟",
+          "options": {
+            "A": "ميكيلانجيلو",
+            "B": "رافائيل",
+            "C": "بوتيتشيلي",
+            "D": "تيتيان"
+          },
+          "explanation": "رسم ميكيلانجيلو لوحة الدينونة الأخيرة على جدار المذبح في كنيسة سيستينا."
+        },
+        "zh-CN": {
+          "question": "哪位艺术家创作了西斯廷教堂的壁画《最后的审判》？",
+          "options": {
+            "A": "米开朗基罗",
+            "B": "拉斐尔",
+            "C": "波提切利",
+            "D": "提香"
+          },
+          "explanation": "米开朗基罗在西斯廷教堂的祭坛墙上绘制了《最后的审判》。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-016",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel élément architectural antique a inspiré de nombreux bâtiments de la Renaissance ?",
+          "options": {
+            "A": "Les gratte-ciel",
+            "B": "Les arcs gothiques brisés",
+            "C": "Les structures métalliques modernes",
+            "D": "Les colonnes et les frontons classiques"
+          },
+          "explanation": "Les architectes de la Renaissance ont repris des formes de l'architecture grecque et romaine, comme les colonnes et les frontons."
+        },
+        "en": {
+          "question": "Which ancient architectural elements inspired many Renaissance buildings?",
+          "options": {
+            "A": "Skyscrapers",
+            "B": "Pointed Gothic arches",
+            "C": "Modern metal structures",
+            "D": "Classical columns and pediments"
+          },
+          "explanation": "Renaissance architects revived features of Greek and Roman architecture, including columns and pediments."
+        },
+        "es": {
+          "question": "¿Qué elementos arquitectónicos antiguos inspiraron muchos edificios renacentistas?",
+          "options": {
+            "A": "Los rascacielos",
+            "B": "Los arcos góticos apuntados",
+            "C": "Las estructuras metálicas modernas",
+            "D": "Las columnas y los frontones clásicos"
+          },
+          "explanation": "Los arquitectos renacentistas retomaron elementos de la arquitectura griega y romana, como columnas y frontones."
+        },
+        "pt": {
+          "question": "Quais elementos arquitetônicos antigos inspiraram muitos edifícios renascentistas?",
+          "options": {
+            "A": "Arranha-céus",
+            "B": "Arcos góticos pontiagudos",
+            "C": "Estruturas metálicas modernas",
+            "D": "Colunas e frontões clássicos"
+          },
+          "explanation": "Os arquitetos renascentistas retomaram elementos da arquitetura grega e romana, como colunas e frontões."
+        },
+        "ht": {
+          "question": "Ki eleman achitekti nan tan lontan ki te enspire anpil bilding Renesans yo?",
+          "options": {
+            "A": "Gwo bilding ki wo anpil",
+            "B": "Ark gotik ki pwenti",
+            "C": "Estrikti metal modèn",
+            "D": "Kolòn ak fronton klasik"
+          },
+          "explanation": "Achitèk Renesans yo te reprann eleman achitekti grèk ak women, tankou kolòn ak fronton."
+        },
+        "de": {
+          "question": "Welche antiken Bauelemente inspirierten viele Gebäude der Renaissance?",
+          "options": {
+            "A": "Wolkenkratzer",
+            "B": "Spitzbögen der Gotik",
+            "C": "Moderne Metallkonstruktionen",
+            "D": "Klassische Säulen und Giebel"
+          },
+          "explanation": "Renaissance-Architekten griffen Elemente der griechischen und römischen Architektur auf, darunter Säulen und Giebel."
+        },
+        "ar": {
+          "question": "أي عناصر معمارية قديمة ألهمت العديد من مباني عصر النهضة؟",
+          "options": {
+            "A": "ناطحات السحاب",
+            "B": "الأقواس القوطية المدببة",
+            "C": "الهياكل المعدنية الحديثة",
+            "D": "الأعمدة والجبهات الكلاسيكية"
+          },
+          "explanation": "استعاد معماريو النهضة عناصر من العمارة اليونانية والرومانية، مثل الأعمدة والجبهات."
+        },
+        "zh-CN": {
+          "question": "哪些古代建筑元素启发了许多文艺复兴时期的建筑？",
+          "options": {
+            "A": "摩天大楼",
+            "B": "哥特式尖拱",
+            "C": "现代金属结构",
+            "D": "古典柱式和山花"
+          },
+          "explanation": "文艺复兴建筑师重新采用了希腊和罗马建筑元素，例如柱子和山花。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-017",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel peintre flamand est célèbre pour le tableau Les Époux Arnolfini ?",
+          "options": {
+            "A": "Pieter Bruegel l'Ancien",
+            "B": "Jan van Eyck",
+            "C": "Albrecht Dürer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Jan van Eyck a peint Les Époux Arnolfini, une œuvre majeure de la peinture des anciens Pays-Bas."
+        },
+        "en": {
+          "question": "Which Flemish painter is famous for the painting The Arnolfini Portrait?",
+          "options": {
+            "A": "Pieter Bruegel the Elder",
+            "B": "Jan van Eyck",
+            "C": "Albrecht Dürer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Jan van Eyck painted The Arnolfini Portrait, a major work of early Netherlandish painting."
+        },
+        "es": {
+          "question": "¿Qué pintor flamenco es famoso por el cuadro El matrimonio Arnolfini?",
+          "options": {
+            "A": "Pieter Bruegel el Viejo",
+            "B": "Jan van Eyck",
+            "C": "Alberto Durero",
+            "D": "El Bosco"
+          },
+          "explanation": "Jan van Eyck pintó El matrimonio Arnolfini, una obra destacada de la pintura de los antiguos Países Bajos."
+        },
+        "pt": {
+          "question": "Qual pintor flamengo é famoso pela obra O Casal Arnolfini?",
+          "options": {
+            "A": "Pieter Bruegel, o Velho",
+            "B": "Jan van Eyck",
+            "C": "Albrecht Dürer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Jan van Eyck pintou O Casal Arnolfini, uma obra importante da pintura dos antigos Países Baixos."
+        },
+        "ht": {
+          "question": "Ki pent flamand ki pi popilè pou tablo Koup Arnolfini an?",
+          "options": {
+            "A": "Pieter Bruegel Ansyen an",
+            "B": "Jan van Eyck",
+            "C": "Albrecht Dürer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Jan van Eyck te pentire Koup Arnolfini an, yon gwo zèv nan penti ansyen Peyi Ba yo."
+        },
+        "de": {
+          "question": "Welcher flämische Maler ist für das Gemälde Die Arnolfini-Hochzeit bekannt?",
+          "options": {
+            "A": "Pieter Bruegel der Ältere",
+            "B": "Jan van Eyck",
+            "C": "Albrecht Dürer",
+            "D": "Hieronymus Bosch"
+          },
+          "explanation": "Jan van Eyck malte das Arnolfini-Porträt, ein bedeutendes Werk der frühen niederländischen Malerei."
+        },
+        "ar": {
+          "question": "أي رسام فلمنكي اشتهر بلوحة زوجا أرنولفيني؟",
+          "options": {
+            "A": "بيتر بروغل الأكبر",
+            "B": "يان فان آيك",
+            "C": "ألبريشت دورر",
+            "D": "هيرونيموس بوش"
+          },
+          "explanation": "رسم يان فان آيك لوحة زوجا أرنولفيني، وهي من الأعمال المهمة في فن الأراضي المنخفضة القديم."
+        },
+        "zh-CN": {
+          "question": "哪位佛兰德斯画家以《阿尔诺芬尼夫妇像》闻名？",
+          "options": {
+            "A": "老彼得·勃鲁盖尔",
+            "B": "扬·凡·艾克",
+            "C": "阿尔布雷希特·丢勒",
+            "D": "耶罗尼米斯·博斯"
+          },
+          "explanation": "扬·凡·艾克创作了《阿尔诺芬尼夫妇像》，这是早期尼德兰绘画的重要作品。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-018",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste allemand de la Renaissance est connu pour ses gravures et ses autoportraits ?",
+          "options": {
+            "A": "Hans Holbein le Jeune",
+            "B": "Lucas Cranach l'Ancien",
+            "C": "Albrecht Dürer",
+            "D": "Matthias Grünewald"
+          },
+          "explanation": "Albrecht Dürer est célèbre pour ses gravures détaillées et ses autoportraits."
+        },
+        "en": {
+          "question": "Which German Renaissance artist is known for his engravings and self-portraits?",
+          "options": {
+            "A": "Hans Holbein the Younger",
+            "B": "Lucas Cranach the Elder",
+            "C": "Albrecht Dürer",
+            "D": "Matthias Grünewald"
+          },
+          "explanation": "Albrecht Dürer is famous for his detailed engravings and self-portraits."
+        },
+        "es": {
+          "question": "¿Qué artista alemán del Renacimiento es conocido por sus grabados y autorretratos?",
+          "options": {
+            "A": "Hans Holbein el Joven",
+            "B": "Lucas Cranach el Viejo",
+            "C": "Alberto Durero",
+            "D": "Matías Grünewald"
+          },
+          "explanation": "Alberto Durero es famoso por sus grabados detallados y sus autorretratos."
+        },
+        "pt": {
+          "question": "Qual artista alemão do Renascimento é conhecido por suas gravuras e autorretratos?",
+          "options": {
+            "A": "Hans Holbein, o Jovem",
+            "B": "Lucas Cranach, o Velho",
+            "C": "Albrecht Dürer",
+            "D": "Matthias Grünewald"
+          },
+          "explanation": "Albrecht Dürer é famoso por suas gravuras detalhadas e autorretratos."
+        },
+        "ht": {
+          "question": "Ki atis Alman nan Renesans lan ki te konnen pou graviy ak pòtrè tèt li?",
+          "options": {
+            "A": "Hans Holbein Jenn nan",
+            "B": "Lucas Cranach Ansyen an",
+            "C": "Albrecht Dürer",
+            "D": "Matthias Grünewald"
+          },
+          "explanation": "Albrecht Dürer te vin popilè pou graviy detaye li yo ak pòtrè tèt li."
+        },
+        "de": {
+          "question": "Welcher deutsche Renaissance-Künstler ist für seine Druckgrafiken und Selbstporträts bekannt?",
+          "options": {
+            "A": "Hans Holbein der Jüngere",
+            "B": "Lucas Cranach der Ältere",
+            "C": "Albrecht Dürer",
+            "D": "Matthias Grünewald"
+          },
+          "explanation": "Albrecht Dürer ist für seine detailreichen Druckgrafiken und Selbstporträts berühmt."
+        },
+        "ar": {
+          "question": "أي فنان ألماني من عصر النهضة اشتهر بنقوشه وصوره الذاتية؟",
+          "options": {
+            "A": "هانس هولباين الأصغر",
+            "B": "لوكاس كراناخ الأكبر",
+            "C": "ألبريشت دورر",
+            "D": "ماتياس غرونيفالد"
+          },
+          "explanation": "اشتهر ألبريشت دورر بنقوشه الدقيقة وصوره الذاتية."
+        },
+        "zh-CN": {
+          "question": "哪位德国文艺复兴艺术家以版画和自画像闻名？",
+          "options": {
+            "A": "小汉斯·霍尔拜因",
+            "B": "老卢卡斯·克拉纳赫",
+            "C": "阿尔布雷希特·丢勒",
+            "D": "马蒂亚斯·格吕内瓦尔德"
+          },
+          "explanation": "阿尔布雷希特·丢勒以细致的版画和自画像而闻名。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-019",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel changement caractérise la peinture de la Renaissance par rapport à de nombreuses œuvres médiévales ?",
+          "options": {
+            "A": "Une représentation plus naturaliste de l'espace et des personnages",
+            "B": "L'abandon complet de la peinture religieuse",
+            "C": "L'utilisation exclusive de formes géométriques abstraites",
+            "D": "La disparition des portraits"
+          },
+          "explanation": "Les artistes de la Renaissance ont développé des représentations plus naturalistes, notamment grâce à la perspective et à l'étude du corps humain."
+        },
+        "en": {
+          "question": "Which change characterizes Renaissance painting compared with many medieval works?",
+          "options": {
+            "A": "A more naturalistic representation of space and figures",
+            "B": "The complete abandonment of religious painting",
+            "C": "The exclusive use of abstract geometric forms",
+            "D": "The disappearance of portraits"
+          },
+          "explanation": "Renaissance artists developed more naturalistic representations, especially through perspective and the study of the human body."
+        },
+        "es": {
+          "question": "¿Qué cambio caracteriza la pintura renacentista en comparación con muchas obras medievales?",
+          "options": {
+            "A": "Una representación más naturalista del espacio y de las figuras",
+            "B": "El abandono total de la pintura religiosa",
+            "C": "El uso exclusivo de formas geométricas abstractas",
+            "D": "La desaparición de los retratos"
+          },
+          "explanation": "Los artistas renacentistas desarrollaron representaciones más naturalistas gracias a la perspectiva y al estudio del cuerpo humano."
+        },
+        "pt": {
+          "question": "Que mudança caracteriza a pintura renascentista em comparação com muitas obras medievais?",
+          "options": {
+            "A": "Uma representação mais naturalista do espaço e das figuras",
+            "B": "O abandono completo da pintura religiosa",
+            "C": "O uso exclusivo de formas geométricas abstratas",
+            "D": "O desaparecimento dos retratos"
+          },
+          "explanation": "Os artistas renascentistas desenvolveram representações mais naturalistas, especialmente por meio da perspectiva e do estudo do corpo humano."
+        },
+        "ht": {
+          "question": "Ki chanjman ki te parèt nan penti Renesans lan lè nou konpare l ak anpil zèv Mwayennaj yo?",
+          "options": {
+            "A": "Yon fason ki pi natirèl pou reprezante espas ak moun",
+            "B": "Abandone tout penti relijye",
+            "C": "Itilize sèlman fòm jewometrik abstrè",
+            "D": "Disparisyon pòtrè yo"
+          },
+          "explanation": "Atis Renesans yo te devlope reprezantasyon ki pi natirèl, sitou grasa pèspektiv ak etid kò moun."
+        },
+        "de": {
+          "question": "Welche Veränderung kennzeichnet die Renaissance-Malerei im Vergleich zu vielen mittelalterlichen Werken?",
+          "options": {
+            "A": "Eine naturgetreuere Darstellung von Raum und Figuren",
+            "B": "Der vollständige Verzicht auf religiöse Malerei",
+            "C": "Die ausschließliche Verwendung abstrakter geometrischer Formen",
+            "D": "Das Verschwinden von Porträts"
+          },
+          "explanation": "Renaissance-Künstler entwickelten naturgetreuere Darstellungen, besonders durch Perspektive und das Studium des menschlichen Körpers."
+        },
+        "ar": {
+          "question": "ما التغيير الذي يميز رسم عصر النهضة مقارنة بالعديد من الأعمال القروسطية؟",
+          "options": {
+            "A": "تصوير أكثر واقعية للمكان والشخصيات",
+            "B": "التخلي الكامل عن الرسم الديني",
+            "C": "استخدام الأشكال الهندسية المجردة فقط",
+            "D": "اختفاء اللوحات الشخصية"
+          },
+          "explanation": "طور فنانو النهضة أساليب أكثر واقعية، خاصة من خلال المنظور ودراسة جسم الإنسان."
+        },
+        "zh-CN": {
+          "question": "与许多中世纪作品相比，文艺复兴绘画有什么特点？",
+          "options": {
+            "A": "对空间和人物的描绘更加自然写实",
+            "B": "完全放弃宗教绘画",
+            "C": "只使用抽象几何形状",
+            "D": "肖像画消失"
+          },
+          "explanation": "文艺复兴艺术家通过透视法和人体研究，发展了更加自然写实的表现方式。"
+        }
+      }
+    },
+    {
+      "id": "ART-006-020",
+      "categoryId": "arts",
+      "seriesId": "ART-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel terme désigne la période de la Renaissance italienne située approximativement entre la fin du XVe et le début du XVIe siècle ?",
+          "options": {
+            "A": "Le Moyen Âge",
+            "B": "Le Baroque",
+            "C": "Le Rococo",
+            "D": "La Haute Renaissance"
+          },
+          "explanation": "La Haute Renaissance correspond à une période d'épanouissement artistique autour de la fin du XVe et du début du XVIe siècle."
+        },
+        "en": {
+          "question": "Which term describes the period of the Italian Renaissance around the late fifteenth and early sixteenth centuries?",
+          "options": {
+            "A": "The Middle Ages",
+            "B": "The Baroque",
+            "C": "The Rococo",
+            "D": "The High Renaissance"
+          },
+          "explanation": "The High Renaissance was a period of major artistic achievement around the late fifteenth and early sixteenth centuries."
+        },
+        "es": {
+          "question": "¿Qué término designa el período del Renacimiento italiano situado aproximadamente entre finales del siglo XV y comienzos del XVI?",
+          "options": {
+            "A": "La Edad Media",
+            "B": "El Barroco",
+            "C": "El Rococó",
+            "D": "El Alto Renacimiento"
+          },
+          "explanation": "El Alto Renacimiento fue un período de gran desarrollo artístico entre finales del siglo XV y comienzos del XVI."
+        },
+        "pt": {
+          "question": "Qual termo designa o período do Renascimento italiano situado aproximadamente entre o final do século XV e o início do século XVI?",
+          "options": {
+            "A": "A Idade Média",
+            "B": "O Barroco",
+            "C": "O Rococó",
+            "D": "O Alto Renascimento"
+          },
+          "explanation": "O Alto Renascimento foi um período de grande desenvolvimento artístico entre o final do século XV e o início do século XVI."
+        },
+        "ht": {
+          "question": "Ki non yo bay peryòd Renesans Italyen an ki te fèt anviwon fen 15yèm syèk la ak kòmansman 16yèm syèk la?",
+          "options": {
+            "A": "Mwayennaj",
+            "B": "Barok",
+            "C": "Rokoko",
+            "D": "Gwo Renesans lan"
+          },
+          "explanation": "Gwo Renesans lan se te yon peryòd gwo devlopman atistik nan fen 15yèm syèk la ak kòmansman 16yèm syèk la."
+        },
+        "de": {
+          "question": "Wie heißt die Phase der italienischen Renaissance etwa vom späten 15. bis zum frühen 16. Jahrhundert?",
+          "options": {
+            "A": "Mittelalter",
+            "B": "Barock",
+            "C": "Rokoko",
+            "D": "Hochrenaissance"
+          },
+          "explanation": "Die Hochrenaissance war eine Zeit bedeutender künstlerischer Entfaltung vom späten 15. bis zum frühen 16. Jahrhundert."
+        },
+        "ar": {
+          "question": "ما المصطلح الذي يصف فترة النهضة الإيطالية في أواخر القرن الخامس عشر وبداية القرن السادس عشر تقريبًا؟",
+          "options": {
+            "A": "العصور الوسطى",
+            "B": "الباروك",
+            "C": "الروكوكو",
+            "D": "عصر النهضة العليا"
+          },
+          "explanation": "كانت النهضة العليا فترة ازدهار فني كبير في أواخر القرن الخامس عشر وبداية القرن السادس عشر."
+        },
+        "zh-CN": {
+          "question": "意大利文艺复兴在15世纪末至16世纪初左右的时期被称为什么？",
+          "options": {
+            "A": "中世纪",
+            "B": "巴洛克时期",
+            "C": "洛可可时期",
+            "D": "盛期文艺复兴"
+          },
+          "explanation": "盛期文艺复兴是15世纪末至16世纪初艺术高度繁荣的时期。"
+        }
+      }
+    }
+  ]
+}

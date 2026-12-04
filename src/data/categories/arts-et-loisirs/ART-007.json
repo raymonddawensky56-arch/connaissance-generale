@@ -1,0 +1,1766 @@
+{
+  "seriesId": "ART-007",
+  "categoryId": "arts",
+  "questions": [
+    {
+      "id": "ART-007-001",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle civilisation antique est célèbre pour ses pyramides monumentales ?",
+          "options": {
+            "A": "La civilisation grecque",
+            "B": "La civilisation égyptienne",
+            "C": "La civilisation romaine",
+            "D": "La civilisation perse"
+          },
+          "explanation": "Les anciens Égyptiens ont construit de grandes pyramides, notamment celles du plateau de Gizeh."
+        },
+        "en": {
+          "question": "Which ancient civilization is famous for its monumental pyramids?",
+          "options": {
+            "A": "Greek civilization",
+            "B": "Egyptian civilization",
+            "C": "Roman civilization",
+            "D": "Persian civilization"
+          },
+          "explanation": "The ancient Egyptians built great pyramids, including those on the Giza Plateau."
+        },
+        "es": {
+          "question": "¿Qué civilización antigua es famosa por sus pirámides monumentales?",
+          "options": {
+            "A": "La civilización griega",
+            "B": "La civilización egipcia",
+            "C": "La civilización romana",
+            "D": "La civilización persa"
+          },
+          "explanation": "Los antiguos egipcios construyeron grandes pirámides, especialmente las de la meseta de Guiza."
+        },
+        "pt": {
+          "question": "Qual civilização antiga é famosa por suas pirâmides monumentais?",
+          "options": {
+            "A": "A civilização grega",
+            "B": "A civilização egípcia",
+            "C": "A civilização romana",
+            "D": "A civilização persa"
+          },
+          "explanation": "Os antigos egípcios construíram grandes pirâmides, incluindo as da região de Gizé."
+        },
+        "ht": {
+          "question": "Ki sivilizasyon nan tan lontan ki pi popilè pou gwo piramid li yo?",
+          "options": {
+            "A": "Sivilizasyon grèk la",
+            "B": "Sivilizasyon ejipsyen an",
+            "C": "Sivilizasyon women an",
+            "D": "Sivilizasyon pès la"
+          },
+          "explanation": "Ansyen Ejipsyen yo te bati gwo piramid, tankou sa ki nan plato Giza a."
+        },
+        "de": {
+          "question": "Welche antike Zivilisation ist für ihre monumentalen Pyramiden berühmt?",
+          "options": {
+            "A": "Die griechische Zivilisation",
+            "B": "Die ägyptische Zivilisation",
+            "C": "Die römische Zivilisation",
+            "D": "Die persische Zivilisation"
+          },
+          "explanation": "Die alten Ägypter errichteten große Pyramiden, darunter die Pyramiden von Gizeh."
+        },
+        "ar": {
+          "question": "أي حضارة قديمة تشتهر بأهراماتها الضخمة؟",
+          "options": {
+            "A": "الحضارة اليونانية",
+            "B": "الحضارة المصرية",
+            "C": "الحضارة الرومانية",
+            "D": "الحضارة الفارسية"
+          },
+          "explanation": "بنى المصريون القدماء أهرامات عظيمة، ومنها أهرامات هضبة الجيزة."
+        },
+        "zh-CN": {
+          "question": "哪个古代文明以宏伟的金字塔闻名？",
+          "options": {
+            "A": "希腊文明",
+            "B": "埃及文明",
+            "C": "罗马文明",
+            "D": "波斯文明"
+          },
+          "explanation": "古埃及人建造了许多大型金字塔，其中包括吉萨高原上的金字塔。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-002",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel matériau était particulièrement utilisé dans la sculpture grecque antique ?",
+          "options": {
+            "A": "Le plastique",
+            "B": "Le verre industriel",
+            "C": "Le marbre",
+            "D": "Le caoutchouc"
+          },
+          "explanation": "Le marbre était très apprécié des sculpteurs grecs pour sa finesse et sa capacité à être travaillé."
+        },
+        "en": {
+          "question": "Which material was especially used in ancient Greek sculpture?",
+          "options": {
+            "A": "Plastic",
+            "B": "Industrial glass",
+            "C": "Marble",
+            "D": "Rubber"
+          },
+          "explanation": "Marble was highly valued by Greek sculptors for its fine texture and workability."
+        },
+        "es": {
+          "question": "¿Qué material se utilizaba especialmente en la escultura griega antigua?",
+          "options": {
+            "A": "Plástico",
+            "B": "Vidrio industrial",
+            "C": "Mármol",
+            "D": "Caucho"
+          },
+          "explanation": "El mármol era muy apreciado por los escultores griegos por su textura y facilidad de trabajo."
+        },
+        "pt": {
+          "question": "Qual material era especialmente utilizado na escultura grega antiga?",
+          "options": {
+            "A": "Plástico",
+            "B": "Vidro industrial",
+            "C": "Mármore",
+            "D": "Borracha"
+          },
+          "explanation": "O mármore era muito valorizado pelos escultores gregos por sua textura e facilidade de trabalho."
+        },
+        "ht": {
+          "question": "Ki materyèl yo te itilize anpil nan eskilti ansyen Grès la?",
+          "options": {
+            "A": "Plastik",
+            "B": "Vè endistriyèl",
+            "C": "Mab",
+            "D": "Kawotchou"
+          },
+          "explanation": "Eskiltè grèk yo te apresye mab anpil paske li gen yon bèl teksti epi li fasil pou travay."
+        },
+        "de": {
+          "question": "Welches Material wurde in der antiken griechischen Bildhauerei besonders häufig verwendet?",
+          "options": {
+            "A": "Kunststoff",
+            "B": "Industrieglas",
+            "C": "Marmor",
+            "D": "Gummi"
+          },
+          "explanation": "Marmor wurde von griechischen Bildhauern wegen seiner feinen Struktur und Bearbeitbarkeit geschätzt."
+        },
+        "ar": {
+          "question": "ما المادة التي استُخدمت بشكل خاص في النحت اليوناني القديم؟",
+          "options": {
+            "A": "البلاستيك",
+            "B": "الزجاج الصناعي",
+            "C": "الرخام",
+            "D": "المطاط"
+          },
+          "explanation": "قدّر النحاتون اليونانيون الرخام كثيرًا بسبب ملمسه الناعم وسهولة تشكيله."
+        },
+        "zh-CN": {
+          "question": "古希腊雕塑特别常用哪种材料？",
+          "options": {
+            "A": "塑料",
+            "B": "工业玻璃",
+            "C": "大理石",
+            "D": "橡胶"
+          },
+          "explanation": "古希腊雕塑家十分重视大理石，因为它质地细腻且易于雕刻。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-003",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel monument grec antique se trouve sur l'Acropole d'Athènes ?",
+          "options": {
+            "A": "Le Parthénon",
+            "B": "Le Colisée",
+            "C": "Le Panthéon de Rome",
+            "D": "La tour de Pise"
+          },
+          "explanation": "Le Parthénon est un temple antique dédié à la déesse Athéna, situé sur l'Acropole d'Athènes."
+        },
+        "en": {
+          "question": "Which ancient Greek monument stands on the Acropolis of Athens?",
+          "options": {
+            "A": "The Parthenon",
+            "B": "The Colosseum",
+            "C": "The Pantheon in Rome",
+            "D": "The Leaning Tower of Pisa"
+          },
+          "explanation": "The Parthenon is an ancient temple dedicated to the goddess Athena, located on the Acropolis of Athens."
+        },
+        "es": {
+          "question": "¿Qué monumento de la antigua Grecia se encuentra en la Acrópolis de Atenas?",
+          "options": {
+            "A": "El Partenón",
+            "B": "El Coliseo",
+            "C": "El Panteón de Roma",
+            "D": "La Torre de Pisa"
+          },
+          "explanation": "El Partenón es un templo antiguo dedicado a la diosa Atenea, situado en la Acrópolis de Atenas."
+        },
+        "pt": {
+          "question": "Qual monumento da Grécia antiga está localizado na Acrópole de Atenas?",
+          "options": {
+            "A": "O Partenon",
+            "B": "O Coliseu",
+            "C": "O Panteão de Roma",
+            "D": "A Torre de Pisa"
+          },
+          "explanation": "O Partenon é um templo antigo dedicado à deusa Atena, localizado na Acrópole de Atenas."
+        },
+        "ht": {
+          "question": "Ki moniman ansyen Grès ki chita sou Akwopòl Atèn nan?",
+          "options": {
+            "A": "Patènòn nan",
+            "B": "Kolize a",
+            "C": "Pantheon Wòm nan",
+            "D": "Tou Piz la"
+          },
+          "explanation": "Patènòn nan se yon ansyen tanp ki te dedye ak deyès Atena, sou Akwopòl Atèn nan."
+        },
+        "de": {
+          "question": "Welches antike griechische Bauwerk befindet sich auf der Akropolis von Athen?",
+          "options": {
+            "A": "Der Parthenon",
+            "B": "Das Kolosseum",
+            "C": "Das Pantheon in Rom",
+            "D": "Der Schiefe Turm von Pisa"
+          },
+          "explanation": "Der Parthenon ist ein antiker Tempel, der der Göttin Athena gewidmet ist und auf der Akropolis steht."
+        },
+        "ar": {
+          "question": "أي معلم من اليونان القديمة يقع على أكروبوليس أثينا؟",
+          "options": {
+            "A": "البارثينون",
+            "B": "الكولوسيوم",
+            "C": "البانثيون في روما",
+            "D": "برج بيزا المائل"
+          },
+          "explanation": "البارثينون معبد قديم مخصص للإلهة أثينا، ويقع على أكروبوليس أثينا."
+        },
+        "zh-CN": {
+          "question": "哪座古希腊建筑位于雅典卫城？",
+          "options": {
+            "A": "帕特农神庙",
+            "B": "罗马斗兽场",
+            "C": "罗马万神殿",
+            "D": "比萨斜塔"
+          },
+          "explanation": "帕特农神庙是一座供奉雅典娜女神的古代神庙，位于雅典卫城。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-004",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle civilisation antique a développé les mosaïques comme décoration de nombreuses maisons et villas ?",
+          "options": {
+            "A": "La civilisation viking",
+            "B": "La civilisation aztèque",
+            "C": "La civilisation inca",
+            "D": "La civilisation romaine"
+          },
+          "explanation": "Les Romains ont largement utilisé les mosaïques pour décorer les sols et les murs de leurs bâtiments."
+        },
+        "en": {
+          "question": "Which ancient civilization developed mosaics as decoration for many homes and villas?",
+          "options": {
+            "A": "Viking civilization",
+            "B": "Aztec civilization",
+            "C": "Inca civilization",
+            "D": "Roman civilization"
+          },
+          "explanation": "The Romans widely used mosaics to decorate floors and walls in their buildings."
+        },
+        "es": {
+          "question": "¿Qué civilización antigua utilizó mosaicos para decorar muchas casas y villas?",
+          "options": {
+            "A": "La civilización vikinga",
+            "B": "La civilización azteca",
+            "C": "La civilización inca",
+            "D": "La civilización romana"
+          },
+          "explanation": "Los romanos utilizaron ampliamente los mosaicos para decorar los suelos y las paredes de sus edificios."
+        },
+        "pt": {
+          "question": "Qual civilização antiga utilizou mosaicos para decorar muitas casas e vilas?",
+          "options": {
+            "A": "A civilização viking",
+            "B": "A civilização asteca",
+            "C": "A civilização inca",
+            "D": "A civilização romana"
+          },
+          "explanation": "Os romanos utilizaram amplamente mosaicos para decorar pisos e paredes de seus edifícios."
+        },
+        "ht": {
+          "question": "Ki sivilizasyon nan tan lontan ki te sèvi ak mozayik pou dekore anpil kay ak vila?",
+          "options": {
+            "A": "Sivilizasyon vikeng lan",
+            "B": "Sivilizasyon aztek la",
+            "C": "Sivilizasyon enka a",
+            "D": "Sivilizasyon women an"
+          },
+          "explanation": "Women yo te sèvi anpil ak mozayik pou dekore planche ak mi bilding yo."
+        },
+        "de": {
+          "question": "Welche antike Zivilisation verwendete Mosaike zur Dekoration vieler Häuser und Villen?",
+          "options": {
+            "A": "Die Wikingerzivilisation",
+            "B": "Die Aztekenzivilisation",
+            "C": "Die Inkazivilisation",
+            "D": "Die römische Zivilisation"
+          },
+          "explanation": "Die Römer verwendeten Mosaike häufig zur Dekoration von Böden und Wänden."
+        },
+        "ar": {
+          "question": "أي حضارة قديمة استخدمت الفسيفساء لتزيين العديد من المنازل والفلل؟",
+          "options": {
+            "A": "حضارة الفايكنغ",
+            "B": "الحضارة الأزتكية",
+            "C": "حضارة الإنكا",
+            "D": "الحضارة الرومانية"
+          },
+          "explanation": "استخدم الرومان الفسيفساء على نطاق واسع لتزيين أرضيات المباني وجدرانها."
+        },
+        "zh-CN": {
+          "question": "哪个古代文明广泛使用马赛克装饰住宅和别墅？",
+          "options": {
+            "A": "维京文明",
+            "B": "阿兹特克文明",
+            "C": "印加文明",
+            "D": "罗马文明"
+          },
+          "explanation": "罗马人广泛使用马赛克装饰建筑物的地面和墙壁。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-005",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel était le principal support utilisé pour les peintures murales dans les tombes de l'Égypte antique ?",
+          "options": {
+            "A": "Le plastique",
+            "B": "Les murs enduits de plâtre",
+            "C": "Les plaques d'acier",
+            "D": "Le papier photographique"
+          },
+          "explanation": "Les artistes égyptiens peignaient souvent directement sur les murs préparés des tombeaux."
+        },
+        "en": {
+          "question": "What was the main surface used for wall paintings in ancient Egyptian tombs?",
+          "options": {
+            "A": "Plastic",
+            "B": "Plastered walls",
+            "C": "Steel plates",
+            "D": "Photographic paper"
+          },
+          "explanation": "Egyptian artists often painted directly on prepared tomb walls."
+        },
+        "es": {
+          "question": "¿Cuál era el principal soporte de las pinturas murales en las tumbas del antiguo Egipto?",
+          "options": {
+            "A": "Plástico",
+            "B": "Paredes revestidas de yeso",
+            "C": "Placas de acero",
+            "D": "Papel fotográfico"
+          },
+          "explanation": "Los artistas egipcios solían pintar directamente sobre las paredes preparadas de las tumbas."
+        },
+        "pt": {
+          "question": "Qual era o principal suporte das pinturas murais nas tumbas do Egito antigo?",
+          "options": {
+            "A": "Plástico",
+            "B": "Paredes revestidas com gesso",
+            "C": "Placas de aço",
+            "D": "Papel fotográfico"
+          },
+          "explanation": "Os artistas egípcios frequentemente pintavam diretamente nas paredes preparadas dos túmulos."
+        },
+        "ht": {
+          "question": "Sou ki sifas yo te fè penti sou mi nan tonm ansyen Ejip yo?",
+          "options": {
+            "A": "Plastik",
+            "B": "Mi ki te kouvri ak andui",
+            "C": "Plak asye",
+            "D": "Papye foto"
+          },
+          "explanation": "Atis ejipsyen yo te konn pentire dirèkteman sou mi tonm yo te prepare."
+        },
+        "de": {
+          "question": "Welcher Untergrund wurde hauptsächlich für Wandmalereien in altägyptischen Gräbern verwendet?",
+          "options": {
+            "A": "Kunststoff",
+            "B": "Verputzte Wände",
+            "C": "Stahlplatten",
+            "D": "Fotopapier"
+          },
+          "explanation": "Ägyptische Künstler malten häufig direkt auf die vorbereiteten Wände der Gräber."
+        },
+        "ar": {
+          "question": "ما السطح الأساسي الذي استُخدم للرسم على جدران مقابر مصر القديمة؟",
+          "options": {
+            "A": "البلاستيك",
+            "B": "الجدران المغطاة بالجص",
+            "C": "ألواح الفولاذ",
+            "D": "ورق التصوير"
+          },
+          "explanation": "كان الفنانون المصريون يرسمون غالبًا مباشرة على جدران المقابر المُجهزة."
+        },
+        "zh-CN": {
+          "question": "古埃及墓室壁画主要绘制在哪种表面上？",
+          "options": {
+            "A": "塑料",
+            "B": "抹有灰泥的墙壁",
+            "C": "钢板",
+            "D": "照相纸"
+          },
+          "explanation": "古埃及艺术家经常直接在经过处理的墓室墙壁上作画。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-006",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel ordre architectural grec se reconnaît notamment à ses chapiteaux ornés de volutes ?",
+          "options": {
+            "A": "L'ordre dorique",
+            "B": "L'ordre toscan",
+            "C": "L'ordre ionique",
+            "D": "L'ordre composite"
+          },
+          "explanation": "L'ordre ionique se distingue par ses chapiteaux décorés de volutes en forme de spirales."
+        },
+        "en": {
+          "question": "Which Greek architectural order is recognized by its capitals decorated with scrolls?",
+          "options": {
+            "A": "Doric order",
+            "B": "Tuscan order",
+            "C": "Ionic order",
+            "D": "Composite order"
+          },
+          "explanation": "The Ionic order is distinguished by capitals decorated with spiral-shaped scrolls."
+        },
+        "es": {
+          "question": "¿Qué orden arquitectónico griego se reconoce por sus capiteles decorados con volutas?",
+          "options": {
+            "A": "Orden dórico",
+            "B": "Orden toscano",
+            "C": "Orden jónico",
+            "D": "Orden compuesto"
+          },
+          "explanation": "El orden jónico se distingue por sus capiteles decorados con volutas en forma de espiral."
+        },
+        "pt": {
+          "question": "Qual ordem arquitetônica grega é reconhecida pelos capitéis decorados com volutas?",
+          "options": {
+            "A": "Ordem dórica",
+            "B": "Ordem toscana",
+            "C": "Ordem jônica",
+            "D": "Ordem compósita"
+          },
+          "explanation": "A ordem jônica se distingue pelos capitéis decorados com volutas em forma de espiral."
+        },
+        "ht": {
+          "question": "Ki lòd achitekti grèk ki gen tèt kolòn ki dekore ak fòm espiral?",
+          "options": {
+            "A": "Lòd dorik",
+            "B": "Lòd toskan",
+            "C": "Lòd iyonik",
+            "D": "Lòd konpoze"
+          },
+          "explanation": "Lòd iyonik la rekonèt ak tèt kolòn ki gen dekorasyon an fòm espiral."
+        },
+        "de": {
+          "question": "Welche griechische Säulenordnung erkennt man an Kapitellen mit spiralförmigen Voluten?",
+          "options": {
+            "A": "Dorische Ordnung",
+            "B": "Toskanische Ordnung",
+            "C": "Ionische Ordnung",
+            "D": "Kompositordnung"
+          },
+          "explanation": "Die ionische Ordnung zeichnet sich durch Kapitelle mit spiralförmigen Voluten aus."
+        },
+        "ar": {
+          "question": "أي طراز معماري يوناني يتميز بتيجان أعمدة مزينة بالحلزونات؟",
+          "options": {
+            "A": "الطراز الدوري",
+            "B": "الطراز التوسكاني",
+            "C": "الطراز الأيوني",
+            "D": "الطراز المركب"
+          },
+          "explanation": "يتميز الطراز الأيوني بتيجان أعمدة مزينة بزخارف حلزونية."
+        },
+        "zh-CN": {
+          "question": "哪种古希腊建筑柱式以带有涡卷装饰的柱头为特征？",
+          "options": {
+            "A": "多立克柱式",
+            "B": "托斯卡纳柱式",
+            "C": "爱奥尼柱式",
+            "D": "复合柱式"
+          },
+          "explanation": "爱奥尼柱式的特点是柱头带有螺旋形涡卷装饰。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-007",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel type de bâtiment romain était principalement destiné aux spectacles de gladiateurs ?",
+          "options": {
+            "A": "Le temple",
+            "B": "Le forum",
+            "C": "L'aqueduc",
+            "D": "L'amphithéâtre"
+          },
+          "explanation": "Les amphithéâtres romains accueillaient des spectacles publics, notamment les combats de gladiateurs."
+        },
+        "en": {
+          "question": "Which type of Roman building was mainly intended for gladiator shows?",
+          "options": {
+            "A": "Temple",
+            "B": "Forum",
+            "C": "Aqueduct",
+            "D": "Amphitheater"
+          },
+          "explanation": "Roman amphitheaters hosted public spectacles, including gladiator contests."
+        },
+        "es": {
+          "question": "¿Qué tipo de edificio romano estaba destinado principalmente a los espectáculos de gladiadores?",
+          "options": {
+            "A": "El templo",
+            "B": "El foro",
+            "C": "El acueducto",
+            "D": "El anfiteatro"
+          },
+          "explanation": "Los anfiteatros romanos acogían espectáculos públicos, incluidos los combates de gladiadores."
+        },
+        "pt": {
+          "question": "Que tipo de edifício romano era destinado principalmente aos espetáculos de gladiadores?",
+          "options": {
+            "A": "O templo",
+            "B": "O fórum",
+            "C": "O aqueduto",
+            "D": "O anfiteatro"
+          },
+          "explanation": "Os anfiteatros romanos recebiam espetáculos públicos, incluindo combates de gladiadores."
+        },
+        "ht": {
+          "question": "Ki kalite bilding women yo te itilize sitou pou espektak gladyatè yo?",
+          "options": {
+            "A": "Tanp",
+            "B": "Fowòm",
+            "C": "Akwedik",
+            "D": "Anfiteyat"
+          },
+          "explanation": "Anfiteyat women yo te sèvi pou espektak piblik, tankou konba gladyatè yo."
+        },
+        "de": {
+          "question": "Welche Art römischen Gebäudes war hauptsächlich für Gladiatorenspiele bestimmt?",
+          "options": {
+            "A": "Tempel",
+            "B": "Forum",
+            "C": "Aquädukt",
+            "D": "Amphitheater"
+          },
+          "explanation": "Römische Amphitheater dienten öffentlichen Veranstaltungen, darunter Gladiatorenkämpfen."
+        },
+        "ar": {
+          "question": "ما نوع المباني الرومانية الذي خُصص أساسًا لعروض المصارعين؟",
+          "options": {
+            "A": "المعبد",
+            "B": "المنتدى",
+            "C": "قناة المياه",
+            "D": "المدرج"
+          },
+          "explanation": "استضافت المدرجات الرومانية عروضًا عامة، منها مبارزات المصارعين."
+        },
+        "zh-CN": {
+          "question": "哪种罗马建筑主要用于举办角斗士表演？",
+          "options": {
+            "A": "神庙",
+            "B": "广场",
+            "C": "输水道",
+            "D": "圆形竞技场"
+          },
+          "explanation": "罗马圆形竞技场举办公共表演，其中包括角斗士比赛。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-008",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel artiste grec antique est traditionnellement associé au Discobole ?",
+          "options": {
+            "A": "Myron",
+            "B": "Phidias",
+            "C": "Praxitèle",
+            "D": "Lysippe"
+          },
+          "explanation": "Myron est traditionnellement considéré comme le sculpteur du Discobole, représentant un athlète lançant un disque."
+        },
+        "en": {
+          "question": "Which ancient Greek artist is traditionally associated with the Discobolus?",
+          "options": {
+            "A": "Myron",
+            "B": "Phidias",
+            "C": "Praxiteles",
+            "D": "Lysippos"
+          },
+          "explanation": "Myron is traditionally credited with the Discobolus, depicting an athlete throwing a discus."
+        },
+        "es": {
+          "question": "¿Qué artista de la antigua Grecia se asocia tradicionalmente con el Discóbolo?",
+          "options": {
+            "A": "Mirón",
+            "B": "Fidias",
+            "C": "Praxíteles",
+            "D": "Lisipo"
+          },
+          "explanation": "Tradicionalmente se atribuye a Mirón el Discóbolo, que representa a un atleta lanzando un disco."
+        },
+        "pt": {
+          "question": "Qual artista da Grécia antiga é tradicionalmente associado ao Discóbolo?",
+          "options": {
+            "A": "Míron",
+            "B": "Fídias",
+            "C": "Praxíteles",
+            "D": "Lísipo"
+          },
+          "explanation": "O Discóbolo é tradicionalmente atribuído a Míron e representa um atleta lançando um disco."
+        },
+        "ht": {
+          "question": "Ki atis nan ansyen Grès yo asosye tradisyonèlman ak eskilti Diskobòl la?",
+          "options": {
+            "A": "Myron",
+            "B": "Phidias",
+            "C": "Praxiteles",
+            "D": "Lysippos"
+          },
+          "explanation": "Yo konsidere Myron tradisyonèlman kòm eskiltè Diskobòl la, ki montre yon atlèt k ap voye yon disk."
+        },
+        "de": {
+          "question": "Welcher antike griechische Künstler wird traditionell mit dem Diskobolos verbunden?",
+          "options": {
+            "A": "Myron",
+            "B": "Phidias",
+            "C": "Praxiteles",
+            "D": "Lysippos"
+          },
+          "explanation": "Der Diskobolos wird traditionell Myron zugeschrieben und zeigt einen Athleten beim Diskuswurf."
+        },
+        "ar": {
+          "question": "أي فنان يوناني قديم يُنسب إليه تقليديًا تمثال حامل القرص؟",
+          "options": {
+            "A": "ميرون",
+            "B": "فيدياس",
+            "C": "براكسيتليس",
+            "D": "ليسيبوس"
+          },
+          "explanation": "يُنسب تمثال حامل القرص تقليديًا إلى ميرون، وهو يصور رياضيًا يرمي القرص."
+        },
+        "zh-CN": {
+          "question": "哪位古希腊艺术家传统上被认为与《掷铁饼者》有关？",
+          "options": {
+            "A": "米隆",
+            "B": "菲狄亚斯",
+            "C": "普拉克西特列斯",
+            "D": "留西波斯"
+          },
+          "explanation": "《掷铁饼者》传统上被认为是米隆的作品，描绘了一名投掷铁饼的运动员。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-009",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel peuple antique est connu pour ses sculptures monumentales sur les portes de Persépolis ?",
+          "options": {
+            "A": "Les Phéniciens",
+            "B": "Les Perses",
+            "C": "Les Étrusques",
+            "D": "Les Carthaginois"
+          },
+          "explanation": "Les Perses achéménides ont décoré Persépolis de reliefs monumentaux représentant notamment des délégations et des animaux."
+        },
+        "en": {
+          "question": "Which ancient people are known for monumental sculptures on the gates of Persepolis?",
+          "options": {
+            "A": "The Phoenicians",
+            "B": "The Persians",
+            "C": "The Etruscans",
+            "D": "The Carthaginians"
+          },
+          "explanation": "The Achaemenid Persians decorated Persepolis with monumental reliefs depicting delegations and animals."
+        },
+        "es": {
+          "question": "¿Qué pueblo antiguo es conocido por las esculturas monumentales de las puertas de Persépolis?",
+          "options": {
+            "A": "Los fenicios",
+            "B": "Los persas",
+            "C": "Los etruscos",
+            "D": "Los cartagineses"
+          },
+          "explanation": "Los persas aqueménidas decoraron Persépolis con relieves monumentales de delegaciones y animales."
+        },
+        "pt": {
+          "question": "Qual povo antigo é conhecido pelas esculturas monumentais nos portões de Persépolis?",
+          "options": {
+            "A": "Os fenícios",
+            "B": "Os persas",
+            "C": "Os etruscos",
+            "D": "Os cartagineses"
+          },
+          "explanation": "Os persas aquemênidas decoraram Persépolis com relevos monumentais que representam delegações e animais."
+        },
+        "ht": {
+          "question": "Ki pèp nan tan lontan ki te konnen pou eskilti monimantal nan pòtay Pèsèpolis yo?",
+          "options": {
+            "A": "Fenisyen yo",
+            "B": "Pès yo",
+            "C": "Etrisk yo",
+            "D": "Kartajyen yo"
+          },
+          "explanation": "Pès achamenid yo te dekore Pèsèpolis ak gwo relèf ki montre delegasyon ak bèt."
+        },
+        "de": {
+          "question": "Welches antike Volk ist für monumentale Reliefs an den Toren von Persepolis bekannt?",
+          "options": {
+            "A": "Die Phönizier",
+            "B": "Die Perser",
+            "C": "Die Etrusker",
+            "D": "Die Karthager"
+          },
+          "explanation": "Die Achämeniden schmückten Persepolis mit monumentalen Reliefs, die unter anderem Delegationen und Tiere zeigen."
+        },
+        "ar": {
+          "question": "أي شعب قديم اشتهر بالمنحوتات الضخمة على بوابات برسيبوليس؟",
+          "options": {
+            "A": "الفينيقيون",
+            "B": "الفرس",
+            "C": "الإتروسكان",
+            "D": "القرطاجيون"
+          },
+          "explanation": "زيّن الفرس الأخمينيون برسيبوليس بنقوش بارزة ضخمة تصور وفودًا وحيوانات."
+        },
+        "zh-CN": {
+          "question": "哪个古代民族以波斯波利斯城门上的大型雕刻闻名？",
+          "options": {
+            "A": "腓尼基人",
+            "B": "波斯人",
+            "C": "伊特鲁里亚人",
+            "D": "迦太基人"
+          },
+          "explanation": "阿契美尼德波斯人在波斯波利斯装饰了大型浮雕，描绘使团和动物等形象。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-010",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel art décoratif romain utilise de petites pièces colorées assemblées pour former des images ?",
+          "options": {
+            "A": "La calligraphie",
+            "B": "La marqueterie métallique",
+            "C": "La mosaïque",
+            "D": "La sculpture sur glace"
+          },
+          "explanation": "La mosaïque assemble de petites pièces appelées tesselles pour créer des motifs ou des scènes."
+        },
+        "en": {
+          "question": "Which Roman decorative art uses small colored pieces assembled to form images?",
+          "options": {
+            "A": "Calligraphy",
+            "B": "Metal inlay",
+            "C": "Mosaic",
+            "D": "Ice carving"
+          },
+          "explanation": "Mosaics use small pieces called tesserae to create patterns or scenes."
+        },
+        "es": {
+          "question": "¿Qué arte decorativo romano utiliza pequeñas piezas de colores unidas para formar imágenes?",
+          "options": {
+            "A": "La caligrafía",
+            "B": "La incrustación metálica",
+            "C": "El mosaico",
+            "D": "La escultura en hielo"
+          },
+          "explanation": "El mosaico reúne pequeñas piezas llamadas teselas para crear motivos o escenas."
+        },
+        "pt": {
+          "question": "Qual arte decorativa romana utiliza pequenas peças coloridas reunidas para formar imagens?",
+          "options": {
+            "A": "Caligrafia",
+            "B": "Marchetaria metálica",
+            "C": "Mosaico",
+            "D": "Escultura em gelo"
+          },
+          "explanation": "O mosaico reúne pequenas peças chamadas tesselas para criar desenhos ou cenas."
+        },
+        "ht": {
+          "question": "Ki atizay dekoratif women ki sèvi ak ti moso koulè pou fòme imaj?",
+          "options": {
+            "A": "Kaligrafi",
+            "B": "Enkrustasyon metal",
+            "C": "Mozayik",
+            "D": "Eskilti sou glas"
+          },
+          "explanation": "Mozayik sèvi ak ti moso yo rele tesèl pou fòme desen oswa sèn."
+        },
+        "de": {
+          "question": "Welche römische Dekorationskunst setzt kleine farbige Teile zu Bildern zusammen?",
+          "options": {
+            "A": "Kalligrafie",
+            "B": "Metalleinlegearbeit",
+            "C": "Mosaik",
+            "D": "Eisschnitzerei"
+          },
+          "explanation": "Bei Mosaiken werden kleine Teile, sogenannte Tesserae, zu Mustern oder Szenen zusammengesetzt."
+        },
+        "ar": {
+          "question": "أي فن زخرفي روماني يستخدم قطعًا صغيرة ملونة لتكوين الصور؟",
+          "options": {
+            "A": "الخط",
+            "B": "التطعيم المعدني",
+            "C": "الفسيفساء",
+            "D": "النحت على الجليد"
+          },
+          "explanation": "تجمع الفسيفساء قطعًا صغيرة تُسمى الفصوص لتكوين زخارف أو مشاهد."
+        },
+        "zh-CN": {
+          "question": "哪种罗马装饰艺术通过拼接彩色小块来形成图像？",
+          "options": {
+            "A": "书法",
+            "B": "金属镶嵌",
+            "C": "马赛克",
+            "D": "冰雕"
+          },
+          "explanation": "马赛克使用称为镶嵌片的小块材料拼成图案或场景。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-011",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle civilisation antique est à l'origine des célèbres statues de l'île de Pâques ?",
+          "options": {
+            "A": "Les Mayas",
+            "B": "Les Grecs",
+            "C": "Les Romains",
+            "D": "Les Rapa Nui"
+          },
+          "explanation": "Les statues monumentales appelées moai ont été sculptées par le peuple Rapa Nui sur l'île de Pâques."
+        },
+        "en": {
+          "question": "Which ancient culture created the famous statues of Easter Island?",
+          "options": {
+            "A": "The Maya",
+            "B": "The Greeks",
+            "C": "The Romans",
+            "D": "The Rapa Nui"
+          },
+          "explanation": "The monumental statues known as moai were carved by the Rapa Nui people on Easter Island."
+        },
+        "es": {
+          "question": "¿Qué cultura creó las famosas estatuas de la isla de Pascua?",
+          "options": {
+            "A": "Los mayas",
+            "B": "Los griegos",
+            "C": "Los romanos",
+            "D": "Los rapanui"
+          },
+          "explanation": "Las estatuas monumentales llamadas moáis fueron talladas por el pueblo rapanui en la isla de Pascua."
+        },
+        "pt": {
+          "question": "Qual cultura criou as famosas estátuas da Ilha de Páscoa?",
+          "options": {
+            "A": "Os maias",
+            "B": "Os gregos",
+            "C": "Os romanos",
+            "D": "Os Rapa Nui"
+          },
+          "explanation": "As estátuas monumentais chamadas moais foram esculpidas pelo povo Rapa Nui na Ilha de Páscoa."
+        },
+        "ht": {
+          "question": "Ki kilti ki te kreye gwo estati zile Pak yo?",
+          "options": {
+            "A": "Maya yo",
+            "B": "Grèk yo",
+            "C": "Women yo",
+            "D": "Rapa Nui yo"
+          },
+          "explanation": "Pèp Rapa Nui a te skilte gwo estati yo rele moai sou zile Pak la."
+        },
+        "de": {
+          "question": "Welche Kultur schuf die berühmten Statuen der Osterinsel?",
+          "options": {
+            "A": "Die Maya",
+            "B": "Die Griechen",
+            "C": "Die Römer",
+            "D": "Die Rapa Nui"
+          },
+          "explanation": "Die monumentalen Statuen namens Moai wurden vom Volk der Rapa Nui auf der Osterinsel geschaffen."
+        },
+        "ar": {
+          "question": "أي ثقافة أنشأت التماثيل الشهيرة في جزيرة القيامة؟",
+          "options": {
+            "A": "المايا",
+            "B": "اليونانيون",
+            "C": "الرومان",
+            "D": "رابا نوي"
+          },
+          "explanation": "نحت شعب رابا نوي التماثيل الضخمة المعروفة باسم مواي في جزيرة القيامة."
+        },
+        "zh-CN": {
+          "question": "复活节岛上著名的石像由哪个文化创造？",
+          "options": {
+            "A": "玛雅人",
+            "B": "希腊人",
+            "C": "罗马人",
+            "D": "拉帕努伊人"
+          },
+          "explanation": "被称为摩艾石像的巨型雕像由拉帕努伊人在复活节岛上雕刻。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-012",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel élément architectural romain permettait de transporter l'eau sur de longues distances ?",
+          "options": {
+            "A": "L'aqueduc",
+            "B": "Le théâtre",
+            "C": "La basilique",
+            "D": "Le mausolée"
+          },
+          "explanation": "Les aqueducs romains transportaient l'eau vers les villes grâce à des canaux et des ouvrages de maçonnerie."
+        },
+        "en": {
+          "question": "Which Roman architectural structure transported water over long distances?",
+          "options": {
+            "A": "Aqueduct",
+            "B": "Theater",
+            "C": "Basilica",
+            "D": "Mausoleum"
+          },
+          "explanation": "Roman aqueducts carried water to cities through channels and masonry structures."
+        },
+        "es": {
+          "question": "¿Qué estructura arquitectónica romana permitía transportar agua a largas distancias?",
+          "options": {
+            "A": "El acueducto",
+            "B": "El teatro",
+            "C": "La basílica",
+            "D": "El mausoleo"
+          },
+          "explanation": "Los acueductos romanos transportaban agua a las ciudades mediante canales y estructuras de mampostería."
+        },
+        "pt": {
+          "question": "Qual estrutura arquitetônica romana permitia transportar água por longas distâncias?",
+          "options": {
+            "A": "O aqueduto",
+            "B": "O teatro",
+            "C": "A basílica",
+            "D": "O mausoléu"
+          },
+          "explanation": "Os aquedutos romanos levavam água às cidades por meio de canais e estruturas de alvenaria."
+        },
+        "ht": {
+          "question": "Ki estrikti achitekti women ki te pèmèt transpòte dlo sou gwo distans?",
+          "options": {
+            "A": "Akwedik",
+            "B": "Teyat",
+            "C": "Bazilik",
+            "D": "Mozole"
+          },
+          "explanation": "Akwedik women yo te pote dlo nan vil yo atravè kanal ak estrikti an wòch."
+        },
+        "de": {
+          "question": "Welche römische Bauanlage ermöglichte den Transport von Wasser über große Entfernungen?",
+          "options": {
+            "A": "Aquädukt",
+            "B": "Theater",
+            "C": "Basilika",
+            "D": "Mausoleum"
+          },
+          "explanation": "Römische Aquädukte transportierten Wasser über Kanäle und gemauerte Bauwerke in die Städte."
+        },
+        "ar": {
+          "question": "أي منشأة معمارية رومانية كانت تنقل المياه لمسافات طويلة؟",
+          "options": {
+            "A": "قناة المياه",
+            "B": "المسرح",
+            "C": "البازيليكا",
+            "D": "الضريح"
+          },
+          "explanation": "نقلت القنوات الرومانية المياه إلى المدن عبر المجاري والمنشآت الحجرية."
+        },
+        "zh-CN": {
+          "question": "哪种罗马建筑设施能够将水输送到较远的地方？",
+          "options": {
+            "A": "输水道",
+            "B": "剧院",
+            "C": "巴西利卡",
+            "D": "陵墓"
+          },
+          "explanation": "罗马输水道通过水渠和石砌结构将水输送到城市。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-013",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel dieu grec était souvent représenté dans les sculptures comme le dieu de la mer ?",
+          "options": {
+            "A": "Apollon",
+            "B": "Poséidon",
+            "C": "Hermès",
+            "D": "Arès"
+          },
+          "explanation": "Poséidon était le dieu grec de la mer et était souvent représenté avec un trident."
+        },
+        "en": {
+          "question": "Which Greek god was often represented in sculpture as the god of the sea?",
+          "options": {
+            "A": "Apollo",
+            "B": "Poseidon",
+            "C": "Hermes",
+            "D": "Ares"
+          },
+          "explanation": "Poseidon was the Greek god of the sea and was often depicted with a trident."
+        },
+        "es": {
+          "question": "¿Qué dios griego era representado a menudo como el dios del mar?",
+          "options": {
+            "A": "Apolo",
+            "B": "Poseidón",
+            "C": "Hermes",
+            "D": "Ares"
+          },
+          "explanation": "Poseidón era el dios griego del mar y a menudo aparecía con un tridente."
+        },
+        "pt": {
+          "question": "Qual deus grego era frequentemente representado como o deus do mar?",
+          "options": {
+            "A": "Apolo",
+            "B": "Poseidon",
+            "C": "Hermes",
+            "D": "Ares"
+          },
+          "explanation": "Poseidon era o deus grego do mar e frequentemente era representado com um tridente."
+        },
+        "ht": {
+          "question": "Ki dye grèk yo te konn reprezante kòm dye lanmè a?",
+          "options": {
+            "A": "Apolo",
+            "B": "Poseidon",
+            "C": "Hermès",
+            "D": "Ares"
+          },
+          "explanation": "Poseidon se te dye lanmè nan mitoloji grèk la, epi yo te konn montre l ak yon tridan."
+        },
+        "de": {
+          "question": "Welcher griechische Gott wurde häufig als Meeresgott dargestellt?",
+          "options": {
+            "A": "Apollon",
+            "B": "Poseidon",
+            "C": "Hermes",
+            "D": "Ares"
+          },
+          "explanation": "Poseidon war der griechische Gott des Meeres und wurde oft mit einem Dreizack dargestellt."
+        },
+        "ar": {
+          "question": "أي إله يوناني كان يُصوَّر غالبًا باعتباره إله البحر؟",
+          "options": {
+            "A": "أبولو",
+            "B": "بوسيدون",
+            "C": "هيرميس",
+            "D": "آريس"
+          },
+          "explanation": "كان بوسيدون إله البحر في الميثولوجيا اليونانية، وغالبًا ما صُوّر حاملًا رمحًا ثلاثي الشعب."
+        },
+        "zh-CN": {
+          "question": "哪位希腊神祇经常在雕塑中被表现为海神？",
+          "options": {
+            "A": "阿波罗",
+            "B": "波塞冬",
+            "C": "赫尔墨斯",
+            "D": "阿瑞斯"
+          },
+          "explanation": "波塞冬是希腊神话中的海神，常被描绘为手持三叉戟。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-014",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel peuple antique est célèbre pour ses statues de guerriers en terre cuite découvertes près de Xi'an ?",
+          "options": {
+            "A": "Les Égyptiens",
+            "B": "Les Romains",
+            "C": "Les Chinois",
+            "D": "Les Grecs"
+          },
+          "explanation": "L'armée de terre cuite a été créée sous le premier empereur de Chine, Qin Shi Huang, pour protéger symboliquement son tombeau."
+        },
+        "en": {
+          "question": "Which ancient people are famous for the terracotta warrior statues discovered near Xi'an?",
+          "options": {
+            "A": "The Egyptians",
+            "B": "The Romans",
+            "C": "The Chinese",
+            "D": "The Greeks"
+          },
+          "explanation": "The Terracotta Army was created under China's first emperor, Qin Shi Huang, to symbolically protect his tomb."
+        },
+        "es": {
+          "question": "¿Qué pueblo antiguo es famoso por las estatuas de guerreros de terracota descubiertas cerca de Xi'an?",
+          "options": {
+            "A": "Los egipcios",
+            "B": "Los romanos",
+            "C": "Los chinos",
+            "D": "Los griegos"
+          },
+          "explanation": "El ejército de terracota fue creado bajo el primer emperador de China, Qin Shi Huang, para proteger simbólicamente su tumba."
+        },
+        "pt": {
+          "question": "Qual povo antigo é famoso pelas estátuas de guerreiros de terracota descobertas perto de Xi'an?",
+          "options": {
+            "A": "Os egípcios",
+            "B": "Os romanos",
+            "C": "Os chineses",
+            "D": "Os gregos"
+          },
+          "explanation": "O Exército de Terracota foi criado durante o governo do primeiro imperador da China, Qin Shi Huang, para proteger simbolicamente seu túmulo."
+        },
+        "ht": {
+          "question": "Ki pèp nan tan lontan ki pi popilè pou estati sòlda an tè kwit yo te dekouvri toupre Xi'an?",
+          "options": {
+            "A": "Ejipsyen yo",
+            "B": "Women yo",
+            "C": "Chinwa yo",
+            "D": "Grèk yo"
+          },
+          "explanation": "Yo te kreye Lame an tè kwit la sou rèy premye anperè Lachin nan, Qin Shi Huang, pou pwoteje tonm li senbolikman."
+        },
+        "de": {
+          "question": "Welches antike Volk ist für die Terrakotta-Krieger bekannt, die in der Nähe von Xi'an entdeckt wurden?",
+          "options": {
+            "A": "Die Ägypter",
+            "B": "Die Römer",
+            "C": "Die Chinesen",
+            "D": "Die Griechen"
+          },
+          "explanation": "Die Terrakotta-Armee entstand unter Chinas erstem Kaiser Qin Shi Huang und sollte sein Grab symbolisch schützen."
+        },
+        "ar": {
+          "question": "أي شعب قديم اشتهر بتماثيل المحاربين المصنوعة من الطين المحروق المكتشفة قرب شيآن؟",
+          "options": {
+            "A": "المصريون",
+            "B": "الرومان",
+            "C": "الصينيون",
+            "D": "اليونانيون"
+          },
+          "explanation": "أُنشئ جيش التيراكوتا في عهد أول إمبراطور للصين، تشين شي هوانغ، لحماية قبره رمزيًا."
+        },
+        "zh-CN": {
+          "question": "哪个古代民族以在西安附近发现的兵马俑闻名？",
+          "options": {
+            "A": "埃及人",
+            "B": "罗马人",
+            "C": "中国人",
+            "D": "希腊人"
+          },
+          "explanation": "兵马俑是在中国第一位皇帝秦始皇统治时期建造的，用来象征性地守护他的陵墓。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-015",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle technique artistique consiste à représenter une image en creusant une surface puis en l'imprimant ?",
+          "options": {
+            "A": "La gravure",
+            "B": "La fresque",
+            "C": "La mosaïque",
+            "D": "La céramique"
+          },
+          "explanation": "La gravure consiste à inciser ou creuser une surface pour produire une image qui peut ensuite être imprimée."
+        },
+        "en": {
+          "question": "Which artistic technique creates an image by cutting into a surface and then printing it?",
+          "options": {
+            "A": "Engraving",
+            "B": "Fresco",
+            "C": "Mosaic",
+            "D": "Ceramics"
+          },
+          "explanation": "Engraving involves cutting into a surface to create an image that can then be printed."
+        },
+        "es": {
+          "question": "¿Qué técnica artística consiste en grabar una superficie y después imprimir la imagen?",
+          "options": {
+            "A": "El grabado",
+            "B": "El fresco",
+            "C": "El mosaico",
+            "D": "La cerámica"
+          },
+          "explanation": "El grabado consiste en incidir una superficie para crear una imagen que después puede imprimirse."
+        },
+        "pt": {
+          "question": "Qual técnica artística consiste em entalhar uma superfície e depois imprimir a imagem?",
+          "options": {
+            "A": "Gravura",
+            "B": "Afresco",
+            "C": "Mosaico",
+            "D": "Cerâmica"
+          },
+          "explanation": "A gravura consiste em marcar uma superfície para criar uma imagem que depois pode ser impressa."
+        },
+        "ht": {
+          "question": "Ki teknik atistik ki konsiste nan grave yon sifas epi enprime imaj la apre sa?",
+          "options": {
+            "A": "Graviy",
+            "B": "Fresk",
+            "C": "Mozayik",
+            "D": "Seramik"
+          },
+          "explanation": "Graviy se yon teknik kote yo grave yon sifas pou kreye yon imaj yo ka enprime apre sa."
+        },
+        "de": {
+          "question": "Welche Kunsttechnik erzeugt ein Bild, indem eine Oberfläche eingeritzt und anschließend gedruckt wird?",
+          "options": {
+            "A": "Gravur",
+            "B": "Fresko",
+            "C": "Mosaik",
+            "D": "Keramik"
+          },
+          "explanation": "Bei einer Gravur wird eine Oberfläche bearbeitet, um ein Bild zu erzeugen, das anschließend gedruckt werden kann."
+        },
+        "ar": {
+          "question": "ما التقنية الفنية التي تقوم على حفر سطح ثم طباعة الصورة منه؟",
+          "options": {
+            "A": "الحفر",
+            "B": "الفريسكو",
+            "C": "الفسيفساء",
+            "D": "الخزف"
+          },
+          "explanation": "يقوم فن الحفر على نقش سطح لإنشاء صورة يمكن طباعتها لاحقًا."
+        },
+        "zh-CN": {
+          "question": "哪种艺术技法通过刻划表面再进行印刷来制作图像？",
+          "options": {
+            "A": "版画",
+            "B": "湿壁画",
+            "C": "马赛克",
+            "D": "陶艺"
+          },
+          "explanation": "版画通过在表面刻出图像，再利用该表面进行印刷。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-016",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel bâtiment romain antique est célèbre pour son immense coupole en béton non armé ?",
+          "options": {
+            "A": "Le Colisée",
+            "B": "Le Circus Maximus",
+            "C": "Les thermes de Caracalla",
+            "D": "Le Panthéon"
+          },
+          "explanation": "Le Panthéon de Rome possède une grande coupole en béton romain, célèbre pour son ouverture centrale appelée oculus."
+        },
+        "en": {
+          "question": "Which ancient Roman building is famous for its immense unreinforced concrete dome?",
+          "options": {
+            "A": "The Colosseum",
+            "B": "The Circus Maximus",
+            "C": "The Baths of Caracalla",
+            "D": "The Pantheon"
+          },
+          "explanation": "The Pantheon in Rome has a large Roman concrete dome, famous for its central opening called the oculus."
+        },
+        "es": {
+          "question": "¿Qué edificio romano antiguo es famoso por su enorme cúpula de hormigón sin armadura?",
+          "options": {
+            "A": "El Coliseo",
+            "B": "El Circo Máximo",
+            "C": "Las Termas de Caracalla",
+            "D": "El Panteón"
+          },
+          "explanation": "El Panteón de Roma posee una gran cúpula de hormigón romano, famosa por su abertura central llamada óculo."
+        },
+        "pt": {
+          "question": "Qual edifício romano antigo é famoso por sua enorme cúpula de concreto sem armadura?",
+          "options": {
+            "A": "O Coliseu",
+            "B": "O Circo Máximo",
+            "C": "As Termas de Caracala",
+            "D": "O Panteão"
+          },
+          "explanation": "O Panteão de Roma possui uma grande cúpula de concreto romano, famosa por sua abertura central chamada óculo."
+        },
+        "ht": {
+          "question": "Ki ansyen bilding women ki pi popilè pou gwo koupòl beton li a ki pa gen ranfòsman metal?",
+          "options": {
+            "A": "Kolize a",
+            "B": "Sirk Maksim nan",
+            "C": "Tèm Karakala yo",
+            "D": "Pantheon an"
+          },
+          "explanation": "Pantheon Wòm nan gen yon gwo koupòl an beton women, ki gen yon ouvèti wonn nan mitan yo rele oculus."
+        },
+        "de": {
+          "question": "Welches antike römische Gebäude ist für seine riesige Kuppel aus unbewehrtem Beton berühmt?",
+          "options": {
+            "A": "Das Kolosseum",
+            "B": "Der Circus Maximus",
+            "C": "Die Caracalla-Thermen",
+            "D": "Das Pantheon"
+          },
+          "explanation": "Das Pantheon in Rom besitzt eine große Kuppel aus römischem Beton mit einer zentralen Öffnung, dem Oculus."
+        },
+        "ar": {
+          "question": "أي مبنى روماني قديم يشتهر بقُبته الضخمة المصنوعة من الخرسانة غير المسلحة؟",
+          "options": {
+            "A": "الكولوسيوم",
+            "B": "سيرك ماكسيموس",
+            "C": "حمامات كاراكالا",
+            "D": "البانثيون"
+          },
+          "explanation": "يتميز البانثيون في روما بقبة كبيرة من الخرسانة الرومانية وبفتحة دائرية في مركزها تُسمى العين."
+        },
+        "zh-CN": {
+          "question": "哪座古罗马建筑以巨大的无钢筋混凝土穹顶闻名？",
+          "options": {
+            "A": "罗马斗兽场",
+            "B": "马克西穆斯竞技场",
+            "C": "卡拉卡拉浴场",
+            "D": "万神殿"
+          },
+          "explanation": "罗马万神殿拥有巨大的罗马混凝土穹顶，顶部中央有一个名为圆窗的开口。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-017",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel type de vase grec antique était souvent décoré de scènes mythologiques et de la vie quotidienne ?",
+          "options": {
+            "A": "Le vase en plastique",
+            "B": "Le vase en céramique",
+            "C": "Le vase en acier",
+            "D": "Le vase en béton"
+          },
+          "explanation": "Les potiers grecs décoraient leurs vases en céramique avec des scènes mythologiques, sportives et quotidiennes."
+        },
+        "en": {
+          "question": "Which type of ancient Greek vase was often decorated with mythological and everyday scenes?",
+          "options": {
+            "A": "Plastic vase",
+            "B": "Ceramic vase",
+            "C": "Steel vase",
+            "D": "Concrete vase"
+          },
+          "explanation": "Greek potters decorated ceramic vases with mythological, sporting and everyday scenes."
+        },
+        "es": {
+          "question": "¿Qué tipo de vaso griego antiguo se decoraba a menudo con escenas mitológicas y cotidianas?",
+          "options": {
+            "A": "Vaso de plástico",
+            "B": "Vaso de cerámica",
+            "C": "Vaso de acero",
+            "D": "Vaso de hormigón"
+          },
+          "explanation": "Los alfareros griegos decoraban los vasos de cerámica con escenas mitológicas, deportivas y de la vida diaria."
+        },
+        "pt": {
+          "question": "Que tipo de vaso grego antigo era frequentemente decorado com cenas mitológicas e cotidianas?",
+          "options": {
+            "A": "Vaso de plástico",
+            "B": "Vaso de cerâmica",
+            "C": "Vaso de aço",
+            "D": "Vaso de concreto"
+          },
+          "explanation": "Os ceramistas gregos decoravam vasos com cenas mitológicas, esportivas e do cotidiano."
+        },
+        "ht": {
+          "question": "Ki kalite vaz ansyen Grès yo te konn dekore ak sèn mitolojik ak sèn lavi chak jou?",
+          "options": {
+            "A": "Vaz plastik",
+            "B": "Vaz seramik",
+            "C": "Vaz asye",
+            "D": "Vaz beton"
+          },
+          "explanation": "Atizan grèk yo te dekore vaz seramik yo ak sèn mitoloji, espò ak lavi chak jou."
+        },
+        "de": {
+          "question": "Welche Art antiker griechischer Vase wurde oft mit mythologischen und alltäglichen Szenen verziert?",
+          "options": {
+            "A": "Kunststoffvase",
+            "B": "Keramikvase",
+            "C": "Stahlvase",
+            "D": "Betonvase"
+          },
+          "explanation": "Griechische Töpfer verzierten Keramikvasen mit mythologischen, sportlichen und alltäglichen Szenen."
+        },
+        "ar": {
+          "question": "أي نوع من المزهريات اليونانية القديمة كان يُزيّن غالبًا بمشاهد أسطورية ويومية؟",
+          "options": {
+            "A": "مزهرية بلاستيكية",
+            "B": "مزهرية خزفية",
+            "C": "مزهرية فولاذية",
+            "D": "مزهرية خرسانية"
+          },
+          "explanation": "زيّن الخزافون اليونانيون المزهريات الخزفية بمشاهد أسطورية ورياضية ومن الحياة اليومية."
+        },
+        "zh-CN": {
+          "question": "哪种古希腊花瓶常装饰有神话和日常生活场景？",
+          "options": {
+            "A": "塑料花瓶",
+            "B": "陶瓷花瓶",
+            "C": "钢制花瓶",
+            "D": "混凝土花瓶"
+          },
+          "explanation": "古希腊陶工常在陶瓶上绘制神话、体育和日常生活场景。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-018",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel peuple antique a construit les célèbres temples d'Angkor ?",
+          "options": {
+            "A": "Les Romains",
+            "B": "Les Grecs",
+            "C": "Les Khmers",
+            "D": "Les Égyptiens"
+          },
+          "explanation": "Les temples d'Angkor ont été construits par les souverains de l'Empire khmer, dans l'actuel Cambodge."
+        },
+        "en": {
+          "question": "Which ancient people built the famous temples of Angkor?",
+          "options": {
+            "A": "The Romans",
+            "B": "The Greeks",
+            "C": "The Khmer",
+            "D": "The Egyptians"
+          },
+          "explanation": "The temples of Angkor were built by rulers of the Khmer Empire in present-day Cambodia."
+        },
+        "es": {
+          "question": "¿Qué pueblo antiguo construyó los famosos templos de Angkor?",
+          "options": {
+            "A": "Los romanos",
+            "B": "Los griegos",
+            "C": "Los jemeres",
+            "D": "Los egipcios"
+          },
+          "explanation": "Los templos de Angkor fueron construidos por los gobernantes del Imperio jemer, en la actual Camboya."
+        },
+        "pt": {
+          "question": "Qual povo antigo construiu os famosos templos de Angkor?",
+          "options": {
+            "A": "Os romanos",
+            "B": "Os gregos",
+            "C": "Os khmers",
+            "D": "Os egípcios"
+          },
+          "explanation": "Os templos de Angkor foram construídos pelos governantes do Império Khmer, no atual Camboja."
+        },
+        "ht": {
+          "question": "Ki pèp nan tan lontan ki te bati tanp Angkor yo ki pi popilè?",
+          "options": {
+            "A": "Women yo",
+            "B": "Grèk yo",
+            "C": "Khmer yo",
+            "D": "Ejipsyen yo"
+          },
+          "explanation": "Dirijan Anpi Khmer la te bati tanp Angkor yo, nan peyi Kanbòdj jodi a."
+        },
+        "de": {
+          "question": "Welches antike Volk errichtete die berühmten Tempel von Angkor?",
+          "options": {
+            "A": "Die Römer",
+            "B": "Die Griechen",
+            "C": "Die Khmer",
+            "D": "Die Ägypter"
+          },
+          "explanation": "Die Tempel von Angkor wurden von Herrschern des Khmer-Reiches im heutigen Kambodscha erbaut."
+        },
+        "ar": {
+          "question": "أي شعب قديم بنى معابد أنغكور الشهيرة؟",
+          "options": {
+            "A": "الرومان",
+            "B": "اليونانيون",
+            "C": "الخمير",
+            "D": "المصريون"
+          },
+          "explanation": "بنى حكام إمبراطورية الخمير معابد أنغكور في كمبوديا الحالية."
+        },
+        "zh-CN": {
+          "question": "哪个古代民族建造了著名的吴哥寺庙群？",
+          "options": {
+            "A": "罗马人",
+            "B": "希腊人",
+            "C": "高棉人",
+            "D": "埃及人"
+          },
+          "explanation": "吴哥寺庙群由高棉帝国的统治者建造，位于今天的柬埔寨。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-019",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel était l'un des principaux rôles des statues dans les temples de l'Égypte antique ?",
+          "options": {
+            "A": "Représenter les dieux ou les souverains",
+            "B": "Servir de panneaux publicitaires",
+            "C": "Indiquer les horaires des marchés",
+            "D": "Décorer des véhicules"
+          },
+          "explanation": "Les statues égyptiennes représentaient souvent des divinités, des pharaons ou des personnes importantes dans un contexte religieux ou funéraire."
+        },
+        "en": {
+          "question": "What was one of the main roles of statues in ancient Egyptian temples?",
+          "options": {
+            "A": "To represent gods or rulers",
+            "B": "To serve as advertising signs",
+            "C": "To display market schedules",
+            "D": "To decorate vehicles"
+          },
+          "explanation": "Egyptian statues often represented deities, pharaohs or important people in religious or funerary settings."
+        },
+        "es": {
+          "question": "¿Cuál era una de las principales funciones de las estatuas en los templos del antiguo Egipto?",
+          "options": {
+            "A": "Representar a dioses o gobernantes",
+            "B": "Servir como anuncios publicitarios",
+            "C": "Indicar horarios de mercados",
+            "D": "Decorar vehículos"
+          },
+          "explanation": "Las estatuas egipcias representaban a menudo divinidades, faraones o personas importantes en contextos religiosos o funerarios."
+        },
+        "pt": {
+          "question": "Qual era uma das principais funções das estátuas nos templos do Egito antigo?",
+          "options": {
+            "A": "Representar deuses ou governantes",
+            "B": "Servir como anúncios publicitários",
+            "C": "Indicar horários dos mercados",
+            "D": "Decorar veículos"
+          },
+          "explanation": "As estátuas egípcias frequentemente representavam divindades, faraós ou pessoas importantes em contextos religiosos ou funerários."
+        },
+        "ht": {
+          "question": "Ki youn nan prensipal fonksyon estati yo te genyen nan tanp ansyen Ejip yo?",
+          "options": {
+            "A": "Reprezante dye oswa chèf",
+            "B": "Sèvi kòm piblisite",
+            "C": "Montre lè mache yo ouvri",
+            "D": "Dekore machin"
+          },
+          "explanation": "Estati ejipsyen yo te souvan reprezante dye, farawon oswa moun enpòtan nan kontèks relijye ak antèman."
+        },
+        "de": {
+          "question": "Welche wichtige Aufgabe hatten Statuen in Tempeln des alten Ägypten?",
+          "options": {
+            "A": "Götter oder Herrscher darzustellen",
+            "B": "Als Werbeschilder zu dienen",
+            "C": "Marktzeiten anzuzeigen",
+            "D": "Fahrzeuge zu schmücken"
+          },
+          "explanation": "Ägyptische Statuen stellten häufig Gottheiten, Pharaonen oder bedeutende Personen in religiösen oder funerären Zusammenhängen dar."
+        },
+        "ar": {
+          "question": "ما إحدى الوظائف الرئيسية للتماثيل في معابد مصر القديمة؟",
+          "options": {
+            "A": "تمثيل الآلهة أو الحكام",
+            "B": "استخدامها كلوحات إعلانية",
+            "C": "عرض مواعيد الأسواق",
+            "D": "تزيين المركبات"
+          },
+          "explanation": "كانت التماثيل المصرية تمثل غالبًا الآلهة أو الفراعنة أو شخصيات مهمة في سياقات دينية أو جنائزية."
+        },
+        "zh-CN": {
+          "question": "古埃及神庙中的雕像有哪些主要用途之一？",
+          "options": {
+            "A": "表现神祇或统治者",
+            "B": "作为广告牌",
+            "C": "显示市场营业时间",
+            "D": "装饰车辆"
+          },
+          "explanation": "古埃及雕像常表现神祇、法老或在宗教和丧葬场合中具有重要地位的人物。"
+        }
+      }
+    },
+    {
+      "id": "ART-007-020",
+      "categoryId": "arts",
+      "seriesId": "ART-007",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel style artistique antique est connu pour ses figures humaines idéalisées et ses proportions harmonieuses ?",
+          "options": {
+            "A": "L'art gothique",
+            "B": "L'art baroque",
+            "C": "L'art futuriste",
+            "D": "La sculpture grecque classique"
+          },
+          "explanation": "La sculpture grecque classique recherchait souvent l'équilibre, l'harmonie des proportions et une représentation idéalisée du corps humain."
+        },
+        "en": {
+          "question": "Which ancient artistic style is known for idealized human figures and harmonious proportions?",
+          "options": {
+            "A": "Gothic art",
+            "B": "Baroque art",
+            "C": "Futurist art",
+            "D": "Classical Greek sculpture"
+          },
+          "explanation": "Classical Greek sculpture often sought balance, harmonious proportions and an idealized representation of the human body."
+        },
+        "es": {
+          "question": "¿Qué estilo artístico antiguo es conocido por sus figuras humanas idealizadas y proporciones armoniosas?",
+          "options": {
+            "A": "El arte gótico",
+            "B": "El arte barroco",
+            "C": "El arte futurista",
+            "D": "La escultura griega clásica"
+          },
+          "explanation": "La escultura griega clásica buscaba el equilibrio, la armonía de las proporciones y una representación idealizada del cuerpo humano."
+        },
+        "pt": {
+          "question": "Qual estilo artístico antigo é conhecido por figuras humanas idealizadas e proporções harmoniosas?",
+          "options": {
+            "A": "Arte gótica",
+            "B": "Arte barroca",
+            "C": "Arte futurista",
+            "D": "Escultura grega clássica"
+          },
+          "explanation": "A escultura grega clássica buscava equilíbrio, harmonia das proporções e uma representação idealizada do corpo humano."
+        },
+        "ht": {
+          "question": "Ki estil atistik nan tan lontan ki te konnen pou figi moun ideyalize ak pwopòsyon ki byen ekilibre?",
+          "options": {
+            "A": "Atizay gotik",
+            "B": "Atizay barok",
+            "C": "Atizay fitiwis",
+            "D": "Eskilti klasik grèk"
+          },
+          "explanation": "Eskilti klasik grèk la te chèche ekilib, bon pwopòsyon ak yon reprezantasyon ideyal kò moun."
+        },
+        "de": {
+          "question": "Welcher antike Kunststil ist für idealisierte menschliche Figuren und harmonische Proportionen bekannt?",
+          "options": {
+            "A": "Gotische Kunst",
+            "B": "Barockkunst",
+            "C": "Futuristische Kunst",
+            "D": "Klassische griechische Bildhauerei"
+          },
+          "explanation": "Die klassische griechische Bildhauerei strebte häufig nach Gleichgewicht, harmonischen Proportionen und einer idealisierten Darstellung des menschlichen Körpers."
+        },
+        "ar": {
+          "question": "أي أسلوب فني قديم اشتهر بالأشكال البشرية المثالية والنسب المتناسقة؟",
+          "options": {
+            "A": "الفن القوطي",
+            "B": "الفن الباروكي",
+            "C": "الفن المستقبلي",
+            "D": "النحت اليوناني الكلاسيكي"
+          },
+          "explanation": "سعى النحت اليوناني الكلاسيكي غالبًا إلى التوازن وتناسق النسب والتصوير المثالي لجسم الإنسان."
+        },
+        "zh-CN": {
+          "question": "哪种古代艺术风格以理想化的人物形象和协调的比例闻名？",
+          "options": {
+            "A": "哥特艺术",
+            "B": "巴洛克艺术",
+            "C": "未来主义艺术",
+            "D": "古典希腊雕塑"
+          },
+          "explanation": "古典希腊雕塑常追求平衡、比例协调，以及对人体的理想化表现。"
+        }
+      }
+    }
+  ]
+}

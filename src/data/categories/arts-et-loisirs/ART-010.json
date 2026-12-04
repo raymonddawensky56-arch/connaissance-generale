@@ -1,0 +1,1766 @@
+{
+  "seriesId": "ART-010",
+  "categoryId": "arts",
+  "questions": [
+    {
+      "id": "ART-010-001",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel domaine artistique consiste à décorer des objets utiles comme les meubles, les tissus et la vaisselle ?",
+          "options": {
+            "A": "La musique",
+            "B": "Les arts décoratifs",
+            "C": "La danse",
+            "D": "La littérature"
+          },
+          "explanation": "Les arts décoratifs associent esthétique et fonctionnalité dans la création ou l'embellissement d'objets du quotidien."
+        },
+        "en": {
+          "question": "Which artistic field involves decorating useful objects such as furniture, fabrics and tableware?",
+          "options": {
+            "A": "Music",
+            "B": "Decorative arts",
+            "C": "Dance",
+            "D": "Literature"
+          },
+          "explanation": "Decorative arts combine beauty and usefulness in the creation or decoration of everyday objects."
+        },
+        "es": {
+          "question": "¿Qué campo artístico consiste en decorar objetos útiles como muebles, telas y vajillas?",
+          "options": {
+            "A": "La música",
+            "B": "Las artes decorativas",
+            "C": "La danza",
+            "D": "La literatura"
+          },
+          "explanation": "Las artes decorativas combinan estética y funcionalidad en la creación o decoración de objetos cotidianos."
+        },
+        "pt": {
+          "question": "Qual campo artístico consiste em decorar objetos úteis como móveis, tecidos e louças?",
+          "options": {
+            "A": "A música",
+            "B": "As artes decorativas",
+            "C": "A dança",
+            "D": "A literatura"
+          },
+          "explanation": "As artes decorativas combinam beleza e funcionalidade na criação ou decoração de objetos do cotidiano."
+        },
+        "ht": {
+          "question": "Ki domèn atistik ki konsiste nan dekore objè itil tankou mèb, twal ak veso?",
+          "options": {
+            "A": "Mizik",
+            "B": "Atizay dekoratif",
+            "C": "Dans",
+            "D": "Literati"
+          },
+          "explanation": "Atizay dekoratif mete bote ak itilite ansanm nan kreyasyon oswa dekorasyon objè moun itilize chak jou."
+        },
+        "de": {
+          "question": "Welcher Kunstbereich beschäftigt sich mit der Verzierung nützlicher Gegenstände wie Möbeln, Stoffen und Geschirr?",
+          "options": {
+            "A": "Musik",
+            "B": "Dekorative Kunst",
+            "C": "Tanz",
+            "D": "Literatur"
+          },
+          "explanation": "Dekorative Kunst verbindet Ästhetik und Funktionalität bei der Gestaltung oder Verzierung von Alltagsgegenständen."
+        },
+        "ar": {
+          "question": "أي مجال فني يهتم بتزيين الأشياء المفيدة مثل الأثاث والأقمشة وأواني الطعام؟",
+          "options": {
+            "A": "الموسيقى",
+            "B": "الفنون الزخرفية",
+            "C": "الرقص",
+            "D": "الأدب"
+          },
+          "explanation": "تجمع الفنون الزخرفية بين الجمال والوظيفة في تصميم الأشياء اليومية أو تزيينها."
+        },
+        "zh-CN": {
+          "question": "哪个艺术领域涉及装饰家具、织物和餐具等实用物品？",
+          "options": {
+            "A": "音乐",
+            "B": "装饰艺术",
+            "C": "舞蹈",
+            "D": "文学"
+          },
+          "explanation": "装饰艺术将美观与实用结合起来，用于设计或装饰日常用品。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-002",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle matière est principalement utilisée pour fabriquer la porcelaine traditionnelle ?",
+          "options": {
+            "A": "Le bois",
+            "B": "Le cuir",
+            "C": "Le verre",
+            "D": "Le kaolin"
+          },
+          "explanation": "Le kaolin est une argile blanche essentielle à la fabrication de nombreuses porcelaines traditionnelles."
+        },
+        "en": {
+          "question": "Which material is mainly used to make traditional porcelain?",
+          "options": {
+            "A": "Wood",
+            "B": "Leather",
+            "C": "Glass",
+            "D": "Kaolin"
+          },
+          "explanation": "Kaolin is a white clay essential to the production of many traditional porcelains."
+        },
+        "es": {
+          "question": "¿Qué material se utiliza principalmente para fabricar porcelana tradicional?",
+          "options": {
+            "A": "Madera",
+            "B": "Cuero",
+            "C": "Vidrio",
+            "D": "Caolín"
+          },
+          "explanation": "El caolín es una arcilla blanca esencial para fabricar muchas porcelanas tradicionales."
+        },
+        "pt": {
+          "question": "Qual material é utilizado principalmente para fabricar porcelana tradicional?",
+          "options": {
+            "A": "Madeira",
+            "B": "Couro",
+            "C": "Vidro",
+            "D": "Caulim"
+          },
+          "explanation": "O caulim é uma argila branca essencial para a fabricação de muitas porcelanas tradicionais."
+        },
+        "ht": {
+          "question": "Ki materyèl yo itilize sitou pou fabrike porselèn tradisyonèl?",
+          "options": {
+            "A": "Bwa",
+            "B": "Kwi",
+            "C": "Vè",
+            "D": "Kaolin"
+          },
+          "explanation": "Kaolin se yon ajil blan ki enpòtan anpil pou fabrike anpil kalite porselèn tradisyonèl."
+        },
+        "de": {
+          "question": "Welcher Rohstoff wird hauptsächlich zur Herstellung traditionellen Porzellans verwendet?",
+          "options": {
+            "A": "Holz",
+            "B": "Leder",
+            "C": "Glas",
+            "D": "Kaolin"
+          },
+          "explanation": "Kaolin ist ein weißer Ton, der für die Herstellung vieler traditioneller Porzellanarten wichtig ist."
+        },
+        "ar": {
+          "question": "ما المادة المستخدمة أساسًا في صناعة الخزف الصيني التقليدي؟",
+          "options": {
+            "A": "الخشب",
+            "B": "الجلد",
+            "C": "الزجاج",
+            "D": "الكاولين"
+          },
+          "explanation": "الكاولين طين أبيض أساسي في صناعة أنواع كثيرة من الخزف الصيني التقليدي."
+        },
+        "zh-CN": {
+          "question": "传统瓷器制造主要使用哪种材料？",
+          "options": {
+            "A": "木材",
+            "B": "皮革",
+            "C": "玻璃",
+            "D": "高岭土"
+          },
+          "explanation": "高岭土是一种白色黏土，是许多传统瓷器制造的重要原料。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-003",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est particulièrement célèbre pour sa porcelaine de tradition ancienne, notamment celle de Jingdezhen ?",
+          "options": {
+            "A": "La Chine",
+            "B": "Le Brésil",
+            "C": "Le Canada",
+            "D": "La Norvège"
+          },
+          "explanation": "Jingdezhen, en Chine, est réputée depuis des siècles pour sa production de porcelaine."
+        },
+        "en": {
+          "question": "Which country is especially famous for its long porcelain tradition, particularly that of Jingdezhen?",
+          "options": {
+            "A": "China",
+            "B": "Brazil",
+            "C": "Canada",
+            "D": "Norway"
+          },
+          "explanation": "Jingdezhen in China has been renowned for porcelain production for centuries."
+        },
+        "es": {
+          "question": "¿Qué país es especialmente famoso por su antigua tradición de porcelana, en particular la de Jingdezhen?",
+          "options": {
+            "A": "China",
+            "B": "Brasil",
+            "C": "Canadá",
+            "D": "Noruega"
+          },
+          "explanation": "Jingdezhen, en China, es conocida desde hace siglos por su producción de porcelana."
+        },
+        "pt": {
+          "question": "Qual país é especialmente famoso por sua antiga tradição de porcelana, especialmente a de Jingdezhen?",
+          "options": {
+            "A": "China",
+            "B": "Brasil",
+            "C": "Canadá",
+            "D": "Noruega"
+          },
+          "explanation": "Jingdezhen, na China, é conhecida há séculos por sua produção de porcelana."
+        },
+        "ht": {
+          "question": "Ki peyi ki patikilyèman popilè pou tradisyon porselèn li depi lontan, sitou sa Jingdezhen lan?",
+          "options": {
+            "A": "Lachin",
+            "B": "Brezil",
+            "C": "Kanada",
+            "D": "Nòvèj"
+          },
+          "explanation": "Jingdezhen nan peyi Lachin gen anpil repitasyon depi plizyè syèk pou fabrikasyon porselèn."
+        },
+        "de": {
+          "question": "Welches Land ist besonders für seine lange Porzellantradition bekannt, insbesondere für die von Jingdezhen?",
+          "options": {
+            "A": "China",
+            "B": "Brasilien",
+            "C": "Kanada",
+            "D": "Norwegen"
+          },
+          "explanation": "Jingdezhen in China ist seit Jahrhunderten für seine Porzellanherstellung bekannt."
+        },
+        "ar": {
+          "question": "أي دولة تشتهر بشكل خاص بتقاليدها القديمة في صناعة الخزف، ولا سيما خزف جينغدتشن؟",
+          "options": {
+            "A": "الصين",
+            "B": "البرازيل",
+            "C": "كندا",
+            "D": "النرويج"
+          },
+          "explanation": "تشتهر مدينة جينغدتشن في الصين بصناعة الخزف منذ قرون."
+        },
+        "zh-CN": {
+          "question": "哪个国家以悠久的瓷器传统而闻名，尤其是景德镇的瓷器？",
+          "options": {
+            "A": "中国",
+            "B": "巴西",
+            "C": "加拿大",
+            "D": "挪威"
+          },
+          "explanation": "中国景德镇数百年来一直以瓷器制造闻名。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-004",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on l'art de fabriquer des objets en argile en les façonnant puis en les cuisant ?",
+          "options": {
+            "A": "La gravure",
+            "B": "La broderie",
+            "C": "La poterie",
+            "D": "La calligraphie"
+          },
+          "explanation": "La poterie consiste à façonner l'argile pour créer des objets, puis à les cuire afin de les durcir."
+        },
+        "en": {
+          "question": "What is the craft of shaping clay objects and then firing them called?",
+          "options": {
+            "A": "Engraving",
+            "B": "Embroidery",
+            "C": "Pottery",
+            "D": "Calligraphy"
+          },
+          "explanation": "Pottery involves shaping clay into objects and firing them to make them hard."
+        },
+        "es": {
+          "question": "¿Cómo se llama el arte de moldear objetos de arcilla y después cocerlos?",
+          "options": {
+            "A": "Grabado",
+            "B": "Bordado",
+            "C": "Alfarería",
+            "D": "Caligrafía"
+          },
+          "explanation": "La alfarería consiste en moldear arcilla para crear objetos y después cocerlos para endurecerlos."
+        },
+        "pt": {
+          "question": "Como se chama a arte de moldar objetos de argila e depois levá-los ao forno?",
+          "options": {
+            "A": "Gravura",
+            "B": "Bordado",
+            "C": "Olaria",
+            "D": "Caligrafia"
+          },
+          "explanation": "A olaria consiste em moldar a argila para criar objetos e depois queimá-los para endurecê-los."
+        },
+        "ht": {
+          "question": "Ki non yo bay atizay pou bay ajil fòm epi kwit li pou fè objè?",
+          "options": {
+            "A": "Gravur",
+            "B": "Broderi",
+            "C": "Potri",
+            "D": "Kaligrafi"
+          },
+          "explanation": "Potri se travay kote yo bay ajil fòm pou kreye objè, epi yo kwit yo pou yo vin di."
+        },
+        "de": {
+          "question": "Wie nennt man das Handwerk, bei dem Ton geformt und anschließend gebrannt wird?",
+          "options": {
+            "A": "Gravur",
+            "B": "Stickerei",
+            "C": "Töpferei",
+            "D": "Kalligrafie"
+          },
+          "explanation": "Bei der Töpferei wird Ton geformt, um Gegenstände herzustellen, die anschließend gebrannt und dadurch gehärtet werden."
+        },
+        "ar": {
+          "question": "ماذا يسمى فن تشكيل الطين لصنع الأشياء ثم حرقها في الفرن؟",
+          "options": {
+            "A": "الحفر",
+            "B": "التطريز",
+            "C": "صناعة الفخار",
+            "D": "الخط"
+          },
+          "explanation": "تتضمن صناعة الفخار تشكيل الطين لصنع الأشياء ثم حرقها لتصبح صلبة."
+        },
+        "zh-CN": {
+          "question": "将黏土塑造成器物并经过烧制的工艺叫什么？",
+          "options": {
+            "A": "雕版",
+            "B": "刺绣",
+            "C": "制陶",
+            "D": "书法"
+          },
+          "explanation": "制陶是将黏土塑造成器物，再通过烧制使其变硬的工艺。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-005",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel artisanat consiste à décorer un tissu en y ajoutant des motifs avec du fil et une aiguille ?",
+          "options": {
+            "A": "La poterie",
+            "B": "La broderie",
+            "C": "La verrerie",
+            "D": "La marqueterie"
+          },
+          "explanation": "La broderie consiste à créer des motifs décoratifs sur un tissu à l'aide d'un fil et d'une aiguille."
+        },
+        "en": {
+          "question": "Which craft decorates fabric by adding patterns with thread and a needle?",
+          "options": {
+            "A": "Pottery",
+            "B": "Embroidery",
+            "C": "Glassmaking",
+            "D": "Marquetry"
+          },
+          "explanation": "Embroidery creates decorative patterns on fabric using a needle and thread."
+        },
+        "es": {
+          "question": "¿Qué artesanía consiste en decorar una tela añadiendo motivos con hilo y aguja?",
+          "options": {
+            "A": "Alfarería",
+            "B": "Bordado",
+            "C": "Vidriería",
+            "D": "Marquetería"
+          },
+          "explanation": "El bordado crea motivos decorativos sobre una tela utilizando hilo y aguja."
+        },
+        "pt": {
+          "question": "Qual artesanato consiste em decorar um tecido acrescentando desenhos com linha e agulha?",
+          "options": {
+            "A": "Olaria",
+            "B": "Bordado",
+            "C": "Vidraçaria",
+            "D": "Marchetaria"
+          },
+          "explanation": "O bordado cria desenhos decorativos em tecidos usando linha e agulha."
+        },
+        "ht": {
+          "question": "Ki kalite atizana ki dekore twal lè yo sèvi ak fil ak zegwi pou fè desen?",
+          "options": {
+            "A": "Potri",
+            "B": "Broderi",
+            "C": "Travay vè",
+            "D": "Marquetri"
+          },
+          "explanation": "Broderi se yon teknik ki sèvi ak fil ak zegwi pou fè desen dekoratif sou twal."
+        },
+        "de": {
+          "question": "Welches Handwerk verziert Stoffe mit Mustern aus Faden und Nadel?",
+          "options": {
+            "A": "Töpferei",
+            "B": "Stickerei",
+            "C": "Glasherstellung",
+            "D": "Intarsienarbeit"
+          },
+          "explanation": "Bei der Stickerei werden mit Nadel und Faden dekorative Muster auf Stoff geschaffen."
+        },
+        "ar": {
+          "question": "أي حرفة تزيّن الأقمشة بإضافة نقوش باستخدام الخيط والإبرة؟",
+          "options": {
+            "A": "صناعة الفخار",
+            "B": "التطريز",
+            "C": "صناعة الزجاج",
+            "D": "التطعيم الخشبي"
+          },
+          "explanation": "يُنشئ التطريز نقوشًا زخرفية على القماش باستخدام الإبرة والخيط."
+        },
+        "zh-CN": {
+          "question": "哪种手工艺使用针和线在织物上制作装饰图案？",
+          "options": {
+            "A": "制陶",
+            "B": "刺绣",
+            "C": "玻璃制作",
+            "D": "镶嵌工艺"
+          },
+          "explanation": "刺绣是使用针线在织物上制作装饰图案的工艺。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-006",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel matériau est obtenu en chauffant du sable siliceux avec d'autres composants à très haute température ?",
+          "options": {
+            "A": "Le papier",
+            "B": "Le bois",
+            "C": "Le coton",
+            "D": "Le verre"
+          },
+          "explanation": "Le verre est généralement fabriqué à partir de sable riche en silice, fondu à très haute température avec d'autres ingrédients."
+        },
+        "en": {
+          "question": "Which material is made by heating silica sand with other ingredients at very high temperatures?",
+          "options": {
+            "A": "Paper",
+            "B": "Wood",
+            "C": "Cotton",
+            "D": "Glass"
+          },
+          "explanation": "Glass is generally made from silica-rich sand melted at very high temperatures with other ingredients."
+        },
+        "es": {
+          "question": "¿Qué material se obtiene al calentar arena silícea con otros componentes a temperaturas muy altas?",
+          "options": {
+            "A": "Papel",
+            "B": "Madera",
+            "C": "Algodón",
+            "D": "Vidrio"
+          },
+          "explanation": "El vidrio se fabrica generalmente fundiendo arena rica en sílice a temperaturas muy altas junto con otros ingredientes."
+        },
+        "pt": {
+          "question": "Qual material é obtido ao aquecer areia rica em sílica com outros componentes em temperaturas muito altas?",
+          "options": {
+            "A": "Papel",
+            "B": "Madeira",
+            "C": "Algodão",
+            "D": "Vidro"
+          },
+          "explanation": "O vidro geralmente é produzido pela fusão de areia rica em sílica em temperaturas muito altas, junto com outros ingredientes."
+        },
+        "ht": {
+          "question": "Ki materyèl yo jwenn lè yo chofe sab ki gen anpil silis ansanm ak lòt eleman nan tanperati ki wo anpil?",
+          "options": {
+            "A": "Papye",
+            "B": "Bwa",
+            "C": "Koton",
+            "D": "Vè"
+          },
+          "explanation": "An jeneral, yo fabrike vè lè yo fonn sab ki gen anpil silis nan tanperati ki wo anpil, ansanm ak lòt engredyan."
+        },
+        "de": {
+          "question": "Welches Material entsteht, wenn Quarzsand mit anderen Bestandteilen bei sehr hohen Temperaturen erhitzt wird?",
+          "options": {
+            "A": "Papier",
+            "B": "Holz",
+            "C": "Baumwolle",
+            "D": "Glas"
+          },
+          "explanation": "Glas wird meist hergestellt, indem silikatreicher Sand mit weiteren Zutaten bei sehr hohen Temperaturen geschmolzen wird."
+        },
+        "ar": {
+          "question": "أي مادة تُصنع بتسخين الرمل الغني بالسيليكا مع مكونات أخرى في درجات حرارة عالية جدًا؟",
+          "options": {
+            "A": "الورق",
+            "B": "الخشب",
+            "C": "القطن",
+            "D": "الزجاج"
+          },
+          "explanation": "يُصنع الزجاج عادةً بصهر الرمل الغني بالسيليكا مع مكونات أخرى في درجات حرارة مرتفعة جدًا."
+        },
+        "zh-CN": {
+          "question": "将富含二氧化硅的沙子与其他成分在高温下加热，可以制成什么材料？",
+          "options": {
+            "A": "纸",
+            "B": "木材",
+            "C": "棉花",
+            "D": "玻璃"
+          },
+          "explanation": "玻璃通常由富含二氧化硅的沙子与其他原料在高温下熔化制成。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-007",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on la technique qui consiste à assembler de petits morceaux de bois de différentes couleurs pour décorer un meuble ?",
+          "options": {
+            "A": "La marqueterie",
+            "B": "La poterie",
+            "C": "La broderie",
+            "D": "La céramique"
+          },
+          "explanation": "La marqueterie consiste à assembler des morceaux de matériaux, souvent du bois, pour former des motifs décoratifs."
+        },
+        "en": {
+          "question": "What is the technique of assembling small pieces of different-colored wood to decorate furniture called?",
+          "options": {
+            "A": "Marquetry",
+            "B": "Pottery",
+            "C": "Embroidery",
+            "D": "Ceramics"
+          },
+          "explanation": "Marquetry involves assembling pieces of materials, often wood, to create decorative patterns."
+        },
+        "es": {
+          "question": "¿Cómo se llama la técnica de ensamblar pequeños trozos de madera de distintos colores para decorar un mueble?",
+          "options": {
+            "A": "Marquetería",
+            "B": "Alfarería",
+            "C": "Bordado",
+            "D": "Cerámica"
+          },
+          "explanation": "La marquetería consiste en ensamblar piezas de distintos materiales, a menudo madera, para formar motivos decorativos."
+        },
+        "pt": {
+          "question": "Como se chama a técnica de juntar pequenos pedaços de madeira de diferentes cores para decorar um móvel?",
+          "options": {
+            "A": "Marchetaria",
+            "B": "Olaria",
+            "C": "Bordado",
+            "D": "Cerâmica"
+          },
+          "explanation": "A marchetaria consiste em unir peças de materiais, muitas vezes madeira, para formar padrões decorativos."
+        },
+        "ht": {
+          "question": "Ki non teknik kote yo rasanble ti moso bwa ki gen diferan koulè pou dekore yon mèb?",
+          "options": {
+            "A": "Marquetri",
+            "B": "Potri",
+            "C": "Broderi",
+            "D": "Seramik"
+          },
+          "explanation": "Marquetri se yon teknik kote yo rasanble ti moso materyèl, souvan bwa, pou fòme desen dekoratif."
+        },
+        "de": {
+          "question": "Wie heißt die Technik, bei der kleine Holzstücke unterschiedlicher Farben zur Verzierung eines Möbelstücks zusammengesetzt werden?",
+          "options": {
+            "A": "Intarsienarbeit",
+            "B": "Töpferei",
+            "C": "Stickerei",
+            "D": "Keramik"
+          },
+          "explanation": "Bei der Intarsienarbeit werden kleine Materialstücke, häufig Holz, zu dekorativen Mustern zusammengesetzt."
+        },
+        "ar": {
+          "question": "ماذا تسمى تقنية تجميع قطع صغيرة من الخشب بألوان مختلفة لتزيين قطعة أثاث؟",
+          "options": {
+            "A": "التطعيم الخشبي",
+            "B": "صناعة الفخار",
+            "C": "التطريز",
+            "D": "الخزف"
+          },
+          "explanation": "يقوم فن التطعيم الخشبي على تجميع قطع من المواد، غالبًا الخشب، لتشكيل زخارف."
+        },
+        "zh-CN": {
+          "question": "将不同颜色的小木片拼接起来装饰家具的工艺叫什么？",
+          "options": {
+            "A": "木镶嵌工艺",
+            "B": "制陶",
+            "C": "刺绣",
+            "D": "陶瓷工艺"
+          },
+          "explanation": "木镶嵌工艺是将不同材料的小片，通常是木片，组合成装饰图案。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-008",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel objet est principalement conçu pour mesurer le temps tout en pouvant être une œuvre décorative ?",
+          "options": {
+            "A": "Un vase",
+            "B": "Un tapis",
+            "C": "Une horloge",
+            "D": "Une assiette"
+          },
+          "explanation": "Une horloge indique l'heure et peut aussi être conçue comme un objet décoratif dans un intérieur."
+        },
+        "en": {
+          "question": "Which object is mainly designed to measure time while also serving as a decorative artwork?",
+          "options": {
+            "A": "A vase",
+            "B": "A carpet",
+            "C": "A clock",
+            "D": "A plate"
+          },
+          "explanation": "A clock tells the time and can also be designed as a decorative object in an interior."
+        },
+        "es": {
+          "question": "¿Qué objeto está diseñado principalmente para medir el tiempo y también puede ser decorativo?",
+          "options": {
+            "A": "Un jarrón",
+            "B": "Una alfombra",
+            "C": "Un reloj",
+            "D": "Un plato"
+          },
+          "explanation": "Un reloj indica la hora y también puede diseñarse como un objeto decorativo para un interior."
+        },
+        "pt": {
+          "question": "Qual objeto é projetado principalmente para medir o tempo e também pode ser decorativo?",
+          "options": {
+            "A": "Um vaso",
+            "B": "Um tapete",
+            "C": "Um relógio",
+            "D": "Um prato"
+          },
+          "explanation": "Um relógio indica as horas e também pode ser concebido como objeto decorativo para um ambiente."
+        },
+        "ht": {
+          "question": "Ki objè ki fèt sitou pou mezire tan, men ki ka sèvi kòm dekorasyon tou?",
+          "options": {
+            "A": "Yon vaz",
+            "B": "Yon tapi",
+            "C": "Yon revèy",
+            "D": "Yon asyèt"
+          },
+          "explanation": "Yon revèy montre lè a epi li ka fèt tou kòm yon objè dekoratif nan yon kay."
+        },
+        "de": {
+          "question": "Welcher Gegenstand dient hauptsächlich zur Zeitmessung und kann zugleich ein Dekorationsobjekt sein?",
+          "options": {
+            "A": "Eine Vase",
+            "B": "Ein Teppich",
+            "C": "Eine Uhr",
+            "D": "Ein Teller"
+          },
+          "explanation": "Eine Uhr zeigt die Zeit an und kann zugleich als dekoratives Objekt in einem Raum gestaltet sein."
+        },
+        "ar": {
+          "question": "أي شيء صُمم أساسًا لقياس الوقت ويمكن أن يكون أيضًا قطعة زخرفية؟",
+          "options": {
+            "A": "مزهرية",
+            "B": "سجادة",
+            "C": "ساعة",
+            "D": "طبق"
+          },
+          "explanation": "تعرض الساعة الوقت ويمكن تصميمها أيضًا لتكون قطعة زخرفية في المنزل."
+        },
+        "zh-CN": {
+          "question": "哪种物品主要用于计时，同时也可以成为装饰艺术品？",
+          "options": {
+            "A": "花瓶",
+            "B": "地毯",
+            "C": "时钟",
+            "D": "盘子"
+          },
+          "explanation": "时钟用于显示时间，也可以设计成室内装饰物品。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-009",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel art consiste à créer des motifs décoratifs en assemblant de petits morceaux de verre ou de pierre ?",
+          "options": {
+            "A": "La calligraphie",
+            "B": "La mosaïque",
+            "C": "La poterie",
+            "D": "La sculpture sur bois"
+          },
+          "explanation": "La mosaïque est une technique qui assemble de petits éléments, appelés tesselles, pour former une image ou un motif."
+        },
+        "en": {
+          "question": "Which art creates decorative patterns by assembling small pieces of glass or stone?",
+          "options": {
+            "A": "Calligraphy",
+            "B": "Mosaic",
+            "C": "Pottery",
+            "D": "Wood carving"
+          },
+          "explanation": "Mosaic is a technique that uses small pieces, called tesserae, to form an image or pattern."
+        },
+        "es": {
+          "question": "¿Qué arte crea motivos decorativos uniendo pequeños trozos de vidrio o piedra?",
+          "options": {
+            "A": "Caligrafía",
+            "B": "Mosaico",
+            "C": "Alfarería",
+            "D": "Talla en madera"
+          },
+          "explanation": "El mosaico utiliza pequeñas piezas, llamadas teselas, para formar una imagen o un diseño."
+        },
+        "pt": {
+          "question": "Qual arte cria padrões decorativos juntando pequenos pedaços de vidro ou pedra?",
+          "options": {
+            "A": "Caligrafia",
+            "B": "Mosaico",
+            "C": "Olaria",
+            "D": "Escultura em madeira"
+          },
+          "explanation": "O mosaico utiliza pequenas peças, chamadas tesselas, para formar uma imagem ou um padrão."
+        },
+        "ht": {
+          "question": "Ki atizay ki kreye desen dekoratif lè yo rasanble ti moso vè oswa wòch?",
+          "options": {
+            "A": "Kaligrafi",
+            "B": "Mozayik",
+            "C": "Potri",
+            "D": "Eskilti sou bwa"
+          },
+          "explanation": "Mozayik se yon teknik ki sèvi ak ti moso yo rele tesèl pou fòme yon imaj oswa yon desen."
+        },
+        "de": {
+          "question": "Welche Kunstform erzeugt dekorative Muster durch das Zusammensetzen kleiner Glas- oder Steinstücke?",
+          "options": {
+            "A": "Kalligrafie",
+            "B": "Mosaik",
+            "C": "Töpferei",
+            "D": "Holzschnitzerei"
+          },
+          "explanation": "Bei einem Mosaik werden kleine Teile, sogenannte Tesserae, zu einem Bild oder Muster zusammengesetzt."
+        },
+        "ar": {
+          "question": "أي فن يصنع زخارف من خلال تجميع قطع صغيرة من الزجاج أو الحجر؟",
+          "options": {
+            "A": "الخط",
+            "B": "الفسيفساء",
+            "C": "صناعة الفخار",
+            "D": "النحت على الخشب"
+          },
+          "explanation": "الفسيفساء تقنية تستخدم قطعًا صغيرة تسمى الفصوص لتكوين صورة أو زخرفة."
+        },
+        "zh-CN": {
+          "question": "哪种艺术通过拼接小块玻璃或石头来制作装饰图案？",
+          "options": {
+            "A": "书法",
+            "B": "马赛克镶嵌",
+            "C": "制陶",
+            "D": "木雕"
+          },
+          "explanation": "马赛克镶嵌使用称为镶嵌片的小块材料拼成图像或图案。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-010",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel objet textile est souvent placé sur le sol pour décorer une pièce ?",
+          "options": {
+            "A": "Un rideau",
+            "B": "Une nappe",
+            "C": "Un coussin",
+            "D": "Un tapis"
+          },
+          "explanation": "Un tapis est un textile destiné notamment à couvrir ou décorer une partie du sol."
+        },
+        "en": {
+          "question": "Which textile object is often placed on the floor to decorate a room?",
+          "options": {
+            "A": "A curtain",
+            "B": "A tablecloth",
+            "C": "A cushion",
+            "D": "A rug"
+          },
+          "explanation": "A rug is a textile used to cover or decorate part of a floor."
+        },
+        "es": {
+          "question": "¿Qué objeto textil se coloca a menudo en el suelo para decorar una habitación?",
+          "options": {
+            "A": "Una cortina",
+            "B": "Un mantel",
+            "C": "Un cojín",
+            "D": "Una alfombra"
+          },
+          "explanation": "Una alfombra es un tejido que se utiliza para cubrir o decorar parte del suelo."
+        },
+        "pt": {
+          "question": "Qual objeto têxtil é frequentemente colocado no chão para decorar um cômodo?",
+          "options": {
+            "A": "Uma cortina",
+            "B": "Uma toalha de mesa",
+            "C": "Uma almofada",
+            "D": "Um tapete"
+          },
+          "explanation": "Um tapete é um tecido usado para cobrir ou decorar parte do chão."
+        },
+        "ht": {
+          "question": "Ki objè an twal yo konn mete atè pou dekore yon chanm?",
+          "options": {
+            "A": "Yon rido",
+            "B": "Yon nap",
+            "C": "Yon kousen",
+            "D": "Yon tapi"
+          },
+          "explanation": "Yon tapi se yon twal yo itilize pou kouvri oswa dekore yon pati nan planche a."
+        },
+        "de": {
+          "question": "Welcher textile Gegenstand wird häufig auf den Boden gelegt, um einen Raum zu schmücken?",
+          "options": {
+            "A": "Ein Vorhang",
+            "B": "Eine Tischdecke",
+            "C": "Ein Kissen",
+            "D": "Ein Teppich"
+          },
+          "explanation": "Ein Teppich ist ein Textil, das einen Teil des Bodens bedeckt oder schmückt."
+        },
+        "ar": {
+          "question": "أي قطعة نسيجية توضع غالبًا على الأرض لتزيين الغرفة؟",
+          "options": {
+            "A": "ستارة",
+            "B": "مفرش طاولة",
+            "C": "وسادة",
+            "D": "سجادة"
+          },
+          "explanation": "السجادة قطعة نسيجية تُستخدم لتغطية جزء من الأرض أو تزيينه."
+        },
+        "zh-CN": {
+          "question": "哪种纺织品常铺在地板上装饰房间？",
+          "options": {
+            "A": "窗帘",
+            "B": "桌布",
+            "C": "靠垫",
+            "D": "地毯"
+          },
+          "explanation": "地毯是一种用于覆盖或装饰部分地面的纺织品。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-011",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel artisanat consiste à fabriquer des objets en métal en les façonnant et en les décorant ?",
+          "options": {
+            "A": "La vannerie",
+            "B": "La reliure",
+            "C": "La dinanderie",
+            "D": "La tapisserie"
+          },
+          "explanation": "La dinanderie est un travail artisanal des métaux, notamment du cuivre et du laiton, pour créer des objets utilitaires ou décoratifs."
+        },
+        "en": {
+          "question": "Which craft involves shaping and decorating metal objects?",
+          "options": {
+            "A": "Basketry",
+            "B": "Bookbinding",
+            "C": "Metalworking",
+            "D": "Tapestry weaving"
+          },
+          "explanation": "Dinanderie is a traditional metalworking craft, especially involving copper and brass, used to make decorative or useful objects."
+        },
+        "es": {
+          "question": "¿Qué artesanía consiste en fabricar objetos metálicos dándoles forma y decorándolos?",
+          "options": {
+            "A": "Cestería",
+            "B": "Encuadernación",
+            "C": "Trabajo artístico del metal",
+            "D": "Tapicería"
+          },
+          "explanation": "La dinandería es un trabajo artesanal de metales, especialmente cobre y latón, para crear objetos útiles o decorativos."
+        },
+        "pt": {
+          "question": "Qual artesanato consiste em fabricar objetos de metal dando-lhes forma e decorando-os?",
+          "options": {
+            "A": "Cestaria",
+            "B": "Encadernação",
+            "C": "Trabalho artístico em metal",
+            "D": "Tapeçaria"
+          },
+          "explanation": "A dinanderia é um trabalho artesanal com metais, especialmente cobre e latão, para criar objetos úteis ou decorativos."
+        },
+        "ht": {
+          "question": "Ki atizana ki konsiste nan bay objè metal fòm epi dekore yo?",
+          "options": {
+            "A": "Panyenri",
+            "B": "Reliyè",
+            "C": "Travay atistik sou metal",
+            "D": "Tapisri"
+          },
+          "explanation": "Dinanderi se yon travay atizanal sou metal, sitou kwiv ak leton, pou kreye objè itil oswa dekoratif."
+        },
+        "de": {
+          "question": "Welches Handwerk besteht darin, Metallgegenstände zu formen und zu verzieren?",
+          "options": {
+            "A": "Korbflechten",
+            "B": "Buchbinden",
+            "C": "Metallkunst",
+            "D": "Wandteppichweberei"
+          },
+          "explanation": "Dinanderie ist ein traditionelles Metallhandwerk, insbesondere mit Kupfer und Messing, zur Herstellung nützlicher oder dekorativer Gegenstände."
+        },
+        "ar": {
+          "question": "أي حرفة تقوم على تشكيل الأشياء المعدنية وتزيينها؟",
+          "options": {
+            "A": "صناعة السلال",
+            "B": "تجليد الكتب",
+            "C": "الأشغال المعدنية الفنية",
+            "D": "صناعة النسيج الجداري"
+          },
+          "explanation": "الديناندري حرفة تقليدية تعمل بالمعادن، وخاصة النحاس والنحاس الأصفر، لصنع أشياء مفيدة أو زخرفية."
+        },
+        "zh-CN": {
+          "question": "哪种手工艺通过塑形和装饰金属来制作物品？",
+          "options": {
+            "A": "编篮",
+            "B": "装订",
+            "C": "金属工艺",
+            "D": "挂毯编织"
+          },
+          "explanation": "金属工艺是一种传统手艺，常使用铜和黄铜制作实用或装饰性物品。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-012",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel objet décoratif est généralement conçu pour contenir et présenter des fleurs ?",
+          "options": {
+            "A": "Un vase",
+            "B": "Une horloge",
+            "C": "Un miroir",
+            "D": "Un chandelier"
+          },
+          "explanation": "Un vase est un récipient qui sert souvent à contenir de l'eau et à présenter des fleurs."
+        },
+        "en": {
+          "question": "Which decorative object is generally designed to hold and display flowers?",
+          "options": {
+            "A": "A vase",
+            "B": "A clock",
+            "C": "A mirror",
+            "D": "A candlestick"
+          },
+          "explanation": "A vase is a container often used to hold water and display flowers."
+        },
+        "es": {
+          "question": "¿Qué objeto decorativo suele estar diseñado para contener y presentar flores?",
+          "options": {
+            "A": "Un jarrón",
+            "B": "Un reloj",
+            "C": "Un espejo",
+            "D": "Un candelabro"
+          },
+          "explanation": "Un jarrón es un recipiente que suele utilizarse para contener agua y presentar flores."
+        },
+        "pt": {
+          "question": "Qual objeto decorativo geralmente é projetado para conter e exibir flores?",
+          "options": {
+            "A": "Um vaso",
+            "B": "Um relógio",
+            "C": "Um espelho",
+            "D": "Um castiçal"
+          },
+          "explanation": "Um vaso é um recipiente frequentemente usado para colocar água e exibir flores."
+        },
+        "ht": {
+          "question": "Ki objè dekoratif yo fè anjeneral pou mete flè ladan epi prezante yo?",
+          "options": {
+            "A": "Yon vaz",
+            "B": "Yon revèy",
+            "C": "Yon glas",
+            "D": "Yon chandelye"
+          },
+          "explanation": "Yon vaz se yon resipyan yo souvan itilize pou mete dlo ak flè ladan."
+        },
+        "de": {
+          "question": "Welcher Dekorationsgegenstand ist normalerweise dafür gedacht, Blumen aufzunehmen und zu präsentieren?",
+          "options": {
+            "A": "Eine Vase",
+            "B": "Eine Uhr",
+            "C": "Ein Spiegel",
+            "D": "Ein Kerzenständer"
+          },
+          "explanation": "Eine Vase ist ein Gefäß, das häufig Wasser und Blumen aufnehmen soll."
+        },
+        "ar": {
+          "question": "أي قطعة زخرفية صُممت عادةً لحمل الزهور وعرضها؟",
+          "options": {
+            "A": "مزهرية",
+            "B": "ساعة",
+            "C": "مرآة",
+            "D": "شمعدان"
+          },
+          "explanation": "المزهرية وعاء يُستخدم غالبًا لحفظ الماء وعرض الزهور."
+        },
+        "zh-CN": {
+          "question": "哪种装饰物通常用于盛放和展示鲜花？",
+          "options": {
+            "A": "花瓶",
+            "B": "时钟",
+            "C": "镜子",
+            "D": "烛台"
+          },
+          "explanation": "花瓶是一种容器，通常用来盛水并摆放鲜花。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-013",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Comment appelle-t-on un objet fabriqué à la main par un artisan plutôt que produit industriellement ?",
+          "options": {
+            "A": "Un produit chimique",
+            "B": "Un appareil numérique",
+            "C": "Un objet jetable",
+            "D": "Un objet artisanal"
+          },
+          "explanation": "Un objet artisanal est réalisé principalement grâce au savoir-faire manuel ou technique d'un artisan."
+        },
+        "en": {
+          "question": "What do we call an object made by a craftsperson rather than mass-produced industrially?",
+          "options": {
+            "A": "A chemical product",
+            "B": "A digital device",
+            "C": "A disposable object",
+            "D": "A handmade craft object"
+          },
+          "explanation": "A craft object is made mainly through the manual or technical skill of a craftsperson."
+        },
+        "es": {
+          "question": "¿Cómo se llama un objeto fabricado a mano por un artesano en lugar de producirse industrialmente?",
+          "options": {
+            "A": "Un producto químico",
+            "B": "Un dispositivo digital",
+            "C": "Un objeto desechable",
+            "D": "Un objeto artesanal"
+          },
+          "explanation": "Un objeto artesanal se realiza principalmente gracias a las habilidades manuales o técnicas de un artesano."
+        },
+        "pt": {
+          "question": "Como se chama um objeto feito manualmente por um artesão em vez de ser produzido industrialmente?",
+          "options": {
+            "A": "Um produto químico",
+            "B": "Um aparelho digital",
+            "C": "Um objeto descartável",
+            "D": "Um objeto artesanal"
+          },
+          "explanation": "Um objeto artesanal é feito principalmente por meio das habilidades manuais ou técnicas de um artesão."
+        },
+        "ht": {
+          "question": "Ki non yo bay yon objè yon atizan fè ak men li olye yo fabrike l nan endistri?",
+          "options": {
+            "A": "Yon pwodui chimik",
+            "B": "Yon aparèy dijital",
+            "C": "Yon objè pou jete",
+            "D": "Yon objè atizanal"
+          },
+          "explanation": "Yon objè atizanal fèt sitou gras ak ladrès men oswa teknik yon atizan."
+        },
+        "de": {
+          "question": "Wie nennt man einen Gegenstand, der von einer Handwerkerin oder einem Handwerker statt industriell hergestellt wird?",
+          "options": {
+            "A": "Ein chemisches Produkt",
+            "B": "Ein digitales Gerät",
+            "C": "Ein Wegwerfgegenstand",
+            "D": "Ein handwerklich gefertigter Gegenstand"
+          },
+          "explanation": "Ein handwerklich gefertigter Gegenstand entsteht hauptsächlich durch die handwerklichen oder technischen Fähigkeiten einer Fachperson."
+        },
+        "ar": {
+          "question": "ماذا يسمى الشيء الذي يصنعه حرفي بيده بدلًا من إنتاجه صناعيًا؟",
+          "options": {
+            "A": "منتج كيميائي",
+            "B": "جهاز رقمي",
+            "C": "شيء للاستعمال مرة واحدة",
+            "D": "قطعة مصنوعة يدويًا"
+          },
+          "explanation": "تُصنع القطعة الحرفية أساسًا بفضل المهارات اليدوية أو التقنية للحرفي."
+        },
+        "zh-CN": {
+          "question": "由工匠手工制作而非工业化生产的物品叫什么？",
+          "options": {
+            "A": "化学产品",
+            "B": "数字设备",
+            "C": "一次性物品",
+            "D": "手工艺品"
+          },
+          "explanation": "手工艺品主要依靠工匠的手工或专业技术制作而成。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-014",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel art textile consiste à assembler des fils pour former une étoffe ou un motif ?",
+          "options": {
+            "A": "La sculpture",
+            "B": "Le tissage",
+            "C": "La gravure",
+            "D": "La peinture"
+          },
+          "explanation": "Le tissage entrelace des fils de chaîne et de trame pour produire un tissu."
+        },
+        "en": {
+          "question": "Which textile art involves interlacing threads to create fabric or patterns?",
+          "options": {
+            "A": "Sculpture",
+            "B": "Weaving",
+            "C": "Engraving",
+            "D": "Painting"
+          },
+          "explanation": "Weaving interlaces warp and weft threads to produce fabric."
+        },
+        "es": {
+          "question": "¿Qué arte textil consiste en entrelazar hilos para formar una tela o un motivo?",
+          "options": {
+            "A": "Escultura",
+            "B": "Tejido",
+            "C": "Grabado",
+            "D": "Pintura"
+          },
+          "explanation": "El tejido entrelaza hilos de urdimbre y trama para producir una tela."
+        },
+        "pt": {
+          "question": "Qual arte têxtil consiste em entrelaçar fios para formar um tecido ou padrão?",
+          "options": {
+            "A": "Escultura",
+            "B": "Tecelagem",
+            "C": "Gravura",
+            "D": "Pintura"
+          },
+          "explanation": "A tecelagem entrelaça fios de urdidura e trama para produzir um tecido."
+        },
+        "ht": {
+          "question": "Ki atizay twal ki konsiste nan kwaze fil pou fòme yon twal oswa yon desen?",
+          "options": {
+            "A": "Eskilti",
+            "B": "Tisaj",
+            "C": "Gravur",
+            "D": "Penti"
+          },
+          "explanation": "Tisaj se kwaze fil chèn ak fil trame pou pwodui yon twal."
+        },
+        "de": {
+          "question": "Welche textile Kunstform besteht darin, Fäden zu einem Stoff oder Muster zu verweben?",
+          "options": {
+            "A": "Bildhauerei",
+            "B": "Weberei",
+            "C": "Gravur",
+            "D": "Malerei"
+          },
+          "explanation": "Beim Weben werden Kett- und Schussfäden miteinander verflochten, um Stoff herzustellen."
+        },
+        "ar": {
+          "question": "أي فن نسيجي يقوم على تشابك الخيوط لتكوين قماش أو نقش؟",
+          "options": {
+            "A": "النحت",
+            "B": "النسيج",
+            "C": "الحفر",
+            "D": "الرسم"
+          },
+          "explanation": "يعتمد النسيج على تشابك خيوط السدى واللحمة لإنتاج القماش."
+        },
+        "zh-CN": {
+          "question": "哪种纺织艺术通过交织线来形成布料或图案？",
+          "options": {
+            "A": "雕塑",
+            "B": "织造",
+            "C": "版画",
+            "D": "绘画"
+          },
+          "explanation": "织造通过交织经线和纬线来制作织物。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-015",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel objet sert principalement à refléter une image et peut aussi être décoratif ?",
+          "options": {
+            "A": "Une coupe",
+            "B": "Un tapis",
+            "C": "Un miroir",
+            "D": "Une boîte"
+          },
+          "explanation": "Un miroir possède une surface réfléchissante qui renvoie l'image des objets placés devant lui."
+        },
+        "en": {
+          "question": "Which object is mainly used to reflect an image and can also be decorative?",
+          "options": {
+            "A": "A bowl",
+            "B": "A rug",
+            "C": "A mirror",
+            "D": "A box"
+          },
+          "explanation": "A mirror has a reflective surface that shows the image of objects placed in front of it."
+        },
+        "es": {
+          "question": "¿Qué objeto sirve principalmente para reflejar una imagen y también puede ser decorativo?",
+          "options": {
+            "A": "Un cuenco",
+            "B": "Una alfombra",
+            "C": "Un espejo",
+            "D": "Una caja"
+          },
+          "explanation": "Un espejo tiene una superficie reflectante que devuelve la imagen de los objetos situados frente a él."
+        },
+        "pt": {
+          "question": "Qual objeto serve principalmente para refletir uma imagem e também pode ser decorativo?",
+          "options": {
+            "A": "Uma tigela",
+            "B": "Um tapete",
+            "C": "Um espelho",
+            "D": "Uma caixa"
+          },
+          "explanation": "Um espelho possui uma superfície refletora que mostra a imagem dos objetos colocados à sua frente."
+        },
+        "ht": {
+          "question": "Ki objè ki sèvi sitou pou reflete yon imaj epi ki ka sèvi kòm dekorasyon tou?",
+          "options": {
+            "A": "Yon bòl",
+            "B": "Yon tapi",
+            "C": "Yon glas",
+            "D": "Yon bwat"
+          },
+          "explanation": "Yon glas gen yon sifas ki reflete imaj objè ki devan li."
+        },
+        "de": {
+          "question": "Welcher Gegenstand dient hauptsächlich dazu, ein Bild zu spiegeln, und kann zugleich dekorativ sein?",
+          "options": {
+            "A": "Eine Schale",
+            "B": "Ein Teppich",
+            "C": "Ein Spiegel",
+            "D": "Eine Schachtel"
+          },
+          "explanation": "Ein Spiegel besitzt eine reflektierende Oberfläche, die das Bild von Gegenständen vor ihm wiedergibt."
+        },
+        "ar": {
+          "question": "أي شيء يُستخدم أساسًا لعكس الصورة ويمكن أن يكون زخرفيًا أيضًا؟",
+          "options": {
+            "A": "وعاء",
+            "B": "سجادة",
+            "C": "مرآة",
+            "D": "صندوق"
+          },
+          "explanation": "للمرآة سطح عاكس يُظهر صور الأشياء الموجودة أمامها."
+        },
+        "zh-CN": {
+          "question": "哪种物品主要用于反射影像，同时也可以起装饰作用？",
+          "options": {
+            "A": "碗",
+            "B": "地毯",
+            "C": "镜子",
+            "D": "盒子"
+          },
+          "explanation": "镜子具有反射表面，可以呈现位于它前方物体的影像。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-016",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel objet décoratif est conçu pour porter une ou plusieurs bougies ?",
+          "options": {
+            "A": "Un chandelier",
+            "B": "Une assiette",
+            "C": "Un vase",
+            "D": "Un éventail"
+          },
+          "explanation": "Un chandelier est un support destiné à maintenir une ou plusieurs bougies."
+        },
+        "en": {
+          "question": "Which decorative object is designed to hold one or more candles?",
+          "options": {
+            "A": "A candelabrum",
+            "B": "A plate",
+            "C": "A vase",
+            "D": "A fan"
+          },
+          "explanation": "A candelabrum is a holder designed to support one or more candles."
+        },
+        "es": {
+          "question": "¿Qué objeto decorativo está diseñado para sostener una o varias velas?",
+          "options": {
+            "A": "Un candelabro",
+            "B": "Un plato",
+            "C": "Un jarrón",
+            "D": "Un abanico"
+          },
+          "explanation": "Un candelabro es un soporte destinado a sostener una o varias velas."
+        },
+        "pt": {
+          "question": "Qual objeto decorativo é projetado para sustentar uma ou várias velas?",
+          "options": {
+            "A": "Um candelabro",
+            "B": "Um prato",
+            "C": "Um vaso",
+            "D": "Um leque"
+          },
+          "explanation": "Um candelabro é um suporte destinado a segurar uma ou várias velas."
+        },
+        "ht": {
+          "question": "Ki objè dekoratif yo fè pou kenbe youn oswa plizyè bouji?",
+          "options": {
+            "A": "Yon chandelye",
+            "B": "Yon asyèt",
+            "C": "Yon vaz",
+            "D": "Yon evantay"
+          },
+          "explanation": "Yon chandelye se yon sipò ki fèt pou kenbe youn oswa plizyè bouji."
+        },
+        "de": {
+          "question": "Welcher Dekorationsgegenstand ist dafür gedacht, eine oder mehrere Kerzen zu halten?",
+          "options": {
+            "A": "Ein Leuchter",
+            "B": "Ein Teller",
+            "C": "Eine Vase",
+            "D": "Ein Fächer"
+          },
+          "explanation": "Ein Leuchter ist ein Halter, der eine oder mehrere Kerzen trägt."
+        },
+        "ar": {
+          "question": "أي قطعة زخرفية صُممت لحمل شمعة واحدة أو عدة شموع؟",
+          "options": {
+            "A": "شمعدان",
+            "B": "طبق",
+            "C": "مزهرية",
+            "D": "مروحة يدوية"
+          },
+          "explanation": "الشمعدان حامل مخصص لتثبيت شمعة واحدة أو عدة شموع."
+        },
+        "zh-CN": {
+          "question": "哪种装饰物专门用于放置一支或多支蜡烛？",
+          "options": {
+            "A": "烛台",
+            "B": "盘子",
+            "C": "花瓶",
+            "D": "扇子"
+          },
+          "explanation": "烛台是一种用于支撑一支或多支蜡烛的器具。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-017",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel art consiste à écrire de manière esthétique en accordant une attention particulière à la forme des lettres ?",
+          "options": {
+            "A": "La mosaïque",
+            "B": "La poterie",
+            "C": "La tapisserie",
+            "D": "La calligraphie"
+          },
+          "explanation": "La calligraphie est l'art de former les lettres de manière soignée et esthétique."
+        },
+        "en": {
+          "question": "Which art involves writing beautifully, paying special attention to the shape of letters?",
+          "options": {
+            "A": "Mosaic",
+            "B": "Pottery",
+            "C": "Tapestry",
+            "D": "Calligraphy"
+          },
+          "explanation": "Calligraphy is the art of forming letters in a careful and aesthetically pleasing way."
+        },
+        "es": {
+          "question": "¿Qué arte consiste en escribir de forma estética prestando especial atención a la forma de las letras?",
+          "options": {
+            "A": "Mosaico",
+            "B": "Alfarería",
+            "C": "Tapicería",
+            "D": "Caligrafía"
+          },
+          "explanation": "La caligrafía es el arte de formar letras de manera cuidada y estética."
+        },
+        "pt": {
+          "question": "Qual arte consiste em escrever de maneira estética, dando atenção especial à forma das letras?",
+          "options": {
+            "A": "Mosaico",
+            "B": "Olaria",
+            "C": "Tapeçaria",
+            "D": "Caligrafia"
+          },
+          "explanation": "A caligrafia é a arte de formar letras de maneira cuidadosa e esteticamente agradável."
+        },
+        "ht": {
+          "question": "Ki atizay ki konsiste nan ekri yon fason bèl pandan yo bay fòm lèt yo anpil enpòtans?",
+          "options": {
+            "A": "Mozayik",
+            "B": "Potri",
+            "C": "Tapisri",
+            "D": "Kaligrafi"
+          },
+          "explanation": "Kaligrafi se atizay pou fòme lèt yo yon fason ki byen fèt epi ki bèl."
+        },
+        "de": {
+          "question": "Welche Kunstform besteht darin, besonders schön zu schreiben und auf die Form der Buchstaben zu achten?",
+          "options": {
+            "A": "Mosaik",
+            "B": "Töpferei",
+            "C": "Wandteppichkunst",
+            "D": "Kalligrafie"
+          },
+          "explanation": "Kalligrafie ist die Kunst, Buchstaben sorgfältig und ästhetisch ansprechend zu gestalten."
+        },
+        "ar": {
+          "question": "أي فن يقوم على الكتابة بطريقة جميلة مع الاهتمام بشكل الحروف؟",
+          "options": {
+            "A": "الفسيفساء",
+            "B": "صناعة الفخار",
+            "C": "النسيج الجداري",
+            "D": "الخط"
+          },
+          "explanation": "الخط هو فن تشكيل الحروف بطريقة متقنة وجميلة."
+        },
+        "zh-CN": {
+          "question": "哪种艺术注重字母或文字的形态，以优美的方式进行书写？",
+          "options": {
+            "A": "马赛克",
+            "B": "制陶",
+            "C": "挂毯艺术",
+            "D": "书法"
+          },
+          "explanation": "书法是一种注重字形结构和美感的书写艺术。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-018",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel objet traditionnel est souvent fabriqué en tressant des fibres végétales comme le rotin ou l'osier ?",
+          "options": {
+            "A": "Un miroir",
+            "B": "Un panier",
+            "C": "Un vase en porcelaine",
+            "D": "Une horloge"
+          },
+          "explanation": "La vannerie consiste à tresser des fibres végétales pour fabriquer des paniers et d'autres objets."
+        },
+        "en": {
+          "question": "Which traditional object is often made by weaving plant fibers such as rattan or willow?",
+          "options": {
+            "A": "A mirror",
+            "B": "A basket",
+            "C": "A porcelain vase",
+            "D": "A clock"
+          },
+          "explanation": "Basketry involves weaving plant fibers to make baskets and other objects."
+        },
+        "es": {
+          "question": "¿Qué objeto tradicional se fabrica a menudo trenzando fibras vegetales como el ratán o el mimbre?",
+          "options": {
+            "A": "Un espejo",
+            "B": "Una cesta",
+            "C": "Un jarrón de porcelana",
+            "D": "Un reloj"
+          },
+          "explanation": "La cestería consiste en trenzar fibras vegetales para fabricar cestas y otros objetos."
+        },
+        "pt": {
+          "question": "Qual objeto tradicional é frequentemente feito trançando fibras vegetais como o rattan ou o vime?",
+          "options": {
+            "A": "Um espelho",
+            "B": "Um cesto",
+            "C": "Um vaso de porcelana",
+            "D": "Um relógio"
+          },
+          "explanation": "A cestaria consiste em trançar fibras vegetais para fabricar cestos e outros objetos."
+        },
+        "ht": {
+          "question": "Ki objè tradisyonèl yo fè souvan lè yo trese fib plant tankou wòtan oswa osye?",
+          "options": {
+            "A": "Yon glas",
+            "B": "Yon panyen",
+            "C": "Yon vaz porselèn",
+            "D": "Yon revèy"
+          },
+          "explanation": "Panyenri se atizay trese fib plant pou fabrike panyen ak lòt objè."
+        },
+        "de": {
+          "question": "Welcher traditionelle Gegenstand wird häufig durch Flechten von Pflanzenfasern wie Rattan oder Weide hergestellt?",
+          "options": {
+            "A": "Ein Spiegel",
+            "B": "Ein Korb",
+            "C": "Eine Porzellanvase",
+            "D": "Eine Uhr"
+          },
+          "explanation": "Beim Korbflechten werden Pflanzenfasern verflochten, um Körbe und andere Gegenstände herzustellen."
+        },
+        "ar": {
+          "question": "أي شيء تقليدي يُصنع غالبًا من خلال جدل الألياف النباتية مثل الخيزران أو الصفصاف؟",
+          "options": {
+            "A": "مرآة",
+            "B": "سلة",
+            "C": "مزهرية خزفية",
+            "D": "ساعة"
+          },
+          "explanation": "صناعة السلال تعتمد على جدل الألياف النباتية لصنع السلال وأشياء أخرى."
+        },
+        "zh-CN": {
+          "question": "哪种传统物品常用藤条或柳条等植物纤维编织而成？",
+          "options": {
+            "A": "镜子",
+            "B": "篮子",
+            "C": "瓷花瓶",
+            "D": "时钟"
+          },
+          "explanation": "编篮工艺通过编织植物纤维来制作篮子和其他物品。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-019",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel terme désigne l'art de fabriquer des objets en céramique, notamment des récipients et des décorations ?",
+          "options": {
+            "A": "La menuiserie",
+            "B": "La serrurerie",
+            "C": "La céramique",
+            "D": "La reliure"
+          },
+          "explanation": "La céramique désigne les objets fabriqués à partir de matières minérales façonnées puis généralement cuites."
+        },
+        "en": {
+          "question": "Which term refers to the art of making ceramic objects, including containers and decorations?",
+          "options": {
+            "A": "Carpentry",
+            "B": "Locksmithing",
+            "C": "Ceramics",
+            "D": "Bookbinding"
+          },
+          "explanation": "Ceramics refers to objects made from shaped mineral materials that are generally fired."
+        },
+        "es": {
+          "question": "¿Qué término designa el arte de fabricar objetos de cerámica, como recipientes y decoraciones?",
+          "options": {
+            "A": "Carpintería",
+            "B": "Cerrajería",
+            "C": "Cerámica",
+            "D": "Encuadernación"
+          },
+          "explanation": "La cerámica comprende objetos elaborados con materiales minerales moldeados y generalmente cocidos."
+        },
+        "pt": {
+          "question": "Qual termo designa a arte de fabricar objetos de cerâmica, como recipientes e peças decorativas?",
+          "options": {
+            "A": "Marcenaria",
+            "B": "Serralheria",
+            "C": "Cerâmica",
+            "D": "Encadernação"
+          },
+          "explanation": "A cerâmica compreende objetos feitos de materiais minerais moldados e geralmente queimados."
+        },
+        "ht": {
+          "question": "Ki tèm ki dekri atizay fabrike objè seramik, tankou resipyan ak dekorasyon?",
+          "options": {
+            "A": "Mèbri",
+            "B": "Serriri",
+            "C": "Seramik",
+            "D": "Reliyè"
+          },
+          "explanation": "Seramik se objè ki fèt ak materyèl mineral yo bay fòm epi yo kwit anjeneral."
+        },
+        "de": {
+          "question": "Welcher Begriff bezeichnet die Kunst, Keramikgegenstände wie Gefäße und Dekorationen herzustellen?",
+          "options": {
+            "A": "Tischlerei",
+            "B": "Schlosserei",
+            "C": "Keramik",
+            "D": "Buchbinderei"
+          },
+          "explanation": "Keramik bezeichnet Gegenstände aus geformten mineralischen Materialien, die meist gebrannt werden."
+        },
+        "ar": {
+          "question": "أي مصطلح يشير إلى فن صناعة الأشياء الخزفية، مثل الأوعية والزخارف؟",
+          "options": {
+            "A": "النجارة",
+            "B": "صناعة الأقفال",
+            "C": "الخزف",
+            "D": "تجليد الكتب"
+          },
+          "explanation": "يشير الخزف إلى الأشياء المصنوعة من مواد معدنية تُشكّل ثم تُحرق عادةً."
+        },
+        "zh-CN": {
+          "question": "哪个术语指制作陶瓷器物（如容器和装饰品）的艺术？",
+          "options": {
+            "A": "木工",
+            "B": "锁具制作",
+            "C": "陶瓷工艺",
+            "D": "装订"
+          },
+          "explanation": "陶瓷是由塑形后的矿物材料制成并通常经过烧制的物品。"
+        }
+      }
+    },
+    {
+      "id": "ART-010-020",
+      "categoryId": "arts",
+      "seriesId": "ART-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel est l'objectif principal d'un objet d'art décoratif bien conçu ?",
+          "options": {
+            "A": "Être uniquement jetable",
+            "B": "Ne jamais être utilisé",
+            "C": "Remplacer toutes les œuvres d'art",
+            "D": "Associer beauté et fonction"
+          },
+          "explanation": "Un objet d'art décoratif peut embellir un espace tout en remplissant une fonction pratique ou symbolique."
+        },
+        "en": {
+          "question": "What is the main purpose of a well-designed decorative art object?",
+          "options": {
+            "A": "To be disposable only",
+            "B": "Never to be used",
+            "C": "To replace all artworks",
+            "D": "To combine beauty and function"
+          },
+          "explanation": "A decorative art object can enhance a space while serving a practical or symbolic purpose."
+        },
+        "es": {
+          "question": "¿Cuál es el objetivo principal de un objeto de arte decorativo bien diseñado?",
+          "options": {
+            "A": "Ser únicamente desechable",
+            "B": "No utilizarse nunca",
+            "C": "Reemplazar todas las obras de arte",
+            "D": "Combinar belleza y función"
+          },
+          "explanation": "Un objeto de arte decorativo puede embellecer un espacio y cumplir una función práctica o simbólica."
+        },
+        "pt": {
+          "question": "Qual é o principal objetivo de um objeto de arte decorativa bem projetado?",
+          "options": {
+            "A": "Ser apenas descartável",
+            "B": "Nunca ser utilizado",
+            "C": "Substituir todas as obras de arte",
+            "D": "Combinar beleza e função"
+          },
+          "explanation": "Um objeto de arte decorativa pode embelezar um espaço e cumprir uma função prática ou simbólica."
+        },
+        "ht": {
+          "question": "Ki objektif prensipal yon objè atizay dekoratif ki byen fèt genyen?",
+          "options": {
+            "A": "Pou yo jete l sèlman",
+            "B": "Pou yo pa janm itilize l",
+            "C": "Pou ranplase tout zèv atizay",
+            "D": "Pou mete bote ak fonksyon ansanm"
+          },
+          "explanation": "Yon objè atizay dekoratif ka fè yon espas vin pi bèl pandan li sèvi yon objektif pratik oswa senbolik."
+        },
+        "de": {
+          "question": "Was ist das Hauptziel eines gut gestalteten dekorativen Kunstgegenstands?",
+          "options": {
+            "A": "Nur wegwerfbar zu sein",
+            "B": "Niemals benutzt zu werden",
+            "C": "Alle Kunstwerke zu ersetzen",
+            "D": "Schönheit und Funktion zu verbinden"
+          },
+          "explanation": "Ein dekorativer Kunstgegenstand kann einen Raum verschönern und zugleich einen praktischen oder symbolischen Zweck erfüllen."
+        },
+        "ar": {
+          "question": "ما الهدف الأساسي من القطعة الفنية الزخرفية المصممة جيدًا؟",
+          "options": {
+            "A": "أن تكون قابلة للرمي فقط",
+            "B": "ألا تُستخدم أبدًا",
+            "C": "أن تحل محل جميع الأعمال الفنية",
+            "D": "الجمع بين الجمال والوظيفة"
+          },
+          "explanation": "يمكن للقطعة الفنية الزخرفية أن تجمّل المكان وتؤدي في الوقت نفسه وظيفة عملية أو رمزية."
+        },
+        "zh-CN": {
+          "question": "设计精良的装饰艺术品，其主要目的是什么？",
+          "options": {
+            "A": "只能作为一次性用品",
+            "B": "永远不能使用",
+            "C": "取代所有艺术作品",
+            "D": "将美观与功能结合"
+          },
+          "explanation": "装饰艺术品既可以美化空间，也可以发挥实用或象征作用。"
+        }
+      }
+    }
+  ]
+}

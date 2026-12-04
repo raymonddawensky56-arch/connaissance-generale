@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ART-004-001",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Dans quelle ville se trouve la tour Eiffel ?",
+        "options": {
+          "A": "Londres",
+          "B": "Paris",
+          "C": "Rome",
+          "D": "Madrid"
+        },
+        "explanation": "La tour Eiffel a été construite à Paris pour l’Exposition universelle de 1889."
+      },
+      "en": {
+        "question": "In which city is the Eiffel Tower located?",
+        "options": {
+          "A": "London",
+          "B": "Paris",
+          "C": "Rome",
+          "D": "Madrid"
+        },
+        "explanation": "The Eiffel Tower was built in Paris for the 1889 World's Fair."
+      },
+      "es": {
+        "question": "¿En qué ciudad se encuentra la Torre Eiffel?",
+        "options": {
+          "A": "Londres",
+          "B": "París",
+          "C": "Roma",
+          "D": "Madrid"
+        },
+        "explanation": "La Torre Eiffel fue construida en París para la Exposición Universal de 1889."
+      },
+      "pt": {
+        "question": "Em que cidade fica a Torre Eiffel?",
+        "options": {
+          "A": "Londres",
+          "B": "Paris",
+          "C": "Roma",
+          "D": "Madri"
+        },
+        "explanation": "A Torre Eiffel foi construída em Paris para a Exposição Universal de 1889."
+      },
+      "ht": {
+        "question": "Nan ki vil Tower Eiffel la ye?",
+        "options": {
+          "A": "Lonn",
+          "B": "Pari",
+          "C": "Wòm",
+          "D": "Madrid"
+        },
+        "explanation": "Yo te konstwi Tower Eiffel la nan Pari pou Ekspozisyon Inivèsèl 1889 la."
+      },
+      "de": {
+        "question": "In welcher Stadt steht der Eiffelturm?",
+        "options": {
+          "A": "London",
+          "B": "Paris",
+          "C": "Rom",
+          "D": "Madrid"
+        },
+        "explanation": "Der Eiffelturm wurde für die Weltausstellung 1889 in Paris errichtet."
+      },
+      "ar": {
+        "question": "في أي مدينة يقع برج إيفل؟",
+        "options": {
+          "A": "لندن",
+          "B": "باريس",
+          "C": "روما",
+          "D": "مدريد"
+        },
+        "explanation": "بُني برج إيفل في باريس من أجل المعرض العالمي لعام 1889."
+      },
+      "zh-CN": {
+        "question": "埃菲尔铁塔位于哪座城市？",
+        "options": {
+          "A": "伦敦",
+          "B": "巴黎",
+          "C": "罗马",
+          "D": "马德里"
+        },
+        "explanation": "埃菲尔铁塔建于巴黎，是为1889年世界博览会而建的。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-002",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel architecte est principalement associé à la conception de la Sagrada Família ?",
+        "options": {
+          "A": "Le Corbusier",
+          "B": "Frank Lloyd Wright",
+          "C": "Antoni Gaudí",
+          "D": "Zaha Hadid"
+        },
+        "explanation": "Antoni Gaudí a consacré une grande partie de sa carrière à la basilique de Barcelone."
+      },
+      "en": {
+        "question": "Which architect is most closely associated with the design of the Sagrada Família?",
+        "options": {
+          "A": "Le Corbusier",
+          "B": "Frank Lloyd Wright",
+          "C": "Antoni Gaudí",
+          "D": "Zaha Hadid"
+        },
+        "explanation": "Antoni Gaudí devoted much of his career to the basilica in Barcelona."
+      },
+      "es": {
+        "question": "¿Qué arquitecto está principalmente asociado con el diseño de la Sagrada Familia?",
+        "options": {
+          "A": "Le Corbusier",
+          "B": "Frank Lloyd Wright",
+          "C": "Antoni Gaudí",
+          "D": "Zaha Hadid"
+        },
+        "explanation": "Antoni Gaudí dedicó gran parte de su carrera a la basílica de Barcelona."
+      },
+      "pt": {
+        "question": "Qual arquiteto está principalmente associado ao projeto da Sagrada Família?",
+        "options": {
+          "A": "Le Corbusier",
+          "B": "Frank Lloyd Wright",
+          "C": "Antoni Gaudí",
+          "D": "Zaha Hadid"
+        },
+        "explanation": "Antoni Gaudí dedicou grande parte de sua carreira à basílica de Barcelona."
+      },
+      "ht": {
+        "question": "Ki achitèk ki pi asosye ak konsepsyon Sagrada Família a?",
+        "options": {
+          "A": "Le Corbusier",
+          "B": "Frank Lloyd Wright",
+          "C": "Antoni Gaudí",
+          "D": "Zaha Hadid"
+        },
+        "explanation": "Antoni Gaudí te pase yon gwo pati nan karyè li ap travay sou bazilik Barcelona a."
+      },
+      "de": {
+        "question": "Welcher Architekt ist besonders mit dem Entwurf der Sagrada Família verbunden?",
+        "options": {
+          "A": "Le Corbusier",
+          "B": "Frank Lloyd Wright",
+          "C": "Antoni Gaudí",
+          "D": "Zaha Hadid"
+        },
+        "explanation": "Antoni Gaudí widmete einen großen Teil seiner Laufbahn der Basilika in Barcelona."
+      },
+      "ar": {
+        "question": "أي مهندس معماري يرتبط بشكل أساسي بتصميم كنيسة ساغرادا فاميليا؟",
+        "options": {
+          "A": "لو كوربوزييه",
+          "B": "فرانك لويد رايت",
+          "C": "أنطوني غاودي",
+          "D": "زها حديد"
+        },
+        "explanation": "كرّس أنطوني غاودي جزءًا كبيرًا من مسيرته للعمل على كاتدرائية برشلونة."
+      },
+      "zh-CN": {
+        "question": "哪位建筑师与圣家堂的设计关系最密切？",
+        "options": {
+          "A": "勒·柯布西耶",
+          "B": "弗兰克·劳埃德·赖特",
+          "C": "安东尼·高迪",
+          "D": "扎哈·哈迪德"
+        },
+        "explanation": "安东尼·高迪将职业生涯中的很大一部分投入到巴塞罗那圣家堂的设计中。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-003",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Dans quel pays se trouve le Taj Mahal ?",
+        "options": {
+          "A": "Inde",
+          "B": "Pakistan",
+          "C": "Népal",
+          "D": "Bangladesh"
+        },
+        "explanation": "Le Taj Mahal se trouve à Agra, en Inde. Il fut commandé par l'empereur moghol Shah Jahan."
+      },
+      "en": {
+        "question": "In which country is the Taj Mahal located?",
+        "options": {
+          "A": "India",
+          "B": "Pakistan",
+          "C": "Nepal",
+          "D": "Bangladesh"
+        },
+        "explanation": "The Taj Mahal is in Agra, India. It was commissioned by Mughal emperor Shah Jahan."
+      },
+      "es": {
+        "question": "¿En qué país se encuentra el Taj Mahal?",
+        "options": {
+          "A": "India",
+          "B": "Pakistán",
+          "C": "Nepal",
+          "D": "Bangladés"
+        },
+        "explanation": "El Taj Mahal está en Agra, India. Fue encargado por el emperador mogol Shah Jahan."
+      },
+      "pt": {
+        "question": "Em que país fica o Taj Mahal?",
+        "options": {
+          "A": "Índia",
+          "B": "Paquistão",
+          "C": "Nepal",
+          "D": "Bangladesh"
+        },
+        "explanation": "O Taj Mahal fica em Agra, na Índia. Foi encomendado pelo imperador mogol Shah Jahan."
+      },
+      "ht": {
+        "question": "Nan ki peyi Taj Mahal la ye?",
+        "options": {
+          "A": "End",
+          "B": "Pakistan",
+          "C": "Nepal",
+          "D": "Bangladèch"
+        },
+        "explanation": "Taj Mahal la chita nan Agra, nan peyi End. Anperè mogòl Shah Jahan te bay lòd pou konstwi li."
+      },
+      "de": {
+        "question": "In welchem Land befindet sich das Taj Mahal?",
+        "options": {
+          "A": "Indien",
+          "B": "Pakistan",
+          "C": "Nepal",
+          "D": "Bangladesch"
+        },
+        "explanation": "Das Taj Mahal steht in Agra, Indien. Es wurde vom Mogulkaiser Shah Jahan in Auftrag gegeben."
+      },
+      "ar": {
+        "question": "في أي دولة يقع تاج محل؟",
+        "options": {
+          "A": "الهند",
+          "B": "باكستان",
+          "C": "نيبال",
+          "D": "بنغلاديش"
+        },
+        "explanation": "يقع تاج محل في مدينة أغرا بالهند، وقد أمر ببنائه الإمبراطور المغولي شاه جهان."
+      },
+      "zh-CN": {
+        "question": "泰姬陵位于哪个国家？",
+        "options": {
+          "A": "印度",
+          "B": "巴基斯坦",
+          "C": "尼泊尔",
+          "D": "孟加拉国"
+        },
+        "explanation": "泰姬陵位于印度阿格拉，由莫卧儿皇帝沙贾汗下令建造。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-004",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel monument antique se trouve à Gizeh, en Égypte ?",
+        "options": {
+          "A": "Le Colisée",
+          "B": "Le Parthénon",
+          "C": "Le Panthéon",
+          "D": "La grande pyramide de Khéops"
+        },
+        "explanation": "La grande pyramide de Khéops est située sur le plateau de Gizeh, près du Caire."
+      },
+      "en": {
+        "question": "Which ancient monument is located at Giza in Egypt?",
+        "options": {
+          "A": "The Colosseum",
+          "B": "The Parthenon",
+          "C": "The Pantheon",
+          "D": "The Great Pyramid of Khufu"
+        },
+        "explanation": "The Great Pyramid of Khufu stands on the Giza plateau near Cairo."
+      },
+      "es": {
+        "question": "¿Qué monumento antiguo se encuentra en Guiza, Egipto?",
+        "options": {
+          "A": "El Coliseo",
+          "B": "El Partenón",
+          "C": "El Panteón",
+          "D": "La Gran Pirámide de Keops"
+        },
+        "explanation": "La Gran Pirámide de Keops se encuentra en la meseta de Guiza, cerca de El Cairo."
+      },
+      "pt": {
+        "question": "Qual monumento antigo fica em Gizé, no Egito?",
+        "options": {
+          "A": "O Coliseu",
+          "B": "O Partenon",
+          "C": "O Panteão",
+          "D": "A Grande Pirâmide de Quéops"
+        },
+        "explanation": "A Grande Pirâmide de Quéops fica no planalto de Gizé, perto do Cairo."
+      },
+      "ht": {
+        "question": "Ki moniman ansyen ki nan Giza, nan peyi Lejip?",
+        "options": {
+          "A": "Kolize a",
+          "B": "Patennon an",
+          "C": "Pantheon an",
+          "D": "Gwo Piramid Kéops la"
+        },
+        "explanation": "Gwo Piramid Kéops la chita sou plato Giza a, toupre vil K ap."
+      },
+      "de": {
+        "question": "Welches antike Bauwerk befindet sich in Gizeh in Ägypten?",
+        "options": {
+          "A": "Das Kolosseum",
+          "B": "Der Parthenon",
+          "C": "Das Pantheon",
+          "D": "Die Große Pyramide von Cheops"
+        },
+        "explanation": "Die Große Pyramide von Cheops steht auf dem Plateau von Gizeh nahe Kairo."
+      },
+      "ar": {
+        "question": "أي أثر قديم يقع في الجيزة بمصر؟",
+        "options": {
+          "A": "الكولوسيوم",
+          "B": "البارثينون",
+          "C": "البانثيون",
+          "D": "هرم خوفو الأكبر"
+        },
+        "explanation": "يقع هرم خوفو الأكبر على هضبة الجيزة بالقرب من القاهرة."
+      },
+      "zh-CN": {
+        "question": "哪座古代建筑位于埃及吉萨？",
+        "options": {
+          "A": "罗马斗兽场",
+          "B": "帕特农神庙",
+          "C": "万神殿",
+          "D": "胡夫大金字塔"
+        },
+        "explanation": "胡夫大金字塔位于开罗附近的吉萨高原。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-005",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel monument romain était utilisé pour les combats de gladiateurs ?",
+        "options": {
+          "A": "Le Panthéon",
+          "B": "Le Colisée",
+          "C": "Le Forum romain",
+          "D": "Les thermes de Caracalla"
+        },
+        "explanation": "Le Colisée accueillait notamment des combats de gladiateurs et d'autres spectacles publics."
+      },
+      "en": {
+        "question": "Which Roman monument was used for gladiator contests?",
+        "options": {
+          "A": "The Pantheon",
+          "B": "The Colosseum",
+          "C": "The Roman Forum",
+          "D": "The Baths of Caracalla"
+        },
+        "explanation": "The Colosseum hosted gladiator contests and other public spectacles."
+      },
+      "es": {
+        "question": "¿Qué monumento romano se utilizaba para los combates de gladiadores?",
+        "options": {
+          "A": "El Panteón",
+          "B": "El Coliseo",
+          "C": "El Foro Romano",
+          "D": "Las Termas de Caracalla"
+        },
+        "explanation": "El Coliseo acogía combates de gladiadores y otros espectáculos públicos."
+      },
+      "pt": {
+        "question": "Qual monumento romano era usado para combates de gladiadores?",
+        "options": {
+          "A": "O Panteão",
+          "B": "O Coliseu",
+          "C": "O Fórum Romano",
+          "D": "As Termas de Caracala"
+        },
+        "explanation": "O Coliseu recebia combates de gladiadores e outros espetáculos públicos."
+      },
+      "ht": {
+        "question": "Ki moniman women yo te itilize pou konba gladyatè yo?",
+        "options": {
+          "A": "Pantheon an",
+          "B": "Kolize a",
+          "C": "Fowòm Women an",
+          "D": "Tèm Karakala yo"
+        },
+        "explanation": "Kolize a te konn resevwa konba gladyatè ak lòt espektak piblik."
+      },
+      "de": {
+        "question": "Welches römische Bauwerk wurde für Gladiatorenkämpfe genutzt?",
+        "options": {
+          "A": "Das Pantheon",
+          "B": "Das Kolosseum",
+          "C": "Das Forum Romanum",
+          "D": "Die Caracalla-Thermen"
+        },
+        "explanation": "Im Kolosseum fanden Gladiatorenkämpfe und andere öffentliche Veranstaltungen statt."
+      },
+      "ar": {
+        "question": "أي معلم روماني استُخدم لمعارك المصارعين؟",
+        "options": {
+          "A": "البانثيون",
+          "B": "الكولوسيوم",
+          "C": "المنتدى الروماني",
+          "D": "حمامات كركلا"
+        },
+        "explanation": "استضاف الكولوسيوم معارك المصارعين وعروضًا عامة أخرى."
+      },
+      "zh-CN": {
+        "question": "哪座罗马建筑曾用于举办角斗士比赛？",
+        "options": {
+          "A": "万神殿",
+          "B": "罗马斗兽场",
+          "C": "古罗马广场",
+          "D": "卡拉卡拉浴场"
+        },
+        "explanation": "罗马斗兽场曾举办角斗士比赛和其他公共表演。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-006",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Dans quelle ville se trouve le Parthénon ?",
+        "options": {
+          "A": "Athènes",
+          "B": "Istanbul",
+          "C": "Alexandrie",
+          "D": "Sparte"
+        },
+        "explanation": "Le Parthénon est un ancien temple grec situé sur l'Acropole d'Athènes."
+      },
+      "en": {
+        "question": "In which city is the Parthenon located?",
+        "options": {
+          "A": "Athens",
+          "B": "Istanbul",
+          "C": "Alexandria",
+          "D": "Sparta"
+        },
+        "explanation": "The Parthenon is an ancient Greek temple on the Acropolis of Athens."
+      },
+      "es": {
+        "question": "¿En qué ciudad se encuentra el Partenón?",
+        "options": {
+          "A": "Atenas",
+          "B": "Estambul",
+          "C": "Alejandría",
+          "D": "Esparta"
+        },
+        "explanation": "El Partenón es un antiguo templo griego situado en la Acrópolis de Atenas."
+      },
+      "pt": {
+        "question": "Em que cidade fica o Partenon?",
+        "options": {
+          "A": "Atenas",
+          "B": "Istambul",
+          "C": "Alexandria",
+          "D": "Esparta"
+        },
+        "explanation": "O Partenon é um antigo templo grego localizado na Acrópole de Atenas."
+      },
+      "ht": {
+        "question": "Nan ki vil Parthenon an ye?",
+        "options": {
+          "A": "Atèn",
+          "B": "Istanbul",
+          "C": "Aleksandri",
+          "D": "Espòt"
+        },
+        "explanation": "Parthenon an se yon ansyen tanp grèk ki sou Akwopòl Atèn nan."
+      },
+      "de": {
+        "question": "In welcher Stadt befindet sich der Parthenon?",
+        "options": {
+          "A": "Athen",
+          "B": "Istanbul",
+          "C": "Alexandria",
+          "D": "Sparta"
+        },
+        "explanation": "Der Parthenon ist ein antiker griechischer Tempel auf der Akropolis von Athen."
+      },
+      "ar": {
+        "question": "في أي مدينة يقع معبد البارثينون؟",
+        "options": {
+          "A": "أثينا",
+          "B": "إسطنبول",
+          "C": "الإسكندرية",
+          "D": "إسبرطة"
+        },
+        "explanation": "البارثينون معبد يوناني قديم يقع على هضبة الأكروبوليس في أثينا."
+      },
+      "zh-CN": {
+        "question": "帕特农神庙位于哪座城市？",
+        "options": {
+          "A": "雅典",
+          "B": "伊斯坦布尔",
+          "C": "亚历山大",
+          "D": "斯巴达"
+        },
+        "explanation": "帕特农神庙是一座古希腊神庙，位于雅典卫城。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-007",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel monument de Londres abrite une célèbre horloge appelée Big Ben ?",
+        "options": {
+          "A": "La tour de Londres",
+          "B": "Le Tower Bridge",
+          "C": "Le palais de Buckingham",
+          "D": "Le palais de Westminster"
+        },
+        "explanation": "Big Ben est le surnom de la grande cloche de la tour Elizabeth, au palais de Westminster."
+      },
+      "en": {
+        "question": "Which London landmark houses the famous clock commonly called Big Ben?",
+        "options": {
+          "A": "The Tower of London",
+          "B": "Tower Bridge",
+          "C": "Buckingham Palace",
+          "D": "The Palace of Westminster"
+        },
+        "explanation": "Big Ben is the nickname of the great bell in the Elizabeth Tower at the Palace of Westminster."
+      },
+      "es": {
+        "question": "¿Qué monumento de Londres alberga el famoso reloj conocido como Big Ben?",
+        "options": {
+          "A": "La Torre de Londres",
+          "B": "El Tower Bridge",
+          "C": "El Palacio de Buckingham",
+          "D": "El Palacio de Westminster"
+        },
+        "explanation": "Big Ben es el apodo de la gran campana de la Torre Elizabeth, en el Palacio de Westminster."
+      },
+      "pt": {
+        "question": "Qual monumento de Londres abriga o famoso relógio conhecido como Big Ben?",
+        "options": {
+          "A": "A Torre de Londres",
+          "B": "A Tower Bridge",
+          "C": "O Palácio de Buckingham",
+          "D": "O Palácio de Westminster"
+        },
+        "explanation": "Big Ben é o apelido do grande sino da Torre Elizabeth, no Palácio de Westminster."
+      },
+      "ht": {
+        "question": "Ki moniman nan Lond ki gen gwo revèy yo rele Big Ben an?",
+        "options": {
+          "A": "Tower of London",
+          "B": "Tower Bridge",
+          "C": "Palè Buckingham",
+          "D": "Palè Westminster"
+        },
+        "explanation": "Big Ben se non yo bay gwo klòch ki nan Tower Elizabeth la, nan Palè Westminster."
+      },
+      "de": {
+        "question": "Welches Londoner Bauwerk beherbergt die berühmte Uhr, die Big Ben genannt wird?",
+        "options": {
+          "A": "Der Tower of London",
+          "B": "Die Tower Bridge",
+          "C": "Der Buckingham Palace",
+          "D": "Der Palace of Westminster"
+        },
+        "explanation": "Big Ben ist der Spitzname der großen Glocke im Elizabeth Tower des Palace of Westminster."
+      },
+      "ar": {
+        "question": "أي معلم في لندن يضم الساعة الشهيرة المعروفة باسم بيغ بن؟",
+        "options": {
+          "A": "برج لندن",
+          "B": "جسر البرج",
+          "C": "قصر باكنغهام",
+          "D": "قصر وستمنستر"
+        },
+        "explanation": "بيغ بن هو الاسم الشائع للجرس الكبير في برج إليزابيث بقصر وستمنستر."
+      },
+      "zh-CN": {
+        "question": "伦敦哪座建筑内有著名的“大本钟”？",
+        "options": {
+          "A": "伦敦塔",
+          "B": "塔桥",
+          "C": "白金汉宫",
+          "D": "威斯敏斯特宫"
+        },
+        "explanation": "大本钟是威斯敏斯特宫伊丽莎白塔内那口大钟的俗称。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-008",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel célèbre mausolée indien est construit principalement en marbre blanc ?",
+        "options": {
+          "A": "Le Fort Rouge",
+          "B": "La porte de l'Inde",
+          "C": "Le Taj Mahal",
+          "D": "Le palais de Mysore"
+        },
+        "explanation": "Le Taj Mahal est célèbre pour son marbre blanc et son architecture moghole."
+      },
+      "en": {
+        "question": "Which famous Indian mausoleum is built mainly of white marble?",
+        "options": {
+          "A": "The Red Fort",
+          "B": "The India Gate",
+          "C": "The Taj Mahal",
+          "D": "The Mysore Palace"
+        },
+        "explanation": "The Taj Mahal is famous for its white marble and Mughal architecture."
+      },
+      "es": {
+        "question": "¿Qué famoso mausoleo indio está construido principalmente con mármol blanco?",
+        "options": {
+          "A": "El Fuerte Rojo",
+          "B": "La Puerta de la India",
+          "C": "El Taj Mahal",
+          "D": "El Palacio de Mysore"
+        },
+        "explanation": "El Taj Mahal es famoso por su mármol blanco y su arquitectura mogola."
+      },
+      "pt": {
+        "question": "Qual famoso mausoléu indiano foi construído principalmente em mármore branco?",
+        "options": {
+          "A": "O Forte Vermelho",
+          "B": "O Portão da Índia",
+          "C": "O Taj Mahal",
+          "D": "O Palácio de Mysore"
+        },
+        "explanation": "O Taj Mahal é famoso por seu mármore branco e sua arquitetura mogol."
+      },
+      "ht": {
+        "question": "Ki pi popilè mozole Endyen ki fèt sitou ak mab blan?",
+        "options": {
+          "A": "Fò Wouj la",
+          "B": "Pòtay End la",
+          "C": "Taj Mahal la",
+          "D": "Palè Mysore la"
+        },
+        "explanation": "Taj Mahal la popilè pou mab blan li ak achitekti mogòl li."
+      },
+      "de": {
+        "question": "Welches berühmte indische Mausoleum besteht hauptsächlich aus weißem Marmor?",
+        "options": {
+          "A": "Das Rote Fort",
+          "B": "Das India Gate",
+          "C": "Das Taj Mahal",
+          "D": "Der Mysore-Palast"
+        },
+        "explanation": "Das Taj Mahal ist für seinen weißen Marmor und seine Mogularchitektur bekannt."
+      },
+      "ar": {
+        "question": "أي ضريح هندي شهير بُني أساسًا من الرخام الأبيض؟",
+        "options": {
+          "A": "القلعة الحمراء",
+          "B": "بوابة الهند",
+          "C": "تاج محل",
+          "D": "قصر ميسور"
+        },
+        "explanation": "يشتهر تاج محل برخامه الأبيض وعمارة العصر المغولي."
+      },
+      "zh-CN": {
+        "question": "哪座著名的印度陵墓主要由白色大理石建成？",
+        "options": {
+          "A": "红堡",
+          "B": "印度门",
+          "C": "泰姬陵",
+          "D": "迈索尔宫"
+        },
+        "explanation": "泰姬陵以白色大理石和莫卧儿建筑风格闻名。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-009",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel monument de Washington est dédié au premier président des États-Unis ?",
+        "options": {
+          "A": "Le Lincoln Memorial",
+          "B": "Le Washington Monument",
+          "C": "Le Capitole",
+          "D": "Le Jefferson Memorial"
+        },
+        "explanation": "Le Washington Monument rend hommage à George Washington, premier président des États-Unis."
+      },
+      "en": {
+        "question": "Which Washington, D.C. monument is dedicated to the first president of the United States?",
+        "options": {
+          "A": "The Lincoln Memorial",
+          "B": "The Washington Monument",
+          "C": "The Capitol",
+          "D": "The Jefferson Memorial"
+        },
+        "explanation": "The Washington Monument honors George Washington, the first U.S. president."
+      },
+      "es": {
+        "question": "¿Qué monumento de Washington está dedicado al primer presidente de Estados Unidos?",
+        "options": {
+          "A": "El Monumento a Lincoln",
+          "B": "El Monumento a Washington",
+          "C": "El Capitolio",
+          "D": "El Monumento a Jefferson"
+        },
+        "explanation": "El Monumento a Washington rinde homenaje a George Washington, primer presidente estadounidense."
+      },
+      "pt": {
+        "question": "Qual monumento de Washington é dedicado ao primeiro presidente dos Estados Unidos?",
+        "options": {
+          "A": "O Memorial Lincoln",
+          "B": "O Monumento a Washington",
+          "C": "O Capitólio",
+          "D": "O Memorial Jefferson"
+        },
+        "explanation": "O Monumento a Washington homenageia George Washington, primeiro presidente dos Estados Unidos."
+      },
+      "ht": {
+        "question": "Ki moniman nan Washington ki dedye ak premye prezidan Etazini an?",
+        "options": {
+          "A": "Lincoln Memorial",
+          "B": "Washington Monument",
+          "C": "Kapitol la",
+          "D": "Jefferson Memorial"
+        },
+        "explanation": "Washington Monument onore George Washington, premye prezidan Etazini."
+      },
+      "de": {
+        "question": "Welches Denkmal in Washington ist dem ersten Präsidenten der Vereinigten Staaten gewidmet?",
+        "options": {
+          "A": "Das Lincoln Memorial",
+          "B": "Das Washington Monument",
+          "C": "Das Kapitol",
+          "D": "Das Jefferson Memorial"
+        },
+        "explanation": "Das Washington Monument ehrt George Washington, den ersten Präsidenten der Vereinigten Staaten."
+      },
+      "ar": {
+        "question": "أي نصب تذكاري في واشنطن مخصص لأول رئيس للولايات المتحدة؟",
+        "options": {
+          "A": "نصب لينكولن التذكاري",
+          "B": "نصب واشنطن التذكاري",
+          "C": "مبنى الكابيتول",
+          "D": "نصب جيفرسون التذكاري"
+        },
+        "explanation": "يكرّم نصب واشنطن جورج واشنطن، أول رئيس للولايات المتحدة."
+      },
+      "zh-CN": {
+        "question": "华盛顿特区哪座纪念碑是为了纪念美国第一任总统而建的？",
+        "options": {
+          "A": "林肯纪念堂",
+          "B": "华盛顿纪念碑",
+          "C": "国会大厦",
+          "D": "杰斐逊纪念堂"
+        },
+        "explanation": "华盛顿纪念碑是为了纪念美国第一任总统乔治·华盛顿。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-010",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel monument célèbre marque l'entrée du port de New York ?",
+        "options": {
+          "A": "Le Golden Gate Bridge",
+          "B": "Le pont de Brooklyn",
+          "C": "L'Empire State Building",
+          "D": "La statue de la Liberté"
+        },
+        "explanation": "La statue de la Liberté se trouve sur Liberty Island, dans le port de New York."
+      },
+      "en": {
+        "question": "Which famous monument stands at the entrance to New York Harbor?",
+        "options": {
+          "A": "The Golden Gate Bridge",
+          "B": "The Brooklyn Bridge",
+          "C": "The Empire State Building",
+          "D": "The Statue of Liberty"
+        },
+        "explanation": "The Statue of Liberty stands on Liberty Island in New York Harbor."
+      },
+      "es": {
+        "question": "¿Qué famoso monumento se encuentra en la entrada del puerto de Nueva York?",
+        "options": {
+          "A": "El puente Golden Gate",
+          "B": "El puente de Brooklyn",
+          "C": "El Empire State Building",
+          "D": "La Estatua de la Libertad"
+        },
+        "explanation": "La Estatua de la Libertad se encuentra en la isla Liberty, en el puerto de Nueva York."
+      },
+      "pt": {
+        "question": "Qual monumento famoso fica na entrada do porto de Nova York?",
+        "options": {
+          "A": "A Ponte Golden Gate",
+          "B": "A Ponte do Brooklyn",
+          "C": "O Empire State Building",
+          "D": "A Estátua da Liberdade"
+        },
+        "explanation": "A Estátua da Liberdade fica na Ilha da Liberdade, no porto de Nova York."
+      },
+      "ht": {
+        "question": "Ki moniman popilè ki make antre pò New York la?",
+        "options": {
+          "A": "Golden Gate Bridge",
+          "B": "Pon Brooklyn nan",
+          "C": "Empire State Building",
+          "D": "Estati Libète a"
+        },
+        "explanation": "Estati Libète a chita sou zile Liberty, nan pò New York la."
+      },
+      "de": {
+        "question": "Welches berühmte Denkmal steht an der Einfahrt zum Hafen von New York?",
+        "options": {
+          "A": "Die Golden Gate Bridge",
+          "B": "Die Brooklyn Bridge",
+          "C": "Das Empire State Building",
+          "D": "Die Freiheitsstatue"
+        },
+        "explanation": "Die Freiheitsstatue steht auf Liberty Island im Hafen von New York."
+      },
+      "ar": {
+        "question": "أي معلم شهير يقع عند مدخل ميناء نيويورك؟",
+        "options": {
+          "A": "جسر البوابة الذهبية",
+          "B": "جسر بروكلين",
+          "C": "مبنى إمباير ستيت",
+          "D": "تمثال الحرية"
+        },
+        "explanation": "يقع تمثال الحرية في جزيرة الحرية داخل ميناء نيويورك."
+      },
+      "zh-CN": {
+        "question": "哪座著名纪念建筑位于纽约港入口处？",
+        "options": {
+          "A": "金门大桥",
+          "B": "布鲁克林大桥",
+          "C": "帝国大厦",
+          "D": "自由女神像"
+        },
+        "explanation": "自由女神像位于纽约港内的自由岛上。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-011",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel édifice religieux de Rome est célèbre pour son immense coupole ?",
+        "options": {
+          "A": "Le Panthéon",
+          "B": "La basilique Saint-Marc",
+          "C": "La cathédrale de Milan",
+          "D": "La basilique Saint-Paul-hors-les-Murs"
+        },
+        "explanation": "Le Panthéon de Rome possède une grande coupole en béton, remarquable pour son ouverture centrale."
+      },
+      "en": {
+        "question": "Which religious building in Rome is famous for its enormous dome?",
+        "options": {
+          "A": "The Pantheon",
+          "B": "St Mark's Basilica",
+          "C": "Milan Cathedral",
+          "D": "The Basilica of Saint Paul Outside the Walls"
+        },
+        "explanation": "Rome's Pantheon has a large concrete dome with a remarkable central opening."
+      },
+      "es": {
+        "question": "¿Qué edificio religioso de Roma es famoso por su enorme cúpula?",
+        "options": {
+          "A": "El Panteón",
+          "B": "La Basílica de San Marcos",
+          "C": "La Catedral de Milán",
+          "D": "La Basílica de San Pablo Extramuros"
+        },
+        "explanation": "El Panteón de Roma posee una gran cúpula de hormigón con una abertura central."
+      },
+      "pt": {
+        "question": "Qual edifício religioso de Roma é famoso por sua enorme cúpula?",
+        "options": {
+          "A": "O Panteão",
+          "B": "A Basílica de São Marcos",
+          "C": "A Catedral de Milão",
+          "D": "A Basílica de São Paulo Extramuros"
+        },
+        "explanation": "O Panteão de Roma possui uma grande cúpula de concreto com uma abertura central."
+      },
+      "ht": {
+        "question": "Ki bilding relijye nan Wòm ki popilè pou gwo dòm li a?",
+        "options": {
+          "A": "Pantheon an",
+          "B": "Bazilik Sen Mak la",
+          "C": "Katedral Milan an",
+          "D": "Bazilik Sen Pòl Deyò Miray yo"
+        },
+        "explanation": "Pantheon Wòm nan gen yon gwo dòm an beton ak yon ouvèti nan mitan li."
+      },
+      "de": {
+        "question": "Welches religiöse Gebäude in Rom ist für seine riesige Kuppel bekannt?",
+        "options": {
+          "A": "Das Pantheon",
+          "B": "Der Markusdom",
+          "C": "Der Mailänder Dom",
+          "D": "Die Basilika Sankt Paul vor den Mauern"
+        },
+        "explanation": "Das Pantheon in Rom besitzt eine große Betonkuppel mit einer bemerkenswerten Öffnung in der Mitte."
+      },
+      "ar": {
+        "question": "أي مبنى ديني في روما يشتهر بقبته الضخمة؟",
+        "options": {
+          "A": "البانثيون",
+          "B": "كاتدرائية القديس مرقس",
+          "C": "كاتدرائية ميلانو",
+          "D": "بازيليك القديس بولس خارج الأسوار"
+        },
+        "explanation": "يتميز بانثيون روما بقبة خرسانية كبيرة وفتحة دائرية في وسطها."
+      },
+      "zh-CN": {
+        "question": "罗马哪座宗教建筑以巨大的穹顶闻名？",
+        "options": {
+          "A": "万神殿",
+          "B": "圣马可大教堂",
+          "C": "米兰大教堂",
+          "D": "城外圣保禄大殿"
+        },
+        "explanation": "罗马万神殿拥有一座大型混凝土穹顶，中央有一个著名的圆形开口。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-012",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Dans quel pays se trouve le site archéologique de Pétra ?",
+        "options": {
+          "A": "Égypte",
+          "B": "Grèce",
+          "C": "Jordanie",
+          "D": "Turquie"
+        },
+        "explanation": "Pétra est une ancienne cité nabatéenne située dans le sud de la Jordanie."
+      },
+      "en": {
+        "question": "In which country is the archaeological site of Petra located?",
+        "options": {
+          "A": "Egypt",
+          "B": "Greece",
+          "C": "Jordan",
+          "D": "Turkey"
+        },
+        "explanation": "Petra is an ancient Nabataean city in southern Jordan."
+      },
+      "es": {
+        "question": "¿En qué país se encuentra el sitio arqueológico de Petra?",
+        "options": {
+          "A": "Egipto",
+          "B": "Grecia",
+          "C": "Jordania",
+          "D": "Turquía"
+        },
+        "explanation": "Petra es una antigua ciudad nabatea situada en el sur de Jordania."
+      },
+      "pt": {
+        "question": "Em que país fica o sítio arqueológico de Petra?",
+        "options": {
+          "A": "Egito",
+          "B": "Grécia",
+          "C": "Jordânia",
+          "D": "Turquia"
+        },
+        "explanation": "Petra é uma antiga cidade nabateia localizada no sul da Jordânia."
+      },
+      "ht": {
+        "question": "Nan ki peyi sit akeyolojik Petra a ye?",
+        "options": {
+          "A": "Lejip",
+          "B": "Grès",
+          "C": "Jòdani",
+          "D": "Latiki"
+        },
+        "explanation": "Petra se yon ansyen vil nabateyen ki nan sid peyi Jòdani."
+      },
+      "de": {
+        "question": "In welchem Land befindet sich die archäologische Stätte Petra?",
+        "options": {
+          "A": "Ägypten",
+          "B": "Griechenland",
+          "C": "Jordanien",
+          "D": "Türkei"
+        },
+        "explanation": "Petra ist eine antike Nabatäerstadt im Süden Jordaniens."
+      },
+      "ar": {
+        "question": "في أي دولة يقع الموقع الأثري البتراء؟",
+        "options": {
+          "A": "مصر",
+          "B": "اليونان",
+          "C": "الأردن",
+          "D": "تركيا"
+        },
+        "explanation": "البتراء مدينة نبطية قديمة تقع في جنوب الأردن."
+      },
+      "zh-CN": {
+        "question": "佩特拉考古遗址位于哪个国家？",
+        "options": {
+          "A": "埃及",
+          "B": "希腊",
+          "C": "约旦",
+          "D": "土耳其"
+        },
+        "explanation": "佩特拉是位于约旦南部的一座古代纳巴泰城市。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-013",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel célèbre pont relie San Francisco au comté de Marin en Californie ?",
+        "options": {
+          "A": "Le pont de Brooklyn",
+          "B": "Le Golden Gate Bridge",
+          "C": "Le pont du Rialto",
+          "D": "Le pont de Londres"
+        },
+        "explanation": "Le Golden Gate Bridge traverse le détroit du Golden Gate, entre San Francisco et le comté de Marin."
+      },
+      "en": {
+        "question": "Which famous bridge connects San Francisco to Marin County in California?",
+        "options": {
+          "A": "The Brooklyn Bridge",
+          "B": "The Golden Gate Bridge",
+          "C": "The Rialto Bridge",
+          "D": "London Bridge"
+        },
+        "explanation": "The Golden Gate Bridge crosses the Golden Gate Strait between San Francisco and Marin County."
+      },
+      "es": {
+        "question": "¿Qué famoso puente conecta San Francisco con el condado de Marin, en California?",
+        "options": {
+          "A": "El puente de Brooklyn",
+          "B": "El puente Golden Gate",
+          "C": "El puente de Rialto",
+          "D": "El puente de Londres"
+        },
+        "explanation": "El puente Golden Gate cruza el estrecho del Golden Gate entre San Francisco y el condado de Marin."
+      },
+      "pt": {
+        "question": "Qual ponte famosa liga São Francisco ao condado de Marin, na Califórnia?",
+        "options": {
+          "A": "A Ponte do Brooklyn",
+          "B": "A Ponte Golden Gate",
+          "C": "A Ponte de Rialto",
+          "D": "A Ponte de Londres"
+        },
+        "explanation": "A Ponte Golden Gate atravessa o estreito Golden Gate entre São Francisco e o condado de Marin."
+      },
+      "ht": {
+        "question": "Ki pon popilè ki konekte San Francisco ak konte Marin nan Kalifòni?",
+        "options": {
+          "A": "Pon Brooklyn nan",
+          "B": "Golden Gate Bridge",
+          "C": "Pon Rialto a",
+          "D": "Pon Lond lan"
+        },
+        "explanation": "Golden Gate Bridge travèse kanal Golden Gate la ant San Francisco ak konte Marin."
+      },
+      "de": {
+        "question": "Welche berühmte Brücke verbindet San Francisco mit dem Marin County in Kalifornien?",
+        "options": {
+          "A": "Die Brooklyn Bridge",
+          "B": "Die Golden Gate Bridge",
+          "C": "Die Rialtobrücke",
+          "D": "Die London Bridge"
+        },
+        "explanation": "Die Golden Gate Bridge überquert die Golden-Gate-Meerenge zwischen San Francisco und Marin County."
+      },
+      "ar": {
+        "question": "أي جسر شهير يربط سان فرانسيسكو بمقاطعة مارين في كاليفورنيا؟",
+        "options": {
+          "A": "جسر بروكلين",
+          "B": "جسر البوابة الذهبية",
+          "C": "جسر ريالتو",
+          "D": "جسر لندن"
+        },
+        "explanation": "يعبر جسر البوابة الذهبية مضيق البوابة الذهبية بين سان فرانسيسكو ومقاطعة مارين."
+      },
+      "zh-CN": {
+        "question": "哪座著名大桥连接加利福尼亚州的旧金山和马林县？",
+        "options": {
+          "A": "布鲁克林大桥",
+          "B": "金门大桥",
+          "C": "里亚托桥",
+          "D": "伦敦桥"
+        },
+        "explanation": "金门大桥横跨金门海峡，连接旧金山和马林县。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-014",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel monument de Paris est célèbre pour son arche monumentale située sur la place Charles-de-Gaulle ?",
+        "options": {
+          "A": "La colonne Vendôme",
+          "B": "Le Panthéon",
+          "C": "La Sainte-Chapelle",
+          "D": "L'Arc de Triomphe"
+        },
+        "explanation": "L'Arc de Triomphe se trouve au centre de la place Charles-de-Gaulle, à l'extrémité des Champs-Élysées."
+      },
+      "en": {
+        "question": "Which Paris monument is famous for its monumental arch on Place Charles-de-Gaulle?",
+        "options": {
+          "A": "The Vendôme Column",
+          "B": "The Panthéon",
+          "C": "Sainte-Chapelle",
+          "D": "The Arc de Triomphe"
+        },
+        "explanation": "The Arc de Triomphe stands in the center of Place Charles-de-Gaulle, at the end of the Champs-Élysées."
+      },
+      "es": {
+        "question": "¿Qué monumento de París es famoso por su arco monumental en la plaza Charles-de-Gaulle?",
+        "options": {
+          "A": "La columna Vendôme",
+          "B": "El Panteón",
+          "C": "La Sainte-Chapelle",
+          "D": "El Arco del Triunfo"
+        },
+        "explanation": "El Arco del Triunfo se encuentra en el centro de la plaza Charles-de-Gaulle, al final de los Campos Elíseos."
+      },
+      "pt": {
+        "question": "Qual monumento de Paris é famoso por seu arco monumental na praça Charles-de-Gaulle?",
+        "options": {
+          "A": "A Coluna de Vendôme",
+          "B": "O Panteão",
+          "C": "A Sainte-Chapelle",
+          "D": "O Arco do Triunfo"
+        },
+        "explanation": "O Arco do Triunfo fica no centro da praça Charles-de-Gaulle, no final da avenida Champs-Élysées."
+      },
+      "ht": {
+        "question": "Ki moniman nan Pari ki popilè pou gwo ark li ki sou plas Charles-de-Gaulle la?",
+        "options": {
+          "A": "Kolòn Vendôme nan",
+          "B": "Pantheon an",
+          "C": "Sainte-Chapelle la",
+          "D": "Ark Triyonf la"
+        },
+        "explanation": "Ark Triyonf la chita nan mitan plas Charles-de-Gaulle la, nan bout Champs-Élysées yo."
+      },
+      "de": {
+        "question": "Welches Pariser Denkmal ist für seinen monumentalen Bogen auf dem Place Charles-de-Gaulle bekannt?",
+        "options": {
+          "A": "Die Vendôme-Säule",
+          "B": "Das Panthéon",
+          "C": "Die Sainte-Chapelle",
+          "D": "Der Arc de Triomphe"
+        },
+        "explanation": "Der Arc de Triomphe steht in der Mitte des Place Charles-de-Gaulle am Ende der Champs-Élysées."
+      },
+      "ar": {
+        "question": "أي معلم في باريس يشتهر بقوسه الضخم في ساحة شارل ديغول؟",
+        "options": {
+          "A": "عمود فاندوم",
+          "B": "البانثيون",
+          "C": "سانت شابيل",
+          "D": "قوس النصر"
+        },
+        "explanation": "يقع قوس النصر في وسط ساحة شارل ديغول عند نهاية شارع الشانزليزيه."
+      },
+      "zh-CN": {
+        "question": "巴黎哪座纪念建筑以位于戴高乐广场上的巨大凯旋门闻名？",
+        "options": {
+          "A": "旺多姆圆柱",
+          "B": "先贤祠",
+          "C": "圣礼拜堂",
+          "D": "凯旋门"
+        },
+        "explanation": "凯旋门位于戴高乐广场中央，靠近香榭丽舍大街的尽头。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-015",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel monument japonais est un ancien château célèbre de la ville de Himeji ?",
+        "options": {
+          "A": "Le château de Himeji",
+          "B": "Le palais impérial de Tokyo",
+          "C": "Le château d'Osaka",
+          "D": "Le temple Kiyomizu-dera"
+        },
+        "explanation": "Le château de Himeji est un château historique japonais connu pour son extérieur blanc."
+      },
+      "en": {
+        "question": "Which Japanese monument is a famous historic castle in the city of Himeji?",
+        "options": {
+          "A": "Himeji Castle",
+          "B": "The Tokyo Imperial Palace",
+          "C": "Osaka Castle",
+          "D": "Kiyomizu-dera Temple"
+        },
+        "explanation": "Himeji Castle is a historic Japanese castle known for its white exterior."
+      },
+      "es": {
+        "question": "¿Qué monumento japonés es un famoso castillo histórico de la ciudad de Himeji?",
+        "options": {
+          "A": "El Castillo de Himeji",
+          "B": "El Palacio Imperial de Tokio",
+          "C": "El Castillo de Osaka",
+          "D": "El templo Kiyomizu-dera"
+        },
+        "explanation": "El Castillo de Himeji es un castillo histórico japonés conocido por su exterior blanco."
+      },
+      "pt": {
+        "question": "Qual monumento japonês é um famoso castelo histórico da cidade de Himeji?",
+        "options": {
+          "A": "Castelo de Himeji",
+          "B": "Palácio Imperial de Tóquio",
+          "C": "Castelo de Osaka",
+          "D": "Templo Kiyomizu-dera"
+        },
+        "explanation": "O Castelo de Himeji é um castelo histórico japonês conhecido por seu exterior branco."
+      },
+      "ht": {
+        "question": "Ki moniman Japonè ki se yon chato istorik popilè nan vil Himeji?",
+        "options": {
+          "A": "Chato Himeji a",
+          "B": "Palè Enperyal Tokyo a",
+          "C": "Chato Osaka a",
+          "D": "Tanp Kiyomizu-dera a"
+        },
+        "explanation": "Chato Himeji a se yon chato istorik Japonè ki popilè pou aparans blan li."
+      },
+      "de": {
+        "question": "Welches japanische Bauwerk ist eine berühmte historische Burg in der Stadt Himeji?",
+        "options": {
+          "A": "Die Burg Himeji",
+          "B": "Der Kaiserpalast Tokio",
+          "C": "Die Burg Osaka",
+          "D": "Der Kiyomizu-dera-Tempel"
+        },
+        "explanation": "Die Burg Himeji ist eine historische japanische Burg, die für ihr weißes Äußeres bekannt ist."
+      },
+      "ar": {
+        "question": "أي معلم ياباني هو قلعة تاريخية شهيرة في مدينة هيميجي؟",
+        "options": {
+          "A": "قلعة هيميجي",
+          "B": "القصر الإمبراطوري في طوكيو",
+          "C": "قلعة أوساكا",
+          "D": "معبد كيوميزو ديرا"
+        },
+        "explanation": "قلعة هيميجي قلعة يابانية تاريخية تشتهر بمظهرها الأبيض."
+      },
+      "zh-CN": {
+        "question": "哪座日本建筑是姬路市著名的历史城堡？",
+        "options": {
+          "A": "姬路城",
+          "B": "东京皇居",
+          "C": "大阪城",
+          "D": "清水寺"
+        },
+        "explanation": "姬路城是一座日本历史城堡，以白色外观而闻名。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-016",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel monument de Chine est une ancienne fortification construite et agrandie au fil des siècles ?",
+        "options": {
+          "A": "La Cité interdite",
+          "B": "Le temple du Ciel",
+          "C": "La Grande Muraille",
+          "D": "Le palais d'Été"
+        },
+        "explanation": "La Grande Muraille de Chine est un vaste ensemble de fortifications édifiées et modifiées pendant de nombreuses dynasties."
+      },
+      "en": {
+        "question": "Which Chinese monument is an ancient fortification built and expanded over many centuries?",
+        "options": {
+          "A": "The Forbidden City",
+          "B": "The Temple of Heaven",
+          "C": "The Great Wall",
+          "D": "The Summer Palace"
+        },
+        "explanation": "The Great Wall of China is an extensive system of fortifications built and modified across many dynasties."
+      },
+      "es": {
+        "question": "¿Qué monumento de China es una antigua fortificación construida y ampliada a lo largo de los siglos?",
+        "options": {
+          "A": "La Ciudad Prohibida",
+          "B": "El Templo del Cielo",
+          "C": "La Gran Muralla",
+          "D": "El Palacio de Verano"
+        },
+        "explanation": "La Gran Muralla China es un amplio sistema de fortificaciones construido y modificado durante numerosas dinastías."
+      },
+      "pt": {
+        "question": "Qual monumento da China é uma antiga fortificação construída e ampliada ao longo dos séculos?",
+        "options": {
+          "A": "A Cidade Proibida",
+          "B": "O Templo do Céu",
+          "C": "A Grande Muralha",
+          "D": "O Palácio de Verão"
+        },
+        "explanation": "A Grande Muralha da China é um vasto conjunto de fortificações construídas e modificadas durante várias dinastias."
+      },
+      "ht": {
+        "question": "Ki moniman nan Lachin ki se yon ansyen fò yo te konstwi epi agrandi pandan plizyè syèk?",
+        "options": {
+          "A": "Vil Entèdi a",
+          "B": "Tanp Syèl la",
+          "C": "Gwo Miray Lachin nan",
+          "D": "Palè Ete a"
+        },
+        "explanation": "Gwo Miray Lachin nan se yon gwo sistèm fò yo te konstwi epi modifye pandan plizyè dinasti."
+      },
+      "de": {
+        "question": "Welches chinesische Bauwerk ist eine alte Befestigungsanlage, die über viele Jahrhunderte gebaut und erweitert wurde?",
+        "options": {
+          "A": "Die Verbotene Stadt",
+          "B": "Der Himmelstempel",
+          "C": "Die Große Mauer",
+          "D": "Der Sommerpalast"
+        },
+        "explanation": "Die Chinesische Mauer ist ein weitläufiges Befestigungssystem, das unter vielen Dynastien errichtet und verändert wurde."
+      },
+      "ar": {
+        "question": "أي معلم صيني هو تحصين قديم بُني ووُسّع على مدى قرون؟",
+        "options": {
+          "A": "المدينة المحرمة",
+          "B": "معبد السماء",
+          "C": "سور الصين العظيم",
+          "D": "القصر الصيفي"
+        },
+        "explanation": "سور الصين العظيم نظام واسع من التحصينات بُني وعُدّل خلال عصور سلالات حاكمة عديدة."
+      },
+      "zh-CN": {
+        "question": "中国哪座古代建筑是经过多个世纪修建和扩建的防御工事？",
+        "options": {
+          "A": "紫禁城",
+          "B": "天坛",
+          "C": "长城",
+          "D": "颐和园"
+        },
+        "explanation": "中国长城是一套庞大的防御工事，历经多个朝代修建和改造。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-017",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel monument de Sydney est célèbre pour son toit composé de formes évoquant des voiles ?",
+        "options": {
+          "A": "Le Harbour Bridge",
+          "B": "L'Opéra de Sydney",
+          "C": "La Sydney Tower",
+          "D": "Le Queen Victoria Building"
+        },
+        "explanation": "L'Opéra de Sydney est reconnaissable à ses coques de toiture qui rappellent des voiles."
+      },
+      "en": {
+        "question": "Which Sydney landmark is famous for its roof shapes resembling sails?",
+        "options": {
+          "A": "The Harbour Bridge",
+          "B": "The Sydney Opera House",
+          "C": "The Sydney Tower",
+          "D": "The Queen Victoria Building"
+        },
+        "explanation": "The Sydney Opera House is recognizable for its shell-like roof structures that resemble sails."
+      },
+      "es": {
+        "question": "¿Qué monumento de Sídney es famoso por su techo formado por estructuras que recuerdan a velas?",
+        "options": {
+          "A": "El puente del puerto",
+          "B": "La Ópera de Sídney",
+          "C": "La Torre de Sídney",
+          "D": "El edificio Queen Victoria"
+        },
+        "explanation": "La Ópera de Sídney se reconoce por sus estructuras de techo que recuerdan a velas."
+      },
+      "pt": {
+        "question": "Qual monumento de Sydney é famoso por seu teto com formas que lembram velas?",
+        "options": {
+          "A": "A Harbour Bridge",
+          "B": "A Ópera de Sydney",
+          "C": "A Sydney Tower",
+          "D": "O Queen Victoria Building"
+        },
+        "explanation": "A Ópera de Sydney é reconhecida pelas estruturas de cobertura que lembram velas."
+      },
+      "ht": {
+        "question": "Ki moniman nan Sydney ki popilè pou do kay li ki sanble ak vwal bato?",
+        "options": {
+          "A": "Harbour Bridge la",
+          "B": "Opera Sydney a",
+          "C": "Sydney Tower la",
+          "D": "Queen Victoria Building lan"
+        },
+        "explanation": "Opera Sydney a fasil pou rekonèt ak fòm do kay li yo ki sanble ak vwal bato."
+      },
+      "de": {
+        "question": "Welches Wahrzeichen Sydneys ist für seine dachförmigen Strukturen bekannt, die an Segel erinnern?",
+        "options": {
+          "A": "Die Harbour Bridge",
+          "B": "Das Opernhaus von Sydney",
+          "C": "Der Sydney Tower",
+          "D": "Das Queen Victoria Building"
+        },
+        "explanation": "Das Opernhaus von Sydney ist an seinen schalenförmigen Dachstrukturen zu erkennen, die an Segel erinnern."
+      },
+      "ar": {
+        "question": "أي معلم في سيدني يشتهر بسقفه الذي يتكوّن من أشكال تشبه الأشرعة؟",
+        "options": {
+          "A": "جسر الميناء",
+          "B": "دار أوبرا سيدني",
+          "C": "برج سيدني",
+          "D": "مبنى الملكة فيكتوريا"
+        },
+        "explanation": "تُعرف دار أوبرا سيدني بهياكل سقفها التي تشبه الأشرعة."
+      },
+      "zh-CN": {
+        "question": "悉尼哪座地标以形似帆船的屋顶结构闻名？",
+        "options": {
+          "A": "海港大桥",
+          "B": "悉尼歌剧院",
+          "C": "悉尼塔",
+          "D": "维多利亚女王大厦"
+        },
+        "explanation": "悉尼歌剧院以类似帆船的贝壳状屋顶结构而闻名。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-018",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel site archéologique du Cambodge est célèbre pour ses temples khmers ?",
+        "options": {
+          "A": "Borobudur",
+          "B": "Bagan",
+          "C": "Ayutthaya",
+          "D": "Angkor"
+        },
+        "explanation": "Angkor est un vaste ensemble archéologique cambodgien, connu notamment pour le temple d'Angkor Vat."
+      },
+      "en": {
+        "question": "Which archaeological site in Cambodia is famous for its Khmer temples?",
+        "options": {
+          "A": "Borobudur",
+          "B": "Bagan",
+          "C": "Ayutthaya",
+          "D": "Angkor"
+        },
+        "explanation": "Angkor is a large archaeological complex in Cambodia, best known for Angkor Wat."
+      },
+      "es": {
+        "question": "¿Qué sitio arqueológico de Camboya es famoso por sus templos jemeres?",
+        "options": {
+          "A": "Borobudur",
+          "B": "Bagan",
+          "C": "Ayutthaya",
+          "D": "Angkor"
+        },
+        "explanation": "Angkor es un gran conjunto arqueológico de Camboya, conocido especialmente por Angkor Wat."
+      },
+      "pt": {
+        "question": "Qual sítio arqueológico do Camboja é famoso por seus templos khmer?",
+        "options": {
+          "A": "Borobudur",
+          "B": "Bagan",
+          "C": "Ayutthaya",
+          "D": "Angkor"
+        },
+        "explanation": "Angkor é um grande complexo arqueológico no Camboja, conhecido especialmente por Angkor Wat."
+      },
+      "ht": {
+        "question": "Ki sit akeyolojik nan Kanbòdj ki popilè pou tanp Khmer li yo?",
+        "options": {
+          "A": "Borobudur",
+          "B": "Bagan",
+          "C": "Ayutthaya",
+          "D": "Angkor"
+        },
+        "explanation": "Angkor se yon gwo sit akeyolojik nan Kanbòdj, ki popilè sitou pou tanp Angkor Wat la."
+      },
+      "de": {
+        "question": "Welche archäologische Stätte in Kambodscha ist für ihre Khmer-Tempel bekannt?",
+        "options": {
+          "A": "Borobudur",
+          "B": "Bagan",
+          "C": "Ayutthaya",
+          "D": "Angkor"
+        },
+        "explanation": "Angkor ist eine große archäologische Anlage in Kambodscha, besonders bekannt für Angkor Wat."
+      },
+      "ar": {
+        "question": "أي موقع أثري في كمبوديا يشتهر بمعابد الخمير؟",
+        "options": {
+          "A": "بوروبودور",
+          "B": "باغان",
+          "C": "أيوثايا",
+          "D": "أنغكور"
+        },
+        "explanation": "أنغكور مجمع أثري واسع في كمبوديا، ويشتهر خصوصًا بمعبد أنغكور وات."
+      },
+      "zh-CN": {
+        "question": "柬埔寨哪处考古遗址以高棉寺庙闻名？",
+        "options": {
+          "A": "婆罗浮屠",
+          "B": "蒲甘",
+          "C": "阿瑜陀耶",
+          "D": "吴哥"
+        },
+        "explanation": "吴哥是柬埔寨一处大型考古遗址群，其中最著名的建筑之一是吴哥窟。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-019",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel monument de Florence est célèbre pour son immense coupole conçue par Filippo Brunelleschi ?",
+        "options": {
+          "A": "La cathédrale Santa Maria del Fiore",
+          "B": "Le palais Pitti",
+          "C": "Le Ponte Vecchio",
+          "D": "La basilique Santa Croce"
+        },
+        "explanation": "Brunelleschi a conçu la célèbre coupole de la cathédrale de Florence, achevée au XVe siècle."
+      },
+      "en": {
+        "question": "Which Florence landmark is famous for its enormous dome designed by Filippo Brunelleschi?",
+        "options": {
+          "A": "Florence Cathedral, Santa Maria del Fiore",
+          "B": "Pitti Palace",
+          "C": "Ponte Vecchio",
+          "D": "Basilica of Santa Croce"
+        },
+        "explanation": "Brunelleschi designed the famous dome of Florence Cathedral, completed in the 15th century."
+      },
+      "es": {
+        "question": "¿Qué monumento de Florencia es famoso por su enorme cúpula diseñada por Filippo Brunelleschi?",
+        "options": {
+          "A": "La catedral de Santa María del Fiore",
+          "B": "El Palacio Pitti",
+          "C": "El Ponte Vecchio",
+          "D": "La basílica de Santa Croce"
+        },
+        "explanation": "Brunelleschi diseñó la famosa cúpula de la catedral de Florencia, terminada en el siglo XV."
+      },
+      "pt": {
+        "question": "Qual monumento de Florença é famoso por sua enorme cúpula projetada por Filippo Brunelleschi?",
+        "options": {
+          "A": "A Catedral de Santa Maria del Fiore",
+          "B": "O Palácio Pitti",
+          "C": "A Ponte Vecchio",
+          "D": "A Basílica de Santa Croce"
+        },
+        "explanation": "Brunelleschi projetou a famosa cúpula da catedral de Florença, concluída no século XV."
+      },
+      "ht": {
+        "question": "Ki moniman nan Florence ki popilè pou gwo dòm Filippo Brunelleschi te konsevwa a?",
+        "options": {
+          "A": "Katedral Santa Maria del Fiore a",
+          "B": "Palè Pitti a",
+          "C": "Pon Vecchio a",
+          "D": "Bazilik Santa Croce a"
+        },
+        "explanation": "Brunelleschi te konsevwa gwo dòm katedral Florence la, ki te fini nan 15yèm syèk la."
+      },
+      "de": {
+        "question": "Welches Bauwerk in Florenz ist für seine riesige, von Filippo Brunelleschi entworfene Kuppel bekannt?",
+        "options": {
+          "A": "Die Kathedrale Santa Maria del Fiore",
+          "B": "Der Palazzo Pitti",
+          "C": "Die Ponte Vecchio",
+          "D": "Die Basilika Santa Croce"
+        },
+        "explanation": "Brunelleschi entwarf die berühmte Kuppel des Florentiner Doms, die im 15. Jahrhundert fertiggestellt wurde."
+      },
+      "ar": {
+        "question": "أي معلم في فلورنسا يشتهر بقبته الضخمة التي صممها فيليبو برونليسكي؟",
+        "options": {
+          "A": "كاتدرائية سانتا ماريا ديل فيوري",
+          "B": "قصر بيتي",
+          "C": "جسر بونتي فيكيو",
+          "D": "بازيليك سانتا كروتشه"
+        },
+        "explanation": "صمم برونليسكي القبة الشهيرة لكاتدرائية فلورنسا، واكتمل بناؤها في القرن الخامس عشر."
+      },
+      "zh-CN": {
+        "question": "佛罗伦萨哪座建筑以菲利波·布鲁内莱斯基设计的巨大穹顶闻名？",
+        "options": {
+          "A": "圣母百花大教堂",
+          "B": "皮蒂宫",
+          "C": "老桥",
+          "D": "圣十字圣殿"
+        },
+        "explanation": "布鲁内莱斯基设计了佛罗伦萨大教堂著名的穹顶，该穹顶于15世纪完工。"
+      }
+    }
+  },
+  {
+    "id": "ART-004-020",
+    "categoryId": "arts",
+    "seriesId": "ART-004",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel monument de Mexico est célèbre pour ses vestiges d'une ancienne cité aztèque ?",
+        "options": {
+          "A": "Le palais des Beaux-Arts",
+          "B": "Le château de Chapultepec",
+          "C": "Le Templo Mayor",
+          "D": "La basilique de Guadalupe"
+        },
+        "explanation": "Le Templo Mayor était un important centre cérémoniel de Tenochtitlan, la capitale de l'empire aztèque."
+      },
+      "en": {
+        "question": "Which Mexico City monument is famous for the remains of an ancient Aztec city?",
+        "options": {
+          "A": "The Palace of Fine Arts",
+          "B": "Chapultepec Castle",
+          "C": "The Templo Mayor",
+          "D": "The Basilica of Guadalupe"
+        },
+        "explanation": "The Templo Mayor was an important ceremonial center in Tenochtitlan, the Aztec capital."
+      },
+      "es": {
+        "question": "¿Qué monumento de Ciudad de México es famoso por los restos de una antigua ciudad azteca?",
+        "options": {
+          "A": "El Palacio de Bellas Artes",
+          "B": "El Castillo de Chapultepec",
+          "C": "El Templo Mayor",
+          "D": "La Basílica de Guadalupe"
+        },
+        "explanation": "El Templo Mayor fue un importante centro ceremonial de Tenochtitlan, la capital del imperio azteca."
+      },
+      "pt": {
+        "question": "Qual monumento da Cidade do México é famoso pelos vestígios de uma antiga cidade asteca?",
+        "options": {
+          "A": "O Palácio de Belas Artes",
+          "B": "O Castelo de Chapultepec",
+          "C": "O Templo Mayor",
+          "D": "A Basílica de Guadalupe"
+        },
+        "explanation": "O Templo Mayor era um importante centro cerimonial de Tenochtitlan, capital do império asteca."
+      },
+      "ht": {
+        "question": "Ki moniman nan vil Meksiko ki popilè pou rès yon ansyen vil Aztèk?",
+        "options": {
+          "A": "Palè Bèl Atizay la",
+          "B": "Chato Chapultepec la",
+          "C": "Templo Mayor la",
+          "D": "Bazilik Guadalupe la"
+        },
+        "explanation": "Templo Mayor la te yon gwo sant seremoni nan Tenochtitlan, kapital anpi Aztèk la."
+      },
+      "de": {
+        "question": "Welches Bauwerk in Mexiko-Stadt ist für die Überreste einer alten Aztekenstadt bekannt?",
+        "options": {
+          "A": "Der Palacio de Bellas Artes",
+          "B": "Das Schloss Chapultepec",
+          "C": "Der Templo Mayor",
+          "D": "Die Basilika von Guadalupe"
+        },
+        "explanation": "Der Templo Mayor war ein wichtiges Zeremonialzentrum von Tenochtitlan, der Hauptstadt des Aztekenreiches."
+      },
+      "ar": {
+        "question": "أي معلم في مكسيكو سيتي يشتهر ببقايا مدينة أزتيكية قديمة؟",
+        "options": {
+          "A": "قصر الفنون الجميلة",
+          "B": "قلعة تشابولتيبيك",
+          "C": "معبد تيمبلو مايور",
+          "D": "بازيليك غوادالوبي"
+        },
+        "explanation": "كان معبد تيمبلو مايور مركزًا احتفاليًا مهمًا في تينوتشتيتلان، عاصمة إمبراطورية الأزتك."
+      },
+      "zh-CN": {
+        "question": "墨西哥城哪处遗址以古代阿兹特克城市的遗迹闻名？",
+        "options": {
+          "A": "美术宫",
+          "B": "查普尔特佩克城堡",
+          "C": "大神庙",
+          "D": "瓜达卢佩圣母圣殿"
+        },
+        "explanation": "大神庙曾是特诺奇蒂特兰的重要祭祀中心，而特诺奇蒂特兰是阿兹特克帝国的首都。"
+      }
+    }
+  }
+]

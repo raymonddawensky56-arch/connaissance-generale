@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "ART-005-001",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique est associé à Claude Monet et à la peinture de la lumière ?",
+        "options": {
+          "A": "Le cubisme",
+          "B": "L'impressionnisme",
+          "C": "Le surréalisme",
+          "D": "Le futurisme"
+        },
+        "explanation": "Claude Monet est l'une des figures majeures de l'impressionnisme, qui cherche à représenter les effets de la lumière."
+      },
+      "en": {
+        "question": "Which art movement is associated with Claude Monet and the painting of light?",
+        "options": {
+          "A": "Cubism",
+          "B": "Impressionism",
+          "C": "Surrealism",
+          "D": "Futurism"
+        },
+        "explanation": "Claude Monet is a major figure of Impressionism, which seeks to capture the effects of light."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico se asocia con Claude Monet y la pintura de la luz?",
+        "options": {
+          "A": "Cubismo",
+          "B": "Impresionismo",
+          "C": "Surrealismo",
+          "D": "Futurismo"
+        },
+        "explanation": "Claude Monet es una figura destacada del impresionismo, que busca representar los efectos de la luz."
+      },
+      "pt": {
+        "question": "Qual movimento artístico está associado a Claude Monet e à pintura da luz?",
+        "options": {
+          "A": "Cubismo",
+          "B": "Impressionismo",
+          "C": "Surrealismo",
+          "D": "Futurismo"
+        },
+        "explanation": "Claude Monet é uma das principais figuras do impressionismo, que procura representar os efeitos da luz."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki asosye ak Claude Monet ak penti limyè a?",
+        "options": {
+          "A": "Kibis",
+          "B": "Enpresyonis",
+          "C": "Sipreyalis",
+          "D": "Futiris"
+        },
+        "explanation": "Claude Monet se youn nan pi gwo reprezantan enpresyonis la, ki chèche montre efè limyè."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung wird mit Claude Monet und der Darstellung des Lichts verbunden?",
+        "options": {
+          "A": "Kubismus",
+          "B": "Impressionismus",
+          "C": "Surrealismus",
+          "D": "Futurismus"
+        },
+        "explanation": "Claude Monet ist eine bedeutende Figur des Impressionismus, der die Wirkung des Lichts darstellen möchte."
+      },
+      "ar": {
+        "question": "أي حركة فنية ترتبط بكلود مونيه ورسم الضوء؟",
+        "options": {
+          "A": "التكعيبية",
+          "B": "الانطباعية",
+          "C": "السريالية",
+          "D": "المستقبلية"
+        },
+        "explanation": "يُعد كلود مونيه من أبرز فناني الانطباعية التي تسعى إلى تصوير تأثيرات الضوء."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动与克洛德·莫奈以及光线的绘画表现有关？",
+        "options": {
+          "A": "立体主义",
+          "B": "印象主义",
+          "C": "超现实主义",
+          "D": "未来主义"
+        },
+        "explanation": "克洛德·莫奈是印象主义的重要代表人物，这一运动注重表现光线的效果。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-002",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre est considéré comme l'un des fondateurs du cubisme avec Georges Braque ?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Claude Monet",
+          "C": "Pablo Picasso",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Pablo Picasso et Georges Braque ont joué un rôle essentiel dans le développement du cubisme au début du XXe siècle."
+      },
+      "en": {
+        "question": "Which painter is considered one of the founders of Cubism alongside Georges Braque?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Claude Monet",
+          "C": "Pablo Picasso",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Pablo Picasso and Georges Braque played essential roles in developing Cubism in the early twentieth century."
+      },
+      "es": {
+        "question": "¿Qué pintor es considerado uno de los fundadores del cubismo junto con Georges Braque?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Claude Monet",
+          "C": "Pablo Picasso",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Pablo Picasso y Georges Braque desempeñaron un papel esencial en el desarrollo del cubismo a principios del siglo XX."
+      },
+      "pt": {
+        "question": "Qual pintor é considerado um dos fundadores do cubismo junto com Georges Braque?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Claude Monet",
+          "C": "Pablo Picasso",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Pablo Picasso e Georges Braque tiveram um papel essencial no desenvolvimento do cubismo no início do século XX."
+      },
+      "ht": {
+        "question": "Ki pent ki konsidere kòm youn nan fondatè kibis la ansanm ak Georges Braque?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Claude Monet",
+          "C": "Pablo Picasso",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Pablo Picasso ak Georges Braque te jwe yon wòl enpòtan nan devlopman kibis la nan kòmansman 20yèm syèk la."
+      },
+      "de": {
+        "question": "Welcher Maler gilt neben Georges Braque als einer der Begründer des Kubismus?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Claude Monet",
+          "C": "Pablo Picasso",
+          "D": "Vincent van Gogh"
+        },
+        "explanation": "Pablo Picasso und Georges Braque spielten eine entscheidende Rolle bei der Entwicklung des Kubismus zu Beginn des 20. Jahrhunderts."
+      },
+      "ar": {
+        "question": "أي رسام يُعد أحد مؤسسي التكعيبية إلى جانب جورج براك؟",
+        "options": {
+          "A": "سلفادور دالي",
+          "B": "كلود مونيه",
+          "C": "بابلو بيكاسو",
+          "D": "فنسنت فان غوخ"
+        },
+        "explanation": "لعب بابلو بيكاسو وجورج براك دورًا أساسيًا في تطوير التكعيبية في بداية القرن العشرين."
+      },
+      "zh-CN": {
+        "question": "哪位画家与乔治·布拉克一起被认为是立体主义的创始人之一？",
+        "options": {
+          "A": "萨尔瓦多·达利",
+          "B": "克洛德·莫奈",
+          "C": "巴勃罗·毕加索",
+          "D": "文森特·梵高"
+        },
+        "explanation": "巴勃罗·毕加索和乔治·布拉克在20世纪初立体主义的发展中发挥了重要作用。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-003",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique explore les rêves et l'inconscient ?",
+        "options": {
+          "A": "Le surréalisme",
+          "B": "Le réalisme",
+          "C": "Le classicisme",
+          "D": "Le néoclassicisme"
+        },
+        "explanation": "Le surréalisme explore les rêves, l'imagination et les mécanismes de l'inconscient."
+      },
+      "en": {
+        "question": "Which art movement explores dreams and the unconscious?",
+        "options": {
+          "A": "Surrealism",
+          "B": "Realism",
+          "C": "Classicism",
+          "D": "Neoclassicism"
+        },
+        "explanation": "Surrealism explores dreams, imagination, and the workings of the unconscious mind."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico explora los sueños y el inconsciente?",
+        "options": {
+          "A": "El surrealismo",
+          "B": "El realismo",
+          "C": "El clasicismo",
+          "D": "El neoclasicismo"
+        },
+        "explanation": "El surrealismo explora los sueños, la imaginación y los mecanismos del inconsciente."
+      },
+      "pt": {
+        "question": "Qual movimento artístico explora os sonhos e o inconsciente?",
+        "options": {
+          "A": "O surrealismo",
+          "B": "O realismo",
+          "C": "O classicismo",
+          "D": "O neoclassicismo"
+        },
+        "explanation": "O surrealismo explora os sonhos, a imaginação e os mecanismos do inconsciente."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki eksplore rèv ak sa ki nan enkonsyan an?",
+        "options": {
+          "A": "Sipreyalis",
+          "B": "Reyalis",
+          "C": "Klasisism",
+          "D": "Neyoklasisism"
+        },
+        "explanation": "Sipreyalis la eksplore rèv, imajinasyon ak fason lespri enkonsyan an fonksyone."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung erforscht Träume und das Unbewusste?",
+        "options": {
+          "A": "Surrealismus",
+          "B": "Realismus",
+          "C": "Klassizismus",
+          "D": "Neoklassizismus"
+        },
+        "explanation": "Der Surrealismus beschäftigt sich mit Träumen, Fantasie und den Vorgängen des Unbewussten."
+      },
+      "ar": {
+        "question": "أي حركة فنية تستكشف الأحلام واللاوعي؟",
+        "options": {
+          "A": "السريالية",
+          "B": "الواقعية",
+          "C": "الكلاسيكية",
+          "D": "الكلاسيكية الجديدة"
+        },
+        "explanation": "تستكشف السريالية الأحلام والخيال وآليات العقل اللاواعي."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动探索梦境和潜意识？",
+        "options": {
+          "A": "超现实主义",
+          "B": "现实主义",
+          "C": "古典主义",
+          "D": "新古典主义"
+        },
+        "explanation": "超现实主义探索梦境、想象力以及潜意识的运作方式。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-004",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique du XIXe siècle cherchait à représenter la vie quotidienne et les réalités sociales ?",
+        "options": {
+          "A": "Le symbolisme",
+          "B": "Le rococo",
+          "C": "Le futurisme",
+          "D": "Le réalisme"
+        },
+        "explanation": "Le réalisme privilégie la représentation de la vie ordinaire et des conditions sociales sans idéalisation."
+      },
+      "en": {
+        "question": "Which nineteenth-century art movement sought to depict everyday life and social realities?",
+        "options": {
+          "A": "Symbolism",
+          "B": "Rococo",
+          "C": "Futurism",
+          "D": "Realism"
+        },
+        "explanation": "Realism focuses on ordinary life and social conditions without idealizing them."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico del siglo XIX buscaba representar la vida cotidiana y las realidades sociales?",
+        "options": {
+          "A": "Simbolismo",
+          "B": "Rococó",
+          "C": "Futurismo",
+          "D": "Realismo"
+        },
+        "explanation": "El realismo se centra en la vida cotidiana y las condiciones sociales sin idealizarlas."
+      },
+      "pt": {
+        "question": "Qual movimento artístico do século XIX procurava representar a vida cotidiana e as realidades sociais?",
+        "options": {
+          "A": "Simbolismo",
+          "B": "Rococó",
+          "C": "Futurismo",
+          "D": "Realismo"
+        },
+        "explanation": "O realismo valoriza a representação da vida comum e das condições sociais sem idealização."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik nan 19yèm syèk la te chèche montre lavi chak jou ak reyalite sosyal yo?",
+        "options": {
+          "A": "Senbolis",
+          "B": "Rokoko",
+          "C": "Futiris",
+          "D": "Reyalis"
+        },
+        "explanation": "Reyalis la mete aksan sou lavi òdinè ak kondisyon sosyal yo san li pa fè yo parèt pi bèl pase sa yo ye."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung des 19. Jahrhunderts wollte den Alltag und gesellschaftliche Wirklichkeiten darstellen?",
+        "options": {
+          "A": "Symbolismus",
+          "B": "Rokoko",
+          "C": "Futurismus",
+          "D": "Realismus"
+        },
+        "explanation": "Der Realismus stellt das gewöhnliche Leben und gesellschaftliche Bedingungen ohne Idealisierung dar."
+      },
+      "ar": {
+        "question": "أي حركة فنية في القرن التاسع عشر سعت إلى تصوير الحياة اليومية والواقع الاجتماعي؟",
+        "options": {
+          "A": "الرمزية",
+          "B": "الروكوكو",
+          "C": "المستقبلية",
+          "D": "الواقعية"
+        },
+        "explanation": "تركز الواقعية على تصوير الحياة العادية والظروف الاجتماعية دون تجميل مثالي."
+      },
+      "zh-CN": {
+        "question": "19世纪哪种艺术运动试图描绘日常生活和社会现实？",
+        "options": {
+          "A": "象征主义",
+          "B": "洛可可",
+          "C": "未来主义",
+          "D": "现实主义"
+        },
+        "explanation": "现实主义注重不加理想化地表现普通生活和社会状况。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-005",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique met en avant les émotions intenses et la subjectivité ?",
+        "options": {
+          "A": "Le minimalisme",
+          "B": "Le romantisme",
+          "C": "Le dadaïsme",
+          "D": "Le pop art"
+        },
+        "explanation": "Le romantisme valorise les émotions, l'imagination, la nature et l'expression personnelle."
+      },
+      "en": {
+        "question": "Which art movement emphasizes intense emotions and subjectivity?",
+        "options": {
+          "A": "Minimalism",
+          "B": "Romanticism",
+          "C": "Dadaism",
+          "D": "Pop Art"
+        },
+        "explanation": "Romanticism values emotion, imagination, nature, and personal expression."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico destaca las emociones intensas y la subjetividad?",
+        "options": {
+          "A": "Minimalismo",
+          "B": "Romanticismo",
+          "C": "Dadaísmo",
+          "D": "Arte pop"
+        },
+        "explanation": "El romanticismo valora las emociones, la imaginación, la naturaleza y la expresión personal."
+      },
+      "pt": {
+        "question": "Qual movimento artístico destaca as emoções intensas e a subjetividade?",
+        "options": {
+          "A": "Minimalismo",
+          "B": "Romantismo",
+          "C": "Dadaísmo",
+          "D": "Pop art"
+        },
+        "explanation": "O romantismo valoriza as emoções, a imaginação, a natureza e a expressão pessoal."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki mete emosyon fò ak santiman pèsonèl devan?",
+        "options": {
+          "A": "Minimalis",
+          "B": "Romantis",
+          "C": "Dadais",
+          "D": "Pop art"
+        },
+        "explanation": "Romantis la bay emosyon, imajinasyon, lanati ak ekspresyon pèsonèl anpil valè."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung betont starke Gefühle und Subjektivität?",
+        "options": {
+          "A": "Minimalismus",
+          "B": "Romantik",
+          "C": "Dadaismus",
+          "D": "Pop-Art"
+        },
+        "explanation": "Die Romantik schätzt Gefühle, Fantasie, Natur und persönlichen Ausdruck."
+      },
+      "ar": {
+        "question": "أي حركة فنية تبرز المشاعر القوية والذاتية؟",
+        "options": {
+          "A": "الفن الأدنى",
+          "B": "الرومانسية",
+          "C": "الدادائية",
+          "D": "فن البوب"
+        },
+        "explanation": "تُقدّر الرومانسية المشاعر والخيال والطبيعة والتعبير الشخصي."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动强调强烈的情感和主观表达？",
+        "options": {
+          "A": "极简主义",
+          "B": "浪漫主义",
+          "C": "达达主义",
+          "D": "波普艺术"
+        },
+        "explanation": "浪漫主义重视情感、想象力、自然和个人表达。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-006",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique est né en Italie au début du XXe siècle et célèbre la vitesse et la modernité ?",
+        "options": {
+          "A": "Le baroque",
+          "B": "Le réalisme",
+          "C": "Le futurisme",
+          "D": "L'impressionnisme"
+        },
+        "explanation": "Le futurisme célèbre la vitesse, les machines, la technologie et la vie moderne."
+      },
+      "en": {
+        "question": "Which art movement emerged in Italy in the early twentieth century and celebrated speed and modernity?",
+        "options": {
+          "A": "Baroque",
+          "B": "Realism",
+          "C": "Futurism",
+          "D": "Impressionism"
+        },
+        "explanation": "Futurism celebrates speed, machines, technology, and modern life."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico nació en Italia a principios del siglo XX y celebra la velocidad y la modernidad?",
+        "options": {
+          "A": "Barroco",
+          "B": "Realismo",
+          "C": "Futurismo",
+          "D": "Impresionismo"
+        },
+        "explanation": "El futurismo celebra la velocidad, las máquinas, la tecnología y la vida moderna."
+      },
+      "pt": {
+        "question": "Qual movimento artístico surgiu na Itália no início do século XX e celebra a velocidade e a modernidade?",
+        "options": {
+          "A": "Barroco",
+          "B": "Realismo",
+          "C": "Futurismo",
+          "D": "Impressionismo"
+        },
+        "explanation": "O futurismo celebra a velocidade, as máquinas, a tecnologia e a vida moderna."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki te parèt ann Itali nan kòmansman 20yèm syèk la epi ki selebre vitès ak modènite?",
+        "options": {
+          "A": "Barok",
+          "B": "Reyalis",
+          "C": "Futiris",
+          "D": "Enpresyonis"
+        },
+        "explanation": "Futiris la selebre vitès, machin, teknoloji ak lavi modèn."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung entstand Anfang des 20. Jahrhunderts in Italien und feiert Geschwindigkeit und Moderne?",
+        "options": {
+          "A": "Barock",
+          "B": "Realismus",
+          "C": "Futurismus",
+          "D": "Impressionismus"
+        },
+        "explanation": "Der Futurismus feiert Geschwindigkeit, Maschinen, Technologie und das moderne Leben."
+      },
+      "ar": {
+        "question": "أي حركة فنية نشأت في إيطاليا في أوائل القرن العشرين واحتفت بالسرعة والحداثة؟",
+        "options": {
+          "A": "الباروك",
+          "B": "الواقعية",
+          "C": "المستقبلية",
+          "D": "الانطباعية"
+        },
+        "explanation": "تحتفي المستقبلية بالسرعة والآلات والتكنولوجيا والحياة الحديثة."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动于20世纪初诞生于意大利，并赞美速度与现代性？",
+        "options": {
+          "A": "巴洛克",
+          "B": "现实主义",
+          "C": "未来主义",
+          "D": "印象主义"
+        },
+        "explanation": "未来主义赞美速度、机器、科技和现代生活。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-007",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique est né en réaction aux conventions artistiques et à la Première Guerre mondiale ?",
+        "options": {
+          "A": "Le classicisme",
+          "B": "Le rococo",
+          "C": "Le néoclassicisme",
+          "D": "Le dadaïsme"
+        },
+        "explanation": "Le dadaïsme est apparu pendant la Première Guerre mondiale et contestait les conventions artistiques traditionnelles."
+      },
+      "en": {
+        "question": "Which art movement emerged in reaction to artistic conventions and the First World War?",
+        "options": {
+          "A": "Classicism",
+          "B": "Rococo",
+          "C": "Neoclassicism",
+          "D": "Dadaism"
+        },
+        "explanation": "Dadaism emerged during the First World War and challenged traditional artistic conventions."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico surgió como reacción a las convenciones artísticas y a la Primera Guerra Mundial?",
+        "options": {
+          "A": "Clasicismo",
+          "B": "Rococó",
+          "C": "Neoclasicismo",
+          "D": "Dadaísmo"
+        },
+        "explanation": "El dadaísmo surgió durante la Primera Guerra Mundial y cuestionó las convenciones artísticas tradicionales."
+      },
+      "pt": {
+        "question": "Qual movimento artístico surgiu como reação às convenções artísticas e à Primeira Guerra Mundial?",
+        "options": {
+          "A": "Classicismo",
+          "B": "Rococó",
+          "C": "Neoclassicismo",
+          "D": "Dadaísmo"
+        },
+        "explanation": "O dadaísmo surgiu durante a Primeira Guerra Mundial e contestou as convenções artísticas tradicionais."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki te parèt kòm reyaksyon kont règ atistik tradisyonèl yo ak Premye Gè Mondyal la?",
+        "options": {
+          "A": "Klasisism",
+          "B": "Rokoko",
+          "C": "Neyoklasisism",
+          "D": "Dadais"
+        },
+        "explanation": "Dadais la te parèt pandan Premye Gè Mondyal la epi li te konteste règ atistik tradisyonèl yo."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung entstand als Reaktion auf künstlerische Konventionen und den Ersten Weltkrieg?",
+        "options": {
+          "A": "Klassizismus",
+          "B": "Rokoko",
+          "C": "Neoklassizismus",
+          "D": "Dadaismus"
+        },
+        "explanation": "Der Dadaismus entstand während des Ersten Weltkriegs und stellte traditionelle Kunstkonventionen infrage."
+      },
+      "ar": {
+        "question": "أي حركة فنية ظهرت ردًا على التقاليد الفنية والحرب العالمية الأولى؟",
+        "options": {
+          "A": "الكلاسيكية",
+          "B": "الروكوكو",
+          "C": "الكلاسيكية الجديدة",
+          "D": "الدادائية"
+        },
+        "explanation": "ظهرت الدادائية خلال الحرب العالمية الأولى وتحدّت التقاليد الفنية القديمة."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动是在反抗传统艺术规范和第一次世界大战的背景下兴起的？",
+        "options": {
+          "A": "古典主义",
+          "B": "洛可可",
+          "C": "新古典主义",
+          "D": "达达主义"
+        },
+        "explanation": "达达主义兴起于第一次世界大战期间，并挑战传统艺术规范。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-008",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique américain utilise souvent des images issues de la publicité et de la culture populaire ?",
+        "options": {
+          "A": "Le pop art",
+          "B": "Le symbolisme",
+          "C": "Le romantisme",
+          "D": "Le maniérisme"
+        },
+        "explanation": "Le pop art s'inspire de la publicité, des bandes dessinées, des produits de consommation et des célébrités."
+      },
+      "en": {
+        "question": "Which American art movement often uses images from advertising and popular culture?",
+        "options": {
+          "A": "Pop Art",
+          "B": "Symbolism",
+          "C": "Romanticism",
+          "D": "Mannerism"
+        },
+        "explanation": "Pop Art draws inspiration from advertising, comics, consumer products, and celebrities."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico estadounidense utiliza a menudo imágenes de la publicidad y la cultura popular?",
+        "options": {
+          "A": "Arte pop",
+          "B": "Simbolismo",
+          "C": "Romanticismo",
+          "D": "Manierismo"
+        },
+        "explanation": "El arte pop se inspira en la publicidad, los cómics, los productos de consumo y las celebridades."
+      },
+      "pt": {
+        "question": "Qual movimento artístico americano utiliza frequentemente imagens da publicidade e da cultura popular?",
+        "options": {
+          "A": "Pop art",
+          "B": "Simbolismo",
+          "C": "Romantismo",
+          "D": "Maneirismo"
+        },
+        "explanation": "A pop art inspira-se na publicidade, nas histórias em quadrinhos, nos produtos de consumo e nas celebridades."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ameriken ki souvan itilize imaj ki soti nan piblisite ak kilti popilè?",
+        "options": {
+          "A": "Pop art",
+          "B": "Senbolis",
+          "C": "Romantis",
+          "D": "Manyeris"
+        },
+        "explanation": "Pop art pran enspirasyon nan piblisite, liv desen, pwodwi konsomasyon ak selebrite."
+      },
+      "de": {
+        "question": "Welche amerikanische Kunstrichtung verwendet häufig Bilder aus Werbung und Populärkultur?",
+        "options": {
+          "A": "Pop-Art",
+          "B": "Symbolismus",
+          "C": "Romantik",
+          "D": "Manierismus"
+        },
+        "explanation": "Pop-Art lässt sich von Werbung, Comics, Konsumgütern und berühmten Persönlichkeiten inspirieren."
+      },
+      "ar": {
+        "question": "أي حركة فنية أمريكية تستخدم غالبًا صورًا من الإعلانات والثقافة الشعبية؟",
+        "options": {
+          "A": "فن البوب",
+          "B": "الرمزية",
+          "C": "الرومانسية",
+          "D": "الأسلوبية"
+        },
+        "explanation": "يستلهم فن البوب أعماله من الإعلانات والقصص المصورة والمنتجات الاستهلاكية والمشاهير."
+      },
+      "zh-CN": {
+        "question": "哪种美国艺术运动经常使用广告和流行文化中的图像？",
+        "options": {
+          "A": "波普艺术",
+          "B": "象征主义",
+          "C": "浪漫主义",
+          "D": "风格主义"
+        },
+        "explanation": "波普艺术从广告、漫画、消费品和名人文化中汲取灵感。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-009",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique privilégie les formes simples et réduit les éléments au strict nécessaire ?",
+        "options": {
+          "A": "Le baroque",
+          "B": "Le rococo",
+          "C": "Le minimalisme",
+          "D": "Le romantisme"
+        },
+        "explanation": "Le minimalisme cherche à réduire les formes et les éléments pour atteindre une expression épurée."
+      },
+      "en": {
+        "question": "Which art movement favors simple forms and reduces elements to the essentials?",
+        "options": {
+          "A": "Baroque",
+          "B": "Rococo",
+          "C": "Minimalism",
+          "D": "Romanticism"
+        },
+        "explanation": "Minimalism reduces forms and elements to achieve a stripped-down expression."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico favorece las formas simples y reduce los elementos a lo esencial?",
+        "options": {
+          "A": "Barroco",
+          "B": "Rococó",
+          "C": "Minimalismo",
+          "D": "Romanticismo"
+        },
+        "explanation": "El minimalismo reduce las formas y los elementos para lograr una expresión depurada."
+      },
+      "pt": {
+        "question": "Qual movimento artístico valoriza formas simples e reduz os elementos ao essencial?",
+        "options": {
+          "A": "Barroco",
+          "B": "Rococó",
+          "C": "Minimalismo",
+          "D": "Romantismo"
+        },
+        "explanation": "O minimalismo reduz formas e elementos para alcançar uma expressão simples e depurada."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki prefere fòm senp epi redui eleman yo nan sa ki pi nesesè?",
+        "options": {
+          "A": "Barok",
+          "B": "Rokoko",
+          "C": "Minimalis",
+          "D": "Romantis"
+        },
+        "explanation": "Minimalis la redui fòm ak eleman yo pou bay yon ekspresyon ki senp."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung bevorzugt einfache Formen und beschränkt sich auf das Wesentliche?",
+        "options": {
+          "A": "Barock",
+          "B": "Rokoko",
+          "C": "Minimalismus",
+          "D": "Romantik"
+        },
+        "explanation": "Der Minimalismus reduziert Formen und Elemente auf das Wesentliche."
+      },
+      "ar": {
+        "question": "أي حركة فنية تفضّل الأشكال البسيطة وتختزل العناصر إلى الضروري فقط؟",
+        "options": {
+          "A": "الباروك",
+          "B": "الروكوكو",
+          "C": "الفن الأدنى",
+          "D": "الرومانسية"
+        },
+        "explanation": "يسعى الفن الأدنى إلى تقليل الأشكال والعناصر للوصول إلى تعبير بسيط ومجرّد."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动偏爱简单形式，并将元素简化到最基本的程度？",
+        "options": {
+          "A": "巴洛克",
+          "B": "洛可可",
+          "C": "极简主义",
+          "D": "浪漫主义"
+        },
+        "explanation": "极简主义通过减少形式和元素来实现简洁的表达。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-010",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique du XVIIe siècle se caractérise souvent par le mouvement, le contraste et la grandeur ?",
+        "options": {
+          "A": "Le minimalisme",
+          "B": "Le baroque",
+          "C": "Le cubisme",
+          "D": "Le dadaïsme"
+        },
+        "explanation": "L'art baroque se distingue souvent par ses compositions dynamiques, ses contrastes et son caractère spectaculaire."
+      },
+      "en": {
+        "question": "Which seventeenth-century art movement is often characterized by movement, contrast, and grandeur?",
+        "options": {
+          "A": "Minimalism",
+          "B": "Baroque",
+          "C": "Cubism",
+          "D": "Dadaism"
+        },
+        "explanation": "Baroque art is often distinguished by dynamic compositions, contrasts, and dramatic grandeur."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico del siglo XVII se caracteriza a menudo por el movimiento, el contraste y la grandeza?",
+        "options": {
+          "A": "Minimalismo",
+          "B": "Barroco",
+          "C": "Cubismo",
+          "D": "Dadaísmo"
+        },
+        "explanation": "El arte barroco se distingue por sus composiciones dinámicas, contrastes y carácter espectacular."
+      },
+      "pt": {
+        "question": "Qual movimento artístico do século XVII é frequentemente caracterizado pelo movimento, contraste e grandiosidade?",
+        "options": {
+          "A": "Minimalismo",
+          "B": "Barroco",
+          "C": "Cubismo",
+          "D": "Dadaísmo"
+        },
+        "explanation": "A arte barroca distingue-se por composições dinâmicas, contrastes e caráter grandioso."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik nan 17yèm syèk la ki souvan karakterize pa mouvman, kontrast ak grandè?",
+        "options": {
+          "A": "Minimalis",
+          "B": "Barok",
+          "C": "Kibis",
+          "D": "Dadais"
+        },
+        "explanation": "Atizay barok la souvan gen konpozisyon dinamik, kontrast ak yon aparans enpresyonan."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung des 17. Jahrhunderts ist häufig durch Bewegung, Kontrast und Größe geprägt?",
+        "options": {
+          "A": "Minimalismus",
+          "B": "Barock",
+          "C": "Kubismus",
+          "D": "Dadaismus"
+        },
+        "explanation": "Die Barockkunst zeichnet sich oft durch dynamische Kompositionen, Kontraste und eindrucksvolle Wirkung aus."
+      },
+      "ar": {
+        "question": "أي حركة فنية من القرن السابع عشر تتميز غالبًا بالحركة والتباين والعظمة؟",
+        "options": {
+          "A": "الفن الأدنى",
+          "B": "الباروك",
+          "C": "التكعيبية",
+          "D": "الدادائية"
+        },
+        "explanation": "يتميز الفن الباروكي غالبًا بتكوينات ديناميكية وتباينات وطابع مهيب."
+      },
+      "zh-CN": {
+        "question": "17世纪哪种艺术运动通常以动感、对比和宏伟气势为特点？",
+        "options": {
+          "A": "极简主义",
+          "B": "巴洛克",
+          "C": "立体主义",
+          "D": "达达主义"
+        },
+        "explanation": "巴洛克艺术通常以动态构图、强烈对比和壮观效果为特点。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-011",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique du XVIIIe siècle est connu pour son élégance, ses ornements et ses couleurs délicates ?",
+        "options": {
+          "A": "Le futurisme",
+          "B": "Le réalisme",
+          "C": "Le cubisme",
+          "D": "Le rococo"
+        },
+        "explanation": "Le rococo se caractérise notamment par une décoration raffinée, des formes courbes et des couleurs légères."
+      },
+      "en": {
+        "question": "Which eighteenth-century art movement is known for elegance, ornamentation, and delicate colors?",
+        "options": {
+          "A": "Futurism",
+          "B": "Realism",
+          "C": "Cubism",
+          "D": "Rococo"
+        },
+        "explanation": "Rococo is known for refined decoration, curved forms, and light colors."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico del siglo XVIII es conocido por su elegancia, ornamentación y colores delicados?",
+        "options": {
+          "A": "Futurismo",
+          "B": "Realismo",
+          "C": "Cubismo",
+          "D": "Rococó"
+        },
+        "explanation": "El rococó se caracteriza por su decoración refinada, formas curvas y colores suaves."
+      },
+      "pt": {
+        "question": "Qual movimento artístico do século XVIII é conhecido pela elegância, ornamentação e cores delicadas?",
+        "options": {
+          "A": "Futurismo",
+          "B": "Realismo",
+          "C": "Cubismo",
+          "D": "Rococó"
+        },
+        "explanation": "O rococó caracteriza-se pela decoração refinada, formas curvas e cores suaves."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik nan 18yèm syèk la ki popilè pou elegans, dekorasyon ak koulè dous li yo?",
+        "options": {
+          "A": "Futiris",
+          "B": "Reyalis",
+          "C": "Kibis",
+          "D": "Rokoko"
+        },
+        "explanation": "Rokoko a gen dekorasyon rafine, fòm koub ak koulè ki lejè."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung des 18. Jahrhunderts ist für Eleganz, Verzierungen und zarte Farben bekannt?",
+        "options": {
+          "A": "Futurismus",
+          "B": "Realismus",
+          "C": "Kubismus",
+          "D": "Rokoko"
+        },
+        "explanation": "Das Rokoko zeichnet sich durch raffinierte Verzierungen, geschwungene Formen und zarte Farben aus."
+      },
+      "ar": {
+        "question": "أي حركة فنية من القرن الثامن عشر تشتهر بالأناقة والزخارف والألوان الرقيقة؟",
+        "options": {
+          "A": "المستقبلية",
+          "B": "الواقعية",
+          "C": "التكعيبية",
+          "D": "الروكوكو"
+        },
+        "explanation": "يتميز الروكوكو بالزخارف الدقيقة والأشكال المنحنية والألوان الهادئة."
+      },
+      "zh-CN": {
+        "question": "18世纪哪种艺术运动以优雅、装饰和柔和色彩闻名？",
+        "options": {
+          "A": "未来主义",
+          "B": "现实主义",
+          "C": "立体主义",
+          "D": "洛可可"
+        },
+        "explanation": "洛可可艺术以精致装饰、曲线造型和柔和色彩为特点。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-012",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique s'inspire des formes de la nature et des lignes courbes dans l'architecture et les arts décoratifs ?",
+        "options": {
+          "A": "L'Art nouveau",
+          "B": "Le cubisme",
+          "C": "Le dadaïsme",
+          "D": "Le futurisme"
+        },
+        "explanation": "L'Art nouveau utilise souvent des lignes sinueuses, des motifs végétaux et des formes inspirées de la nature."
+      },
+      "en": {
+        "question": "Which art movement draws inspiration from natural forms and curved lines in architecture and decorative arts?",
+        "options": {
+          "A": "Art Nouveau",
+          "B": "Cubism",
+          "C": "Dadaism",
+          "D": "Futurism"
+        },
+        "explanation": "Art Nouveau often uses flowing lines, plant motifs, and shapes inspired by nature."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico se inspira en las formas de la naturaleza y las líneas curvas en la arquitectura y las artes decorativas?",
+        "options": {
+          "A": "Art Nouveau",
+          "B": "Cubismo",
+          "C": "Dadaísmo",
+          "D": "Futurismo"
+        },
+        "explanation": "El Art Nouveau utiliza líneas sinuosas, motivos vegetales y formas inspiradas en la naturaleza."
+      },
+      "pt": {
+        "question": "Qual movimento artístico se inspira nas formas da natureza e em linhas curvas na arquitetura e nas artes decorativas?",
+        "options": {
+          "A": "Art Nouveau",
+          "B": "Cubismo",
+          "C": "Dadaísmo",
+          "D": "Futurismo"
+        },
+        "explanation": "O Art Nouveau utiliza linhas sinuosas, motivos vegetais e formas inspiradas na natureza."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki pran enspirasyon nan fòm lanati ak liy koub nan achitekti ak atizay dekoratif?",
+        "options": {
+          "A": "Art Nouveau",
+          "B": "Kibis",
+          "C": "Dadais",
+          "D": "Futiris"
+        },
+        "explanation": "Art Nouveau souvan itilize liy ki koube, desen plant ak fòm ki soti nan lanati."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung lässt sich in Architektur und Kunsthandwerk von Naturformen und geschwungenen Linien inspirieren?",
+        "options": {
+          "A": "Art Nouveau",
+          "B": "Kubismus",
+          "C": "Dadaismus",
+          "D": "Futurismus"
+        },
+        "explanation": "Art Nouveau verwendet häufig fließende Linien, Pflanzenmotive und von der Natur inspirierte Formen."
+      },
+      "ar": {
+        "question": "أي حركة فنية تستلهم أشكال الطبيعة والخطوط المنحنية في العمارة والفنون الزخرفية؟",
+        "options": {
+          "A": "الفن الجديد",
+          "B": "التكعيبية",
+          "C": "الدادائية",
+          "D": "المستقبلية"
+        },
+        "explanation": "يستخدم الفن الجديد غالبًا الخطوط المتعرجة والزخارف النباتية والأشكال المستوحاة من الطبيعة."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动在建筑和装饰艺术中借鉴自然形态与曲线？",
+        "options": {
+          "A": "新艺术运动",
+          "B": "立体主义",
+          "C": "达达主义",
+          "D": "未来主义"
+        },
+        "explanation": "新艺术运动常使用流畅曲线、植物图案和受自然启发的造型。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-013",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique cherche à représenter les objets sous plusieurs angles à la fois ?",
+        "options": {
+          "A": "L'impressionnisme",
+          "B": "Le cubisme",
+          "C": "Le romantisme",
+          "D": "Le réalisme"
+        },
+        "explanation": "Le cubisme décompose les formes et présente souvent plusieurs points de vue dans une même œuvre."
+      },
+      "en": {
+        "question": "Which art movement seeks to represent objects from several viewpoints at once?",
+        "options": {
+          "A": "Impressionism",
+          "B": "Cubism",
+          "C": "Romanticism",
+          "D": "Realism"
+        },
+        "explanation": "Cubism breaks down forms and often presents several viewpoints in a single artwork."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico busca representar los objetos desde varios puntos de vista al mismo tiempo?",
+        "options": {
+          "A": "Impresionismo",
+          "B": "Cubismo",
+          "C": "Romanticismo",
+          "D": "Realismo"
+        },
+        "explanation": "El cubismo descompone las formas y suele presentar varios puntos de vista en una misma obra."
+      },
+      "pt": {
+        "question": "Qual movimento artístico procura representar objetos a partir de vários pontos de vista ao mesmo tempo?",
+        "options": {
+          "A": "Impressionismo",
+          "B": "Cubismo",
+          "C": "Romantismo",
+          "D": "Realismo"
+        },
+        "explanation": "O cubismo decompõe as formas e frequentemente apresenta vários pontos de vista em uma única obra."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki chèche montre objè yo sou plizyè ang an menm tan?",
+        "options": {
+          "A": "Enpresyonis",
+          "B": "Kibis",
+          "C": "Romantis",
+          "D": "Reyalis"
+        },
+        "explanation": "Kibis la separe fòm yo epi li souvan montre plizyè pwen de vi nan menm travay atistik la."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung versucht, Gegenstände gleichzeitig aus mehreren Blickwinkeln darzustellen?",
+        "options": {
+          "A": "Impressionismus",
+          "B": "Kubismus",
+          "C": "Romantik",
+          "D": "Realismus"
+        },
+        "explanation": "Der Kubismus zerlegt Formen und zeigt häufig mehrere Blickwinkel in einem einzigen Kunstwerk."
+      },
+      "ar": {
+        "question": "أي حركة فنية تسعى إلى تصوير الأشياء من زوايا متعددة في الوقت نفسه؟",
+        "options": {
+          "A": "الانطباعية",
+          "B": "التكعيبية",
+          "C": "الرومانسية",
+          "D": "الواقعية"
+        },
+        "explanation": "تفكك التكعيبية الأشكال وغالبًا ما تعرض عدة وجهات نظر في العمل الفني الواحد."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动试图同时从多个角度表现物体？",
+        "options": {
+          "A": "印象主义",
+          "B": "立体主义",
+          "C": "浪漫主义",
+          "D": "现实主义"
+        },
+        "explanation": "立体主义将形体分解，并经常在同一作品中呈现多个观察角度。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-014",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique utilise des couleurs vives et des formes simplifiées pour exprimer les émotions ?",
+        "options": {
+          "A": "Le néoclassicisme",
+          "B": "Le réalisme",
+          "C": "L'expressionnisme",
+          "D": "Le classicisme"
+        },
+        "explanation": "L'expressionnisme déforme parfois les formes et intensifie les couleurs pour transmettre des émotions."
+      },
+      "en": {
+        "question": "Which art movement uses vivid colors and simplified forms to express emotions?",
+        "options": {
+          "A": "Neoclassicism",
+          "B": "Realism",
+          "C": "Expressionism",
+          "D": "Classicism"
+        },
+        "explanation": "Expressionism sometimes distorts forms and intensifies colors to communicate emotions."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico utiliza colores vivos y formas simplificadas para expresar emociones?",
+        "options": {
+          "A": "Neoclasicismo",
+          "B": "Realismo",
+          "C": "Expresionismo",
+          "D": "Clasicismo"
+        },
+        "explanation": "El expresionismo a veces deforma las formas e intensifica los colores para transmitir emociones."
+      },
+      "pt": {
+        "question": "Qual movimento artístico utiliza cores vivas e formas simplificadas para expressar emoções?",
+        "options": {
+          "A": "Neoclassicismo",
+          "B": "Realismo",
+          "C": "Expressionismo",
+          "D": "Classicismo"
+        },
+        "explanation": "O expressionismo por vezes deforma as formas e intensifica as cores para transmitir emoções."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki itilize koulè viv ak fòm senplifye pou eksprime emosyon?",
+        "options": {
+          "A": "Neyoklasisism",
+          "B": "Reyalis",
+          "C": "Ekspresyonis",
+          "D": "Klasisism"
+        },
+        "explanation": "Ekspresyonis la pafwa defòme fòm yo epi fè koulè yo pi fò pou transmèt emosyon."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung verwendet kräftige Farben und vereinfachte Formen, um Gefühle auszudrücken?",
+        "options": {
+          "A": "Neoklassizismus",
+          "B": "Realismus",
+          "C": "Expressionismus",
+          "D": "Klassizismus"
+        },
+        "explanation": "Der Expressionismus verzerrt manchmal Formen und verstärkt Farben, um Gefühle auszudrücken."
+      },
+      "ar": {
+        "question": "أي حركة فنية تستخدم ألوانًا زاهية وأشكالًا مبسطة للتعبير عن المشاعر؟",
+        "options": {
+          "A": "الكلاسيكية الجديدة",
+          "B": "الواقعية",
+          "C": "التعبيرية",
+          "D": "الكلاسيكية"
+        },
+        "explanation": "قد تشوّه التعبيرية الأشكال وتكثّف الألوان لنقل المشاعر."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动使用鲜艳色彩和简化的形体来表达情感？",
+        "options": {
+          "A": "新古典主义",
+          "B": "现实主义",
+          "C": "表现主义",
+          "D": "古典主义"
+        },
+        "explanation": "表现主义有时会扭曲形体并强化色彩，以传达情感。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-015",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique du XIXe siècle a cherché à retrouver l'équilibre et les modèles de l'Antiquité grecque et romaine ?",
+        "options": {
+          "A": "Le futurisme",
+          "B": "Le dadaïsme",
+          "C": "Le surréalisme",
+          "D": "Le néoclassicisme"
+        },
+        "explanation": "Le néoclassicisme s'inspire des formes, des thèmes et des idéaux artistiques de l'Antiquité classique."
+      },
+      "en": {
+        "question": "Which nineteenth-century art movement sought to revive the balance and models of ancient Greece and Rome?",
+        "options": {
+          "A": "Futurism",
+          "B": "Dadaism",
+          "C": "Surrealism",
+          "D": "Neoclassicism"
+        },
+        "explanation": "Neoclassicism draws inspiration from the forms, themes, and artistic ideals of classical antiquity."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico del siglo XIX buscó recuperar el equilibrio y los modelos de la antigua Grecia y Roma?",
+        "options": {
+          "A": "Futurismo",
+          "B": "Dadaísmo",
+          "C": "Surrealismo",
+          "D": "Neoclasicismo"
+        },
+        "explanation": "El neoclasicismo se inspira en las formas, los temas y los ideales artísticos de la Antigüedad clásica."
+      },
+      "pt": {
+        "question": "Qual movimento artístico do século XIX procurou recuperar o equilíbrio e os modelos da Grécia e Roma antigas?",
+        "options": {
+          "A": "Futurismo",
+          "B": "Dadaísmo",
+          "C": "Surrealismo",
+          "D": "Neoclassicismo"
+        },
+        "explanation": "O neoclassicismo inspira-se nas formas, nos temas e nos ideais artísticos da Antiguidade clássica."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik nan 19yèm syèk la te chèche retounen nan ekilib ak modèl ansyen Grès ak Wòm yo?",
+        "options": {
+          "A": "Futiris",
+          "B": "Dadais",
+          "C": "Sipreyalis",
+          "D": "Neyoklasisism"
+        },
+        "explanation": "Neyoklasisism pran enspirasyon nan fòm, sijè ak ideyal atistik antikite klasik la."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung des 19. Jahrhunderts wollte das Gleichgewicht und die Vorbilder des antiken Griechenlands und Roms wiederbeleben?",
+        "options": {
+          "A": "Futurismus",
+          "B": "Dadaismus",
+          "C": "Surrealismus",
+          "D": "Neoklassizismus"
+        },
+        "explanation": "Der Neoklassizismus orientiert sich an Formen, Themen und Idealen der klassischen Antike."
+      },
+      "ar": {
+        "question": "أي حركة فنية في القرن التاسع عشر سعت إلى استعادة التوازن والنماذج الفنية لليونان وروما القديمتين؟",
+        "options": {
+          "A": "المستقبلية",
+          "B": "الدادائية",
+          "C": "السريالية",
+          "D": "الكلاسيكية الجديدة"
+        },
+        "explanation": "تستلهم الكلاسيكية الجديدة أشكال وموضوعات ومثل الفن في العصور القديمة الكلاسيكية."
+      },
+      "zh-CN": {
+        "question": "19世纪哪种艺术运动试图恢复古希腊和古罗马的均衡风格与艺术典范？",
+        "options": {
+          "A": "未来主义",
+          "B": "达达主义",
+          "C": "超现实主义",
+          "D": "新古典主义"
+        },
+        "explanation": "新古典主义从古典时代的艺术形式、主题和理想中汲取灵感。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-016",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique est associé aux compositions géométriques de Piet Mondrian ?",
+        "options": {
+          "A": "De Stijl",
+          "B": "Le romantisme",
+          "C": "Le rococo",
+          "D": "Le réalisme"
+        },
+        "explanation": "Piet Mondrian est associé au mouvement De Stijl, qui privilégie les lignes droites, les formes géométriques et les couleurs primaires."
+      },
+      "en": {
+        "question": "Which art movement is associated with Piet Mondrian's geometric compositions?",
+        "options": {
+          "A": "De Stijl",
+          "B": "Romanticism",
+          "C": "Rococo",
+          "D": "Realism"
+        },
+        "explanation": "Piet Mondrian is associated with De Stijl, which favors straight lines, geometric forms, and primary colors."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico está asociado con las composiciones geométricas de Piet Mondrian?",
+        "options": {
+          "A": "De Stijl",
+          "B": "Romanticismo",
+          "C": "Rococó",
+          "D": "Realismo"
+        },
+        "explanation": "Piet Mondrian está asociado con De Stijl, que favorece las líneas rectas, las formas geométricas y los colores primarios."
+      },
+      "pt": {
+        "question": "Qual movimento artístico está associado às composições geométricas de Piet Mondrian?",
+        "options": {
+          "A": "De Stijl",
+          "B": "Romantismo",
+          "C": "Rococó",
+          "D": "Realismo"
+        },
+        "explanation": "Piet Mondrian está associado ao De Stijl, que valoriza linhas retas, formas geométricas e cores primárias."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki asosye ak konpozisyon jewometrik Piet Mondrian yo?",
+        "options": {
+          "A": "De Stijl",
+          "B": "Romantis",
+          "C": "Rokoko",
+          "D": "Reyalis"
+        },
+        "explanation": "Piet Mondrian asosye ak De Stijl, ki prefere liy dwat, fòm jewometrik ak koulè prensipal yo."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung wird mit den geometrischen Kompositionen von Piet Mondrian verbunden?",
+        "options": {
+          "A": "De Stijl",
+          "B": "Romantik",
+          "C": "Rokoko",
+          "D": "Realismus"
+        },
+        "explanation": "Piet Mondrian wird mit De Stijl verbunden, das gerade Linien, geometrische Formen und Grundfarben bevorzugt."
+      },
+      "ar": {
+        "question": "أي حركة فنية ترتبط بالتكوينات الهندسية لبيت موندريان؟",
+        "options": {
+          "A": "دي ستايل",
+          "B": "الرومانسية",
+          "C": "الروكوكو",
+          "D": "الواقعية"
+        },
+        "explanation": "يرتبط بيت موندريان بحركة دي ستايل التي تفضّل الخطوط المستقيمة والأشكال الهندسية والألوان الأساسية."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动与皮特·蒙德里安的几何构图有关？",
+        "options": {
+          "A": "风格派",
+          "B": "浪漫主义",
+          "C": "洛可可",
+          "D": "现实主义"
+        },
+        "explanation": "皮特·蒙德里安与风格派有关，该运动偏爱直线、几何形状和三原色。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-017",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "B",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique a été marqué par les œuvres de Wassily Kandinsky et l'abstraction ?",
+        "options": {
+          "A": "Le réalisme",
+          "B": "L'art abstrait",
+          "C": "Le rococo",
+          "D": "Le néoclassicisme"
+        },
+        "explanation": "Wassily Kandinsky est considéré comme l'un des pionniers de l'art abstrait, qui ne cherche pas nécessairement à représenter des objets reconnaissables."
+      },
+      "en": {
+        "question": "Which art movement was shaped by the works of Wassily Kandinsky and abstraction?",
+        "options": {
+          "A": "Realism",
+          "B": "Abstract art",
+          "C": "Rococo",
+          "D": "Neoclassicism"
+        },
+        "explanation": "Wassily Kandinsky is considered a pioneer of abstract art, which does not necessarily aim to depict recognizable objects."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico estuvo marcado por las obras de Wassily Kandinsky y la abstracción?",
+        "options": {
+          "A": "Realismo",
+          "B": "Arte abstracto",
+          "C": "Rococó",
+          "D": "Neoclasicismo"
+        },
+        "explanation": "Wassily Kandinsky es considerado uno de los pioneros del arte abstracto, que no busca necesariamente representar objetos reconocibles."
+      },
+      "pt": {
+        "question": "Qual movimento artístico foi marcado pelas obras de Wassily Kandinsky e pela abstração?",
+        "options": {
+          "A": "Realismo",
+          "B": "Arte abstrata",
+          "C": "Rococó",
+          "D": "Neoclassicismo"
+        },
+        "explanation": "Wassily Kandinsky é considerado um dos pioneiros da arte abstrata, que não procura necessariamente representar objetos reconhecíveis."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki te make pa travay Wassily Kandinsky ak atizay abstrè a?",
+        "options": {
+          "A": "Reyalis",
+          "B": "Atizay abstrè",
+          "C": "Rokoko",
+          "D": "Neyoklasisism"
+        },
+        "explanation": "Wassily Kandinsky konsidere kòm youn nan pyonye atizay abstrè a, ki pa oblije reprezante objè moun ka rekonèt."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung wurde durch die Werke von Wassily Kandinsky und die Abstraktion geprägt?",
+        "options": {
+          "A": "Realismus",
+          "B": "Abstrakte Kunst",
+          "C": "Rokoko",
+          "D": "Neoklassizismus"
+        },
+        "explanation": "Wassily Kandinsky gilt als einer der Pioniere der abstrakten Kunst, die nicht unbedingt erkennbare Gegenstände darstellen will."
+      },
+      "ar": {
+        "question": "أي اتجاه فني تميّز بأعمال فاسيلي كاندينسكي والفن التجريدي؟",
+        "options": {
+          "A": "الواقعية",
+          "B": "الفن التجريدي",
+          "C": "الروكوكو",
+          "D": "الكلاسيكية الجديدة"
+        },
+        "explanation": "يُعد فاسيلي كاندينسكي من رواد الفن التجريدي الذي لا يسعى بالضرورة إلى تصوير أشياء يمكن التعرف عليها."
+      },
+      "zh-CN": {
+        "question": "哪种艺术形式因瓦西里·康定斯基的作品和抽象表现而具有重要影响？",
+        "options": {
+          "A": "现实主义",
+          "B": "抽象艺术",
+          "C": "洛可可",
+          "D": "新古典主义"
+        },
+        "explanation": "瓦西里·康定斯基被认为是抽象艺术的先驱之一，这种艺术不一定描绘可辨认的物体。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-018",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "D",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique du XIXe siècle accordait une grande importance aux symboles et aux idées suggérées ?",
+        "options": {
+          "A": "Le futurisme",
+          "B": "Le cubisme",
+          "C": "Le pop art",
+          "D": "Le symbolisme"
+        },
+        "explanation": "Le symbolisme privilégie les images, les symboles et les significations qui dépassent la représentation directe."
+      },
+      "en": {
+        "question": "Which nineteenth-century art movement placed great importance on symbols and suggested ideas?",
+        "options": {
+          "A": "Futurism",
+          "B": "Cubism",
+          "C": "Pop Art",
+          "D": "Symbolism"
+        },
+        "explanation": "Symbolism favors images, symbols, and meanings that go beyond direct representation."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico del siglo XIX daba gran importancia a los símbolos y las ideas sugeridas?",
+        "options": {
+          "A": "Futurismo",
+          "B": "Cubismo",
+          "C": "Arte pop",
+          "D": "Simbolismo"
+        },
+        "explanation": "El simbolismo favorece las imágenes, los símbolos y los significados que van más allá de la representación directa."
+      },
+      "pt": {
+        "question": "Qual movimento artístico do século XIX dava grande importância aos símbolos e às ideias sugeridas?",
+        "options": {
+          "A": "Futurismo",
+          "B": "Cubismo",
+          "C": "Pop art",
+          "D": "Simbolismo"
+        },
+        "explanation": "O simbolismo valoriza imagens, símbolos e significados que vão além da representação direta."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik nan 19yèm syèk la ki te bay senbòl ak lide yo sijere anpil enpòtans?",
+        "options": {
+          "A": "Futiris",
+          "B": "Kibis",
+          "C": "Pop art",
+          "D": "Senbolis"
+        },
+        "explanation": "Senbolis la bay imaj, senbòl ak siyifikasyon ki depase reprezantasyon dirèk anpil valè."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung des 19. Jahrhunderts legte großen Wert auf Symbole und angedeutete Ideen?",
+        "options": {
+          "A": "Futurismus",
+          "B": "Kubismus",
+          "C": "Pop-Art",
+          "D": "Symbolismus"
+        },
+        "explanation": "Der Symbolismus bevorzugt Bilder, Symbole und Bedeutungen, die über die direkte Darstellung hinausgehen."
+      },
+      "ar": {
+        "question": "أي حركة فنية في القرن التاسع عشر أولت أهمية كبيرة للرموز والأفكار الموحى بها؟",
+        "options": {
+          "A": "المستقبلية",
+          "B": "التكعيبية",
+          "C": "فن البوب",
+          "D": "الرمزية"
+        },
+        "explanation": "تركز الرمزية على الصور والرموز والمعاني التي تتجاوز التمثيل المباشر."
+      },
+      "zh-CN": {
+        "question": "19世纪哪种艺术运动特别重视象征符号和暗示性的思想？",
+        "options": {
+          "A": "未来主义",
+          "B": "立体主义",
+          "C": "波普艺术",
+          "D": "象征主义"
+        },
+        "explanation": "象征主义重视图像、符号以及超越直接描绘的深层含义。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-019",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "C",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique est souvent associé aux grandes compositions colorées de Jackson Pollock ?",
+        "options": {
+          "A": "Le néoclassicisme",
+          "B": "Le rococo",
+          "C": "L'expressionnisme abstrait",
+          "D": "Le réalisme"
+        },
+        "explanation": "Jackson Pollock est une figure majeure de l'expressionnisme abstrait, notamment connu pour sa technique du dripping."
+      },
+      "en": {
+        "question": "Which art movement is often associated with Jackson Pollock's large, colorful compositions?",
+        "options": {
+          "A": "Neoclassicism",
+          "B": "Rococo",
+          "C": "Abstract Expressionism",
+          "D": "Realism"
+        },
+        "explanation": "Jackson Pollock is a major figure of Abstract Expressionism, especially known for his dripping technique."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico se asocia a menudo con las grandes composiciones coloridas de Jackson Pollock?",
+        "options": {
+          "A": "Neoclasicismo",
+          "B": "Rococó",
+          "C": "Expresionismo abstracto",
+          "D": "Realismo"
+        },
+        "explanation": "Jackson Pollock es una figura destacada del expresionismo abstracto, conocido especialmente por su técnica del goteo."
+      },
+      "pt": {
+        "question": "Qual movimento artístico é frequentemente associado às grandes composições coloridas de Jackson Pollock?",
+        "options": {
+          "A": "Neoclassicismo",
+          "B": "Rococó",
+          "C": "Expressionismo abstrato",
+          "D": "Realismo"
+        },
+        "explanation": "Jackson Pollock é uma figura importante do expressionismo abstrato, conhecido especialmente por sua técnica de gotejamento."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik ki souvan asosye ak gwo konpozisyon koulè Jackson Pollock yo?",
+        "options": {
+          "A": "Neyoklasisism",
+          "B": "Rokoko",
+          "C": "Ekspresyonis abstrè",
+          "D": "Reyalis"
+        },
+        "explanation": "Jackson Pollock se yon gwo reprezantan ekspresyonis abstrè, sitou paske li te itilize teknik penti ki koule sou twal la."
+      },
+      "de": {
+        "question": "Welche Kunstrichtung wird häufig mit den großen farbigen Kompositionen von Jackson Pollock verbunden?",
+        "options": {
+          "A": "Neoklassizismus",
+          "B": "Rokoko",
+          "C": "Abstrakter Expressionismus",
+          "D": "Realismus"
+        },
+        "explanation": "Jackson Pollock ist eine bedeutende Figur des abstrakten Expressionismus und besonders für seine Dripping-Technik bekannt."
+      },
+      "ar": {
+        "question": "أي حركة فنية ترتبط غالبًا بالتكوينات الملونة الكبيرة لجاكسون بولوك؟",
+        "options": {
+          "A": "الكلاسيكية الجديدة",
+          "B": "الروكوكو",
+          "C": "التعبيرية التجريدية",
+          "D": "الواقعية"
+        },
+        "explanation": "يُعد جاكسون بولوك من أبرز فناني التعبيرية التجريدية، واشتهر خصوصًا بتقنية التنقيط."
+      },
+      "zh-CN": {
+        "question": "哪种艺术运动常与杰克逊·波洛克的大型彩色构图联系在一起？",
+        "options": {
+          "A": "新古典主义",
+          "B": "洛可可",
+          "C": "抽象表现主义",
+          "D": "现实主义"
+        },
+        "explanation": "杰克逊·波洛克是抽象表现主义的重要代表，尤其以滴画技法闻名。"
+      }
+    }
+  },
+  {
+    "id": "ART-005-020",
+    "categoryId": "arts",
+    "seriesId": "ART-005",
+    "correctOptionId": "A",
+    "translations": {
+      "fr": {
+        "question": "Quel mouvement artistique contemporain utilise souvent des objets ordinaires comme œuvres ou matériaux artistiques ?",
+        "options": {
+          "A": "L'art conceptuel",
+          "B": "Le rococo",
+          "C": "Le néoclassicisme",
+          "D": "Le romantisme"
+        },
+        "explanation": "L'art conceptuel met l'idée au centre de l'œuvre ; les objets et les matériaux peuvent servir à transmettre cette idée."
+      },
+      "en": {
+        "question": "Which contemporary art movement often uses ordinary objects as artworks or artistic materials?",
+        "options": {
+          "A": "Conceptual Art",
+          "B": "Rococo",
+          "C": "Neoclassicism",
+          "D": "Romanticism"
+        },
+        "explanation": "Conceptual Art places the idea at the center of the work; objects and materials can be used to communicate that idea."
+      },
+      "es": {
+        "question": "¿Qué movimiento artístico contemporáneo utiliza a menudo objetos cotidianos como obras o materiales artísticos?",
+        "options": {
+          "A": "Arte conceptual",
+          "B": "Rococó",
+          "C": "Neoclasicismo",
+          "D": "Romanticismo"
+        },
+        "explanation": "El arte conceptual coloca la idea en el centro de la obra; los objetos y materiales pueden servir para comunicarla."
+      },
+      "pt": {
+        "question": "Qual movimento artístico contemporâneo utiliza frequentemente objetos comuns como obras ou materiais artísticos?",
+        "options": {
+          "A": "Arte conceitual",
+          "B": "Rococó",
+          "C": "Neoclassicismo",
+          "D": "Romantismo"
+        },
+        "explanation": "A arte conceitual coloca a ideia no centro da obra; objetos e materiais podem ser usados para transmiti-la."
+      },
+      "ht": {
+        "question": "Ki mouvman atistik kontanporen ki souvan itilize objè òdinè kòm travay oswa materyèl atistik?",
+        "options": {
+          "A": "Atizay konseptyèl",
+          "B": "Rokoko",
+          "C": "Neyoklasisism",
+          "D": "Romantis"
+        },
+        "explanation": "Atizay konseptyèl mete lide a nan sant travay la; objè ak materyèl ka sèvi pou transmèt lide sa a."
+      },
+      "de": {
+        "question": "Welche zeitgenössische Kunstrichtung verwendet häufig gewöhnliche Gegenstände als Kunstwerke oder künstlerische Materialien?",
+        "options": {
+          "A": "Konzeptkunst",
+          "B": "Rokoko",
+          "C": "Neoklassizismus",
+          "D": "Romantik"
+        },
+        "explanation": "Die Konzeptkunst stellt die Idee in den Mittelpunkt; Gegenstände und Materialien können dazu dienen, diese Idee zu vermitteln."
+      },
+      "ar": {
+        "question": "أي حركة فنية معاصرة تستخدم غالبًا الأشياء العادية كأعمال أو مواد فنية؟",
+        "options": {
+          "A": "الفن المفاهيمي",
+          "B": "الروكوكو",
+          "C": "الكلاسيكية الجديدة",
+          "D": "الرومانسية"
+        },
+        "explanation": "يضع الفن المفاهيمي الفكرة في مركز العمل، ويمكن استخدام الأشياء والمواد للتعبير عنها."
+      },
+      "zh-CN": {
+        "question": "哪种当代艺术运动经常将日常物品作为艺术作品或创作材料？",
+        "options": {
+          "A": "观念艺术",
+          "B": "洛可可",
+          "C": "新古典主义",
+          "D": "浪漫主义"
+        },
+        "explanation": "观念艺术将思想置于作品的核心，物品和材料可以用来传达这一思想。"
+      }
+    }
+  }
+]
