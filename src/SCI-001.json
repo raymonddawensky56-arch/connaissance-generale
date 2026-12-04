@@ -1,0 +1,1766 @@
+{
+  "seriesId": "SCI-001",
+  "categoryId": "science",
+  "questions": [
+    {
+      "id": "SCI-001-001",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qui est associé à la découverte de la pénicilline en 1928 ?",
+          "options": {
+            "A": "Louis Pasteur",
+            "B": "Alexander Fleming",
+            "C": "Marie Curie",
+            "D": "Robert Koch"
+          },
+          "explanation": "En 1928, Alexander Fleming a observé qu'une moisissure empêchait la croissance de certaines bactéries. Cette observation a conduit à la découverte de la pénicilline."
+        },
+        "en": {
+          "question": "Who is associated with the discovery of penicillin in 1928?",
+          "options": {
+            "A": "Louis Pasteur",
+            "B": "Alexander Fleming",
+            "C": "Marie Curie",
+            "D": "Robert Koch"
+          },
+          "explanation": "In 1928, Alexander Fleming observed that a mold prevented certain bacteria from growing. This observation led to the discovery of penicillin."
+        },
+        "es": {
+          "question": "¿A quién se asocia con el descubrimiento de la penicilina en 1928?",
+          "options": {
+            "A": "Louis Pasteur",
+            "B": "Alexander Fleming",
+            "C": "Marie Curie",
+            "D": "Robert Koch"
+          },
+          "explanation": "En 1928, Alexander Fleming observó que un moho impedía el crecimiento de ciertas bacterias. Esta observación condujo al descubrimiento de la penicilina."
+        },
+        "pt": {
+          "question": "A quem se associa a descoberta da penicilina em 1928?",
+          "options": {
+            "A": "Louis Pasteur",
+            "B": "Alexander Fleming",
+            "C": "Marie Curie",
+            "D": "Robert Koch"
+          },
+          "explanation": "Em 1928, Alexander Fleming observou que um bolor impedia o crescimento de certas bactérias. Essa observação levou à descoberta da penicilina."
+        },
+        "ht": {
+          "question": "Ki moun yo asosye ak dekouvèt penisilin an 1928?",
+          "options": {
+            "A": "Louis Pasteur",
+            "B": "Alexander Fleming",
+            "C": "Marie Curie",
+            "D": "Robert Koch"
+          },
+          "explanation": "An 1928, Alexander Fleming te remake yon mwazi te anpeche kèk bakteri grandi. Obsèvasyon sa a te mennen nan dekouvèt penisilin."
+        },
+        "de": {
+          "question": "Wem wird die Entdeckung des Penicillins im Jahr 1928 zugeschrieben?",
+          "options": {
+            "A": "Louis Pasteur",
+            "B": "Alexander Fleming",
+            "C": "Marie Curie",
+            "D": "Robert Koch"
+          },
+          "explanation": "1928 beobachtete Alexander Fleming, dass ein Schimmelpilz das Wachstum bestimmter Bakterien verhinderte. Diese Beobachtung führte zur Entdeckung des Penicillins."
+        },
+        "ar": {
+          "question": "من يُنسب إليه اكتشاف البنسلين عام 1928؟",
+          "options": {
+            "A": "لويس باستور",
+            "B": "ألكسندر فليمنغ",
+            "C": "ماري كوري",
+            "D": "روبرت كوخ"
+          },
+          "explanation": "لاحظ ألكسندر فليمنغ عام 1928 أن نوعًا من العفن يمنع نمو بعض البكتيريا. وأدى ذلك إلى اكتشاف البنسلين."
+        },
+        "zh-CN": {
+          "question": "通常认为是谁在1928年发现了青霉素？",
+          "options": {
+            "A": "路易·巴斯德",
+            "B": "亚历山大·弗莱明",
+            "C": "玛丽·居里",
+            "D": "罗伯特·科赫"
+          },
+          "explanation": "1928年，亚历山大·弗莱明观察到一种霉菌能够阻止某些细菌生长。这一观察促成了青霉素的发现。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-002",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique a formulé les lois du mouvement et la loi de la gravitation universelle ?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Galilée",
+            "C": "Nicolas Copernic",
+            "D": "Isaac Newton"
+          },
+          "explanation": "Isaac Newton a présenté ses lois du mouvement et la loi de la gravitation universelle dans son ouvrage publié en 1687."
+        },
+        "en": {
+          "question": "Which scientist formulated the laws of motion and universal gravitation?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Galileo",
+            "C": "Nicolaus Copernicus",
+            "D": "Isaac Newton"
+          },
+          "explanation": "Isaac Newton presented his laws of motion and universal gravitation in a work published in 1687."
+        },
+        "es": {
+          "question": "¿Qué científico formuló las leyes del movimiento y la gravitación universal?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Galileo",
+            "C": "Nicolás Copérnico",
+            "D": "Isaac Newton"
+          },
+          "explanation": "Isaac Newton presentó sus leyes del movimiento y la gravitación universal en una obra publicada en 1687."
+        },
+        "pt": {
+          "question": "Qual cientista formulou as leis do movimento e da gravitação universal?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Galileu",
+            "C": "Nicolau Copérnico",
+            "D": "Isaac Newton"
+          },
+          "explanation": "Isaac Newton apresentou suas leis do movimento e da gravitação universal em uma obra publicada em 1687."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te fòmile lwa mouvman yo ak lwa gravitasyon inivèsèl la?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Galile",
+            "C": "Nicolas Copernic",
+            "D": "Isaac Newton"
+          },
+          "explanation": "Isaac Newton te prezante lwa mouvman li yo ak lwa gravitasyon inivèsèl la nan yon liv ki te pibliye an 1687."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler formulierte die Bewegungsgesetze und das Gesetz der universellen Gravitation?",
+          "options": {
+            "A": "Albert Einstein",
+            "B": "Galileo Galilei",
+            "C": "Nikolaus Kopernikus",
+            "D": "Isaac Newton"
+          },
+          "explanation": "Isaac Newton stellte seine Bewegungsgesetze und das Gesetz der universellen Gravitation in einem 1687 veröffentlichten Werk vor."
+        },
+        "ar": {
+          "question": "أي عالم صاغ قوانين الحركة وقانون الجاذبية العامة؟",
+          "options": {
+            "A": "ألبرت أينشتاين",
+            "B": "غاليليو",
+            "C": "نيكولاس كوبرنيكوس",
+            "D": "إسحاق نيوتن"
+          },
+          "explanation": "عرض إسحاق نيوتن قوانين الحركة وقانون الجاذبية العامة في مؤلف نُشر عام 1687."
+        },
+        "zh-CN": {
+          "question": "哪位科学家提出了运动定律和万有引力定律？",
+          "options": {
+            "A": "阿尔伯特·爱因斯坦",
+            "B": "伽利略",
+            "C": "尼古拉·哥白尼",
+            "D": "艾萨克·牛顿"
+          },
+          "explanation": "艾萨克·牛顿在1687年出版的著作中提出了运动定律和万有引力定律。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-003",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Qui a été la première femme à recevoir un prix Nobel ?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Rosalind Franklin",
+            "C": "Ada Lovelace",
+            "D": "Lise Meitner"
+          },
+          "explanation": "Marie Curie a reçu le prix Nobel de physique en 1903. Elle a également reçu le prix Nobel de chimie en 1911."
+        },
+        "en": {
+          "question": "Who was the first woman to receive a Nobel Prize?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Rosalind Franklin",
+            "C": "Ada Lovelace",
+            "D": "Lise Meitner"
+          },
+          "explanation": "Marie Curie received the Nobel Prize in Physics in 1903 and the Nobel Prize in Chemistry in 1911."
+        },
+        "es": {
+          "question": "¿Quién fue la primera mujer en recibir un Premio Nobel?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Rosalind Franklin",
+            "C": "Ada Lovelace",
+            "D": "Lise Meitner"
+          },
+          "explanation": "Marie Curie recibió el Premio Nobel de Física en 1903 y el de Química en 1911."
+        },
+        "pt": {
+          "question": "Quem foi a primeira mulher a receber um Prêmio Nobel?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Rosalind Franklin",
+            "C": "Ada Lovelace",
+            "D": "Lise Meitner"
+          },
+          "explanation": "Marie Curie recebeu o Prêmio Nobel de Física em 1903 e o de Química em 1911."
+        },
+        "ht": {
+          "question": "Ki moun ki te premye fanm ki te resevwa yon Pri Nobèl?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Rosalind Franklin",
+            "C": "Ada Lovelace",
+            "D": "Lise Meitner"
+          },
+          "explanation": "Marie Curie te resevwa Pri Nobèl Fizik la an 1903 ak Pri Nobèl Chimi a an 1911."
+        },
+        "de": {
+          "question": "Wer war die erste Frau, die einen Nobelpreis erhielt?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Rosalind Franklin",
+            "C": "Ada Lovelace",
+            "D": "Lise Meitner"
+          },
+          "explanation": "Marie Curie erhielt 1903 den Nobelpreis für Physik und 1911 den Nobelpreis für Chemie."
+        },
+        "ar": {
+          "question": "من كانت أول امرأة تحصل على جائزة نوبل؟",
+          "options": {
+            "A": "ماري كوري",
+            "B": "روزاليند فرانكلين",
+            "C": "آدا لوفليس",
+            "D": "ليزه مايتنر"
+          },
+          "explanation": "حصلت ماري كوري على جائزة نوبل في الفيزياء عام 1903، ثم جائزة نوبل في الكيمياء عام 1911."
+        },
+        "zh-CN": {
+          "question": "谁是第一位获得诺贝尔奖的女性？",
+          "options": {
+            "A": "玛丽·居里",
+            "B": "罗莎琳德·富兰克林",
+            "C": "阿达·洛夫莱斯",
+            "D": "莉泽·迈特纳"
+          },
+          "explanation": "玛丽·居里于1903年获得诺贝尔物理学奖，并于1911年获得诺贝尔化学奖。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-004",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique est associé à la théorie de la relativité ?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "Louis Pasteur",
+            "C": "Albert Einstein",
+            "D": "Michael Faraday"
+          },
+          "explanation": "Albert Einstein a développé la relativité restreinte en 1905, puis publié la théorie de la relativité générale en 1915."
+        },
+        "en": {
+          "question": "Which scientist is associated with the theory of relativity?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "Louis Pasteur",
+            "C": "Albert Einstein",
+            "D": "Michael Faraday"
+          },
+          "explanation": "Albert Einstein developed special relativity in 1905 and published general relativity in 1915."
+        },
+        "es": {
+          "question": "¿Qué científico está asociado con la teoría de la relatividad?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "Louis Pasteur",
+            "C": "Albert Einstein",
+            "D": "Michael Faraday"
+          },
+          "explanation": "Albert Einstein desarrolló la relatividad especial en 1905 y publicó la relatividad general en 1915."
+        },
+        "pt": {
+          "question": "Qual cientista está associado à teoria da relatividade?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "Louis Pasteur",
+            "C": "Albert Einstein",
+            "D": "Michael Faraday"
+          },
+          "explanation": "Albert Einstein desenvolveu a relatividade especial em 1905 e publicou a relatividade geral em 1915."
+        },
+        "ht": {
+          "question": "Ki syantifik yo asosye ak teyori relativite a?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "Louis Pasteur",
+            "C": "Albert Einstein",
+            "D": "Michael Faraday"
+          },
+          "explanation": "Albert Einstein te devlope relativite espesyal la an 1905, epi li te pibliye relativite jeneral la an 1915."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler wird mit der Relativitätstheorie verbunden?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "Louis Pasteur",
+            "C": "Albert Einstein",
+            "D": "Michael Faraday"
+          },
+          "explanation": "Albert Einstein entwickelte 1905 die spezielle Relativitätstheorie und veröffentlichte 1915 die allgemeine Relativitätstheorie."
+        },
+        "ar": {
+          "question": "أي عالم يرتبط اسمه بنظرية النسبية؟",
+          "options": {
+            "A": "تشارلز داروين",
+            "B": "لويس باستور",
+            "C": "ألبرت أينشتاين",
+            "D": "مايكل فاراداي"
+          },
+          "explanation": "طوّر ألبرت أينشتاين نظرية النسبية الخاصة عام 1905، ثم نشر نظرية النسبية العامة عام 1915."
+        },
+        "zh-CN": {
+          "question": "哪位科学家与相对论有关？",
+          "options": {
+            "A": "查尔斯·达尔文",
+            "B": "路易·巴斯德",
+            "C": "阿尔伯特·爱因斯坦",
+            "D": "迈克尔·法拉第"
+          },
+          "explanation": "阿尔伯特·爱因斯坦于1905年提出狭义相对论，并于1915年发表广义相对论。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-005",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel naturaliste a publié L'Origine des espèces en 1859 ?",
+          "options": {
+            "A": "Gregor Mendel",
+            "B": "Charles Darwin",
+            "C": "Carl von Linné",
+            "D": "Alfred Wegener"
+          },
+          "explanation": "Charles Darwin a publié L'Origine des espèces en 1859. Cet ouvrage expose sa théorie de l'évolution par sélection naturelle."
+        },
+        "en": {
+          "question": "Which naturalist published On the Origin of Species in 1859?",
+          "options": {
+            "A": "Gregor Mendel",
+            "B": "Charles Darwin",
+            "C": "Carl Linnaeus",
+            "D": "Alfred Wegener"
+          },
+          "explanation": "Charles Darwin published On the Origin of Species in 1859. The book explains his theory of evolution by natural selection."
+        },
+        "es": {
+          "question": "¿Qué naturalista publicó El origen de las especies en 1859?",
+          "options": {
+            "A": "Gregor Mendel",
+            "B": "Charles Darwin",
+            "C": "Carlos Linneo",
+            "D": "Alfred Wegener"
+          },
+          "explanation": "Charles Darwin publicó El origen de las especies en 1859. El libro presenta su teoría de la evolución por selección natural."
+        },
+        "pt": {
+          "question": "Qual naturalista publicou A Origem das Espécies em 1859?",
+          "options": {
+            "A": "Gregor Mendel",
+            "B": "Charles Darwin",
+            "C": "Carlos Lineu",
+            "D": "Alfred Wegener"
+          },
+          "explanation": "Charles Darwin publicou A Origem das Espécies em 1859. A obra apresenta sua teoria da evolução por seleção natural."
+        },
+        "ht": {
+          "question": "Ki natiralis ki te pibliye liv Orijin espès yo an 1859?",
+          "options": {
+            "A": "Gregor Mendel",
+            "B": "Charles Darwin",
+            "C": "Carl von Linné",
+            "D": "Alfred Wegener"
+          },
+          "explanation": "Charles Darwin te pibliye liv Orijin espès yo an 1859. Liv la prezante teyori evolisyon li a atravè seleksyon natirèl."
+        },
+        "de": {
+          "question": "Welcher Naturforscher veröffentlichte 1859 Die Entstehung der Arten?",
+          "options": {
+            "A": "Gregor Mendel",
+            "B": "Charles Darwin",
+            "C": "Carl von Linné",
+            "D": "Alfred Wegener"
+          },
+          "explanation": "Charles Darwin veröffentlichte 1859 Die Entstehung der Arten. Das Werk erklärt seine Theorie der Evolution durch natürliche Selektion."
+        },
+        "ar": {
+          "question": "أي عالم طبيعة نشر كتاب أصل الأنواع عام 1859؟",
+          "options": {
+            "A": "غريغور مندل",
+            "B": "تشارلز داروين",
+            "C": "كارل لينيوس",
+            "D": "ألفريد فيغنر"
+          },
+          "explanation": "نشر تشارلز داروين كتاب أصل الأنواع عام 1859، وشرح فيه نظريته عن التطور عن طريق الانتقاء الطبيعي."
+        },
+        "zh-CN": {
+          "question": "哪位博物学家于1859年出版了《物种起源》？",
+          "options": {
+            "A": "格雷戈尔·孟德尔",
+            "B": "查尔斯·达尔文",
+            "C": "卡尔·林奈",
+            "D": "阿尔弗雷德·魏格纳"
+          },
+          "explanation": "查尔斯·达尔文于1859年出版《物种起源》，阐述了通过自然选择进行进化的理论。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-006",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qui a développé la première vaccination contre la variole ?",
+          "options": {
+            "A": "Robert Koch",
+            "B": "Edward Jenner",
+            "C": "Alexander Fleming",
+            "D": "Louis Pasteur"
+          },
+          "explanation": "En 1796, Edward Jenner a réalisé une expérience historique qui a contribué au développement de la vaccination contre la variole."
+        },
+        "en": {
+          "question": "Who developed the first vaccination against smallpox?",
+          "options": {
+            "A": "Robert Koch",
+            "B": "Edward Jenner",
+            "C": "Alexander Fleming",
+            "D": "Louis Pasteur"
+          },
+          "explanation": "In 1796, Edward Jenner carried out a historic experiment that contributed to the development of smallpox vaccination."
+        },
+        "es": {
+          "question": "¿Quién desarrolló la primera vacunación contra la viruela?",
+          "options": {
+            "A": "Robert Koch",
+            "B": "Edward Jenner",
+            "C": "Alexander Fleming",
+            "D": "Louis Pasteur"
+          },
+          "explanation": "En 1796, Edward Jenner realizó un experimento histórico que contribuyó al desarrollo de la vacunación contra la viruela."
+        },
+        "pt": {
+          "question": "Quem desenvolveu a primeira vacinação contra a varíola?",
+          "options": {
+            "A": "Robert Koch",
+            "B": "Edward Jenner",
+            "C": "Alexander Fleming",
+            "D": "Louis Pasteur"
+          },
+          "explanation": "Em 1796, Edward Jenner realizou uma experiência histórica que contribuiu para o desenvolvimento da vacinação contra a varíola."
+        },
+        "ht": {
+          "question": "Ki moun ki te devlope premye vaksinasyon kont varyòl la?",
+          "options": {
+            "A": "Robert Koch",
+            "B": "Edward Jenner",
+            "C": "Alexander Fleming",
+            "D": "Louis Pasteur"
+          },
+          "explanation": "An 1796, Edward Jenner te fè yon eksperyans istorik ki te kontribye nan devlopman vaksinasyon kont varyòl."
+        },
+        "de": {
+          "question": "Wer entwickelte die erste Impfung gegen Pocken?",
+          "options": {
+            "A": "Robert Koch",
+            "B": "Edward Jenner",
+            "C": "Alexander Fleming",
+            "D": "Louis Pasteur"
+          },
+          "explanation": "Edward Jenner führte 1796 ein historisches Experiment durch, das zur Entwicklung der Pockenimpfung beitrug."
+        },
+        "ar": {
+          "question": "من طوّر أول تطعيم ضد الجدري؟",
+          "options": {
+            "A": "روبرت كوخ",
+            "B": "إدوارد جينر",
+            "C": "ألكسندر فليمنغ",
+            "D": "لويس باستور"
+          },
+          "explanation": "أجرى إدوارد جينر تجربة تاريخية عام 1796 ساهمت في تطوير التطعيم ضد الجدري."
+        },
+        "zh-CN": {
+          "question": "谁研制了最早的天花接种方法？",
+          "options": {
+            "A": "罗伯特·科赫",
+            "B": "爱德华·詹纳",
+            "C": "亚历山大·弗莱明",
+            "D": "路易·巴斯德"
+          },
+          "explanation": "爱德华·詹纳于1796年进行了一项具有历史意义的实验，为天花接种方法的发展作出了贡献。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-007",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel astronome a défendu le modèle héliocentrique selon lequel la Terre tourne autour du Soleil ?",
+          "options": {
+            "A": "Nicolas Copernic",
+            "B": "Ptolémée",
+            "C": "Tycho Brahe",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Nicolas Copernic a défendu un modèle dans lequel la Terre et les autres planètes tournent autour du Soleil."
+        },
+        "en": {
+          "question": "Which astronomer supported the heliocentric model in which Earth orbits the Sun?",
+          "options": {
+            "A": "Nicolaus Copernicus",
+            "B": "Ptolemy",
+            "C": "Tycho Brahe",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Nicolaus Copernicus supported a model in which Earth and the other planets orbit the Sun."
+        },
+        "es": {
+          "question": "¿Qué astrónomo defendió el modelo heliocéntrico en el que la Tierra gira alrededor del Sol?",
+          "options": {
+            "A": "Nicolás Copérnico",
+            "B": "Ptolomeo",
+            "C": "Tycho Brahe",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Nicolás Copérnico defendió un modelo en el que la Tierra y los demás planetas giran alrededor del Sol."
+        },
+        "pt": {
+          "question": "Qual astrônomo defendeu o modelo heliocêntrico, segundo o qual a Terra gira ao redor do Sol?",
+          "options": {
+            "A": "Nicolau Copérnico",
+            "B": "Ptolomeu",
+            "C": "Tycho Brahe",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Nicolau Copérnico defendeu um modelo no qual a Terra e os outros planetas giram ao redor do Sol."
+        },
+        "ht": {
+          "question": "Ki astwonòm ki te defann modèl elyosantrik la, kote Latè ap vire toutotou Solèy la?",
+          "options": {
+            "A": "Nicolas Copernic",
+            "B": "Ptolémée",
+            "C": "Tycho Brahe",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Nicolas Copernic te defann yon modèl kote Latè ak lòt planèt yo vire toutotou Solèy la."
+        },
+        "de": {
+          "question": "Welcher Astronom vertrat das heliozentrische Modell, nach dem die Erde die Sonne umkreist?",
+          "options": {
+            "A": "Nikolaus Kopernikus",
+            "B": "Ptolemäus",
+            "C": "Tycho Brahe",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Nikolaus Kopernikus vertrat ein Modell, in dem die Erde und die anderen Planeten die Sonne umkreisen."
+        },
+        "ar": {
+          "question": "أي عالم فلك دافع عن نموذج مركزية الشمس الذي تدور فيه الأرض حول الشمس؟",
+          "options": {
+            "A": "نيكولاس كوبرنيكوس",
+            "B": "بطليموس",
+            "C": "تيخو براهي",
+            "D": "يوهانس كبلر"
+          },
+          "explanation": "دافع نيكولاس كوبرنيكوس عن نموذج تدور فيه الأرض والكواكب الأخرى حول الشمس."
+        },
+        "zh-CN": {
+          "question": "哪位天文学家支持地球绕太阳运行的日心模型？",
+          "options": {
+            "A": "尼古拉·哥白尼",
+            "B": "托勒密",
+            "C": "第谷·布拉赫",
+            "D": "约翰内斯·开普勒"
+          },
+          "explanation": "尼古拉·哥白尼支持地球和其他行星围绕太阳运行的模型。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-008",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique a découvert les rayons X en 1895 ?",
+          "options": {
+            "A": "Henri Becquerel",
+            "B": "Ernest Rutherford",
+            "C": "Wilhelm Conrad Röntgen",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Wilhelm Conrad Röntgen a découvert les rayons X en 1895. Cette découverte a transformé la médecine et l'imagerie."
+        },
+        "en": {
+          "question": "Which scientist discovered X-rays in 1895?",
+          "options": {
+            "A": "Henri Becquerel",
+            "B": "Ernest Rutherford",
+            "C": "Wilhelm Conrad Röntgen",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Wilhelm Conrad Röntgen discovered X-rays in 1895. This discovery transformed medicine and imaging."
+        },
+        "es": {
+          "question": "¿Qué científico descubrió los rayos X en 1895?",
+          "options": {
+            "A": "Henri Becquerel",
+            "B": "Ernest Rutherford",
+            "C": "Wilhelm Conrad Röntgen",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Wilhelm Conrad Röntgen descubrió los rayos X en 1895. Este hallazgo transformó la medicina y la obtención de imágenes."
+        },
+        "pt": {
+          "question": "Qual cientista descobriu os raios X em 1895?",
+          "options": {
+            "A": "Henri Becquerel",
+            "B": "Ernest Rutherford",
+            "C": "Wilhelm Conrad Röntgen",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Wilhelm Conrad Röntgen descobriu os raios X em 1895. Essa descoberta transformou a medicina e a obtenção de imagens."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te dekouvri reyon X yo an 1895?",
+          "options": {
+            "A": "Henri Becquerel",
+            "B": "Ernest Rutherford",
+            "C": "Wilhelm Conrad Röntgen",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Wilhelm Conrad Röntgen te dekouvri reyon X yo an 1895. Dekouvèt sa a te chanje medsin ak fason yo fè imaj."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler entdeckte 1895 die Röntgenstrahlen?",
+          "options": {
+            "A": "Henri Becquerel",
+            "B": "Ernest Rutherford",
+            "C": "Wilhelm Conrad Röntgen",
+            "D": "Niels Bohr"
+          },
+          "explanation": "Wilhelm Conrad Röntgen entdeckte 1895 die Röntgenstrahlen. Diese Entdeckung veränderte die Medizin und die Bildgebung."
+        },
+        "ar": {
+          "question": "أي عالم اكتشف الأشعة السينية عام 1895؟",
+          "options": {
+            "A": "هنري بيكريل",
+            "B": "إرنست رذرفورد",
+            "C": "فيلهلم كونراد رونتغن",
+            "D": "نيلز بور"
+          },
+          "explanation": "اكتشف فيلهلم كونراد رونتغن الأشعة السينية عام 1895، وكان لهذا الاكتشاف أثر كبير في الطب والتصوير."
+        },
+        "zh-CN": {
+          "question": "哪位科学家于1895年发现了X射线？",
+          "options": {
+            "A": "亨利·贝克勒尔",
+            "B": "欧内斯特·卢瑟福",
+            "C": "威廉·康拉德·伦琴",
+            "D": "尼尔斯·玻尔"
+          },
+          "explanation": "威廉·康拉德·伦琴于1895年发现X射线，这一发现改变了医学和成像技术。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-009",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Qui a découvert la radioactivité naturelle en 1896 ?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Henri Becquerel",
+            "C": "Ernest Rutherford",
+            "D": "Pierre Curie"
+          },
+          "explanation": "Henri Becquerel a découvert la radioactivité naturelle en étudiant les sels d'uranium en 1896."
+        },
+        "en": {
+          "question": "Who discovered natural radioactivity in 1896?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Henri Becquerel",
+            "C": "Ernest Rutherford",
+            "D": "Pierre Curie"
+          },
+          "explanation": "Henri Becquerel discovered natural radioactivity in 1896 while studying uranium salts."
+        },
+        "es": {
+          "question": "¿Quién descubrió la radiactividad natural en 1896?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Henri Becquerel",
+            "C": "Ernest Rutherford",
+            "D": "Pierre Curie"
+          },
+          "explanation": "Henri Becquerel descubrió la radiactividad natural en 1896 mientras estudiaba sales de uranio."
+        },
+        "pt": {
+          "question": "Quem descobriu a radioatividade natural em 1896?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Henri Becquerel",
+            "C": "Ernest Rutherford",
+            "D": "Pierre Curie"
+          },
+          "explanation": "Henri Becquerel descobriu a radioatividade natural em 1896 ao estudar sais de urânio."
+        },
+        "ht": {
+          "question": "Ki moun ki te dekouvri radyoaktivite natirèl la an 1896?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Henri Becquerel",
+            "C": "Ernest Rutherford",
+            "D": "Pierre Curie"
+          },
+          "explanation": "Henri Becquerel te dekouvri radyoaktivite natirèl la an 1896 pandan li t ap etidye sèl iranyòm."
+        },
+        "de": {
+          "question": "Wer entdeckte 1896 die natürliche Radioaktivität?",
+          "options": {
+            "A": "Marie Curie",
+            "B": "Henri Becquerel",
+            "C": "Ernest Rutherford",
+            "D": "Pierre Curie"
+          },
+          "explanation": "Henri Becquerel entdeckte 1896 die natürliche Radioaktivität, als er Uransalze untersuchte."
+        },
+        "ar": {
+          "question": "من اكتشف النشاط الإشعاعي الطبيعي عام 1896؟",
+          "options": {
+            "A": "ماري كوري",
+            "B": "هنري بيكريل",
+            "C": "إرنست رذرفورد",
+            "D": "بيير كوري"
+          },
+          "explanation": "اكتشف هنري بيكريل النشاط الإشعاعي الطبيعي عام 1896 أثناء دراسته لأملاح اليورانيوم."
+        },
+        "zh-CN": {
+          "question": "谁于1896年发现了天然放射性？",
+          "options": {
+            "A": "玛丽·居里",
+            "B": "亨利·贝克勒尔",
+            "C": "欧内斯特·卢瑟福",
+            "D": "皮埃尔·居里"
+          },
+          "explanation": "亨利·贝克勒尔在1896年研究铀盐时发现了天然放射性。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-010",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique a établi les lois de l'hérédité grâce à ses expériences sur les pois ?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "James Watson",
+            "C": "Francis Crick",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Gregor Mendel a étudié la transmission des caractères chez les plants de pois. Ses travaux sont à la base de la génétique classique."
+        },
+        "en": {
+          "question": "Which scientist established the laws of inheritance through experiments with pea plants?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "James Watson",
+            "C": "Francis Crick",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Gregor Mendel studied how traits are inherited in pea plants. His work laid the foundations of classical genetics."
+        },
+        "es": {
+          "question": "¿Qué científico estableció las leyes de la herencia mediante experimentos con guisantes?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "James Watson",
+            "C": "Francis Crick",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Gregor Mendel estudió cómo se transmiten los caracteres en las plantas de guisantes. Su trabajo sentó las bases de la genética clásica."
+        },
+        "pt": {
+          "question": "Qual cientista estabeleceu as leis da hereditariedade por meio de experiências com ervilhas?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "James Watson",
+            "C": "Francis Crick",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Gregor Mendel estudou como as características são transmitidas nas plantas de ervilha. Seu trabalho lançou as bases da genética clássica."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te etabli lwa eredite yo grasa eksperyans li te fè sou plant pwa?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "James Watson",
+            "C": "Francis Crick",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Gregor Mendel te etidye fason karakteristik yo pase soti nan yon jenerasyon pou rive nan yon lòt sou plant pwa. Travay li te poze baz jenetik klasik la."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler stellte durch Experimente mit Erbsenpflanzen die Vererbungsregeln auf?",
+          "options": {
+            "A": "Charles Darwin",
+            "B": "James Watson",
+            "C": "Francis Crick",
+            "D": "Gregor Mendel"
+          },
+          "explanation": "Gregor Mendel untersuchte die Weitergabe von Merkmalen bei Erbsenpflanzen. Seine Arbeit legte die Grundlagen der klassischen Genetik."
+        },
+        "ar": {
+          "question": "أي عالم وضع قوانين الوراثة من خلال تجاربه على نبات البازلاء؟",
+          "options": {
+            "A": "تشارلز داروين",
+            "B": "جيمس واتسون",
+            "C": "فرانسيس كريك",
+            "D": "غريغور مندل"
+          },
+          "explanation": "درس غريغور مندل انتقال الصفات في نباتات البازلاء، وأرست أعماله أسس علم الوراثة الكلاسيكي."
+        },
+        "zh-CN": {
+          "question": "哪位科学家通过豌豆实验提出了遗传定律？",
+          "options": {
+            "A": "查尔斯·达尔文",
+            "B": "詹姆斯·沃森",
+            "C": "弗朗西斯·克里克",
+            "D": "格雷戈尔·孟德尔"
+          },
+          "explanation": "格雷戈尔·孟德尔研究了豌豆植物性状的遗传方式，他的工作奠定了经典遗传学的基础。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-011",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel inventeur est associé au brevet du téléphone obtenu en 1876 ?",
+          "options": {
+            "A": "Thomas Edison",
+            "B": "Guglielmo Marconi",
+            "C": "Alexander Graham Bell",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Alexander Graham Bell a obtenu un brevet américain pour une forme de téléphone en 1876, même si plusieurs personnes ont contribué à l'histoire de cette invention."
+        },
+        "en": {
+          "question": "Which inventor is associated with the telephone patent granted in 1876?",
+          "options": {
+            "A": "Thomas Edison",
+            "B": "Guglielmo Marconi",
+            "C": "Alexander Graham Bell",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Alexander Graham Bell received a US patent for a form of telephone in 1876, although several people contributed to the invention's history."
+        },
+        "es": {
+          "question": "¿Qué inventor está asociado con la patente del teléfono concedida en 1876?",
+          "options": {
+            "A": "Thomas Edison",
+            "B": "Guglielmo Marconi",
+            "C": "Alexander Graham Bell",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Alexander Graham Bell obtuvo una patente estadounidense para una forma de teléfono en 1876, aunque varias personas contribuyeron a la historia de esta invención."
+        },
+        "pt": {
+          "question": "Qual inventor está associado à patente do telefone concedida em 1876?",
+          "options": {
+            "A": "Thomas Edison",
+            "B": "Guglielmo Marconi",
+            "C": "Alexander Graham Bell",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Alexander Graham Bell obteve uma patente nos Estados Unidos para uma forma de telefone em 1876, embora várias pessoas tenham contribuído para a história dessa invenção."
+        },
+        "ht": {
+          "question": "Ki envantè yo asosye ak patant telefòn yo te bay an 1876 la?",
+          "options": {
+            "A": "Thomas Edison",
+            "B": "Guglielmo Marconi",
+            "C": "Alexander Graham Bell",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Alexander Graham Bell te jwenn yon patant Ozetazini pou yon fòm telefòn an 1876, men plizyè moun te kontribye nan istwa envansyon sa a."
+        },
+        "de": {
+          "question": "Welcher Erfinder wird mit dem 1876 erteilten Telefonpatent verbunden?",
+          "options": {
+            "A": "Thomas Edison",
+            "B": "Guglielmo Marconi",
+            "C": "Alexander Graham Bell",
+            "D": "Nikola Tesla"
+          },
+          "explanation": "Alexander Graham Bell erhielt 1876 ein US-Patent für eine Form des Telefons, obwohl mehrere Personen zur Geschichte dieser Erfindung beitrugen."
+        },
+        "ar": {
+          "question": "أي مخترع يرتبط ببراءة اختراع الهاتف التي مُنحت عام 1876؟",
+          "options": {
+            "A": "توماس إديسون",
+            "B": "غولييلمو ماركوني",
+            "C": "ألكسندر غراهام بيل",
+            "D": "نيكولا تسلا"
+          },
+          "explanation": "حصل ألكسندر غراهام بيل على براءة اختراع أمريكية لشكل من أشكال الهاتف عام 1876، مع أن عدة أشخاص ساهموا في تاريخ هذا الاختراع."
+        },
+        "zh-CN": {
+          "question": "哪位发明家与1876年获得的电话专利有关？",
+          "options": {
+            "A": "托马斯·爱迪生",
+            "B": "古列尔莫·马可尼",
+            "C": "亚历山大·格雷厄姆·贝尔",
+            "D": "尼古拉·特斯拉"
+          },
+          "explanation": "亚历山大·格雷厄姆·贝尔于1876年获得一种电话的美国专利，但这项发明的历史也有其他贡献者。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-012",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quels scientifiques ont proposé le modèle en double hélice de l'ADN en 1953 ?",
+          "options": {
+            "A": "James Watson et Francis Crick",
+            "B": "Louis Pasteur et Robert Koch",
+            "C": "Isaac Newton et Edmond Halley",
+            "D": "Marie Curie et Pierre Curie"
+          },
+          "explanation": "James Watson et Francis Crick ont proposé le modèle en double hélice en 1953, en s'appuyant notamment sur les données de Rosalind Franklin et Maurice Wilkins."
+        },
+        "en": {
+          "question": "Which scientists proposed the double-helix model of DNA in 1953?",
+          "options": {
+            "A": "James Watson and Francis Crick",
+            "B": "Louis Pasteur and Robert Koch",
+            "C": "Isaac Newton and Edmond Halley",
+            "D": "Marie Curie and Pierre Curie"
+          },
+          "explanation": "James Watson and Francis Crick proposed the double-helix model in 1953, drawing in particular on data from Rosalind Franklin and Maurice Wilkins."
+        },
+        "es": {
+          "question": "¿Qué científicos propusieron el modelo de doble hélice del ADN en 1953?",
+          "options": {
+            "A": "James Watson y Francis Crick",
+            "B": "Louis Pasteur y Robert Koch",
+            "C": "Isaac Newton y Edmond Halley",
+            "D": "Marie Curie y Pierre Curie"
+          },
+          "explanation": "James Watson y Francis Crick propusieron el modelo de doble hélice en 1953, basándose especialmente en datos de Rosalind Franklin y Maurice Wilkins."
+        },
+        "pt": {
+          "question": "Quais cientistas propuseram o modelo de dupla hélice do DNA em 1953?",
+          "options": {
+            "A": "James Watson e Francis Crick",
+            "B": "Louis Pasteur e Robert Koch",
+            "C": "Isaac Newton e Edmond Halley",
+            "D": "Marie Curie e Pierre Curie"
+          },
+          "explanation": "James Watson e Francis Crick propuseram o modelo de dupla hélice em 1953, utilizando especialmente dados de Rosalind Franklin e Maurice Wilkins."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te pwopoze modèl ADN an doub elis la an 1953?",
+          "options": {
+            "A": "James Watson ak Francis Crick",
+            "B": "Louis Pasteur ak Robert Koch",
+            "C": "Isaac Newton ak Edmond Halley",
+            "D": "Marie Curie ak Pierre Curie"
+          },
+          "explanation": "James Watson ak Francis Crick te pwopoze modèl ADN an doub elis la an 1953, pandan yo te sèvi ak done Rosalind Franklin ak Maurice Wilkins tou."
+        },
+        "de": {
+          "question": "Welche Wissenschaftler schlugen 1953 das Doppelhelix-Modell der DNA vor?",
+          "options": {
+            "A": "James Watson und Francis Crick",
+            "B": "Louis Pasteur und Robert Koch",
+            "C": "Isaac Newton und Edmond Halley",
+            "D": "Marie Curie und Pierre Curie"
+          },
+          "explanation": "James Watson und Francis Crick schlugen 1953 das Doppelhelix-Modell vor und stützten sich dabei besonders auf Daten von Rosalind Franklin und Maurice Wilkins."
+        },
+        "ar": {
+          "question": "أي عالمين اقترحا نموذج البنية الحلزونية المزدوجة للحمض النووي عام 1953؟",
+          "options": {
+            "A": "جيمس واتسون وفرانسيس كريك",
+            "B": "لويس باستور وروبرت كوخ",
+            "C": "إسحاق نيوتن وإدموند هالي",
+            "D": "ماري كوري وبيير كوري"
+          },
+          "explanation": "اقترح جيمس واتسون وفرانسيس كريك نموذج اللولب المزدوج عام 1953، مستفيدين خصوصًا من بيانات روزاليند فرانكلين وموريس ويلكنز."
+        },
+        "zh-CN": {
+          "question": "哪两位科学家于1953年提出了DNA双螺旋结构模型？",
+          "options": {
+            "A": "詹姆斯·沃森和弗朗西斯·克里克",
+            "B": "路易·巴斯德和罗伯特·科赫",
+            "C": "艾萨克·牛顿和埃德蒙·哈雷",
+            "D": "玛丽·居里和皮埃尔·居里"
+          },
+          "explanation": "詹姆斯·沃森和弗朗西斯·克里克于1953年提出DNA双螺旋模型，并参考了罗莎琳德·富兰克林和莫里斯·威尔金斯的数据。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-013",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique a décrit la circulation du sang et le rôle du cœur au XVIIe siècle ?",
+          "options": {
+            "A": "André Vésale",
+            "B": "William Harvey",
+            "C": "Hippocrate",
+            "D": "Claude Bernard"
+          },
+          "explanation": "William Harvey a décrit la circulation du sang et le rôle du cœur dans un ouvrage publié en 1628."
+        },
+        "en": {
+          "question": "Which scientist described blood circulation and the role of the heart in the 17th century?",
+          "options": {
+            "A": "Andreas Vesalius",
+            "B": "William Harvey",
+            "C": "Hippocrates",
+            "D": "Claude Bernard"
+          },
+          "explanation": "William Harvey described blood circulation and the role of the heart in a work published in 1628."
+        },
+        "es": {
+          "question": "¿Qué científico describió la circulación de la sangre y la función del corazón en el siglo XVII?",
+          "options": {
+            "A": "Andrés Vesalio",
+            "B": "William Harvey",
+            "C": "Hipócrates",
+            "D": "Claude Bernard"
+          },
+          "explanation": "William Harvey describió la circulación de la sangre y la función del corazón en una obra publicada en 1628."
+        },
+        "pt": {
+          "question": "Qual cientista descreveu a circulação do sangue e o papel do coração no século XVII?",
+          "options": {
+            "A": "Andreas Vesalius",
+            "B": "William Harvey",
+            "C": "Hipócrates",
+            "D": "Claude Bernard"
+          },
+          "explanation": "William Harvey descreveu a circulação do sangue e o papel do coração em uma obra publicada em 1628."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te dekri sikilasyon san an ak wòl kè a nan 17yèm syèk la?",
+          "options": {
+            "A": "André Vésale",
+            "B": "William Harvey",
+            "C": "Ipokrat",
+            "D": "Claude Bernard"
+          },
+          "explanation": "William Harvey te dekri sikilasyon san an ak wòl kè a nan yon liv ki te pibliye an 1628."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler beschrieb im 17. Jahrhundert den Blutkreislauf und die Rolle des Herzens?",
+          "options": {
+            "A": "Andreas Vesalius",
+            "B": "William Harvey",
+            "C": "Hippokrates",
+            "D": "Claude Bernard"
+          },
+          "explanation": "William Harvey beschrieb den Blutkreislauf und die Rolle des Herzens in einem 1628 veröffentlichten Werk."
+        },
+        "ar": {
+          "question": "أي عالم وصف دورة الدم ودور القلب في القرن السابع عشر؟",
+          "options": {
+            "A": "أندرياس فيزاليوس",
+            "B": "ويليام هارفي",
+            "C": "أبقراط",
+            "D": "كلود برنار"
+          },
+          "explanation": "وصف ويليام هارفي دورة الدم ودور القلب في مؤلف نُشر عام 1628."
+        },
+        "zh-CN": {
+          "question": "哪位科学家在17世纪描述了血液循环和心脏的作用？",
+          "options": {
+            "A": "安德烈亚斯·维萨里",
+            "B": "威廉·哈维",
+            "C": "希波克拉底",
+            "D": "克洛德·贝尔纳"
+          },
+          "explanation": "威廉·哈维在1628年出版的著作中描述了血液循环和心脏的作用。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-014",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel astronome a observé les quatre plus grandes lunes de Jupiter en 1610 ?",
+          "options": {
+            "A": "Johannes Kepler",
+            "B": "Edwin Hubble",
+            "C": "Nicolas Copernic",
+            "D": "Galilée"
+          },
+          "explanation": "En 1610, Galilée a observé Io, Europe, Ganymède et Callisto grâce à sa lunette astronomique."
+        },
+        "en": {
+          "question": "Which astronomer observed Jupiter's four largest moons in 1610?",
+          "options": {
+            "A": "Johannes Kepler",
+            "B": "Edwin Hubble",
+            "C": "Nicolaus Copernicus",
+            "D": "Galileo"
+          },
+          "explanation": "In 1610, Galileo observed Io, Europa, Ganymede, and Callisto using his telescope."
+        },
+        "es": {
+          "question": "¿Qué astrónomo observó las cuatro lunas más grandes de Júpiter en 1610?",
+          "options": {
+            "A": "Johannes Kepler",
+            "B": "Edwin Hubble",
+            "C": "Nicolás Copérnico",
+            "D": "Galileo"
+          },
+          "explanation": "En 1610, Galileo observó Ío, Europa, Ganímedes y Calisto con su telescopio."
+        },
+        "pt": {
+          "question": "Qual astrônomo observou as quatro maiores luas de Júpiter em 1610?",
+          "options": {
+            "A": "Johannes Kepler",
+            "B": "Edwin Hubble",
+            "C": "Nicolau Copérnico",
+            "D": "Galileu"
+          },
+          "explanation": "Em 1610, Galileu observou Io, Europa, Ganimedes e Calisto usando seu telescópio."
+        },
+        "ht": {
+          "question": "Ki astwonòm ki te obsève kat pi gwo lalin Jipitè yo an 1610?",
+          "options": {
+            "A": "Johannes Kepler",
+            "B": "Edwin Hubble",
+            "C": "Nicolas Copernic",
+            "D": "Galile"
+          },
+          "explanation": "An 1610, Galile te obsève Io, Europa, Ganimèd ak Kalisto avèk teleskòp li."
+        },
+        "de": {
+          "question": "Welcher Astronom beobachtete 1610 die vier größten Jupitermonde?",
+          "options": {
+            "A": "Johannes Kepler",
+            "B": "Edwin Hubble",
+            "C": "Nikolaus Kopernikus",
+            "D": "Galileo Galilei"
+          },
+          "explanation": "Galileo beobachtete 1610 mit seinem Fernrohr Io, Europa, Ganymed und Kallisto."
+        },
+        "ar": {
+          "question": "أي عالم فلك رصد أكبر أربعة أقمار للمشتري عام 1610؟",
+          "options": {
+            "A": "يوهانس كبلر",
+            "B": "إدوين هابل",
+            "C": "نيكولاس كوبرنيكوس",
+            "D": "غاليليو"
+          },
+          "explanation": "رصد غاليليو عام 1610 الأقمار آيو وأوروبا وغانيميد وكاليستو باستخدام منظاره الفلكي."
+        },
+        "zh-CN": {
+          "question": "哪位天文学家于1610年观测到了木星的四颗最大卫星？",
+          "options": {
+            "A": "约翰内斯·开普勒",
+            "B": "埃德温·哈勃",
+            "C": "尼古拉·哥白尼",
+            "D": "伽利略"
+          },
+          "explanation": "伽利略于1610年使用望远镜观测到了木卫一、木卫二、木卫三和木卫四。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-015",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique a correctement expliqué la forme des anneaux de Saturne en 1655 ?",
+          "options": {
+            "A": "Christiaan Huygens",
+            "B": "Edwin Hubble",
+            "C": "Carl Sagan",
+            "D": "William Herschel"
+          },
+          "explanation": "Grâce à ses observations télescopiques, Christiaan Huygens a correctement interprété la forme des anneaux de Saturne en 1655."
+        },
+        "en": {
+          "question": "Which scientist correctly explained the shape of Saturn's rings in 1655?",
+          "options": {
+            "A": "Christiaan Huygens",
+            "B": "Edwin Hubble",
+            "C": "Carl Sagan",
+            "D": "William Herschel"
+          },
+          "explanation": "Through telescopic observations, Christiaan Huygens correctly interpreted the shape of Saturn's rings in 1655."
+        },
+        "es": {
+          "question": "¿Qué científico explicó correctamente la forma de los anillos de Saturno en 1655?",
+          "options": {
+            "A": "Christiaan Huygens",
+            "B": "Edwin Hubble",
+            "C": "Carl Sagan",
+            "D": "William Herschel"
+          },
+          "explanation": "Mediante observaciones telescópicas, Christiaan Huygens interpretó correctamente la forma de los anillos de Saturno en 1655."
+        },
+        "pt": {
+          "question": "Qual cientista explicou corretamente a forma dos anéis de Saturno em 1655?",
+          "options": {
+            "A": "Christiaan Huygens",
+            "B": "Edwin Hubble",
+            "C": "Carl Sagan",
+            "D": "William Herschel"
+          },
+          "explanation": "Por meio de observações telescópicas, Christiaan Huygens interpretou corretamente a forma dos anéis de Saturno em 1655."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te byen esplike fòm bag Satin yo an 1655?",
+          "options": {
+            "A": "Christiaan Huygens",
+            "B": "Edwin Hubble",
+            "C": "Carl Sagan",
+            "D": "William Herschel"
+          },
+          "explanation": "Grasa obsèvasyon ak teleskòp, Christiaan Huygens te byen esplike fòm bag Satin yo an 1655."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler erklärte 1655 die Form der Saturnringe richtig?",
+          "options": {
+            "A": "Christiaan Huygens",
+            "B": "Edwin Hubble",
+            "C": "Carl Sagan",
+            "D": "William Herschel"
+          },
+          "explanation": "Christiaan Huygens deutete 1655 anhand von Teleskopbeobachtungen die Form der Saturnringe richtig."
+        },
+        "ar": {
+          "question": "أي عالم فسّر شكل حلقات زحل بشكل صحيح عام 1655؟",
+          "options": {
+            "A": "كريستيان هويغنز",
+            "B": "إدوين هابل",
+            "C": "كارل ساغان",
+            "D": "ويليام هيرشل"
+          },
+          "explanation": "فسّر كريستيان هويغنز شكل حلقات زحل بشكل صحيح عام 1655 اعتمادًا على مشاهداته بالتلسكوب."
+        },
+        "zh-CN": {
+          "question": "哪位科学家于1655年正确解释了土星环的形状？",
+          "options": {
+            "A": "克里斯蒂安·惠更斯",
+            "B": "埃德温·哈勃",
+            "C": "卡尔·萨根",
+            "D": "威廉·赫歇尔"
+          },
+          "explanation": "克里斯蒂安·惠更斯于1655年通过望远镜观测正确解释了土星环的形状。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-016",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique a publié une classification périodique des éléments chimiques en 1869 ?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "John Dalton",
+            "C": "Dmitri Mendeleïev",
+            "D": "Amedeo Avogadro"
+          },
+          "explanation": "Dmitri Mendeleïev a publié en 1869 une classification périodique des éléments qui a servi de base au tableau périodique moderne."
+        },
+        "en": {
+          "question": "Which scientist published a periodic classification of chemical elements in 1869?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "John Dalton",
+            "C": "Dmitri Mendeleev",
+            "D": "Amedeo Avogadro"
+          },
+          "explanation": "Dmitri Mendeleev published a periodic classification of elements in 1869, laying the foundation for the modern periodic table."
+        },
+        "es": {
+          "question": "¿Qué científico publicó una clasificación periódica de los elementos químicos en 1869?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "John Dalton",
+            "C": "Dmitri Mendeléyev",
+            "D": "Amedeo Avogadro"
+          },
+          "explanation": "Dmitri Mendeléyev publicó en 1869 una clasificación periódica de los elementos que sirvió de base para la tabla periódica moderna."
+        },
+        "pt": {
+          "question": "Qual cientista publicou uma classificação periódica dos elementos químicos em 1869?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "John Dalton",
+            "C": "Dmitri Mendeleev",
+            "D": "Amedeo Avogadro"
+          },
+          "explanation": "Dmitri Mendeleev publicou em 1869 uma classificação periódica dos elementos que serviu de base para a tabela periódica moderna."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te pibliye yon klasifikasyon peryodik eleman chimik yo an 1869?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "John Dalton",
+            "C": "Dmitri Mendeleïev",
+            "D": "Amedeo Avogadro"
+          },
+          "explanation": "Dmitri Mendeleïev te pibliye yon klasifikasyon peryodik eleman yo an 1869. Travay sa a te sèvi kòm baz tablo peryodik modèn nan."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler veröffentlichte 1869 eine periodische Ordnung der chemischen Elemente?",
+          "options": {
+            "A": "Antoine Lavoisier",
+            "B": "John Dalton",
+            "C": "Dmitri Mendelejew",
+            "D": "Amedeo Avogadro"
+          },
+          "explanation": "Dmitri Mendelejew veröffentlichte 1869 eine periodische Ordnung der Elemente, die als Grundlage des modernen Periodensystems diente."
+        },
+        "ar": {
+          "question": "أي عالم نشر تصنيفًا دوريًا للعناصر الكيميائية عام 1869؟",
+          "options": {
+            "A": "أنطوان لافوازييه",
+            "B": "جون دالتون",
+            "C": "ديميتري مندليف",
+            "D": "أميديو أفوغادرو"
+          },
+          "explanation": "نشر ديميتري مندليف عام 1869 تصنيفًا دوريًا للعناصر أصبح أساسًا للجدول الدوري الحديث."
+        },
+        "zh-CN": {
+          "question": "哪位科学家于1869年发表了化学元素的周期分类？",
+          "options": {
+            "A": "安托万·拉瓦锡",
+            "B": "约翰·道尔顿",
+            "C": "德米特里·门捷列夫",
+            "D": "阿梅代奥·阿伏伽德罗"
+          },
+          "explanation": "德米特里·门捷列夫于1869年发表了元素周期分类，为现代元素周期表奠定了基础。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-017",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel ingénieur a considérablement amélioré la machine à vapeur au XVIIIe siècle ?",
+          "options": {
+            "A": "Thomas Newcomen",
+            "B": "James Watt",
+            "C": "George Stephenson",
+            "D": "Michael Faraday"
+          },
+          "explanation": "James Watt a apporté d'importantes améliorations à la machine à vapeur au XVIIIe siècle, favorisant son utilisation industrielle."
+        },
+        "en": {
+          "question": "Which engineer greatly improved the steam engine in the 18th century?",
+          "options": {
+            "A": "Thomas Newcomen",
+            "B": "James Watt",
+            "C": "George Stephenson",
+            "D": "Michael Faraday"
+          },
+          "explanation": "James Watt made important improvements to the steam engine in the 18th century, helping expand its industrial use."
+        },
+        "es": {
+          "question": "¿Qué ingeniero mejoró considerablemente la máquina de vapor en el siglo XVIII?",
+          "options": {
+            "A": "Thomas Newcomen",
+            "B": "James Watt",
+            "C": "George Stephenson",
+            "D": "Michael Faraday"
+          },
+          "explanation": "James Watt introdujo importantes mejoras en la máquina de vapor durante el siglo XVIII, favoreciendo su uso industrial."
+        },
+        "pt": {
+          "question": "Qual engenheiro melhorou consideravelmente a máquina a vapor no século XVIII?",
+          "options": {
+            "A": "Thomas Newcomen",
+            "B": "James Watt",
+            "C": "George Stephenson",
+            "D": "Michael Faraday"
+          },
+          "explanation": "James Watt realizou importantes melhorias na máquina a vapor no século XVIII, favorecendo seu uso industrial."
+        },
+        "ht": {
+          "question": "Ki enjenyè ki te amelyore machin vapè a anpil nan 18yèm syèk la?",
+          "options": {
+            "A": "Thomas Newcomen",
+            "B": "James Watt",
+            "C": "George Stephenson",
+            "D": "Michael Faraday"
+          },
+          "explanation": "James Watt te pote gwo amelyorasyon nan machin vapè a nan 18yèm syèk la, sa ki te favorize itilizasyon li nan endistri."
+        },
+        "de": {
+          "question": "Welcher Ingenieur verbesserte die Dampfmaschine im 18. Jahrhundert erheblich?",
+          "options": {
+            "A": "Thomas Newcomen",
+            "B": "James Watt",
+            "C": "George Stephenson",
+            "D": "Michael Faraday"
+          },
+          "explanation": "James Watt verbesserte die Dampfmaschine im 18. Jahrhundert erheblich und förderte damit ihren industriellen Einsatz."
+        },
+        "ar": {
+          "question": "أي مهندس حسّن المحرك البخاري بشكل كبير في القرن الثامن عشر؟",
+          "options": {
+            "A": "توماس نيوكومن",
+            "B": "جيمس واط",
+            "C": "جورج ستيفنسون",
+            "D": "مايكل فاراداي"
+          },
+          "explanation": "أدخل جيمس واط تحسينات مهمة على المحرك البخاري في القرن الثامن عشر، مما ساعد على توسيع استخدامه الصناعي."
+        },
+        "zh-CN": {
+          "question": "哪位工程师在18世纪大幅改进了蒸汽机？",
+          "options": {
+            "A": "托马斯·纽科门",
+            "B": "詹姆斯·瓦特",
+            "C": "乔治·史蒂芬森",
+            "D": "迈克尔·法拉第"
+          },
+          "explanation": "詹姆斯·瓦特在18世纪对蒸汽机进行了重要改进，推动了它在工业中的应用。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-018",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique a proposé en 1911 un modèle atomique avec un petit noyau central ?",
+          "options": {
+            "A": "Niels Bohr",
+            "B": "James Chadwick",
+            "C": "Max Planck",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Les expériences de diffusion de particules dirigées par Ernest Rutherford ont conduit en 1911 à la proposition d'un modèle atomique avec un petit noyau central."
+        },
+        "en": {
+          "question": "Which scientist proposed an atomic model with a small central nucleus in 1911?",
+          "options": {
+            "A": "Niels Bohr",
+            "B": "James Chadwick",
+            "C": "Max Planck",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Particle-scattering experiments led by Ernest Rutherford led to the proposal of an atomic model with a small central nucleus in 1911."
+        },
+        "es": {
+          "question": "¿Qué científico propuso en 1911 un modelo atómico con un pequeño núcleo central?",
+          "options": {
+            "A": "Niels Bohr",
+            "B": "James Chadwick",
+            "C": "Max Planck",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Los experimentos de dispersión de partículas dirigidos por Ernest Rutherford llevaron a proponer en 1911 un modelo atómico con un pequeño núcleo central."
+        },
+        "pt": {
+          "question": "Qual cientista propôs em 1911 um modelo atômico com um pequeno núcleo central?",
+          "options": {
+            "A": "Niels Bohr",
+            "B": "James Chadwick",
+            "C": "Max Planck",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "As experiências de dispersão de partículas conduzidas por Ernest Rutherford levaram à proposta, em 1911, de um modelo atômico com um pequeno núcleo central."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te pwopoze yon modèl atòm ki gen yon ti nwayo nan mitan an an 1911?",
+          "options": {
+            "A": "Niels Bohr",
+            "B": "James Chadwick",
+            "C": "Max Planck",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Eksperyans Ernest Rutherford te dirije sou fason patikil yo gaye te mennen nan yon modèl atòm ki gen yon ti nwayo nan mitan an an 1911."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler schlug 1911 ein Atommodell mit einem kleinen zentralen Kern vor?",
+          "options": {
+            "A": "Niels Bohr",
+            "B": "James Chadwick",
+            "C": "Max Planck",
+            "D": "Ernest Rutherford"
+          },
+          "explanation": "Die von Ernest Rutherford geleiteten Streuversuche führten 1911 zu einem Atommodell mit einem kleinen zentralen Kern."
+        },
+        "ar": {
+          "question": "أي عالم اقترح عام 1911 نموذجًا للذرة يحتوي على نواة مركزية صغيرة؟",
+          "options": {
+            "A": "نيلز بور",
+            "B": "جيمس تشادويك",
+            "C": "ماكس بلانك",
+            "D": "إرنست رذرفورد"
+          },
+          "explanation": "أدت تجارب تشتت الجسيمات التي قادها إرنست رذرفورد إلى اقتراح نموذج للذرة يحتوي على نواة مركزية صغيرة عام 1911."
+        },
+        "zh-CN": {
+          "question": "哪位科学家于1911年提出了具有小型中心原子核的原子模型？",
+          "options": {
+            "A": "尼尔斯·玻尔",
+            "B": "詹姆斯·查德威克",
+            "C": "马克斯·普朗克",
+            "D": "欧内斯特·卢瑟福"
+          },
+          "explanation": "欧内斯特·卢瑟福领导的粒子散射实验促使科学家在1911年提出了具有小型中心原子核的原子模型。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-019",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel astronome a mis en évidence une relation entre la distance des galaxies et leur vitesse d'éloignement ?",
+          "options": {
+            "A": "Carl Sagan",
+            "B": "Stephen Hawking",
+            "C": "Edwin Hubble",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Edwin Hubble a mis en évidence une relation entre la distance des galaxies et leur vitesse d'éloignement, apportant une preuve majeure de l'expansion de l'Univers."
+        },
+        "en": {
+          "question": "Which astronomer identified a relationship between the distance of galaxies and their recession speed?",
+          "options": {
+            "A": "Carl Sagan",
+            "B": "Stephen Hawking",
+            "C": "Edwin Hubble",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Edwin Hubble identified a relationship between galaxy distance and recession speed, providing major evidence for the expansion of the Universe."
+        },
+        "es": {
+          "question": "¿Qué astrónomo identificó una relación entre la distancia de las galaxias y su velocidad de alejamiento?",
+          "options": {
+            "A": "Carl Sagan",
+            "B": "Stephen Hawking",
+            "C": "Edwin Hubble",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Edwin Hubble identificó una relación entre la distancia de las galaxias y su velocidad de alejamiento, aportando pruebas importantes de la expansión del Universo."
+        },
+        "pt": {
+          "question": "Qual astrônomo identificou uma relação entre a distância das galáxias e sua velocidade de afastamento?",
+          "options": {
+            "A": "Carl Sagan",
+            "B": "Stephen Hawking",
+            "C": "Edwin Hubble",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Edwin Hubble identificou uma relação entre a distância das galáxias e sua velocidade de afastamento, fornecendo evidências importantes da expansão do Universo."
+        },
+        "ht": {
+          "question": "Ki astwonòm ki te jwenn yon relasyon ant distans galaksi yo ak vitès yo ap deplase pou lwen nou?",
+          "options": {
+            "A": "Carl Sagan",
+            "B": "Stephen Hawking",
+            "C": "Edwin Hubble",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Edwin Hubble te jwenn yon relasyon ant distans galaksi yo ak vitès yo ap deplase pou lwen nou. Sa te bay yon gwo prèv ki montre Linivè ap elaji."
+        },
+        "de": {
+          "question": "Welcher Astronom stellte einen Zusammenhang zwischen der Entfernung von Galaxien und ihrer Fluchtgeschwindigkeit fest?",
+          "options": {
+            "A": "Carl Sagan",
+            "B": "Stephen Hawking",
+            "C": "Edwin Hubble",
+            "D": "Johannes Kepler"
+          },
+          "explanation": "Edwin Hubble stellte einen Zusammenhang zwischen der Entfernung von Galaxien und ihrer Fluchtgeschwindigkeit fest und lieferte wichtige Belege für die Expansion des Universums."
+        },
+        "ar": {
+          "question": "أي عالم فلك اكتشف علاقة بين بُعد المجرات وسرعة ابتعادها؟",
+          "options": {
+            "A": "كارل ساغان",
+            "B": "ستيفن هوكينغ",
+            "C": "إدوين هابل",
+            "D": "يوهانس كبلر"
+          },
+          "explanation": "اكتشف إدوين هابل علاقة بين بُعد المجرات وسرعة ابتعادها، مما قدم دليلًا مهمًا على تمدد الكون."
+        },
+        "zh-CN": {
+          "question": "哪位天文学家发现了星系距离与其远离速度之间的关系？",
+          "options": {
+            "A": "卡尔·萨根",
+            "B": "史蒂芬·霍金",
+            "C": "埃德温·哈勃",
+            "D": "约翰内斯·开普勒"
+          },
+          "explanation": "埃德温·哈勃发现了星系距离与其远离速度之间的关系，为宇宙膨胀提供了重要证据。"
+        }
+      }
+    },
+    {
+      "id": "SCI-001-020",
+      "categoryId": "science",
+      "seriesId": "SCI-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quel scientifique a développé une théorie importante expliquant la formation et la destruction naturelle de l'ozone dans la haute atmosphère ?",
+          "options": {
+            "A": "Sidney Chapman",
+            "B": "Gregor Mendel",
+            "C": "Alexander Fleming",
+            "D": "Louis Agassiz"
+          },
+          "explanation": "Sidney Chapman a développé une théorie importante expliquant les réactions naturelles responsables de la formation et de la destruction de l'ozone dans la haute atmosphère."
+        },
+        "en": {
+          "question": "Which scientist developed an important theory explaining the natural formation and destruction of ozone in the upper atmosphere?",
+          "options": {
+            "A": "Sidney Chapman",
+            "B": "Gregor Mendel",
+            "C": "Alexander Fleming",
+            "D": "Louis Agassiz"
+          },
+          "explanation": "Sidney Chapman developed an important theory explaining the natural reactions responsible for the formation and destruction of ozone in the upper atmosphere."
+        },
+        "es": {
+          "question": "¿Qué científico desarrolló una teoría importante sobre la formación y destrucción natural del ozono en la atmósfera superior?",
+          "options": {
+            "A": "Sidney Chapman",
+            "B": "Gregor Mendel",
+            "C": "Alexander Fleming",
+            "D": "Louis Agassiz"
+          },
+          "explanation": "Sidney Chapman desarrolló una teoría importante que explica las reacciones naturales responsables de la formación y destrucción del ozono en la atmósfera superior."
+        },
+        "pt": {
+          "question": "Qual cientista desenvolveu uma teoria importante sobre a formação e a destruição natural do ozônio na alta atmosfera?",
+          "options": {
+            "A": "Sidney Chapman",
+            "B": "Gregor Mendel",
+            "C": "Alexander Fleming",
+            "D": "Louis Agassiz"
+          },
+          "explanation": "Sidney Chapman desenvolveu uma teoria importante que explica as reações naturais responsáveis pela formação e destruição do ozônio na alta atmosfera."
+        },
+        "ht": {
+          "question": "Ki syantifik ki te devlope yon teyori enpòtan sou fason ozòn fòme epi detwi natirèlman nan pati anlè atmosfè a?",
+          "options": {
+            "A": "Sidney Chapman",
+            "B": "Gregor Mendel",
+            "C": "Alexander Fleming",
+            "D": "Louis Agassiz"
+          },
+          "explanation": "Sidney Chapman te devlope yon teyori enpòtan ki esplike reyaksyon natirèl ki lakòz ozòn fòme epi detwi nan pati anlè atmosfè a."
+        },
+        "de": {
+          "question": "Welcher Wissenschaftler entwickelte eine wichtige Theorie zur natürlichen Bildung und zum Abbau von Ozon in der oberen Atmosphäre?",
+          "options": {
+            "A": "Sidney Chapman",
+            "B": "Gregor Mendel",
+            "C": "Alexander Fleming",
+            "D": "Louis Agassiz"
+          },
+          "explanation": "Sidney Chapman entwickelte eine wichtige Theorie zu den natürlichen Reaktionen, die für die Bildung und den Abbau von Ozon in der oberen Atmosphäre verantwortlich sind."
+        },
+        "ar": {
+          "question": "أي عالم طوّر نظرية مهمة تفسر التكوّن الطبيعي للأوزون وتحلله في طبقات الجو العليا؟",
+          "options": {
+            "A": "سيدني تشابمان",
+            "B": "غريغور مندل",
+            "C": "ألكسندر فليمنغ",
+            "D": "لويس أغاسيز"
+          },
+          "explanation": "طوّر سيدني تشابمان نظرية مهمة تفسر التفاعلات الطبيعية المسؤولة عن تكوّن الأوزون وتحلله في طبقات الجو العليا."
+        },
+        "zh-CN": {
+          "question": "哪位科学家提出了关于高层大气中臭氧自然形成与分解的重要理论？",
+          "options": {
+            "A": "西德尼·查普曼",
+            "B": "格雷戈尔·孟德尔",
+            "C": "亚历山大·弗莱明",
+            "D": "路易·阿加西"
+          },
+          "explanation": "西德尼·查普曼提出了重要理论，解释了高层大气中臭氧形成和分解所涉及的自然反应。"
+        }
+      }
+    }
+  ]
+}
