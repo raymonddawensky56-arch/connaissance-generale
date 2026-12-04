@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-001-001",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Lincoln%20Photograph.jpg",
+    "imageAlt": "Photographie de Abraham Lincoln",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : président des États-Unis pendant la guerre de Sécession ?",
+        "options": {
+          "A": "Abraham Lincoln",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Golda Meir"
+        },
+        "explanation": "Abraham Lincoln est connu(e) comme président des États-Unis pendant la guerre de Sécession."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: president of the United States during the American Civil War?",
+        "options": {
+          "A": "Abraham Lincoln",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Golda Meir"
+        },
+        "explanation": "Abraham Lincoln is known as president of the United States during the American Civil War."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: presidente de Estados Unidos durante la Guerra Civil?",
+        "options": {
+          "A": "Abraham Lincoln",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Golda Meir"
+        },
+        "explanation": "Abraham Lincoln es conocido/a como presidente de Estados Unidos durante la Guerra Civil."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: presidente dos Estados Unidos durante a Guerra Civil?",
+        "options": {
+          "A": "Abraham Lincoln",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Golda Meir"
+        },
+        "explanation": "Abraham Lincoln é conhecido(a) como presidente dos Estados Unidos durante a Guerra Civil."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: prezidan Etazini pandan Gè Sivil la?",
+        "options": {
+          "A": "Abraham Lincoln",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Golda Meir"
+        },
+        "explanation": "Yo konnen Abraham Lincoln kòm prezidan Etazini pandan Gè Sivil la."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Präsident der Vereinigten Staaten während des Amerikanischen Bürgerkriegs?",
+        "options": {
+          "A": "Abraham Lincoln",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Golda Meir"
+        },
+        "explanation": "Abraham Lincoln ist bekannt als Präsident der Vereinigten Staaten während des Amerikanischen Bürgerkriegs."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: رئيس الولايات المتحدة خلال الحرب الأهلية الأمريكية؟",
+        "options": {
+          "A": "Abraham Lincoln",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Golda Meir"
+        },
+        "explanation": "يُعرف Abraham Lincoln بأنه رئيس الولايات المتحدة خلال الحرب الأهلية الأمريكية."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：美国内战期间的美国总统？",
+        "options": {
+          "A": "Abraham Lincoln",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Golda Meir"
+        },
+        "explanation": "Abraham Lincoln以美国内战期间的美国总统而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-002",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon%20III.png",
+    "imageAlt": "Photographie de Napoleon III",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : empereur des Français de 1852 à 1870 ?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Napoleon III",
+          "C": "John F. Kennedy",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Napoleon III est connu(e) comme empereur des Français de 1852 à 1870."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: Emperor of the French from 1852 to 1870?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Napoleon III",
+          "C": "John F. Kennedy",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Napoleon III is known as Emperor of the French from 1852 to 1870."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: emperador de los franceses de 1852 a 1870?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Napoleon III",
+          "C": "John F. Kennedy",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Napoleon III es conocido/a como emperador de los franceses de 1852 a 1870."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: imperador dos franceses de 1852 a 1870?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Napoleon III",
+          "C": "John F. Kennedy",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Napoleon III é conhecido(a) como imperador dos franceses de 1852 a 1870."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: anperè franse yo soti 1852 rive 1870?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Napoleon III",
+          "C": "John F. Kennedy",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Yo konnen Napoleon III kòm anperè franse yo soti 1852 rive 1870."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Kaiser der Franzosen von 1852 bis 1870?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Napoleon III",
+          "C": "John F. Kennedy",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Napoleon III ist bekannt als Kaiser der Franzosen von 1852 bis 1870."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: إمبراطور الفرنسيين من 1852 إلى 1870؟",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Napoleon III",
+          "C": "John F. Kennedy",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "يُعرف Napoleon III بأنه إمبراطور الفرنسيين من 1852 إلى 1870."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：1852年至1870年的法兰西皇帝？",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Napoleon III",
+          "C": "John F. Kennedy",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Napoleon III以1852年至1870年的法兰西皇帝而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-003",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulysses%20S%20Grant.png",
+    "imageAlt": "Photographie de Ulysses S. Grant",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : général de l’Union puis 18e président des États-Unis ?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Martin Luther King Jr.",
+          "C": "Ulysses S. Grant",
+          "D": "Abraham Lincoln"
+        },
+        "explanation": "Ulysses S. Grant est connu(e) comme général de l’Union puis 18e président des États-Unis."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: Union general and later the 18th U.S. president?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Martin Luther King Jr.",
+          "C": "Ulysses S. Grant",
+          "D": "Abraham Lincoln"
+        },
+        "explanation": "Ulysses S. Grant is known as Union general and later the 18th U.S. president."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: general de la Unión y luego 18.º presidente de Estados Unidos?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Martin Luther King Jr.",
+          "C": "Ulysses S. Grant",
+          "D": "Abraham Lincoln"
+        },
+        "explanation": "Ulysses S. Grant es conocido/a como general de la Unión y luego 18.º presidente de Estados Unidos."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: general da União e depois 18.º presidente dos Estados Unidos?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Martin Luther King Jr.",
+          "C": "Ulysses S. Grant",
+          "D": "Abraham Lincoln"
+        },
+        "explanation": "Ulysses S. Grant é conhecido(a) como general da União e depois 18.º presidente dos Estados Unidos."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: jeneral Inyon an epi 18yèm prezidan Etazini?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Martin Luther King Jr.",
+          "C": "Ulysses S. Grant",
+          "D": "Abraham Lincoln"
+        },
+        "explanation": "Yo konnen Ulysses S. Grant kòm jeneral Inyon an epi 18yèm prezidan Etazini."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Unionsgeneral und später der 18. Präsident der USA?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Martin Luther King Jr.",
+          "C": "Ulysses S. Grant",
+          "D": "Abraham Lincoln"
+        },
+        "explanation": "Ulysses S. Grant ist bekannt als Unionsgeneral und später der 18. Präsident der USA."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: جنرال جيش الاتحاد ثم الرئيس الثامن عشر للولايات المتحدة؟",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Martin Luther King Jr.",
+          "C": "Ulysses S. Grant",
+          "D": "Abraham Lincoln"
+        },
+        "explanation": "يُعرف Ulysses S. Grant بأنه جنرال جيش الاتحاد ثم الرئيس الثامن عشر للولايات المتحدة."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：联邦军将领，后来成为美国第18任总统？",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Martin Luther King Jr.",
+          "C": "Ulysses S. Grant",
+          "D": "Abraham Lincoln"
+        },
+        "explanation": "Ulysses S. Grant以联邦军将领，后来成为美国第18任总统而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-004",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bismarck.jpg",
+    "imageAlt": "Photographie de Otto von Bismarck",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : chancelier associé à l’unification de l’Allemagne ?",
+        "options": {
+          "A": "Haile Selassie",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Otto von Bismarck est connu(e) comme chancelier associé à l’unification de l’Allemagne."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: chancellor associated with German unification?",
+        "options": {
+          "A": "Haile Selassie",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Otto von Bismarck is known as chancellor associated with German unification."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: canciller asociado con la unificación de Alemania?",
+        "options": {
+          "A": "Haile Selassie",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Otto von Bismarck es conocido/a como canciller asociado con la unificación de Alemania."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: chanceler associado à unificação da Alemanha?",
+        "options": {
+          "A": "Haile Selassie",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Otto von Bismarck é conhecido(a) como chanceler associado à unificação da Alemanha."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: chanselye ki asosye ak inifikasyon Almay?",
+        "options": {
+          "A": "Haile Selassie",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Yo konnen Otto von Bismarck kòm chanselye ki asosye ak inifikasyon Almay."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Kanzler, der mit der deutschen Einigung verbunden ist?",
+        "options": {
+          "A": "Haile Selassie",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Otto von Bismarck ist bekannt als Kanzler, der mit der deutschen Einigung verbunden ist."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: المستشار المرتبط بتوحيد ألمانيا؟",
+        "options": {
+          "A": "Haile Selassie",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "يُعرف Otto von Bismarck بأنه المستشار المرتبط بتوحيد ألمانيا."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：与德国统一相关的宰相？",
+        "options": {
+          "A": "Haile Selassie",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Otto von Bismarck以与德国统一相关的宰相而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-005",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Victoria.jpg",
+    "imageAlt": "Photographie de Queen Victoria",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : reine du Royaume-Uni de 1837 à 1901 ?",
+        "options": {
+          "A": "Queen Victoria",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Ulysses S. Grant"
+        },
+        "explanation": "Queen Victoria est connu(e) comme reine du Royaume-Uni de 1837 à 1901."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: Queen of the United Kingdom from 1837 to 1901?",
+        "options": {
+          "A": "Queen Victoria",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Ulysses S. Grant"
+        },
+        "explanation": "Queen Victoria is known as Queen of the United Kingdom from 1837 to 1901."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: reina del Reino Unido de 1837 a 1901?",
+        "options": {
+          "A": "Queen Victoria",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Ulysses S. Grant"
+        },
+        "explanation": "Queen Victoria es conocido/a como reina del Reino Unido de 1837 a 1901."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: rainha do Reino Unido de 1837 a 1901?",
+        "options": {
+          "A": "Queen Victoria",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Ulysses S. Grant"
+        },
+        "explanation": "Queen Victoria é conhecido(a) como rainha do Reino Unido de 1837 a 1901."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: larenn Wayòm Ini a soti 1837 rive 1901?",
+        "options": {
+          "A": "Queen Victoria",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Ulysses S. Grant"
+        },
+        "explanation": "Yo konnen Queen Victoria kòm larenn Wayòm Ini a soti 1837 rive 1901."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Königin des Vereinigten Königreichs von 1837 bis 1901?",
+        "options": {
+          "A": "Queen Victoria",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Ulysses S. Grant"
+        },
+        "explanation": "Queen Victoria ist bekannt als Königin des Vereinigten Königreichs von 1837 bis 1901."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: ملكة المملكة المتحدة من 1837 إلى 1901؟",
+        "options": {
+          "A": "Queen Victoria",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Ulysses S. Grant"
+        },
+        "explanation": "يُعرف Queen Victoria بأنه ملكة المملكة المتحدة من 1837 إلى 1901."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：1837年至1901年的英国女王？",
+        "options": {
+          "A": "Queen Victoria",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Ulysses S. Grant"
+        },
+        "explanation": "Queen Victoria以1837年至1901年的英国女王而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-006",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TheodoreRoosevelt.jpg",
+    "imageAlt": "Photographie de Theodore Roosevelt",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : 26e président des États-Unis ?",
+        "options": {
+          "A": "Ho Chi Minh",
+          "B": "Theodore Roosevelt",
+          "C": "Golda Meir",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Theodore Roosevelt est connu(e) comme 26e président des États-Unis."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: 26th president of the United States?",
+        "options": {
+          "A": "Ho Chi Minh",
+          "B": "Theodore Roosevelt",
+          "C": "Golda Meir",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Theodore Roosevelt is known as 26th president of the United States."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: 26.º presidente de Estados Unidos?",
+        "options": {
+          "A": "Ho Chi Minh",
+          "B": "Theodore Roosevelt",
+          "C": "Golda Meir",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Theodore Roosevelt es conocido/a como 26.º presidente de Estados Unidos."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: 26.º presidente dos Estados Unidos?",
+        "options": {
+          "A": "Ho Chi Minh",
+          "B": "Theodore Roosevelt",
+          "C": "Golda Meir",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Theodore Roosevelt é conhecido(a) como 26.º presidente dos Estados Unidos."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: 26yèm prezidan Etazini?",
+        "options": {
+          "A": "Ho Chi Minh",
+          "B": "Theodore Roosevelt",
+          "C": "Golda Meir",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Yo konnen Theodore Roosevelt kòm 26yèm prezidan Etazini."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: 26. Präsident der Vereinigten Staaten?",
+        "options": {
+          "A": "Ho Chi Minh",
+          "B": "Theodore Roosevelt",
+          "C": "Golda Meir",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Theodore Roosevelt ist bekannt als 26. Präsident der Vereinigten Staaten."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: الرئيس السادس والعشرون للولايات المتحدة؟",
+        "options": {
+          "A": "Ho Chi Minh",
+          "B": "Theodore Roosevelt",
+          "C": "Golda Meir",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "يُعرف Theodore Roosevelt بأنه الرئيس السادس والعشرون للولايات المتحدة."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：美国第26任总统？",
+        "options": {
+          "A": "Ho Chi Minh",
+          "B": "Theodore Roosevelt",
+          "C": "Golda Meir",
+          "D": "Otto von Bismarck"
+        },
+        "explanation": "Theodore Roosevelt以美国第26任总统而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-007",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin%20D.%20Roosevelt%20LCCN2016821655.jpg",
+    "imageAlt": "Photographie de Franklin D. Roosevelt",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : 32e président des États-Unis pendant une grande partie de la Seconde Guerre mondiale ?",
+        "options": {
+          "A": "John F. Kennedy",
+          "B": "Indira Gandhi",
+          "C": "Franklin D. Roosevelt",
+          "D": "Queen Victoria"
+        },
+        "explanation": "Franklin D. Roosevelt est connu(e) comme 32e président des États-Unis pendant une grande partie de la Seconde Guerre mondiale."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: 32nd U.S. president during much of World War II?",
+        "options": {
+          "A": "John F. Kennedy",
+          "B": "Indira Gandhi",
+          "C": "Franklin D. Roosevelt",
+          "D": "Queen Victoria"
+        },
+        "explanation": "Franklin D. Roosevelt is known as 32nd U.S. president during much of World War II."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: 32.º presidente de Estados Unidos durante gran parte de la Segunda Guerra Mundial?",
+        "options": {
+          "A": "John F. Kennedy",
+          "B": "Indira Gandhi",
+          "C": "Franklin D. Roosevelt",
+          "D": "Queen Victoria"
+        },
+        "explanation": "Franklin D. Roosevelt es conocido/a como 32.º presidente de Estados Unidos durante gran parte de la Segunda Guerra Mundial."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: 32.º presidente dos Estados Unidos durante grande parte da Segunda Guerra Mundial?",
+        "options": {
+          "A": "John F. Kennedy",
+          "B": "Indira Gandhi",
+          "C": "Franklin D. Roosevelt",
+          "D": "Queen Victoria"
+        },
+        "explanation": "Franklin D. Roosevelt é conhecido(a) como 32.º presidente dos Estados Unidos durante grande parte da Segunda Guerra Mundial."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: 32yèm prezidan Etazini pandan yon gwo pati nan Dezyèm Gè Mondyal la?",
+        "options": {
+          "A": "John F. Kennedy",
+          "B": "Indira Gandhi",
+          "C": "Franklin D. Roosevelt",
+          "D": "Queen Victoria"
+        },
+        "explanation": "Yo konnen Franklin D. Roosevelt kòm 32yèm prezidan Etazini pandan yon gwo pati nan Dezyèm Gè Mondyal la."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: 32. Präsident der USA während eines großen Teils des Zweiten Weltkriegs?",
+        "options": {
+          "A": "John F. Kennedy",
+          "B": "Indira Gandhi",
+          "C": "Franklin D. Roosevelt",
+          "D": "Queen Victoria"
+        },
+        "explanation": "Franklin D. Roosevelt ist bekannt als 32. Präsident der USA während eines großen Teils des Zweiten Weltkriegs."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: الرئيس الثاني والثلاثون للولايات المتحدة خلال جزء كبير من الحرب العالمية الثانية؟",
+        "options": {
+          "A": "John F. Kennedy",
+          "B": "Indira Gandhi",
+          "C": "Franklin D. Roosevelt",
+          "D": "Queen Victoria"
+        },
+        "explanation": "يُعرف Franklin D. Roosevelt بأنه الرئيس الثاني والثلاثون للولايات المتحدة خلال جزء كبير من الحرب العالمية الثانية."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：第二次世界大战期间担任美国第32任总统？",
+        "options": {
+          "A": "John F. Kennedy",
+          "B": "Indira Gandhi",
+          "C": "Franklin D. Roosevelt",
+          "D": "Queen Victoria"
+        },
+        "explanation": "Franklin D. Roosevelt以第二次世界大战期间担任美国第32任总统而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-008",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Picture%20of%20Winston%20Churchill.jpg",
+    "imageAlt": "Photographie de Winston Churchill",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : Premier ministre britannique pendant la Seconde Guerre mondiale ?",
+        "options": {
+          "A": "Martin Luther King Jr.",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Winston Churchill est connu(e) comme Premier ministre britannique pendant la Seconde Guerre mondiale."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: British prime minister during World War II?",
+        "options": {
+          "A": "Martin Luther King Jr.",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Winston Churchill is known as British prime minister during World War II."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: primer ministro británico durante la Segunda Guerra Mundial?",
+        "options": {
+          "A": "Martin Luther King Jr.",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Winston Churchill es conocido/a como primer ministro británico durante la Segunda Guerra Mundial."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: primeiro-ministro britânico durante a Segunda Guerra Mundial?",
+        "options": {
+          "A": "Martin Luther King Jr.",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Winston Churchill é conhecido(a) como primeiro-ministro britânico durante a Segunda Guerra Mundial."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: premye minis britanik pandan Dezyèm Gè Mondyal la?",
+        "options": {
+          "A": "Martin Luther King Jr.",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Yo konnen Winston Churchill kòm premye minis britanik pandan Dezyèm Gè Mondyal la."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: britischer Premierminister während des Zweiten Weltkriegs?",
+        "options": {
+          "A": "Martin Luther King Jr.",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Winston Churchill ist bekannt als britischer Premierminister während des Zweiten Weltkriegs."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: رئيس وزراء بريطانيا خلال الحرب العالمية الثانية؟",
+        "options": {
+          "A": "Martin Luther King Jr.",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Winston Churchill"
+        },
+        "explanation": "يُعرف Winston Churchill بأنه رئيس وزراء بريطانيا خلال الحرب العالمية الثانية."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：第二次世界大战期间的英国首相？",
+        "options": {
+          "A": "Martin Luther King Jr.",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Winston Churchill以第二次世界大战期间的英国首相而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-009",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20de%20Gaulle%20%28Correio%20da%20Manh%C3%A3%20%E2%80%93%20AN%20413%29.jpg",
+    "imageAlt": "Photographie de Charles de Gaulle",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : chef de la France libre puis président de la République française ?",
+        "options": {
+          "A": "Charles de Gaulle",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Franklin D. Roosevelt"
+        },
+        "explanation": "Charles de Gaulle est connu(e) comme chef de la France libre puis président de la République française."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: leader of Free France and later president of France?",
+        "options": {
+          "A": "Charles de Gaulle",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Franklin D. Roosevelt"
+        },
+        "explanation": "Charles de Gaulle is known as leader of Free France and later president of France."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: líder de la Francia Libre y después presidente de Francia?",
+        "options": {
+          "A": "Charles de Gaulle",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Franklin D. Roosevelt"
+        },
+        "explanation": "Charles de Gaulle es conocido/a como líder de la Francia Libre y después presidente de Francia."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: líder da França Livre e depois presidente da França?",
+        "options": {
+          "A": "Charles de Gaulle",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Franklin D. Roosevelt"
+        },
+        "explanation": "Charles de Gaulle é conhecido(a) como líder da França Livre e depois presidente da França."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: lidè Lafrans Lib epi pita prezidan Lafrans?",
+        "options": {
+          "A": "Charles de Gaulle",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Franklin D. Roosevelt"
+        },
+        "explanation": "Yo konnen Charles de Gaulle kòm lidè Lafrans Lib epi pita prezidan Lafrans."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Anführer des Freien Frankreichs und später Präsident Frankreichs?",
+        "options": {
+          "A": "Charles de Gaulle",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Franklin D. Roosevelt"
+        },
+        "explanation": "Charles de Gaulle ist bekannt als Anführer des Freien Frankreichs und später Präsident Frankreichs."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: قائد فرنسا الحرة ثم رئيس الجمهورية الفرنسية؟",
+        "options": {
+          "A": "Charles de Gaulle",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Franklin D. Roosevelt"
+        },
+        "explanation": "يُعرف Charles de Gaulle بأنه قائد فرنسا الحرة ثم رئيس الجمهورية الفرنسية."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：自由法国领导人，后来成为法国总统？",
+        "options": {
+          "A": "Charles de Gaulle",
+          "B": "Nelson Mandela",
+          "C": "Napoleon III",
+          "D": "Franklin D. Roosevelt"
+        },
+        "explanation": "Charles de Gaulle以自由法国领导人，后来成为法国总统而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-010",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohandas%20K.%20Gandhi%2C%20portrait.jpg",
+    "imageAlt": "Photographie de Mahatma Gandhi",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : dirigeant du mouvement indépendantiste indien fondé sur la non-violence ?",
+        "options": {
+          "A": "Fidel Castro",
+          "B": "Mahatma Gandhi",
+          "C": "Ulysses S. Grant",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Mahatma Gandhi est connu(e) comme dirigeant du mouvement indépendantiste indien fondé sur la non-violence."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: leader of India’s independence movement who advocated nonviolence?",
+        "options": {
+          "A": "Fidel Castro",
+          "B": "Mahatma Gandhi",
+          "C": "Ulysses S. Grant",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Mahatma Gandhi is known as leader of India’s independence movement who advocated nonviolence."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: líder del movimiento independentista indio que defendía la no violencia?",
+        "options": {
+          "A": "Fidel Castro",
+          "B": "Mahatma Gandhi",
+          "C": "Ulysses S. Grant",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Mahatma Gandhi es conocido/a como líder del movimiento independentista indio que defendía la no violencia."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: líder do movimento de independência da Índia que defendia a não violência?",
+        "options": {
+          "A": "Fidel Castro",
+          "B": "Mahatma Gandhi",
+          "C": "Ulysses S. Grant",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Mahatma Gandhi é conhecido(a) como líder do movimento de independência da Índia que defendia a não violência."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: lidè mouvman endepandans peyi Zend ki te defann non-vyolans?",
+        "options": {
+          "A": "Fidel Castro",
+          "B": "Mahatma Gandhi",
+          "C": "Ulysses S. Grant",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Yo konnen Mahatma Gandhi kòm lidè mouvman endepandans peyi Zend ki te defann non-vyolans."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Anführer der indischen Unabhängigkeitsbewegung, der Gewaltlosigkeit vertrat?",
+        "options": {
+          "A": "Fidel Castro",
+          "B": "Mahatma Gandhi",
+          "C": "Ulysses S. Grant",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Mahatma Gandhi ist bekannt als Anführer der indischen Unabhängigkeitsbewegung, der Gewaltlosigkeit vertrat."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: زعيم حركة استقلال الهند الذي دعا إلى اللاعنف؟",
+        "options": {
+          "A": "Fidel Castro",
+          "B": "Mahatma Gandhi",
+          "C": "Ulysses S. Grant",
+          "D": "Winston Churchill"
+        },
+        "explanation": "يُعرف Mahatma Gandhi بأنه زعيم حركة استقلال الهند الذي دعا إلى اللاعنف."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：印度独立运动领袖，倡导非暴力？",
+        "options": {
+          "A": "Fidel Castro",
+          "B": "Mahatma Gandhi",
+          "C": "Ulysses S. Grant",
+          "D": "Winston Churchill"
+        },
+        "explanation": "Mahatma Gandhi以印度独立运动领袖，倡导非暴力而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-011",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mustafa%20Kemal%20Ataturk.png",
+    "imageAlt": "Photographie de Mustafa Kemal Atatürk",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : fondateur de la République de Turquie et son premier président ?",
+        "options": {
+          "A": "Golda Meir",
+          "B": "Otto von Bismarck",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Charles de Gaulle"
+        },
+        "explanation": "Mustafa Kemal Atatürk est connu(e) comme fondateur de la République de Turquie et son premier président."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: founder of the Republic of Turkey and its first president?",
+        "options": {
+          "A": "Golda Meir",
+          "B": "Otto von Bismarck",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Charles de Gaulle"
+        },
+        "explanation": "Mustafa Kemal Atatürk is known as founder of the Republic of Turkey and its first president."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: fundador de la República de Turquía y su primer presidente?",
+        "options": {
+          "A": "Golda Meir",
+          "B": "Otto von Bismarck",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Charles de Gaulle"
+        },
+        "explanation": "Mustafa Kemal Atatürk es conocido/a como fundador de la República de Turquía y su primer presidente."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: fundador da República da Turquia e seu primeiro presidente?",
+        "options": {
+          "A": "Golda Meir",
+          "B": "Otto von Bismarck",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Charles de Gaulle"
+        },
+        "explanation": "Mustafa Kemal Atatürk é conhecido(a) como fundador da República da Turquia e seu primeiro presidente."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: fondatè Repiblik Tiki a ak premye prezidan li?",
+        "options": {
+          "A": "Golda Meir",
+          "B": "Otto von Bismarck",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Charles de Gaulle"
+        },
+        "explanation": "Yo konnen Mustafa Kemal Atatürk kòm fondatè Repiblik Tiki a ak premye prezidan li."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Gründer der Republik Türkei und ihr erster Präsident?",
+        "options": {
+          "A": "Golda Meir",
+          "B": "Otto von Bismarck",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Charles de Gaulle"
+        },
+        "explanation": "Mustafa Kemal Atatürk ist bekannt als Gründer der Republik Türkei und ihr erster Präsident."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: مؤسس جمهورية تركيا وأول رئيس لها؟",
+        "options": {
+          "A": "Golda Meir",
+          "B": "Otto von Bismarck",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Charles de Gaulle"
+        },
+        "explanation": "يُعرف Mustafa Kemal Atatürk بأنه مؤسس جمهورية تركيا وأول رئيس لها."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：土耳其共和国的缔造者及首任总统？",
+        "options": {
+          "A": "Golda Meir",
+          "B": "Otto von Bismarck",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Charles de Gaulle"
+        },
+        "explanation": "Mustafa Kemal Atatürk以土耳其共和国的缔造者及首任总统而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-012",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Selassie.jpg",
+    "imageAlt": "Photographie de Haile Selassie",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : empereur d’Éthiopie de 1930 à 1974 ?",
+        "options": {
+          "A": "Indira Gandhi",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Haile Selassie est connu(e) comme empereur d’Éthiopie de 1930 à 1974."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: Emperor of Ethiopia from 1930 to 1974?",
+        "options": {
+          "A": "Indira Gandhi",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Haile Selassie is known as Emperor of Ethiopia from 1930 to 1974."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: emperador de Etiopía de 1930 a 1974?",
+        "options": {
+          "A": "Indira Gandhi",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Haile Selassie es conocido/a como emperador de Etiopía de 1930 a 1974."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: imperador da Etiópia de 1930 a 1974?",
+        "options": {
+          "A": "Indira Gandhi",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Haile Selassie é conhecido(a) como imperador da Etiópia de 1930 a 1974."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: anperè peyi Etyopi soti 1930 rive 1974?",
+        "options": {
+          "A": "Indira Gandhi",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Yo konnen Haile Selassie kòm anperè peyi Etyopi soti 1930 rive 1974."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Kaiser von Äthiopien von 1930 bis 1974?",
+        "options": {
+          "A": "Indira Gandhi",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Haile Selassie ist bekannt als Kaiser von Äthiopien von 1930 bis 1974."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: إمبراطور إثيوبيا من 1930 إلى 1974؟",
+        "options": {
+          "A": "Indira Gandhi",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "Haile Selassie"
+        },
+        "explanation": "يُعرف Haile Selassie بأنه إمبراطور إثيوبيا من 1930 إلى 1974."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：1930年至1974年的埃塞俄比亚皇帝？",
+        "options": {
+          "A": "Indira Gandhi",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Haile Selassie以1930年至1974年的埃塞俄比亚皇帝而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-013",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mao%20Zedong%20sitting.jpg",
+    "imageAlt": "Photographie de Mao Zedong",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : dirigeant communiste qui a proclamé la République populaire de Chine en 1949 ?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Mustafa Kemal Atatürk"
+        },
+        "explanation": "Mao Zedong est connu(e) comme dirigeant communiste qui a proclamé la République populaire de Chine en 1949."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: communist leader who proclaimed the People’s Republic of China in 1949?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Mustafa Kemal Atatürk"
+        },
+        "explanation": "Mao Zedong is known as communist leader who proclaimed the People’s Republic of China in 1949."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: líder comunista que proclamó la República Popular China en 1949?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Mustafa Kemal Atatürk"
+        },
+        "explanation": "Mao Zedong es conocido/a como líder comunista que proclamó la República Popular China en 1949."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: líder comunista que proclamou a República Popular da China em 1949?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Mustafa Kemal Atatürk"
+        },
+        "explanation": "Mao Zedong é conhecido(a) como líder comunista que proclamou a República Popular da China em 1949."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: lidè kominis ki te pwoklame Repiblik Popilè Lachin an 1949?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Mustafa Kemal Atatürk"
+        },
+        "explanation": "Yo konnen Mao Zedong kòm lidè kominis ki te pwoklame Repiblik Popilè Lachin an 1949."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: kommunistischer Führer, der 1949 die Volksrepublik China ausrief?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Mustafa Kemal Atatürk"
+        },
+        "explanation": "Mao Zedong ist bekannt als kommunistischer Führer, der 1949 die Volksrepublik China ausrief."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: زعيم شيوعي أعلن تأسيس جمهورية الصين الشعبية عام 1949؟",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Mustafa Kemal Atatürk"
+        },
+        "explanation": "يُعرف Mao Zedong بأنه زعيم شيوعي أعلن تأسيس جمهورية الصين الشعبية عام 1949."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：1949年宣布成立中华人民共和国的共产党领导人？",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Abraham Lincoln",
+          "C": "Theodore Roosevelt",
+          "D": "Mustafa Kemal Atatürk"
+        },
+        "explanation": "Mao Zedong以1949年宣布成立中华人民共和国的共产党领导人而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-014",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ho%20Chi%20Minh%201946.jpg",
+    "imageAlt": "Photographie de Ho Chi Minh",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : dirigeant vietnamien associé à l’indépendance du Vietnam ?",
+        "options": {
+          "A": "Napoleon III",
+          "B": "Ho Chi Minh",
+          "C": "Franklin D. Roosevelt",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Ho Chi Minh est connu(e) comme dirigeant vietnamien associé à l’indépendance du Vietnam."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: Vietnamese leader associated with Vietnam’s independence?",
+        "options": {
+          "A": "Napoleon III",
+          "B": "Ho Chi Minh",
+          "C": "Franklin D. Roosevelt",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Ho Chi Minh is known as Vietnamese leader associated with Vietnam’s independence."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: líder vietnamita asociado con la independencia de Vietnam?",
+        "options": {
+          "A": "Napoleon III",
+          "B": "Ho Chi Minh",
+          "C": "Franklin D. Roosevelt",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Ho Chi Minh es conocido/a como líder vietnamita asociado con la independencia de Vietnam."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: líder vietnamita associado à independência do Vietnã?",
+        "options": {
+          "A": "Napoleon III",
+          "B": "Ho Chi Minh",
+          "C": "Franklin D. Roosevelt",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Ho Chi Minh é conhecido(a) como líder vietnamita associado à independência do Vietnã."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: lidè vyetnamyen ki asosye ak endepandans Vyetnam?",
+        "options": {
+          "A": "Napoleon III",
+          "B": "Ho Chi Minh",
+          "C": "Franklin D. Roosevelt",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Yo konnen Ho Chi Minh kòm lidè vyetnamyen ki asosye ak endepandans Vyetnam."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: vietnamesischer Führer, der mit der Unabhängigkeit Vietnams verbunden ist?",
+        "options": {
+          "A": "Napoleon III",
+          "B": "Ho Chi Minh",
+          "C": "Franklin D. Roosevelt",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Ho Chi Minh ist bekannt als vietnamesischer Führer, der mit der Unabhängigkeit Vietnams verbunden ist."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: زعيم فيتنامي ارتبط باستقلال فيتنام؟",
+        "options": {
+          "A": "Napoleon III",
+          "B": "Ho Chi Minh",
+          "C": "Franklin D. Roosevelt",
+          "D": "Haile Selassie"
+        },
+        "explanation": "يُعرف Ho Chi Minh بأنه زعيم فيتنامي ارتبط باستقلال فيتنام."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：与越南独立运动相关的越南领导人？",
+        "options": {
+          "A": "Napoleon III",
+          "B": "Ho Chi Minh",
+          "C": "Franklin D. Roosevelt",
+          "D": "Haile Selassie"
+        },
+        "explanation": "Ho Chi Minh以与越南独立运动相关的越南领导人而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-015",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Photo%20of%20President%20John%20F.%20Kennedy.jpg",
+    "imageAlt": "Photographie de John F. Kennedy",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : 35e président des États-Unis, élu en 1960 ?",
+        "options": {
+          "A": "Ulysses S. Grant",
+          "B": "Winston Churchill",
+          "C": "John F. Kennedy",
+          "D": "Mao Zedong"
+        },
+        "explanation": "John F. Kennedy est connu(e) comme 35e président des États-Unis, élu en 1960."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: 35th president of the United States, elected in 1960?",
+        "options": {
+          "A": "Ulysses S. Grant",
+          "B": "Winston Churchill",
+          "C": "John F. Kennedy",
+          "D": "Mao Zedong"
+        },
+        "explanation": "John F. Kennedy is known as 35th president of the United States, elected in 1960."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: 35.º presidente de Estados Unidos, elegido en 1960?",
+        "options": {
+          "A": "Ulysses S. Grant",
+          "B": "Winston Churchill",
+          "C": "John F. Kennedy",
+          "D": "Mao Zedong"
+        },
+        "explanation": "John F. Kennedy es conocido/a como 35.º presidente de Estados Unidos, elegido en 1960."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: 35.º presidente dos Estados Unidos, eleito em 1960?",
+        "options": {
+          "A": "Ulysses S. Grant",
+          "B": "Winston Churchill",
+          "C": "John F. Kennedy",
+          "D": "Mao Zedong"
+        },
+        "explanation": "John F. Kennedy é conhecido(a) como 35.º presidente dos Estados Unidos, eleito em 1960."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: 35yèm prezidan Etazini, yo te eli l an 1960?",
+        "options": {
+          "A": "Ulysses S. Grant",
+          "B": "Winston Churchill",
+          "C": "John F. Kennedy",
+          "D": "Mao Zedong"
+        },
+        "explanation": "Yo konnen John F. Kennedy kòm 35yèm prezidan Etazini, yo te eli l an 1960."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: 35. Präsident der Vereinigten Staaten, 1960 gewählt?",
+        "options": {
+          "A": "Ulysses S. Grant",
+          "B": "Winston Churchill",
+          "C": "John F. Kennedy",
+          "D": "Mao Zedong"
+        },
+        "explanation": "John F. Kennedy ist bekannt als 35. Präsident der Vereinigten Staaten, 1960 gewählt."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: الرئيس الخامس والثلاثون للولايات المتحدة، انتخب عام 1960؟",
+        "options": {
+          "A": "Ulysses S. Grant",
+          "B": "Winston Churchill",
+          "C": "John F. Kennedy",
+          "D": "Mao Zedong"
+        },
+        "explanation": "يُعرف John F. Kennedy بأنه الرئيس الخامس والثلاثون للولايات المتحدة، انتخب عام 1960."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：1960年当选的美国第35任总统？",
+        "options": {
+          "A": "Ulysses S. Grant",
+          "B": "Winston Churchill",
+          "C": "John F. Kennedy",
+          "D": "Mao Zedong"
+        },
+        "explanation": "John F. Kennedy以1960年当选的美国第35任总统而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-016",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Luther%20King%2C%20Jr%20-%20NARA%20-%20559202.jpg",
+    "imageAlt": "Photographie de Martin Luther King Jr.",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : pasteur et militant américain des droits civiques ?",
+        "options": {
+          "A": "Otto von Bismarck",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Martin Luther King Jr. est connu(e) comme pasteur et militant américain des droits civiques."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: American pastor and civil rights activist?",
+        "options": {
+          "A": "Otto von Bismarck",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Martin Luther King Jr. is known as American pastor and civil rights activist."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: pastor y activista estadounidense por los derechos civiles?",
+        "options": {
+          "A": "Otto von Bismarck",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Martin Luther King Jr. es conocido/a como pastor y activista estadounidense por los derechos civiles."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: pastor e ativista americano dos direitos civis?",
+        "options": {
+          "A": "Otto von Bismarck",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Martin Luther King Jr. é conhecido(a) como pastor e ativista americano dos direitos civis."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: pastè ak aktivis ameriken pou dwa sivil?",
+        "options": {
+          "A": "Otto von Bismarck",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Yo konnen Martin Luther King Jr. kòm pastè ak aktivis ameriken pou dwa sivil."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: amerikanischer Pastor und Bürgerrechtler?",
+        "options": {
+          "A": "Otto von Bismarck",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Martin Luther King Jr. ist bekannt als amerikanischer Pastor und Bürgerrechtler."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: قس وناشط أمريكي في مجال الحقوق المدنية؟",
+        "options": {
+          "A": "Otto von Bismarck",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "يُعرف Martin Luther King Jr. بأنه قس وناشط أمريكي في مجال الحقوق المدنية."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：美国牧师及民权运动活动家？",
+        "options": {
+          "A": "Otto von Bismarck",
+          "B": "Charles de Gaulle",
+          "C": "Ho Chi Minh",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Martin Luther King Jr.以美国牧师及民权运动活动家而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-017",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson%20Mandela.jpg",
+    "imageAlt": "Photographie de Nelson Mandela",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : président sud-africain et figure de la lutte contre l’apartheid ?",
+        "options": {
+          "A": "Nelson Mandela",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "John F. Kennedy"
+        },
+        "explanation": "Nelson Mandela est connu(e) comme président sud-africain et figure de la lutte contre l’apartheid."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: South African president and leading figure in the struggle against apartheid?",
+        "options": {
+          "A": "Nelson Mandela",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "John F. Kennedy"
+        },
+        "explanation": "Nelson Mandela is known as South African president and leading figure in the struggle against apartheid."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: presidente sudafricano y figura clave en la lucha contra el apartheid?",
+        "options": {
+          "A": "Nelson Mandela",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "John F. Kennedy"
+        },
+        "explanation": "Nelson Mandela es conocido/a como presidente sudafricano y figura clave en la lucha contra el apartheid."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: presidente sul-africano e figura central na luta contra o apartheid?",
+        "options": {
+          "A": "Nelson Mandela",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "John F. Kennedy"
+        },
+        "explanation": "Nelson Mandela é conhecido(a) como presidente sul-africano e figura central na luta contra o apartheid."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: prezidan Afrik di Sid epi gwo figi nan lit kont apartheid?",
+        "options": {
+          "A": "Nelson Mandela",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "John F. Kennedy"
+        },
+        "explanation": "Yo konnen Nelson Mandela kòm prezidan Afrik di Sid epi gwo figi nan lit kont apartheid."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: südafrikanischer Präsident und führende Persönlichkeit im Kampf gegen die Apartheid?",
+        "options": {
+          "A": "Nelson Mandela",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "John F. Kennedy"
+        },
+        "explanation": "Nelson Mandela ist bekannt als südafrikanischer Präsident und führende Persönlichkeit im Kampf gegen die Apartheid."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: رئيس جنوب أفريقيا وشخصية بارزة في النضال ضد الفصل العنصري؟",
+        "options": {
+          "A": "Nelson Mandela",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "John F. Kennedy"
+        },
+        "explanation": "يُعرف Nelson Mandela بأنه رئيس جنوب أفريقيا وشخصية بارزة في النضال ضد الفصل العنصري."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：南非总统，反种族隔离斗争的重要人物？",
+        "options": {
+          "A": "Nelson Mandela",
+          "B": "Queen Victoria",
+          "C": "Mahatma Gandhi",
+          "D": "John F. Kennedy"
+        },
+        "explanation": "Nelson Mandela以南非总统，反种族隔离斗争的重要人物而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-018",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/FidelCastro.jpg",
+    "imageAlt": "Photographie de Fidel Castro",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : dirigeant de la révolution cubaine puis chef du gouvernement cubain ?",
+        "options": {
+          "A": "Theodore Roosevelt",
+          "B": "Fidel Castro",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Fidel Castro est connu(e) comme dirigeant de la révolution cubaine puis chef du gouvernement cubain."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: leader of the Cuban Revolution and later head of Cuba’s government?",
+        "options": {
+          "A": "Theodore Roosevelt",
+          "B": "Fidel Castro",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Fidel Castro is known as leader of the Cuban Revolution and later head of Cuba’s government."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: líder de la Revolución cubana y después jefe del gobierno de Cuba?",
+        "options": {
+          "A": "Theodore Roosevelt",
+          "B": "Fidel Castro",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Fidel Castro es conocido/a como líder de la Revolución cubana y después jefe del gobierno de Cuba."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: líder da Revolução Cubana e depois chefe do governo cubano?",
+        "options": {
+          "A": "Theodore Roosevelt",
+          "B": "Fidel Castro",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Fidel Castro é conhecido(a) como líder da Revolução Cubana e depois chefe do governo cubano."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: lidè Revolisyon Kiben an epi chèf gouvènman Kiba?",
+        "options": {
+          "A": "Theodore Roosevelt",
+          "B": "Fidel Castro",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Yo konnen Fidel Castro kòm lidè Revolisyon Kiben an epi chèf gouvènman Kiba."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Anführer der Kubanischen Revolution und später Regierungschef Kubas?",
+        "options": {
+          "A": "Theodore Roosevelt",
+          "B": "Fidel Castro",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Fidel Castro ist bekannt als Anführer der Kubanischen Revolution und später Regierungschef Kubas."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: قائد الثورة الكوبية ثم رئيس الحكومة الكوبية؟",
+        "options": {
+          "A": "Theodore Roosevelt",
+          "B": "Fidel Castro",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "يُعرف Fidel Castro بأنه قائد الثورة الكوبية ثم رئيس الحكومة الكوبية."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：古巴革命领导人，后来成为古巴政府首脑？",
+        "options": {
+          "A": "Theodore Roosevelt",
+          "B": "Fidel Castro",
+          "C": "Mustafa Kemal Atatürk",
+          "D": "Martin Luther King Jr."
+        },
+        "explanation": "Fidel Castro以古巴革命领导人，后来成为古巴政府首脑而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-019",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Golda%20Meir.jpg",
+    "imageAlt": "Photographie de Golda Meir",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : Première ministre d’Israël de 1969 à 1974 ?",
+        "options": {
+          "A": "Franklin D. Roosevelt",
+          "B": "Haile Selassie",
+          "C": "Golda Meir",
+          "D": "Nelson Mandela"
+        },
+        "explanation": "Golda Meir est connu(e) comme Première ministre d’Israël de 1969 à 1974."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: Prime Minister of Israel from 1969 to 1974?",
+        "options": {
+          "A": "Franklin D. Roosevelt",
+          "B": "Haile Selassie",
+          "C": "Golda Meir",
+          "D": "Nelson Mandela"
+        },
+        "explanation": "Golda Meir is known as Prime Minister of Israel from 1969 to 1974."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: primera ministra de Israel de 1969 a 1974?",
+        "options": {
+          "A": "Franklin D. Roosevelt",
+          "B": "Haile Selassie",
+          "C": "Golda Meir",
+          "D": "Nelson Mandela"
+        },
+        "explanation": "Golda Meir es conocido/a como primera ministra de Israel de 1969 a 1974."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: primeira-ministra de Israel de 1969 a 1974?",
+        "options": {
+          "A": "Franklin D. Roosevelt",
+          "B": "Haile Selassie",
+          "C": "Golda Meir",
+          "D": "Nelson Mandela"
+        },
+        "explanation": "Golda Meir é conhecido(a) como primeira-ministra de Israel de 1969 a 1974."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: premye minis Izrayèl soti 1969 rive 1974?",
+        "options": {
+          "A": "Franklin D. Roosevelt",
+          "B": "Haile Selassie",
+          "C": "Golda Meir",
+          "D": "Nelson Mandela"
+        },
+        "explanation": "Yo konnen Golda Meir kòm premye minis Izrayèl soti 1969 rive 1974."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: Ministerpräsidentin Israels von 1969 bis 1974?",
+        "options": {
+          "A": "Franklin D. Roosevelt",
+          "B": "Haile Selassie",
+          "C": "Golda Meir",
+          "D": "Nelson Mandela"
+        },
+        "explanation": "Golda Meir ist bekannt als Ministerpräsidentin Israels von 1969 bis 1974."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: رئيسة وزراء إسرائيل من 1969 إلى 1974؟",
+        "options": {
+          "A": "Franklin D. Roosevelt",
+          "B": "Haile Selassie",
+          "C": "Golda Meir",
+          "D": "Nelson Mandela"
+        },
+        "explanation": "يُعرف Golda Meir بأنه رئيسة وزراء إسرائيل من 1969 إلى 1974."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：1969年至1974年的以色列总理？",
+        "options": {
+          "A": "Franklin D. Roosevelt",
+          "B": "Haile Selassie",
+          "C": "Golda Meir",
+          "D": "Nelson Mandela"
+        },
+        "explanation": "Golda Meir以1969年至1974年的以色列总理而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-001-020",
+    "categoryId": "people",
+    "seriesId": "PEO-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/IndiraGandhi.png",
+    "imageAlt": "Photographie de Indira Gandhi",
+    "translations": {
+      "fr": {
+        "question": "Quelle personnalité est associée à cette description : Première ministre de l’Inde pendant plusieurs périodes ?",
+        "options": {
+          "A": "Winston Churchill",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Indira Gandhi est connu(e) comme Première ministre de l’Inde pendant plusieurs périodes."
+      },
+      "en": {
+        "question": "Which historical figure is associated with this description: Prime Minister of India during several periods?",
+        "options": {
+          "A": "Winston Churchill",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Indira Gandhi is known as Prime Minister of India during several periods."
+      },
+      "es": {
+        "question": "¿Qué personaje histórico se asocia con esta descripción: primera ministra de India durante varios períodos?",
+        "options": {
+          "A": "Winston Churchill",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Indira Gandhi es conocido/a como primera ministra de India durante varios períodos."
+      },
+      "pt": {
+        "question": "Qual personalidade histórica está associada a esta descrição: primeira-ministra da Índia em vários períodos?",
+        "options": {
+          "A": "Winston Churchill",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Indira Gandhi é conhecido(a) como primeira-ministra da Índia em vários períodos."
+      },
+      "ht": {
+        "question": "Ki pèsonalite istorik ki koresponn ak deskripsyon sa a: premye minis peyi Zend pandan plizyè peryòd?",
+        "options": {
+          "A": "Winston Churchill",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Yo konnen Indira Gandhi kòm premye minis peyi Zend pandan plizyè peryòd."
+      },
+      "de": {
+        "question": "Welche historische Persönlichkeit passt zu dieser Beschreibung: mehrfach Premierministerin Indiens?",
+        "options": {
+          "A": "Winston Churchill",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Indira Gandhi ist bekannt als mehrfach Premierministerin Indiens."
+      },
+      "ar": {
+        "question": "ما الشخصية التاريخية المرتبطة بهذا الوصف: رئيسة وزراء الهند خلال عدة فترات؟",
+        "options": {
+          "A": "Winston Churchill",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "يُعرف Indira Gandhi بأنه رئيسة وزراء الهند خلال عدة فترات."
+      },
+      "zh-CN": {
+        "question": "哪位历史人物与以下描述有关：曾多次担任印度总理？",
+        "options": {
+          "A": "Winston Churchill",
+          "B": "Mao Zedong",
+          "C": "Fidel Castro",
+          "D": "Indira Gandhi"
+        },
+        "explanation": "Indira Gandhi以曾多次担任印度总理而闻名。"
+      }
+    }
+  }
+]
