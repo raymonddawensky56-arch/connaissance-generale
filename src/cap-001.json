@@ -1,0 +1,1736 @@
+{
+  "categoryId": "capitals",
+  "seriesId": "CAP-001",
+  "title": {
+    "fr": "Amérique du Nord et Amérique centrale",
+    "en": "North America and Central America",
+    "es": "América del Norte y América Central",
+    "pt": "América do Norte e América Central",
+    "ht": "Amerik di Nò ak Amerik Santral",
+    "de": "Nordamerika und Mittelamerika",
+    "ar": "أمريكا الشمالية وأمريكا الوسطى",
+    "zh-CN": "北美洲和中美洲"
+  },
+  "questions": [
+    {
+      "id": "CAP-001-001",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Canada ?",
+          "options": {
+            "A": "Toronto",
+            "B": "Ottawa",
+            "C": "Montréal",
+            "D": "Vancouver"
+          },
+          "explanation": "Ottawa est la capitale fédérale du Canada."
+        },
+        "en": {
+          "question": "What is the capital of Canada?",
+          "options": {
+            "A": "Toronto",
+            "B": "Ottawa",
+            "C": "Montreal",
+            "D": "Vancouver"
+          },
+          "explanation": "Ottawa is the federal capital of Canada."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Canadá?",
+          "options": {
+            "A": "Toronto",
+            "B": "Ottawa",
+            "C": "Montreal",
+            "D": "Vancouver"
+          },
+          "explanation": "Ottawa es la capital federal de Canadá."
+        },
+        "pt": {
+          "question": "Qual é a capital do Canadá?",
+          "options": {
+            "A": "Toronto",
+            "B": "Ottawa",
+            "C": "Montreal",
+            "D": "Vancouver"
+          },
+          "explanation": "Ottawa é a capital federal do Canadá."
+        },
+        "ht": {
+          "question": "Ki kapital Kanada?",
+          "options": {
+            "A": "Toronto",
+            "B": "Ottawa",
+            "C": "Monreyal",
+            "D": "Vankouvè"
+          },
+          "explanation": "Ottawa se kapital federal Kanada."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Kanadas?",
+          "options": {
+            "A": "Toronto",
+            "B": "Ottawa",
+            "C": "Montreal",
+            "D": "Vancouver"
+          },
+          "explanation": "Ottawa ist die Bundeshauptstadt Kanadas."
+        },
+        "ar": {
+          "question": "ما عاصمة كندا؟",
+          "options": {
+            "A": "تورونتو",
+            "B": "أوتاوا",
+            "C": "مونتريال",
+            "D": "فانكوفر"
+          },
+          "explanation": "أوتاوا هي العاصمة الاتحادية لكندا."
+        },
+        "zh-CN": {
+          "question": "加拿大的首都是哪里？",
+          "options": {
+            "A": "多伦多",
+            "B": "渥太华",
+            "C": "蒙特利尔",
+            "D": "温哥华"
+          },
+          "explanation": "渥太华是加拿大的联邦首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-002",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des États-Unis ?",
+          "options": {
+            "A": "New York",
+            "B": "Los Angeles",
+            "C": "Chicago",
+            "D": "Washington D.C."
+          },
+          "explanation": "Washington D.C. est la capitale fédérale des États-Unis."
+        },
+        "en": {
+          "question": "What is the capital of the United States?",
+          "options": {
+            "A": "New York",
+            "B": "Los Angeles",
+            "C": "Chicago",
+            "D": "Washington, D.C."
+          },
+          "explanation": "Washington, D.C. is the federal capital of the United States."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Estados Unidos?",
+          "options": {
+            "A": "Nueva York",
+            "B": "Los Ángeles",
+            "C": "Chicago",
+            "D": "Washington D. C."
+          },
+          "explanation": "Washington D. C. es la capital federal de Estados Unidos."
+        },
+        "pt": {
+          "question": "Qual é a capital dos Estados Unidos?",
+          "options": {
+            "A": "Nova York",
+            "B": "Los Angeles",
+            "C": "Chicago",
+            "D": "Washington, D.C."
+          },
+          "explanation": "Washington, D.C. é a capital federal dos Estados Unidos."
+        },
+        "ht": {
+          "question": "Ki kapital Etazini?",
+          "options": {
+            "A": "Nouyòk",
+            "B": "Los Angeles",
+            "C": "Chikago",
+            "D": "Washington D.C."
+          },
+          "explanation": "Washington D.C. se kapital federal Etazini."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Vereinigten Staaten?",
+          "options": {
+            "A": "New York",
+            "B": "Los Angeles",
+            "C": "Chicago",
+            "D": "Washington, D.C."
+          },
+          "explanation": "Washington, D.C. ist die Bundeshauptstadt der Vereinigten Staaten."
+        },
+        "ar": {
+          "question": "ما عاصمة الولايات المتحدة؟",
+          "options": {
+            "A": "نيويورك",
+            "B": "لوس أنجلوس",
+            "C": "شيكاغو",
+            "D": "واشنطن العاصمة"
+          },
+          "explanation": "واشنطن العاصمة هي العاصمة الاتحادية للولايات المتحدة."
+        },
+        "zh-CN": {
+          "question": "美国的首都是哪里？",
+          "options": {
+            "A": "纽约",
+            "B": "洛杉矶",
+            "C": "芝加哥",
+            "D": "华盛顿特区"
+          },
+          "explanation": "华盛顿特区是美国的联邦首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-003",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Mexique ?",
+          "options": {
+            "A": "Mexico",
+            "B": "Guadalajara",
+            "C": "Monterrey",
+            "D": "Cancún"
+          },
+          "explanation": "Mexico est la capitale du Mexique."
+        },
+        "en": {
+          "question": "What is the capital of Mexico?",
+          "options": {
+            "A": "Mexico City",
+            "B": "Guadalajara",
+            "C": "Monterrey",
+            "D": "Cancun"
+          },
+          "explanation": "Mexico City is the capital of Mexico."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de México?",
+          "options": {
+            "A": "Ciudad de México",
+            "B": "Guadalajara",
+            "C": "Monterrey",
+            "D": "Cancún"
+          },
+          "explanation": "Ciudad de México es la capital de México."
+        },
+        "pt": {
+          "question": "Qual é a capital do México?",
+          "options": {
+            "A": "Cidade do México",
+            "B": "Guadalajara",
+            "C": "Monterrey",
+            "D": "Cancún"
+          },
+          "explanation": "A Cidade do México é a capital do México."
+        },
+        "ht": {
+          "question": "Ki kapital Meksik?",
+          "options": {
+            "A": "Vil Meksik",
+            "B": "Guadalajara",
+            "C": "Monterrey",
+            "D": "Cancún"
+          },
+          "explanation": "Vil Meksik se kapital Meksik."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Mexikos?",
+          "options": {
+            "A": "Mexiko-Stadt",
+            "B": "Guadalajara",
+            "C": "Monterrey",
+            "D": "Cancún"
+          },
+          "explanation": "Mexiko-Stadt ist die Hauptstadt Mexikos."
+        },
+        "ar": {
+          "question": "ما عاصمة المكسيك؟",
+          "options": {
+            "A": "مكسيكو سيتي",
+            "B": "غوادالاخارا",
+            "C": "مونتيري",
+            "D": "كانكون"
+          },
+          "explanation": "مكسيكو سيتي هي عاصمة المكسيك."
+        },
+        "zh-CN": {
+          "question": "墨西哥的首都是哪里？",
+          "options": {
+            "A": "墨西哥城",
+            "B": "瓜达拉哈拉",
+            "C": "蒙特雷",
+            "D": "坎昆"
+          },
+          "explanation": "墨西哥城是墨西哥的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Belize ?",
+          "options": {
+            "A": "Belize City",
+            "B": "Orange Walk",
+            "C": "Belmopan",
+            "D": "San Ignacio"
+          },
+          "explanation": "Belmopan est devenue la capitale du Belize en 1970."
+        },
+        "en": {
+          "question": "What is the capital of Belize?",
+          "options": {
+            "A": "Belize City",
+            "B": "Orange Walk",
+            "C": "Belmopan",
+            "D": "San Ignacio"
+          },
+          "explanation": "Belmopan became the capital of Belize in 1970."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Belice?",
+          "options": {
+            "A": "Ciudad de Belice",
+            "B": "Orange Walk",
+            "C": "Belmopán",
+            "D": "San Ignacio"
+          },
+          "explanation": "Belmopán se convirtió en la capital de Belice en 1970."
+        },
+        "pt": {
+          "question": "Qual é a capital de Belize?",
+          "options": {
+            "A": "Cidade de Belize",
+            "B": "Orange Walk",
+            "C": "Belmopan",
+            "D": "San Ignacio"
+          },
+          "explanation": "Belmopan tornou-se a capital de Belize em 1970."
+        },
+        "ht": {
+          "question": "Ki kapital Beliz?",
+          "options": {
+            "A": "Belize City",
+            "B": "Orange Walk",
+            "C": "Belmopan",
+            "D": "San Ignacio"
+          },
+          "explanation": "Belmopan te vin kapital Beliz an 1970."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Belize?",
+          "options": {
+            "A": "Belize City",
+            "B": "Orange Walk",
+            "C": "Belmopan",
+            "D": "San Ignacio"
+          },
+          "explanation": "Belmopan wurde 1970 zur Hauptstadt von Belize."
+        },
+        "ar": {
+          "question": "ما عاصمة بليز؟",
+          "options": {
+            "A": "مدينة بليز",
+            "B": "أورانج ووك",
+            "C": "بلموبان",
+            "D": "سان إغناسيو"
+          },
+          "explanation": "أصبحت بلموبان عاصمة بليز عام 1970."
+        },
+        "zh-CN": {
+          "question": "伯利兹的首都是哪里？",
+          "options": {
+            "A": "伯利兹城",
+            "B": "奥兰治沃克",
+            "C": "贝尔莫潘",
+            "D": "圣伊格纳西奥"
+          },
+          "explanation": "贝尔莫潘于1970年成为伯利兹首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-005",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Costa Rica ?",
+          "options": {
+            "A": "Limón",
+            "B": "San José",
+            "C": "Cartago",
+            "D": "Liberia"
+          },
+          "explanation": "San José est la capitale du Costa Rica."
+        },
+        "en": {
+          "question": "What is the capital of Costa Rica?",
+          "options": {
+            "A": "Limon",
+            "B": "San José",
+            "C": "Cartago",
+            "D": "Liberia"
+          },
+          "explanation": "San José is the capital of Costa Rica."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Costa Rica?",
+          "options": {
+            "A": "Limón",
+            "B": "San José",
+            "C": "Cartago",
+            "D": "Liberia"
+          },
+          "explanation": "San José es la capital de Costa Rica."
+        },
+        "pt": {
+          "question": "Qual é a capital da Costa Rica?",
+          "options": {
+            "A": "Limón",
+            "B": "San José",
+            "C": "Cartago",
+            "D": "Liberia"
+          },
+          "explanation": "San José é a capital da Costa Rica."
+        },
+        "ht": {
+          "question": "Ki kapital Kosta Rika?",
+          "options": {
+            "A": "Limón",
+            "B": "San José",
+            "C": "Cartago",
+            "D": "Liberia"
+          },
+          "explanation": "San José se kapital Kosta Rika."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Costa Rica?",
+          "options": {
+            "A": "Limón",
+            "B": "San José",
+            "C": "Cartago",
+            "D": "Liberia"
+          },
+          "explanation": "San José ist die Hauptstadt von Costa Rica."
+        },
+        "ar": {
+          "question": "ما عاصمة كوستاريكا؟",
+          "options": {
+            "A": "ليمون",
+            "B": "سان خوسيه",
+            "C": "كارتاغو",
+            "D": "ليبيريا"
+          },
+          "explanation": "سان خوسيه هي عاصمة كوستاريكا."
+        },
+        "zh-CN": {
+          "question": "哥斯达黎加的首都是哪里？",
+          "options": {
+            "A": "利蒙",
+            "B": "圣何塞",
+            "C": "卡塔戈",
+            "D": "利韦里亚"
+          },
+          "explanation": "圣何塞是哥斯达黎加的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-006",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Salvador ?",
+          "options": {
+            "A": "Santa Ana",
+            "B": "San Miguel",
+            "C": "La Unión",
+            "D": "San Salvador"
+          },
+          "explanation": "San Salvador est la capitale du Salvador."
+        },
+        "en": {
+          "question": "What is the capital of El Salvador?",
+          "options": {
+            "A": "Santa Ana",
+            "B": "San Miguel",
+            "C": "La Union",
+            "D": "San Salvador"
+          },
+          "explanation": "San Salvador is the capital of El Salvador."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de El Salvador?",
+          "options": {
+            "A": "Santa Ana",
+            "B": "San Miguel",
+            "C": "La Unión",
+            "D": "San Salvador"
+          },
+          "explanation": "San Salvador es la capital de El Salvador."
+        },
+        "pt": {
+          "question": "Qual é a capital de El Salvador?",
+          "options": {
+            "A": "Santa Ana",
+            "B": "San Miguel",
+            "C": "La Unión",
+            "D": "San Salvador"
+          },
+          "explanation": "San Salvador é a capital de El Salvador."
+        },
+        "ht": {
+          "question": "Ki kapital Salvadò?",
+          "options": {
+            "A": "Santa Ana",
+            "B": "San Miguel",
+            "C": "La Unión",
+            "D": "San Salvador"
+          },
+          "explanation": "San Salvador se kapital Salvadò."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von El Salvador?",
+          "options": {
+            "A": "Santa Ana",
+            "B": "San Miguel",
+            "C": "La Unión",
+            "D": "San Salvador"
+          },
+          "explanation": "San Salvador ist die Hauptstadt von El Salvador."
+        },
+        "ar": {
+          "question": "ما عاصمة السلفادور؟",
+          "options": {
+            "A": "سانتا آنا",
+            "B": "سان ميغيل",
+            "C": "لا أونيون",
+            "D": "سان سلفادور"
+          },
+          "explanation": "سان سلفادور هي عاصمة السلفادور."
+        },
+        "zh-CN": {
+          "question": "萨尔瓦多的首都是哪里？",
+          "options": {
+            "A": "圣安娜",
+            "B": "圣米格尔",
+            "C": "拉乌尼翁",
+            "D": "圣萨尔瓦多"
+          },
+          "explanation": "圣萨尔瓦多是萨尔瓦多的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-007",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Guatemala ?",
+          "options": {
+            "A": "Guatemala",
+            "B": "Quetzaltenango",
+            "C": "Antigua",
+            "D": "Flores"
+          },
+          "explanation": "La ville de Guatemala est la capitale du pays."
+        },
+        "en": {
+          "question": "What is the capital of Guatemala?",
+          "options": {
+            "A": "Guatemala City",
+            "B": "Quetzaltenango",
+            "C": "Antigua",
+            "D": "Flores"
+          },
+          "explanation": "Guatemala City is the country's capital."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Guatemala?",
+          "options": {
+            "A": "Ciudad de Guatemala",
+            "B": "Quetzaltenango",
+            "C": "Antigua",
+            "D": "Flores"
+          },
+          "explanation": "La Ciudad de Guatemala es la capital del país."
+        },
+        "pt": {
+          "question": "Qual é a capital da Guatemala?",
+          "options": {
+            "A": "Cidade da Guatemala",
+            "B": "Quetzaltenango",
+            "C": "Antigua",
+            "D": "Flores"
+          },
+          "explanation": "A Cidade da Guatemala é a capital do país."
+        },
+        "ht": {
+          "question": "Ki kapital Gwatemala?",
+          "options": {
+            "A": "Vil Gwatemala",
+            "B": "Quetzaltenango",
+            "C": "Antigua",
+            "D": "Flores"
+          },
+          "explanation": "Vil Gwatemala se kapital peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Guatemalas?",
+          "options": {
+            "A": "Guatemala-Stadt",
+            "B": "Quetzaltenango",
+            "C": "Antigua",
+            "D": "Flores"
+          },
+          "explanation": "Guatemala-Stadt ist die Hauptstadt des Landes."
+        },
+        "ar": {
+          "question": "ما عاصمة غواتيمالا؟",
+          "options": {
+            "A": "مدينة غواتيمالا",
+            "B": "كويتزالتينانغو",
+            "C": "أنتيغوا",
+            "D": "فلوريس"
+          },
+          "explanation": "مدينة غواتيمالا هي عاصمة البلاد."
+        },
+        "zh-CN": {
+          "question": "危地马拉的首都是哪里？",
+          "options": {
+            "A": "危地马拉城",
+            "B": "克萨尔特南戈",
+            "C": "安提瓜",
+            "D": "弗洛雷斯"
+          },
+          "explanation": "危地马拉城是该国首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-008",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Honduras ?",
+          "options": {
+            "A": "San Pedro Sula",
+            "B": "La Ceiba",
+            "C": "Tegucigalpa",
+            "D": "Comayagua"
+          },
+          "explanation": "Tegucigalpa est la capitale du Honduras."
+        },
+        "en": {
+          "question": "What is the capital of Honduras?",
+          "options": {
+            "A": "San Pedro Sula",
+            "B": "La Ceiba",
+            "C": "Tegucigalpa",
+            "D": "Comayagua"
+          },
+          "explanation": "Tegucigalpa is the capital of Honduras."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Honduras?",
+          "options": {
+            "A": "San Pedro Sula",
+            "B": "La Ceiba",
+            "C": "Tegucigalpa",
+            "D": "Comayagua"
+          },
+          "explanation": "Tegucigalpa es la capital de Honduras."
+        },
+        "pt": {
+          "question": "Qual é a capital de Honduras?",
+          "options": {
+            "A": "San Pedro Sula",
+            "B": "La Ceiba",
+            "C": "Tegucigalpa",
+            "D": "Comayagua"
+          },
+          "explanation": "Tegucigalpa é a capital de Honduras."
+        },
+        "ht": {
+          "question": "Ki kapital Ondiras?",
+          "options": {
+            "A": "San Pedro Sula",
+            "B": "La Ceiba",
+            "C": "Tegucigalpa",
+            "D": "Comayagua"
+          },
+          "explanation": "Tegucigalpa se kapital Ondiras."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Honduras?",
+          "options": {
+            "A": "San Pedro Sula",
+            "B": "La Ceiba",
+            "C": "Tegucigalpa",
+            "D": "Comayagua"
+          },
+          "explanation": "Tegucigalpa ist die Hauptstadt von Honduras."
+        },
+        "ar": {
+          "question": "ما عاصمة هندوراس؟",
+          "options": {
+            "A": "سان بيدرو سولا",
+            "B": "لا سيبا",
+            "C": "تيغوسيغالبا",
+            "D": "كوماياغوا"
+          },
+          "explanation": "تيغوسيغالبا هي عاصمة هندوراس."
+        },
+        "zh-CN": {
+          "question": "洪都拉斯的首都是哪里？",
+          "options": {
+            "A": "圣佩德罗苏拉",
+            "B": "拉塞瓦",
+            "C": "特古西加尔巴",
+            "D": "科马亚瓜"
+          },
+          "explanation": "特古西加尔巴是洪都拉斯的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-009",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Nicaragua ?",
+          "options": {
+            "A": "León",
+            "B": "Managua",
+            "C": "Granada",
+            "D": "Masaya"
+          },
+          "explanation": "Managua est la capitale du Nicaragua."
+        },
+        "en": {
+          "question": "What is the capital of Nicaragua?",
+          "options": {
+            "A": "Leon",
+            "B": "Managua",
+            "C": "Granada",
+            "D": "Masaya"
+          },
+          "explanation": "Managua is the capital of Nicaragua."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Nicaragua?",
+          "options": {
+            "A": "León",
+            "B": "Managua",
+            "C": "Granada",
+            "D": "Masaya"
+          },
+          "explanation": "Managua es la capital de Nicaragua."
+        },
+        "pt": {
+          "question": "Qual é a capital da Nicarágua?",
+          "options": {
+            "A": "León",
+            "B": "Manágua",
+            "C": "Granada",
+            "D": "Masaya"
+          },
+          "explanation": "Manágua é a capital da Nicarágua."
+        },
+        "ht": {
+          "question": "Ki kapital Nikaragwa?",
+          "options": {
+            "A": "León",
+            "B": "Managua",
+            "C": "Granada",
+            "D": "Masaya"
+          },
+          "explanation": "Managua se kapital Nikaragwa."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Nicaragua?",
+          "options": {
+            "A": "León",
+            "B": "Managua",
+            "C": "Granada",
+            "D": "Masaya"
+          },
+          "explanation": "Managua ist die Hauptstadt Nicaraguas."
+        },
+        "ar": {
+          "question": "ما عاصمة نيكاراغوا؟",
+          "options": {
+            "A": "ليون",
+            "B": "ماناغوا",
+            "C": "غرناطة",
+            "D": "ماسايا"
+          },
+          "explanation": "ماناغوا هي عاصمة نيكاراغوا."
+        },
+        "zh-CN": {
+          "question": "尼加拉瓜的首都是哪里？",
+          "options": {
+            "A": "莱昂",
+            "B": "马那瓜",
+            "C": "格拉纳达",
+            "D": "马萨亚"
+          },
+          "explanation": "马那瓜是尼加拉瓜的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-010",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Panama ?",
+          "options": {
+            "A": "Colón",
+            "B": "David",
+            "C": "Santiago",
+            "D": "Panama"
+          },
+          "explanation": "La ville de Panama est la capitale du pays."
+        },
+        "en": {
+          "question": "What is the capital of Panama?",
+          "options": {
+            "A": "Colon",
+            "B": "David",
+            "C": "Santiago",
+            "D": "Panama City"
+          },
+          "explanation": "Panama City is the country's capital."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Panamá?",
+          "options": {
+            "A": "Colón",
+            "B": "David",
+            "C": "Santiago",
+            "D": "Ciudad de Panamá"
+          },
+          "explanation": "La Ciudad de Panamá es la capital del país."
+        },
+        "pt": {
+          "question": "Qual é a capital do Panamá?",
+          "options": {
+            "A": "Colón",
+            "B": "David",
+            "C": "Santiago",
+            "D": "Cidade do Panamá"
+          },
+          "explanation": "A Cidade do Panamá é a capital do país."
+        },
+        "ht": {
+          "question": "Ki kapital Panama?",
+          "options": {
+            "A": "Colón",
+            "B": "David",
+            "C": "Santiago",
+            "D": "Vil Panama"
+          },
+          "explanation": "Vil Panama se kapital peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Panamas?",
+          "options": {
+            "A": "Colón",
+            "B": "David",
+            "C": "Santiago",
+            "D": "Panama-Stadt"
+          },
+          "explanation": "Panama-Stadt ist die Hauptstadt des Landes."
+        },
+        "ar": {
+          "question": "ما عاصمة بنما؟",
+          "options": {
+            "A": "كولون",
+            "B": "دافيد",
+            "C": "سانتياغو",
+            "D": "مدينة بنما"
+          },
+          "explanation": "مدينة بنما هي عاصمة البلاد."
+        },
+        "zh-CN": {
+          "question": "巴拿马的首都是哪里？",
+          "options": {
+            "A": "科隆",
+            "B": "达维",
+            "C": "圣地亚哥",
+            "D": "巴拿马城"
+          },
+          "explanation": "巴拿马城是该国首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-011",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale d'Antigua-et-Barbuda ?",
+          "options": {
+            "A": "Saint John's",
+            "B": "Codrington",
+            "C": "All Saints",
+            "D": "Liberta"
+          },
+          "explanation": "Saint John's est la capitale d'Antigua-et-Barbuda."
+        },
+        "en": {
+          "question": "What is the capital of Antigua and Barbuda?",
+          "options": {
+            "A": "Saint John's",
+            "B": "Codrington",
+            "C": "All Saints",
+            "D": "Liberta"
+          },
+          "explanation": "Saint John's is the capital of Antigua and Barbuda."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Antigua y Barbuda?",
+          "options": {
+            "A": "Saint John's",
+            "B": "Codrington",
+            "C": "All Saints",
+            "D": "Liberta"
+          },
+          "explanation": "Saint John's es la capital de Antigua y Barbuda."
+        },
+        "pt": {
+          "question": "Qual é a capital de Antígua e Barbuda?",
+          "options": {
+            "A": "Saint John's",
+            "B": "Codrington",
+            "C": "All Saints",
+            "D": "Liberta"
+          },
+          "explanation": "Saint John's é a capital de Antígua e Barbuda."
+        },
+        "ht": {
+          "question": "Ki kapital Antigwa ak Babouda?",
+          "options": {
+            "A": "Saint John's",
+            "B": "Codrington",
+            "C": "All Saints",
+            "D": "Liberta"
+          },
+          "explanation": "Saint John's se kapital Antigwa ak Babouda."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Antigua und Barbuda?",
+          "options": {
+            "A": "Saint John's",
+            "B": "Codrington",
+            "C": "All Saints",
+            "D": "Liberta"
+          },
+          "explanation": "Saint John's ist die Hauptstadt von Antigua und Barbuda."
+        },
+        "ar": {
+          "question": "ما عاصمة أنتيغوا وباربودا؟",
+          "options": {
+            "A": "سانت جونز",
+            "B": "كودرينغتون",
+            "C": "أول سينتس",
+            "D": "ليبرتا"
+          },
+          "explanation": "سانت جونز هي عاصمة أنتيغوا وباربودا."
+        },
+        "zh-CN": {
+          "question": "安提瓜和巴布达的首都是哪里？",
+          "options": {
+            "A": "圣约翰",
+            "B": "科德林顿",
+            "C": "奥尔圣徒",
+            "D": "利伯塔"
+          },
+          "explanation": "圣约翰是安提瓜和巴布达的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-012",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Bahamas ?",
+          "options": {
+            "A": "Freeport",
+            "B": "Marsh Harbour",
+            "C": "Nassau",
+            "D": "Cooper's Town"
+          },
+          "explanation": "Nassau est la capitale des Bahamas."
+        },
+        "en": {
+          "question": "What is the capital of The Bahamas?",
+          "options": {
+            "A": "Freeport",
+            "B": "Marsh Harbour",
+            "C": "Nassau",
+            "D": "Cooper's Town"
+          },
+          "explanation": "Nassau is the capital of The Bahamas."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de las Bahamas?",
+          "options": {
+            "A": "Freeport",
+            "B": "Marsh Harbour",
+            "C": "Nasáu",
+            "D": "Cooper's Town"
+          },
+          "explanation": "Nasáu es la capital de las Bahamas."
+        },
+        "pt": {
+          "question": "Qual é a capital das Bahamas?",
+          "options": {
+            "A": "Freeport",
+            "B": "Marsh Harbour",
+            "C": "Nassau",
+            "D": "Cooper's Town"
+          },
+          "explanation": "Nassau é a capital das Bahamas."
+        },
+        "ht": {
+          "question": "Ki kapital Bahamas yo?",
+          "options": {
+            "A": "Freeport",
+            "B": "Marsh Harbour",
+            "C": "Nassau",
+            "D": "Cooper's Town"
+          },
+          "explanation": "Nassau se kapital Bahamas yo."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Bahamas?",
+          "options": {
+            "A": "Freeport",
+            "B": "Marsh Harbour",
+            "C": "Nassau",
+            "D": "Cooper's Town"
+          },
+          "explanation": "Nassau ist die Hauptstadt der Bahamas."
+        },
+        "ar": {
+          "question": "ما عاصمة جزر البهاما؟",
+          "options": {
+            "A": "فريبورت",
+            "B": "مارش هاربور",
+            "C": "ناساو",
+            "D": "كوبرز تاون"
+          },
+          "explanation": "ناساو هي عاصمة جزر البهاما."
+        },
+        "zh-CN": {
+          "question": "巴哈马的首都是哪里？",
+          "options": {
+            "A": "弗里波特",
+            "B": "马什港",
+            "C": "拿骚",
+            "D": "库珀镇"
+          },
+          "explanation": "拿骚是巴哈马的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-013",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Barbade ?",
+          "options": {
+            "A": "Speightstown",
+            "B": "Bridgetown",
+            "C": "Oistins",
+            "D": "Holetown"
+          },
+          "explanation": "Bridgetown est la capitale de la Barbade."
+        },
+        "en": {
+          "question": "What is the capital of Barbados?",
+          "options": {
+            "A": "Speightstown",
+            "B": "Bridgetown",
+            "C": "Oistins",
+            "D": "Holetown"
+          },
+          "explanation": "Bridgetown is the capital of Barbados."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Barbados?",
+          "options": {
+            "A": "Speightstown",
+            "B": "Bridgetown",
+            "C": "Oistins",
+            "D": "Holetown"
+          },
+          "explanation": "Bridgetown es la capital de Barbados."
+        },
+        "pt": {
+          "question": "Qual é a capital de Barbados?",
+          "options": {
+            "A": "Speightstown",
+            "B": "Bridgetown",
+            "C": "Oistins",
+            "D": "Holetown"
+          },
+          "explanation": "Bridgetown é a capital de Barbados."
+        },
+        "ht": {
+          "question": "Ki kapital Babados?",
+          "options": {
+            "A": "Speightstown",
+            "B": "Bridgetown",
+            "C": "Oistins",
+            "D": "Holetown"
+          },
+          "explanation": "Bridgetown se kapital Babados."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Barbados?",
+          "options": {
+            "A": "Speightstown",
+            "B": "Bridgetown",
+            "C": "Oistins",
+            "D": "Holetown"
+          },
+          "explanation": "Bridgetown ist die Hauptstadt von Barbados."
+        },
+        "ar": {
+          "question": "ما عاصمة باربادوس؟",
+          "options": {
+            "A": "سبايتستاون",
+            "B": "بريدجتاون",
+            "C": "أويستينز",
+            "D": "هولتاون"
+          },
+          "explanation": "بريدجتاون هي عاصمة باربادوس."
+        },
+        "zh-CN": {
+          "question": "巴巴多斯的首都是哪里？",
+          "options": {
+            "A": "斯佩茨敦",
+            "B": "布里奇敦",
+            "C": "奥伊斯廷斯",
+            "D": "霍尔敦"
+          },
+          "explanation": "布里奇敦是巴巴多斯的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-014",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Cuba ?",
+          "options": {
+            "A": "Santiago de Cuba",
+            "B": "Camagüey",
+            "C": "Holguín",
+            "D": "La Havane"
+          },
+          "explanation": "La Havane est la capitale de Cuba."
+        },
+        "en": {
+          "question": "What is the capital of Cuba?",
+          "options": {
+            "A": "Santiago de Cuba",
+            "B": "Camaguey",
+            "C": "Holguin",
+            "D": "Havana"
+          },
+          "explanation": "Havana is the capital of Cuba."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Cuba?",
+          "options": {
+            "A": "Santiago de Cuba",
+            "B": "Camagüey",
+            "C": "Holguín",
+            "D": "La Habana"
+          },
+          "explanation": "La Habana es la capital de Cuba."
+        },
+        "pt": {
+          "question": "Qual é a capital de Cuba?",
+          "options": {
+            "A": "Santiago de Cuba",
+            "B": "Camagüey",
+            "C": "Holguín",
+            "D": "Havana"
+          },
+          "explanation": "Havana é a capital de Cuba."
+        },
+        "ht": {
+          "question": "Ki kapital Kiba?",
+          "options": {
+            "A": "Santiago de Cuba",
+            "B": "Camagüey",
+            "C": "Holguín",
+            "D": "Lavan"
+          },
+          "explanation": "Lavan se kapital Kiba."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Kubas?",
+          "options": {
+            "A": "Santiago de Cuba",
+            "B": "Camagüey",
+            "C": "Holguín",
+            "D": "Havanna"
+          },
+          "explanation": "Havanna ist die Hauptstadt Kubas."
+        },
+        "ar": {
+          "question": "ما عاصمة كوبا؟",
+          "options": {
+            "A": "سانتياغو دي كوبا",
+            "B": "كاماغوي",
+            "C": "هولغين",
+            "D": "هافانا"
+          },
+          "explanation": "هافانا هي عاصمة كوبا."
+        },
+        "zh-CN": {
+          "question": "古巴的首都是哪里？",
+          "options": {
+            "A": "圣地亚哥-德古巴",
+            "B": "卡马圭",
+            "C": "奥尔金",
+            "D": "哈瓦那"
+          },
+          "explanation": "哈瓦那是古巴的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-015",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Dominique ?",
+          "options": {
+            "A": "Roseau",
+            "B": "Portsmouth",
+            "C": "Marigot",
+            "D": "Berekua"
+          },
+          "explanation": "Roseau est la capitale de la Dominique."
+        },
+        "en": {
+          "question": "What is the capital of Dominica?",
+          "options": {
+            "A": "Roseau",
+            "B": "Portsmouth",
+            "C": "Marigot",
+            "D": "Berekua"
+          },
+          "explanation": "Roseau is the capital of Dominica."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Dominica?",
+          "options": {
+            "A": "Roseau",
+            "B": "Portsmouth",
+            "C": "Marigot",
+            "D": "Berekua"
+          },
+          "explanation": "Roseau es la capital de Dominica."
+        },
+        "pt": {
+          "question": "Qual é a capital da Dominica?",
+          "options": {
+            "A": "Roseau",
+            "B": "Portsmouth",
+            "C": "Marigot",
+            "D": "Berekua"
+          },
+          "explanation": "Roseau é a capital da Dominica."
+        },
+        "ht": {
+          "question": "Ki kapital Dominik?",
+          "options": {
+            "A": "Roseau",
+            "B": "Portsmouth",
+            "C": "Marigot",
+            "D": "Berekua"
+          },
+          "explanation": "Roseau se kapital Dominik."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Dominica?",
+          "options": {
+            "A": "Roseau",
+            "B": "Portsmouth",
+            "C": "Marigot",
+            "D": "Berekua"
+          },
+          "explanation": "Roseau ist die Hauptstadt von Dominica."
+        },
+        "ar": {
+          "question": "ما عاصمة دومينيكا؟",
+          "options": {
+            "A": "روسو",
+            "B": "بورتسموث",
+            "C": "ماريغوت",
+            "D": "بيريكوا"
+          },
+          "explanation": "روسو هي عاصمة دومينيكا."
+        },
+        "zh-CN": {
+          "question": "多米尼克的首都是哪里？",
+          "options": {
+            "A": "罗索",
+            "B": "朴茨茅斯",
+            "C": "马里戈",
+            "D": "贝雷库阿"
+          },
+          "explanation": "罗索是多米尼克的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-016",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la République dominicaine ?",
+          "options": {
+            "A": "Santiago",
+            "B": "La Romana",
+            "C": "Saint-Domingue",
+            "D": "Puerto Plata"
+          },
+          "explanation": "Saint-Domingue est la capitale de la République dominicaine."
+        },
+        "en": {
+          "question": "What is the capital of the Dominican Republic?",
+          "options": {
+            "A": "Santiago",
+            "B": "La Romana",
+            "C": "Santo Domingo",
+            "D": "Puerto Plata"
+          },
+          "explanation": "Santo Domingo is the capital of the Dominican Republic."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de la República Dominicana?",
+          "options": {
+            "A": "Santiago",
+            "B": "La Romana",
+            "C": "Santo Domingo",
+            "D": "Puerto Plata"
+          },
+          "explanation": "Santo Domingo es la capital de la República Dominicana."
+        },
+        "pt": {
+          "question": "Qual é a capital da República Dominicana?",
+          "options": {
+            "A": "Santiago",
+            "B": "La Romana",
+            "C": "Santo Domingo",
+            "D": "Puerto Plata"
+          },
+          "explanation": "Santo Domingo é a capital da República Dominicana."
+        },
+        "ht": {
+          "question": "Ki kapital Repiblik Dominikèn?",
+          "options": {
+            "A": "Santiago",
+            "B": "La Romana",
+            "C": "Santo Domingo",
+            "D": "Puerto Plata"
+          },
+          "explanation": "Santo Domingo se kapital Repiblik Dominikèn."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Dominikanischen Republik?",
+          "options": {
+            "A": "Santiago",
+            "B": "La Romana",
+            "C": "Santo Domingo",
+            "D": "Puerto Plata"
+          },
+          "explanation": "Santo Domingo ist die Hauptstadt der Dominikanischen Republik."
+        },
+        "ar": {
+          "question": "ما عاصمة جمهورية الدومينيكان؟",
+          "options": {
+            "A": "سانتياغو",
+            "B": "لا رومانا",
+            "C": "سانتو دومينغو",
+            "D": "بويرتو بلاتا"
+          },
+          "explanation": "سانتو دومينغو هي عاصمة جمهورية الدومينيكان."
+        },
+        "zh-CN": {
+          "question": "多米尼加共和国的首都是哪里？",
+          "options": {
+            "A": "圣地亚哥",
+            "B": "拉罗马纳",
+            "C": "圣多明各",
+            "D": "银港"
+          },
+          "explanation": "圣多明各是多米尼加共和国的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-017",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Grenade ?",
+          "options": {
+            "A": "Gouyave",
+            "B": "Saint George's",
+            "C": "Grenville",
+            "D": "Victoria"
+          },
+          "explanation": "Saint George's est la capitale de la Grenade."
+        },
+        "en": {
+          "question": "What is the capital of Grenada?",
+          "options": {
+            "A": "Gouyave",
+            "B": "St. George's",
+            "C": "Grenville",
+            "D": "Victoria"
+          },
+          "explanation": "St. George's is the capital of Grenada."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Granada?",
+          "options": {
+            "A": "Gouyave",
+            "B": "Saint George's",
+            "C": "Grenville",
+            "D": "Victoria"
+          },
+          "explanation": "Saint George's es la capital de Granada."
+        },
+        "pt": {
+          "question": "Qual é a capital de Granada?",
+          "options": {
+            "A": "Gouyave",
+            "B": "Saint George's",
+            "C": "Grenville",
+            "D": "Victoria"
+          },
+          "explanation": "Saint George's é a capital de Granada."
+        },
+        "ht": {
+          "question": "Ki kapital Grenad?",
+          "options": {
+            "A": "Gouyave",
+            "B": "Saint George's",
+            "C": "Grenville",
+            "D": "Victoria"
+          },
+          "explanation": "Saint George's se kapital Grenad."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Grenada?",
+          "options": {
+            "A": "Gouyave",
+            "B": "Saint George's",
+            "C": "Grenville",
+            "D": "Victoria"
+          },
+          "explanation": "Saint George's ist die Hauptstadt von Grenada."
+        },
+        "ar": {
+          "question": "ما عاصمة غرينادا؟",
+          "options": {
+            "A": "غوياف",
+            "B": "سانت جورج",
+            "C": "غرينفيل",
+            "D": "فيكتوريا"
+          },
+          "explanation": "سانت جورج هي عاصمة غرينادا."
+        },
+        "zh-CN": {
+          "question": "格林纳达的首都是哪里？",
+          "options": {
+            "A": "古亚夫",
+            "B": "圣乔治",
+            "C": "格伦维尔",
+            "D": "维多利亚"
+          },
+          "explanation": "圣乔治是格林纳达的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-018",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale d'Haïti ?",
+          "options": {
+            "A": "Cap-Haïtien",
+            "B": "Les Cayes",
+            "C": "Jacmel",
+            "D": "Port-au-Prince"
+          },
+          "explanation": "Port-au-Prince est la capitale d'Haïti."
+        },
+        "en": {
+          "question": "What is the capital of Haiti?",
+          "options": {
+            "A": "Cap-Haitien",
+            "B": "Les Cayes",
+            "C": "Jacmel",
+            "D": "Port-au-Prince"
+          },
+          "explanation": "Port-au-Prince is the capital of Haiti."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Haití?",
+          "options": {
+            "A": "Cabo Haitiano",
+            "B": "Les Cayes",
+            "C": "Jacmel",
+            "D": "Puerto Príncipe"
+          },
+          "explanation": "Puerto Príncipe es la capital de Haití."
+        },
+        "pt": {
+          "question": "Qual é a capital do Haiti?",
+          "options": {
+            "A": "Cap-Haïtien",
+            "B": "Les Cayes",
+            "C": "Jacmel",
+            "D": "Porto Príncipe"
+          },
+          "explanation": "Porto Príncipe é a capital do Haiti."
+        },
+        "ht": {
+          "question": "Ki kapital Ayiti?",
+          "options": {
+            "A": "Okap",
+            "B": "Okay",
+            "C": "Jakmèl",
+            "D": "Pòtoprens"
+          },
+          "explanation": "Pòtoprens se kapital Ayiti."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Haiti?",
+          "options": {
+            "A": "Cap-Haïtien",
+            "B": "Les Cayes",
+            "C": "Jacmel",
+            "D": "Port-au-Prince"
+          },
+          "explanation": "Port-au-Prince ist die Hauptstadt Haitis."
+        },
+        "ar": {
+          "question": "ما عاصمة هايتي؟",
+          "options": {
+            "A": "كاب هايتيان",
+            "B": "ليه كاي",
+            "C": "جاكميل",
+            "D": "بورت أو برنس"
+          },
+          "explanation": "بورت أو برنس هي عاصمة هايتي."
+        },
+        "zh-CN": {
+          "question": "海地的首都是哪里？",
+          "options": {
+            "A": "海地角",
+            "B": "莱凯",
+            "C": "雅克梅勒",
+            "D": "太子港"
+          },
+          "explanation": "太子港是海地的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-019",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Jamaïque ?",
+          "options": {
+            "A": "Kingston",
+            "B": "Montego Bay",
+            "C": "Ocho Rios",
+            "D": "Spanish Town"
+          },
+          "explanation": "Kingston est la capitale de la Jamaïque."
+        },
+        "en": {
+          "question": "What is the capital of Jamaica?",
+          "options": {
+            "A": "Kingston",
+            "B": "Montego Bay",
+            "C": "Ocho Rios",
+            "D": "Spanish Town"
+          },
+          "explanation": "Kingston is the capital of Jamaica."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Jamaica?",
+          "options": {
+            "A": "Kingston",
+            "B": "Montego Bay",
+            "C": "Ocho Ríos",
+            "D": "Spanish Town"
+          },
+          "explanation": "Kingston es la capital de Jamaica."
+        },
+        "pt": {
+          "question": "Qual é a capital da Jamaica?",
+          "options": {
+            "A": "Kingston",
+            "B": "Montego Bay",
+            "C": "Ocho Rios",
+            "D": "Spanish Town"
+          },
+          "explanation": "Kingston é a capital da Jamaica."
+        },
+        "ht": {
+          "question": "Ki kapital Jamayik?",
+          "options": {
+            "A": "Kingston",
+            "B": "Montego Bay",
+            "C": "Ocho Rios",
+            "D": "Spanish Town"
+          },
+          "explanation": "Kingston se kapital Jamayik."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Jamaika?",
+          "options": {
+            "A": "Kingston",
+            "B": "Montego Bay",
+            "C": "Ocho Rios",
+            "D": "Spanish Town"
+          },
+          "explanation": "Kingston ist die Hauptstadt Jamaikas."
+        },
+        "ar": {
+          "question": "ما عاصمة جامايكا؟",
+          "options": {
+            "A": "كينغستون",
+            "B": "مونتيغو باي",
+            "C": "أوتشو ريوس",
+            "D": "سبانيش تاون"
+          },
+          "explanation": "كينغستون هي عاصمة جامايكا."
+        },
+        "zh-CN": {
+          "question": "牙买加的首都是哪里？",
+          "options": {
+            "A": "金斯敦",
+            "B": "蒙特哥贝",
+            "C": "奥乔里奥斯",
+            "D": "西班牙镇"
+          },
+          "explanation": "金斯敦是牙买加的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-001-020",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Saint-Christophe-et-Niévès ?",
+          "options": {
+            "A": "Sandy Point",
+            "B": "Dieppe Bay Town",
+            "C": "Basseterre",
+            "D": "Charlestown"
+          },
+          "explanation": "Basseterre est la capitale de Saint-Christophe-et-Niévès."
+        },
+        "en": {
+          "question": "What is the capital of Saint Kitts and Nevis?",
+          "options": {
+            "A": "Sandy Point",
+            "B": "Dieppe Bay Town",
+            "C": "Basseterre",
+            "D": "Charlestown"
+          },
+          "explanation": "Basseterre is the capital of Saint Kitts and Nevis."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de San Cristóbal y Nieves?",
+          "options": {
+            "A": "Sandy Point",
+            "B": "Dieppe Bay Town",
+            "C": "Basseterre",
+            "D": "Charlestown"
+          },
+          "explanation": "Basseterre es la capital de San Cristóbal y Nieves."
+        },
+        "pt": {
+          "question": "Qual é a capital de São Cristóvão e Nevis?",
+          "options": {
+            "A": "Sandy Point",
+            "B": "Dieppe Bay Town",
+            "C": "Basseterre",
+            "D": "Charlestown"
+          },
+          "explanation": "Basseterre é a capital de São Cristóvão e Nevis."
+        },
+        "ht": {
+          "question": "Ki kapital Sen Kits ak Nevis?",
+          "options": {
+            "A": "Sandy Point",
+            "B": "Dieppe Bay Town",
+            "C": "Basseterre",
+            "D": "Charlestown"
+          },
+          "explanation": "Basseterre se kapital Sen Kits ak Nevis."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von St. Kitts und Nevis?",
+          "options": {
+            "A": "Sandy Point",
+            "B": "Dieppe Bay Town",
+            "C": "Basseterre",
+            "D": "Charlestown"
+          },
+          "explanation": "Basseterre ist die Hauptstadt von St. Kitts und Nevis."
+        },
+        "ar": {
+          "question": "ما عاصمة سانت كيتس ونيفيس؟",
+          "options": {
+            "A": "ساندي بوينت",
+            "B": "دييب باي تاون",
+            "C": "باستير",
+            "D": "تشارلزتاون"
+          },
+          "explanation": "باستير هي عاصمة سانت كيتس ونيفيس."
+        },
+        "zh-CN": {
+          "question": "圣基茨和尼维斯的首都是哪里？",
+          "options": {
+            "A": "桑迪角",
+            "B": "迪耶普湾镇",
+            "C": "巴斯特尔",
+            "D": "查尔斯敦"
+          },
+          "explanation": "巴斯特尔是圣基茨和尼维斯的首都。"
+        }
+      }
+    }
+  ]
+}
