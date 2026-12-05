@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "FLA-004-001",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/am.png",
+    "imageAlt": "Drapeau de l'Arménie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau rouge, bleu et orange ?",
+        "options": {
+          "A": "Arménie",
+          "B": "Géorgie",
+          "C": "Azerbaïdjan",
+          "D": "Kazakhstan"
+        },
+        "explanation": "Le drapeau arménien comporte trois bandes horizontales rouge, bleue et orange."
+      },
+      "en": {
+        "question": "Which country has this red, blue and orange flag?",
+        "options": {
+          "A": "Armenia",
+          "B": "Georgia",
+          "C": "Azerbaijan",
+          "D": "Kazakhstan"
+        },
+        "explanation": "Armenia's flag has three horizontal stripes: red, blue and orange."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera roja, azul y naranja?",
+        "options": {
+          "A": "Armenia",
+          "B": "Georgia",
+          "C": "Azerbaiyán",
+          "D": "Kazajistán"
+        },
+        "explanation": "La bandera de Armenia tiene tres franjas horizontales: roja, azul y naranja."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira vermelha, azul e laranja?",
+        "options": {
+          "A": "Armênia",
+          "B": "Geórgia",
+          "C": "Azerbaijão",
+          "D": "Cazaquistão"
+        },
+        "explanation": "A bandeira da Armênia tem três faixas horizontais: vermelha, azul e laranja."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo wouj, ble ak zoranj sa a?",
+        "options": {
+          "A": "Amenni",
+          "B": "Jòji",
+          "C": "Azerbaydjan",
+          "D": "Kazakhstan"
+        },
+        "explanation": "Drapo Amenni gen twa bann orizontal wouj, ble ak zoranj."
+      },
+      "de": {
+        "question": "Welches Land hat diese rot-blaue-orange Flagge?",
+        "options": {
+          "A": "Armenien",
+          "B": "Georgien",
+          "C": "Aserbaidschan",
+          "D": "Kasachstan"
+        },
+        "explanation": "Die Flagge Armeniens hat drei horizontale Streifen: rot, blau und orange."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم الأحمر والأزرق والبرتقالي؟",
+        "options": {
+          "A": "أرمينيا",
+          "B": "جورجيا",
+          "C": "أذربيجان",
+          "D": "كازاخستان"
+        },
+        "explanation": "يتكون علم أرمينيا من ثلاثة أشرطة أفقية: الأحمر والأزرق والبرتقالي."
+      },
+      "zh-CN": {
+        "question": "哪个国家拥有红、蓝、橙三色国旗？",
+        "options": {
+          "A": "亚美尼亚",
+          "B": "格鲁吉亚",
+          "C": "阿塞拜疆",
+          "D": "哈萨克斯坦"
+        },
+        "explanation": "亚美尼亚国旗由红、蓝、橙三条横纹组成。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-002",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/az.png",
+    "imageAlt": "Drapeau de l'Azerbaïdjan",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau bleu, rouge et vert avec un croissant et une étoile ?",
+        "options": {
+          "A": "Turkménistan",
+          "B": "Azerbaïdjan",
+          "C": "Ouzbékistan",
+          "D": "Iran"
+        },
+        "explanation": "Le drapeau de l'Azerbaïdjan présente trois bandes horizontales et un croissant avec une étoile."
+      },
+      "en": {
+        "question": "Which country has this blue, red and green flag with a crescent and star?",
+        "options": {
+          "A": "Turkmenistan",
+          "B": "Azerbaijan",
+          "C": "Uzbekistan",
+          "D": "Iran"
+        },
+        "explanation": "Azerbaijan's flag has three horizontal stripes and a crescent with a star."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera azul, roja y verde con una media luna y una estrella?",
+        "options": {
+          "A": "Turkmenistán",
+          "B": "Azerbaiyán",
+          "C": "Uzbekistán",
+          "D": "Irán"
+        },
+        "explanation": "La bandera de Azerbaiyán tiene tres franjas horizontales y una media luna con una estrella."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira azul, vermelha e verde com uma lua crescente e uma estrela?",
+        "options": {
+          "A": "Turcomenistão",
+          "B": "Azerbaijão",
+          "C": "Uzbequistão",
+          "D": "Irã"
+        },
+        "explanation": "A bandeira do Azerbaijão tem três faixas horizontais e uma lua crescente com uma estrela."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo ble, wouj ak vèt sa a ak yon lalin kwasan ak yon zetwal?",
+        "options": {
+          "A": "Tirkmenistan",
+          "B": "Azerbaydjan",
+          "C": "Ouzbekistan",
+          "D": "Iran"
+        },
+        "explanation": "Drapo Azerbaydjan gen twa bann orizontal ak yon lalin kwasan ansanm ak yon zetwal."
+      },
+      "de": {
+        "question": "Welches Land hat diese blau-rot-grüne Flagge mit Halbmond und Stern?",
+        "options": {
+          "A": "Turkmenistan",
+          "B": "Aserbaidschan",
+          "C": "Usbekistan",
+          "D": "Iran"
+        },
+        "explanation": "Die Flagge Aserbaidschans hat drei horizontale Streifen sowie einen Halbmond und einen Stern."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم الأزرق والأحمر والأخضر مع هلال ونجمة؟",
+        "options": {
+          "A": "تركمانستان",
+          "B": "أذربيجان",
+          "C": "أوزبكستان",
+          "D": "إيران"
+        },
+        "explanation": "يتكون علم أذربيجان من ثلاثة أشرطة أفقية وهلال ونجمة."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是蓝、红、绿三色，并带有新月和星星？",
+        "options": {
+          "A": "土库曼斯坦",
+          "B": "阿塞拜疆",
+          "C": "乌兹别克斯坦",
+          "D": "伊朗"
+        },
+        "explanation": "阿塞拜疆国旗有三条横纹，以及新月和星星。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-003",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/ge.png",
+    "imageAlt": "Drapeau de la Géorgie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau blanc avec cinq croix rouges ?",
+        "options": {
+          "A": "Angleterre",
+          "B": "Malte",
+          "C": "Géorgie",
+          "D": "Danemark"
+        },
+        "explanation": "Le drapeau géorgien est blanc et comporte une grande croix rouge et quatre petites croix."
+      },
+      "en": {
+        "question": "Which country has a white flag with five red crosses?",
+        "options": {
+          "A": "England",
+          "B": "Malta",
+          "C": "Georgia",
+          "D": "Denmark"
+        },
+        "explanation": "Georgia's flag is white with one large red cross and four smaller crosses."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera blanca con cinco cruces rojas?",
+        "options": {
+          "A": "Inglaterra",
+          "B": "Malta",
+          "C": "Georgia",
+          "D": "Dinamarca"
+        },
+        "explanation": "La bandera de Georgia es blanca y tiene una gran cruz roja y cuatro cruces pequeñas."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira branca com cinco cruzes vermelhas?",
+        "options": {
+          "A": "Inglaterra",
+          "B": "Malta",
+          "C": "Geórgia",
+          "D": "Dinamarca"
+        },
+        "explanation": "A bandeira da Geórgia é branca e tem uma grande cruz vermelha e quatro cruzes menores."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo blan ak senk kwa wouj?",
+        "options": {
+          "A": "Angletè",
+          "B": "Malta",
+          "C": "Jòji",
+          "D": "Dànmak"
+        },
+        "explanation": "Drapo Jòji a blan, li gen yon gwo kwa wouj ak kat ti kwa."
+      },
+      "de": {
+        "question": "Welches Land hat eine weiße Flagge mit fünf roten Kreuzen?",
+        "options": {
+          "A": "England",
+          "B": "Malta",
+          "C": "Georgien",
+          "D": "Dänemark"
+        },
+        "explanation": "Die Flagge Georgiens ist weiß und zeigt ein großes rotes Kreuz sowie vier kleinere Kreuze."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أبيض عليه خمسة صلبان حمراء؟",
+        "options": {
+          "A": "إنجلترا",
+          "B": "مالطا",
+          "C": "جورجيا",
+          "D": "الدنمارك"
+        },
+        "explanation": "علم جورجيا أبيض ويحمل صليبًا أحمر كبيرًا وأربعة صلبان صغيرة."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是白色底，上面有五个红色十字？",
+        "options": {
+          "A": "英格兰",
+          "B": "马耳他",
+          "C": "格鲁吉亚",
+          "D": "丹麦"
+        },
+        "explanation": "格鲁吉亚国旗为白底，带有一个大红十字和四个小红十字。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-004",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/kz.png",
+    "imageAlt": "Drapeau du Kazakhstan",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau bleu ciel avec un soleil et un aigle dorés ?",
+        "options": {
+          "A": "Mongolie",
+          "B": "Kirghizistan",
+          "C": "Ouzbékistan",
+          "D": "Kazakhstan"
+        },
+        "explanation": "Le drapeau du Kazakhstan est bleu ciel avec un soleil et un aigle dorés."
+      },
+      "en": {
+        "question": "Which country has a sky-blue flag with a golden sun and eagle?",
+        "options": {
+          "A": "Mongolia",
+          "B": "Kyrgyzstan",
+          "C": "Uzbekistan",
+          "D": "Kazakhstan"
+        },
+        "explanation": "Kazakhstan's flag is sky blue with a golden sun and eagle."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera azul celeste con un sol y un águila dorados?",
+        "options": {
+          "A": "Mongolia",
+          "B": "Kirguistán",
+          "C": "Uzbekistán",
+          "D": "Kazajistán"
+        },
+        "explanation": "La bandera de Kazajistán es azul celeste con un sol y un águila dorados."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira azul-celeste com um sol e uma águia dourados?",
+        "options": {
+          "A": "Mongólia",
+          "B": "Quirguistão",
+          "C": "Uzbequistão",
+          "D": "Cazaquistão"
+        },
+        "explanation": "A bandeira do Cazaquistão é azul-celeste com um sol e uma águia dourados."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo ble syèl ak yon solèy ak yon malfini an lò?",
+        "options": {
+          "A": "Mongoli",
+          "B": "Kirgizistan",
+          "C": "Ouzbekistan",
+          "D": "Kazakhstan"
+        },
+        "explanation": "Drapo Kazakhstan ble syèl ak yon solèy ak yon malfini an lò."
+      },
+      "de": {
+        "question": "Welches Land hat eine himmelblaue Flagge mit goldener Sonne und goldenem Adler?",
+        "options": {
+          "A": "Mongolei",
+          "B": "Kirgisistan",
+          "C": "Usbekistan",
+          "D": "Kasachstan"
+        },
+        "explanation": "Die Flagge Kasachstans ist himmelblau und zeigt eine goldene Sonne und einen Adler."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أزرق سماويًا عليه شمس ونسر ذهبيان؟",
+        "options": {
+          "A": "منغوليا",
+          "B": "قيرغيزستان",
+          "C": "أوزبكستان",
+          "D": "كازاخستان"
+        },
+        "explanation": "علم كازاخستان أزرق سماوي ويحمل شمسًا ونسرًا ذهبيين."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是天蓝色，并带有金色太阳和雄鹰？",
+        "options": {
+          "A": "蒙古",
+          "B": "吉尔吉斯斯坦",
+          "C": "乌兹别克斯坦",
+          "D": "哈萨克斯坦"
+        },
+        "explanation": "哈萨克斯坦国旗为天蓝色，上面有金色太阳和雄鹰。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-005",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/uz.png",
+    "imageAlt": "Drapeau de l'Ouzbékistan",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau bleu, blanc et vert séparé par de fines lignes rouges ?",
+        "options": {
+          "A": "Ouzbékistan",
+          "B": "Tadjikistan",
+          "C": "Turkménistan",
+          "D": "Afghanistan"
+        },
+        "explanation": "Le drapeau de l'Ouzbékistan comporte trois bandes horizontales et un croissant avec des étoiles."
+      },
+      "en": {
+        "question": "Which country has a blue, white and green flag separated by thin red lines?",
+        "options": {
+          "A": "Uzbekistan",
+          "B": "Tajikistan",
+          "C": "Turkmenistan",
+          "D": "Afghanistan"
+        },
+        "explanation": "Uzbekistan's flag has three horizontal bands, a crescent and stars."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera azul, blanca y verde separada por finas líneas rojas?",
+        "options": {
+          "A": "Uzbekistán",
+          "B": "Tayikistán",
+          "C": "Turkmenistán",
+          "D": "Afganistán"
+        },
+        "explanation": "La bandera de Uzbekistán tiene tres franjas horizontales, una media luna y estrellas."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira azul, branca e verde separada por linhas vermelhas finas?",
+        "options": {
+          "A": "Uzbequistão",
+          "B": "Tajiquistão",
+          "C": "Turcomenistão",
+          "D": "Afeganistão"
+        },
+        "explanation": "A bandeira do Uzbequistão tem três faixas horizontais, uma lua crescente e estrelas."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo ble, blan ak vèt ki separe ak ti liy wouj?",
+        "options": {
+          "A": "Ouzbekistan",
+          "B": "Tajikistan",
+          "C": "Tirkmenistan",
+          "D": "Afganistan"
+        },
+        "explanation": "Drapo Ouzbekistan gen twa bann orizontal, yon lalin kwasan ak zetwal."
+      },
+      "de": {
+        "question": "Welches Land hat eine blau-weiß-grüne Flagge mit dünnen roten Trennlinien?",
+        "options": {
+          "A": "Usbekistan",
+          "B": "Tadschikistan",
+          "C": "Turkmenistan",
+          "D": "Afghanistan"
+        },
+        "explanation": "Die Flagge Usbekistans hat drei horizontale Streifen, einen Halbmond und Sterne."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أزرق وأبيض وأخضر تفصل بينها خطوط حمراء رفيعة؟",
+        "options": {
+          "A": "أوزبكستان",
+          "B": "طاجيكستان",
+          "C": "تركمانستان",
+          "D": "أفغانستان"
+        },
+        "explanation": "يتكون علم أوزبكستان من ثلاثة أشرطة أفقية وهلال ونجوم."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗由蓝、白、绿三色组成，并用细红线分隔？",
+        "options": {
+          "A": "乌兹别克斯坦",
+          "B": "塔吉克斯坦",
+          "C": "土库曼斯坦",
+          "D": "阿富汗"
+        },
+        "explanation": "乌兹别克斯坦国旗有三条横纹、新月和星星。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-006",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/kg.png",
+    "imageAlt": "Drapeau du Kirghizistan",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau rouge avec un soleil jaune au centre ?",
+        "options": {
+          "A": "Kazakhstan",
+          "B": "Kirghizistan",
+          "C": "Népal",
+          "D": "Mongolie"
+        },
+        "explanation": "Le drapeau du Kirghizistan présente un soleil jaune avec un motif circulaire au centre."
+      },
+      "en": {
+        "question": "Which country has a red flag with a yellow sun in the center?",
+        "options": {
+          "A": "Kazakhstan",
+          "B": "Kyrgyzstan",
+          "C": "Nepal",
+          "D": "Mongolia"
+        },
+        "explanation": "Kyrgyzstan's flag features a yellow sun with a circular pattern in the center."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera roja con un sol amarillo en el centro?",
+        "options": {
+          "A": "Kazajistán",
+          "B": "Kirguistán",
+          "C": "Nepal",
+          "D": "Mongolia"
+        },
+        "explanation": "La bandera de Kirguistán presenta un sol amarillo con un diseño circular en el centro."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vermelha com um sol amarelo no centro?",
+        "options": {
+          "A": "Cazaquistão",
+          "B": "Quirguistão",
+          "C": "Nepal",
+          "D": "Mongólia"
+        },
+        "explanation": "A bandeira do Quirguistão apresenta um sol amarelo com um desenho circular no centro."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo wouj ak yon solèy jòn nan mitan?",
+        "options": {
+          "A": "Kazakhstan",
+          "B": "Kirgizistan",
+          "C": "Nepal",
+          "D": "Mongoli"
+        },
+        "explanation": "Drapo Kirgizistan gen yon solèy jòn ak yon desen won nan mitan."
+      },
+      "de": {
+        "question": "Welches Land hat eine rote Flagge mit einer gelben Sonne in der Mitte?",
+        "options": {
+          "A": "Kasachstan",
+          "B": "Kirgisistan",
+          "C": "Nepal",
+          "D": "Mongolei"
+        },
+        "explanation": "Die Flagge Kirgisistans zeigt eine gelbe Sonne mit einem kreisförmigen Muster in der Mitte."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أحمر تتوسطه شمس صفراء؟",
+        "options": {
+          "A": "كازاخستان",
+          "B": "قيرغيزستان",
+          "C": "نيبال",
+          "D": "منغوليا"
+        },
+        "explanation": "يظهر في وسط علم قيرغيزستان شمس صفراء ذات تصميم دائري."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是红色背景，中央有一轮黄色太阳？",
+        "options": {
+          "A": "哈萨克斯坦",
+          "B": "吉尔吉斯斯坦",
+          "C": "尼泊尔",
+          "D": "蒙古"
+        },
+        "explanation": "吉尔吉斯斯坦国旗中央有一轮带有圆形图案的黄色太阳。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-007",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/tj.png",
+    "imageAlt": "Drapeau du Tadjikistan",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau rouge, blanc et vert avec une couronne au centre ?",
+        "options": {
+          "A": "Ouzbékistan",
+          "B": "Iran",
+          "C": "Tadjikistan",
+          "D": "Hongrie"
+        },
+        "explanation": "Le drapeau du Tadjikistan présente une couronne dorée entourée d'étoiles sur la bande blanche."
+      },
+      "en": {
+        "question": "Which country has a red, white and green flag with a crown in the center?",
+        "options": {
+          "A": "Uzbekistan",
+          "B": "Iran",
+          "C": "Tajikistan",
+          "D": "Hungary"
+        },
+        "explanation": "Tajikistan's flag features a golden crown surrounded by stars on the white stripe."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera roja, blanca y verde con una corona en el centro?",
+        "options": {
+          "A": "Uzbekistán",
+          "B": "Irán",
+          "C": "Tayikistán",
+          "D": "Hungría"
+        },
+        "explanation": "La bandera de Tayikistán presenta una corona dorada rodeada de estrellas en la franja blanca."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vermelha, branca e verde com uma coroa no centro?",
+        "options": {
+          "A": "Uzbequistão",
+          "B": "Irã",
+          "C": "Tajiquistão",
+          "D": "Hungria"
+        },
+        "explanation": "A bandeira do Tajiquistão apresenta uma coroa dourada rodeada de estrelas na faixa branca."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo wouj, blan ak vèt ak yon kouwòn nan mitan?",
+        "options": {
+          "A": "Ouzbekistan",
+          "B": "Iran",
+          "C": "Tajikistan",
+          "D": "Ongri"
+        },
+        "explanation": "Drapo Tajikistan gen yon kouwòn an lò ki antoure ak zetwal sou bann blan an."
+      },
+      "de": {
+        "question": "Welches Land hat eine rot-weiß-grüne Flagge mit einer Krone in der Mitte?",
+        "options": {
+          "A": "Usbekistan",
+          "B": "Iran",
+          "C": "Tadschikistan",
+          "D": "Ungarn"
+        },
+        "explanation": "Die Flagge Tadschikistans zeigt eine goldene Krone, die auf dem weißen Streifen von Sternen umgeben ist."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أحمر وأبيض وأخضر تتوسطه تاج؟",
+        "options": {
+          "A": "أوزبكستان",
+          "B": "إيران",
+          "C": "طاجيكستان",
+          "D": "المجر"
+        },
+        "explanation": "يحمل علم طاجيكستان تاجًا ذهبيًا تحيط به نجوم على الشريط الأبيض."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗由红、白、绿组成，中央有一顶王冠？",
+        "options": {
+          "A": "乌兹别克斯坦",
+          "B": "伊朗",
+          "C": "塔吉克斯坦",
+          "D": "匈牙利"
+        },
+        "explanation": "塔吉克斯坦国旗的白色横纹上有一顶被星星环绕的金色王冠。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-008",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/tm.png",
+    "imageAlt": "Drapeau du Turkménistan",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau vert avec une bande verticale décorée de motifs de tapis ?",
+        "options": {
+          "A": "Pakistan",
+          "B": "Arabie saoudite",
+          "C": "Ouzbékistan",
+          "D": "Turkménistan"
+        },
+        "explanation": "Le drapeau du Turkménistan comporte une bande verticale ornée de motifs traditionnels de tapis."
+      },
+      "en": {
+        "question": "Which country has a green flag with a vertical stripe decorated with carpet patterns?",
+        "options": {
+          "A": "Pakistan",
+          "B": "Saudi Arabia",
+          "C": "Uzbekistan",
+          "D": "Turkmenistan"
+        },
+        "explanation": "Turkmenistan's flag has a vertical stripe decorated with traditional carpet patterns."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera verde con una franja vertical decorada con motivos de alfombras?",
+        "options": {
+          "A": "Pakistán",
+          "B": "Arabia Saudita",
+          "C": "Uzbekistán",
+          "D": "Turkmenistán"
+        },
+        "explanation": "La bandera de Turkmenistán tiene una franja vertical decorada con motivos tradicionales de alfombras."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira verde com uma faixa vertical decorada com padrões de tapetes?",
+        "options": {
+          "A": "Paquistão",
+          "B": "Arábia Saudita",
+          "C": "Uzbequistão",
+          "D": "Turcomenistão"
+        },
+        "explanation": "A bandeira do Turcomenistão tem uma faixa vertical decorada com padrões tradicionais de tapetes."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo vèt ak yon bann vètikal ki gen desen tapi?",
+        "options": {
+          "A": "Pakistan",
+          "B": "Arabi Sawoudit",
+          "C": "Ouzbekistan",
+          "D": "Tirkmenistan"
+        },
+        "explanation": "Drapo Tirkmenistan gen yon bann vètikal ki dekore ak desen tradisyonèl tapi."
+      },
+      "de": {
+        "question": "Welches Land hat eine grüne Flagge mit einem senkrechten Streifen aus Teppichmustern?",
+        "options": {
+          "A": "Pakistan",
+          "B": "Saudi-Arabien",
+          "C": "Usbekistan",
+          "D": "Turkmenistan"
+        },
+        "explanation": "Die Flagge Turkmenistans hat einen senkrechten Streifen mit traditionellen Teppichmustern."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أخضر مع شريط عمودي مزين بزخارف السجاد؟",
+        "options": {
+          "A": "باكستان",
+          "B": "السعودية",
+          "C": "أوزبكستان",
+          "D": "تركمانستان"
+        },
+        "explanation": "يحتوي علم تركمانستان على شريط عمودي مزين بزخارف السجاد التقليدية."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是绿色的，并有一条装饰着地毯图案的竖纹？",
+        "options": {
+          "A": "巴基斯坦",
+          "B": "沙特阿拉伯",
+          "C": "乌兹别克斯坦",
+          "D": "土库曼斯坦"
+        },
+        "explanation": "土库曼斯坦国旗有一条装饰着传统地毯图案的竖纹。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-009",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/af.png",
+    "imageAlt": "Drapeau de l'Afghanistan",
+    "translations": {
+      "fr": {
+        "question": "Quel pays est représenté par ce drapeau aux bandes noire, rouge et verte ?",
+        "options": {
+          "A": "Afghanistan",
+          "B": "Iran",
+          "C": "Pakistan",
+          "D": "Irak"
+        },
+        "explanation": "Ce modèle historique du drapeau afghan comporte trois bandes verticales noire, rouge et verte avec un emblème central."
+      },
+      "en": {
+        "question": "Which country is represented by this black, red and green striped flag?",
+        "options": {
+          "A": "Afghanistan",
+          "B": "Iran",
+          "C": "Pakistan",
+          "D": "Iraq"
+        },
+        "explanation": "This historical Afghan flag design has three vertical black, red and green stripes with a central emblem."
+      },
+      "es": {
+        "question": "¿Qué país está representado por esta bandera con franjas negras, rojas y verdes?",
+        "options": {
+          "A": "Afganistán",
+          "B": "Irán",
+          "C": "Pakistán",
+          "D": "Irak"
+        },
+        "explanation": "Este diseño histórico de la bandera afgana tiene tres franjas verticales negras, rojas y verdes con un emblema central."
+      },
+      "pt": {
+        "question": "Qual país é representado por esta bandeira com faixas pretas, vermelhas e verdes?",
+        "options": {
+          "A": "Afeganistão",
+          "B": "Irã",
+          "C": "Paquistão",
+          "D": "Iraque"
+        },
+        "explanation": "Este modelo histórico da bandeira afegã tem três faixas verticais pretas, vermelhas e verdes com um emblema central."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a ki gen bann nwa, wouj ak vèt reprezante?",
+        "options": {
+          "A": "Afganistan",
+          "B": "Iran",
+          "C": "Pakistan",
+          "D": "Irak"
+        },
+        "explanation": "Modèl istorik drapo Afganistan sa a gen twa bann vètikal nwa, wouj ak vèt ak yon anblèm nan mitan."
+      },
+      "de": {
+        "question": "Welches Land wird durch diese Flagge mit schwarzen, roten und grünen Streifen dargestellt?",
+        "options": {
+          "A": "Afghanistan",
+          "B": "Iran",
+          "C": "Pakistan",
+          "D": "Irak"
+        },
+        "explanation": "Dieses historische afghanische Flaggendesign hat drei senkrechte schwarze, rote und grüne Streifen mit einem Emblem in der Mitte."
+      },
+      "ar": {
+        "question": "أي دولة يمثلها هذا العلم ذو الأشرطة السوداء والحمراء والخضراء؟",
+        "options": {
+          "A": "أفغانستان",
+          "B": "إيران",
+          "C": "باكستان",
+          "D": "العراق"
+        },
+        "explanation": "هذا تصميم تاريخي للعلم الأفغاني، ويتكون من ثلاثة أشرطة عمودية سوداء وحمراء وخضراء مع شعار في الوسط."
+      },
+      "zh-CN": {
+        "question": "这面由黑、红、绿三色条纹组成的国旗代表哪个国家？",
+        "options": {
+          "A": "阿富汗",
+          "B": "伊朗",
+          "C": "巴基斯坦",
+          "D": "伊拉克"
+        },
+        "explanation": "这是阿富汗历史上使用过的旗帜设计，有黑、红、绿三条竖纹和中央徽章。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-010",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/bt.png",
+    "imageAlt": "Drapeau du Bhoutan",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un dragon blanc sur un drapeau jaune et orange ?",
+        "options": {
+          "A": "Népal",
+          "B": "Bhoutan",
+          "C": "Mongolie",
+          "D": "Chine"
+        },
+        "explanation": "Le drapeau du Bhoutan représente un dragon blanc sur deux zones jaune et orange."
+      },
+      "en": {
+        "question": "Which country has a white dragon on a yellow and orange flag?",
+        "options": {
+          "A": "Nepal",
+          "B": "Bhutan",
+          "C": "Mongolia",
+          "D": "China"
+        },
+        "explanation": "Bhutan's flag features a white dragon across yellow and orange sections."
+      },
+      "es": {
+        "question": "¿Qué país tiene un dragón blanco sobre una bandera amarilla y naranja?",
+        "options": {
+          "A": "Nepal",
+          "B": "Bután",
+          "C": "Mongolia",
+          "D": "China"
+        },
+        "explanation": "La bandera de Bután muestra un dragón blanco sobre dos zonas amarilla y naranja."
+      },
+      "pt": {
+        "question": "Qual país tem um dragão branco em uma bandeira amarela e laranja?",
+        "options": {
+          "A": "Nepal",
+          "B": "Butão",
+          "C": "Mongólia",
+          "D": "China"
+        },
+        "explanation": "A bandeira do Butão apresenta um dragão branco sobre duas áreas amarela e laranja."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon dragon blan sou yon drapo jòn ak zoranj?",
+        "options": {
+          "A": "Nepal",
+          "B": "Boutan",
+          "C": "Mongoli",
+          "D": "Lachin"
+        },
+        "explanation": "Drapo Boutan montre yon dragon blan sou de zòn jòn ak zoranj."
+      },
+      "de": {
+        "question": "Welches Land hat einen weißen Drachen auf einer gelb-orangen Flagge?",
+        "options": {
+          "A": "Nepal",
+          "B": "Bhutan",
+          "C": "Mongolei",
+          "D": "China"
+        },
+        "explanation": "Die Flagge Bhutans zeigt einen weißen Drachen auf gelben und orangefarbenen Flächen."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أصفر وبرتقاليًا عليه تنين أبيض؟",
+        "options": {
+          "A": "نيبال",
+          "B": "بوتان",
+          "C": "منغوليا",
+          "D": "الصين"
+        },
+        "explanation": "يظهر على علم بوتان تنين أبيض فوق منطقتين صفراء وبرتقالية."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是黄橙两色，并绘有一条白龙？",
+        "options": {
+          "A": "尼泊尔",
+          "B": "不丹",
+          "C": "蒙古",
+          "D": "中国"
+        },
+        "explanation": "不丹国旗上有一条白龙，背景分为黄色和橙色两部分。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-011",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/lk.png",
+    "imageAlt": "Drapeau du Sri Lanka",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un lion doré tenant une épée sur son drapeau ?",
+        "options": {
+          "A": "Inde",
+          "B": "Myanmar",
+          "C": "Sri Lanka",
+          "D": "Thaïlande"
+        },
+        "explanation": "Le drapeau du Sri Lanka montre un lion doré tenant une épée sur un fond bordeaux."
+      },
+      "en": {
+        "question": "Which country has a golden lion holding a sword on its flag?",
+        "options": {
+          "A": "India",
+          "B": "Myanmar",
+          "C": "Sri Lanka",
+          "D": "Thailand"
+        },
+        "explanation": "Sri Lanka's flag shows a golden lion holding a sword on a maroon field."
+      },
+      "es": {
+        "question": "¿Qué país tiene un león dorado sosteniendo una espada en su bandera?",
+        "options": {
+          "A": "India",
+          "B": "Myanmar",
+          "C": "Sri Lanka",
+          "D": "Tailandia"
+        },
+        "explanation": "La bandera de Sri Lanka muestra un león dorado con una espada sobre un fondo granate."
+      },
+      "pt": {
+        "question": "Qual país tem um leão dourado segurando uma espada em sua bandeira?",
+        "options": {
+          "A": "Índia",
+          "B": "Mianmar",
+          "C": "Sri Lanka",
+          "D": "Tailândia"
+        },
+        "explanation": "A bandeira do Sri Lanka mostra um leão dourado segurando uma espada sobre um fundo vinho."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon lyon an lò k ap kenbe yon epe sou drapo li?",
+        "options": {
+          "A": "Lend",
+          "B": "Myanma",
+          "C": "Sri Lanka",
+          "D": "Tayilann"
+        },
+        "explanation": "Drapo Sri Lanka montre yon lyon an lò k ap kenbe yon epe sou yon fon wouj fonse."
+      },
+      "de": {
+        "question": "Welches Land hat einen goldenen Löwen mit einem Schwert auf seiner Flagge?",
+        "options": {
+          "A": "Indien",
+          "B": "Myanmar",
+          "C": "Sri Lanka",
+          "D": "Thailand"
+        },
+        "explanation": "Die Flagge Sri Lankas zeigt einen goldenen Löwen mit einem Schwert auf bordeauxrotem Grund."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا عليه أسد ذهبي يحمل سيفًا؟",
+        "options": {
+          "A": "الهند",
+          "B": "ميانمار",
+          "C": "سريلانكا",
+          "D": "تايلاند"
+        },
+        "explanation": "يظهر على علم سريلانكا أسد ذهبي يحمل سيفًا على خلفية عنابية."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗上有一只手持宝剑的金色狮子？",
+        "options": {
+          "A": "印度",
+          "B": "缅甸",
+          "C": "斯里兰卡",
+          "D": "泰国"
+        },
+        "explanation": "斯里兰卡国旗上有一只手持宝剑的金色狮子，背景为暗红色。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-012",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/mm.png",
+    "imageAlt": "Drapeau du Myanmar",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau jaune, vert et rouge avec une grande étoile blanche ?",
+        "options": {
+          "A": "Laos",
+          "B": "Cambodge",
+          "C": "Vietnam",
+          "D": "Myanmar"
+        },
+        "explanation": "Le drapeau du Myanmar comporte trois bandes horizontales jaune, verte et rouge avec une étoile blanche."
+      },
+      "en": {
+        "question": "Which country has a yellow, green and red flag with a large white star?",
+        "options": {
+          "A": "Laos",
+          "B": "Cambodia",
+          "C": "Vietnam",
+          "D": "Myanmar"
+        },
+        "explanation": "Myanmar's flag has three horizontal yellow, green and red stripes with a white star."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera amarilla, verde y roja con una gran estrella blanca?",
+        "options": {
+          "A": "Laos",
+          "B": "Camboya",
+          "C": "Vietnam",
+          "D": "Myanmar"
+        },
+        "explanation": "La bandera de Myanmar tiene tres franjas horizontales amarilla, verde y roja con una estrella blanca."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira amarela, verde e vermelha com uma grande estrela branca?",
+        "options": {
+          "A": "Laos",
+          "B": "Camboja",
+          "C": "Vietnã",
+          "D": "Mianmar"
+        },
+        "explanation": "A bandeira de Mianmar tem três faixas horizontais amarelas, verdes e vermelhas com uma estrela branca."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo jòn, vèt ak wouj ak yon gwo zetwal blan?",
+        "options": {
+          "A": "Laòs",
+          "B": "Kanbòdj",
+          "C": "Vyetnam",
+          "D": "Myanma"
+        },
+        "explanation": "Drapo Myanma gen twa bann orizontal jòn, vèt ak wouj ak yon zetwal blan."
+      },
+      "de": {
+        "question": "Welches Land hat eine gelb-grün-rote Flagge mit einem großen weißen Stern?",
+        "options": {
+          "A": "Laos",
+          "B": "Kambodscha",
+          "C": "Vietnam",
+          "D": "Myanmar"
+        },
+        "explanation": "Die Flagge Myanmars hat drei horizontale gelbe, grüne und rote Streifen mit einem weißen Stern."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أصفر وأخضر وأحمر مع نجمة بيضاء كبيرة؟",
+        "options": {
+          "A": "لاوس",
+          "B": "كمبوديا",
+          "C": "فيتنام",
+          "D": "ميانمار"
+        },
+        "explanation": "يتكون علم ميانمار من ثلاثة أشرطة أفقية صفراء وخضراء وحمراء مع نجمة بيضاء."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗由黄、绿、红三色组成，并有一颗大白星？",
+        "options": {
+          "A": "老挝",
+          "B": "柬埔寨",
+          "C": "越南",
+          "D": "缅甸"
+        },
+        "explanation": "缅甸国旗有黄、绿、红三条横纹和一颗白色大星。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-013",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/kh.png",
+    "imageAlt": "Drapeau du Cambodge",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un temple blanc au centre de son drapeau ?",
+        "options": {
+          "A": "Cambodge",
+          "B": "Laos",
+          "C": "Thaïlande",
+          "D": "Myanmar"
+        },
+        "explanation": "Le drapeau cambodgien représente le temple d'Angkor Wat en blanc au centre."
+      },
+      "en": {
+        "question": "Which country has a white temple in the center of its flag?",
+        "options": {
+          "A": "Cambodia",
+          "B": "Laos",
+          "C": "Thailand",
+          "D": "Myanmar"
+        },
+        "explanation": "Cambodia's flag displays Angkor Wat in white at the center."
+      },
+      "es": {
+        "question": "¿Qué país tiene un templo blanco en el centro de su bandera?",
+        "options": {
+          "A": "Camboya",
+          "B": "Laos",
+          "C": "Tailandia",
+          "D": "Myanmar"
+        },
+        "explanation": "La bandera camboyana muestra Angkor Wat en blanco en el centro."
+      },
+      "pt": {
+        "question": "Qual país tem um templo branco no centro de sua bandeira?",
+        "options": {
+          "A": "Camboja",
+          "B": "Laos",
+          "C": "Tailândia",
+          "D": "Mianmar"
+        },
+        "explanation": "A bandeira cambojana mostra Angkor Wat em branco no centro."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon tanp blan nan mitan drapo li?",
+        "options": {
+          "A": "Kanbòdj",
+          "B": "Laòs",
+          "C": "Tayilann",
+          "D": "Myanma"
+        },
+        "explanation": "Drapo Kanbòdj montre tanp Angkor Wat an blan nan mitan."
+      },
+      "de": {
+        "question": "Welches Land hat einen weißen Tempel in der Mitte seiner Flagge?",
+        "options": {
+          "A": "Kambodscha",
+          "B": "Laos",
+          "C": "Thailand",
+          "D": "Myanmar"
+        },
+        "explanation": "Die kambodschanische Flagge zeigt Angkor Wat in Weiß in der Mitte."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا يظهر في وسطه معبد أبيض؟",
+        "options": {
+          "A": "كمبوديا",
+          "B": "لاوس",
+          "C": "تايلاند",
+          "D": "ميانمار"
+        },
+        "explanation": "يظهر معبد أنغكور وات باللون الأبيض في وسط علم كمبوديا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗中央有一座白色寺庙？",
+        "options": {
+          "A": "柬埔寨",
+          "B": "老挝",
+          "C": "泰国",
+          "D": "缅甸"
+        },
+        "explanation": "柬埔寨国旗中央以白色呈现吴哥窟。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-014",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/la.png",
+    "imageAlt": "Drapeau du Laos",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un grand disque blanc au centre d'une bande bleue ?",
+        "options": {
+          "A": "Japon",
+          "B": "Laos",
+          "C": "Bangladesh",
+          "D": "Palaos"
+        },
+        "explanation": "Le drapeau du Laos présente un disque blanc au centre de sa large bande bleue."
+      },
+      "en": {
+        "question": "Which country has a large white disc in the center of a blue stripe?",
+        "options": {
+          "A": "Japan",
+          "B": "Laos",
+          "C": "Bangladesh",
+          "D": "Palau"
+        },
+        "explanation": "Laos's flag has a white disc in the center of its wide blue stripe."
+      },
+      "es": {
+        "question": "¿Qué país tiene un gran disco blanco en el centro de una franja azul?",
+        "options": {
+          "A": "Japón",
+          "B": "Laos",
+          "C": "Bangladés",
+          "D": "Palaos"
+        },
+        "explanation": "La bandera de Laos tiene un disco blanco en el centro de su amplia franja azul."
+      },
+      "pt": {
+        "question": "Qual país tem um grande disco branco no centro de uma faixa azul?",
+        "options": {
+          "A": "Japão",
+          "B": "Laos",
+          "C": "Bangladesh",
+          "D": "Palau"
+        },
+        "explanation": "A bandeira do Laos tem um disco branco no centro de sua larga faixa azul."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon gwo sèk blan nan mitan yon bann ble?",
+        "options": {
+          "A": "Japon",
+          "B": "Laòs",
+          "C": "Bangladèch",
+          "D": "Palau"
+        },
+        "explanation": "Drapo Laòs gen yon sèk blan nan mitan gwo bann ble a."
+      },
+      "de": {
+        "question": "Welches Land hat eine große weiße Scheibe in der Mitte eines blauen Streifens?",
+        "options": {
+          "A": "Japan",
+          "B": "Laos",
+          "C": "Bangladesch",
+          "D": "Palau"
+        },
+        "explanation": "Die Flagge von Laos zeigt eine weiße Scheibe in der Mitte des breiten blauen Streifens."
+      },
+      "ar": {
+        "question": "أي دولة تملك دائرة بيضاء كبيرة في وسط شريط أزرق؟",
+        "options": {
+          "A": "اليابان",
+          "B": "لاوس",
+          "C": "بنغلاديش",
+          "D": "بالاو"
+        },
+        "explanation": "يحتوي علم لاوس على دائرة بيضاء في وسط الشريط الأزرق العريض."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗在蓝色横纹中央有一个大白圆？",
+        "options": {
+          "A": "日本",
+          "B": "老挝",
+          "C": "孟加拉国",
+          "D": "帕劳"
+        },
+        "explanation": "老挝国旗宽蓝色横纹的中央有一个白色圆盘。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-015",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/my.png",
+    "imageAlt": "Drapeau de la Malaisie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau avec des bandes rouges et blanches, un canton bleu, un croissant et une étoile ?",
+        "options": {
+          "A": "Singapour",
+          "B": "Indonésie",
+          "C": "Malaisie",
+          "D": "Philippines"
+        },
+        "explanation": "Le drapeau malaisien comporte des bandes rouges et blanches ainsi qu'un croissant et une étoile jaunes dans un canton bleu."
+      },
+      "en": {
+        "question": "Which country has a flag with red and white stripes, a blue canton, a crescent and a star?",
+        "options": {
+          "A": "Singapore",
+          "B": "Indonesia",
+          "C": "Malaysia",
+          "D": "Philippines"
+        },
+        "explanation": "Malaysia's flag has red and white stripes, with a yellow crescent and star in a blue canton."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera con franjas rojas y blancas, un cuadro azul, una media luna y una estrella?",
+        "options": {
+          "A": "Singapur",
+          "B": "Indonesia",
+          "C": "Malasia",
+          "D": "Filipinas"
+        },
+        "explanation": "La bandera de Malasia tiene franjas rojas y blancas, con una media luna y una estrella amarillas en un cuadro azul."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira com faixas vermelhas e brancas, um canto azul, uma lua crescente e uma estrela?",
+        "options": {
+          "A": "Singapura",
+          "B": "Indonésia",
+          "C": "Malásia",
+          "D": "Filipinas"
+        },
+        "explanation": "A bandeira da Malásia tem faixas vermelhas e brancas, com uma lua crescente e uma estrela amarelas em um canto azul."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo ak bann wouj ak blan, yon kwen ble, yon lalin kwasan ak yon zetwal?",
+        "options": {
+          "A": "Singapore",
+          "B": "Endonezi",
+          "C": "Malezi",
+          "D": "Filipin"
+        },
+        "explanation": "Drapo Malezi gen bann wouj ak blan, ansanm ak yon lalin kwasan ak yon zetwal jòn nan yon kwen ble."
+      },
+      "de": {
+        "question": "Welches Land hat eine Flagge mit roten und weißen Streifen, blauem Feld, Halbmond und Stern?",
+        "options": {
+          "A": "Singapur",
+          "B": "Indonesien",
+          "C": "Malaysia",
+          "D": "Philippinen"
+        },
+        "explanation": "Die Flagge Malaysias hat rote und weiße Streifen sowie einen gelben Halbmond und Stern auf blauem Feld."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا بخطوط حمراء وبيضاء وركن أزرق وهلال ونجمة؟",
+        "options": {
+          "A": "سنغافورة",
+          "B": "إندونيسيا",
+          "C": "ماليزيا",
+          "D": "الفلبين"
+        },
+        "explanation": "يحمل علم ماليزيا خطوطًا حمراء وبيضاء وهلالًا ونجمة صفراء داخل مساحة زرقاء."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗有红白条纹、蓝色旗角、新月和星星？",
+        "options": {
+          "A": "新加坡",
+          "B": "印度尼西亚",
+          "C": "马来西亚",
+          "D": "菲律宾"
+        },
+        "explanation": "马来西亚国旗有红白条纹，蓝色旗角内有黄色新月和星星。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-016",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/sg.png",
+    "imageAlt": "Drapeau de Singapour",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau rouge et blanc avec un croissant et cinq étoiles blanches ?",
+        "options": {
+          "A": "Malaisie",
+          "B": "Indonésie",
+          "C": "Brunei",
+          "D": "Singapour"
+        },
+        "explanation": "Le drapeau de Singapour est composé de deux bandes rouge et blanche, avec un croissant et cinq étoiles."
+      },
+      "en": {
+        "question": "Which country has a red and white flag with a crescent and five white stars?",
+        "options": {
+          "A": "Malaysia",
+          "B": "Indonesia",
+          "C": "Brunei",
+          "D": "Singapore"
+        },
+        "explanation": "Singapore's flag has two red and white bands, with a crescent and five stars."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera roja y blanca con una media luna y cinco estrellas blancas?",
+        "options": {
+          "A": "Malasia",
+          "B": "Indonesia",
+          "C": "Brunéi",
+          "D": "Singapur"
+        },
+        "explanation": "La bandera de Singapur tiene dos franjas rojas y blancas, con una media luna y cinco estrellas."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vermelha e branca com uma lua crescente e cinco estrelas brancas?",
+        "options": {
+          "A": "Malásia",
+          "B": "Indonésia",
+          "C": "Brunei",
+          "D": "Singapura"
+        },
+        "explanation": "A bandeira de Singapura tem duas faixas vermelha e branca, com uma lua crescente e cinco estrelas."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo wouj ak blan ak yon lalin kwasan ak senk zetwal blan?",
+        "options": {
+          "A": "Malezi",
+          "B": "Endonezi",
+          "C": "Brunei",
+          "D": "Singapore"
+        },
+        "explanation": "Drapo Singapore gen de bann wouj ak blan, ak yon lalin kwasan ak senk zetwal."
+      },
+      "de": {
+        "question": "Welches Land hat eine rot-weiße Flagge mit einem Halbmond und fünf weißen Sternen?",
+        "options": {
+          "A": "Malaysia",
+          "B": "Indonesien",
+          "C": "Brunei",
+          "D": "Singapur"
+        },
+        "explanation": "Die Flagge Singapurs besteht aus zwei roten und weißen Streifen sowie einem Halbmond und fünf Sternen."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أحمر وأبيض مع هلال وخمس نجوم بيضاء؟",
+        "options": {
+          "A": "ماليزيا",
+          "B": "إندونيسيا",
+          "C": "بروناي",
+          "D": "سنغافورة"
+        },
+        "explanation": "يتكون علم سنغافورة من شريطين أحمر وأبيض وهلال وخمس نجوم."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是红白两色，并带有新月和五颗白星？",
+        "options": {
+          "A": "马来西亚",
+          "B": "印度尼西亚",
+          "C": "文莱",
+          "D": "新加坡"
+        },
+        "explanation": "新加坡国旗由红白两条横纹、新月和五颗星组成。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-017",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/ph.png",
+    "imageAlt": "Drapeau des Philippines",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau avec un triangle blanc, un soleil doré et trois étoiles ?",
+        "options": {
+          "A": "Philippines",
+          "B": "Cuba",
+          "C": "Porto Rico",
+          "D": "Malaisie"
+        },
+        "explanation": "Le drapeau des Philippines comporte un triangle blanc avec un soleil doré et trois étoiles."
+      },
+      "en": {
+        "question": "Which country has a flag with a white triangle, a golden sun and three stars?",
+        "options": {
+          "A": "Philippines",
+          "B": "Cuba",
+          "C": "Puerto Rico",
+          "D": "Malaysia"
+        },
+        "explanation": "The Philippine flag has a white triangle with a golden sun and three stars."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera con un triángulo blanco, un sol dorado y tres estrellas?",
+        "options": {
+          "A": "Filipinas",
+          "B": "Cuba",
+          "C": "Puerto Rico",
+          "D": "Malasia"
+        },
+        "explanation": "La bandera de Filipinas tiene un triángulo blanco con un sol dorado y tres estrellas."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira com um triângulo branco, um sol dourado e três estrelas?",
+        "options": {
+          "A": "Filipinas",
+          "B": "Cuba",
+          "C": "Porto Rico",
+          "D": "Malásia"
+        },
+        "explanation": "A bandeira das Filipinas tem um triângulo branco com um sol dourado e três estrelas."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo ak yon triyang blan, yon solèy an lò ak twa zetwal?",
+        "options": {
+          "A": "Filipin",
+          "B": "Kiba",
+          "C": "Pòtoriko",
+          "D": "Malezi"
+        },
+        "explanation": "Drapo Filipin gen yon triyang blan ak yon solèy an lò ansanm ak twa zetwal."
+      },
+      "de": {
+        "question": "Welches Land hat eine Flagge mit weißem Dreieck, goldener Sonne und drei Sternen?",
+        "options": {
+          "A": "Philippinen",
+          "B": "Kuba",
+          "C": "Puerto Rico",
+          "D": "Malaysia"
+        },
+        "explanation": "Die philippinische Flagge hat ein weißes Dreieck mit einer goldenen Sonne und drei Sternen."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا بمثلث أبيض وشمس ذهبية وثلاث نجوم؟",
+        "options": {
+          "A": "الفلبين",
+          "B": "كوبا",
+          "C": "بورتوريكو",
+          "D": "ماليزيا"
+        },
+        "explanation": "يحتوي علم الفلبين على مثلث أبيض وشمس ذهبية وثلاث نجوم."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗有白色三角形、金色太阳和三颗星？",
+        "options": {
+          "A": "菲律宾",
+          "B": "古巴",
+          "C": "波多黎各",
+          "D": "马来西亚"
+        },
+        "explanation": "菲律宾国旗有一个白色三角形，里面有金色太阳和三颗星。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-018",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/bn.png",
+    "imageAlt": "Drapeau de Brunei",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau jaune traversé par deux bandes diagonales blanches et noires, avec un emblème rouge ?",
+        "options": {
+          "A": "Malaisie",
+          "B": "Brunei",
+          "C": "Singapour",
+          "D": "Indonésie"
+        },
+        "explanation": "Le drapeau de Brunei est jaune avec deux bandes diagonales et un emblème rouge au centre."
+      },
+      "en": {
+        "question": "Which country has a yellow flag crossed by diagonal white and black stripes, with a red emblem?",
+        "options": {
+          "A": "Malaysia",
+          "B": "Brunei",
+          "C": "Singapore",
+          "D": "Indonesia"
+        },
+        "explanation": "Brunei's flag is yellow with two diagonal stripes and a red emblem in the center."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera amarilla atravesada por franjas diagonales blancas y negras, con un emblema rojo?",
+        "options": {
+          "A": "Malasia",
+          "B": "Brunéi",
+          "C": "Singapur",
+          "D": "Indonesia"
+        },
+        "explanation": "La bandera de Brunéi es amarilla, con dos franjas diagonales y un emblema rojo en el centro."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira amarela atravessada por faixas diagonais brancas e pretas, com um emblema vermelho?",
+        "options": {
+          "A": "Malásia",
+          "B": "Brunei",
+          "C": "Singapura",
+          "D": "Indonésia"
+        },
+        "explanation": "A bandeira de Brunei é amarela, com duas faixas diagonais e um emblema vermelho no centro."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo jòn ak bann dyagonal blan ak nwa, ansanm ak yon anblèm wouj?",
+        "options": {
+          "A": "Malezi",
+          "B": "Brunei",
+          "C": "Singapore",
+          "D": "Endonezi"
+        },
+        "explanation": "Drapo Brunei jòn, li gen de bann dyagonal ak yon anblèm wouj nan mitan."
+      },
+      "de": {
+        "question": "Welches Land hat eine gelbe Flagge mit diagonalen weißen und schwarzen Streifen sowie einem roten Emblem?",
+        "options": {
+          "A": "Malaysia",
+          "B": "Brunei",
+          "C": "Singapur",
+          "D": "Indonesien"
+        },
+        "explanation": "Die Flagge Bruneis ist gelb und zeigt zwei diagonale Streifen sowie ein rotes Emblem in der Mitte."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا أصفر تتوسطه خطوط مائلة بيضاء وسوداء وشعار أحمر؟",
+        "options": {
+          "A": "ماليزيا",
+          "B": "بروناي",
+          "C": "سنغافورة",
+          "D": "إندونيسيا"
+        },
+        "explanation": "علم بروناي أصفر ويحمل شريطين مائلين وشعارًا أحمر في الوسط."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是黄色的，带有黑白斜纹和红色徽章？",
+        "options": {
+          "A": "马来西亚",
+          "B": "文莱",
+          "C": "新加坡",
+          "D": "印度尼西亚"
+        },
+        "explanation": "文莱国旗为黄色，有两条斜纹，中央有红色徽章。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-019",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/mn.png",
+    "imageAlt": "Drapeau de la Mongolie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau à trois bandes verticales rouge, bleu et rouge, avec un symbole jaune à gauche ?",
+        "options": {
+          "A": "Kazakhstan",
+          "B": "Népal",
+          "C": "Mongolie",
+          "D": "Bhoutan"
+        },
+        "explanation": "Le drapeau mongol comporte deux bandes rouges, une bande bleue au centre et le symbole Soyombo à gauche."
+      },
+      "en": {
+        "question": "Which country has a flag with vertical red, blue and red stripes and a yellow symbol on the left?",
+        "options": {
+          "A": "Kazakhstan",
+          "B": "Nepal",
+          "C": "Mongolia",
+          "D": "Bhutan"
+        },
+        "explanation": "Mongolia's flag has two red stripes, a blue center stripe and the Soyombo symbol on the left."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera con franjas verticales rojas, azules y rojas, y un símbolo amarillo a la izquierda?",
+        "options": {
+          "A": "Kazajistán",
+          "B": "Nepal",
+          "C": "Mongolia",
+          "D": "Bután"
+        },
+        "explanation": "La bandera de Mongolia tiene dos franjas rojas, una azul en el centro y el símbolo Soyombo a la izquierda."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira com faixas verticais vermelhas, azuis e vermelhas, e um símbolo amarelo à esquerda?",
+        "options": {
+          "A": "Cazaquistão",
+          "B": "Nepal",
+          "C": "Mongólia",
+          "D": "Butão"
+        },
+        "explanation": "A bandeira da Mongólia tem duas faixas vermelhas, uma azul no centro e o símbolo Soyombo à esquerda."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen bann vètikal wouj, ble ak wouj, ak yon senbòl jòn sou bò goch?",
+        "options": {
+          "A": "Kazakhstan",
+          "B": "Nepal",
+          "C": "Mongoli",
+          "D": "Boutan"
+        },
+        "explanation": "Drapo Mongoli gen de bann wouj, yon bann ble nan mitan ak senbòl Soyombo sou bò goch."
+      },
+      "de": {
+        "question": "Welches Land hat senkrechte rote, blaue und rote Streifen sowie ein gelbes Symbol links?",
+        "options": {
+          "A": "Kasachstan",
+          "B": "Nepal",
+          "C": "Mongolei",
+          "D": "Bhutan"
+        },
+        "explanation": "Die mongolische Flagge hat zwei rote Streifen, einen blauen Mittelstreifen und links das Soyombo-Symbol."
+      },
+      "ar": {
+        "question": "أي دولة تملك علمًا بأشرطة عمودية حمراء وزرقاء وحمراء ورمز أصفر على اليسار؟",
+        "options": {
+          "A": "كازاخستان",
+          "B": "نيبال",
+          "C": "منغوليا",
+          "D": "بوتان"
+        },
+        "explanation": "يتكون علم منغوليا من شريطين أحمرين وشريط أزرق في الوسط ورمز سويمبو على اليسار."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗有红、蓝、红三条竖纹，左侧还有黄色标志？",
+        "options": {
+          "A": "哈萨克斯坦",
+          "B": "尼泊尔",
+          "C": "蒙古",
+          "D": "不丹"
+        },
+        "explanation": "蒙古国旗有两条红色竖纹、一条蓝色中间竖纹，左侧是索永布标志。"
+      }
+    }
+  },
+  {
+    "id": "FLA-004-020",
+    "categoryId": "flags",
+    "seriesId": "FLA-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/mv.png",
+    "imageAlt": "Drapeau des Maldives",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un croissant blanc dans un rectangle vert entouré de rouge ?",
+        "options": {
+          "A": "Pakistan",
+          "B": "Bangladesh",
+          "C": "Malaisie",
+          "D": "Maldives"
+        },
+        "explanation": "Le drapeau des Maldives présente un rectangle vert avec un croissant blanc, entouré d'un cadre rouge."
+      },
+      "en": {
+        "question": "Which country has a white crescent inside a green rectangle surrounded by red?",
+        "options": {
+          "A": "Pakistan",
+          "B": "Bangladesh",
+          "C": "Malaysia",
+          "D": "Maldives"
+        },
+        "explanation": "The Maldives flag has a green rectangle with a white crescent, surrounded by a red border."
+      },
+      "es": {
+        "question": "¿Qué país tiene una media luna blanca dentro de un rectángulo verde rodeado de rojo?",
+        "options": {
+          "A": "Pakistán",
+          "B": "Bangladés",
+          "C": "Malasia",
+          "D": "Maldivas"
+        },
+        "explanation": "La bandera de Maldivas tiene un rectángulo verde con una media luna blanca, rodeado por un borde rojo."
+      },
+      "pt": {
+        "question": "Qual país tem uma lua crescente branca dentro de um retângulo verde cercado de vermelho?",
+        "options": {
+          "A": "Paquistão",
+          "B": "Bangladesh",
+          "C": "Malásia",
+          "D": "Maldivas"
+        },
+        "explanation": "A bandeira das Maldivas tem um retângulo verde com uma lua crescente branca, cercado por uma borda vermelha."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon lalin kwasan blan nan yon rektang vèt ki gen wouj toutotou li?",
+        "options": {
+          "A": "Pakistan",
+          "B": "Bangladèch",
+          "C": "Malezi",
+          "D": "Maldiv"
+        },
+        "explanation": "Drapo Maldiv gen yon rektang vèt ak yon lalin kwasan blan, ak yon bòdi wouj toutotou."
+      },
+      "de": {
+        "question": "Welches Land hat einen weißen Halbmond in einem grünen Rechteck, das von Rot umgeben ist?",
+        "options": {
+          "A": "Pakistan",
+          "B": "Bangladesch",
+          "C": "Malaysia",
+          "D": "Malediven"
+        },
+        "explanation": "Die Flagge der Malediven zeigt ein grünes Rechteck mit einem weißen Halbmond, umgeben von einem roten Rand."
+      },
+      "ar": {
+        "question": "أي دولة تملك هلالًا أبيض داخل مستطيل أخضر محاط باللون الأحمر؟",
+        "options": {
+          "A": "باكستان",
+          "B": "بنغلاديش",
+          "C": "ماليزيا",
+          "D": "جزر المالديف"
+        },
+        "explanation": "يحتوي علم جزر المالديف على مستطيل أخضر بداخله هلال أبيض ويحيط به إطار أحمر."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗在绿色长方形内有一个白色新月，外面环绕红色？",
+        "options": {
+          "A": "巴基斯坦",
+          "B": "孟加拉国",
+          "C": "马来西亚",
+          "D": "马尔代夫"
+        },
+        "explanation": "马尔代夫国旗有一个绿色长方形，里面是白色新月，外面有红色边框。"
+      }
+    }
+  }
+]

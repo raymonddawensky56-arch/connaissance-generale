@@ -1,0 +1,1806 @@
+{
+  "categoryId": "flags",
+  "seriesId": "FLA-005",
+  "questions": [
+    {
+      "id": "FLA-005-001",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/bz.png",
+      "imageAlt": "Drapeau du Belize",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Belize",
+            "B": "Guatemala",
+            "C": "Honduras",
+            "D": "Nicaragua"
+          },
+          "explanation": "Ce drapeau est celui du Belize."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Belize",
+            "B": "Guatemala",
+            "C": "Honduras",
+            "D": "Nicaragua"
+          },
+          "explanation": "This is the flag of Belize."
+        },
+        "es": {
+          "question": "¿Qué país representa esta bandera?",
+          "options": {
+            "A": "Belice",
+            "B": "Guatemala",
+            "C": "Honduras",
+            "D": "Nicaragua"
+          },
+          "explanation": "Esta es la bandera de Belice."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "Belize",
+            "B": "Guatemala",
+            "C": "Honduras",
+            "D": "Nicarágua"
+          },
+          "explanation": "Esta é a bandeira de Belize."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Beliz",
+            "B": "Gwatemala",
+            "C": "Ondiras",
+            "D": "Nikaragwa"
+          },
+          "explanation": "Sa a se drapo Beliz."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "Belize",
+            "B": "Guatemala",
+            "C": "Honduras",
+            "D": "Nicaragua"
+          },
+          "explanation": "Dies ist die Flagge von Belize."
+        },
+        "ar": {
+          "question": "أي دولة يمثلها هذا العلم؟",
+          "options": {
+            "A": "بليز",
+            "B": "غواتيمالا",
+            "C": "هندوراس",
+            "D": "نيكاراغوا"
+          },
+          "explanation": "هذا علم بليز."
+        },
+        "zh-CN": {
+          "question": "这面旗帜代表哪个国家？",
+          "options": {
+            "A": "伯利兹",
+            "B": "危地马拉",
+            "C": "洪都拉斯",
+            "D": "尼加拉瓜"
+          },
+          "explanation": "这是伯利兹的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-002",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/cr.png",
+      "imageAlt": "Drapeau du Costa Rica",
+      "translations": {
+        "fr": {
+          "question": "À quel pays appartient ce drapeau ?",
+          "options": {
+            "A": "Panama",
+            "B": "Costa Rica",
+            "C": "Nicaragua",
+            "D": "Salvador"
+          },
+          "explanation": "Ce drapeau appartient au Costa Rica."
+        },
+        "en": {
+          "question": "Which country does this flag belong to?",
+          "options": {
+            "A": "Panama",
+            "B": "Costa Rica",
+            "C": "Nicaragua",
+            "D": "El Salvador"
+          },
+          "explanation": "This flag belongs to Costa Rica."
+        },
+        "es": {
+          "question": "¿A qué país pertenece esta bandera?",
+          "options": {
+            "A": "Panamá",
+            "B": "Costa Rica",
+            "C": "Nicaragua",
+            "D": "El Salvador"
+          },
+          "explanation": "Esta bandera pertenece a Costa Rica."
+        },
+        "pt": {
+          "question": "A que país pertence esta bandeira?",
+          "options": {
+            "A": "Panamá",
+            "B": "Costa Rica",
+            "C": "Nicarágua",
+            "D": "El Salvador"
+          },
+          "explanation": "Esta bandeira pertence à Costa Rica."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Panama",
+            "B": "Kosta Rika",
+            "C": "Nikaragwa",
+            "D": "Salvadò"
+          },
+          "explanation": "Drapo sa a se drapo Kosta Rika."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Panama",
+            "B": "Costa Rica",
+            "C": "Nicaragua",
+            "D": "El Salvador"
+          },
+          "explanation": "Diese Flagge gehört zu Costa Rica."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "بنما",
+            "B": "كوستاريكا",
+            "C": "نيكاراغوا",
+            "D": "السلفادور"
+          },
+          "explanation": "هذا علم كوستاريكا."
+        },
+        "zh-CN": {
+          "question": "这面旗帜属于哪个国家？",
+          "options": {
+            "A": "巴拿马",
+            "B": "哥斯达黎加",
+            "C": "尼加拉瓜",
+            "D": "萨尔瓦多"
+          },
+          "explanation": "这是哥斯达黎加的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-003",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/sv.png",
+      "imageAlt": "Drapeau du Salvador",
+      "translations": {
+        "fr": {
+          "question": "Reconnais-tu le pays de ce drapeau ?",
+          "options": {
+            "A": "Honduras",
+            "B": "Guatemala",
+            "C": "Salvador",
+            "D": "Belize"
+          },
+          "explanation": "Il s'agit du drapeau du Salvador."
+        },
+        "en": {
+          "question": "Can you identify the country of this flag?",
+          "options": {
+            "A": "Honduras",
+            "B": "Guatemala",
+            "C": "El Salvador",
+            "D": "Belize"
+          },
+          "explanation": "This is the flag of El Salvador."
+        },
+        "es": {
+          "question": "¿Puedes identificar el país de esta bandera?",
+          "options": {
+            "A": "Honduras",
+            "B": "Guatemala",
+            "C": "El Salvador",
+            "D": "Belice"
+          },
+          "explanation": "Esta es la bandera de El Salvador."
+        },
+        "pt": {
+          "question": "Consegue identificar o país desta bandeira?",
+          "options": {
+            "A": "Honduras",
+            "B": "Guatemala",
+            "C": "El Salvador",
+            "D": "Belize"
+          },
+          "explanation": "Esta é a bandeira de El Salvador."
+        },
+        "ht": {
+          "question": "Èske ou ka idantifye peyi drapo sa a?",
+          "options": {
+            "A": "Ondiras",
+            "B": "Gwatemala",
+            "C": "Salvadò",
+            "D": "Beliz"
+          },
+          "explanation": "Sa a se drapo Salvadò."
+        },
+        "de": {
+          "question": "Kannst du das Land dieser Flagge erkennen?",
+          "options": {
+            "A": "Honduras",
+            "B": "Guatemala",
+            "C": "El Salvador",
+            "D": "Belize"
+          },
+          "explanation": "Dies ist die Flagge von El Salvador."
+        },
+        "ar": {
+          "question": "هل تستطيع تحديد الدولة صاحبة هذا العلم؟",
+          "options": {
+            "A": "هندوراس",
+            "B": "غواتيمالا",
+            "C": "السلفادور",
+            "D": "بليز"
+          },
+          "explanation": "هذا علم السلفادور."
+        },
+        "zh-CN": {
+          "question": "你能认出这面旗帜所属的国家吗？",
+          "options": {
+            "A": "洪都拉斯",
+            "B": "危地马拉",
+            "C": "萨尔瓦多",
+            "D": "伯利兹"
+          },
+          "explanation": "这是萨尔瓦多的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-004",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/gt.png",
+      "imageAlt": "Drapeau du Guatemala",
+      "translations": {
+        "fr": {
+          "question": "Quel est le pays de ce drapeau ?",
+          "options": {
+            "A": "Belize",
+            "B": "Salvador",
+            "C": "Costa Rica",
+            "D": "Guatemala"
+          },
+          "explanation": "Ce drapeau est celui du Guatemala."
+        },
+        "en": {
+          "question": "Which country has this flag?",
+          "options": {
+            "A": "Belize",
+            "B": "El Salvador",
+            "C": "Costa Rica",
+            "D": "Guatemala"
+          },
+          "explanation": "This is the flag of Guatemala."
+        },
+        "es": {
+          "question": "¿De qué país es esta bandera?",
+          "options": {
+            "A": "Belice",
+            "B": "El Salvador",
+            "C": "Costa Rica",
+            "D": "Guatemala"
+          },
+          "explanation": "Esta es la bandera de Guatemala."
+        },
+        "pt": {
+          "question": "De que país é esta bandeira?",
+          "options": {
+            "A": "Belize",
+            "B": "El Salvador",
+            "C": "Costa Rica",
+            "D": "Guatemala"
+          },
+          "explanation": "Esta é a bandeira da Guatemala."
+        },
+        "ht": {
+          "question": "Drapo sa a se drapo ki peyi?",
+          "options": {
+            "A": "Beliz",
+            "B": "Salvadò",
+            "C": "Kosta Rika",
+            "D": "Gwatemala"
+          },
+          "explanation": "Sa a se drapo Gwatemala."
+        },
+        "de": {
+          "question": "Von welchem Land ist diese Flagge?",
+          "options": {
+            "A": "Belize",
+            "B": "El Salvador",
+            "C": "Costa Rica",
+            "D": "Guatemala"
+          },
+          "explanation": "Dies ist die Flagge von Guatemala."
+        },
+        "ar": {
+          "question": "ما الدولة التي ينتمي إليها هذا العلم؟",
+          "options": {
+            "A": "بليز",
+            "B": "السلفادور",
+            "C": "كوستاريكا",
+            "D": "غواتيمالا"
+          },
+          "explanation": "هذا علم غواتيمالا."
+        },
+        "zh-CN": {
+          "question": "这面旗帜属于哪个国家？",
+          "options": {
+            "A": "伯利兹",
+            "B": "萨尔瓦多",
+            "C": "哥斯达黎加",
+            "D": "危地马拉"
+          },
+          "explanation": "这是危地马拉的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-005",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/hn.png",
+      "imageAlt": "Drapeau du Honduras",
+      "translations": {
+        "fr": {
+          "question": "À quel pays correspond ce drapeau ?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicaragua",
+            "C": "Panama",
+            "D": "Belize"
+          },
+          "explanation": "Ce drapeau correspond au Honduras."
+        },
+        "en": {
+          "question": "Which country does this flag represent?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicaragua",
+            "C": "Panama",
+            "D": "Belize"
+          },
+          "explanation": "This flag represents Honduras."
+        },
+        "es": {
+          "question": "¿Qué país representa esta bandera?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicaragua",
+            "C": "Panamá",
+            "D": "Belice"
+          },
+          "explanation": "Esta bandera representa a Honduras."
+        },
+        "pt": {
+          "question": "Que país esta bandeira representa?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicarágua",
+            "C": "Panamá",
+            "D": "Belize"
+          },
+          "explanation": "Esta bandeira representa Honduras."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Ondiras",
+            "B": "Nikaragwa",
+            "C": "Panama",
+            "D": "Beliz"
+          },
+          "explanation": "Drapo sa a reprezante Ondiras."
+        },
+        "de": {
+          "question": "Welches Land stellt diese Flagge dar?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicaragua",
+            "C": "Panama",
+            "D": "Belize"
+          },
+          "explanation": "Diese Flagge stellt Honduras dar."
+        },
+        "ar": {
+          "question": "أي دولة يمثلها هذا العلم؟",
+          "options": {
+            "A": "هندوراس",
+            "B": "نيكاراغوا",
+            "C": "بنما",
+            "D": "بليز"
+          },
+          "explanation": "هذا علم هندوراس."
+        },
+        "zh-CN": {
+          "question": "这面旗帜代表哪个国家？",
+          "options": {
+            "A": "洪都拉斯",
+            "B": "尼加拉瓜",
+            "C": "巴拿马",
+            "D": "伯利兹"
+          },
+          "explanation": "这是洪都拉斯的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-006",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/ni.png",
+      "imageAlt": "Drapeau du Nicaragua",
+      "translations": {
+        "fr": {
+          "question": "Quel pays possède ce drapeau ?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicaragua",
+            "C": "Guatemala",
+            "D": "Panama"
+          },
+          "explanation": "C'est le drapeau du Nicaragua."
+        },
+        "en": {
+          "question": "Which country owns this flag?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicaragua",
+            "C": "Guatemala",
+            "D": "Panama"
+          },
+          "explanation": "This is the flag of Nicaragua."
+        },
+        "es": {
+          "question": "¿Qué país tiene esta bandera?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicaragua",
+            "C": "Guatemala",
+            "D": "Panamá"
+          },
+          "explanation": "Esta es la bandera de Nicaragua."
+        },
+        "pt": {
+          "question": "Que país tem esta bandeira?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicarágua",
+            "C": "Guatemala",
+            "D": "Panamá"
+          },
+          "explanation": "Esta é a bandeira da Nicarágua."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Ondiras",
+            "B": "Nikaragwa",
+            "C": "Gwatemala",
+            "D": "Panama"
+          },
+          "explanation": "Sa a se drapo Nikaragwa."
+        },
+        "de": {
+          "question": "Welches Land besitzt diese Flagge?",
+          "options": {
+            "A": "Honduras",
+            "B": "Nicaragua",
+            "C": "Guatemala",
+            "D": "Panama"
+          },
+          "explanation": "Dies ist die Flagge von Nicaragua."
+        },
+        "ar": {
+          "question": "أي دولة تملك هذا العلم؟",
+          "options": {
+            "A": "هندوراس",
+            "B": "نيكاراغوا",
+            "C": "غواتيمالا",
+            "D": "بنما"
+          },
+          "explanation": "هذا علم نيكاراغوا."
+        },
+        "zh-CN": {
+          "question": "哪个国家拥有这面旗帜？",
+          "options": {
+            "A": "洪都拉斯",
+            "B": "尼加拉瓜",
+            "C": "危地马拉",
+            "D": "巴拿马"
+          },
+          "explanation": "这是尼加拉瓜的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-007",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/pa.png",
+      "imageAlt": "Drapeau du Panama",
+      "translations": {
+        "fr": {
+          "question": "De quel pays vient ce drapeau ?",
+          "options": {
+            "A": "Costa Rica",
+            "B": "Nicaragua",
+            "C": "Panama",
+            "D": "Belize"
+          },
+          "explanation": "Ce drapeau est celui du Panama."
+        },
+        "en": {
+          "question": "Which country does this flag come from?",
+          "options": {
+            "A": "Costa Rica",
+            "B": "Nicaragua",
+            "C": "Panama",
+            "D": "Belize"
+          },
+          "explanation": "This is the flag of Panama."
+        },
+        "es": {
+          "question": "¿De qué país es esta bandera?",
+          "options": {
+            "A": "Costa Rica",
+            "B": "Nicaragua",
+            "C": "Panamá",
+            "D": "Belice"
+          },
+          "explanation": "Esta es la bandera de Panamá."
+        },
+        "pt": {
+          "question": "De que país vem esta bandeira?",
+          "options": {
+            "A": "Costa Rica",
+            "B": "Nicarágua",
+            "C": "Panamá",
+            "D": "Belize"
+          },
+          "explanation": "Esta é a bandeira do Panamá."
+        },
+        "ht": {
+          "question": "Drapo sa a soti nan ki peyi?",
+          "options": {
+            "A": "Kosta Rika",
+            "B": "Nikaragwa",
+            "C": "Panama",
+            "D": "Beliz"
+          },
+          "explanation": "Sa a se drapo Panama."
+        },
+        "de": {
+          "question": "Aus welchem Land stammt diese Flagge?",
+          "options": {
+            "A": "Costa Rica",
+            "B": "Nicaragua",
+            "C": "Panama",
+            "D": "Belize"
+          },
+          "explanation": "Dies ist die Flagge von Panama."
+        },
+        "ar": {
+          "question": "من أي دولة يأتي هذا العلم؟",
+          "options": {
+            "A": "كوستاريكا",
+            "B": "نيكاراغوا",
+            "C": "بنما",
+            "D": "بليز"
+          },
+          "explanation": "هذا علم بنما."
+        },
+        "zh-CN": {
+          "question": "这面旗帜来自哪个国家？",
+          "options": {
+            "A": "哥斯达黎加",
+            "B": "尼加拉瓜",
+            "C": "巴拿马",
+            "D": "伯利兹"
+          },
+          "explanation": "这是巴拿马的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-008",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/ag.png",
+      "imageAlt": "Drapeau d'Antigua-et-Barbuda",
+      "translations": {
+        "fr": {
+          "question": "Quel pays des Caraïbes est représenté ?",
+          "options": {
+            "A": "Barbade",
+            "B": "Grenade",
+            "C": "Dominique",
+            "D": "Antigua-et-Barbuda"
+          },
+          "explanation": "Ce drapeau est celui d'Antigua-et-Barbuda."
+        },
+        "en": {
+          "question": "Which Caribbean country is represented?",
+          "options": {
+            "A": "Barbados",
+            "B": "Grenada",
+            "C": "Dominica",
+            "D": "Antigua and Barbuda"
+          },
+          "explanation": "This is the flag of Antigua and Barbuda."
+        },
+        "es": {
+          "question": "¿Qué país caribeño está representado?",
+          "options": {
+            "A": "Barbados",
+            "B": "Granada",
+            "C": "Dominica",
+            "D": "Antigua y Barbuda"
+          },
+          "explanation": "Esta es la bandera de Antigua y Barbuda."
+        },
+        "pt": {
+          "question": "Que país caribenho está representado?",
+          "options": {
+            "A": "Barbados",
+            "B": "Granada",
+            "C": "Dominica",
+            "D": "Antígua e Barbuda"
+          },
+          "explanation": "Esta é a bandeira de Antígua e Barbuda."
+        },
+        "ht": {
+          "question": "Ki peyi nan Karayib la ki reprezante?",
+          "options": {
+            "A": "Barbad",
+            "B": "Grenad",
+            "C": "Dominik",
+            "D": "Antigwa ak Babouda"
+          },
+          "explanation": "Sa a se drapo Antigwa ak Babouda."
+        },
+        "de": {
+          "question": "Welches karibische Land ist dargestellt?",
+          "options": {
+            "A": "Barbados",
+            "B": "Grenada",
+            "C": "Dominica",
+            "D": "Antigua und Barbuda"
+          },
+          "explanation": "Dies ist die Flagge von Antigua und Barbuda."
+        },
+        "ar": {
+          "question": "أي دولة كاريبية يمثلها هذا العلم؟",
+          "options": {
+            "A": "بربادوس",
+            "B": "غرينادا",
+            "C": "دومينيكا",
+            "D": "أنتيغوا وباربودا"
+          },
+          "explanation": "هذا علم أنتيغوا وباربودا."
+        },
+        "zh-CN": {
+          "question": "这面旗帜代表哪个加勒比国家？",
+          "options": {
+            "A": "巴巴多斯",
+            "B": "格林纳达",
+            "C": "多米尼克",
+            "D": "安提瓜和巴布达"
+          },
+          "explanation": "这是安提瓜和巴布达的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-009",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/bs.png",
+      "imageAlt": "Drapeau des Bahamas",
+      "translations": {
+        "fr": {
+          "question": "À quel pays appartient ce drapeau ?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbade",
+            "C": "Cuba",
+            "D": "Jamaïque"
+          },
+          "explanation": "C'est le drapeau des Bahamas."
+        },
+        "en": {
+          "question": "Which country does this flag belong to?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbados",
+            "C": "Cuba",
+            "D": "Jamaica"
+          },
+          "explanation": "This is the flag of the Bahamas."
+        },
+        "es": {
+          "question": "¿A qué país pertenece esta bandera?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbados",
+            "C": "Cuba",
+            "D": "Jamaica"
+          },
+          "explanation": "Esta es la bandera de Bahamas."
+        },
+        "pt": {
+          "question": "A que país pertence esta bandeira?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbados",
+            "C": "Cuba",
+            "D": "Jamaica"
+          },
+          "explanation": "Esta é a bandeira das Bahamas."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbad",
+            "C": "Kiba",
+            "D": "Jamayik"
+          },
+          "explanation": "Sa a se drapo Bahamas."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbados",
+            "C": "Kuba",
+            "D": "Jamaika"
+          },
+          "explanation": "Dies ist die Flagge der Bahamas."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "جزر البهاما",
+            "B": "بربادوس",
+            "C": "كوبا",
+            "D": "جامايكا"
+          },
+          "explanation": "هذا علم جزر البهاما."
+        },
+        "zh-CN": {
+          "question": "这面旗帜属于哪个国家？",
+          "options": {
+            "A": "巴哈马",
+            "B": "巴巴多斯",
+            "C": "古巴",
+            "D": "牙买加"
+          },
+          "explanation": "这是巴哈马的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-010",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/bb.png",
+      "imageAlt": "Drapeau de la Barbade",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbade",
+            "C": "Grenade",
+            "D": "Sainte-Lucie"
+          },
+          "explanation": "Ce drapeau est celui de la Barbade."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbados",
+            "C": "Grenada",
+            "D": "Saint Lucia"
+          },
+          "explanation": "This is the flag of Barbados."
+        },
+        "es": {
+          "question": "¿Qué país representa esta bandera?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbados",
+            "C": "Granada",
+            "D": "Santa Lucía"
+          },
+          "explanation": "Esta es la bandera de Barbados."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbados",
+            "C": "Granada",
+            "D": "Santa Lúcia"
+          },
+          "explanation": "Esta é a bandeira de Barbados."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbad",
+            "C": "Grenad",
+            "D": "Sent Lisi"
+          },
+          "explanation": "Sa a se drapo Barbad."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "Bahamas",
+            "B": "Barbados",
+            "C": "Grenada",
+            "D": "St. Lucia"
+          },
+          "explanation": "Dies ist die Flagge von Barbados."
+        },
+        "ar": {
+          "question": "أي دولة يمثلها هذا العلم؟",
+          "options": {
+            "A": "جزر البهاما",
+            "B": "بربادوس",
+            "C": "غرينادا",
+            "D": "سانت لوسيا"
+          },
+          "explanation": "هذا علم بربادوس."
+        },
+        "zh-CN": {
+          "question": "这面旗帜代表哪个国家？",
+          "options": {
+            "A": "巴哈马",
+            "B": "巴巴多斯",
+            "C": "格林纳达",
+            "D": "圣卢西亚"
+          },
+          "explanation": "这是巴巴多斯的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-011",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/cu.png",
+      "imageAlt": "Drapeau de Cuba",
+      "translations": {
+        "fr": {
+          "question": "Quel pays des Caraïbes possède ce drapeau ?",
+          "options": {
+            "A": "Haïti",
+            "B": "Jamaïque",
+            "C": "Cuba",
+            "D": "République dominicaine"
+          },
+          "explanation": "Ce drapeau appartient à Cuba."
+        },
+        "en": {
+          "question": "Which Caribbean country has this flag?",
+          "options": {
+            "A": "Haiti",
+            "B": "Jamaica",
+            "C": "Cuba",
+            "D": "Dominican Republic"
+          },
+          "explanation": "This flag belongs to Cuba."
+        },
+        "es": {
+          "question": "¿Qué país del Caribe tiene esta bandera?",
+          "options": {
+            "A": "Haití",
+            "B": "Jamaica",
+            "C": "Cuba",
+            "D": "República Dominicana"
+          },
+          "explanation": "Esta bandera pertenece a Cuba."
+        },
+        "pt": {
+          "question": "Que país caribenho tem esta bandeira?",
+          "options": {
+            "A": "Haiti",
+            "B": "Jamaica",
+            "C": "Cuba",
+            "D": "República Dominicana"
+          },
+          "explanation": "Esta bandeira pertence a Cuba."
+        },
+        "ht": {
+          "question": "Ki peyi nan Karayib la ki gen drapo sa a?",
+          "options": {
+            "A": "Ayiti",
+            "B": "Jamayik",
+            "C": "Kiba",
+            "D": "Repiblik Dominikèn"
+          },
+          "explanation": "Drapo sa a se drapo Kiba."
+        },
+        "de": {
+          "question": "Welches karibische Land hat diese Flagge?",
+          "options": {
+            "A": "Haiti",
+            "B": "Jamaika",
+            "C": "Kuba",
+            "D": "Dominikanische Republik"
+          },
+          "explanation": "Diese Flagge gehört zu Kuba."
+        },
+        "ar": {
+          "question": "أي دولة كاريبية تملك هذا العلم؟",
+          "options": {
+            "A": "هايتي",
+            "B": "جامايكا",
+            "C": "كوبا",
+            "D": "جمهورية الدومينيكان"
+          },
+          "explanation": "هذا علم كوبا."
+        },
+        "zh-CN": {
+          "question": "哪个加勒比国家拥有这面旗帜？",
+          "options": {
+            "A": "海地",
+            "B": "牙买加",
+            "C": "古巴",
+            "D": "多米尼加共和国"
+          },
+          "explanation": "这是古巴的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-012",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/dm.png",
+      "imageAlt": "Drapeau de la Dominique",
+      "translations": {
+        "fr": {
+          "question": "Reconnais-tu ce pays des Caraïbes ?",
+          "options": {
+            "A": "Grenade",
+            "B": "Sainte-Lucie",
+            "C": "Antigua-et-Barbuda",
+            "D": "Dominique"
+          },
+          "explanation": "Ce drapeau est celui de la Dominique."
+        },
+        "en": {
+          "question": "Can you identify this Caribbean country?",
+          "options": {
+            "A": "Grenada",
+            "B": "Saint Lucia",
+            "C": "Antigua and Barbuda",
+            "D": "Dominica"
+          },
+          "explanation": "This is the flag of Dominica."
+        },
+        "es": {
+          "question": "¿Puedes identificar este país del Caribe?",
+          "options": {
+            "A": "Granada",
+            "B": "Santa Lucía",
+            "C": "Antigua y Barbuda",
+            "D": "Dominica"
+          },
+          "explanation": "Esta es la bandera de Dominica."
+        },
+        "pt": {
+          "question": "Consegue identificar este país caribenho?",
+          "options": {
+            "A": "Granada",
+            "B": "Santa Lúcia",
+            "C": "Antígua e Barbuda",
+            "D": "Dominica"
+          },
+          "explanation": "Esta é a bandeira da Dominica."
+        },
+        "ht": {
+          "question": "Èske ou ka idantifye peyi Karayib sa a?",
+          "options": {
+            "A": "Grenad",
+            "B": "Sent Lisi",
+            "C": "Antigwa ak Babouda",
+            "D": "Dominik"
+          },
+          "explanation": "Sa a se drapo Dominik."
+        },
+        "de": {
+          "question": "Kannst du dieses karibische Land erkennen?",
+          "options": {
+            "A": "Grenada",
+            "B": "St. Lucia",
+            "C": "Antigua und Barbuda",
+            "D": "Dominica"
+          },
+          "explanation": "Dies ist die Flagge von Dominica."
+        },
+        "ar": {
+          "question": "هل تستطيع التعرف على هذه الدولة الكاريبية؟",
+          "options": {
+            "A": "غرينادا",
+            "B": "سانت لوسيا",
+            "C": "أنتيغوا وباربودا",
+            "D": "دومينيكا"
+          },
+          "explanation": "هذا علم دومينيكا."
+        },
+        "zh-CN": {
+          "question": "你能认出这个加勒比国家吗？",
+          "options": {
+            "A": "格林纳达",
+            "B": "圣卢西亚",
+            "C": "安提瓜和巴布达",
+            "D": "多米尼克"
+          },
+          "explanation": "这是多米尼克的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-013",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/do.png",
+      "imageAlt": "Drapeau de la République dominicaine",
+      "translations": {
+        "fr": {
+          "question": "À quel pays correspond ce drapeau ?",
+          "options": {
+            "A": "République dominicaine",
+            "B": "Haïti",
+            "C": "Cuba",
+            "D": "Jamaïque"
+          },
+          "explanation": "Il s'agit du drapeau de la République dominicaine."
+        },
+        "en": {
+          "question": "Which country does this flag represent?",
+          "options": {
+            "A": "Dominican Republic",
+            "B": "Haiti",
+            "C": "Cuba",
+            "D": "Jamaica"
+          },
+          "explanation": "This is the flag of the Dominican Republic."
+        },
+        "es": {
+          "question": "¿Qué país representa esta bandera?",
+          "options": {
+            "A": "República Dominicana",
+            "B": "Haití",
+            "C": "Cuba",
+            "D": "Jamaica"
+          },
+          "explanation": "Esta es la bandera de la República Dominicana."
+        },
+        "pt": {
+          "question": "Que país esta bandeira representa?",
+          "options": {
+            "A": "República Dominicana",
+            "B": "Haiti",
+            "C": "Cuba",
+            "D": "Jamaica"
+          },
+          "explanation": "Esta é a bandeira da República Dominicana."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Repiblik Dominikèn",
+            "B": "Ayiti",
+            "C": "Kiba",
+            "D": "Jamayik"
+          },
+          "explanation": "Sa a se drapo Repiblik Dominikèn."
+        },
+        "de": {
+          "question": "Welches Land stellt diese Flagge dar?",
+          "options": {
+            "A": "Dominikanische Republik",
+            "B": "Haiti",
+            "C": "Kuba",
+            "D": "Jamaika"
+          },
+          "explanation": "Dies ist die Flagge der Dominikanischen Republik."
+        },
+        "ar": {
+          "question": "أي دولة يمثلها هذا العلم؟",
+          "options": {
+            "A": "جمهورية الدومينيكان",
+            "B": "هايتي",
+            "C": "كوبا",
+            "D": "جامايكا"
+          },
+          "explanation": "هذا علم جمهورية الدومينيكان."
+        },
+        "zh-CN": {
+          "question": "这面旗帜代表哪个国家？",
+          "options": {
+            "A": "多米尼加共和国",
+            "B": "海地",
+            "C": "古巴",
+            "D": "牙买加"
+          },
+          "explanation": "这是多米尼加共和国的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-014",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/gd.png",
+      "imageAlt": "Drapeau de la Grenade",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Dominique",
+            "B": "Grenade",
+            "C": "Barbade",
+            "D": "Bahamas"
+          },
+          "explanation": "Ce drapeau est celui de la Grenade."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Dominica",
+            "B": "Grenada",
+            "C": "Barbados",
+            "D": "Bahamas"
+          },
+          "explanation": "This is the flag of Grenada."
+        },
+        "es": {
+          "question": "¿Qué país representa esta bandera?",
+          "options": {
+            "A": "Dominica",
+            "B": "Granada",
+            "C": "Barbados",
+            "D": "Bahamas"
+          },
+          "explanation": "Esta es la bandera de Granada."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "Dominica",
+            "B": "Granada",
+            "C": "Barbados",
+            "D": "Bahamas"
+          },
+          "explanation": "Esta é a bandeira de Granada."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Dominik",
+            "B": "Grenad",
+            "C": "Barbad",
+            "D": "Bahamas"
+          },
+          "explanation": "Sa a se drapo Grenad."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "Dominica",
+            "B": "Grenada",
+            "C": "Barbados",
+            "D": "Bahamas"
+          },
+          "explanation": "Dies ist die Flagge von Grenada."
+        },
+        "ar": {
+          "question": "أي دولة يمثلها هذا العلم؟",
+          "options": {
+            "A": "دومينيكا",
+            "B": "غرينادا",
+            "C": "بربادوس",
+            "D": "جزر البهاما"
+          },
+          "explanation": "هذا علم غرينادا."
+        },
+        "zh-CN": {
+          "question": "这面旗帜代表哪个国家？",
+          "options": {
+            "A": "多米尼克",
+            "B": "格林纳达",
+            "C": "巴巴多斯",
+            "D": "巴哈马"
+          },
+          "explanation": "这是格林纳达的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-015",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/ht.png",
+      "imageAlt": "Drapeau d'Haïti",
+      "translations": {
+        "fr": {
+          "question": "Quel est le pays de ce drapeau ?",
+          "options": {
+            "A": "Cuba",
+            "B": "Jamaïque",
+            "C": "Haïti",
+            "D": "Bahamas"
+          },
+          "explanation": "Ce drapeau est celui d'Haïti."
+        },
+        "en": {
+          "question": "Which country has this flag?",
+          "options": {
+            "A": "Cuba",
+            "B": "Jamaica",
+            "C": "Haiti",
+            "D": "Bahamas"
+          },
+          "explanation": "This is the flag of Haiti."
+        },
+        "es": {
+          "question": "¿De qué país es esta bandera?",
+          "options": {
+            "A": "Cuba",
+            "B": "Jamaica",
+            "C": "Haití",
+            "D": "Bahamas"
+          },
+          "explanation": "Esta es la bandera de Haití."
+        },
+        "pt": {
+          "question": "De que país é esta bandeira?",
+          "options": {
+            "A": "Cuba",
+            "B": "Jamaica",
+            "C": "Haiti",
+            "D": "Bahamas"
+          },
+          "explanation": "Esta é a bandeira do Haiti."
+        },
+        "ht": {
+          "question": "Drapo sa a se drapo ki peyi?",
+          "options": {
+            "A": "Kiba",
+            "B": "Jamayik",
+            "C": "Ayiti",
+            "D": "Bahamas"
+          },
+          "explanation": "Sa a se drapo Ayiti."
+        },
+        "de": {
+          "question": "Von welchem Land ist diese Flagge?",
+          "options": {
+            "A": "Kuba",
+            "B": "Jamaika",
+            "C": "Haiti",
+            "D": "Bahamas"
+          },
+          "explanation": "Dies ist die Flagge von Haiti."
+        },
+        "ar": {
+          "question": "ما الدولة التي ينتمي إليها هذا العلم؟",
+          "options": {
+            "A": "كوبا",
+            "B": "جامايكا",
+            "C": "هايتي",
+            "D": "جزر البهاما"
+          },
+          "explanation": "هذا علم هايتي."
+        },
+        "zh-CN": {
+          "question": "这面旗帜属于哪个国家？",
+          "options": {
+            "A": "古巴",
+            "B": "牙买加",
+            "C": "海地",
+            "D": "巴哈马"
+          },
+          "explanation": "这是海地的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-016",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/jm.png",
+      "imageAlt": "Drapeau de la Jamaïque",
+      "translations": {
+        "fr": {
+          "question": "À quel pays appartient ce drapeau ?",
+          "options": {
+            "A": "Cuba",
+            "B": "Haïti",
+            "C": "Barbade",
+            "D": "Jamaïque"
+          },
+          "explanation": "Ce drapeau appartient à la Jamaïque."
+        },
+        "en": {
+          "question": "Which country does this flag belong to?",
+          "options": {
+            "A": "Cuba",
+            "B": "Haiti",
+            "C": "Barbados",
+            "D": "Jamaica"
+          },
+          "explanation": "This flag belongs to Jamaica."
+        },
+        "es": {
+          "question": "¿A qué país pertenece esta bandera?",
+          "options": {
+            "A": "Cuba",
+            "B": "Haití",
+            "C": "Barbados",
+            "D": "Jamaica"
+          },
+          "explanation": "Esta bandera pertenece a Jamaica."
+        },
+        "pt": {
+          "question": "A que país pertence esta bandeira?",
+          "options": {
+            "A": "Cuba",
+            "B": "Haiti",
+            "C": "Barbados",
+            "D": "Jamaica"
+          },
+          "explanation": "Esta bandeira pertence à Jamaica."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Kiba",
+            "B": "Ayiti",
+            "C": "Barbad",
+            "D": "Jamayik"
+          },
+          "explanation": "Sa a se drapo Jamayik."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Kuba",
+            "B": "Haiti",
+            "C": "Barbados",
+            "D": "Jamaika"
+          },
+          "explanation": "Diese Flagge gehört zu Jamaika."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "كوبا",
+            "B": "هايتي",
+            "C": "بربادوس",
+            "D": "جامايكا"
+          },
+          "explanation": "هذا علم جامايكا."
+        },
+        "zh-CN": {
+          "question": "这面旗帜属于哪个国家？",
+          "options": {
+            "A": "古巴",
+            "B": "海地",
+            "C": "巴巴多斯",
+            "D": "牙买加"
+          },
+          "explanation": "这是牙买加的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-017",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/kn.png",
+      "imageAlt": "Drapeau de Saint-Christophe-et-Niévès",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Saint-Christophe-et-Niévès",
+            "B": "Sainte-Lucie",
+            "C": "Saint-Vincent-et-les-Grenadines",
+            "D": "Grenade"
+          },
+          "explanation": "Ce drapeau est celui de Saint-Christophe-et-Niévès."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Saint Kitts and Nevis",
+            "B": "Saint Lucia",
+            "C": "Saint Vincent and the Grenadines",
+            "D": "Grenada"
+          },
+          "explanation": "This is the flag of Saint Kitts and Nevis."
+        },
+        "es": {
+          "question": "¿Qué país representa esta bandera?",
+          "options": {
+            "A": "San Cristóbal y Nieves",
+            "B": "Santa Lucía",
+            "C": "San Vicente y las Granadinas",
+            "D": "Granada"
+          },
+          "explanation": "Esta es la bandera de San Cristóbal y Nieves."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "São Cristóvão e Névis",
+            "B": "Santa Lúcia",
+            "C": "São Vicente e Granadinas",
+            "D": "Granada"
+          },
+          "explanation": "Esta é a bandeira de São Cristóvão e Névis."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Sen Kits ak Nevis",
+            "B": "Sent Lisi",
+            "C": "Sen Vensan ak Grenadin",
+            "D": "Grenad"
+          },
+          "explanation": "Sa a se drapo Sen Kits ak Nevis."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "St. Kitts und Nevis",
+            "B": "St. Lucia",
+            "C": "St. Vincent und die Grenadinen",
+            "D": "Grenada"
+          },
+          "explanation": "Dies ist die Flagge von St. Kitts und Nevis."
+        },
+        "ar": {
+          "question": "أي دولة يمثلها هذا العلم؟",
+          "options": {
+            "A": "سانت كيتس ونيفيس",
+            "B": "سانت لوسيا",
+            "C": "سانت فنسنت والغرينادين",
+            "D": "غرينادا"
+          },
+          "explanation": "هذا علم سانت كيتس ونيفيس."
+        },
+        "zh-CN": {
+          "question": "这面旗帜代表哪个国家？",
+          "options": {
+            "A": "圣基茨和尼维斯",
+            "B": "圣卢西亚",
+            "C": "圣文森特和格林纳丁斯",
+            "D": "格林纳达"
+          },
+          "explanation": "这是圣基茨和尼维斯的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-018",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/lc.png",
+      "imageAlt": "Drapeau de Sainte-Lucie",
+      "translations": {
+        "fr": {
+          "question": "À quel pays des Caraïbes appartient ce drapeau ?",
+          "options": {
+            "A": "Dominique",
+            "B": "Sainte-Lucie",
+            "C": "Grenade",
+            "D": "Barbade"
+          },
+          "explanation": "Ce drapeau appartient à Sainte-Lucie."
+        },
+        "en": {
+          "question": "Which Caribbean country does this flag belong to?",
+          "options": {
+            "A": "Dominica",
+            "B": "Saint Lucia",
+            "C": "Grenada",
+            "D": "Barbados"
+          },
+          "explanation": "This flag belongs to Saint Lucia."
+        },
+        "es": {
+          "question": "¿A qué país del Caribe pertenece esta bandera?",
+          "options": {
+            "A": "Dominica",
+            "B": "Santa Lucía",
+            "C": "Granada",
+            "D": "Barbados"
+          },
+          "explanation": "Esta bandera pertenece a Santa Lucía."
+        },
+        "pt": {
+          "question": "A que país do Caribe pertence esta bandeira?",
+          "options": {
+            "A": "Dominica",
+            "B": "Santa Lúcia",
+            "C": "Granada",
+            "D": "Barbados"
+          },
+          "explanation": "Esta bandeira pertence a Santa Lúcia."
+        },
+        "ht": {
+          "question": "Ki peyi nan Karayib la ki gen drapo sa a?",
+          "options": {
+            "A": "Dominik",
+            "B": "Sent Lisi",
+            "C": "Grenad",
+            "D": "Barbad"
+          },
+          "explanation": "Sa a se drapo Sent Lisi."
+        },
+        "de": {
+          "question": "Zu welchem karibischen Land gehört diese Flagge?",
+          "options": {
+            "A": "Dominica",
+            "B": "St. Lucia",
+            "C": "Grenada",
+            "D": "Barbados"
+          },
+          "explanation": "Diese Flagge gehört zu St. Lucia."
+        },
+        "ar": {
+          "question": "إلى أي دولة كاريبية ينتمي هذا العلم؟",
+          "options": {
+            "A": "دومينيكا",
+            "B": "سانت لوسيا",
+            "C": "غرينادا",
+            "D": "بربادوس"
+          },
+          "explanation": "هذا علم سانت لوسيا."
+        },
+        "zh-CN": {
+          "question": "这面旗帜属于哪个加勒比国家？",
+          "options": {
+            "A": "多米尼克",
+            "B": "圣卢西亚",
+            "C": "格林纳达",
+            "D": "巴巴多斯"
+          },
+          "explanation": "这是圣卢西亚的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-019",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/vc.png",
+      "imageAlt": "Drapeau de Saint-Vincent-et-les-Grenadines",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Grenade",
+            "B": "Sainte-Lucie",
+            "C": "Saint-Vincent-et-les-Grenadines",
+            "D": "Dominique"
+          },
+          "explanation": "Ce drapeau est celui de Saint-Vincent-et-les-Grenadines."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Grenada",
+            "B": "Saint Lucia",
+            "C": "Saint Vincent and the Grenadines",
+            "D": "Dominica"
+          },
+          "explanation": "This is the flag of Saint Vincent and the Grenadines."
+        },
+        "es": {
+          "question": "¿Qué país representa esta bandera?",
+          "options": {
+            "A": "Granada",
+            "B": "Santa Lucía",
+            "C": "San Vicente y las Granadinas",
+            "D": "Dominica"
+          },
+          "explanation": "Esta es la bandera de San Vicente y las Granadinas."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "Granada",
+            "B": "Santa Lúcia",
+            "C": "São Vicente e Granadinas",
+            "D": "Dominica"
+          },
+          "explanation": "Esta é a bandeira de São Vicente e Granadinas."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Grenad",
+            "B": "Sent Lisi",
+            "C": "Sen Vensan ak Grenadin",
+            "D": "Dominik"
+          },
+          "explanation": "Sa a se drapo Sen Vensan ak Grenadin."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "Grenada",
+            "B": "St. Lucia",
+            "C": "St. Vincent und die Grenadinen",
+            "D": "Dominica"
+          },
+          "explanation": "Dies ist die Flagge von St. Vincent und den Grenadinen."
+        },
+        "ar": {
+          "question": "أي دولة يمثلها هذا العلم؟",
+          "options": {
+            "A": "غرينادا",
+            "B": "سانت لوسيا",
+            "C": "سانت فنسنت والغرينادين",
+            "D": "دومينيكا"
+          },
+          "explanation": "هذا علم سانت فنسنت والغرينادين."
+        },
+        "zh-CN": {
+          "question": "这面旗帜代表哪个国家？",
+          "options": {
+            "A": "格林纳达",
+            "B": "圣卢西亚",
+            "C": "圣文森特和格林纳丁斯",
+            "D": "多米尼克"
+          },
+          "explanation": "这是圣文森特和格林纳丁斯的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-005-020",
+      "categoryId": "flags",
+      "seriesId": "FLA-005",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/tt.png",
+      "imageAlt": "Drapeau de Trinité-et-Tobago",
+      "translations": {
+        "fr": {
+          "question": "Quel pays possède ce drapeau ?",
+          "options": {
+            "A": "Barbade",
+            "B": "Grenade",
+            "C": "Jamaïque",
+            "D": "Trinité-et-Tobago"
+          },
+          "explanation": "Ce drapeau est celui de Trinité-et-Tobago."
+        },
+        "en": {
+          "question": "Which country has this flag?",
+          "options": {
+            "A": "Barbados",
+            "B": "Grenada",
+            "C": "Jamaica",
+            "D": "Trinidad and Tobago"
+          },
+          "explanation": "This is the flag of Trinidad and Tobago."
+        },
+        "es": {
+          "question": "¿Qué país tiene esta bandera?",
+          "options": {
+            "A": "Barbados",
+            "B": "Granada",
+            "C": "Jamaica",
+            "D": "Trinidad y Tobago"
+          },
+          "explanation": "Esta es la bandera de Trinidad y Tobago."
+        },
+        "pt": {
+          "question": "Que país tem esta bandeira?",
+          "options": {
+            "A": "Barbados",
+            "B": "Granada",
+            "C": "Jamaica",
+            "D": "Trinidad e Tobago"
+          },
+          "explanation": "Esta é a bandeira de Trinidad e Tobago."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Barbad",
+            "B": "Grenad",
+            "C": "Jamayik",
+            "D": "Trinidad ak Tobago"
+          },
+          "explanation": "Sa a se drapo Trinidad ak Tobago."
+        },
+        "de": {
+          "question": "Welches Land hat diese Flagge?",
+          "options": {
+            "A": "Barbados",
+            "B": "Grenada",
+            "C": "Jamaika",
+            "D": "Trinidad und Tobago"
+          },
+          "explanation": "Dies ist die Flagge von Trinidad und Tobago."
+        },
+        "ar": {
+          "question": "أي دولة تملك هذا العلم؟",
+          "options": {
+            "A": "بربادوس",
+            "B": "غرينادا",
+            "C": "جامايكا",
+            "D": "ترينيداد وتوباغو"
+          },
+          "explanation": "هذا علم ترينيداد وتوباغو."
+        },
+        "zh-CN": {
+          "question": "哪个国家拥有这面旗帜？",
+          "options": {
+            "A": "巴巴多斯",
+            "B": "格林纳达",
+            "C": "牙买加",
+            "D": "特立尼达和多巴哥"
+          },
+          "explanation": "这是特立尼达和多巴哥的国旗。"
+        }
+      }
+    }
+  ]
+}

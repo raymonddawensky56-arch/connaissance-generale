@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "FLA-007-001",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/me.png",
+    "imageAlt": "Drapeau du Monténégro",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau ?",
+        "options": {
+          "A": "Monténégro",
+          "B": "Serbie",
+          "C": "Albanie",
+          "D": "Croatie"
+        },
+        "explanation": "Ce drapeau rouge avec des bordures dorées et un aigle représente le Monténégro."
+      },
+      "en": {
+        "question": "Which country has this flag?",
+        "options": {
+          "A": "Montenegro",
+          "B": "Serbia",
+          "C": "Albania",
+          "D": "Croatia"
+        },
+        "explanation": "This red flag with gold borders and an eagle represents Montenegro."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera?",
+        "options": {
+          "A": "Montenegro",
+          "B": "Serbia",
+          "C": "Albania",
+          "D": "Croacia"
+        },
+        "explanation": "Esta bandera roja con bordes dorados y un águila representa a Montenegro."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira?",
+        "options": {
+          "A": "Montenegro",
+          "B": "Sérvia",
+          "C": "Albânia",
+          "D": "Croácia"
+        },
+        "explanation": "Esta bandeira vermelha com bordas douradas e uma águia representa Montenegro."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo sa a?",
+        "options": {
+          "A": "Montenegwo",
+          "B": "Sèbi",
+          "C": "Albani",
+          "D": "Kwoasi"
+        },
+        "explanation": "Drapo wouj sa a ki gen rebò dore ak yon malfini reprezante Montenegwo."
+      },
+      "de": {
+        "question": "Welches Land hat diese Flagge?",
+        "options": {
+          "A": "Montenegro",
+          "B": "Serbien",
+          "C": "Albanien",
+          "D": "Kroatien"
+        },
+        "explanation": "Diese rote Flagge mit goldenen Rändern und einem Adler steht für Montenegro."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم؟",
+        "options": {
+          "A": "الجبل الأسود",
+          "B": "صربيا",
+          "C": "ألبانيا",
+          "D": "كرواتيا"
+        },
+        "explanation": "هذا العلم الأحمر ذو الحواف الذهبية والنسر يمثل الجبل الأسود."
+      },
+      "zh-CN": {
+        "question": "这个国旗属于哪个国家？",
+        "options": {
+          "A": "黑山",
+          "B": "塞尔维亚",
+          "C": "阿尔巴尼亚",
+          "D": "克罗地亚"
+        },
+        "explanation": "这面带有金色边框和雄鹰的红旗代表黑山。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-002",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/mk.png",
+    "imageAlt": "Drapeau de la Macédoine du Nord",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau rouge avec un soleil jaune rayonnant ?",
+        "options": {
+          "A": "Albanie",
+          "B": "Macédoine du Nord",
+          "C": "Bulgarie",
+          "D": "Grèce"
+        },
+        "explanation": "Le soleil jaune aux rayons étendus sur fond rouge représente la Macédoine du Nord."
+      },
+      "en": {
+        "question": "Which country has a red flag with a yellow radiating sun?",
+        "options": {
+          "A": "Albania",
+          "B": "North Macedonia",
+          "C": "Bulgaria",
+          "D": "Greece"
+        },
+        "explanation": "The yellow sun with spreading rays on a red background represents North Macedonia."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera roja con un sol amarillo radiante?",
+        "options": {
+          "A": "Albania",
+          "B": "Macedonia del Norte",
+          "C": "Bulgaria",
+          "D": "Grecia"
+        },
+        "explanation": "El sol amarillo con rayos extendidos sobre fondo rojo representa a Macedonia del Norte."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vermelha com um sol amarelo radiante?",
+        "options": {
+          "A": "Albânia",
+          "B": "Macedônia do Norte",
+          "C": "Bulgária",
+          "D": "Grécia"
+        },
+        "explanation": "O sol amarelo com raios sobre o fundo vermelho representa a Macedônia do Norte."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo wouj sa a ak yon solèy jòn ki gen reyon?",
+        "options": {
+          "A": "Albani",
+          "B": "Masedwàn di Nò",
+          "C": "Bilgari",
+          "D": "Grès"
+        },
+        "explanation": "Solèy jòn ki gen reyon sou fon wouj la reprezante Masedwàn di Nò."
+      },
+      "de": {
+        "question": "Welches Land hat eine rote Flagge mit einer strahlenden gelben Sonne?",
+        "options": {
+          "A": "Albanien",
+          "B": "Nordmazedonien",
+          "C": "Bulgarien",
+          "D": "Griechenland"
+        },
+        "explanation": "Die gelbe Sonne mit Strahlen auf rotem Hintergrund steht für Nordmazedonien."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أحمر تتوسطه شمس صفراء مشعة؟",
+        "options": {
+          "A": "ألبانيا",
+          "B": "مقدونيا الشمالية",
+          "C": "بلغاريا",
+          "D": "اليونان"
+        },
+        "explanation": "الشمس الصفراء ذات الأشعة على الخلفية الحمراء تمثل مقدونيا الشمالية."
+      },
+      "zh-CN": {
+        "question": "哪个国家的红色国旗上有一轮放射光芒的黄色太阳？",
+        "options": {
+          "A": "阿尔巴尼亚",
+          "B": "北马其顿",
+          "C": "保加利亚",
+          "D": "希腊"
+        },
+        "explanation": "红色背景上的黄色放射状太阳代表北马其顿。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-003",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/ro.png",
+    "imageAlt": "Drapeau de la Roumanie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau composé de trois bandes verticales bleue, jaune et rouge ?",
+        "options": {
+          "A": "Moldavie",
+          "B": "Tchad",
+          "C": "Roumanie",
+          "D": "Andorre"
+        },
+        "explanation": "Les bandes verticales bleue, jaune et rouge forment le drapeau de la Roumanie."
+      },
+      "en": {
+        "question": "Which country has a flag with vertical blue, yellow and red stripes?",
+        "options": {
+          "A": "Moldova",
+          "B": "Chad",
+          "C": "Romania",
+          "D": "Andorra"
+        },
+        "explanation": "The vertical blue, yellow and red stripes form Romania's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera con franjas verticales azul, amarilla y roja?",
+        "options": {
+          "A": "Moldavia",
+          "B": "Chad",
+          "C": "Rumanía",
+          "D": "Andorra"
+        },
+        "explanation": "Las franjas verticales azul, amarilla y roja forman la bandera de Rumanía."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira com faixas verticais azul, amarela e vermelha?",
+        "options": {
+          "A": "Moldávia",
+          "B": "Chade",
+          "C": "Romênia",
+          "D": "Andorra"
+        },
+        "explanation": "As faixas verticais azul, amarela e vermelha formam a bandeira da Romênia."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen twa bann vètikal ble, jòn ak wouj sou drapo li?",
+        "options": {
+          "A": "Moldavi",
+          "B": "Chad",
+          "C": "Woumani",
+          "D": "Andò"
+        },
+        "explanation": "Twa bann vètikal ble, jòn ak wouj yo fòme drapo Woumani."
+      },
+      "de": {
+        "question": "Welches Land hat eine Flagge mit vertikalen blauen, gelben und roten Streifen?",
+        "options": {
+          "A": "Moldau",
+          "B": "Tschad",
+          "C": "Rumänien",
+          "D": "Andorra"
+        },
+        "explanation": "Die vertikalen blauen, gelben und roten Streifen bilden die Flagge Rumäniens."
+      },
+      "ar": {
+        "question": "أي دولة لها علم بثلاثة أشرطة عمودية زرقاء وصفراء وحمراء؟",
+        "options": {
+          "A": "مولدوفا",
+          "B": "تشاد",
+          "C": "رومانيا",
+          "D": "أندورا"
+        },
+        "explanation": "الأشرطة العمودية الزرقاء والصفراء والحمراء تشكل علم رومانيا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗由蓝、黄、红三条竖纹组成？",
+        "options": {
+          "A": "摩尔多瓦",
+          "B": "乍得",
+          "C": "罗马尼亚",
+          "D": "安道尔"
+        },
+        "explanation": "蓝、黄、红三条竖纹组成罗马尼亚国旗。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-004",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/sm.png",
+    "imageAlt": "Drapeau de Saint-Marin",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau blanc et bleu avec ses armoiries au centre ?",
+        "options": {
+          "A": "Luxembourg",
+          "B": "Liechtenstein",
+          "C": "Andorre",
+          "D": "Saint-Marin"
+        },
+        "explanation": "Le drapeau blanc et bleu portant les armoiries nationales est celui de Saint-Marin."
+      },
+      "en": {
+        "question": "Which country has a white and blue flag with its coat of arms in the center?",
+        "options": {
+          "A": "Luxembourg",
+          "B": "Liechtenstein",
+          "C": "Andorra",
+          "D": "San Marino"
+        },
+        "explanation": "The white and blue flag bearing the national coat of arms belongs to San Marino."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera blanca y azul con su escudo en el centro?",
+        "options": {
+          "A": "Luxemburgo",
+          "B": "Liechtenstein",
+          "C": "Andorra",
+          "D": "San Marino"
+        },
+        "explanation": "La bandera blanca y azul con el escudo nacional pertenece a San Marino."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira branca e azul com seu brasão no centro?",
+        "options": {
+          "A": "Luxemburgo",
+          "B": "Liechtenstein",
+          "C": "Andorra",
+          "D": "San Marino"
+        },
+        "explanation": "A bandeira branca e azul com o brasão nacional pertence a San Marino."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo blan ak ble ki gen anblèm li nan mitan?",
+        "options": {
+          "A": "Liksanbou",
+          "B": "Liechtenstein",
+          "C": "Andò",
+          "D": "Sen Marino"
+        },
+        "explanation": "Drapo blan ak ble ki gen anblèm nasyonal la se drapo Sen Marino."
+      },
+      "de": {
+        "question": "Welches Land hat eine weiß-blaue Flagge mit seinem Wappen in der Mitte?",
+        "options": {
+          "A": "Luxemburg",
+          "B": "Liechtenstein",
+          "C": "Andorra",
+          "D": "San Marino"
+        },
+        "explanation": "Die weiß-blaue Flagge mit dem Staatswappen gehört zu San Marino."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أبيض وأزرق يحمل شعارها في الوسط؟",
+        "options": {
+          "A": "لوكسمبورغ",
+          "B": "ليختنشتاين",
+          "C": "أندورا",
+          "D": "سان مارينو"
+        },
+        "explanation": "العلم الأبيض والأزرق الذي يحمل الشعار الوطني هو علم سان مارينو."
+      },
+      "zh-CN": {
+        "question": "哪个国家的蓝白国旗中央有国家徽章？",
+        "options": {
+          "A": "卢森堡",
+          "B": "列支敦士登",
+          "C": "安道尔",
+          "D": "圣马力诺"
+        },
+        "explanation": "带有国家徽章的蓝白旗帜属于圣马力诺。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-005",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/rs.png",
+    "imageAlt": "Drapeau de la Serbie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau rouge, bleu et blanc avec un blason ?",
+        "options": {
+          "A": "Serbie",
+          "B": "Slovaquie",
+          "C": "Russie",
+          "D": "Slovénie"
+        },
+        "explanation": "Le drapeau tricolore avec les armoiries près de la hampe représente la Serbie."
+      },
+      "en": {
+        "question": "Which country has a red, blue and white flag with a coat of arms?",
+        "options": {
+          "A": "Serbia",
+          "B": "Slovakia",
+          "C": "Russia",
+          "D": "Slovenia"
+        },
+        "explanation": "The tricolor flag with the coat of arms near the hoist represents Serbia."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera roja, azul y blanca con un escudo?",
+        "options": {
+          "A": "Serbia",
+          "B": "Eslovaquia",
+          "C": "Rusia",
+          "D": "Eslovenia"
+        },
+        "explanation": "La bandera tricolor con el escudo cerca del asta representa a Serbia."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vermelha, azul e branca com um brasão?",
+        "options": {
+          "A": "Sérvia",
+          "B": "Eslováquia",
+          "C": "Rússia",
+          "D": "Eslovênia"
+        },
+        "explanation": "A bandeira tricolor com o brasão próximo à haste representa a Sérvia."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo wouj, ble ak blan sa a ak yon anblèm?",
+        "options": {
+          "A": "Sèbi",
+          "B": "Slovaki",
+          "C": "Larisi",
+          "D": "Sloveni"
+        },
+        "explanation": "Drapo twa koulè a ak anblèm toupre baton an reprezante Sèbi."
+      },
+      "de": {
+        "question": "Welches Land hat eine rot-blaue-weiße Flagge mit einem Wappen?",
+        "options": {
+          "A": "Serbien",
+          "B": "Slowakei",
+          "C": "Russland",
+          "D": "Slowenien"
+        },
+        "explanation": "Die dreifarbige Flagge mit dem Wappen am Mast steht für Serbien."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أحمر وأزرق وأبيض يحمل شعارًا؟",
+        "options": {
+          "A": "صربيا",
+          "B": "سلوفاكيا",
+          "C": "روسيا",
+          "D": "سلوفينيا"
+        },
+        "explanation": "العلم ثلاثي الألوان الذي يحمل الشعار قرب السارية يمثل صربيا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的红蓝白三色旗上带有国徽？",
+        "options": {
+          "A": "塞尔维亚",
+          "B": "斯洛伐克",
+          "C": "俄罗斯",
+          "D": "斯洛文尼亚"
+        },
+        "explanation": "旗杆一侧带有国徽的三色旗代表塞尔维亚。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-006",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/sk.png",
+    "imageAlt": "Drapeau de la Slovaquie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau blanc, bleu et rouge avec un double croix sur un blason ?",
+        "options": {
+          "A": "Slovénie",
+          "B": "Slovaquie",
+          "C": "Serbie",
+          "D": "Croatie"
+        },
+        "explanation": "Le double croix sur un blason bleu, blanc et rouge identifie la Slovaquie."
+      },
+      "en": {
+        "question": "Which country has a white, blue and red flag with a double cross on a shield?",
+        "options": {
+          "A": "Slovenia",
+          "B": "Slovakia",
+          "C": "Serbia",
+          "D": "Croatia"
+        },
+        "explanation": "The double cross on a shield identifies Slovakia."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera blanca, azul y roja con una doble cruz en un escudo?",
+        "options": {
+          "A": "Eslovenia",
+          "B": "Eslovaquia",
+          "C": "Serbia",
+          "D": "Croacia"
+        },
+        "explanation": "La doble cruz sobre un escudo identifica a Eslovaquia."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira branca, azul e vermelha com uma cruz dupla em um escudo?",
+        "options": {
+          "A": "Eslovênia",
+          "B": "Eslováquia",
+          "C": "Sérvia",
+          "D": "Croácia"
+        },
+        "explanation": "A cruz dupla sobre um escudo identifica a Eslováquia."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo blan, ble ak wouj sa a ak yon doub kwa sou yon plak pwotèj?",
+        "options": {
+          "A": "Sloveni",
+          "B": "Slovaki",
+          "C": "Sèbi",
+          "D": "Kwoasi"
+        },
+        "explanation": "Doub kwa ki sou plak pwotèj la idantifye Slovaki."
+      },
+      "de": {
+        "question": "Welches Land hat eine weiß-blaue-rote Flagge mit einem Doppelkreuz auf einem Schild?",
+        "options": {
+          "A": "Slowenien",
+          "B": "Slowakei",
+          "C": "Serbien",
+          "D": "Kroatien"
+        },
+        "explanation": "Das Doppelkreuz auf einem Schild kennzeichnet die Slowakei."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أبيض وأزرق وأحمر يحمل صليبًا مزدوجًا على درع؟",
+        "options": {
+          "A": "سلوفينيا",
+          "B": "سلوفاكيا",
+          "C": "صربيا",
+          "D": "كرواتيا"
+        },
+        "explanation": "الصليب المزدوج على الدرع يميز علم سلوفاكيا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的红白蓝国旗上有盾牌和双十字？",
+        "options": {
+          "A": "斯洛文尼亚",
+          "B": "斯洛伐克",
+          "C": "塞尔维亚",
+          "D": "克罗地亚"
+        },
+        "explanation": "盾牌上的双十字是斯洛伐克国旗的标志。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-007",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/si.png",
+    "imageAlt": "Drapeau de la Slovénie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau blanc, bleu et rouge avec un blason près du haut ?",
+        "options": {
+          "A": "Slovaquie",
+          "B": "Russie",
+          "C": "Slovénie",
+          "D": "Serbie"
+        },
+        "explanation": "Le blason représentant le mont Triglav apparaît sur le drapeau slovène."
+      },
+      "en": {
+        "question": "Which country has a white, blue and red flag with a coat of arms near the top?",
+        "options": {
+          "A": "Slovakia",
+          "B": "Russia",
+          "C": "Slovenia",
+          "D": "Serbia"
+        },
+        "explanation": "The coat of arms showing Mount Triglav appears on Slovenia's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera blanca, azul y roja con un escudo cerca de la parte superior?",
+        "options": {
+          "A": "Eslovaquia",
+          "B": "Rusia",
+          "C": "Eslovenia",
+          "D": "Serbia"
+        },
+        "explanation": "El escudo que muestra el monte Triglav aparece en la bandera eslovena."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira branca, azul e vermelha com um brasão próximo ao topo?",
+        "options": {
+          "A": "Eslováquia",
+          "B": "Rússia",
+          "C": "Eslovênia",
+          "D": "Sérvia"
+        },
+        "explanation": "O brasão que mostra o monte Triglav aparece na bandeira eslovena."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo blan, ble ak wouj sa a ak yon anblèm anlè?",
+        "options": {
+          "A": "Slovaki",
+          "B": "Larisi",
+          "C": "Sloveni",
+          "D": "Sèbi"
+        },
+        "explanation": "Anblèm ki montre mòn Triglav la parèt sou drapo Sloveni."
+      },
+      "de": {
+        "question": "Welches Land hat eine weiß-blaue-rote Flagge mit einem Wappen im oberen Bereich?",
+        "options": {
+          "A": "Slowakei",
+          "B": "Russland",
+          "C": "Slowenien",
+          "D": "Serbien"
+        },
+        "explanation": "Das Wappen mit dem Berg Triglav befindet sich auf der slowenischen Flagge."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أبيض وأزرق وأحمر يحمل شعارًا قرب الأعلى؟",
+        "options": {
+          "A": "سلوفاكيا",
+          "B": "روسيا",
+          "C": "سلوفينيا",
+          "D": "صربيا"
+        },
+        "explanation": "يظهر شعار جبل تريغلاف على علم سلوفينيا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的红白蓝国旗上方有一个徽章？",
+        "options": {
+          "A": "斯洛伐克",
+          "B": "俄罗斯",
+          "C": "斯洛文尼亚",
+          "D": "塞尔维亚"
+        },
+        "explanation": "带有特里格拉夫山图案的徽章出现在斯洛文尼亚国旗上。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-008",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/va.png",
+    "imageAlt": "Drapeau de la Cité du Vatican",
+    "translations": {
+      "fr": {
+        "question": "Quel État possède un drapeau jaune et blanc avec des clés croisées ?",
+        "options": {
+          "A": "Malte",
+          "B": "Saint-Marin",
+          "C": "Monaco",
+          "D": "Cité du Vatican"
+        },
+        "explanation": "Les clés croisées et la tiare pontificale figurent sur le drapeau de la Cité du Vatican."
+      },
+      "en": {
+        "question": "Which state has a yellow and white flag with crossed keys?",
+        "options": {
+          "A": "Malta",
+          "B": "San Marino",
+          "C": "Monaco",
+          "D": "Vatican City"
+        },
+        "explanation": "The crossed keys and papal tiara appear on Vatican City's flag."
+      },
+      "es": {
+        "question": "¿Qué Estado tiene una bandera amarilla y blanca con llaves cruzadas?",
+        "options": {
+          "A": "Malta",
+          "B": "San Marino",
+          "C": "Mónaco",
+          "D": "Ciudad del Vaticano"
+        },
+        "explanation": "Las llaves cruzadas y la tiara papal aparecen en la bandera de la Ciudad del Vaticano."
+      },
+      "pt": {
+        "question": "Qual Estado tem uma bandeira amarela e branca com chaves cruzadas?",
+        "options": {
+          "A": "Malta",
+          "B": "San Marino",
+          "C": "Mônaco",
+          "D": "Cidade do Vaticano"
+        },
+        "explanation": "As chaves cruzadas e a tiara papal aparecem na bandeira da Cidade do Vaticano."
+      },
+      "ht": {
+        "question": "Ki Eta ki gen yon drapo jòn ak blan ki gen kle kwaze?",
+        "options": {
+          "A": "Malt",
+          "B": "Sen Marino",
+          "C": "Monako",
+          "D": "Vil Vatikan"
+        },
+        "explanation": "Kle kwaze yo ak kouwòn pap la parèt sou drapo Vil Vatikan."
+      },
+      "de": {
+        "question": "Welcher Staat hat eine gelb-weiße Flagge mit gekreuzten Schlüsseln?",
+        "options": {
+          "A": "Malta",
+          "B": "San Marino",
+          "C": "Monaco",
+          "D": "Vatikanstadt"
+        },
+        "explanation": "Die gekreuzten Schlüssel und die päpstliche Tiara befinden sich auf der Flagge der Vatikanstadt."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أصفر وأبيض يحمل مفتاحين متقاطعين؟",
+        "options": {
+          "A": "مالطا",
+          "B": "سان مارينو",
+          "C": "موناكو",
+          "D": "مدينة الفاتيكان"
+        },
+        "explanation": "يظهر المفتاحان المتقاطعان والتاج البابوي على علم مدينة الفاتيكان."
+      },
+      "zh-CN": {
+        "question": "哪个国家的黄白国旗上有交叉的钥匙？",
+        "options": {
+          "A": "马耳他",
+          "B": "圣马力诺",
+          "C": "摩纳哥",
+          "D": "梵蒂冈城国"
+        },
+        "explanation": "交叉的钥匙和教皇三重冠出现在梵蒂冈城国国旗上。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-009",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/dz.png",
+    "imageAlt": "Drapeau de l'Algérie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau vert et blanc avec un croissant et une étoile rouges ?",
+        "options": {
+          "A": "Algérie",
+          "B": "Tunisie",
+          "C": "Maroc",
+          "D": "Libye"
+        },
+        "explanation": "Le croissant et l'étoile rouges entre les parties verte et blanche identifient l'Algérie."
+      },
+      "en": {
+        "question": "Which country has a green and white flag with a red crescent and star?",
+        "options": {
+          "A": "Algeria",
+          "B": "Tunisia",
+          "C": "Morocco",
+          "D": "Libya"
+        },
+        "explanation": "The red crescent and star between the green and white halves identify Algeria."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera verde y blanca con una media luna y una estrella rojas?",
+        "options": {
+          "A": "Argelia",
+          "B": "Túnez",
+          "C": "Marruecos",
+          "D": "Libia"
+        },
+        "explanation": "La media luna y la estrella rojas entre las partes verde y blanca identifican a Argelia."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira verde e branca com uma lua crescente e uma estrela vermelhas?",
+        "options": {
+          "A": "Argélia",
+          "B": "Tunísia",
+          "C": "Marrocos",
+          "D": "Líbia"
+        },
+        "explanation": "A lua crescente e a estrela vermelhas entre as partes verde e branca identificam a Argélia."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo vèt ak blan ak yon kwasan ak yon zetwal wouj?",
+        "options": {
+          "A": "Aljeri",
+          "B": "Tinizi",
+          "C": "Maròk",
+          "D": "Libi"
+        },
+        "explanation": "Kwasan wouj la ak zetwal wouj la ant pati vèt ak blan yo idantifye Aljeri."
+      },
+      "de": {
+        "question": "Welches Land hat eine grün-weiße Flagge mit rotem Halbmond und Stern?",
+        "options": {
+          "A": "Algerien",
+          "B": "Tunesien",
+          "C": "Marokko",
+          "D": "Libyen"
+        },
+        "explanation": "Der rote Halbmond und Stern zwischen den grünen und weißen Flächen kennzeichnen Algerien."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أخضر وأبيض يتوسطه هلال ونجمة حمراء؟",
+        "options": {
+          "A": "الجزائر",
+          "B": "تونس",
+          "C": "المغرب",
+          "D": "ليبيا"
+        },
+        "explanation": "الهلال والنجمة الأحمران بين اللونين الأخضر والأبيض يميزان علم الجزائر."
+      },
+      "zh-CN": {
+        "question": "哪个国家的绿白国旗上有红色新月和星星？",
+        "options": {
+          "A": "阿尔及利亚",
+          "B": "突尼斯",
+          "C": "摩洛哥",
+          "D": "利比亚"
+        },
+        "explanation": "绿白两部分之间的红色新月和星星是阿尔及利亚国旗的标志。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-010",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/ao.png",
+    "imageAlt": "Drapeau de l'Angola",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau rouge et noir avec un emblème jaune au centre ?",
+        "options": {
+          "A": "Mozambique",
+          "B": "Angola",
+          "C": "Guinée-Bissau",
+          "D": "Sénégal"
+        },
+        "explanation": "Le drapeau rouge et noir avec un emblème jaune représente l'Angola."
+      },
+      "en": {
+        "question": "Which country has a red and black flag with a yellow emblem in the center?",
+        "options": {
+          "A": "Mozambique",
+          "B": "Angola",
+          "C": "Guinea-Bissau",
+          "D": "Senegal"
+        },
+        "explanation": "The red and black flag with a yellow emblem represents Angola."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera roja y negra con un emblema amarillo en el centro?",
+        "options": {
+          "A": "Mozambique",
+          "B": "Angola",
+          "C": "Guinea-Bisáu",
+          "D": "Senegal"
+        },
+        "explanation": "La bandera roja y negra con un emblema amarillo representa a Angola."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vermelha e preta com um emblema amarelo no centro?",
+        "options": {
+          "A": "Moçambique",
+          "B": "Angola",
+          "C": "Guiné-Bissau",
+          "D": "Senegal"
+        },
+        "explanation": "A bandeira vermelha e preta com um emblema amarelo representa Angola."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo wouj ak nwa sa a ak yon senbòl jòn nan mitan?",
+        "options": {
+          "A": "Mozanbik",
+          "B": "Angola",
+          "C": "Gine-Bisao",
+          "D": "Senegal"
+        },
+        "explanation": "Drapo wouj ak nwa ki gen yon senbòl jòn nan mitan an reprezante Angola."
+      },
+      "de": {
+        "question": "Welches Land hat eine rot-schwarze Flagge mit einem gelben Emblem in der Mitte?",
+        "options": {
+          "A": "Mosambik",
+          "B": "Angola",
+          "C": "Guinea-Bissau",
+          "D": "Senegal"
+        },
+        "explanation": "Die rot-schwarze Flagge mit gelbem Emblem steht für Angola."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أحمر وأسود يحمل شعارًا أصفر في الوسط؟",
+        "options": {
+          "A": "موزمبيق",
+          "B": "أنغولا",
+          "C": "غينيا بيساو",
+          "D": "السنغال"
+        },
+        "explanation": "العلم الأحمر والأسود ذو الشعار الأصفر يمثل أنغولا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的红黑国旗中央有黄色标志？",
+        "options": {
+          "A": "莫桑比克",
+          "B": "安哥拉",
+          "C": "几内亚比绍",
+          "D": "塞内加尔"
+        },
+        "explanation": "带有黄色标志的红黑旗帜代表安哥拉。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-011",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/bj.png",
+    "imageAlt": "Drapeau du Bénin",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau avec une bande verte verticale et deux bandes jaune et rouge ?",
+        "options": {
+          "A": "Ghana",
+          "B": "Togo",
+          "C": "Bénin",
+          "D": "Côte d'Ivoire"
+        },
+        "explanation": "La bande verte à gauche et les bandes jaune et rouge à droite forment le drapeau du Bénin."
+      },
+      "en": {
+        "question": "Which country has a flag with a vertical green stripe and yellow and red horizontal stripes?",
+        "options": {
+          "A": "Ghana",
+          "B": "Togo",
+          "C": "Benin",
+          "D": "Ivory Coast"
+        },
+        "explanation": "The green stripe on the left and yellow and red stripes on the right form Benin's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera con una franja verde vertical y franjas amarilla y roja?",
+        "options": {
+          "A": "Ghana",
+          "B": "Togo",
+          "C": "Benín",
+          "D": "Costa de Marfil"
+        },
+        "explanation": "La franja verde a la izquierda y las franjas amarilla y roja a la derecha forman la bandera de Benín."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira com uma faixa verde vertical e faixas amarela e vermelha?",
+        "options": {
+          "A": "Gana",
+          "B": "Togo",
+          "C": "Benim",
+          "D": "Costa do Marfim"
+        },
+        "explanation": "A faixa verde à esquerda e as faixas amarela e vermelha à direita formam a bandeira do Benim."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon bann vèt vètikal ak bann jòn ak wouj sou drapo li?",
+        "options": {
+          "A": "Gana",
+          "B": "Togo",
+          "C": "Benin",
+          "D": "Kotdivwa"
+        },
+        "explanation": "Bann vèt sou bò gòch la ak bann jòn ak wouj sou bò dwat la fòme drapo Benin."
+      },
+      "de": {
+        "question": "Welches Land hat eine Flagge mit einem vertikalen grünen Streifen und gelben und roten Streifen?",
+        "options": {
+          "A": "Ghana",
+          "B": "Togo",
+          "C": "Benin",
+          "D": "Elfenbeinküste"
+        },
+        "explanation": "Der grüne Streifen links sowie die gelben und roten Streifen rechts bilden Benins Flagge."
+      },
+      "ar": {
+        "question": "أي دولة لها علم بشريط أخضر عمودي وشريطين أصفر وأحمر؟",
+        "options": {
+          "A": "غانا",
+          "B": "توغو",
+          "C": "بنين",
+          "D": "ساحل العاج"
+        },
+        "explanation": "الشريط الأخضر على اليسار والشريطان الأصفر والأحمر على اليمين يشكلون علم بنين."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗有一条绿色竖纹和黄色、红色横纹？",
+        "options": {
+          "A": "加纳",
+          "B": "多哥",
+          "C": "贝宁",
+          "D": "科特迪瓦"
+        },
+        "explanation": "左侧绿色竖条与右侧黄红横条组成贝宁国旗。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-012",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/bw.png",
+    "imageAlt": "Drapeau du Botswana",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau bleu clair traversé par une bande noire bordée de blanc ?",
+        "options": {
+          "A": "Somalie",
+          "B": "Lesotho",
+          "C": "Rwanda",
+          "D": "Botswana"
+        },
+        "explanation": "La bande noire bordée de blanc sur fond bleu clair caractérise le drapeau du Botswana."
+      },
+      "en": {
+        "question": "Which country has a light blue flag crossed by a black stripe edged in white?",
+        "options": {
+          "A": "Somalia",
+          "B": "Lesotho",
+          "C": "Rwanda",
+          "D": "Botswana"
+        },
+        "explanation": "The black stripe edged in white on a light blue background identifies Botswana."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera azul claro atravesada por una franja negra bordeada de blanco?",
+        "options": {
+          "A": "Somalia",
+          "B": "Lesoto",
+          "C": "Ruanda",
+          "D": "Botsuana"
+        },
+        "explanation": "La franja negra bordeada de blanco sobre fondo azul claro identifica a Botsuana."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira azul-clara atravessada por uma faixa preta contornada de branco?",
+        "options": {
+          "A": "Somália",
+          "B": "Lesoto",
+          "C": "Ruanda",
+          "D": "Botsuana"
+        },
+        "explanation": "A faixa preta contornada de branco sobre fundo azul-claro identifica Botsuana."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo ble pal ak yon bann nwa ki gen rebò blan?",
+        "options": {
+          "A": "Somali",
+          "B": "Lesoto",
+          "C": "Rwanda",
+          "D": "Botswana"
+        },
+        "explanation": "Bann nwa ki gen rebò blan sou fon ble pal la idantifye Botswana."
+      },
+      "de": {
+        "question": "Welches Land hat eine hellblaue Flagge mit einem schwarz-weiß umrandeten Streifen?",
+        "options": {
+          "A": "Somalia",
+          "B": "Lesotho",
+          "C": "Ruanda",
+          "D": "Botswana"
+        },
+        "explanation": "Der schwarz-weiß umrandete Streifen auf hellblauem Grund kennzeichnet Botswana."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أزرق فاتح يتوسطه شريط أسود محاط بالأبيض؟",
+        "options": {
+          "A": "الصومال",
+          "B": "ليسوتو",
+          "C": "رواندا",
+          "D": "بوتسوانا"
+        },
+        "explanation": "الشريط الأسود المحاط بالأبيض على الخلفية الزرقاء الفاتحة يميز علم بوتسوانا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的浅蓝色国旗上有一条白边黑色横带？",
+        "options": {
+          "A": "索马里",
+          "B": "莱索托",
+          "C": "卢旺达",
+          "D": "博茨瓦纳"
+        },
+        "explanation": "浅蓝背景上的白边黑色横带是博茨瓦纳国旗的特征。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-013",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/bf.png",
+    "imageAlt": "Drapeau du Burkina Faso",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau rouge et vert avec une étoile jaune au centre ?",
+        "options": {
+          "A": "Burkina Faso",
+          "B": "Ghana",
+          "C": "Togo",
+          "D": "Mali"
+        },
+        "explanation": "L'étoile jaune au centre des bandes rouge et verte représente le Burkina Faso."
+      },
+      "en": {
+        "question": "Which country has a red and green flag with a yellow star in the center?",
+        "options": {
+          "A": "Burkina Faso",
+          "B": "Ghana",
+          "C": "Togo",
+          "D": "Mali"
+        },
+        "explanation": "The yellow star in the center of the red and green bands represents Burkina Faso."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera roja y verde con una estrella amarilla en el centro?",
+        "options": {
+          "A": "Burkina Faso",
+          "B": "Ghana",
+          "C": "Togo",
+          "D": "Malí"
+        },
+        "explanation": "La estrella amarilla en el centro de las franjas roja y verde representa a Burkina Faso."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vermelha e verde com uma estrela amarela no centro?",
+        "options": {
+          "A": "Burkina Faso",
+          "B": "Gana",
+          "C": "Togo",
+          "D": "Mali"
+        },
+        "explanation": "A estrela amarela no centro das faixas vermelha e verde representa Burkina Faso."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo wouj ak vèt ak yon zetwal jòn nan mitan?",
+        "options": {
+          "A": "Burkina Faso",
+          "B": "Gana",
+          "C": "Togo",
+          "D": "Mali"
+        },
+        "explanation": "Zetwal jòn nan mitan bann wouj ak vèt yo reprezante Burkina Faso."
+      },
+      "de": {
+        "question": "Welches Land hat eine rot-grüne Flagge mit einem gelben Stern in der Mitte?",
+        "options": {
+          "A": "Burkina Faso",
+          "B": "Ghana",
+          "C": "Togo",
+          "D": "Mali"
+        },
+        "explanation": "Der gelbe Stern in der Mitte der roten und grünen Streifen steht für Burkina Faso."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أحمر وأخضر تتوسطه نجمة صفراء؟",
+        "options": {
+          "A": "بوركينا فاسو",
+          "B": "غانا",
+          "C": "توغو",
+          "D": "مالي"
+        },
+        "explanation": "النجمة الصفراء في وسط اللونين الأحمر والأخضر تمثل بوركينا فاسو."
+      },
+      "zh-CN": {
+        "question": "哪个国家的红绿国旗中央有一颗黄色星星？",
+        "options": {
+          "A": "布基纳法索",
+          "B": "加纳",
+          "C": "多哥",
+          "D": "马里"
+        },
+        "explanation": "红绿两条横纹中央的黄色星星代表布基纳法索。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-014",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/bi.png",
+    "imageAlt": "Drapeau du Burundi",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau rouge et vert avec trois étoiles dans un cercle blanc ?",
+        "options": {
+          "A": "Rwanda",
+          "B": "Burundi",
+          "C": "Comores",
+          "D": "Madagascar"
+        },
+        "explanation": "Les trois étoiles rouges dans le cercle blanc identifient le drapeau du Burundi."
+      },
+      "en": {
+        "question": "Which country has a red and green flag with three stars inside a white circle?",
+        "options": {
+          "A": "Rwanda",
+          "B": "Burundi",
+          "C": "Comoros",
+          "D": "Madagascar"
+        },
+        "explanation": "The three red stars inside the white circle identify Burundi's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera roja y verde con tres estrellas dentro de un círculo blanco?",
+        "options": {
+          "A": "Ruanda",
+          "B": "Burundi",
+          "C": "Comoras",
+          "D": "Madagascar"
+        },
+        "explanation": "Las tres estrellas rojas dentro del círculo blanco identifican la bandera de Burundi."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vermelha e verde com três estrelas dentro de um círculo branco?",
+        "options": {
+          "A": "Ruanda",
+          "B": "Burundi",
+          "C": "Comores",
+          "D": "Madagascar"
+        },
+        "explanation": "As três estrelas vermelhas dentro do círculo branco identificam a bandeira do Burundi."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo wouj ak vèt sa a ak twa zetwal nan yon sèk blan?",
+        "options": {
+          "A": "Rwanda",
+          "B": "Burundi",
+          "C": "Komò",
+          "D": "Madagaska"
+        },
+        "explanation": "Twa zetwal wouj ki nan sèk blan an idantifye drapo Burundi."
+      },
+      "de": {
+        "question": "Welches Land hat eine rot-grüne Flagge mit drei Sternen in einem weißen Kreis?",
+        "options": {
+          "A": "Ruanda",
+          "B": "Burundi",
+          "C": "Komoren",
+          "D": "Madagaskar"
+        },
+        "explanation": "Die drei roten Sterne im weißen Kreis kennzeichnen die Flagge Burundis."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أحمر وأخضر يحمل ثلاث نجوم داخل دائرة بيضاء؟",
+        "options": {
+          "A": "رواندا",
+          "B": "بوروندي",
+          "C": "جزر القمر",
+          "D": "مدغشقر"
+        },
+        "explanation": "النجوم الحمراء الثلاث داخل الدائرة البيضاء تميز علم بوروندي."
+      },
+      "zh-CN": {
+        "question": "哪个国家的红绿国旗中央白色圆圈内有三颗星星？",
+        "options": {
+          "A": "卢旺达",
+          "B": "布隆迪",
+          "C": "科摩罗",
+          "D": "马达加斯加"
+        },
+        "explanation": "白色圆圈内的三颗红星是布隆迪国旗的标志。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-015",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/cm.png",
+    "imageAlt": "Drapeau du Cameroun",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau vertical vert, rouge et jaune avec une étoile jaune ?",
+        "options": {
+          "A": "Sénégal",
+          "B": "Guinée",
+          "C": "Cameroun",
+          "D": "Mali"
+        },
+        "explanation": "L'étoile jaune sur la bande rouge centrale identifie le drapeau du Cameroun."
+      },
+      "en": {
+        "question": "Which country has a vertical green, red and yellow flag with a yellow star?",
+        "options": {
+          "A": "Senegal",
+          "B": "Guinea",
+          "C": "Cameroon",
+          "D": "Mali"
+        },
+        "explanation": "The yellow star on the central red stripe identifies Cameroon's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera vertical verde, roja y amarilla con una estrella amarilla?",
+        "options": {
+          "A": "Senegal",
+          "B": "Guinea",
+          "C": "Camerún",
+          "D": "Malí"
+        },
+        "explanation": "La estrella amarilla en la franja roja central identifica la bandera de Camerún."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vertical verde, vermelha e amarela com uma estrela amarela?",
+        "options": {
+          "A": "Senegal",
+          "B": "Guiné",
+          "C": "Camarões",
+          "D": "Mali"
+        },
+        "explanation": "A estrela amarela na faixa vermelha central identifica a bandeira dos Camarões."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo vètikal vèt, wouj ak jòn sa a ak yon zetwal jòn?",
+        "options": {
+          "A": "Senegal",
+          "B": "Gine",
+          "C": "Kamewoun",
+          "D": "Mali"
+        },
+        "explanation": "Zetwal jòn sou bann wouj ki nan mitan an idantifye drapo Kamewoun."
+      },
+      "de": {
+        "question": "Welches Land hat eine vertikale grün-rot-gelbe Flagge mit einem gelben Stern?",
+        "options": {
+          "A": "Senegal",
+          "B": "Guinea",
+          "C": "Kamerun",
+          "D": "Mali"
+        },
+        "explanation": "Der gelbe Stern auf dem mittleren roten Streifen kennzeichnet Kameruns Flagge."
+      },
+      "ar": {
+        "question": "أي دولة لها علم عمودي أخضر وأحمر وأصفر يحمل نجمة صفراء؟",
+        "options": {
+          "A": "السنغال",
+          "B": "غينيا",
+          "C": "الكاميرون",
+          "D": "مالي"
+        },
+        "explanation": "النجمة الصفراء على الشريط الأحمر الأوسط تميز علم الكاميرون."
+      },
+      "zh-CN": {
+        "question": "哪个国家的绿红黄竖条国旗上有一颗黄色星星？",
+        "options": {
+          "A": "塞内加尔",
+          "B": "几内亚",
+          "C": "喀麦隆",
+          "D": "马里"
+        },
+        "explanation": "中央红色竖条上的黄色星星是喀麦隆国旗的特征。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-016",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/cv.png",
+    "imageAlt": "Drapeau du Cap-Vert",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau bleu avec des bandes blanches et rouges et des étoiles jaunes ?",
+        "options": {
+          "A": "Seychelles",
+          "B": "Maurice",
+          "C": "Comores",
+          "D": "Cap-Vert"
+        },
+        "explanation": "Le fond bleu, les bandes horizontales et le cercle d'étoiles jaunes représentent le Cap-Vert."
+      },
+      "en": {
+        "question": "Which country has a blue flag with white and red stripes and yellow stars?",
+        "options": {
+          "A": "Seychelles",
+          "B": "Mauritius",
+          "C": "Comoros",
+          "D": "Cape Verde"
+        },
+        "explanation": "The blue background, horizontal stripes and circle of yellow stars represent Cape Verde."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera azul con franjas blancas y rojas y estrellas amarillas?",
+        "options": {
+          "A": "Seychelles",
+          "B": "Mauricio",
+          "C": "Comoras",
+          "D": "Cabo Verde"
+        },
+        "explanation": "El fondo azul, las franjas horizontales y el círculo de estrellas amarillas representan a Cabo Verde."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira azul com faixas brancas e vermelhas e estrelas amarelas?",
+        "options": {
+          "A": "Seicheles",
+          "B": "Maurício",
+          "C": "Comores",
+          "D": "Cabo Verde"
+        },
+        "explanation": "O fundo azul, as faixas horizontais e o círculo de estrelas amarelas representam Cabo Verde."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo ble ak bann blan ak wouj ansanm ak zetwal jòn?",
+        "options": {
+          "A": "Sesèl",
+          "B": "Moris",
+          "C": "Komò",
+          "D": "Kap Vè"
+        },
+        "explanation": "Fon ble a, bann orizontal yo ak sèk zetwal jòn yo reprezante Kap Vè."
+      },
+      "de": {
+        "question": "Welches Land hat eine blaue Flagge mit weißen und roten Streifen sowie gelben Sternen?",
+        "options": {
+          "A": "Seychellen",
+          "B": "Mauritius",
+          "C": "Komoren",
+          "D": "Kap Verde"
+        },
+        "explanation": "Der blaue Hintergrund, die Streifen und der Kreis aus gelben Sternen stehen für Kap Verde."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أزرق مع أشرطة بيضاء وحمراء ونجوم صفراء؟",
+        "options": {
+          "A": "سيشل",
+          "B": "موريشيوس",
+          "C": "جزر القمر",
+          "D": "الرأس الأخضر"
+        },
+        "explanation": "الخلفية الزرقاء والأشرطة الأفقية ودائرة النجوم الصفراء تمثل الرأس الأخضر."
+      },
+      "zh-CN": {
+        "question": "哪个国家的蓝色国旗上有白红条纹和黄色星星？",
+        "options": {
+          "A": "塞舌尔",
+          "B": "毛里求斯",
+          "C": "科摩罗",
+          "D": "佛得角"
+        },
+        "explanation": "蓝色背景、横条纹和黄色星星圆环代表佛得角。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-017",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/cf.png",
+    "imageAlt": "Drapeau de la République centrafricaine",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau avec quatre bandes horizontales et une bande verticale rouge ?",
+        "options": {
+          "A": "République centrafricaine",
+          "B": "Tchad",
+          "C": "Cameroun",
+          "D": "Gabon"
+        },
+        "explanation": "La bande rouge verticale qui traverse les bandes bleue, blanche, verte et jaune caractérise ce drapeau."
+      },
+      "en": {
+        "question": "Which country has a flag with four horizontal stripes and one vertical red stripe?",
+        "options": {
+          "A": "Central African Republic",
+          "B": "Chad",
+          "C": "Cameroon",
+          "D": "Gabon"
+        },
+        "explanation": "The vertical red stripe crossing the blue, white, green and yellow stripes identifies this flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera con cuatro franjas horizontales y una franja roja vertical?",
+        "options": {
+          "A": "República Centroafricana",
+          "B": "Chad",
+          "C": "Camerún",
+          "D": "Gabón"
+        },
+        "explanation": "La franja roja vertical que cruza las franjas azul, blanca, verde y amarilla caracteriza esta bandera."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira com quatro faixas horizontais e uma faixa vermelha vertical?",
+        "options": {
+          "A": "República Centro-Africana",
+          "B": "Chade",
+          "C": "Camarões",
+          "D": "Gabão"
+        },
+        "explanation": "A faixa vermelha vertical que atravessa as faixas azul, branca, verde e amarela caracteriza esta bandeira."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo ak kat bann orizontal ak yon bann wouj vètikal?",
+        "options": {
+          "A": "Repiblik Afrik Santral",
+          "B": "Chad",
+          "C": "Kamewoun",
+          "D": "Gabon"
+        },
+        "explanation": "Bann wouj vètikal ki travèse bann ble, blan, vèt ak jòn yo karakterize drapo sa a."
+      },
+      "de": {
+        "question": "Welches Land hat eine Flagge mit vier waagerechten Streifen und einem senkrechten roten Streifen?",
+        "options": {
+          "A": "Zentralafrikanische Republik",
+          "B": "Tschad",
+          "C": "Kamerun",
+          "D": "Gabun"
+        },
+        "explanation": "Der senkrechte rote Streifen, der die blauen, weißen, grünen und gelben Streifen kreuzt, kennzeichnet diese Flagge."
+      },
+      "ar": {
+        "question": "أي دولة لها علم بأربعة أشرطة أفقية وشريط أحمر عمودي؟",
+        "options": {
+          "A": "جمهورية أفريقيا الوسطى",
+          "B": "تشاد",
+          "C": "الكاميرون",
+          "D": "الغابون"
+        },
+        "explanation": "الشريط الأحمر العمودي الذي يقطع الأشرطة الزرقاء والبيضاء والخضراء والصفراء يميز هذا العلم."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗有四条横纹和一条红色竖纹？",
+        "options": {
+          "A": "中非共和国",
+          "B": "乍得",
+          "C": "喀麦隆",
+          "D": "加蓬"
+        },
+        "explanation": "红色竖条穿过蓝、白、绿、黄横条，这是中非共和国国旗的特征。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-018",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/td.png",
+    "imageAlt": "Drapeau du Tchad",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau vertical bleu, jaune et rouge ?",
+        "options": {
+          "A": "Roumanie",
+          "B": "Tchad",
+          "C": "Moldavie",
+          "D": "Andorre"
+        },
+        "explanation": "Les trois bandes verticales bleu, jaune et rouge forment le drapeau du Tchad."
+      },
+      "en": {
+        "question": "Which country has a vertical blue, yellow and red flag?",
+        "options": {
+          "A": "Romania",
+          "B": "Chad",
+          "C": "Moldova",
+          "D": "Andorra"
+        },
+        "explanation": "The three vertical blue, yellow and red stripes form Chad's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera vertical azul, amarilla y roja?",
+        "options": {
+          "A": "Rumanía",
+          "B": "Chad",
+          "C": "Moldavia",
+          "D": "Andorra"
+        },
+        "explanation": "Las tres franjas verticales azul, amarilla y roja forman la bandera de Chad."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vertical azul, amarela e vermelha?",
+        "options": {
+          "A": "Romênia",
+          "B": "Chade",
+          "C": "Moldávia",
+          "D": "Andorra"
+        },
+        "explanation": "As três faixas verticais azul, amarela e vermelha formam a bandeira do Chade."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo vètikal ble, jòn ak wouj?",
+        "options": {
+          "A": "Woumani",
+          "B": "Chad",
+          "C": "Moldavi",
+          "D": "Andò"
+        },
+        "explanation": "Twa bann vètikal ble, jòn ak wouj yo fòme drapo Chad."
+      },
+      "de": {
+        "question": "Welches Land hat eine vertikale blau-gelb-rote Flagge?",
+        "options": {
+          "A": "Rumänien",
+          "B": "Tschad",
+          "C": "Moldau",
+          "D": "Andorra"
+        },
+        "explanation": "Die drei vertikalen blauen, gelben und roten Streifen bilden die Flagge des Tschad."
+      },
+      "ar": {
+        "question": "أي دولة لها علم عمودي أزرق وأصفر وأحمر؟",
+        "options": {
+          "A": "رومانيا",
+          "B": "تشاد",
+          "C": "مولدوفا",
+          "D": "أندورا"
+        },
+        "explanation": "الأشرطة العمودية الزرقاء والصفراء والحمراء تشكل علم تشاد."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗由蓝、黄、红三条竖纹组成？",
+        "options": {
+          "A": "罗马尼亚",
+          "B": "乍得",
+          "C": "摩尔多瓦",
+          "D": "安道尔"
+        },
+        "explanation": "蓝、黄、红三条竖纹组成乍得国旗。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-019",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/gh.png",
+    "imageAlt": "Drapeau du Ghana",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau rouge, jaune et vert avec une étoile noire ?",
+        "options": {
+          "A": "Cameroun",
+          "B": "Burkina Faso",
+          "C": "Ghana",
+          "D": "Bénin"
+        },
+        "explanation": "L'étoile noire au centre de la bande jaune identifie le drapeau du Ghana."
+      },
+      "en": {
+        "question": "Which country has a red, yellow and green flag with a black star?",
+        "options": {
+          "A": "Cameroon",
+          "B": "Burkina Faso",
+          "C": "Ghana",
+          "D": "Benin"
+        },
+        "explanation": "The black star in the center of the yellow stripe identifies Ghana's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera roja, amarilla y verde con una estrella negra?",
+        "options": {
+          "A": "Camerún",
+          "B": "Burkina Faso",
+          "C": "Ghana",
+          "D": "Benín"
+        },
+        "explanation": "La estrella negra en el centro de la franja amarilla identifica la bandera de Ghana."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vermelha, amarela e verde com uma estrela preta?",
+        "options": {
+          "A": "Camarões",
+          "B": "Burkina Faso",
+          "C": "Gana",
+          "D": "Benim"
+        },
+        "explanation": "A estrela preta no centro da faixa amarela identifica a bandeira de Gana."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo wouj, jòn ak vèt sa a ak yon zetwal nwa?",
+        "options": {
+          "A": "Kamewoun",
+          "B": "Burkina Faso",
+          "C": "Gana",
+          "D": "Benin"
+        },
+        "explanation": "Zetwal nwa ki nan mitan bann jòn nan idantifye drapo Gana."
+      },
+      "de": {
+        "question": "Welches Land hat eine rot-gelb-grüne Flagge mit einem schwarzen Stern?",
+        "options": {
+          "A": "Kamerun",
+          "B": "Burkina Faso",
+          "C": "Ghana",
+          "D": "Benin"
+        },
+        "explanation": "Der schwarze Stern in der Mitte des gelben Streifens kennzeichnet Ghanas Flagge."
+      },
+      "ar": {
+        "question": "أي دولة لها علم أحمر وأصفر وأخضر يحمل نجمة سوداء؟",
+        "options": {
+          "A": "الكاميرون",
+          "B": "بوركينا فاسو",
+          "C": "غانا",
+          "D": "بنين"
+        },
+        "explanation": "النجمة السوداء في وسط الشريط الأصفر تميز علم غانا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的红黄绿三色旗中央有一颗黑星？",
+        "options": {
+          "A": "喀麦隆",
+          "B": "布基纳法索",
+          "C": "加纳",
+          "D": "贝宁"
+        },
+        "explanation": "黄色横条中央的黑星是加纳国旗的标志。"
+      }
+    }
+  },
+  {
+    "id": "FLA-007-020",
+    "categoryId": "flags",
+    "seriesId": "FLA-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/ci.png",
+    "imageAlt": "Drapeau de la Côte d'Ivoire",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un drapeau vertical orange, blanc et vert ?",
+        "options": {
+          "A": "Irlande",
+          "B": "Italie",
+          "C": "Niger",
+          "D": "Côte d'Ivoire"
+        },
+        "explanation": "Les bandes verticales orange, blanche et verte forment le drapeau de la Côte d'Ivoire."
+      },
+      "en": {
+        "question": "Which country has a vertical orange, white and green flag?",
+        "options": {
+          "A": "Ireland",
+          "B": "Italy",
+          "C": "Niger",
+          "D": "Ivory Coast"
+        },
+        "explanation": "The vertical orange, white and green stripes form the flag of Ivory Coast."
+      },
+      "es": {
+        "question": "¿Qué país tiene una bandera vertical naranja, blanca y verde?",
+        "options": {
+          "A": "Irlanda",
+          "B": "Italia",
+          "C": "Níger",
+          "D": "Costa de Marfil"
+        },
+        "explanation": "Las franjas verticales naranja, blanca y verde forman la bandera de Costa de Marfil."
+      },
+      "pt": {
+        "question": "Qual país tem uma bandeira vertical laranja, branca e verde?",
+        "options": {
+          "A": "Irlanda",
+          "B": "Itália",
+          "C": "Níger",
+          "D": "Costa do Marfim"
+        },
+        "explanation": "As faixas verticais laranja, branca e verde formam a bandeira da Costa do Marfim."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon drapo vètikal zoranj, blan ak vèt?",
+        "options": {
+          "A": "Iland",
+          "B": "Itali",
+          "C": "Nijè",
+          "D": "Kotdivwa"
+        },
+        "explanation": "Twa bann vètikal zoranj, blan ak vèt yo fòme drapo Kotdivwa."
+      },
+      "de": {
+        "question": "Welches Land hat eine vertikale orange-weiß-grüne Flagge?",
+        "options": {
+          "A": "Irland",
+          "B": "Italien",
+          "C": "Niger",
+          "D": "Elfenbeinküste"
+        },
+        "explanation": "Die vertikalen orangefarbenen, weißen und grünen Streifen bilden die Flagge der Elfenbeinküste."
+      },
+      "ar": {
+        "question": "أي دولة لها علم عمودي برتقالي وأبيض وأخضر؟",
+        "options": {
+          "A": "أيرلندا",
+          "B": "إيطاليا",
+          "C": "النيجر",
+          "D": "ساحل العاج"
+        },
+        "explanation": "الأشرطة العمودية البرتقالية والبيضاء والخضراء تشكل علم ساحل العاج."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗由橙、白、绿三条竖纹组成？",
+        "options": {
+          "A": "爱尔兰",
+          "B": "意大利",
+          "C": "尼日尔",
+          "D": "科特迪瓦"
+        },
+        "explanation": "橙、白、绿三条竖纹组成科特迪瓦国旗。"
+      }
+    }
+  }
+]

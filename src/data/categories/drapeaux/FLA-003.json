@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "FLA-003-001",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/at.png",
+    "imageAlt": "Drapeau de l'Autriche",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau ?",
+        "options": {
+          "A": "Autriche",
+          "B": "Hongrie",
+          "C": "Pologne",
+          "D": "Danemark"
+        },
+        "explanation": "Ce drapeau rouge, blanc et rouge appartient à l'Autriche."
+      },
+      "en": {
+        "question": "Which country has this flag?",
+        "options": {
+          "A": "Austria",
+          "B": "Hungary",
+          "C": "Poland",
+          "D": "Denmark"
+        },
+        "explanation": "This red, white and red flag belongs to Austria."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera?",
+        "options": {
+          "A": "Austria",
+          "B": "Hungría",
+          "C": "Polonia",
+          "D": "Dinamarca"
+        },
+        "explanation": "Esta bandera roja, blanca y roja pertenece a Austria."
+      },
+      "pt": {
+        "question": "Qual país possui esta bandeira?",
+        "options": {
+          "A": "Áustria",
+          "B": "Hungria",
+          "C": "Polônia",
+          "D": "Dinamarca"
+        },
+        "explanation": "Esta bandeira vermelha, branca e vermelha pertence à Áustria."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo sa a?",
+        "options": {
+          "A": "Otrich",
+          "B": "Ongri",
+          "C": "Polòy",
+          "D": "Dànmak"
+        },
+        "explanation": "Drapo wouj, blan ak wouj sa a se drapo Otrich."
+      },
+      "de": {
+        "question": "Welches Land hat diese Flagge?",
+        "options": {
+          "A": "Österreich",
+          "B": "Ungarn",
+          "C": "Polen",
+          "D": "Dänemark"
+        },
+        "explanation": "Diese rot-weiß-rote Flagge gehört zu Österreich."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم؟",
+        "options": {
+          "A": "النمسا",
+          "B": "المجر",
+          "C": "بولندا",
+          "D": "الدنمارك"
+        },
+        "explanation": "هذا العلم الأحمر والأبيض والأحمر هو علم النمسا."
+      },
+      "zh-CN": {
+        "question": "哪个国家拥有这面国旗？",
+        "options": {
+          "A": "奥地利",
+          "B": "匈牙利",
+          "C": "波兰",
+          "D": "丹麦"
+        },
+        "explanation": "这面红白红三色旗是奥地利国旗。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-002",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/dk.png",
+    "imageAlt": "Drapeau du Danemark",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Suisse",
+          "B": "Danemark",
+          "C": "Norvège",
+          "D": "Islande"
+        },
+        "explanation": "La croix blanche sur fond rouge est celle du Danemark."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Switzerland",
+          "B": "Denmark",
+          "C": "Norway",
+          "D": "Iceland"
+        },
+        "explanation": "The white cross on a red background is Denmark's flag."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Suiza",
+          "B": "Dinamarca",
+          "C": "Noruega",
+          "D": "Islandia"
+        },
+        "explanation": "La cruz blanca sobre fondo rojo es la bandera de Dinamarca."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Suíça",
+          "B": "Dinamarca",
+          "C": "Noruega",
+          "D": "Islândia"
+        },
+        "explanation": "A cruz branca sobre fundo vermelho é a bandeira da Dinamarca."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Swis",
+          "B": "Dànmak",
+          "C": "Nòvèj",
+          "D": "Islann"
+        },
+        "explanation": "Kwa blan sou fon wouj la se drapo Dànmak."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Schweiz",
+          "B": "Dänemark",
+          "C": "Norwegen",
+          "D": "Island"
+        },
+        "explanation": "Das weiße Kreuz auf rotem Grund ist die Flagge Dänemarks."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "سويسرا",
+          "B": "الدنمارك",
+          "C": "النرويج",
+          "D": "آيسلندا"
+        },
+        "explanation": "الصليب الأبيض على الخلفية الحمراء هو علم الدنمارك."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "瑞士",
+          "B": "丹麦",
+          "C": "挪威",
+          "D": "冰岛"
+        },
+        "explanation": "红底白色十字是丹麦国旗。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-003",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/fi.png",
+    "imageAlt": "Drapeau de la Finlande",
+    "translations": {
+      "fr": {
+        "question": "Quel pays est représenté par ce drapeau ?",
+        "options": {
+          "A": "Suède",
+          "B": "Islande",
+          "C": "Finlande",
+          "D": "Norvège"
+        },
+        "explanation": "La croix bleue sur fond blanc caractérise le drapeau finlandais."
+      },
+      "en": {
+        "question": "Which country is represented by this flag?",
+        "options": {
+          "A": "Sweden",
+          "B": "Iceland",
+          "C": "Finland",
+          "D": "Norway"
+        },
+        "explanation": "The blue cross on a white background identifies Finland's flag."
+      },
+      "es": {
+        "question": "¿Qué país está representado por esta bandera?",
+        "options": {
+          "A": "Suecia",
+          "B": "Islandia",
+          "C": "Finlandia",
+          "D": "Noruega"
+        },
+        "explanation": "La cruz azul sobre fondo blanco identifica la bandera de Finlandia."
+      },
+      "pt": {
+        "question": "Qual país é representado por esta bandeira?",
+        "options": {
+          "A": "Suécia",
+          "B": "Islândia",
+          "C": "Finlândia",
+          "D": "Noruega"
+        },
+        "explanation": "A cruz azul sobre fundo branco identifica a bandeira da Finlândia."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Syèd",
+          "B": "Islann",
+          "C": "Fenlann",
+          "D": "Nòvèj"
+        },
+        "explanation": "Kwa ble sou fon blan an se drapo Fenlann."
+      },
+      "de": {
+        "question": "Welches Land wird durch diese Flagge dargestellt?",
+        "options": {
+          "A": "Schweden",
+          "B": "Island",
+          "C": "Finnland",
+          "D": "Norwegen"
+        },
+        "explanation": "Das blaue Kreuz auf weißem Grund kennzeichnet die finnische Flagge."
+      },
+      "ar": {
+        "question": "أي دولة يمثلها هذا العلم؟",
+        "options": {
+          "A": "السويد",
+          "B": "آيسلندا",
+          "C": "فنلندا",
+          "D": "النرويج"
+        },
+        "explanation": "الصليب الأزرق على الخلفية البيضاء يميز علم فنلندا."
+      },
+      "zh-CN": {
+        "question": "这面国旗代表哪个国家？",
+        "options": {
+          "A": "瑞典",
+          "B": "冰岛",
+          "C": "芬兰",
+          "D": "挪威"
+        },
+        "explanation": "白底蓝色十字是芬兰国旗的特征。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-004",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/is.png",
+    "imageAlt": "Drapeau de l'Islande",
+    "translations": {
+      "fr": {
+        "question": "De quel pays ce drapeau est-il le symbole ?",
+        "options": {
+          "A": "Finlande",
+          "B": "Danemark",
+          "C": "Suède",
+          "D": "Islande"
+        },
+        "explanation": "Le drapeau islandais présente une croix rouge bordée de blanc sur fond bleu."
+      },
+      "en": {
+        "question": "Which country does this flag symbolize?",
+        "options": {
+          "A": "Finland",
+          "B": "Denmark",
+          "C": "Sweden",
+          "D": "Iceland"
+        },
+        "explanation": "Iceland's flag has a red cross outlined in white on a blue background."
+      },
+      "es": {
+        "question": "¿Qué país simboliza esta bandera?",
+        "options": {
+          "A": "Finlandia",
+          "B": "Dinamarca",
+          "C": "Suecia",
+          "D": "Islandia"
+        },
+        "explanation": "La bandera islandesa tiene una cruz roja bordeada de blanco sobre fondo azul."
+      },
+      "pt": {
+        "question": "Que país esta bandeira simboliza?",
+        "options": {
+          "A": "Finlândia",
+          "B": "Dinamarca",
+          "C": "Suécia",
+          "D": "Islândia"
+        },
+        "explanation": "A bandeira islandesa tem uma cruz vermelha contornada de branco sobre fundo azul."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Fenlann",
+          "B": "Dànmak",
+          "C": "Syèd",
+          "D": "Islann"
+        },
+        "explanation": "Drapo Islann gen yon kwa wouj ki gen bò blan sou fon ble."
+      },
+      "de": {
+        "question": "Welches Land symbolisiert diese Flagge?",
+        "options": {
+          "A": "Finnland",
+          "B": "Dänemark",
+          "C": "Schweden",
+          "D": "Island"
+        },
+        "explanation": "Die isländische Flagge zeigt ein rot-weiß umrandetes Kreuz auf blauem Grund."
+      },
+      "ar": {
+        "question": "أي دولة يرمز إليها هذا العلم؟",
+        "options": {
+          "A": "فنلندا",
+          "B": "الدنمارك",
+          "C": "السويد",
+          "D": "آيسلندا"
+        },
+        "explanation": "يحتوي علم آيسلندا على صليب أحمر محاط بالأبيض على خلفية زرقاء."
+      },
+      "zh-CN": {
+        "question": "这面国旗象征哪个国家？",
+        "options": {
+          "A": "芬兰",
+          "B": "丹麦",
+          "C": "瑞典",
+          "D": "冰岛"
+        },
+        "explanation": "冰岛国旗是在蓝色背景上带白边的红色十字。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-005",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/cz.png",
+    "imageAlt": "Drapeau de la Tchéquie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un triangle bleu à gauche sur ce drapeau ?",
+        "options": {
+          "A": "Tchéquie",
+          "B": "Slovaquie",
+          "C": "Slovénie",
+          "D": "Croatie"
+        },
+        "explanation": "Le triangle bleu à gauche distingue le drapeau de la Tchéquie."
+      },
+      "en": {
+        "question": "Which country has a blue triangle on the left of this flag?",
+        "options": {
+          "A": "Czechia",
+          "B": "Slovakia",
+          "C": "Slovenia",
+          "D": "Croatia"
+        },
+        "explanation": "The blue triangle on the left distinguishes the flag of Czechia."
+      },
+      "es": {
+        "question": "¿Qué país tiene un triángulo azul a la izquierda en esta bandera?",
+        "options": {
+          "A": "Chequia",
+          "B": "Eslovaquia",
+          "C": "Eslovenia",
+          "D": "Croacia"
+        },
+        "explanation": "El triángulo azul a la izquierda distingue la bandera de Chequia."
+      },
+      "pt": {
+        "question": "Qual país tem um triângulo azul à esquerda nesta bandeira?",
+        "options": {
+          "A": "Tchéquia",
+          "B": "Eslováquia",
+          "C": "Eslovênia",
+          "D": "Croácia"
+        },
+        "explanation": "O triângulo azul à esquerda distingue a bandeira da Tchéquia."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon triyang ble sou bò goch drapo sa a?",
+        "options": {
+          "A": "Tcheki",
+          "B": "Slovaki",
+          "C": "Sloveni",
+          "D": "Kwoasi"
+        },
+        "explanation": "Triyang ble sou bò goch la fè drapo Tcheki a diferan."
+      },
+      "de": {
+        "question": "Welches Land hat ein blaues Dreieck links auf dieser Flagge?",
+        "options": {
+          "A": "Tschechien",
+          "B": "Slowakei",
+          "C": "Slowenien",
+          "D": "Kroatien"
+        },
+        "explanation": "Das blaue Dreieck links kennzeichnet die Flagge Tschechiens."
+      },
+      "ar": {
+        "question": "أي دولة يظهر علمها مثلث أزرق على اليسار؟",
+        "options": {
+          "A": "التشيك",
+          "B": "سلوفاكيا",
+          "C": "سلوفينيا",
+          "D": "كرواتيا"
+        },
+        "explanation": "المثلث الأزرق على اليسار يميز علم التشيك."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗左侧有一个蓝色三角形？",
+        "options": {
+          "A": "捷克",
+          "B": "斯洛伐克",
+          "C": "斯洛文尼亚",
+          "D": "克罗地亚"
+        },
+        "explanation": "左侧的蓝色三角形是捷克国旗的显著特征。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-006",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/sk.png",
+    "imageAlt": "Drapeau de la Slovaquie",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau avec un blason près du mât ?",
+        "options": {
+          "A": "Slovénie",
+          "B": "Slovaquie",
+          "C": "Serbie",
+          "D": "Croatie"
+        },
+        "explanation": "Le drapeau slovaque porte un blason près du côté gauche."
+      },
+      "en": {
+        "question": "Which country has this flag with a coat of arms near the hoist?",
+        "options": {
+          "A": "Slovenia",
+          "B": "Slovakia",
+          "C": "Serbia",
+          "D": "Croatia"
+        },
+        "explanation": "The Slovak flag displays a coat of arms near the left side."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera con un escudo cerca del asta?",
+        "options": {
+          "A": "Eslovenia",
+          "B": "Eslovaquia",
+          "C": "Serbia",
+          "D": "Croacia"
+        },
+        "explanation": "La bandera eslovaca muestra un escudo cerca del lado izquierdo."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira com um brasão perto do mastro?",
+        "options": {
+          "A": "Eslovênia",
+          "B": "Eslováquia",
+          "C": "Sérvia",
+          "D": "Croácia"
+        },
+        "explanation": "A bandeira eslovaca apresenta um brasão perto do lado esquerdo."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo sa a ak yon anblèm bò poto a?",
+        "options": {
+          "A": "Sloveni",
+          "B": "Slovaki",
+          "C": "Sèbi",
+          "D": "Kwoasi"
+        },
+        "explanation": "Drapo Slovaki a gen yon anblèm toupre bò gòch la."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge mit einem Wappen nahe dem Mast?",
+        "options": {
+          "A": "Slowenien",
+          "B": "Slowakei",
+          "C": "Serbien",
+          "D": "Kroatien"
+        },
+        "explanation": "Die slowakische Flagge zeigt ein Wappen nahe der linken Seite."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم الذي يحمل شعارًا قرب السارية؟",
+        "options": {
+          "A": "سلوفينيا",
+          "B": "سلوفاكيا",
+          "C": "صربيا",
+          "D": "كرواتيا"
+        },
+        "explanation": "يحمل علم سلوفاكيا شعارًا قرب الجانب الأيسر."
+      },
+      "zh-CN": {
+        "question": "这面靠近旗杆一侧带有国徽的国旗属于哪个国家？",
+        "options": {
+          "A": "斯洛文尼亚",
+          "B": "斯洛伐克",
+          "C": "塞尔维亚",
+          "D": "克罗地亚"
+        },
+        "explanation": "斯洛伐克国旗左侧附近有一个国徽。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-007",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/hu.png",
+    "imageAlt": "Drapeau de la Hongrie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau composé de trois bandes horizontales rouge, blanche et verte ?",
+        "options": {
+          "A": "Bulgarie",
+          "B": "Italie",
+          "C": "Hongrie",
+          "D": "Iran"
+        },
+        "explanation": "Les bandes rouge, blanche et verte forment le drapeau de la Hongrie."
+      },
+      "en": {
+        "question": "Which country has this flag with horizontal red, white and green stripes?",
+        "options": {
+          "A": "Bulgaria",
+          "B": "Italy",
+          "C": "Hungary",
+          "D": "Iran"
+        },
+        "explanation": "The red, white and green stripes form Hungary's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera con franjas horizontales rojas, blancas y verdes?",
+        "options": {
+          "A": "Bulgaria",
+          "B": "Italia",
+          "C": "Hungría",
+          "D": "Irán"
+        },
+        "explanation": "Las franjas rojas, blancas y verdes forman la bandera de Hungría."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira com faixas horizontais vermelhas, brancas e verdes?",
+        "options": {
+          "A": "Bulgária",
+          "B": "Itália",
+          "C": "Hungria",
+          "D": "Irã"
+        },
+        "explanation": "As faixas vermelha, branca e verde formam a bandeira da Hungria."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo ki gen bann wouj, blan ak vèt orizontal?",
+        "options": {
+          "A": "Bilgari",
+          "B": "Itali",
+          "C": "Ongri",
+          "D": "Iran"
+        },
+        "explanation": "Bann wouj, blan ak vèt yo fòme drapo Ongri."
+      },
+      "de": {
+        "question": "Welches Land hat diese Flagge mit horizontalen roten, weißen und grünen Streifen?",
+        "options": {
+          "A": "Bulgarien",
+          "B": "Italien",
+          "C": "Ungarn",
+          "D": "Iran"
+        },
+        "explanation": "Die roten, weißen und grünen Streifen bilden die Flagge Ungarns."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم ذي الأشرطة الأفقية الحمراء والبيضاء والخضراء؟",
+        "options": {
+          "A": "بلغاريا",
+          "B": "إيطاليا",
+          "C": "المجر",
+          "D": "إيران"
+        },
+        "explanation": "الأشرطة الحمراء والبيضاء والخضراء تشكل علم المجر."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗由红、白、绿三条横纹组成？",
+        "options": {
+          "A": "保加利亚",
+          "B": "意大利",
+          "C": "匈牙利",
+          "D": "伊朗"
+        },
+        "explanation": "红、白、绿三条横纹组成匈牙利国旗。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-008",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/ro.png",
+    "imageAlt": "Drapeau de la Roumanie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau vertical bleu, jaune et rouge ?",
+        "options": {
+          "A": "Tchad",
+          "B": "Moldavie",
+          "C": "Andorre",
+          "D": "Roumanie"
+        },
+        "explanation": "Les trois bandes verticales bleue, jaune et rouge composent le drapeau roumain."
+      },
+      "en": {
+        "question": "Which country has this vertical blue, yellow and red flag?",
+        "options": {
+          "A": "Chad",
+          "B": "Moldova",
+          "C": "Andorra",
+          "D": "Romania"
+        },
+        "explanation": "The three vertical blue, yellow and red stripes make up Romania's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera vertical azul, amarilla y roja?",
+        "options": {
+          "A": "Chad",
+          "B": "Moldavia",
+          "C": "Andorra",
+          "D": "Rumanía"
+        },
+        "explanation": "Las tres franjas verticales azul, amarilla y roja forman la bandera rumana."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira vertical azul, amarela e vermelha?",
+        "options": {
+          "A": "Chade",
+          "B": "Moldávia",
+          "C": "Andorra",
+          "D": "Romênia"
+        },
+        "explanation": "As três faixas verticais azul, amarela e vermelha formam a bandeira romena."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo vètikal ble, jòn ak wouj sa a?",
+        "options": {
+          "A": "Tchad",
+          "B": "Moldavi",
+          "C": "Andò",
+          "D": "Woumani"
+        },
+        "explanation": "Twa bann ble, jòn ak wouj yo fòme drapo Woumani."
+      },
+      "de": {
+        "question": "Welches Land hat diese vertikale blau-gelb-rote Flagge?",
+        "options": {
+          "A": "Tschad",
+          "B": "Moldau",
+          "C": "Andorra",
+          "D": "Rumänien"
+        },
+        "explanation": "Die drei senkrechten blauen, gelben und roten Streifen bilden die Flagge Rumäniens."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم ذي الألوان الرأسية الأزرق والأصفر والأحمر؟",
+        "options": {
+          "A": "تشاد",
+          "B": "مولدوفا",
+          "C": "أندورا",
+          "D": "رومانيا"
+        },
+        "explanation": "الأشرطة الرأسية الزرقاء والصفراء والحمراء تشكل علم رومانيا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗由蓝、黄、红三条竖纹组成？",
+        "options": {
+          "A": "乍得",
+          "B": "摩尔多瓦",
+          "C": "安道尔",
+          "D": "罗马尼亚"
+        },
+        "explanation": "蓝、黄、红三条竖纹组成罗马尼亚国旗。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-009",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/bg.png",
+    "imageAlt": "Drapeau de la Bulgarie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau blanc, vert et rouge ?",
+        "options": {
+          "A": "Bulgarie",
+          "B": "Hongrie",
+          "C": "Iran",
+          "D": "Italie"
+        },
+        "explanation": "Le drapeau de la Bulgarie comporte trois bandes horizontales blanche, verte et rouge."
+      },
+      "en": {
+        "question": "Which country has this white, green and red flag?",
+        "options": {
+          "A": "Bulgaria",
+          "B": "Hungary",
+          "C": "Iran",
+          "D": "Italy"
+        },
+        "explanation": "Bulgaria's flag has three horizontal stripes: white, green and red."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera blanca, verde y roja?",
+        "options": {
+          "A": "Bulgaria",
+          "B": "Hungría",
+          "C": "Irán",
+          "D": "Italia"
+        },
+        "explanation": "La bandera de Bulgaria tiene tres franjas horizontales: blanca, verde y roja."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira branca, verde e vermelha?",
+        "options": {
+          "A": "Bulgária",
+          "B": "Hungria",
+          "C": "Irã",
+          "D": "Itália"
+        },
+        "explanation": "A bandeira da Bulgária tem três faixas horizontais: branca, verde e vermelha."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo blan, vèt ak wouj sa a?",
+        "options": {
+          "A": "Bilgari",
+          "B": "Ongri",
+          "C": "Iran",
+          "D": "Itali"
+        },
+        "explanation": "Drapo Bilgari gen twa bann orizontal: blan, vèt ak wouj."
+      },
+      "de": {
+        "question": "Welches Land hat diese weiß-grün-rote Flagge?",
+        "options": {
+          "A": "Bulgarien",
+          "B": "Ungarn",
+          "C": "Iran",
+          "D": "Italien"
+        },
+        "explanation": "Die bulgarische Flagge hat drei horizontale Streifen: weiß, grün und rot."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم الأبيض والأخضر والأحمر؟",
+        "options": {
+          "A": "بلغاريا",
+          "B": "المجر",
+          "C": "إيران",
+          "D": "إيطاليا"
+        },
+        "explanation": "يتكون علم بلغاريا من ثلاثة أشرطة أفقية: الأبيض والأخضر والأحمر."
+      },
+      "zh-CN": {
+        "question": "哪个国家拥有这面白、绿、红三色国旗？",
+        "options": {
+          "A": "保加利亚",
+          "B": "匈牙利",
+          "C": "伊朗",
+          "D": "意大利"
+        },
+        "explanation": "保加利亚国旗由白、绿、红三条横纹组成。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-010",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/hr.png",
+    "imageAlt": "Drapeau de la Croatie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau avec un damier rouge et blanc au centre ?",
+        "options": {
+          "A": "Serbie",
+          "B": "Croatie",
+          "C": "Slovénie",
+          "D": "Slovaquie"
+        },
+        "explanation": "Le damier rouge et blanc au centre est l'emblème distinctif du drapeau croate."
+      },
+      "en": {
+        "question": "Which country has this flag with a red and white checkerboard in the center?",
+        "options": {
+          "A": "Serbia",
+          "B": "Croatia",
+          "C": "Slovenia",
+          "D": "Slovakia"
+        },
+        "explanation": "The red and white checkerboard in the center is distinctive on Croatia's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera con un tablero rojo y blanco en el centro?",
+        "options": {
+          "A": "Serbia",
+          "B": "Croacia",
+          "C": "Eslovenia",
+          "D": "Eslovaquia"
+        },
+        "explanation": "El tablero rojo y blanco del centro distingue la bandera croata."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira com um quadriculado vermelho e branco no centro?",
+        "options": {
+          "A": "Sérvia",
+          "B": "Croácia",
+          "C": "Eslovênia",
+          "D": "Eslováquia"
+        },
+        "explanation": "O quadriculado vermelho e branco no centro distingue a bandeira croata."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon damye wouj ak blan nan mitan drapo sa a?",
+        "options": {
+          "A": "Sèbi",
+          "B": "Kwoasi",
+          "C": "Sloveni",
+          "D": "Slovaki"
+        },
+        "explanation": "Damye wouj ak blan nan mitan an se yon siy espesyal drapo Kwoasi."
+      },
+      "de": {
+        "question": "Welches Land hat diese Flagge mit einem rot-weißen Schachbrett in der Mitte?",
+        "options": {
+          "A": "Serbien",
+          "B": "Kroatien",
+          "C": "Slowenien",
+          "D": "Slowakei"
+        },
+        "explanation": "Das rot-weiße Schachbrett in der Mitte ist ein besonderes Merkmal der kroatischen Flagge."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم الذي يحمل مربعات حمراء وبيضاء في الوسط؟",
+        "options": {
+          "A": "صربيا",
+          "B": "كرواتيا",
+          "C": "سلوفينيا",
+          "D": "سلوفاكيا"
+        },
+        "explanation": "المربعات الحمراء والبيضاء في الوسط تميز علم كرواتيا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗中央有红白棋盘图案？",
+        "options": {
+          "A": "塞尔维亚",
+          "B": "克罗地亚",
+          "C": "斯洛文尼亚",
+          "D": "斯洛伐克"
+        },
+        "explanation": "中央的红白棋盘图案是克罗地亚国旗的特色。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-011",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/rs.png",
+    "imageAlt": "Drapeau de la Serbie",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau tricolore avec un blason ?",
+        "options": {
+          "A": "Russie",
+          "B": "Slovaquie",
+          "C": "Serbie",
+          "D": "Croatie"
+        },
+        "explanation": "Le drapeau serbe présente des bandes rouge, bleue et blanche avec un blason."
+      },
+      "en": {
+        "question": "Which country has this tricolor flag with a coat of arms?",
+        "options": {
+          "A": "Russia",
+          "B": "Slovakia",
+          "C": "Serbia",
+          "D": "Croatia"
+        },
+        "explanation": "Serbia's flag has red, blue and white stripes with a coat of arms."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera tricolor con un escudo?",
+        "options": {
+          "A": "Rusia",
+          "B": "Eslovaquia",
+          "C": "Serbia",
+          "D": "Croacia"
+        },
+        "explanation": "La bandera serbia tiene franjas rojas, azules y blancas con un escudo."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira tricolor com um brasão?",
+        "options": {
+          "A": "Rússia",
+          "B": "Eslováquia",
+          "C": "Sérvia",
+          "D": "Croácia"
+        },
+        "explanation": "A bandeira sérvia tem faixas vermelhas, azuis e brancas com um brasão."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo twa koulè sa a ak yon anblèm?",
+        "options": {
+          "A": "Larisi",
+          "B": "Slovaki",
+          "C": "Sèbi",
+          "D": "Kwoasi"
+        },
+        "explanation": "Drapo Sèbi gen bann wouj, ble ak blan ansanm ak yon anblèm."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese dreifarbige Flagge mit einem Wappen?",
+        "options": {
+          "A": "Russland",
+          "B": "Slowakei",
+          "C": "Serbien",
+          "D": "Kroatien"
+        },
+        "explanation": "Die serbische Flagge hat rote, blaue und weiße Streifen sowie ein Wappen."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم الثلاثي الألوان الذي يحمل شعارًا؟",
+        "options": {
+          "A": "روسيا",
+          "B": "سلوفاكيا",
+          "C": "صربيا",
+          "D": "كرواتيا"
+        },
+        "explanation": "يحمل علم صربيا أشرطة حمراء وزرقاء وبيضاء مع شعار."
+      },
+      "zh-CN": {
+        "question": "这面带有国徽的三色旗属于哪个国家？",
+        "options": {
+          "A": "俄罗斯",
+          "B": "斯洛伐克",
+          "C": "塞尔维亚",
+          "D": "克罗地亚"
+        },
+        "explanation": "塞尔维亚国旗由红、蓝、白条纹和国徽组成。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-012",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/al.png",
+    "imageAlt": "Drapeau de l'Albanie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un aigle noir à deux têtes sur un fond rouge ?",
+        "options": {
+          "A": "Monténégro",
+          "B": "Serbie",
+          "C": "Macédoine du Nord",
+          "D": "Albanie"
+        },
+        "explanation": "L'aigle noir à deux têtes est au centre du drapeau albanais."
+      },
+      "en": {
+        "question": "Which country has a black double-headed eagle on a red background?",
+        "options": {
+          "A": "Montenegro",
+          "B": "Serbia",
+          "C": "North Macedonia",
+          "D": "Albania"
+        },
+        "explanation": "The black double-headed eagle is at the center of Albania's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene un águila negra de dos cabezas sobre fondo rojo?",
+        "options": {
+          "A": "Montenegro",
+          "B": "Serbia",
+          "C": "Macedonia del Norte",
+          "D": "Albania"
+        },
+        "explanation": "El águila negra de dos cabezas está en el centro de la bandera albanesa."
+      },
+      "pt": {
+        "question": "Qual país tem uma águia negra de duas cabeças sobre fundo vermelho?",
+        "options": {
+          "A": "Montenegro",
+          "B": "Sérvia",
+          "C": "Macedônia do Norte",
+          "D": "Albânia"
+        },
+        "explanation": "A águia negra de duas cabeças fica no centro da bandeira albanesa."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon malfini nwa ki gen de tèt sou fon wouj?",
+        "options": {
+          "A": "Montenegwo",
+          "B": "Sèbi",
+          "C": "Masedwàn di Nò",
+          "D": "Albani"
+        },
+        "explanation": "Malfini nwa ki gen de tèt la nan mitan drapo Albani."
+      },
+      "de": {
+        "question": "Welches Land hat einen schwarzen Doppeladler auf rotem Hintergrund?",
+        "options": {
+          "A": "Montenegro",
+          "B": "Serbien",
+          "C": "Nordmazedonien",
+          "D": "Albanien"
+        },
+        "explanation": "Der schwarze Doppeladler befindet sich in der Mitte der albanischen Flagge."
+      },
+      "ar": {
+        "question": "أي دولة تملك نسرًا أسود ذا رأسين على خلفية حمراء؟",
+        "options": {
+          "A": "الجبل الأسود",
+          "B": "صربيا",
+          "C": "مقدونيا الشمالية",
+          "D": "ألبانيا"
+        },
+        "explanation": "يقع النسر الأسود ذو الرأسين في وسط علم ألبانيا."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗在红色背景上有一只黑色双头鹰？",
+        "options": {
+          "A": "黑山",
+          "B": "塞尔维亚",
+          "C": "北马其顿",
+          "D": "阿尔巴尼亚"
+        },
+        "explanation": "黑色双头鹰位于阿尔巴尼亚国旗中央。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-013",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/lt.png",
+    "imageAlt": "Drapeau de la Lituanie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau jaune, vert et rouge ?",
+        "options": {
+          "A": "Lituanie",
+          "B": "Lettonie",
+          "C": "Estonie",
+          "D": "Arménie"
+        },
+        "explanation": "Les trois bandes horizontales jaune, verte et rouge sont celles de la Lituanie."
+      },
+      "en": {
+        "question": "Which country has this yellow, green and red flag?",
+        "options": {
+          "A": "Lithuania",
+          "B": "Latvia",
+          "C": "Estonia",
+          "D": "Armenia"
+        },
+        "explanation": "The horizontal yellow, green and red stripes belong to Lithuania."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera amarilla, verde y roja?",
+        "options": {
+          "A": "Lituania",
+          "B": "Letonia",
+          "C": "Estonia",
+          "D": "Armenia"
+        },
+        "explanation": "Las franjas horizontales amarilla, verde y roja pertenecen a Lituania."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira amarela, verde e vermelha?",
+        "options": {
+          "A": "Lituânia",
+          "B": "Letônia",
+          "C": "Estônia",
+          "D": "Armênia"
+        },
+        "explanation": "As faixas horizontais amarela, verde e vermelha pertencem à Lituânia."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo jòn, vèt ak wouj sa a?",
+        "options": {
+          "A": "Lityani",
+          "B": "Letoni",
+          "C": "Estoni",
+          "D": "Amenni"
+        },
+        "explanation": "Bann jòn, vèt ak wouj yo se koulè drapo Lityani."
+      },
+      "de": {
+        "question": "Welches Land hat diese gelb-grün-rote Flagge?",
+        "options": {
+          "A": "Litauen",
+          "B": "Lettland",
+          "C": "Estland",
+          "D": "Armenien"
+        },
+        "explanation": "Die horizontalen gelben, grünen und roten Streifen gehören zu Litauen."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم الأصفر والأخضر والأحمر؟",
+        "options": {
+          "A": "ليتوانيا",
+          "B": "لاتفيا",
+          "C": "إستونيا",
+          "D": "أرمينيا"
+        },
+        "explanation": "الأشرطة الأفقية الصفراء والخضراء والحمراء هي ألوان علم ليتوانيا."
+      },
+      "zh-CN": {
+        "question": "哪个国家拥有这面黄、绿、红三色国旗？",
+        "options": {
+          "A": "立陶宛",
+          "B": "拉脱维亚",
+          "C": "爱沙尼亚",
+          "D": "亚美尼亚"
+        },
+        "explanation": "黄、绿、红三条横纹属于立陶宛国旗。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-014",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/lv.png",
+    "imageAlt": "Drapeau de la Lettonie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau rouge foncé, blanc et rouge foncé ?",
+        "options": {
+          "A": "Autriche",
+          "B": "Lettonie",
+          "C": "Pérou",
+          "D": "Lituanie"
+        },
+        "explanation": "La Lettonie possède deux bandes rouge foncé séparées par une bande blanche plus étroite."
+      },
+      "en": {
+        "question": "Which country has this dark red, white and dark red flag?",
+        "options": {
+          "A": "Austria",
+          "B": "Latvia",
+          "C": "Peru",
+          "D": "Lithuania"
+        },
+        "explanation": "Latvia has two dark red bands separated by a narrower white band."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera rojo oscuro, blanco y rojo oscuro?",
+        "options": {
+          "A": "Austria",
+          "B": "Letonia",
+          "C": "Perú",
+          "D": "Lituania"
+        },
+        "explanation": "Letonia tiene dos franjas rojo oscuro separadas por una franja blanca más estrecha."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira vermelho-escuro, branca e vermelho-escuro?",
+        "options": {
+          "A": "Áustria",
+          "B": "Letônia",
+          "C": "Peru",
+          "D": "Lituânia"
+        },
+        "explanation": "A Letônia tem duas faixas vermelho-escuras separadas por uma faixa branca mais estreita."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo wouj fonse, blan ak wouj fonse sa a?",
+        "options": {
+          "A": "Otrich",
+          "B": "Letoni",
+          "C": "Pewou",
+          "D": "Lityani"
+        },
+        "explanation": "Letoni gen de bann wouj fonse ak yon bann blan ki pi etwat nan mitan."
+      },
+      "de": {
+        "question": "Welches Land hat diese dunkelrote, weiße und dunkelrote Flagge?",
+        "options": {
+          "A": "Österreich",
+          "B": "Lettland",
+          "C": "Peru",
+          "D": "Litauen"
+        },
+        "explanation": "Lettland hat zwei dunkelrote Streifen, die durch einen schmaleren weißen Streifen getrennt sind."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم الأحمر الداكن والأبيض والأحمر الداكن؟",
+        "options": {
+          "A": "النمسا",
+          "B": "لاتفيا",
+          "C": "بيرو",
+          "D": "ليتوانيا"
+        },
+        "explanation": "يتكون علم لاتفيا من شريطين أحمرين داكنين يفصل بينهما شريط أبيض أضيق."
+      },
+      "zh-CN": {
+        "question": "哪个国家拥有深红、白、深红三条横纹的国旗？",
+        "options": {
+          "A": "奥地利",
+          "B": "拉脱维亚",
+          "C": "秘鲁",
+          "D": "立陶宛"
+        },
+        "explanation": "拉脱维亚国旗有两条深红色横纹，中间是一条较窄的白色横纹。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-015",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/ee.png",
+    "imageAlt": "Drapeau de l'Estonie",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau bleu, noir et blanc ?",
+        "options": {
+          "A": "Lituanie",
+          "B": "Finlande",
+          "C": "Estonie",
+          "D": "Lettonie"
+        },
+        "explanation": "Le drapeau estonien comporte trois bandes horizontales bleue, noire et blanche."
+      },
+      "en": {
+        "question": "Which country has this blue, black and white flag?",
+        "options": {
+          "A": "Lithuania",
+          "B": "Finland",
+          "C": "Estonia",
+          "D": "Latvia"
+        },
+        "explanation": "Estonia's flag has three horizontal stripes: blue, black and white."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera azul, negra y blanca?",
+        "options": {
+          "A": "Lituania",
+          "B": "Finlandia",
+          "C": "Estonia",
+          "D": "Letonia"
+        },
+        "explanation": "La bandera de Estonia tiene tres franjas horizontales: azul, negra y blanca."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira azul, preta e branca?",
+        "options": {
+          "A": "Lituânia",
+          "B": "Finlândia",
+          "C": "Estônia",
+          "D": "Letônia"
+        },
+        "explanation": "A bandeira da Estônia tem três faixas horizontais: azul, preta e branca."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo ble, nwa ak blan sa a?",
+        "options": {
+          "A": "Lityani",
+          "B": "Fenlann",
+          "C": "Estoni",
+          "D": "Letoni"
+        },
+        "explanation": "Drapo Estoni gen twa bann orizontal: ble, nwa ak blan."
+      },
+      "de": {
+        "question": "Welches Land hat diese blau-schwarz-weiße Flagge?",
+        "options": {
+          "A": "Litauen",
+          "B": "Finnland",
+          "C": "Estland",
+          "D": "Lettland"
+        },
+        "explanation": "Die estnische Flagge hat drei horizontale Streifen: blau, schwarz und weiß."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم الأزرق والأسود والأبيض؟",
+        "options": {
+          "A": "ليتوانيا",
+          "B": "فنلندا",
+          "C": "إستونيا",
+          "D": "لاتفيا"
+        },
+        "explanation": "يتكون علم إستونيا من ثلاثة أشرطة أفقية: الأزرق والأسود والأبيض."
+      },
+      "zh-CN": {
+        "question": "哪个国家拥有蓝、黑、白三色国旗？",
+        "options": {
+          "A": "立陶宛",
+          "B": "芬兰",
+          "C": "爱沙尼亚",
+          "D": "拉脱维亚"
+        },
+        "explanation": "爱沙尼亚国旗由蓝、黑、白三条横纹组成。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-016",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/cy.png",
+    "imageAlt": "Drapeau de Chypre",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède une carte de son territoire sur un fond blanc ?",
+        "options": {
+          "A": "Malte",
+          "B": "Grèce",
+          "C": "Crète",
+          "D": "Chypre"
+        },
+        "explanation": "La carte cuivrée de l'île apparaît au centre du drapeau de Chypre."
+      },
+      "en": {
+        "question": "Which country has a map of its territory on a white background?",
+        "options": {
+          "A": "Malta",
+          "B": "Greece",
+          "C": "Crete",
+          "D": "Cyprus"
+        },
+        "explanation": "The copper-colored map of the island appears in the center of Cyprus's flag."
+      },
+      "es": {
+        "question": "¿Qué país tiene un mapa de su territorio sobre fondo blanco?",
+        "options": {
+          "A": "Malta",
+          "B": "Grecia",
+          "C": "Creta",
+          "D": "Chipre"
+        },
+        "explanation": "El mapa de color cobrizo de la isla aparece en el centro de la bandera de Chipre."
+      },
+      "pt": {
+        "question": "Qual país tem um mapa de seu território sobre fundo branco?",
+        "options": {
+          "A": "Malta",
+          "B": "Grécia",
+          "C": "Creta",
+          "D": "Chipre"
+        },
+        "explanation": "O mapa acobreado da ilha aparece no centro da bandeira de Chipre."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen kat teritwa li sou yon fon blan?",
+        "options": {
+          "A": "Malta",
+          "B": "Grès",
+          "C": "Krèt",
+          "D": "Chip"
+        },
+        "explanation": "Kat zile a ki gen koulè kwiv parèt nan mitan drapo Chip."
+      },
+      "de": {
+        "question": "Welches Land zeigt eine Karte seines Gebiets auf weißem Hintergrund?",
+        "options": {
+          "A": "Malta",
+          "B": "Griechenland",
+          "C": "Kreta",
+          "D": "Zypern"
+        },
+        "explanation": "Die kupferfarbene Karte der Insel befindet sich in der Mitte der Flagge Zyperns."
+      },
+      "ar": {
+        "question": "أي دولة يظهر شكل أراضيها على خلفية بيضاء في علمها؟",
+        "options": {
+          "A": "مالطا",
+          "B": "اليونان",
+          "C": "كريت",
+          "D": "قبرص"
+        },
+        "explanation": "تظهر خريطة الجزيرة بلون نحاسي في وسط علم قبرص."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗在白色背景上绘有本国地图？",
+        "options": {
+          "A": "马耳他",
+          "B": "希腊",
+          "C": "克里特岛",
+          "D": "塞浦路斯"
+        },
+        "explanation": "塞浦路斯国旗中央绘有铜色的岛屿地图。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-017",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/mt.png",
+    "imageAlt": "Drapeau de Malte",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède ce drapeau blanc et rouge avec une petite croix dans le coin supérieur gauche ?",
+        "options": {
+          "A": "Malte",
+          "B": "Danemark",
+          "C": "Suisse",
+          "D": "Autriche"
+        },
+        "explanation": "Le drapeau de Malte est blanc et rouge et porte la croix de George dans le canton supérieur gauche."
+      },
+      "en": {
+        "question": "Which country has this white and red flag with a small cross in the upper-left corner?",
+        "options": {
+          "A": "Malta",
+          "B": "Denmark",
+          "C": "Switzerland",
+          "D": "Austria"
+        },
+        "explanation": "Malta's flag is white and red, with the George Cross in the upper-left canton."
+      },
+      "es": {
+        "question": "¿Qué país tiene esta bandera blanca y roja con una pequeña cruz en la esquina superior izquierda?",
+        "options": {
+          "A": "Malta",
+          "B": "Dinamarca",
+          "C": "Suiza",
+          "D": "Austria"
+        },
+        "explanation": "La bandera de Malta es blanca y roja y lleva la Cruz de Jorge en la esquina superior izquierda."
+      },
+      "pt": {
+        "question": "Qual país tem esta bandeira branca e vermelha com uma pequena cruz no canto superior esquerdo?",
+        "options": {
+          "A": "Malta",
+          "B": "Dinamarca",
+          "C": "Suíça",
+          "D": "Áustria"
+        },
+        "explanation": "A bandeira de Malta é branca e vermelha e traz a Cruz de Jorge no canto superior esquerdo."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen drapo blan ak wouj sa a, ak yon ti kwa nan kwen anlè agoch?",
+        "options": {
+          "A": "Malta",
+          "B": "Dànmak",
+          "C": "Swis",
+          "D": "Otrich"
+        },
+        "explanation": "Drapo Malta blan ak wouj, epi li gen Kwa George nan kwen anlè agoch."
+      },
+      "de": {
+        "question": "Welches Land hat diese weiß-rote Flagge mit einem kleinen Kreuz oben links?",
+        "options": {
+          "A": "Malta",
+          "B": "Dänemark",
+          "C": "Schweiz",
+          "D": "Österreich"
+        },
+        "explanation": "Die Flagge Maltas ist weiß und rot und trägt oben links das Georgskreuz."
+      },
+      "ar": {
+        "question": "أي دولة تملك هذا العلم الأبيض والأحمر مع صليب صغير في الزاوية العلوية اليسرى؟",
+        "options": {
+          "A": "مالطا",
+          "B": "الدنمارك",
+          "C": "سويسرا",
+          "D": "النمسا"
+        },
+        "explanation": "علم مالطا أبيض وأحمر ويحمل صليب جورج في الزاوية العلوية اليسرى."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是红白两色，左上角还有一个小十字？",
+        "options": {
+          "A": "马耳他",
+          "B": "丹麦",
+          "C": "瑞士",
+          "D": "奥地利"
+        },
+        "explanation": "马耳他国旗为红白两色，左上角有乔治十字勋章图案。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-018",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/pk.png",
+    "imageAlt": "Drapeau du Pakistan",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un croissant et une étoile blancs sur un fond vert et blanc ?",
+        "options": {
+          "A": "Bangladesh",
+          "B": "Pakistan",
+          "C": "Turquie",
+          "D": "Algérie"
+        },
+        "explanation": "Le drapeau pakistanais comporte une large partie verte et une bande blanche à gauche, avec un croissant et une étoile."
+      },
+      "en": {
+        "question": "Which country has a white crescent and star on a green and white background?",
+        "options": {
+          "A": "Bangladesh",
+          "B": "Pakistan",
+          "C": "Turkey",
+          "D": "Algeria"
+        },
+        "explanation": "Pakistan's flag has a large green field, a white stripe on the left, a crescent and a star."
+      },
+      "es": {
+        "question": "¿Qué país tiene una media luna y una estrella blancas sobre fondo verde y blanco?",
+        "options": {
+          "A": "Bangladés",
+          "B": "Pakistán",
+          "C": "Turquía",
+          "D": "Argelia"
+        },
+        "explanation": "La bandera de Pakistán tiene un gran campo verde, una franja blanca a la izquierda, una media luna y una estrella."
+      },
+      "pt": {
+        "question": "Qual país tem uma lua crescente e uma estrela brancas sobre fundo verde e branco?",
+        "options": {
+          "A": "Bangladesh",
+          "B": "Paquistão",
+          "C": "Turquia",
+          "D": "Argélia"
+        },
+        "explanation": "A bandeira do Paquistão tem um grande campo verde, uma faixa branca à esquerda, uma lua crescente e uma estrela."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon lalin kwasan ak yon zetwal blan sou fon vèt ak blan?",
+        "options": {
+          "A": "Bangladèch",
+          "B": "Pakistan",
+          "C": "Tiki",
+          "D": "Aljeri"
+        },
+        "explanation": "Drapo Pakistan gen yon gwo pati vèt, yon bann blan agoch, yon lalin kwasan ak yon zetwal."
+      },
+      "de": {
+        "question": "Welches Land hat einen weißen Halbmond und Stern auf grün-weißem Hintergrund?",
+        "options": {
+          "A": "Bangladesch",
+          "B": "Pakistan",
+          "C": "Türkei",
+          "D": "Algerien"
+        },
+        "explanation": "Die pakistanische Flagge hat ein großes grünes Feld, einen weißen Streifen links, einen Halbmond und einen Stern."
+      },
+      "ar": {
+        "question": "أي دولة تملك هلالًا ونجمة باللون الأبيض على خلفية خضراء وبيضاء؟",
+        "options": {
+          "A": "بنغلاديش",
+          "B": "باكستان",
+          "C": "تركيا",
+          "D": "الجزائر"
+        },
+        "explanation": "يحتوي علم باكستان على مساحة خضراء كبيرة وشريط أبيض على اليسار وهلال ونجمة."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗在绿白背景上有白色新月和星星？",
+        "options": {
+          "A": "孟加拉国",
+          "B": "巴基斯坦",
+          "C": "土耳其",
+          "D": "阿尔及利亚"
+        },
+        "explanation": "巴基斯坦国旗有大面积绿色区域、左侧白色条纹、新月和星星。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-019",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/bd.png",
+    "imageAlt": "Drapeau du Bangladesh",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède un cercle rouge sur un fond vert ?",
+        "options": {
+          "A": "Japon",
+          "B": "Pakistan",
+          "C": "Bangladesh",
+          "D": "Tunisie"
+        },
+        "explanation": "Le drapeau du Bangladesh est vert avec un disque rouge légèrement décalé vers le côté du mât."
+      },
+      "en": {
+        "question": "Which country has a red circle on a green background?",
+        "options": {
+          "A": "Japan",
+          "B": "Pakistan",
+          "C": "Bangladesh",
+          "D": "Tunisia"
+        },
+        "explanation": "Bangladesh's flag is green with a red disc slightly shifted toward the hoist."
+      },
+      "es": {
+        "question": "¿Qué país tiene un círculo rojo sobre fondo verde?",
+        "options": {
+          "A": "Japón",
+          "B": "Pakistán",
+          "C": "Bangladés",
+          "D": "Túnez"
+        },
+        "explanation": "La bandera de Bangladés es verde con un disco rojo ligeramente desplazado hacia el asta."
+      },
+      "pt": {
+        "question": "Qual país tem um círculo vermelho sobre fundo verde?",
+        "options": {
+          "A": "Japão",
+          "B": "Paquistão",
+          "C": "Bangladesh",
+          "D": "Tunísia"
+        },
+        "explanation": "A bandeira de Bangladesh é verde com um disco vermelho ligeiramente deslocado em direção ao mastro."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen yon sèk wouj sou yon fon vèt?",
+        "options": {
+          "A": "Japon",
+          "B": "Pakistan",
+          "C": "Bangladèch",
+          "D": "Tinizi"
+        },
+        "explanation": "Drapo Bangladèch vèt ak yon sèk wouj ki yon ti jan deplase sou bò poto a."
+      },
+      "de": {
+        "question": "Welches Land hat einen roten Kreis auf grünem Hintergrund?",
+        "options": {
+          "A": "Japan",
+          "B": "Pakistan",
+          "C": "Bangladesch",
+          "D": "Tunesien"
+        },
+        "explanation": "Die Flagge Bangladeschs ist grün mit einer roten Scheibe, die leicht zur Mastseite verschoben ist."
+      },
+      "ar": {
+        "question": "أي دولة تملك دائرة حمراء على خلفية خضراء؟",
+        "options": {
+          "A": "اليابان",
+          "B": "باكستان",
+          "C": "بنغلاديش",
+          "D": "تونس"
+        },
+        "explanation": "علم بنغلاديش أخضر ويتوسطه قرص أحمر مائل قليلًا نحو جهة السارية."
+      },
+      "zh-CN": {
+        "question": "哪个国家的国旗是在绿色背景上有一个红色圆形？",
+        "options": {
+          "A": "日本",
+          "B": "巴基斯坦",
+          "C": "孟加拉国",
+          "D": "突尼斯"
+        },
+        "explanation": "孟加拉国国旗为绿色，红色圆盘略微偏向旗杆一侧。"
+      }
+    }
+  },
+  {
+    "id": "FLA-003-020",
+    "categoryId": "flags",
+    "seriesId": "FLA-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/np.png",
+    "imageAlt": "Drapeau du Népal",
+    "translations": {
+      "fr": {
+        "question": "Quel pays possède le seul drapeau national qui n'est pas rectangulaire ?",
+        "options": {
+          "A": "Bhoutan",
+          "B": "Sri Lanka",
+          "C": "Mongolie",
+          "D": "Népal"
+        },
+        "explanation": "Le drapeau du Népal est formé de deux fanions triangulaires superposés."
+      },
+      "en": {
+        "question": "Which country has the only national flag that is not rectangular?",
+        "options": {
+          "A": "Bhutan",
+          "B": "Sri Lanka",
+          "C": "Mongolia",
+          "D": "Nepal"
+        },
+        "explanation": "Nepal's flag is made of two stacked triangular pennants."
+      },
+      "es": {
+        "question": "¿Qué país tiene la única bandera nacional que no es rectangular?",
+        "options": {
+          "A": "Bután",
+          "B": "Sri Lanka",
+          "C": "Mongolia",
+          "D": "Nepal"
+        },
+        "explanation": "La bandera de Nepal está formada por dos banderines triangulares superpuestos."
+      },
+      "pt": {
+        "question": "Qual país tem a única bandeira nacional que não é retangular?",
+        "options": {
+          "A": "Butão",
+          "B": "Sri Lanka",
+          "C": "Mongólia",
+          "D": "Nepal"
+        },
+        "explanation": "A bandeira do Nepal é formada por dois estandartes triangulares sobrepostos."
+      },
+      "ht": {
+        "question": "Ki peyi ki gen sèl drapo nasyonal ki pa rektangilè?",
+        "options": {
+          "A": "Boutan",
+          "B": "Sri Lanka",
+          "C": "Mongoli",
+          "D": "Nepal"
+        },
+        "explanation": "Drapo Nepal fèt ak de fòm triyangilè ki youn anlè lòt."
+      },
+      "de": {
+        "question": "Welches Land hat die einzige Nationalflagge, die nicht rechteckig ist?",
+        "options": {
+          "A": "Bhutan",
+          "B": "Sri Lanka",
+          "C": "Mongolei",
+          "D": "Nepal"
+        },
+        "explanation": "Die Flagge Nepals besteht aus zwei übereinanderliegenden dreieckigen Wimpeln."
+      },
+      "ar": {
+        "question": "أي دولة تملك العلم الوطني الوحيد غير المستطيل؟",
+        "options": {
+          "A": "بوتان",
+          "B": "سريلانكا",
+          "C": "منغوليا",
+          "D": "نيبال"
+        },
+        "explanation": "يتكون علم نيبال من رايتين مثلثتين متصلتين فوق بعضهما."
+      },
+      "zh-CN": {
+        "question": "哪个国家拥有世界上唯一一面非矩形的国旗？",
+        "options": {
+          "A": "不丹",
+          "B": "斯里兰卡",
+          "C": "蒙古",
+          "D": "尼泊尔"
+        },
+        "explanation": "尼泊尔国旗由上下相连的两个三角形旗帜组成。"
+      }
+    }
+  }
+]

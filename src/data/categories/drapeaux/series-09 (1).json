@@ -1,0 +1,1767 @@
+{
+  "categoryId": "flags",
+  "seriesId": "FLA-009",
+  "title": "Série 9 — Afrique et Asie",
+  "questions": [
+    {
+      "id": "FLA-009-001",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/ne.png",
+      "imageAlt": "Drapeau du Niger",
+      "translations": {
+        "fr": {
+          "question": "À quel pays appartient ce drapeau ?",
+          "options": {
+            "A": "Niger",
+            "B": "Mali",
+            "C": "Tchad",
+            "D": "Burkina Faso"
+          },
+          "explanation": "Ce drapeau est celui du Niger."
+        },
+        "en": {
+          "question": "Which country does this flag belong to?",
+          "options": {
+            "A": "Niger",
+            "B": "Mali",
+            "C": "Chad",
+            "D": "Burkina Faso"
+          },
+          "explanation": "This is the flag of Niger."
+        },
+        "es": {
+          "question": "¿A qué país pertenece esta bandera?",
+          "options": {
+            "A": "Níger",
+            "B": "Malí",
+            "C": "Chad",
+            "D": "Burkina Faso"
+          },
+          "explanation": "Esta es la bandera de Níger."
+        },
+        "pt": {
+          "question": "A que país pertence esta bandeira?",
+          "options": {
+            "A": "Níger",
+            "B": "Mali",
+            "C": "Chade",
+            "D": "Burkina Faso"
+          },
+          "explanation": "Esta é a bandeira do Níger."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Nijè",
+            "B": "Mali",
+            "C": "Chad",
+            "D": "Burkina Faso"
+          },
+          "explanation": "Drapo sa a se drapo Nijè."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Niger",
+            "B": "Mali",
+            "C": "Tschad",
+            "D": "Burkina Faso"
+          },
+          "explanation": "Dies ist die Flagge Nigers."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "النيجر",
+            "B": "مالي",
+            "C": "تشاد",
+            "D": "بوركينا فاسو"
+          },
+          "explanation": "هذا علم النيجر."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "尼日尔",
+            "B": "马里",
+            "C": "乍得",
+            "D": "布基纳法索"
+          },
+          "explanation": "这是尼日尔的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-002",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/rw.png",
+      "imageAlt": "Drapeau du Rwanda",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Ouganda",
+            "B": "Rwanda",
+            "C": "Burundi",
+            "D": "Kenya"
+          },
+          "explanation": "Ce drapeau appartient au Rwanda."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Uganda",
+            "B": "Rwanda",
+            "C": "Burundi",
+            "D": "Kenya"
+          },
+          "explanation": "This is the flag of Rwanda."
+        },
+        "es": {
+          "question": "¿Qué país está representado por esta bandera?",
+          "options": {
+            "A": "Uganda",
+            "B": "Ruanda",
+            "C": "Burundi",
+            "D": "Kenia"
+          },
+          "explanation": "Esta es la bandera de Ruanda."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "Uganda",
+            "B": "Ruanda",
+            "C": "Burundi",
+            "D": "Quénia"
+          },
+          "explanation": "Esta é a bandeira do Ruanda."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Uganda",
+            "B": "Rwanda",
+            "C": "Burundi",
+            "D": "Kenya"
+          },
+          "explanation": "Drapo sa a se drapo Rwanda."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "Uganda",
+            "B": "Ruanda",
+            "C": "Burundi",
+            "D": "Kenia"
+          },
+          "explanation": "Dies ist die Flagge Ruandas."
+        },
+        "ar": {
+          "question": "ما الدولة التي يمثلها هذا العلم؟",
+          "options": {
+            "A": "أوغندا",
+            "B": "رواندا",
+            "C": "بوروندي",
+            "D": "كينيا"
+          },
+          "explanation": "هذا علم رواندا."
+        },
+        "zh-CN": {
+          "question": "这面国旗代表哪个国家？",
+          "options": {
+            "A": "乌干达",
+            "B": "卢旺达",
+            "C": "布隆迪",
+            "D": "肯尼亚"
+          },
+          "explanation": "这是卢旺达的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-003",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/st.png",
+      "imageAlt": "Drapeau de Sao Tomé-et-Principe",
+      "translations": {
+        "fr": {
+          "question": "À quel pays correspond ce drapeau ?",
+          "options": {
+            "A": "Cap-Vert",
+            "B": "Comores",
+            "C": "Sao Tomé-et-Principe",
+            "D": "Seychelles"
+          },
+          "explanation": "Ce drapeau est celui de Sao Tomé-et-Principe."
+        },
+        "en": {
+          "question": "Which country does this flag represent?",
+          "options": {
+            "A": "Cape Verde",
+            "B": "Comoros",
+            "C": "São Tomé and Príncipe",
+            "D": "Seychelles"
+          },
+          "explanation": "This is the flag of São Tomé and Príncipe."
+        },
+        "es": {
+          "question": "¿A qué país corresponde esta bandera?",
+          "options": {
+            "A": "Cabo Verde",
+            "B": "Comoras",
+            "C": "Santo Tomé y Príncipe",
+            "D": "Seychelles"
+          },
+          "explanation": "Esta es la bandera de Santo Tomé y Príncipe."
+        },
+        "pt": {
+          "question": "A que país corresponde esta bandeira?",
+          "options": {
+            "A": "Cabo Verde",
+            "B": "Comores",
+            "C": "São Tomé e Príncipe",
+            "D": "Seicheles"
+          },
+          "explanation": "Esta é a bandeira de São Tomé e Príncipe."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Kap Vè",
+            "B": "Komò",
+            "C": "São Tomé ak Príncipe",
+            "D": "Sesèl"
+          },
+          "explanation": "Drapo sa a se drapo São Tomé ak Príncipe."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Kap Verde",
+            "B": "Komoren",
+            "C": "São Tomé und Príncipe",
+            "D": "Seychellen"
+          },
+          "explanation": "Dies ist die Flagge von São Tomé und Príncipe."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "الرأس الأخضر",
+            "B": "جزر القمر",
+            "C": "ساو تومي وبرينسيبي",
+            "D": "سيشل"
+          },
+          "explanation": "هذا علم ساو تومي وبرينسيبي."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "佛得角",
+            "B": "科摩罗",
+            "C": "圣多美和普林西比",
+            "D": "塞舌尔"
+          },
+          "explanation": "这是圣多美和普林西比的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-004",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/sn.png",
+      "imageAlt": "Drapeau du Sénégal",
+      "translations": {
+        "fr": {
+          "question": "Quel pays possède ce drapeau ?",
+          "options": {
+            "A": "Mali",
+            "B": "Guinée",
+            "C": "Gambie",
+            "D": "Sénégal"
+          },
+          "explanation": "Ce drapeau appartient au Sénégal."
+        },
+        "en": {
+          "question": "Which country has this flag?",
+          "options": {
+            "A": "Mali",
+            "B": "Guinea",
+            "C": "The Gambia",
+            "D": "Senegal"
+          },
+          "explanation": "This is the flag of Senegal."
+        },
+        "es": {
+          "question": "¿Qué país tiene esta bandera?",
+          "options": {
+            "A": "Malí",
+            "B": "Guinea",
+            "C": "Gambia",
+            "D": "Senegal"
+          },
+          "explanation": "Esta es la bandera de Senegal."
+        },
+        "pt": {
+          "question": "Que país tem esta bandeira?",
+          "options": {
+            "A": "Mali",
+            "B": "Guiné",
+            "C": "Gâmbia",
+            "D": "Senegal"
+          },
+          "explanation": "Esta é a bandeira do Senegal."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Mali",
+            "B": "Gine",
+            "C": "Gambi",
+            "D": "Senegal"
+          },
+          "explanation": "Drapo sa a se drapo Senegal."
+        },
+        "de": {
+          "question": "Welches Land hat diese Flagge?",
+          "options": {
+            "A": "Mali",
+            "B": "Guinea",
+            "C": "Gambia",
+            "D": "Senegal"
+          },
+          "explanation": "Dies ist die Flagge Senegals."
+        },
+        "ar": {
+          "question": "أي دولة لها هذا العلم؟",
+          "options": {
+            "A": "مالي",
+            "B": "غينيا",
+            "C": "غامبيا",
+            "D": "السنغال"
+          },
+          "explanation": "هذا علم السنغال."
+        },
+        "zh-CN": {
+          "question": "哪个国家拥有这面国旗？",
+          "options": {
+            "A": "马里",
+            "B": "几内亚",
+            "C": "冈比亚",
+            "D": "塞内加尔"
+          },
+          "explanation": "这是塞内加尔的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-005",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/sc.png",
+      "imageAlt": "Drapeau des Seychelles",
+      "translations": {
+        "fr": {
+          "question": "À quel pays appartient ce drapeau ?",
+          "options": {
+            "A": "Seychelles",
+            "B": "Maurice",
+            "C": "Madagascar",
+            "D": "Comores"
+          },
+          "explanation": "Ce drapeau est celui des Seychelles."
+        },
+        "en": {
+          "question": "Which country does this flag belong to?",
+          "options": {
+            "A": "Seychelles",
+            "B": "Mauritius",
+            "C": "Madagascar",
+            "D": "Comoros"
+          },
+          "explanation": "This is the flag of Seychelles."
+        },
+        "es": {
+          "question": "¿A qué país pertenece esta bandera?",
+          "options": {
+            "A": "Seychelles",
+            "B": "Mauricio",
+            "C": "Madagascar",
+            "D": "Comoras"
+          },
+          "explanation": "Esta es la bandera de Seychelles."
+        },
+        "pt": {
+          "question": "A que país pertence esta bandeira?",
+          "options": {
+            "A": "Seicheles",
+            "B": "Maurícia",
+            "C": "Madagáscar",
+            "D": "Comores"
+          },
+          "explanation": "Esta é a bandeira das Seicheles."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Sesèl",
+            "B": "Moris",
+            "C": "Madagaska",
+            "D": "Komò"
+          },
+          "explanation": "Drapo sa a se drapo Sesèl."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Seychellen",
+            "B": "Mauritius",
+            "C": "Madagaskar",
+            "D": "Komoren"
+          },
+          "explanation": "Dies ist die Flagge der Seychellen."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "سيشل",
+            "B": "موريشيوس",
+            "C": "مدغشقر",
+            "D": "جزر القمر"
+          },
+          "explanation": "هذا علم سيشل."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "塞舌尔",
+            "B": "毛里求斯",
+            "C": "马达加斯加",
+            "D": "科摩罗"
+          },
+          "explanation": "这是塞舌尔的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-006",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/sl.png",
+      "imageAlt": "Drapeau de la Sierra Leone",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Liberia",
+            "B": "Sierra Leone",
+            "C": "Guinée",
+            "D": "Gambie"
+          },
+          "explanation": "Ce drapeau appartient à la Sierra Leone."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Liberia",
+            "B": "Sierra Leone",
+            "C": "Guinea",
+            "D": "The Gambia"
+          },
+          "explanation": "This is the flag of Sierra Leone."
+        },
+        "es": {
+          "question": "¿Qué país está representado por esta bandera?",
+          "options": {
+            "A": "Liberia",
+            "B": "Sierra Leona",
+            "C": "Guinea",
+            "D": "Gambia"
+          },
+          "explanation": "Esta es la bandera de Sierra Leona."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "Libéria",
+            "B": "Serra Leoa",
+            "C": "Guiné",
+            "D": "Gâmbia"
+          },
+          "explanation": "Esta é a bandeira da Serra Leoa."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Liberya",
+            "B": "Syera Leyòn",
+            "C": "Gine",
+            "D": "Gambi"
+          },
+          "explanation": "Drapo sa a se drapo Syera Leyòn."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "Liberia",
+            "B": "Sierra Leone",
+            "C": "Guinea",
+            "D": "Gambia"
+          },
+          "explanation": "Dies ist die Flagge Sierra Leones."
+        },
+        "ar": {
+          "question": "ما الدولة التي يمثلها هذا العلم؟",
+          "options": {
+            "A": "ليبيريا",
+            "B": "سيراليون",
+            "C": "غينيا",
+            "D": "غامبيا"
+          },
+          "explanation": "هذا علم سيراليون."
+        },
+        "zh-CN": {
+          "question": "这面国旗代表哪个国家？",
+          "options": {
+            "A": "利比里亚",
+            "B": "塞拉利昂",
+            "C": "几内亚",
+            "D": "冈比亚"
+          },
+          "explanation": "这是塞拉利昂的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-007",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/so.png",
+      "imageAlt": "Drapeau de la Somalie",
+      "translations": {
+        "fr": {
+          "question": "À quel pays correspond ce drapeau ?",
+          "options": {
+            "A": "Djibouti",
+            "B": "Érythrée",
+            "C": "Somalie",
+            "D": "Soudan"
+          },
+          "explanation": "Ce drapeau est celui de la Somalie."
+        },
+        "en": {
+          "question": "Which country does this flag represent?",
+          "options": {
+            "A": "Djibouti",
+            "B": "Eritrea",
+            "C": "Somalia",
+            "D": "Sudan"
+          },
+          "explanation": "This is the flag of Somalia."
+        },
+        "es": {
+          "question": "¿A qué país corresponde esta bandera?",
+          "options": {
+            "A": "Yibuti",
+            "B": "Eritrea",
+            "C": "Somalia",
+            "D": "Sudán"
+          },
+          "explanation": "Esta es la bandera de Somalia."
+        },
+        "pt": {
+          "question": "A que país corresponde esta bandeira?",
+          "options": {
+            "A": "Djibuti",
+            "B": "Eritreia",
+            "C": "Somália",
+            "D": "Sudão"
+          },
+          "explanation": "Esta é a bandeira da Somália."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Djibouti",
+            "B": "Eritre",
+            "C": "Somali",
+            "D": "Soudan"
+          },
+          "explanation": "Drapo sa a se drapo Somali."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Dschibuti",
+            "B": "Eritrea",
+            "C": "Somalia",
+            "D": "Sudan"
+          },
+          "explanation": "Dies ist die Flagge Somalias."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "جيبوتي",
+            "B": "إريتريا",
+            "C": "الصومال",
+            "D": "السودان"
+          },
+          "explanation": "هذا علم الصومال."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "吉布提",
+            "B": "厄立特里亚",
+            "C": "索马里",
+            "D": "苏丹"
+          },
+          "explanation": "这是索马里的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-008",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/ss.png",
+      "imageAlt": "Drapeau du Soudan du Sud",
+      "translations": {
+        "fr": {
+          "question": "Quel pays possède ce drapeau ?",
+          "options": {
+            "A": "Soudan",
+            "B": "Ouganda",
+            "C": "Kenya",
+            "D": "Soudan du Sud"
+          },
+          "explanation": "Ce drapeau appartient au Soudan du Sud."
+        },
+        "en": {
+          "question": "Which country has this flag?",
+          "options": {
+            "A": "Sudan",
+            "B": "Uganda",
+            "C": "Kenya",
+            "D": "South Sudan"
+          },
+          "explanation": "This is the flag of South Sudan."
+        },
+        "es": {
+          "question": "¿Qué país tiene esta bandera?",
+          "options": {
+            "A": "Sudán",
+            "B": "Uganda",
+            "C": "Kenia",
+            "D": "Sudán del Sur"
+          },
+          "explanation": "Esta es la bandera de Sudán del Sur."
+        },
+        "pt": {
+          "question": "Que país tem esta bandeira?",
+          "options": {
+            "A": "Sudão",
+            "B": "Uganda",
+            "C": "Quénia",
+            "D": "Sudão do Sul"
+          },
+          "explanation": "Esta é a bandeira do Sudão do Sul."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Soudan",
+            "B": "Uganda",
+            "C": "Kenya",
+            "D": "Soudan di Sid"
+          },
+          "explanation": "Drapo sa a se drapo Soudan di Sid."
+        },
+        "de": {
+          "question": "Welches Land hat diese Flagge?",
+          "options": {
+            "A": "Sudan",
+            "B": "Uganda",
+            "C": "Kenia",
+            "D": "Südsudan"
+          },
+          "explanation": "Dies ist die Flagge des Südsudan."
+        },
+        "ar": {
+          "question": "أي دولة لها هذا العلم؟",
+          "options": {
+            "A": "السودان",
+            "B": "أوغندا",
+            "C": "كينيا",
+            "D": "جنوب السودان"
+          },
+          "explanation": "هذا علم جنوب السودان."
+        },
+        "zh-CN": {
+          "question": "哪个国家拥有这面国旗？",
+          "options": {
+            "A": "苏丹",
+            "B": "乌干达",
+            "C": "肯尼亚",
+            "D": "南苏丹"
+          },
+          "explanation": "这是南苏丹的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-009",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/sd.png",
+      "imageAlt": "Drapeau du Soudan",
+      "translations": {
+        "fr": {
+          "question": "À quel pays appartient ce drapeau ?",
+          "options": {
+            "A": "Soudan",
+            "B": "Soudan du Sud",
+            "C": "Égypte",
+            "D": "Libye"
+          },
+          "explanation": "Ce drapeau est celui du Soudan."
+        },
+        "en": {
+          "question": "Which country does this flag belong to?",
+          "options": {
+            "A": "Sudan",
+            "B": "South Sudan",
+            "C": "Egypt",
+            "D": "Libya"
+          },
+          "explanation": "This is the flag of Sudan."
+        },
+        "es": {
+          "question": "¿A qué país pertenece esta bandera?",
+          "options": {
+            "A": "Sudán",
+            "B": "Sudán del Sur",
+            "C": "Egipto",
+            "D": "Libia"
+          },
+          "explanation": "Esta es la bandera de Sudán."
+        },
+        "pt": {
+          "question": "A que país pertence esta bandeira?",
+          "options": {
+            "A": "Sudão",
+            "B": "Sudão do Sul",
+            "C": "Egito",
+            "D": "Líbia"
+          },
+          "explanation": "Esta é a bandeira do Sudão."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Soudan",
+            "B": "Soudan di Sid",
+            "C": "Ejip",
+            "D": "Libi"
+          },
+          "explanation": "Drapo sa a se drapo Soudan."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Sudan",
+            "B": "Südsudan",
+            "C": "Ägypten",
+            "D": "Libyen"
+          },
+          "explanation": "Dies ist die Flagge des Sudan."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "السودان",
+            "B": "جنوب السودان",
+            "C": "مصر",
+            "D": "ليبيا"
+          },
+          "explanation": "هذا علم السودان."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "苏丹",
+            "B": "南苏丹",
+            "C": "埃及",
+            "D": "利比亚"
+          },
+          "explanation": "这是苏丹的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-010",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/tz.png",
+      "imageAlt": "Drapeau de la Tanzanie",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Kenya",
+            "B": "Tanzanie",
+            "C": "Ouganda",
+            "D": "Rwanda"
+          },
+          "explanation": "Ce drapeau appartient à la Tanzanie."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Kenya",
+            "B": "Tanzania",
+            "C": "Uganda",
+            "D": "Rwanda"
+          },
+          "explanation": "This is the flag of Tanzania."
+        },
+        "es": {
+          "question": "¿Qué país está representado por esta bandera?",
+          "options": {
+            "A": "Kenia",
+            "B": "Tanzania",
+            "C": "Uganda",
+            "D": "Ruanda"
+          },
+          "explanation": "Esta es la bandera de Tanzania."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "Quénia",
+            "B": "Tanzânia",
+            "C": "Uganda",
+            "D": "Ruanda"
+          },
+          "explanation": "Esta é a bandeira da Tanzânia."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Kenya",
+            "B": "Tanzani",
+            "C": "Uganda",
+            "D": "Rwanda"
+          },
+          "explanation": "Drapo sa a se drapo Tanzani."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "Kenia",
+            "B": "Tansania",
+            "C": "Uganda",
+            "D": "Ruanda"
+          },
+          "explanation": "Dies ist die Flagge Tansanias."
+        },
+        "ar": {
+          "question": "ما الدولة التي يمثلها هذا العلم؟",
+          "options": {
+            "A": "كينيا",
+            "B": "تنزانيا",
+            "C": "أوغندا",
+            "D": "رواندا"
+          },
+          "explanation": "هذا علم تنزانيا."
+        },
+        "zh-CN": {
+          "question": "这面国旗代表哪个国家？",
+          "options": {
+            "A": "肯尼亚",
+            "B": "坦桑尼亚",
+            "C": "乌干达",
+            "D": "卢旺达"
+          },
+          "explanation": "这是坦桑尼亚的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-011",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/tg.png",
+      "imageAlt": "Drapeau du Togo",
+      "translations": {
+        "fr": {
+          "question": "À quel pays correspond ce drapeau ?",
+          "options": {
+            "A": "Bénin",
+            "B": "Ghana",
+            "C": "Togo",
+            "D": "Nigeria"
+          },
+          "explanation": "Ce drapeau est celui du Togo."
+        },
+        "en": {
+          "question": "Which country does this flag represent?",
+          "options": {
+            "A": "Benin",
+            "B": "Ghana",
+            "C": "Togo",
+            "D": "Nigeria"
+          },
+          "explanation": "This is the flag of Togo."
+        },
+        "es": {
+          "question": "¿A qué país corresponde esta bandera?",
+          "options": {
+            "A": "Benín",
+            "B": "Ghana",
+            "C": "Togo",
+            "D": "Nigeria"
+          },
+          "explanation": "Esta es la bandera de Togo."
+        },
+        "pt": {
+          "question": "A que país corresponde esta bandeira?",
+          "options": {
+            "A": "Benim",
+            "B": "Gana",
+            "C": "Togo",
+            "D": "Nigéria"
+          },
+          "explanation": "Esta é a bandeira do Togo."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Benin",
+            "B": "Gana",
+            "C": "Togo",
+            "D": "Nijerya"
+          },
+          "explanation": "Drapo sa a se drapo Togo."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Benin",
+            "B": "Ghana",
+            "C": "Togo",
+            "D": "Nigeria"
+          },
+          "explanation": "Dies ist die Flagge Togos."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "بنين",
+            "B": "غانا",
+            "C": "توغو",
+            "D": "نيجيريا"
+          },
+          "explanation": "هذا علم توغو."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "贝宁",
+            "B": "加纳",
+            "C": "多哥",
+            "D": "尼日利亚"
+          },
+          "explanation": "这是多哥的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-012",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/ug.png",
+      "imageAlt": "Drapeau de l'Ouganda",
+      "translations": {
+        "fr": {
+          "question": "Quel pays possède ce drapeau ?",
+          "options": {
+            "A": "Kenya",
+            "B": "Rwanda",
+            "C": "Tanzanie",
+            "D": "Ouganda"
+          },
+          "explanation": "Ce drapeau appartient à l'Ouganda."
+        },
+        "en": {
+          "question": "Which country has this flag?",
+          "options": {
+            "A": "Kenya",
+            "B": "Rwanda",
+            "C": "Tanzania",
+            "D": "Uganda"
+          },
+          "explanation": "This is the flag of Uganda."
+        },
+        "es": {
+          "question": "¿Qué país tiene esta bandera?",
+          "options": {
+            "A": "Kenia",
+            "B": "Ruanda",
+            "C": "Tanzania",
+            "D": "Uganda"
+          },
+          "explanation": "Esta es la bandera de Uganda."
+        },
+        "pt": {
+          "question": "Que país tem esta bandeira?",
+          "options": {
+            "A": "Quénia",
+            "B": "Ruanda",
+            "C": "Tanzânia",
+            "D": "Uganda"
+          },
+          "explanation": "Esta é a bandeira do Uganda."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Kenya",
+            "B": "Rwanda",
+            "C": "Tanzani",
+            "D": "Uganda"
+          },
+          "explanation": "Drapo sa a se drapo Uganda."
+        },
+        "de": {
+          "question": "Welches Land hat diese Flagge?",
+          "options": {
+            "A": "Kenia",
+            "B": "Ruanda",
+            "C": "Tansania",
+            "D": "Uganda"
+          },
+          "explanation": "Dies ist die Flagge Ugandas."
+        },
+        "ar": {
+          "question": "أي دولة لها هذا العلم؟",
+          "options": {
+            "A": "كينيا",
+            "B": "رواندا",
+            "C": "تنزانيا",
+            "D": "أوغندا"
+          },
+          "explanation": "هذا علم أوغندا."
+        },
+        "zh-CN": {
+          "question": "哪个国家拥有这面国旗？",
+          "options": {
+            "A": "肯尼亚",
+            "B": "卢旺达",
+            "C": "坦桑尼亚",
+            "D": "乌干达"
+          },
+          "explanation": "这是乌干达的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-013",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/zm.png",
+      "imageAlt": "Drapeau de la Zambie",
+      "translations": {
+        "fr": {
+          "question": "À quel pays appartient ce drapeau ?",
+          "options": {
+            "A": "Zambie",
+            "B": "Zimbabwe",
+            "C": "Malawi",
+            "D": "Mozambique"
+          },
+          "explanation": "Ce drapeau est celui de la Zambie."
+        },
+        "en": {
+          "question": "Which country does this flag belong to?",
+          "options": {
+            "A": "Zambia",
+            "B": "Zimbabwe",
+            "C": "Malawi",
+            "D": "Mozambique"
+          },
+          "explanation": "This is the flag of Zambia."
+        },
+        "es": {
+          "question": "¿A qué país pertenece esta bandera?",
+          "options": {
+            "A": "Zambia",
+            "B": "Zimbabue",
+            "C": "Malaui",
+            "D": "Mozambique"
+          },
+          "explanation": "Esta es la bandera de Zambia."
+        },
+        "pt": {
+          "question": "A que país pertence esta bandeira?",
+          "options": {
+            "A": "Zâmbia",
+            "B": "Zimbábue",
+            "C": "Maláui",
+            "D": "Moçambique"
+          },
+          "explanation": "Esta é a bandeira da Zâmbia."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Zanbi",
+            "B": "Zimbabwe",
+            "C": "Malawi",
+            "D": "Mozanbik"
+          },
+          "explanation": "Drapo sa a se drapo Zanbi."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Sambia",
+            "B": "Simbabwe",
+            "C": "Malawi",
+            "D": "Mosambik"
+          },
+          "explanation": "Dies ist die Flagge Sambias."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "زامبيا",
+            "B": "زيمبابوي",
+            "C": "ملاوي",
+            "D": "موزمبيق"
+          },
+          "explanation": "هذا علم زامبيا."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "赞比亚",
+            "B": "津巴布韦",
+            "C": "马拉维",
+            "D": "莫桑比克"
+          },
+          "explanation": "这是赞比亚的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-014",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/zw.png",
+      "imageAlt": "Drapeau du Zimbabwe",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Zambie",
+            "B": "Zimbabwe",
+            "C": "Botswana",
+            "D": "Namibie"
+          },
+          "explanation": "Ce drapeau appartient au Zimbabwe."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Zambia",
+            "B": "Zimbabwe",
+            "C": "Botswana",
+            "D": "Namibia"
+          },
+          "explanation": "This is the flag of Zimbabwe."
+        },
+        "es": {
+          "question": "¿Qué país está representado por esta bandera?",
+          "options": {
+            "A": "Zambia",
+            "B": "Zimbabue",
+            "C": "Botsuana",
+            "D": "Namibia"
+          },
+          "explanation": "Esta es la bandera de Zimbabue."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "Zâmbia",
+            "B": "Zimbábue",
+            "C": "Botsuana",
+            "D": "Namíbia"
+          },
+          "explanation": "Esta é a bandeira do Zimbábue."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Zanbi",
+            "B": "Zimbabwe",
+            "C": "Botswana",
+            "D": "Namibi"
+          },
+          "explanation": "Drapo sa a se drapo Zimbabwe."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "Sambia",
+            "B": "Simbabwe",
+            "C": "Botswana",
+            "D": "Namibia"
+          },
+          "explanation": "Dies ist die Flagge Simbabwes."
+        },
+        "ar": {
+          "question": "ما الدولة التي يمثلها هذا العلم؟",
+          "options": {
+            "A": "زامبيا",
+            "B": "زيمبابوي",
+            "C": "بوتسوانا",
+            "D": "ناميبيا"
+          },
+          "explanation": "هذا علم زيمبابوي."
+        },
+        "zh-CN": {
+          "question": "这面国旗代表哪个国家？",
+          "options": {
+            "A": "赞比亚",
+            "B": "津巴布韦",
+            "C": "博茨瓦纳",
+            "D": "纳米比亚"
+          },
+          "explanation": "这是津巴布韦的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-015",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/af.png",
+      "imageAlt": "Drapeau de l'Afghanistan",
+      "translations": {
+        "fr": {
+          "question": "À quel pays correspond ce drapeau ?",
+          "options": {
+            "A": "Iran",
+            "B": "Pakistan",
+            "C": "Afghanistan",
+            "D": "Irak"
+          },
+          "explanation": "Ce drapeau correspond à l'Afghanistan. Le pays a connu plusieurs changements de drapeau au cours de son histoire."
+        },
+        "en": {
+          "question": "Which country does this flag represent?",
+          "options": {
+            "A": "Iran",
+            "B": "Pakistan",
+            "C": "Afghanistan",
+            "D": "Iraq"
+          },
+          "explanation": "This flag corresponds to Afghanistan. The country has had several flag changes throughout its history."
+        },
+        "es": {
+          "question": "¿A qué país corresponde esta bandera?",
+          "options": {
+            "A": "Irán",
+            "B": "Pakistán",
+            "C": "Afganistán",
+            "D": "Irak"
+          },
+          "explanation": "Esta bandera corresponde a Afganistán. El país ha tenido varios cambios de bandera a lo largo de su historia."
+        },
+        "pt": {
+          "question": "A que país corresponde esta bandeira?",
+          "options": {
+            "A": "Irão",
+            "B": "Paquistão",
+            "C": "Afeganistão",
+            "D": "Iraque"
+          },
+          "explanation": "Esta bandeira corresponde ao Afeganistão. O país teve várias mudanças de bandeira ao longo da sua história."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Iran",
+            "B": "Pakistan",
+            "C": "Afganistan",
+            "D": "Irak"
+          },
+          "explanation": "Drapo sa a koresponn ak Afganistan. Peyi a te chanje drapo plizyè fwa nan listwa li."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Iran",
+            "B": "Pakistan",
+            "C": "Afghanistan",
+            "D": "Irak"
+          },
+          "explanation": "Diese Flagge gehört zu Afghanistan. Das Land hatte im Laufe seiner Geschichte mehrere Flaggen."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "إيران",
+            "B": "باكستان",
+            "C": "أفغانستان",
+            "D": "العراق"
+          },
+          "explanation": "هذا العلم يخص أفغانستان. وقد شهدت البلاد تغييرات متعددة في علمها عبر تاريخها."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "伊朗",
+            "B": "巴基斯坦",
+            "C": "阿富汗",
+            "D": "伊拉克"
+          },
+          "explanation": "这面旗帜对应阿富汗。该国历史上曾多次更换国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-016",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/am.png",
+      "imageAlt": "Drapeau de l'Arménie",
+      "translations": {
+        "fr": {
+          "question": "Quel pays possède ce drapeau ?",
+          "options": {
+            "A": "Géorgie",
+            "B": "Azerbaïdjan",
+            "C": "Turquie",
+            "D": "Arménie"
+          },
+          "explanation": "Ce drapeau appartient à l'Arménie."
+        },
+        "en": {
+          "question": "Which country has this flag?",
+          "options": {
+            "A": "Georgia",
+            "B": "Azerbaijan",
+            "C": "Turkey",
+            "D": "Armenia"
+          },
+          "explanation": "This is the flag of Armenia."
+        },
+        "es": {
+          "question": "¿Qué país tiene esta bandera?",
+          "options": {
+            "A": "Georgia",
+            "B": "Azerbaiyán",
+            "C": "Turquía",
+            "D": "Armenia"
+          },
+          "explanation": "Esta es la bandera de Armenia."
+        },
+        "pt": {
+          "question": "Que país tem esta bandeira?",
+          "options": {
+            "A": "Geórgia",
+            "B": "Azerbaijão",
+            "C": "Turquia",
+            "D": "Arménia"
+          },
+          "explanation": "Esta é a bandeira da Arménia."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Georgia",
+            "B": "Azerbaydjan",
+            "C": "Latiki",
+            "D": "Amenni"
+          },
+          "explanation": "Drapo sa a se drapo Amenni."
+        },
+        "de": {
+          "question": "Welches Land hat diese Flagge?",
+          "options": {
+            "A": "Georgien",
+            "B": "Aserbaidschan",
+            "C": "Türkei",
+            "D": "Armenien"
+          },
+          "explanation": "Dies ist die Flagge Armeniens."
+        },
+        "ar": {
+          "question": "أي دولة لها هذا العلم؟",
+          "options": {
+            "A": "جورجيا",
+            "B": "أذربيجان",
+            "C": "تركيا",
+            "D": "أرمينيا"
+          },
+          "explanation": "هذا علم أرمينيا."
+        },
+        "zh-CN": {
+          "question": "哪个国家拥有这面国旗？",
+          "options": {
+            "A": "格鲁吉亚",
+            "B": "阿塞拜疆",
+            "C": "土耳其",
+            "D": "亚美尼亚"
+          },
+          "explanation": "这是亚美尼亚的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-017",
+      "correctOptionId": "A",
+      "imageUrl": "https://flagcdn.com/w320/az.png",
+      "imageAlt": "Drapeau de l'Azerbaïdjan",
+      "translations": {
+        "fr": {
+          "question": "À quel pays appartient ce drapeau ?",
+          "options": {
+            "A": "Azerbaïdjan",
+            "B": "Arménie",
+            "C": "Géorgie",
+            "D": "Kazakhstan"
+          },
+          "explanation": "Ce drapeau est celui de l'Azerbaïdjan."
+        },
+        "en": {
+          "question": "Which country does this flag belong to?",
+          "options": {
+            "A": "Azerbaijan",
+            "B": "Armenia",
+            "C": "Georgia",
+            "D": "Kazakhstan"
+          },
+          "explanation": "This is the flag of Azerbaijan."
+        },
+        "es": {
+          "question": "¿A qué país pertenece esta bandera?",
+          "options": {
+            "A": "Azerbaiyán",
+            "B": "Armenia",
+            "C": "Georgia",
+            "D": "Kazajistán"
+          },
+          "explanation": "Esta es la bandera de Azerbaiyán."
+        },
+        "pt": {
+          "question": "A que país pertence esta bandeira?",
+          "options": {
+            "A": "Azerbaijão",
+            "B": "Arménia",
+            "C": "Geórgia",
+            "D": "Cazaquistão"
+          },
+          "explanation": "Esta é a bandeira do Azerbaijão."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Azerbaydjan",
+            "B": "Amenni",
+            "C": "Georgia",
+            "D": "Kazakhstan"
+          },
+          "explanation": "Drapo sa a se drapo Azerbaydjan."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Aserbaidschan",
+            "B": "Armenien",
+            "C": "Georgien",
+            "D": "Kasachstan"
+          },
+          "explanation": "Dies ist die Flagge Aserbaidschans."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "أذربيجان",
+            "B": "أرمينيا",
+            "C": "جورجيا",
+            "D": "كازاخستان"
+          },
+          "explanation": "هذا علم أذربيجان."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "阿塞拜疆",
+            "B": "亚美尼亚",
+            "C": "格鲁吉亚",
+            "D": "哈萨克斯坦"
+          },
+          "explanation": "这是阿塞拜疆的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-018",
+      "correctOptionId": "B",
+      "imageUrl": "https://flagcdn.com/w320/bh.png",
+      "imageAlt": "Drapeau de Bahreïn",
+      "translations": {
+        "fr": {
+          "question": "Quel pays est représenté par ce drapeau ?",
+          "options": {
+            "A": "Qatar",
+            "B": "Bahreïn",
+            "C": "Koweït",
+            "D": "Oman"
+          },
+          "explanation": "Ce drapeau appartient à Bahreïn."
+        },
+        "en": {
+          "question": "Which country is represented by this flag?",
+          "options": {
+            "A": "Qatar",
+            "B": "Bahrain",
+            "C": "Kuwait",
+            "D": "Oman"
+          },
+          "explanation": "This is the flag of Bahrain."
+        },
+        "es": {
+          "question": "¿Qué país está representado por esta bandera?",
+          "options": {
+            "A": "Catar",
+            "B": "Baréin",
+            "C": "Kuwait",
+            "D": "Omán"
+          },
+          "explanation": "Esta es la bandera de Baréin."
+        },
+        "pt": {
+          "question": "Que país é representado por esta bandeira?",
+          "options": {
+            "A": "Catar",
+            "B": "Bahrein",
+            "C": "Kuwait",
+            "D": "Omã"
+          },
+          "explanation": "Esta é a bandeira do Bahrein."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Katar",
+            "B": "Bahrayn",
+            "C": "Kowet",
+            "D": "Omàn"
+          },
+          "explanation": "Drapo sa a se drapo Bahrayn."
+        },
+        "de": {
+          "question": "Welches Land wird durch diese Flagge dargestellt?",
+          "options": {
+            "A": "Katar",
+            "B": "Bahrain",
+            "C": "Kuwait",
+            "D": "Oman"
+          },
+          "explanation": "Dies ist die Flagge Bahrains."
+        },
+        "ar": {
+          "question": "ما الدولة التي يمثلها هذا العلم؟",
+          "options": {
+            "A": "قطر",
+            "B": "البحرين",
+            "C": "الكويت",
+            "D": "عُمان"
+          },
+          "explanation": "هذا علم البحرين."
+        },
+        "zh-CN": {
+          "question": "这面国旗代表哪个国家？",
+          "options": {
+            "A": "卡塔尔",
+            "B": "巴林",
+            "C": "科威特",
+            "D": "阿曼"
+          },
+          "explanation": "这是巴林的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-019",
+      "correctOptionId": "C",
+      "imageUrl": "https://flagcdn.com/w320/bd.png",
+      "imageAlt": "Drapeau du Bangladesh",
+      "translations": {
+        "fr": {
+          "question": "À quel pays correspond ce drapeau ?",
+          "options": {
+            "A": "Pakistan",
+            "B": "Inde",
+            "C": "Bangladesh",
+            "D": "Népal"
+          },
+          "explanation": "Ce drapeau est celui du Bangladesh."
+        },
+        "en": {
+          "question": "Which country does this flag represent?",
+          "options": {
+            "A": "Pakistan",
+            "B": "India",
+            "C": "Bangladesh",
+            "D": "Nepal"
+          },
+          "explanation": "This is the flag of Bangladesh."
+        },
+        "es": {
+          "question": "¿A qué país corresponde esta bandera?",
+          "options": {
+            "A": "Pakistán",
+            "B": "India",
+            "C": "Bangladés",
+            "D": "Nepal"
+          },
+          "explanation": "Esta es la bandera de Bangladés."
+        },
+        "pt": {
+          "question": "A que país corresponde esta bandeira?",
+          "options": {
+            "A": "Paquistão",
+            "B": "Índia",
+            "C": "Bangladesh",
+            "D": "Nepal"
+          },
+          "explanation": "Esta é a bandeira do Bangladesh."
+        },
+        "ht": {
+          "question": "Ki peyi drapo sa a reprezante?",
+          "options": {
+            "A": "Pakistan",
+            "B": "End",
+            "C": "Bangladèch",
+            "D": "Nepal"
+          },
+          "explanation": "Drapo sa a se drapo Bangladèch."
+        },
+        "de": {
+          "question": "Zu welchem Land gehört diese Flagge?",
+          "options": {
+            "A": "Pakistan",
+            "B": "Indien",
+            "C": "Bangladesch",
+            "D": "Nepal"
+          },
+          "explanation": "Dies ist die Flagge Bangladeschs."
+        },
+        "ar": {
+          "question": "إلى أي دولة ينتمي هذا العلم؟",
+          "options": {
+            "A": "باكستان",
+            "B": "الهند",
+            "C": "بنغلاديش",
+            "D": "نيبال"
+          },
+          "explanation": "هذا علم بنغلاديش."
+        },
+        "zh-CN": {
+          "question": "这面国旗属于哪个国家？",
+          "options": {
+            "A": "巴基斯坦",
+            "B": "印度",
+            "C": "孟加拉国",
+            "D": "尼泊尔"
+          },
+          "explanation": "这是孟加拉国的国旗。"
+        }
+      }
+    },
+    {
+      "id": "FLA-009-020",
+      "correctOptionId": "D",
+      "imageUrl": "https://flagcdn.com/w320/bt.png",
+      "imageAlt": "Drapeau du Bhoutan",
+      "translations": {
+        "fr": {
+          "question": "Quel pays possède ce drapeau ?",
+          "options": {
+            "A": "Népal",
+            "B": "Bangladesh",
+            "C": "Inde",
+            "D": "Bhoutan"
+          },
+          "explanation": "Ce drapeau appartient au Bhoutan."
+        },
+        "en": {
+          "question": "Which country has this flag?",
+          "options": {
+            "A": "Nepal",
+            "B": "Bangladesh",
+            "C": "India",
+            "D": "Bhutan"
+          },
+          "explanation": "This is the flag of Bhutan."
+        },
+        "es": {
+          "question": "¿Qué país tiene esta bandera?",
+          "options": {
+            "A": "Nepal",
+            "B": "Bangladés",
+            "C": "India",
+            "D": "Bután"
+          },
+          "explanation": "Esta es la bandera de Bután."
+        },
+        "pt": {
+          "question": "Que país tem esta bandeira?",
+          "options": {
+            "A": "Nepal",
+            "B": "Bangladesh",
+            "C": "Índia",
+            "D": "Butão"
+          },
+          "explanation": "Esta é a bandeira do Butão."
+        },
+        "ht": {
+          "question": "Ki peyi ki gen drapo sa a?",
+          "options": {
+            "A": "Nepal",
+            "B": "Bangladèch",
+            "C": "End",
+            "D": "Boutan"
+          },
+          "explanation": "Drapo sa a se drapo Boutan."
+        },
+        "de": {
+          "question": "Welches Land hat diese Flagge?",
+          "options": {
+            "A": "Nepal",
+            "B": "Bangladesch",
+            "C": "Indien",
+            "D": "Bhutan"
+          },
+          "explanation": "Dies ist die Flagge Bhutans."
+        },
+        "ar": {
+          "question": "أي دولة لها هذا العلم؟",
+          "options": {
+            "A": "نيبال",
+            "B": "بنغلاديش",
+            "C": "الهند",
+            "D": "بوتان"
+          },
+          "explanation": "هذا علم بوتان."
+        },
+        "zh-CN": {
+          "question": "哪个国家拥有这面国旗？",
+          "options": {
+            "A": "尼泊尔",
+            "B": "孟加拉国",
+            "C": "印度",
+            "D": "不丹"
+          },
+          "explanation": "这是不丹的国旗。"
+        }
+      }
+    }
+  ]
+}
