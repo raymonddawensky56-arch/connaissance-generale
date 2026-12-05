@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-007-001",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Albert_Einstein.jpg",
+    "imageAlt": "Portrait d'Albert Einstein",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Albert Einstein",
+          "B": "Isaac Newton",
+          "C": "Niels Bohr",
+          "D": "Max Planck"
+        },
+        "explanation": "Albert Einstein est un physicien théoricien connu notamment pour sa théorie de la relativité."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Albert Einstein",
+          "B": "Isaac Newton",
+          "C": "Niels Bohr",
+          "D": "Max Planck"
+        },
+        "explanation": "Albert Einstein was a theoretical physicist known especially for his theory of relativity."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Albert Einstein",
+          "B": "Isaac Newton",
+          "C": "Niels Bohr",
+          "D": "Max Planck"
+        },
+        "explanation": "Albert Einstein fue un físico teórico conocido especialmente por su teoría de la relatividad."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Albert Einstein",
+          "B": "Isaac Newton",
+          "C": "Niels Bohr",
+          "D": "Max Planck"
+        },
+        "explanation": "Albert Einstein foi um físico teórico conhecido especialmente pela teoria da relatividade."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Albert Einstein",
+          "B": "Isaac Newton",
+          "C": "Niels Bohr",
+          "D": "Max Planck"
+        },
+        "explanation": "Albert Einstein te yon fizisyen teyorik ki te vin popilè sitou pou teyori relativite li."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Albert Einstein",
+          "B": "Isaac Newton",
+          "C": "Niels Bohr",
+          "D": "Max Planck"
+        },
+        "explanation": "Albert Einstein war ein theoretischer Physiker, der besonders für seine Relativitätstheorie bekannt ist."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "ألبرت أينشتاين",
+          "B": "إسحاق نيوتن",
+          "C": "نيلز بور",
+          "D": "ماكس بلانك"
+        },
+        "explanation": "كان ألبرت أينشتاين فيزيائيًا نظريًا اشتهر خصوصًا بنظرية النسبية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "阿尔伯特·爱因斯坦",
+          "B": "艾萨克·牛顿",
+          "C": "尼尔斯·玻尔",
+          "D": "马克斯·普朗克"
+        },
+        "explanation": "阿尔伯特·爱因斯坦是一位理论物理学家，以相对论闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-002",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Marie_Curie.jpg",
+    "imageAlt": "Portrait de Marie Curie",
+    "translations": {
+      "fr": {
+        "question": "Qui est représentée sur cette image ?",
+        "options": {
+          "A": "Rosalind Franklin",
+          "B": "Marie Curie",
+          "C": "Ada Lovelace",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Marie Curie fut une scientifique pionnière dans l'étude de la radioactivité et reçut deux prix Nobel."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Rosalind Franklin",
+          "B": "Marie Curie",
+          "C": "Ada Lovelace",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Marie Curie was a pioneering scientist in the study of radioactivity and received two Nobel Prizes."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Rosalind Franklin",
+          "B": "Marie Curie",
+          "C": "Ada Lovelace",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Marie Curie fue una científica pionera en el estudio de la radiactividad y recibió dos premios Nobel."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Rosalind Franklin",
+          "B": "Marie Curie",
+          "C": "Ada Lovelace",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Marie Curie foi uma cientista pioneira no estudo da radioatividade e recebeu dois Prêmios Nobel."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Rosalind Franklin",
+          "B": "Marie Curie",
+          "C": "Ada Lovelace",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Marie Curie te yon syantifik pyonye nan etid radyoaktivite, epi li te resevwa de pri Nobel."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Rosalind Franklin",
+          "B": "Marie Curie",
+          "C": "Ada Lovelace",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Marie Curie war eine Pionierin der Radioaktivitätsforschung und erhielt zwei Nobelpreise."
+      },
+      "ar": {
+        "question": "من تظهر في هذه الصورة؟",
+        "options": {
+          "A": "روزاليند فرانكلين",
+          "B": "ماري كوري",
+          "C": "آدا لوفليس",
+          "D": "ليز مايتنر"
+        },
+        "explanation": "كانت ماري كوري عالمة رائدة في دراسة النشاط الإشعاعي وحصلت على جائزتي نوبل."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "罗莎琳德·富兰克林",
+          "B": "玛丽·居里",
+          "C": "阿达·洛芙莱斯",
+          "D": "莉泽·迈特纳"
+        },
+        "explanation": "玛丽·居里是放射性研究的先驱科学家，曾获得两次诺贝尔奖。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-003",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Newton.png",
+    "imageAlt": "Portrait d'Isaac Newton",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Galilée",
+          "B": "Johannes Kepler",
+          "C": "Isaac Newton",
+          "D": "René Descartes"
+        },
+        "explanation": "Isaac Newton est un scientifique anglais associé aux lois du mouvement et à la gravitation universelle."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Galileo Galilei",
+          "B": "Johannes Kepler",
+          "C": "Isaac Newton",
+          "D": "René Descartes"
+        },
+        "explanation": "Isaac Newton was an English scientist associated with the laws of motion and universal gravitation."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Galileo Galilei",
+          "B": "Johannes Kepler",
+          "C": "Isaac Newton",
+          "D": "René Descartes"
+        },
+        "explanation": "Isaac Newton fue un científico inglés relacionado con las leyes del movimiento y la gravitación universal."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Galileu Galilei",
+          "B": "Johannes Kepler",
+          "C": "Isaac Newton",
+          "D": "René Descartes"
+        },
+        "explanation": "Isaac Newton foi um cientista inglês associado às leis do movimento e à gravitação universal."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Galile Galileo",
+          "B": "Johannes Kepler",
+          "C": "Isaac Newton",
+          "D": "René Descartes"
+        },
+        "explanation": "Isaac Newton te yon syantifik angle ki asosye ak lwa mouvman ak gravite inivèsèl."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Galileo Galilei",
+          "B": "Johannes Kepler",
+          "C": "Isaac Newton",
+          "D": "René Descartes"
+        },
+        "explanation": "Isaac Newton war ein englischer Wissenschaftler, der mit den Bewegungsgesetzen und der universellen Gravitation verbunden ist."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "غاليليو غاليلي",
+          "B": "يوهانس كبلر",
+          "C": "إسحاق نيوتن",
+          "D": "رينيه ديكارت"
+        },
+        "explanation": "كان إسحاق نيوتن عالمًا إنجليزيًا ارتبط اسمه بقوانين الحركة والجاذبية العامة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "伽利略·伽利莱",
+          "B": "约翰内斯·开普勒",
+          "C": "艾萨克·牛顿",
+          "D": "勒内·笛卡尔"
+        },
+        "explanation": "艾萨克·牛顿是英国科学家，与运动定律和万有引力定律密切相关。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-004",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Darwin.jpg",
+    "imageAlt": "Portrait de Charles Darwin",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Gregor Mendel",
+          "C": "Alfred Wallace",
+          "D": "Charles Darwin"
+        },
+        "explanation": "Charles Darwin est connu pour sa théorie de l'évolution par sélection naturelle."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Gregor Mendel",
+          "C": "Alfred Russel Wallace",
+          "D": "Charles Darwin"
+        },
+        "explanation": "Charles Darwin is known for his theory of evolution by natural selection."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Gregor Mendel",
+          "C": "Alfred Russel Wallace",
+          "D": "Charles Darwin"
+        },
+        "explanation": "Charles Darwin es conocido por su teoría de la evolución mediante la selección natural."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Gregor Mendel",
+          "C": "Alfred Russel Wallace",
+          "D": "Charles Darwin"
+        },
+        "explanation": "Charles Darwin é conhecido por sua teoria da evolução por seleção natural."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Gregor Mendel",
+          "C": "Alfred Wallace",
+          "D": "Charles Darwin"
+        },
+        "explanation": "Charles Darwin te vin konnen pou teyori evolisyon atravè seleksyon natirèl la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Gregor Mendel",
+          "C": "Alfred Russel Wallace",
+          "D": "Charles Darwin"
+        },
+        "explanation": "Charles Darwin ist für seine Evolutionstheorie durch natürliche Selektion bekannt."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "لويس باستور",
+          "B": "غريغور مندل",
+          "C": "ألفرد راسل والاس",
+          "D": "تشارلز داروين"
+        },
+        "explanation": "اشتهر تشارلز داروين بنظريته حول التطور عن طريق الانتقاء الطبيعي."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "路易·巴斯德",
+          "B": "格雷戈尔·孟德尔",
+          "C": "阿尔弗雷德·华莱士",
+          "D": "查尔斯·达尔文"
+        },
+        "explanation": "查尔斯·达尔文以自然选择进化理论闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-005",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Pasteur-portrait.jpg",
+    "imageAlt": "Portrait de Louis Pasteur",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Robert Koch",
+          "C": "Alexander Fleming",
+          "D": "Joseph Lister"
+        },
+        "explanation": "Louis Pasteur fut un chimiste et microbiologiste français, connu pour ses travaux sur les microbes et la vaccination."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Robert Koch",
+          "C": "Alexander Fleming",
+          "D": "Joseph Lister"
+        },
+        "explanation": "Louis Pasteur was a French chemist and microbiologist known for his work on microbes and vaccination."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Robert Koch",
+          "C": "Alexander Fleming",
+          "D": "Joseph Lister"
+        },
+        "explanation": "Louis Pasteur fue un químico y microbiólogo francés conocido por sus investigaciones sobre los microbios y la vacunación."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Robert Koch",
+          "C": "Alexander Fleming",
+          "D": "Joseph Lister"
+        },
+        "explanation": "Louis Pasteur foi um químico e microbiologista francês conhecido por seus estudos sobre micróbios e vacinação."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Robert Koch",
+          "C": "Alexander Fleming",
+          "D": "Joseph Lister"
+        },
+        "explanation": "Louis Pasteur te yon chimis ak mikrobyolojis franse ki te fè rechèch sou mikwòb ak vaksinasyon."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Louis Pasteur",
+          "B": "Robert Koch",
+          "C": "Alexander Fleming",
+          "D": "Joseph Lister"
+        },
+        "explanation": "Louis Pasteur war ein französischer Chemiker und Mikrobiologe, bekannt für seine Arbeiten über Mikroben und Impfungen."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "لويس باستور",
+          "B": "روبرت كوخ",
+          "C": "ألكسندر فليمنغ",
+          "D": "جوزيف ليستر"
+        },
+        "explanation": "كان لويس باستور كيميائيًا وعالم أحياء دقيقة فرنسيًا، واشتهر بأبحاثه حول الميكروبات والتطعيم."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "路易·巴斯德",
+          "B": "罗伯特·科赫",
+          "C": "亚历山大·弗莱明",
+          "D": "约瑟夫·李斯特"
+        },
+        "explanation": "路易·巴斯德是法国化学家和微生物学家，以微生物和疫苗研究闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-006",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Galileo_Galilei_(Justus_Sustermans).jpg",
+    "imageAlt": "Portrait de Galilée",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Nicolas Copernic",
+          "B": "Galilée",
+          "C": "Tycho Brahe",
+          "D": "Giordano Bruno"
+        },
+        "explanation": "Galilée fut un astronome et physicien italien qui contribua au développement de l'observation astronomique."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Nicolaus Copernicus",
+          "B": "Galileo Galilei",
+          "C": "Tycho Brahe",
+          "D": "Giordano Bruno"
+        },
+        "explanation": "Galileo Galilei was an Italian astronomer and physicist who contributed to the development of astronomical observation."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Nicolás Copérnico",
+          "B": "Galileo Galilei",
+          "C": "Tycho Brahe",
+          "D": "Giordano Bruno"
+        },
+        "explanation": "Galileo Galilei fue un astrónomo y físico italiano que contribuyó al desarrollo de la observación astronómica."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Nicolau Copérnico",
+          "B": "Galileu Galilei",
+          "C": "Tycho Brahe",
+          "D": "Giordano Bruno"
+        },
+        "explanation": "Galileu Galilei foi um astrônomo e físico italiano que contribuiu para o desenvolvimento da observação astronômica."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Nikola Kopènik",
+          "B": "Galile Galileo",
+          "C": "Tycho Brahe",
+          "D": "Giordano Bruno"
+        },
+        "explanation": "Galile te yon astwonòm ak fizisyen italyen ki te ede devlope obsèvasyon astwonomik."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Nikolaus Kopernikus",
+          "B": "Galileo Galilei",
+          "C": "Tycho Brahe",
+          "D": "Giordano Bruno"
+        },
+        "explanation": "Galileo Galilei war ein italienischer Astronom und Physiker, der die astronomische Beobachtung weiterentwickelte."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "نيكولاس كوبرنيكوس",
+          "B": "غاليليو غاليلي",
+          "C": "تيخو براهي",
+          "D": "جوردانو برونو"
+        },
+        "explanation": "كان غاليليو غاليلي عالم فلك وفيزياء إيطاليًا ساهم في تطوير الرصد الفلكي."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "尼古拉·哥白尼",
+          "B": "伽利略·伽利莱",
+          "C": "第谷·布拉赫",
+          "D": "焦尔达诺·布鲁诺"
+        },
+        "explanation": "伽利略·伽利莱是意大利天文学家和物理学家，推动了天文观测的发展。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-007",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikola_Tesla,_by_Sarony,_1890.jpg",
+    "imageAlt": "Portrait de Nikola Tesla",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Guglielmo Marconi",
+          "C": "Nikola Tesla",
+          "D": "Alexander Graham Bell"
+        },
+        "explanation": "Nikola Tesla fut un inventeur et ingénieur connu pour ses contributions aux systèmes électriques à courant alternatif."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Guglielmo Marconi",
+          "C": "Nikola Tesla",
+          "D": "Alexander Graham Bell"
+        },
+        "explanation": "Nikola Tesla was an inventor and engineer known for his contributions to alternating-current electrical systems."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Guglielmo Marconi",
+          "C": "Nikola Tesla",
+          "D": "Alexander Graham Bell"
+        },
+        "explanation": "Nikola Tesla fue un inventor e ingeniero conocido por sus contribuciones a los sistemas eléctricos de corriente alterna."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Guglielmo Marconi",
+          "C": "Nikola Tesla",
+          "D": "Alexander Graham Bell"
+        },
+        "explanation": "Nikola Tesla foi um inventor e engenheiro conhecido por suas contribuições aos sistemas elétricos de corrente alternada."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Guglielmo Marconi",
+          "C": "Nikola Tesla",
+          "D": "Alexander Graham Bell"
+        },
+        "explanation": "Nikola Tesla te yon envantè ak enjenyè ki te kontribye anpil nan sistèm elektrik kouran altènatif."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Guglielmo Marconi",
+          "C": "Nikola Tesla",
+          "D": "Alexander Graham Bell"
+        },
+        "explanation": "Nikola Tesla war ein Erfinder und Ingenieur, bekannt für seine Beiträge zu Wechselstromsystemen."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "توماس إديسون",
+          "B": "غولييلمو ماركوني",
+          "C": "نيكولا تسلا",
+          "D": "ألكسندر غراهام بيل"
+        },
+        "explanation": "كان نيكولا تسلا مخترعًا ومهندسًا اشتهر بإسهاماته في أنظمة التيار المتردد."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "托马斯·爱迪生",
+          "B": "古列尔莫·马可尼",
+          "C": "尼古拉·特斯拉",
+          "D": "亚历山大·格雷厄姆·贝尔"
+        },
+        "explanation": "尼古拉·特斯拉是一位发明家和工程师，以对交流电系统的贡献闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-008",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_Hawking.StarChild.jpg",
+    "imageAlt": "Portrait de Stephen Hawking",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Richard Feynman",
+          "B": "Carl Sagan",
+          "C": "Roger Penrose",
+          "D": "Stephen Hawking"
+        },
+        "explanation": "Stephen Hawking fut un physicien théoricien connu pour ses travaux sur les trous noirs et la cosmologie."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Richard Feynman",
+          "B": "Carl Sagan",
+          "C": "Roger Penrose",
+          "D": "Stephen Hawking"
+        },
+        "explanation": "Stephen Hawking was a theoretical physicist known for his work on black holes and cosmology."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Richard Feynman",
+          "B": "Carl Sagan",
+          "C": "Roger Penrose",
+          "D": "Stephen Hawking"
+        },
+        "explanation": "Stephen Hawking fue un físico teórico conocido por sus trabajos sobre los agujeros negros y la cosmología."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Richard Feynman",
+          "B": "Carl Sagan",
+          "C": "Roger Penrose",
+          "D": "Stephen Hawking"
+        },
+        "explanation": "Stephen Hawking foi um físico teórico conhecido por seus estudos sobre buracos negros e cosmologia."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Richard Feynman",
+          "B": "Carl Sagan",
+          "C": "Roger Penrose",
+          "D": "Stephen Hawking"
+        },
+        "explanation": "Stephen Hawking te yon fizisyen teyorik ki te fè rechèch sou twou nwa ak kosmoloji."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Richard Feynman",
+          "B": "Carl Sagan",
+          "C": "Roger Penrose",
+          "D": "Stephen Hawking"
+        },
+        "explanation": "Stephen Hawking war ein theoretischer Physiker, bekannt für seine Arbeiten über Schwarze Löcher und Kosmologie."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "ريتشارد فاينمان",
+          "B": "كارل ساغان",
+          "C": "روجر بنروز",
+          "D": "ستيفن هوكينغ"
+        },
+        "explanation": "كان ستيفن هوكينغ فيزيائيًا نظريًا اشتهر بأبحاثه حول الثقوب السوداء وعلم الكون."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "理查德·费曼",
+          "B": "卡尔·萨根",
+          "C": "罗杰·彭罗斯",
+          "D": "史蒂芬·霍金"
+        },
+        "explanation": "史蒂芬·霍金是一位理论物理学家，以黑洞和宇宙学研究闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-009",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ada_Lovelace_portrait.jpg",
+    "imageAlt": "Portrait d'Ada Lovelace",
+    "translations": {
+      "fr": {
+        "question": "Qui est représentée sur cette image ?",
+        "options": {
+          "A": "Ada Lovelace",
+          "B": "Grace Hopper",
+          "C": "Hedy Lamarr",
+          "D": "Mary Somerville"
+        },
+        "explanation": "Ada Lovelace est connue pour ses travaux pionniers sur la programmation des machines de calcul."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Ada Lovelace",
+          "B": "Grace Hopper",
+          "C": "Hedy Lamarr",
+          "D": "Mary Somerville"
+        },
+        "explanation": "Ada Lovelace is known for her pioneering work on programming calculating machines."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Ada Lovelace",
+          "B": "Grace Hopper",
+          "C": "Hedy Lamarr",
+          "D": "Mary Somerville"
+        },
+        "explanation": "Ada Lovelace es conocida por sus trabajos pioneros sobre la programación de máquinas de cálculo."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Ada Lovelace",
+          "B": "Grace Hopper",
+          "C": "Hedy Lamarr",
+          "D": "Mary Somerville"
+        },
+        "explanation": "Ada Lovelace é conhecida por seu trabalho pioneiro na programação de máquinas de cálculo."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Ada Lovelace",
+          "B": "Grace Hopper",
+          "C": "Hedy Lamarr",
+          "D": "Mary Somerville"
+        },
+        "explanation": "Ada Lovelace te fè travay pyonye sou pwogramasyon machin kalkil."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Ada Lovelace",
+          "B": "Grace Hopper",
+          "C": "Hedy Lamarr",
+          "D": "Mary Somerville"
+        },
+        "explanation": "Ada Lovelace ist für ihre Pionierarbeit zur Programmierung von Rechenmaschinen bekannt."
+      },
+      "ar": {
+        "question": "من تظهر في هذه الصورة؟",
+        "options": {
+          "A": "آدا لوفليس",
+          "B": "غريس هوبر",
+          "C": "هيدي لامار",
+          "D": "ماري سومرفيل"
+        },
+        "explanation": "اشتهرت آدا لوفليس بأعمالها الرائدة في برمجة آلات الحساب."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "阿达·洛芙莱斯",
+          "B": "格蕾丝·霍珀",
+          "C": "海蒂·拉玛",
+          "D": "玛丽·萨默维尔"
+        },
+        "explanation": "阿达·洛芙莱斯以早期计算机器编程方面的开创性工作闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-010",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katherine_Johnson_at_NASA,_in_1966.jpg",
+    "imageAlt": "Portrait de Katherine Johnson",
+    "translations": {
+      "fr": {
+        "question": "Qui est représentée sur cette image ?",
+        "options": {
+          "A": "Dorothy Vaughan",
+          "B": "Katherine Johnson",
+          "C": "Mary Jackson",
+          "D": "Mae Jemison"
+        },
+        "explanation": "Katherine Johnson fut une mathématicienne afro-américaine dont les calculs ont contribué aux missions spatiales de la NASA."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Dorothy Vaughan",
+          "B": "Katherine Johnson",
+          "C": "Mary Jackson",
+          "D": "Mae Jemison"
+        },
+        "explanation": "Katherine Johnson was an African-American mathematician whose calculations contributed to NASA space missions."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Dorothy Vaughan",
+          "B": "Katherine Johnson",
+          "C": "Mary Jackson",
+          "D": "Mae Jemison"
+        },
+        "explanation": "Katherine Johnson fue una matemática afroamericana cuyos cálculos contribuyeron a las misiones espaciales de la NASA."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Dorothy Vaughan",
+          "B": "Katherine Johnson",
+          "C": "Mary Jackson",
+          "D": "Mae Jemison"
+        },
+        "explanation": "Katherine Johnson foi uma matemática afro-americana cujos cálculos contribuíram para missões espaciais da NASA."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Dorothy Vaughan",
+          "B": "Katherine Johnson",
+          "C": "Mary Jackson",
+          "D": "Mae Jemison"
+        },
+        "explanation": "Katherine Johnson te yon matematisyen nwa ameriken ki te fè kalkil enpòtan pou misyon espasyal NASA yo."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Dorothy Vaughan",
+          "B": "Katherine Johnson",
+          "C": "Mary Jackson",
+          "D": "Mae Jemison"
+        },
+        "explanation": "Katherine Johnson war eine afroamerikanische Mathematikerin, deren Berechnungen zu NASA-Raumfahrtmissionen beitrugen."
+      },
+      "ar": {
+        "question": "من تظهر في هذه الصورة؟",
+        "options": {
+          "A": "دوروثي فوغان",
+          "B": "كاثرين جونسون",
+          "C": "ماري جاكسون",
+          "D": "ماي جيميسون"
+        },
+        "explanation": "كانت كاثرين جونسون عالمة رياضيات أمريكية من أصول أفريقية ساهمت حساباتها في مهمات ناسا الفضائية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "多萝西·沃恩",
+          "B": "凯瑟琳·约翰逊",
+          "C": "玛丽·杰克逊",
+          "D": "梅·杰米森"
+        },
+        "explanation": "凯瑟琳·约翰逊是一位非裔美国数学家，她的计算为美国国家航空航天局的太空任务作出了贡献。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-011",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Faraday.jpg",
+    "imageAlt": "Portrait de Michael Faraday",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "James Clerk Maxwell",
+          "B": "André-Marie Ampère",
+          "C": "Michael Faraday",
+          "D": "Alessandro Volta"
+        },
+        "explanation": "Michael Faraday fut un physicien et chimiste britannique dont les travaux ont contribué à l'étude de l'électromagnétisme."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "James Clerk Maxwell",
+          "B": "André-Marie Ampère",
+          "C": "Michael Faraday",
+          "D": "Alessandro Volta"
+        },
+        "explanation": "Michael Faraday was a British physicist and chemist whose work contributed to the study of electromagnetism."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "James Clerk Maxwell",
+          "B": "André-Marie Ampère",
+          "C": "Michael Faraday",
+          "D": "Alessandro Volta"
+        },
+        "explanation": "Michael Faraday fue un físico y químico británico cuyos trabajos contribuyeron al estudio del electromagnetismo."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "James Clerk Maxwell",
+          "B": "André-Marie Ampère",
+          "C": "Michael Faraday",
+          "D": "Alessandro Volta"
+        },
+        "explanation": "Michael Faraday foi um físico e químico britânico cujos trabalhos contribuíram para o estudo do eletromagnetismo."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "James Clerk Maxwell",
+          "B": "André-Marie Ampère",
+          "C": "Michael Faraday",
+          "D": "Alessandro Volta"
+        },
+        "explanation": "Michael Faraday te yon fizisyen ak chimis britanik ki te kontribye nan etid elektwomayetik."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "James Clerk Maxwell",
+          "B": "André-Marie Ampère",
+          "C": "Michael Faraday",
+          "D": "Alessandro Volta"
+        },
+        "explanation": "Michael Faraday war ein britischer Physiker und Chemiker, dessen Arbeit zur Erforschung des Elektromagnetismus beitrug."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "جيمس كليرك ماكسويل",
+          "B": "أندريه ماري أمبير",
+          "C": "مايكل فاراداي",
+          "D": "أليساندرو فولتا"
+        },
+        "explanation": "كان مايكل فاراداي فيزيائيًا وكيميائيًا بريطانيًا ساهمت أعماله في دراسة الكهرومغناطيسية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "詹姆斯·克拉克·麦克斯韦",
+          "B": "安德烈-马里·安培",
+          "C": "迈克尔·法拉第",
+          "D": "亚历山德罗·伏打"
+        },
+        "explanation": "迈克尔·法拉第是英国物理学家和化学家，其研究推动了电磁学的发展。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-012",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Clerk_Maxwell.png",
+    "imageAlt": "Portrait de James Clerk Maxwell",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Michael Faraday",
+          "B": "Lord Kelvin",
+          "C": "Hendrik Lorentz",
+          "D": "James Clerk Maxwell"
+        },
+        "explanation": "James Clerk Maxwell fut un physicien écossais connu pour ses équations fondamentales de l'électromagnétisme."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Michael Faraday",
+          "B": "Lord Kelvin",
+          "C": "Hendrik Lorentz",
+          "D": "James Clerk Maxwell"
+        },
+        "explanation": "James Clerk Maxwell was a Scottish physicist known for his fundamental equations of electromagnetism."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Michael Faraday",
+          "B": "Lord Kelvin",
+          "C": "Hendrik Lorentz",
+          "D": "James Clerk Maxwell"
+        },
+        "explanation": "James Clerk Maxwell fue un físico escocés conocido por sus ecuaciones fundamentales del electromagnetismo."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Michael Faraday",
+          "B": "Lord Kelvin",
+          "C": "Hendrik Lorentz",
+          "D": "James Clerk Maxwell"
+        },
+        "explanation": "James Clerk Maxwell foi um físico escocês conhecido por suas equações fundamentais do eletromagnetismo."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Michael Faraday",
+          "B": "Lord Kelvin",
+          "C": "Hendrik Lorentz",
+          "D": "James Clerk Maxwell"
+        },
+        "explanation": "James Clerk Maxwell te yon fizisyen eskosè ki te vin konnen pou ekwasyon fondamantal elektwomayetik yo."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Michael Faraday",
+          "B": "Lord Kelvin",
+          "C": "Hendrik Lorentz",
+          "D": "James Clerk Maxwell"
+        },
+        "explanation": "James Clerk Maxwell war ein schottischer Physiker, bekannt für seine grundlegenden Gleichungen des Elektromagnetismus."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "مايكل فاراداي",
+          "B": "اللورد كلفن",
+          "C": "هندريك لورنتز",
+          "D": "جيمس كليرك ماكسويل"
+        },
+        "explanation": "كان جيمس كليرك ماكسويل فيزيائيًا اسكتلنديًا اشتهر بمعادلاته الأساسية للكهرومغناطيسية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "迈克尔·法拉第",
+          "B": "开尔文勋爵",
+          "C": "亨德里克·洛伦兹",
+          "D": "詹姆斯·克拉克·麦克斯韦"
+        },
+        "explanation": "詹姆斯·克拉克·麦克斯韦是苏格兰物理学家，以电磁学基本方程闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-013",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Niels_Bohr_Portrait.jpg",
+    "imageAlt": "Portrait de Niels Bohr",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Niels Bohr",
+          "B": "Werner Heisenberg",
+          "C": "Erwin Schrödinger",
+          "D": "Paul Dirac"
+        },
+        "explanation": "Niels Bohr fut un physicien danois qui apporta une contribution majeure au développement de la physique atomique."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Niels Bohr",
+          "B": "Werner Heisenberg",
+          "C": "Erwin Schrödinger",
+          "D": "Paul Dirac"
+        },
+        "explanation": "Niels Bohr was a Danish physicist who made a major contribution to the development of atomic physics."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Niels Bohr",
+          "B": "Werner Heisenberg",
+          "C": "Erwin Schrödinger",
+          "D": "Paul Dirac"
+        },
+        "explanation": "Niels Bohr fue un físico danés que contribuyó de manera importante al desarrollo de la física atómica."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Niels Bohr",
+          "B": "Werner Heisenberg",
+          "C": "Erwin Schrödinger",
+          "D": "Paul Dirac"
+        },
+        "explanation": "Niels Bohr foi um físico dinamarquês que contribuiu significativamente para o desenvolvimento da física atômica."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Niels Bohr",
+          "B": "Werner Heisenberg",
+          "C": "Erwin Schrödinger",
+          "D": "Paul Dirac"
+        },
+        "explanation": "Niels Bohr te yon fizisyen danwa ki te kontribye anpil nan devlopman fizik atomik."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Niels Bohr",
+          "B": "Werner Heisenberg",
+          "C": "Erwin Schrödinger",
+          "D": "Paul Dirac"
+        },
+        "explanation": "Niels Bohr war ein dänischer Physiker, der wesentlich zur Entwicklung der Atomphysik beitrug."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "نيلز بور",
+          "B": "فيرنر هايزنبرغ",
+          "C": "إرفين شرودنغر",
+          "D": "بول ديراك"
+        },
+        "explanation": "كان نيلز بور فيزيائيًا دنماركيًا ساهم إسهامًا كبيرًا في تطوير الفيزياء الذرية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "尼尔斯·玻尔",
+          "B": "维尔纳·海森堡",
+          "C": "埃尔温·薛定谔",
+          "D": "保罗·狄拉克"
+        },
+        "explanation": "尼尔斯·玻尔是丹麦物理学家，对原子物理学的发展作出了重要贡献。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-014",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibn_Al-Haytham_portrait.jpg",
+    "imageAlt": "Représentation d'Ibn al-Haytham",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Al-Khwarizmi",
+          "B": "Ibn al-Haytham",
+          "C": "Avicenne",
+          "D": "Al-Biruni"
+        },
+        "explanation": "Ibn al-Haytham fut un savant du monde médiéval islamique connu pour ses travaux en optique."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Al-Khwarizmi",
+          "B": "Ibn al-Haytham",
+          "C": "Avicenna",
+          "D": "Al-Biruni"
+        },
+        "explanation": "Ibn al-Haytham was a scholar of the medieval Islamic world known for his work in optics."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Al-Juarismi",
+          "B": "Ibn al-Haytham",
+          "C": "Avicena",
+          "D": "Al-Biruni"
+        },
+        "explanation": "Ibn al-Haytham fue un erudito del mundo islámico medieval conocido por sus trabajos de óptica."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Al-Khwarizmi",
+          "B": "Ibn al-Haytham",
+          "C": "Avicena",
+          "D": "Al-Biruni"
+        },
+        "explanation": "Ibn al-Haytham foi um estudioso do mundo islâmico medieval conhecido por seus trabalhos em óptica."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Al-Khwarizmi",
+          "B": "Ibn al-Haytham",
+          "C": "Avicenna",
+          "D": "Al-Biruni"
+        },
+        "explanation": "Ibn al-Haytham te yon savan nan mond islamik medyeval la, li te konnen pou rechèch li sou optik."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Al-Chwarizmi",
+          "B": "Ibn al-Haytham",
+          "C": "Avicenna",
+          "D": "Al-Biruni"
+        },
+        "explanation": "Ibn al-Haytham war ein Gelehrter der mittelalterlichen islamischen Welt, bekannt für seine Arbeiten zur Optik."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "الخوارزمي",
+          "B": "ابن الهيثم",
+          "C": "ابن سينا",
+          "D": "البيروني"
+        },
+        "explanation": "كان ابن الهيثم عالمًا من علماء الحضارة الإسلامية في العصور الوسطى، واشتهر بأبحاثه في علم البصريات."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "花拉子米",
+          "B": "伊本·海赛姆",
+          "C": "阿维森纳",
+          "D": "比鲁尼"
+        },
+        "explanation": "伊本·海赛姆是中世纪伊斯兰世界的学者，以光学研究闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-015",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dmitri_Mendeleev.jpg",
+    "imageAlt": "Portrait de Dmitri Mendeleïev",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "John Dalton",
+          "C": "Dmitri Mendeleïev",
+          "D": "Amedeo Avogadro"
+        },
+        "explanation": "Dmitri Mendeleïev est connu pour avoir élaboré une forme majeure du tableau périodique des éléments."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "John Dalton",
+          "C": "Dmitri Mendeleev",
+          "D": "Amedeo Avogadro"
+        },
+        "explanation": "Dmitri Mendeleev is known for developing an important form of the periodic table of elements."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "John Dalton",
+          "C": "Dmitri Mendeléyev",
+          "D": "Amedeo Avogadro"
+        },
+        "explanation": "Dmitri Mendeléyev es conocido por desarrollar una forma importante de la tabla periódica de los elementos."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "John Dalton",
+          "C": "Dmitri Mendeleev",
+          "D": "Amedeo Avogadro"
+        },
+        "explanation": "Dmitri Mendeleev é conhecido por desenvolver uma forma importante da tabela periódica dos elementos."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "John Dalton",
+          "C": "Dmitri Mendeleev",
+          "D": "Amedeo Avogadro"
+        },
+        "explanation": "Dmitri Mendeleev te vin konnen pou devlopman yon fòm enpòtan nan tablo peryodik eleman yo."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "John Dalton",
+          "C": "Dmitri Mendelejew",
+          "D": "Amedeo Avogadro"
+        },
+        "explanation": "Dmitri Mendelejew ist für die Entwicklung einer bedeutenden Form des Periodensystems bekannt."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "أنطوان لافوازييه",
+          "B": "جون دالتون",
+          "C": "ديميتري مندليف",
+          "D": "أميديو أفوجادرو"
+        },
+        "explanation": "اشتهر ديميتري مندليف بتطوير صيغة مهمة من الجدول الدوري للعناصر."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "安托万·拉瓦锡",
+          "B": "约翰·道尔顿",
+          "C": "德米特里·门捷列夫",
+          "D": "阿梅代奥·阿伏伽德罗"
+        },
+        "explanation": "德米特里·门捷列夫以编制元素周期表的重要形式而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-016",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolaus_Copernicus_portrait.jpg",
+    "imageAlt": "Portrait de Nicolas Copernic",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Johannes Kepler",
+          "C": "Galilée",
+          "D": "Nicolas Copernic"
+        },
+        "explanation": "Nicolas Copernic proposa un modèle astronomique plaçant le Soleil au centre du système planétaire."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Johannes Kepler",
+          "C": "Galileo Galilei",
+          "D": "Nicolaus Copernicus"
+        },
+        "explanation": "Nicolaus Copernicus proposed an astronomical model placing the Sun at the center of the planetary system."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Johannes Kepler",
+          "C": "Galileo Galilei",
+          "D": "Nicolás Copérnico"
+        },
+        "explanation": "Nicolás Copérnico propuso un modelo astronómico que situaba al Sol en el centro del sistema planetario."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Johannes Kepler",
+          "C": "Galileu Galilei",
+          "D": "Nicolau Copérnico"
+        },
+        "explanation": "Nicolau Copérnico propôs um modelo astronômico que colocava o Sol no centro do sistema planetário."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Johannes Kepler",
+          "C": "Galile Galileo",
+          "D": "Nikola Kopènik"
+        },
+        "explanation": "Nikola Kopènik te pwopoze yon modèl astwonomik ki mete Solèy la nan sant sistèm planetè a."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Johannes Kepler",
+          "C": "Galileo Galilei",
+          "D": "Nikolaus Kopernikus"
+        },
+        "explanation": "Nikolaus Kopernikus schlug ein astronomisches Modell vor, in dem die Sonne im Zentrum des Planetensystems steht."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "تيخو براهي",
+          "B": "يوهانس كبلر",
+          "C": "غاليليو غاليلي",
+          "D": "نيكولاس كوبرنيكوس"
+        },
+        "explanation": "اقترح نيكولاس كوبرنيكوس نموذجًا فلكيًا يضع الشمس في مركز النظام الكوكبي."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "第谷·布拉赫",
+          "B": "约翰内斯·开普勒",
+          "C": "伽利略·伽利莱",
+          "D": "尼古拉·哥白尼"
+        },
+        "explanation": "尼古拉·哥白尼提出了以太阳为行星系统中心的天文学模型。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-017",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine_Lavoisier.jpg",
+    "imageAlt": "Portrait d'Antoine Lavoisier",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "Dmitri Mendeleïev",
+          "C": "Robert Boyle",
+          "D": "John Dalton"
+        },
+        "explanation": "Antoine Lavoisier fut un chimiste français associé à la fondation de la chimie moderne."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "Dmitri Mendeleev",
+          "C": "Robert Boyle",
+          "D": "John Dalton"
+        },
+        "explanation": "Antoine Lavoisier was a French chemist associated with the foundation of modern chemistry."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "Dmitri Mendeléyev",
+          "C": "Robert Boyle",
+          "D": "John Dalton"
+        },
+        "explanation": "Antoine Lavoisier fue un químico francés asociado con los fundamentos de la química moderna."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "Dmitri Mendeleev",
+          "C": "Robert Boyle",
+          "D": "John Dalton"
+        },
+        "explanation": "Antoine Lavoisier foi um químico francês associado à fundação da química moderna."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "Dmitri Mendeleev",
+          "C": "Robert Boyle",
+          "D": "John Dalton"
+        },
+        "explanation": "Antoine Lavoisier te yon chimis franse ki te kontribye nan fondasyon chimi modèn."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Antoine Lavoisier",
+          "B": "Dmitri Mendelejew",
+          "C": "Robert Boyle",
+          "D": "John Dalton"
+        },
+        "explanation": "Antoine Lavoisier war ein französischer Chemiker, der mit der Begründung der modernen Chemie verbunden ist."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "أنطوان لافوازييه",
+          "B": "ديميتري مندليف",
+          "C": "روبرت بويل",
+          "D": "جون دالتون"
+        },
+        "explanation": "كان أنطوان لافوازييه كيميائيًا فرنسيًا ارتبط اسمه بتأسيس الكيمياء الحديثة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "安托万·拉瓦锡",
+          "B": "德米特里·门捷列夫",
+          "C": "罗伯特·波义耳",
+          "D": "约翰·道尔顿"
+        },
+        "explanation": "安托万·拉瓦锡是法国化学家，被视为现代化学的重要奠基者之一。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-018",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosalind_Franklin.jpg",
+    "imageAlt": "Portrait de Rosalind Franklin",
+    "translations": {
+      "fr": {
+        "question": "Qui est représentée sur cette image ?",
+        "options": {
+          "A": "Barbara McClintock",
+          "B": "Rosalind Franklin",
+          "C": "Dorothy Hodgkin",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Rosalind Franklin fut une chimiste dont les travaux de diffraction des rayons X ont contribué à l'étude de la structure de l'ADN."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Barbara McClintock",
+          "B": "Rosalind Franklin",
+          "C": "Dorothy Hodgkin",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Rosalind Franklin was a chemist whose X-ray diffraction work contributed to the study of DNA structure."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Barbara McClintock",
+          "B": "Rosalind Franklin",
+          "C": "Dorothy Hodgkin",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Rosalind Franklin fue una química cuyos trabajos de difracción de rayos X contribuyeron al estudio de la estructura del ADN."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Barbara McClintock",
+          "B": "Rosalind Franklin",
+          "C": "Dorothy Hodgkin",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Rosalind Franklin foi uma química cujo trabalho com difração de raios X contribuiu para o estudo da estrutura do DNA."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Barbara McClintock",
+          "B": "Rosalind Franklin",
+          "C": "Dorothy Hodgkin",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Rosalind Franklin te yon chimis ki te sèvi ak difraksyon reyon X pou ede etidye estrikti ADN."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Barbara McClintock",
+          "B": "Rosalind Franklin",
+          "C": "Dorothy Hodgkin",
+          "D": "Lise Meitner"
+        },
+        "explanation": "Rosalind Franklin war eine Chemikerin, deren Röntgenbeugungsarbeiten zur Erforschung der DNA-Struktur beitrugen."
+      },
+      "ar": {
+        "question": "من تظهر في هذه الصورة؟",
+        "options": {
+          "A": "باربرا مكلينتوك",
+          "B": "روزاليند فرانكلين",
+          "C": "دوروثي هودجكن",
+          "D": "ليز مايتنر"
+        },
+        "explanation": "كانت روزاليند فرانكلين كيميائية ساهمت أبحاثها باستخدام حيود الأشعة السينية في دراسة بنية الحمض النووي."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "芭芭拉·麦克林托克",
+          "B": "罗莎琳德·富兰克林",
+          "C": "多萝西·霍奇金",
+          "D": "莉泽·迈特纳"
+        },
+        "explanation": "罗莎琳德·富兰克林是一位化学家，她的X射线衍射研究推动了DNA结构研究。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-019",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Kepler_1610.jpg",
+    "imageAlt": "Portrait de Johannes Kepler",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Nicolas Copernic",
+          "C": "Johannes Kepler",
+          "D": "Edmond Halley"
+        },
+        "explanation": "Johannes Kepler fut un astronome allemand qui formula les lois décrivant le mouvement des planètes."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Nicolaus Copernicus",
+          "C": "Johannes Kepler",
+          "D": "Edmond Halley"
+        },
+        "explanation": "Johannes Kepler was a German astronomer who formulated the laws describing planetary motion."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Nicolás Copérnico",
+          "C": "Johannes Kepler",
+          "D": "Edmond Halley"
+        },
+        "explanation": "Johannes Kepler fue un astrónomo alemán que formuló las leyes que describen el movimiento de los planetas."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Nicolau Copérnico",
+          "C": "Johannes Kepler",
+          "D": "Edmond Halley"
+        },
+        "explanation": "Johannes Kepler foi um astrônomo alemão que formulou as leis que descrevem o movimento dos planetas."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Nikola Kopènik",
+          "C": "Johannes Kepler",
+          "D": "Edmond Halley"
+        },
+        "explanation": "Johannes Kepler te yon astwonòm alman ki te fòme lwa ki dekri mouvman planèt yo."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Tycho Brahe",
+          "B": "Nikolaus Kopernikus",
+          "C": "Johannes Kepler",
+          "D": "Edmond Halley"
+        },
+        "explanation": "Johannes Kepler war ein deutscher Astronom, der die Gesetze der Planetenbewegung formulierte."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "تيخو براهي",
+          "B": "نيكولاس كوبرنيكوس",
+          "C": "يوهانس كبلر",
+          "D": "إدموند هالي"
+        },
+        "explanation": "كان يوهانس كبلر عالم فلك ألمانيًا صاغ القوانين التي تصف حركة الكواكب."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "第谷·布拉赫",
+          "B": "尼古拉·哥白尼",
+          "C": "约翰内斯·开普勒",
+          "D": "埃德蒙·哈雷"
+        },
+        "explanation": "约翰内斯·开普勒是德国天文学家，提出了描述行星运动的定律。"
+      }
+    }
+  },
+  {
+    "id": "PEO-007-020",
+    "categoryId": "people",
+    "seriesId": "PEO-007",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Archimedes.jpg",
+    "imageAlt": "Représentation traditionnelle d'Archimède",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Euclide",
+          "B": "Pythagore",
+          "C": "Aristote",
+          "D": "Archimède"
+        },
+        "explanation": "Archimède fut un mathématicien et inventeur grec de l'Antiquité, associé notamment au principe de la poussée des fluides."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Euclid",
+          "B": "Pythagoras",
+          "C": "Aristotle",
+          "D": "Archimedes"
+        },
+        "explanation": "Archimedes was an ancient Greek mathematician and inventor, especially associated with the principle of buoyancy."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Euclides",
+          "B": "Pitágoras",
+          "C": "Aristóteles",
+          "D": "Arquímedes"
+        },
+        "explanation": "Arquímedes fue un matemático e inventor de la antigua Grecia, asociado especialmente con el principio de flotación."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Euclides",
+          "B": "Pitágoras",
+          "C": "Aristóteles",
+          "D": "Arquimedes"
+        },
+        "explanation": "Arquimedes foi um matemático e inventor da Grécia Antiga, associado especialmente ao princípio do empuxo."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Eklid",
+          "B": "Pitagò",
+          "C": "Aristòt",
+          "D": "Achimèd"
+        },
+        "explanation": "Achimèd te yon matematisyen ak envantè grèk nan tan lontan, li asosye ak prensip pouse likid yo."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Euklid",
+          "B": "Pythagoras",
+          "C": "Aristoteles",
+          "D": "Archimedes"
+        },
+        "explanation": "Archimedes war ein Mathematiker und Erfinder des antiken Griechenlands, besonders bekannt für das Auftriebsprinzip."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "إقليدس",
+          "B": "فيثاغورس",
+          "C": "أرسطو",
+          "D": "أرخميدس"
+        },
+        "explanation": "كان أرخميدس عالم رياضيات ومخترعًا من اليونان القديمة، واشتهر بمبدأ الطفو."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "欧几里得",
+          "B": "毕达哥拉斯",
+          "C": "亚里士多德",
+          "D": "阿基米德"
+        },
+        "explanation": "阿基米德是古希腊数学家和发明家，尤其以浮力原理闻名。"
+      }
+    }
+  }
+]

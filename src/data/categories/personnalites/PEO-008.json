@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-008-001",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Alexander_Graham_Bell.jpg",
+    "imageAlt": "Portrait d'Alexander Graham Bell",
+    "translations": {
+      "fr": {
+        "question": "Qui est généralement associé à l'invention du téléphone ?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Alexander Graham Bell",
+          "C": "James Watt",
+          "D": "Louis Braille"
+        },
+        "explanation": "Alexander Graham Bell est célèbre pour ses travaux sur le téléphone."
+      },
+      "en": {
+        "question": "Who is commonly associated with the invention of the telephone?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Alexander Graham Bell",
+          "C": "James Watt",
+          "D": "Louis Braille"
+        },
+        "explanation": "Alexander Graham Bell is famous for his work on the telephone."
+      },
+      "es": {
+        "question": "¿A quién se asocia comúnmente con la invención del teléfono?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Alexander Graham Bell",
+          "C": "James Watt",
+          "D": "Louis Braille"
+        },
+        "explanation": "Alexander Graham Bell es conocido por sus trabajos sobre el teléfono."
+      },
+      "pt": {
+        "question": "Quem é geralmente associado à invenção do telefone?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Alexander Graham Bell",
+          "C": "James Watt",
+          "D": "Louis Braille"
+        },
+        "explanation": "Alexander Graham Bell é conhecido por seu trabalho com o telefone."
+      },
+      "ht": {
+        "question": "Ki moun yo souvan asosye ak envansyon telefòn nan?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Alexander Graham Bell",
+          "C": "James Watt",
+          "D": "Louis Braille"
+        },
+        "explanation": "Alexander Graham Bell te vin popilè pou travay li sou telefòn nan."
+      },
+      "de": {
+        "question": "Wer wird allgemein mit der Erfindung des Telefons verbunden?",
+        "options": {
+          "A": "Thomas Edison",
+          "B": "Alexander Graham Bell",
+          "C": "James Watt",
+          "D": "Louis Braille"
+        },
+        "explanation": "Alexander Graham Bell ist für seine Arbeiten am Telefon bekannt."
+      },
+      "ar": {
+        "question": "من يرتبط عادةً باختراع الهاتف؟",
+        "options": {
+          "A": "توماس إديسون",
+          "B": "ألكسندر غراهام بيل",
+          "C": "جيمس واط",
+          "D": "لويس برايل"
+        },
+        "explanation": "اشتهر ألكسندر غراهام بيل بأعماله المتعلقة بالهاتف."
+      },
+      "zh-CN": {
+        "question": "谁通常被认为与电话的发明有关？",
+        "options": {
+          "A": "托马斯·爱迪生",
+          "B": "亚历山大·格雷厄姆·贝尔",
+          "C": "詹姆斯·瓦特",
+          "D": "路易·布莱叶"
+        },
+        "explanation": "亚历山大·格雷厄姆·贝尔以电话研究而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-002",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Thomas_Edison_Wellcome_M0006711.jpg",
+    "imageAlt": "Portrait de Thomas Edison",
+    "translations": {
+      "fr": {
+        "question": "Quel inventeur est célèbre pour avoir développé le phonographe ?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Johannes Gutenberg",
+          "C": "Samuel Morse",
+          "D": "Thomas Edison"
+        },
+        "explanation": "Thomas Edison a inventé le phonographe en 1877."
+      },
+      "en": {
+        "question": "Which inventor is famous for developing the phonograph?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Johannes Gutenberg",
+          "C": "Samuel Morse",
+          "D": "Thomas Edison"
+        },
+        "explanation": "Thomas Edison invented the phonograph in 1877."
+      },
+      "es": {
+        "question": "¿Qué inventor es famoso por desarrollar el fonógrafo?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Johannes Gutenberg",
+          "C": "Samuel Morse",
+          "D": "Thomas Edison"
+        },
+        "explanation": "Thomas Edison inventó el fonógrafo en 1877."
+      },
+      "pt": {
+        "question": "Qual inventor é famoso por desenvolver o fonógrafo?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Johannes Gutenberg",
+          "C": "Samuel Morse",
+          "D": "Thomas Edison"
+        },
+        "explanation": "Thomas Edison inventou o fonógrafo em 1877."
+      },
+      "ht": {
+        "question": "Ki envantè ki pi popilè pou devlopman fonograf la?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Johannes Gutenberg",
+          "C": "Samuel Morse",
+          "D": "Thomas Edison"
+        },
+        "explanation": "Thomas Edison te envante fonograf la an 1877."
+      },
+      "de": {
+        "question": "Welcher Erfinder ist für die Entwicklung des Phonographen bekannt?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Johannes Gutenberg",
+          "C": "Samuel Morse",
+          "D": "Thomas Edison"
+        },
+        "explanation": "Thomas Edison erfand den Phonographen im Jahr 1877."
+      },
+      "ar": {
+        "question": "أي مخترع اشتهر بتطوير الفونوغراف؟",
+        "options": {
+          "A": "ألفريد نوبل",
+          "B": "يوهانس غوتنبرغ",
+          "C": "صمويل مورس",
+          "D": "توماس إديسون"
+        },
+        "explanation": "اخترع توماس إديسون الفونوغراف عام 1877."
+      },
+      "zh-CN": {
+        "question": "哪位发明家因研制留声机而闻名？",
+        "options": {
+          "A": "阿尔弗雷德·诺贝尔",
+          "B": "约翰内斯·古腾堡",
+          "C": "塞缪尔·莫尔斯",
+          "D": "托马斯·爱迪生"
+        },
+        "explanation": "托马斯·爱迪生于1877年发明了留声机。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-003",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Watt_James_von_Breda.jpg",
+    "imageAlt": "Portrait de James Watt",
+    "translations": {
+      "fr": {
+        "question": "Quel ingénieur a considérablement amélioré la machine à vapeur ?",
+        "options": {
+          "A": "James Watt",
+          "B": "Carl Benz",
+          "C": "Eli Whitney",
+          "D": "Robert Fulton"
+        },
+        "explanation": "James Watt a apporté des améliorations majeures à la machine à vapeur."
+      },
+      "en": {
+        "question": "Which engineer greatly improved the steam engine?",
+        "options": {
+          "A": "James Watt",
+          "B": "Carl Benz",
+          "C": "Eli Whitney",
+          "D": "Robert Fulton"
+        },
+        "explanation": "James Watt made major improvements to the steam engine."
+      },
+      "es": {
+        "question": "¿Qué ingeniero mejoró considerablemente la máquina de vapor?",
+        "options": {
+          "A": "James Watt",
+          "B": "Carl Benz",
+          "C": "Eli Whitney",
+          "D": "Robert Fulton"
+        },
+        "explanation": "James Watt realizó importantes mejoras en la máquina de vapor."
+      },
+      "pt": {
+        "question": "Qual engenheiro melhorou consideravelmente a máquina a vapor?",
+        "options": {
+          "A": "James Watt",
+          "B": "Carl Benz",
+          "C": "Eli Whitney",
+          "D": "Robert Fulton"
+        },
+        "explanation": "James Watt fez grandes melhorias na máquina a vapor."
+      },
+      "ht": {
+        "question": "Ki enjenyè ki te amelyore machin vapè a anpil?",
+        "options": {
+          "A": "James Watt",
+          "B": "Carl Benz",
+          "C": "Eli Whitney",
+          "D": "Robert Fulton"
+        },
+        "explanation": "James Watt te fè gwo amelyorasyon nan machin vapè a."
+      },
+      "de": {
+        "question": "Welcher Ingenieur verbesserte die Dampfmaschine erheblich?",
+        "options": {
+          "A": "James Watt",
+          "B": "Carl Benz",
+          "C": "Eli Whitney",
+          "D": "Robert Fulton"
+        },
+        "explanation": "James Watt nahm bedeutende Verbesserungen an der Dampfmaschine vor."
+      },
+      "ar": {
+        "question": "أي مهندس حسّن المحرك البخاري بشكل كبير؟",
+        "options": {
+          "A": "جيمس واط",
+          "B": "كارل بنز",
+          "C": "إيلي ويتني",
+          "D": "روبرت فولتون"
+        },
+        "explanation": "أجرى جيمس واط تحسينات كبيرة على المحرك البخاري."
+      },
+      "zh-CN": {
+        "question": "哪位工程师大幅改进了蒸汽机？",
+        "options": {
+          "A": "詹姆斯·瓦特",
+          "B": "卡尔·本茨",
+          "C": "伊莱·惠特尼",
+          "D": "罗伯特·富尔顿"
+        },
+        "explanation": "詹姆斯·瓦特对蒸汽机进行了重要改进。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-004",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Gutenberg.jpg",
+    "imageAlt": "Représentation historique de Johannes Gutenberg",
+    "translations": {
+      "fr": {
+        "question": "Quel homme est associé au développement de l'imprimerie à caractères mobiles en Europe ?",
+        "options": {
+          "A": "Louis Braille",
+          "B": "Alfred Nobel",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Gutenberg a joué un rôle essentiel dans le développement de l'imprimerie à caractères mobiles en Europe."
+      },
+      "en": {
+        "question": "Who is associated with the development of movable-type printing in Europe?",
+        "options": {
+          "A": "Louis Braille",
+          "B": "Alfred Nobel",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Gutenberg played a key role in the development of movable-type printing in Europe."
+      },
+      "es": {
+        "question": "¿Quién está asociado con el desarrollo de la imprenta de tipos móviles en Europa?",
+        "options": {
+          "A": "Louis Braille",
+          "B": "Alfred Nobel",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Gutenberg desempeñó un papel fundamental en el desarrollo de la imprenta de tipos móviles en Europa."
+      },
+      "pt": {
+        "question": "Quem está associado ao desenvolvimento da impressão com tipos móveis na Europa?",
+        "options": {
+          "A": "Louis Braille",
+          "B": "Alfred Nobel",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Gutenberg teve um papel essencial no desenvolvimento da impressão com tipos móveis na Europa."
+      },
+      "ht": {
+        "question": "Ki moun yo asosye ak devlopman enprime ak karaktè mobil ann Ewòp?",
+        "options": {
+          "A": "Louis Braille",
+          "B": "Alfred Nobel",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Gutenberg te jwe yon wòl enpòtan nan devlopman enprime ak karaktè mobil ann Ewòp."
+      },
+      "de": {
+        "question": "Wer wird mit der Entwicklung des Buchdrucks mit beweglichen Lettern in Europa verbunden?",
+        "options": {
+          "A": "Louis Braille",
+          "B": "Alfred Nobel",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Gutenberg spielte eine wichtige Rolle bei der Entwicklung des Buchdrucks mit beweglichen Lettern in Europa."
+      },
+      "ar": {
+        "question": "من ارتبط بتطوير الطباعة بالحروف المتحركة في أوروبا؟",
+        "options": {
+          "A": "لويس برايل",
+          "B": "ألفريد نوبل",
+          "C": "يوهانس غوتنبرغ",
+          "D": "غولييلمو ماركوني"
+        },
+        "explanation": "كان لغوتنبرغ دور أساسي في تطوير الطباعة بالحروف المتحركة في أوروبا."
+      },
+      "zh-CN": {
+        "question": "谁与欧洲活字印刷术的发展密切相关？",
+        "options": {
+          "A": "路易·布莱叶",
+          "B": "阿尔弗雷德·诺贝尔",
+          "C": "约翰内斯·古腾堡",
+          "D": "古列尔莫·马可尼"
+        },
+        "explanation": "古腾堡在欧洲活字印刷术的发展中发挥了重要作用。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-005",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Franklin.png",
+    "imageAlt": "Portrait de Benjamin Franklin",
+    "translations": {
+      "fr": {
+        "question": "Quel inventeur américain est associé au paratonnerre ?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Benjamin Franklin",
+          "C": "George Stephenson",
+          "D": "Carl Benz"
+        },
+        "explanation": "Benjamin Franklin a mené des expériences sur l'électricité et contribué au développement du paratonnerre."
+      },
+      "en": {
+        "question": "Which American inventor is associated with the lightning rod?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Benjamin Franklin",
+          "C": "George Stephenson",
+          "D": "Carl Benz"
+        },
+        "explanation": "Benjamin Franklin conducted experiments with electricity and contributed to the development of the lightning rod."
+      },
+      "es": {
+        "question": "¿Qué inventor estadounidense está asociado con el pararrayos?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Benjamin Franklin",
+          "C": "George Stephenson",
+          "D": "Carl Benz"
+        },
+        "explanation": "Benjamin Franklin realizó experimentos eléctricos y contribuyó al desarrollo del pararrayos."
+      },
+      "pt": {
+        "question": "Qual inventor americano está associado ao para-raios?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Benjamin Franklin",
+          "C": "George Stephenson",
+          "D": "Carl Benz"
+        },
+        "explanation": "Benjamin Franklin realizou experiências com eletricidade e contribuiu para o desenvolvimento do para-raios."
+      },
+      "ht": {
+        "question": "Ki envantè ameriken yo asosye ak paratonè a?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Benjamin Franklin",
+          "C": "George Stephenson",
+          "D": "Carl Benz"
+        },
+        "explanation": "Benjamin Franklin te fè eksperyans sou elektrisite epi li te kontribye nan devlopman paratonè a."
+      },
+      "de": {
+        "question": "Welcher amerikanische Erfinder wird mit dem Blitzableiter verbunden?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Benjamin Franklin",
+          "C": "George Stephenson",
+          "D": "Carl Benz"
+        },
+        "explanation": "Benjamin Franklin experimentierte mit Elektrizität und trug zur Entwicklung des Blitzableiters bei."
+      },
+      "ar": {
+        "question": "أي مخترع أمريكي يرتبط بقضيب مانع الصواعق؟",
+        "options": {
+          "A": "صمويل مورس",
+          "B": "بنجامين فرانكلين",
+          "C": "جورج ستيفنسون",
+          "D": "كارل بنز"
+        },
+        "explanation": "أجرى بنجامين فرانكلين تجارب على الكهرباء وأسهم في تطوير مانع الصواعق."
+      },
+      "zh-CN": {
+        "question": "哪位美国发明家与避雷针有关？",
+        "options": {
+          "A": "塞缪尔·莫尔斯",
+          "B": "本杰明·富兰克林",
+          "C": "乔治·斯蒂芬森",
+          "D": "卡尔·本茨"
+        },
+        "explanation": "本杰明·富兰克林进行了电学实验，并推动了避雷针的发展。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-006",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orville_Wilbur_Wright.jpg",
+    "imageAlt": "Portrait d'Orville et Wilbur Wright",
+    "translations": {
+      "fr": {
+        "question": "Quels frères sont célèbres pour avoir réalisé l'un des premiers vols motorisés contrôlés ?",
+        "options": {
+          "A": "Frères Lumière",
+          "B": "Frères Montgolfier",
+          "C": "Frères Grimm",
+          "D": "Frères Wright"
+        },
+        "explanation": "Orville et Wilbur Wright ont réalisé un vol motorisé contrôlé historique en 1903."
+      },
+      "en": {
+        "question": "Which brothers are famous for making one of the first controlled powered flights?",
+        "options": {
+          "A": "Lumière brothers",
+          "B": "Montgolfier brothers",
+          "C": "Grimm brothers",
+          "D": "Wright brothers"
+        },
+        "explanation": "Orville and Wilbur Wright made a historic controlled powered flight in 1903."
+      },
+      "es": {
+        "question": "¿Qué hermanos son famosos por realizar uno de los primeros vuelos motorizados controlados?",
+        "options": {
+          "A": "Hermanos Lumière",
+          "B": "Hermanos Montgolfier",
+          "C": "Hermanos Grimm",
+          "D": "Hermanos Wright"
+        },
+        "explanation": "Orville y Wilbur Wright realizaron un histórico vuelo motorizado controlado en 1903."
+      },
+      "pt": {
+        "question": "Quais irmãos são famosos por realizar um dos primeiros voos motorizados controlados?",
+        "options": {
+          "A": "Irmãos Lumière",
+          "B": "Irmãos Montgolfier",
+          "C": "Irmãos Grimm",
+          "D": "Irmãos Wright"
+        },
+        "explanation": "Orville e Wilbur Wright realizaram um voo motorizado controlado histórico em 1903."
+      },
+      "ht": {
+        "question": "Ki frè ki pi popilè paske yo te fè youn nan premye vòl ak motè ki te kontwole yo?",
+        "options": {
+          "A": "Frè Lumière yo",
+          "B": "Frè Montgolfier yo",
+          "C": "Frè Grimm yo",
+          "D": "Frè Wright yo"
+        },
+        "explanation": "Orville ak Wilbur Wright te fè yon vòl istorik ak motè ki te kontwole an 1903."
+      },
+      "de": {
+        "question": "Welche Brüder sind für einen der ersten kontrollierten Motorflüge bekannt?",
+        "options": {
+          "A": "Gebrüder Lumière",
+          "B": "Gebrüder Montgolfier",
+          "C": "Gebrüder Grimm",
+          "D": "Gebrüder Wright"
+        },
+        "explanation": "Orville und Wilbur Wright führten 1903 einen historischen kontrollierten Motorflug durch."
+      },
+      "ar": {
+        "question": "أي أخوين اشتهرا بتنفيذ إحدى أولى الرحلات الجوية الآلية المتحكم بها؟",
+        "options": {
+          "A": "الأخوان لوميير",
+          "B": "الأخوان مونغولفييه",
+          "C": "الأخوان غريم",
+          "D": "الأخوان رايت"
+        },
+        "explanation": "نفّذ أورفيل وويلبر رايت رحلة جوية آلية متحكمًا بها عام 1903."
+      },
+      "zh-CN": {
+        "question": "哪对兄弟因完成早期受控动力飞行之一而闻名？",
+        "options": {
+          "A": "卢米埃尔兄弟",
+          "B": "蒙哥尔费兄弟",
+          "C": "格林兄弟",
+          "D": "莱特兄弟"
+        },
+        "explanation": "奥维尔和威尔伯·莱特于1903年完成了一次具有历史意义的受控动力飞行。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-007",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guglielmo_Marconi_1908.jpg",
+    "imageAlt": "Portrait de Guglielmo Marconi",
+    "translations": {
+      "fr": {
+        "question": "Quel inventeur italien est un pionnier de la radiotélégraphie sans fil ?",
+        "options": {
+          "A": "Guglielmo Marconi",
+          "B": "Louis Braille",
+          "C": "Eli Whitney",
+          "D": "James Watt"
+        },
+        "explanation": "Guglielmo Marconi a contribué au développement des communications radio sans fil."
+      },
+      "en": {
+        "question": "Which Italian inventor was a pioneer of wireless telegraphy?",
+        "options": {
+          "A": "Guglielmo Marconi",
+          "B": "Louis Braille",
+          "C": "Eli Whitney",
+          "D": "James Watt"
+        },
+        "explanation": "Guglielmo Marconi helped develop wireless radio communication."
+      },
+      "es": {
+        "question": "¿Qué inventor italiano fue pionero de la telegrafía inalámbrica?",
+        "options": {
+          "A": "Guglielmo Marconi",
+          "B": "Louis Braille",
+          "C": "Eli Whitney",
+          "D": "James Watt"
+        },
+        "explanation": "Guglielmo Marconi contribuyó al desarrollo de las comunicaciones inalámbricas por radio."
+      },
+      "pt": {
+        "question": "Qual inventor italiano foi pioneiro da telegrafia sem fio?",
+        "options": {
+          "A": "Guglielmo Marconi",
+          "B": "Louis Braille",
+          "C": "Eli Whitney",
+          "D": "James Watt"
+        },
+        "explanation": "Guglielmo Marconi contribuiu para o desenvolvimento das comunicações de rádio sem fio."
+      },
+      "ht": {
+        "question": "Ki envantè italyen ki te pyonye nan telegraf san fil la?",
+        "options": {
+          "A": "Guglielmo Marconi",
+          "B": "Louis Braille",
+          "C": "Eli Whitney",
+          "D": "James Watt"
+        },
+        "explanation": "Guglielmo Marconi te kontribye nan devlopman kominikasyon radyo san fil."
+      },
+      "de": {
+        "question": "Welcher italienische Erfinder war ein Pionier der drahtlosen Telegrafie?",
+        "options": {
+          "A": "Guglielmo Marconi",
+          "B": "Louis Braille",
+          "C": "Eli Whitney",
+          "D": "James Watt"
+        },
+        "explanation": "Guglielmo Marconi trug zur Entwicklung der drahtlosen Funkkommunikation bei."
+      },
+      "ar": {
+        "question": "أي مخترع إيطالي كان رائدًا في التلغراف اللاسلكي؟",
+        "options": {
+          "A": "غولييلمو ماركوني",
+          "B": "لويس برايل",
+          "C": "إيلي ويتني",
+          "D": "جيمس واط"
+        },
+        "explanation": "أسهم غولييلمو ماركوني في تطوير الاتصالات اللاسلكية."
+      },
+      "zh-CN": {
+        "question": "哪位意大利发明家是无线电报的先驱？",
+        "options": {
+          "A": "古列尔莫·马可尼",
+          "B": "路易·布莱叶",
+          "C": "伊莱·惠特尼",
+          "D": "詹姆斯·瓦特"
+        },
+        "explanation": "古列尔莫·马可尼推动了无线电通信的发展。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-008",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel_Morse.jpg",
+    "imageAlt": "Portrait de Samuel Morse",
+    "translations": {
+      "fr": {
+        "question": "Quel inventeur est associé au code portant son nom, utilisé dans la télégraphie ?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Carl Benz",
+          "C": "Samuel Morse",
+          "D": "Robert Fulton"
+        },
+        "explanation": "Samuel Morse a contribué au développement du télégraphe électrique et du code Morse."
+      },
+      "en": {
+        "question": "Which inventor is associated with the code named after him, used in telegraphy?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Carl Benz",
+          "C": "Samuel Morse",
+          "D": "Robert Fulton"
+        },
+        "explanation": "Samuel Morse helped develop the electric telegraph and Morse code."
+      },
+      "es": {
+        "question": "¿Qué inventor está asociado con el código que lleva su nombre y se utiliza en la telegrafía?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Carl Benz",
+          "C": "Samuel Morse",
+          "D": "Robert Fulton"
+        },
+        "explanation": "Samuel Morse contribuyó al desarrollo del telégrafo eléctrico y del código Morse."
+      },
+      "pt": {
+        "question": "Qual inventor está associado ao código que leva seu nome e é usado na telegrafia?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Carl Benz",
+          "C": "Samuel Morse",
+          "D": "Robert Fulton"
+        },
+        "explanation": "Samuel Morse contribuiu para o desenvolvimento do telégrafo elétrico e do código Morse."
+      },
+      "ht": {
+        "question": "Ki envantè yo asosye ak kòd ki pote non li, yo itilize nan telegraf?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Carl Benz",
+          "C": "Samuel Morse",
+          "D": "Robert Fulton"
+        },
+        "explanation": "Samuel Morse te kontribye nan devlopman telegraf elektrik la ak kòd Morse la."
+      },
+      "de": {
+        "question": "Welcher Erfinder ist mit dem nach ihm benannten Code der Telegrafie verbunden?",
+        "options": {
+          "A": "Alfred Nobel",
+          "B": "Carl Benz",
+          "C": "Samuel Morse",
+          "D": "Robert Fulton"
+        },
+        "explanation": "Samuel Morse trug zur Entwicklung des elektrischen Telegrafen und des Morsealphabets bei."
+      },
+      "ar": {
+        "question": "أي مخترع يرتبط بالشفرة التي تحمل اسمه وتُستخدم في التلغراف؟",
+        "options": {
+          "A": "ألفريد نوبل",
+          "B": "كارل بنز",
+          "C": "صمويل مورس",
+          "D": "روبرت فولتون"
+        },
+        "explanation": "أسهم صمويل مورس في تطوير التلغراف الكهربائي وشفرة مورس."
+      },
+      "zh-CN": {
+        "question": "哪位发明家与以他命名、用于电报通信的编码有关？",
+        "options": {
+          "A": "阿尔弗雷德·诺贝尔",
+          "B": "卡尔·本茨",
+          "C": "塞缪尔·莫尔斯",
+          "D": "罗伯特·富尔顿"
+        },
+        "explanation": "塞缪尔·莫尔斯推动了电报和莫尔斯电码的发展。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-009",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Nobel3.jpg",
+    "imageAlt": "Portrait d'Alfred Nobel",
+    "translations": {
+      "fr": {
+        "question": "Quel inventeur suédois est connu pour avoir inventé la dynamite et créé les prix Nobel ?",
+        "options": {
+          "A": "James Watt",
+          "B": "Alfred Nobel",
+          "C": "Louis Braille",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Alfred Nobel a inventé la dynamite et a légué sa fortune pour financer les prix Nobel."
+      },
+      "en": {
+        "question": "Which Swedish inventor is known for inventing dynamite and establishing the Nobel Prizes?",
+        "options": {
+          "A": "James Watt",
+          "B": "Alfred Nobel",
+          "C": "Louis Braille",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Alfred Nobel invented dynamite and left his fortune to fund the Nobel Prizes."
+      },
+      "es": {
+        "question": "¿Qué inventor sueco es conocido por inventar la dinamita y crear los premios Nobel?",
+        "options": {
+          "A": "James Watt",
+          "B": "Alfred Nobel",
+          "C": "Louis Braille",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Alfred Nobel inventó la dinamita y destinó su fortuna a financiar los premios Nobel."
+      },
+      "pt": {
+        "question": "Qual inventor sueco é conhecido por inventar a dinamite e criar os Prêmios Nobel?",
+        "options": {
+          "A": "James Watt",
+          "B": "Alfred Nobel",
+          "C": "Louis Braille",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Alfred Nobel inventou a dinamite e deixou sua fortuna para financiar os Prêmios Nobel."
+      },
+      "ht": {
+        "question": "Ki envantè swedwa ki te envante dinamit epi ki te kreye pri Nobel yo?",
+        "options": {
+          "A": "James Watt",
+          "B": "Alfred Nobel",
+          "C": "Louis Braille",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Alfred Nobel te envante dinamit epi li te kite byen li pou finanse pri Nobel yo."
+      },
+      "de": {
+        "question": "Welcher schwedische Erfinder ist für die Erfindung des Dynamits und die Nobelpreise bekannt?",
+        "options": {
+          "A": "James Watt",
+          "B": "Alfred Nobel",
+          "C": "Louis Braille",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Alfred Nobel erfand Dynamit und stiftete sein Vermögen für die Nobelpreise."
+      },
+      "ar": {
+        "question": "أي مخترع سويدي اشتهر باختراع الديناميت وتأسيس جوائز نوبل؟",
+        "options": {
+          "A": "جيمس واط",
+          "B": "ألفريد نوبل",
+          "C": "لويس برايل",
+          "D": "تيم بيرنرز لي"
+        },
+        "explanation": "اخترع ألفريد نوبل الديناميت وخصص ثروته لتمويل جوائز نوبل."
+      },
+      "zh-CN": {
+        "question": "哪位瑞典发明家因发明炸药并创立诺贝尔奖而闻名？",
+        "options": {
+          "A": "詹姆斯·瓦特",
+          "B": "阿尔弗雷德·诺贝尔",
+          "C": "路易·布莱叶",
+          "D": "蒂姆·伯纳斯-李"
+        },
+        "explanation": "阿尔弗雷德·诺贝尔发明了炸药，并将遗产用于设立诺贝尔奖。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-010",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Braille.jpg",
+    "imageAlt": "Portrait de Louis Braille",
+    "translations": {
+      "fr": {
+        "question": "Qui a créé le système d'écriture en points en relief utilisé par les personnes aveugles ?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Johannes Gutenberg",
+          "C": "Alexander Graham Bell",
+          "D": "Louis Braille"
+        },
+        "explanation": "Louis Braille a créé un système de lecture et d'écriture tactile portant son nom."
+      },
+      "en": {
+        "question": "Who created the raised-dot writing system used by blind people?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Johannes Gutenberg",
+          "C": "Alexander Graham Bell",
+          "D": "Louis Braille"
+        },
+        "explanation": "Louis Braille created a tactile reading and writing system named after him."
+      },
+      "es": {
+        "question": "¿Quién creó el sistema de escritura con puntos en relieve utilizado por las personas ciegas?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Johannes Gutenberg",
+          "C": "Alexander Graham Bell",
+          "D": "Louis Braille"
+        },
+        "explanation": "Louis Braille creó un sistema táctil de lectura y escritura que lleva su nombre."
+      },
+      "pt": {
+        "question": "Quem criou o sistema de escrita com pontos em relevo usado por pessoas cegas?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Johannes Gutenberg",
+          "C": "Alexander Graham Bell",
+          "D": "Louis Braille"
+        },
+        "explanation": "Louis Braille criou um sistema tátil de leitura e escrita que leva seu nome."
+      },
+      "ht": {
+        "question": "Ki moun ki te kreye sistèm ekriti ak pwen an relèv moun avèg itilize a?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Johannes Gutenberg",
+          "C": "Alexander Graham Bell",
+          "D": "Louis Braille"
+        },
+        "explanation": "Louis Braille te kreye yon sistèm lekti ak ekriti moun ka touche, ki pote non li."
+      },
+      "de": {
+        "question": "Wer entwickelte das Punktschrift-System für blinde Menschen?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Johannes Gutenberg",
+          "C": "Alexander Graham Bell",
+          "D": "Louis Braille"
+        },
+        "explanation": "Louis Braille entwickelte ein nach ihm benanntes taktiles Lese- und Schreibsystem."
+      },
+      "ar": {
+        "question": "من ابتكر نظام الكتابة بالنقاط البارزة المستخدم لدى المكفوفين؟",
+        "options": {
+          "A": "صمويل مورس",
+          "B": "يوهانس غوتنبرغ",
+          "C": "ألكسندر غراهام بيل",
+          "D": "لويس برايل"
+        },
+        "explanation": "ابتكر لويس برايل نظامًا لمسيًا للقراءة والكتابة يحمل اسمه."
+      },
+      "zh-CN": {
+        "question": "谁创造了盲人使用的凸点文字系统？",
+        "options": {
+          "A": "塞缪尔·莫尔斯",
+          "B": "约翰内斯·古腾堡",
+          "C": "亚历山大·格雷厄姆·贝尔",
+          "D": "路易·布莱叶"
+        },
+        "explanation": "路易·布莱叶创造了一种以他名字命名的触觉读写系统。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-011",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hedy_Lamarr,_1939.jpg",
+    "imageAlt": "Portrait de Hedy Lamarr",
+    "translations": {
+      "fr": {
+        "question": "Quelle actrice et inventrice a contribué à développer une technique de communication par étalement de spectre ?",
+        "options": {
+          "A": "Marie Curie",
+          "B": "Ada Lovelace",
+          "C": "Hedy Lamarr",
+          "D": "Katherine Johnson"
+        },
+        "explanation": "Hedy Lamarr et George Antheil ont breveté en 1942 un système de communication à saut de fréquence."
+      },
+      "en": {
+        "question": "Which actress and inventor helped develop a spread-spectrum communication technique?",
+        "options": {
+          "A": "Marie Curie",
+          "B": "Ada Lovelace",
+          "C": "Hedy Lamarr",
+          "D": "Katherine Johnson"
+        },
+        "explanation": "Hedy Lamarr and George Antheil patented a frequency-hopping communication system in 1942."
+      },
+      "es": {
+        "question": "¿Qué actriz e inventora contribuyó al desarrollo de una técnica de comunicación de espectro ensanchado?",
+        "options": {
+          "A": "Marie Curie",
+          "B": "Ada Lovelace",
+          "C": "Hedy Lamarr",
+          "D": "Katherine Johnson"
+        },
+        "explanation": "Hedy Lamarr y George Antheil patentaron en 1942 un sistema de comunicación por salto de frecuencia."
+      },
+      "pt": {
+        "question": "Qual atriz e inventora contribuiu para desenvolver uma técnica de comunicação por espalhamento espectral?",
+        "options": {
+          "A": "Marie Curie",
+          "B": "Ada Lovelace",
+          "C": "Hedy Lamarr",
+          "D": "Katherine Johnson"
+        },
+        "explanation": "Hedy Lamarr e George Antheil patentearam em 1942 um sistema de comunicação por salto de frequência."
+      },
+      "ht": {
+        "question": "Ki aktris ak envantè ki te kontribye nan devlopman yon teknik kominikasyon ak spectre elaji?",
+        "options": {
+          "A": "Marie Curie",
+          "B": "Ada Lovelace",
+          "C": "Hedy Lamarr",
+          "D": "Katherine Johnson"
+        },
+        "explanation": "Hedy Lamarr ak George Antheil te pran yon patant an 1942 pou yon sistèm kominikasyon ki chanje frekans."
+      },
+      "de": {
+        "question": "Welche Schauspielerin und Erfinderin trug zur Entwicklung einer Spreizspektrum-Kommunikationstechnik bei?",
+        "options": {
+          "A": "Marie Curie",
+          "B": "Ada Lovelace",
+          "C": "Hedy Lamarr",
+          "D": "Katherine Johnson"
+        },
+        "explanation": "Hedy Lamarr und George Antheil patentierten 1942 ein Frequenzsprung-Kommunikationssystem."
+      },
+      "ar": {
+        "question": "أي ممثلة ومخترعة أسهمت في تطوير تقنية اتصالات الطيف المنتشر؟",
+        "options": {
+          "A": "ماري كوري",
+          "B": "آدا لوفلايس",
+          "C": "هيدي لامار",
+          "D": "كاثرين جونسون"
+        },
+        "explanation": "سجلت هيدي لامار وجورج أنثيل براءة اختراع لنظام اتصالات بتغيير التردد عام 1942."
+      },
+      "zh-CN": {
+        "question": "哪位女演员兼发明家参与开发了扩频通信技术？",
+        "options": {
+          "A": "玛丽·居里",
+          "B": "阿达·洛夫莱斯",
+          "C": "海蒂·拉玛",
+          "D": "凯瑟琳·约翰逊"
+        },
+        "explanation": "海蒂·拉玛与乔治·安塞尔于1942年为跳频通信系统申请了专利。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-012",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tim_Berners-Lee.jpg",
+    "imageAlt": "Portrait de Tim Berners-Lee",
+    "translations": {
+      "fr": {
+        "question": "Qui a inventé le World Wide Web au début des années 1990 ?",
+        "options": {
+          "A": "Tim Berners-Lee",
+          "B": "Steve Jobs",
+          "C": "Bill Gates",
+          "D": "Alan Turing"
+        },
+        "explanation": "Tim Berners-Lee a proposé le World Wide Web en 1989 et en a développé les premières technologies."
+      },
+      "en": {
+        "question": "Who invented the World Wide Web in the early 1990s?",
+        "options": {
+          "A": "Tim Berners-Lee",
+          "B": "Steve Jobs",
+          "C": "Bill Gates",
+          "D": "Alan Turing"
+        },
+        "explanation": "Tim Berners-Lee proposed the World Wide Web in 1989 and developed its first technologies."
+      },
+      "es": {
+        "question": "¿Quién inventó la World Wide Web a comienzos de la década de 1990?",
+        "options": {
+          "A": "Tim Berners-Lee",
+          "B": "Steve Jobs",
+          "C": "Bill Gates",
+          "D": "Alan Turing"
+        },
+        "explanation": "Tim Berners-Lee propuso la World Wide Web en 1989 y desarrolló sus primeras tecnologías."
+      },
+      "pt": {
+        "question": "Quem inventou a World Wide Web no início da década de 1990?",
+        "options": {
+          "A": "Tim Berners-Lee",
+          "B": "Steve Jobs",
+          "C": "Bill Gates",
+          "D": "Alan Turing"
+        },
+        "explanation": "Tim Berners-Lee propôs a World Wide Web em 1989 e desenvolveu suas primeiras tecnologias."
+      },
+      "ht": {
+        "question": "Ki moun ki te envante World Wide Web la nan kòmansman ane 1990 yo?",
+        "options": {
+          "A": "Tim Berners-Lee",
+          "B": "Steve Jobs",
+          "C": "Bill Gates",
+          "D": "Alan Turing"
+        },
+        "explanation": "Tim Berners-Lee te pwopoze World Wide Web la an 1989 epi li te devlope premye teknoloji li yo."
+      },
+      "de": {
+        "question": "Wer erfand das World Wide Web zu Beginn der 1990er-Jahre?",
+        "options": {
+          "A": "Tim Berners-Lee",
+          "B": "Steve Jobs",
+          "C": "Bill Gates",
+          "D": "Alan Turing"
+        },
+        "explanation": "Tim Berners-Lee schlug das World Wide Web 1989 vor und entwickelte die ersten Technologien."
+      },
+      "ar": {
+        "question": "من ابتكر الشبكة العالمية في أوائل التسعينيات؟",
+        "options": {
+          "A": "تيم بيرنرز لي",
+          "B": "ستيف جوبز",
+          "C": "بيل غيتس",
+          "D": "آلان تورنغ"
+        },
+        "explanation": "اقترح تيم بيرنرز لي الشبكة العالمية عام 1989 وطوّر تقنياتها الأولى."
+      },
+      "zh-CN": {
+        "question": "谁在20世纪90年代初发明了万维网？",
+        "options": {
+          "A": "蒂姆·伯纳斯-李",
+          "B": "史蒂夫·乔布斯",
+          "C": "比尔·盖茨",
+          "D": "艾伦·图灵"
+        },
+        "explanation": "蒂姆·伯纳斯-李于1989年提出万维网，并开发了其早期技术。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-013",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Benz.jpg",
+    "imageAlt": "Portrait de Carl Benz",
+    "translations": {
+      "fr": {
+        "question": "Quel ingénieur allemand est connu pour avoir construit l'une des premières automobiles à essence pratiques ?",
+        "options": {
+          "A": "George Stephenson",
+          "B": "James Watt",
+          "C": "Robert Fulton",
+          "D": "Carl Benz"
+        },
+        "explanation": "Carl Benz a breveté en 1886 son véhicule à moteur à essence, considéré comme une étape fondatrice de l'automobile."
+      },
+      "en": {
+        "question": "Which German engineer is known for building one of the first practical gasoline-powered automobiles?",
+        "options": {
+          "A": "George Stephenson",
+          "B": "James Watt",
+          "C": "Robert Fulton",
+          "D": "Carl Benz"
+        },
+        "explanation": "Carl Benz patented his gasoline-powered vehicle in 1886, a milestone in automobile history."
+      },
+      "es": {
+        "question": "¿Qué ingeniero alemán es conocido por construir uno de los primeros automóviles prácticos de gasolina?",
+        "options": {
+          "A": "George Stephenson",
+          "B": "James Watt",
+          "C": "Robert Fulton",
+          "D": "Carl Benz"
+        },
+        "explanation": "Carl Benz patentó su vehículo de gasolina en 1886, un hito en la historia del automóvil."
+      },
+      "pt": {
+        "question": "Qual engenheiro alemão é conhecido por construir um dos primeiros automóveis práticos a gasolina?",
+        "options": {
+          "A": "George Stephenson",
+          "B": "James Watt",
+          "C": "Robert Fulton",
+          "D": "Carl Benz"
+        },
+        "explanation": "Carl Benz patenteou seu veículo a gasolina em 1886, um marco na história do automóvel."
+      },
+      "ht": {
+        "question": "Ki enjenyè alman ki te konstwi youn nan premye otomobil pratik ki mache ak gazolin yo?",
+        "options": {
+          "A": "George Stephenson",
+          "B": "James Watt",
+          "C": "Robert Fulton",
+          "D": "Carl Benz"
+        },
+        "explanation": "Carl Benz te pran patant pou machin li ki mache ak gazolin an 1886."
+      },
+      "de": {
+        "question": "Welcher deutsche Ingenieur baute eines der ersten praktischen benzinbetriebenen Automobile?",
+        "options": {
+          "A": "George Stephenson",
+          "B": "James Watt",
+          "C": "Robert Fulton",
+          "D": "Carl Benz"
+        },
+        "explanation": "Carl Benz patentierte 1886 sein benzinbetriebenes Fahrzeug, einen Meilenstein der Automobilgeschichte."
+      },
+      "ar": {
+        "question": "أي مهندس ألماني اشتهر ببناء إحدى أولى السيارات العملية التي تعمل بالبنزين؟",
+        "options": {
+          "A": "جورج ستيفنسون",
+          "B": "جيمس واط",
+          "C": "روبرت فولتون",
+          "D": "كارل بنز"
+        },
+        "explanation": "سجل كارل بنز براءة اختراع مركبته التي تعمل بالبنزين عام 1886."
+      },
+      "zh-CN": {
+        "question": "哪位德国工程师因制造早期实用汽油汽车之一而闻名？",
+        "options": {
+          "A": "乔治·斯蒂芬森",
+          "B": "詹姆斯·瓦特",
+          "C": "罗伯特·富尔顿",
+          "D": "卡尔·本茨"
+        },
+        "explanation": "卡尔·本茨于1886年为他的汽油动力车辆申请了专利，这是汽车史上的重要里程碑。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-014",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottlieb_Daimler.jpg",
+    "imageAlt": "Portrait de Gottlieb Daimler",
+    "translations": {
+      "fr": {
+        "question": "Quel ingénieur allemand est un pionnier du moteur à combustion interne à grande vitesse ?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "Gottlieb Daimler",
+          "C": "Louis Braille",
+          "D": "Samuel Morse"
+        },
+        "explanation": "Gottlieb Daimler a contribué au développement de moteurs à combustion interne rapides et compacts."
+      },
+      "en": {
+        "question": "Which German engineer was a pioneer of the high-speed internal combustion engine?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "Gottlieb Daimler",
+          "C": "Louis Braille",
+          "D": "Samuel Morse"
+        },
+        "explanation": "Gottlieb Daimler helped develop compact, high-speed internal combustion engines."
+      },
+      "es": {
+        "question": "¿Qué ingeniero alemán fue pionero del motor de combustión interna de alta velocidad?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "Gottlieb Daimler",
+          "C": "Louis Braille",
+          "D": "Samuel Morse"
+        },
+        "explanation": "Gottlieb Daimler contribuyó al desarrollo de motores de combustión interna compactos y rápidos."
+      },
+      "pt": {
+        "question": "Qual engenheiro alemão foi pioneiro do motor de combustão interna de alta velocidade?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "Gottlieb Daimler",
+          "C": "Louis Braille",
+          "D": "Samuel Morse"
+        },
+        "explanation": "Gottlieb Daimler contribuiu para o desenvolvimento de motores compactos e rápidos."
+      },
+      "ht": {
+        "question": "Ki enjenyè alman ki te pyonye nan motè konbisyon entèn ki mache vit la?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "Gottlieb Daimler",
+          "C": "Louis Braille",
+          "D": "Samuel Morse"
+        },
+        "explanation": "Gottlieb Daimler te kontribye nan devlopman motè konbisyon entèn ki piti epi ki mache vit."
+      },
+      "de": {
+        "question": "Welcher deutsche Ingenieur war ein Pionier des schnelllaufenden Verbrennungsmotors?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "Gottlieb Daimler",
+          "C": "Louis Braille",
+          "D": "Samuel Morse"
+        },
+        "explanation": "Gottlieb Daimler trug zur Entwicklung kompakter, schnelllaufender Verbrennungsmotoren bei."
+      },
+      "ar": {
+        "question": "أي مهندس ألماني كان رائدًا في محركات الاحتراق الداخلي عالية السرعة؟",
+        "options": {
+          "A": "إيلي ويتني",
+          "B": "غوتليب دايملر",
+          "C": "لويس برايل",
+          "D": "صمويل مورس"
+        },
+        "explanation": "أسهم غوتليب دايملر في تطوير محركات احتراق داخلي صغيرة وسريعة."
+      },
+      "zh-CN": {
+        "question": "哪位德国工程师是高速内燃机的先驱？",
+        "options": {
+          "A": "伊莱·惠特尼",
+          "B": "戈特利布·戴姆勒",
+          "C": "路易·布莱叶",
+          "D": "塞缪尔·莫尔斯"
+        },
+        "explanation": "戈特利布·戴姆勒参与开发了紧凑型高速内燃机。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-015",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eli_Whitney.jpg",
+    "imageAlt": "Portrait d'Eli Whitney",
+    "translations": {
+      "fr": {
+        "question": "Quel inventeur américain est associé à la machine à égrener le coton ?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "James Watt",
+          "C": "Guglielmo Marconi",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Eli Whitney a breveté en 1794 une machine qui séparait les graines des fibres de coton."
+      },
+      "en": {
+        "question": "Which American inventor is associated with the cotton gin?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "James Watt",
+          "C": "Guglielmo Marconi",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Eli Whitney patented a machine in 1794 that separated cotton seeds from fibers."
+      },
+      "es": {
+        "question": "¿Qué inventor estadounidense está asociado con la desmotadora de algodón?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "James Watt",
+          "C": "Guglielmo Marconi",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Eli Whitney patentó en 1794 una máquina que separaba las semillas de las fibras de algodón."
+      },
+      "pt": {
+        "question": "Qual inventor americano está associado à máquina de descaroçar algodão?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "James Watt",
+          "C": "Guglielmo Marconi",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Eli Whitney patenteou em 1794 uma máquina que separava as sementes das fibras de algodão."
+      },
+      "ht": {
+        "question": "Ki envantè ameriken yo asosye ak machin ki separe grenn koton ak fib yo?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "James Watt",
+          "C": "Guglielmo Marconi",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Eli Whitney te pran patant an 1794 pou yon machin ki separe grenn koton ak fib yo."
+      },
+      "de": {
+        "question": "Welcher amerikanische Erfinder wird mit der Baumwoll-Entkörnungsmaschine verbunden?",
+        "options": {
+          "A": "Eli Whitney",
+          "B": "James Watt",
+          "C": "Guglielmo Marconi",
+          "D": "Tim Berners-Lee"
+        },
+        "explanation": "Eli Whitney patentierte 1794 eine Maschine, die Baumwollsamen von den Fasern trennte."
+      },
+      "ar": {
+        "question": "أي مخترع أمريكي يرتبط بآلة فصل بذور القطن؟",
+        "options": {
+          "A": "إيلي ويتني",
+          "B": "جيمس واط",
+          "C": "غولييلمو ماركوني",
+          "D": "تيم بيرنرز لي"
+        },
+        "explanation": "سجل إيلي ويتني عام 1794 براءة اختراع آلة تفصل بذور القطن عن أليافه."
+      },
+      "zh-CN": {
+        "question": "哪位美国发明家与轧棉机有关？",
+        "options": {
+          "A": "伊莱·惠特尼",
+          "B": "詹姆斯·瓦特",
+          "C": "古列尔莫·马可尼",
+          "D": "蒂姆·伯纳斯-李"
+        },
+        "explanation": "伊莱·惠特尼于1794年为一种分离棉籽和棉纤维的机器申请了专利。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-016",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Fulton.jpg",
+    "imageAlt": "Portrait de Robert Fulton",
+    "translations": {
+      "fr": {
+        "question": "Quel ingénieur américain est célèbre pour avoir contribué au développement du bateau à vapeur commercial ?",
+        "options": {
+          "A": "Carl Benz",
+          "B": "Gottlieb Daimler",
+          "C": "Robert Fulton",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Robert Fulton a contribué au succès commercial des bateaux à vapeur au début du XIXe siècle."
+      },
+      "en": {
+        "question": "Which American engineer is famous for helping develop commercial steamboats?",
+        "options": {
+          "A": "Carl Benz",
+          "B": "Gottlieb Daimler",
+          "C": "Robert Fulton",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Robert Fulton helped make commercial steamboat services successful in the early 19th century."
+      },
+      "es": {
+        "question": "¿Qué ingeniero estadounidense es famoso por contribuir al desarrollo del barco de vapor comercial?",
+        "options": {
+          "A": "Carl Benz",
+          "B": "Gottlieb Daimler",
+          "C": "Robert Fulton",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Robert Fulton contribuyó al éxito comercial de los barcos de vapor a principios del siglo XIX."
+      },
+      "pt": {
+        "question": "Qual engenheiro americano é famoso por contribuir para o desenvolvimento do barco a vapor comercial?",
+        "options": {
+          "A": "Carl Benz",
+          "B": "Gottlieb Daimler",
+          "C": "Robert Fulton",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Robert Fulton contribuiu para o sucesso comercial dos barcos a vapor no início do século XIX."
+      },
+      "ht": {
+        "question": "Ki enjenyè ameriken ki pi popilè paske li te ede devlope bato vapè komèsyal la?",
+        "options": {
+          "A": "Carl Benz",
+          "B": "Gottlieb Daimler",
+          "C": "Robert Fulton",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Robert Fulton te ede bato vapè yo vin reyisi nan transpò komèsyal nan kòmansman 19yèm syèk la."
+      },
+      "de": {
+        "question": "Welcher amerikanische Ingenieur trug zur Entwicklung kommerzieller Dampfschiffe bei?",
+        "options": {
+          "A": "Carl Benz",
+          "B": "Gottlieb Daimler",
+          "C": "Robert Fulton",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Robert Fulton trug Anfang des 19. Jahrhunderts zum kommerziellen Erfolg von Dampfschiffen bei."
+      },
+      "ar": {
+        "question": "أي مهندس أمريكي اشتهر بمساهمته في تطوير السفن البخارية التجارية؟",
+        "options": {
+          "A": "كارل بنز",
+          "B": "غوتليب دايملر",
+          "C": "روبرت فولتون",
+          "D": "ريتشارد أركرايت"
+        },
+        "explanation": "أسهم روبرت فولتون في نجاح خدمات السفن البخارية التجارية في أوائل القرن التاسع عشر."
+      },
+      "zh-CN": {
+        "question": "哪位美国工程师因推动商业蒸汽船的发展而闻名？",
+        "options": {
+          "A": "卡尔·本茨",
+          "B": "戈特利布·戴姆勒",
+          "C": "罗伯特·富尔顿",
+          "D": "理查德·阿克莱特"
+        },
+        "explanation": "罗伯特·富尔顿推动了19世纪初商业蒸汽船的成功。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-017",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Stephenson.jpg",
+    "imageAlt": "Portrait de George Stephenson",
+    "translations": {
+      "fr": {
+        "question": "Quel ingénieur britannique est surnommé le père des chemins de fer ?",
+        "options": {
+          "A": "James Watt",
+          "B": "George Stephenson",
+          "C": "Carl Benz",
+          "D": "Eli Whitney"
+        },
+        "explanation": "George Stephenson a joué un rôle majeur dans le développement des locomotives et des chemins de fer."
+      },
+      "en": {
+        "question": "Which British engineer is often called the father of the railways?",
+        "options": {
+          "A": "James Watt",
+          "B": "George Stephenson",
+          "C": "Carl Benz",
+          "D": "Eli Whitney"
+        },
+        "explanation": "George Stephenson played a major role in the development of locomotives and railways."
+      },
+      "es": {
+        "question": "¿Qué ingeniero británico es conocido como el padre de los ferrocarriles?",
+        "options": {
+          "A": "James Watt",
+          "B": "George Stephenson",
+          "C": "Carl Benz",
+          "D": "Eli Whitney"
+        },
+        "explanation": "George Stephenson desempeñó un papel importante en el desarrollo de las locomotoras y los ferrocarriles."
+      },
+      "pt": {
+        "question": "Qual engenheiro britânico é conhecido como o pai das ferrovias?",
+        "options": {
+          "A": "James Watt",
+          "B": "George Stephenson",
+          "C": "Carl Benz",
+          "D": "Eli Whitney"
+        },
+        "explanation": "George Stephenson teve um papel importante no desenvolvimento das locomotivas e ferrovias."
+      },
+      "ht": {
+        "question": "Ki enjenyè britanik yo rele souvan papa ray tren yo?",
+        "options": {
+          "A": "James Watt",
+          "B": "George Stephenson",
+          "C": "Carl Benz",
+          "D": "Eli Whitney"
+        },
+        "explanation": "George Stephenson te jwe yon gwo wòl nan devlopman lokomotiv ak ray tren."
+      },
+      "de": {
+        "question": "Welcher britische Ingenieur wird oft als Vater der Eisenbahn bezeichnet?",
+        "options": {
+          "A": "James Watt",
+          "B": "George Stephenson",
+          "C": "Carl Benz",
+          "D": "Eli Whitney"
+        },
+        "explanation": "George Stephenson spielte eine wichtige Rolle bei der Entwicklung von Lokomotiven und Eisenbahnen."
+      },
+      "ar": {
+        "question": "أي مهندس بريطاني يُلقب غالبًا بأبي السكك الحديدية؟",
+        "options": {
+          "A": "جيمس واط",
+          "B": "جورج ستيفنسون",
+          "C": "كارل بنز",
+          "D": "إيلي ويتني"
+        },
+        "explanation": "كان لجورج ستيفنسون دور كبير في تطوير القاطرات والسكك الحديدية."
+      },
+      "zh-CN": {
+        "question": "哪位英国工程师常被称为铁路之父？",
+        "options": {
+          "A": "詹姆斯·瓦特",
+          "B": "乔治·斯蒂芬森",
+          "C": "卡尔·本茨",
+          "D": "伊莱·惠特尼"
+        },
+        "explanation": "乔治·斯蒂芬森在机车和铁路的发展中发挥了重要作用。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-018",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Arkwright.jpg",
+    "imageAlt": "Portrait de Richard Arkwright",
+    "translations": {
+      "fr": {
+        "question": "Quel industriel britannique est associé à la machine à filer appelée water frame ?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Robert Fulton",
+          "C": "Alfred Nobel",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Richard Arkwright a développé et breveté une machine à filer hydraulique qui a marqué l'industrie textile."
+      },
+      "en": {
+        "question": "Which British industrialist is associated with the spinning machine called the water frame?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Robert Fulton",
+          "C": "Alfred Nobel",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Richard Arkwright developed and patented a water-powered spinning machine that transformed textile production."
+      },
+      "es": {
+        "question": "¿Qué industrial británico está asociado con la máquina de hilar llamada water frame?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Robert Fulton",
+          "C": "Alfred Nobel",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Richard Arkwright desarrolló y patentó una máquina de hilar hidráulica que transformó la industria textil."
+      },
+      "pt": {
+        "question": "Qual industrial britânico está associado à máquina de fiar chamada water frame?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Robert Fulton",
+          "C": "Alfred Nobel",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Richard Arkwright desenvolveu e patenteou uma máquina de fiar hidráulica que transformou a indústria têxtil."
+      },
+      "ht": {
+        "question": "Ki endistriyèl britanik yo asosye ak machin file koton yo rele water frame nan?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Robert Fulton",
+          "C": "Alfred Nobel",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Richard Arkwright te devlope epi pran patant pou yon machin file ki mache ak dlo."
+      },
+      "de": {
+        "question": "Welcher britische Industrielle ist mit der Spinnmaschine Water Frame verbunden?",
+        "options": {
+          "A": "Samuel Morse",
+          "B": "Robert Fulton",
+          "C": "Alfred Nobel",
+          "D": "Richard Arkwright"
+        },
+        "explanation": "Richard Arkwright entwickelte und patentierte eine wasserbetriebene Spinnmaschine, die die Textilindustrie veränderte."
+      },
+      "ar": {
+        "question": "أي صناعي بريطاني يرتبط بآلة الغزل المسماة الإطار المائي؟",
+        "options": {
+          "A": "صمويل مورس",
+          "B": "روبرت فولتون",
+          "C": "ألفريد نوبل",
+          "D": "ريتشارد أركرايت"
+        },
+        "explanation": "طوّر ريتشارد أركرايت آلة غزل تعمل بالطاقة المائية وسجل براءة اختراعها."
+      },
+      "zh-CN": {
+        "question": "哪位英国实业家与名为水力纺纱机的设备有关？",
+        "options": {
+          "A": "塞缪尔·莫尔斯",
+          "B": "罗伯特·富尔顿",
+          "C": "阿尔弗雷德·诺贝尔",
+          "D": "理查德·阿克莱特"
+        },
+        "explanation": "理查德·阿克莱特开发并申请了水力纺纱机专利，推动了纺织业发展。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-019",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Josephine_Cochrane.jpg",
+    "imageAlt": "Portrait de Josephine Cochrane",
+    "translations": {
+      "fr": {
+        "question": "Quelle inventrice américaine a breveté un lave-vaisselle mécanique en 1886 ?",
+        "options": {
+          "A": "Hedy Lamarr",
+          "B": "Ada Lovelace",
+          "C": "Josephine Cochrane",
+          "D": "Marie Curie"
+        },
+        "explanation": "Josephine Cochrane a breveté une machine destinée à laver la vaisselle mécaniquement."
+      },
+      "en": {
+        "question": "Which American inventor patented a mechanical dishwasher in 1886?",
+        "options": {
+          "A": "Hedy Lamarr",
+          "B": "Ada Lovelace",
+          "C": "Josephine Cochrane",
+          "D": "Marie Curie"
+        },
+        "explanation": "Josephine Cochrane patented a machine designed to wash dishes mechanically."
+      },
+      "es": {
+        "question": "¿Qué inventora estadounidense patentó un lavavajillas mecánico en 1886?",
+        "options": {
+          "A": "Hedy Lamarr",
+          "B": "Ada Lovelace",
+          "C": "Josephine Cochrane",
+          "D": "Marie Curie"
+        },
+        "explanation": "Josephine Cochrane patentó una máquina diseñada para lavar platos mecánicamente."
+      },
+      "pt": {
+        "question": "Qual inventora americana patenteou uma máquina de lavar louça mecânica em 1886?",
+        "options": {
+          "A": "Hedy Lamarr",
+          "B": "Ada Lovelace",
+          "C": "Josephine Cochrane",
+          "D": "Marie Curie"
+        },
+        "explanation": "Josephine Cochrane patenteou uma máquina projetada para lavar louça mecanicamente."
+      },
+      "ht": {
+        "question": "Ki envantè ameriken ki te pran patant pou yon machin lave asyèt mekanik an 1886?",
+        "options": {
+          "A": "Hedy Lamarr",
+          "B": "Ada Lovelace",
+          "C": "Josephine Cochrane",
+          "D": "Marie Curie"
+        },
+        "explanation": "Josephine Cochrane te pran patant pou yon machin ki lave asyèt otomatikman."
+      },
+      "de": {
+        "question": "Welche amerikanische Erfinderin patentierte 1886 eine mechanische Geschirrspülmaschine?",
+        "options": {
+          "A": "Hedy Lamarr",
+          "B": "Ada Lovelace",
+          "C": "Josephine Cochrane",
+          "D": "Marie Curie"
+        },
+        "explanation": "Josephine Cochrane patentierte eine Maschine zum mechanischen Geschirrspülen."
+      },
+      "ar": {
+        "question": "أي مخترعة أمريكية سجلت براءة اختراع لغسالة أطباق ميكانيكية عام 1886؟",
+        "options": {
+          "A": "هيدي لامار",
+          "B": "آدا لوفلايس",
+          "C": "جوزفين كوكرين",
+          "D": "ماري كوري"
+        },
+        "explanation": "سجلت جوزفين كوكرين براءة اختراع آلة لغسل الأطباق آليًا."
+      },
+      "zh-CN": {
+        "question": "哪位美国女发明家于1886年为机械洗碗机申请了专利？",
+        "options": {
+          "A": "海蒂·拉玛",
+          "B": "阿达·洛夫莱斯",
+          "C": "约瑟芬·科克伦",
+          "D": "玛丽·居里"
+        },
+        "explanation": "约瑟芬·科克伦为一台机械洗碗设备申请了专利。"
+      }
+    }
+  },
+  {
+    "id": "PEO-008-020",
+    "categoryId": "people",
+    "seriesId": "PEO-008",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Garrett_Morgan.jpg",
+    "imageAlt": "Portrait de Garrett Morgan",
+    "translations": {
+      "fr": {
+        "question": "Quel inventeur américain a contribué à populariser un feu de signalisation routière à trois positions ?",
+        "options": {
+          "A": "Garrett Morgan",
+          "B": "Thomas Edison",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Garrett Morgan a breveté en 1923 un dispositif de signalisation routière à trois positions, précurseur de certains feux modernes."
+      },
+      "en": {
+        "question": "Which American inventor helped popularize a three-position traffic signal?",
+        "options": {
+          "A": "Garrett Morgan",
+          "B": "Thomas Edison",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Garrett Morgan patented a three-position traffic signal device in 1923, a precursor to some modern signals."
+      },
+      "es": {
+        "question": "¿Qué inventor estadounidense contribuyó a popularizar una señal de tráfico de tres posiciones?",
+        "options": {
+          "A": "Garrett Morgan",
+          "B": "Thomas Edison",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Garrett Morgan patentó en 1923 un dispositivo de señalización vial de tres posiciones, precursor de algunos semáforos modernos."
+      },
+      "pt": {
+        "question": "Qual inventor americano ajudou a popularizar um sinal de trânsito de três posições?",
+        "options": {
+          "A": "Garrett Morgan",
+          "B": "Thomas Edison",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Garrett Morgan patenteou em 1923 um dispositivo de sinalização de trânsito com três posições."
+      },
+      "ht": {
+        "question": "Ki envantè ameriken ki te ede fè yon limyè sikilasyon ki gen twa pozisyon vin popilè?",
+        "options": {
+          "A": "Garrett Morgan",
+          "B": "Thomas Edison",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Garrett Morgan te pran patant an 1923 pou yon aparèy siyalizasyon wout ki gen twa pozisyon."
+      },
+      "de": {
+        "question": "Welcher amerikanische Erfinder trug zur Verbreitung einer dreistufigen Verkehrsampel bei?",
+        "options": {
+          "A": "Garrett Morgan",
+          "B": "Thomas Edison",
+          "C": "Johannes Gutenberg",
+          "D": "Guglielmo Marconi"
+        },
+        "explanation": "Garrett Morgan patentierte 1923 eine dreistufige Verkehrssignalanlage, einen Vorläufer mancher moderner Ampeln."
+      },
+      "ar": {
+        "question": "أي مخترع أمريكي أسهم في انتشار إشارة مرور بثلاث وضعيات؟",
+        "options": {
+          "A": "غاريت مورغان",
+          "B": "توماس إديسون",
+          "C": "يوهانس غوتنبرغ",
+          "D": "غولييلمو ماركوني"
+        },
+        "explanation": "سجل غاريت مورغان عام 1923 براءة اختراع لجهاز إشارة مرور بثلاث وضعيات."
+      },
+      "zh-CN": {
+        "question": "哪位美国发明家推动了三阶段交通信号灯的普及？",
+        "options": {
+          "A": "加勒特·摩根",
+          "B": "托马斯·爱迪生",
+          "C": "约翰内斯·古腾堡",
+          "D": "古列尔莫·马可尼"
+        },
+        "explanation": "加勒特·摩根于1923年为一种三阶段交通信号装置申请了专利。"
+      }
+    }
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-006-001",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/SOCRATES.png",
+    "imageAlt": "Portrait de Socrate",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Socrate",
+          "B": "Platon",
+          "C": "Aristote",
+          "D": "Épicure"
+        },
+        "explanation": "Socrate est un philosophe grec de l'Antiquité, connu pour sa méthode de questionnement."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Socrates",
+          "B": "Plato",
+          "C": "Aristotle",
+          "D": "Epicurus"
+        },
+        "explanation": "Socrates was an ancient Greek philosopher known for his method of questioning."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Sócrates",
+          "B": "Platón",
+          "C": "Aristóteles",
+          "D": "Epicuro"
+        },
+        "explanation": "Sócrates fue un filósofo griego de la Antigüedad, conocido por su método de preguntas."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Sócrates",
+          "B": "Platão",
+          "C": "Aristóteles",
+          "D": "Epicuro"
+        },
+        "explanation": "Sócrates foi um filósofo grego da Antiguidade, conhecido por seu método de questionamento."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Sokrat",
+          "B": "Platon",
+          "C": "Aristòt",
+          "D": "Epikiri"
+        },
+        "explanation": "Sokrat se te yon filozòf grèk nan tan lontan, yo konnen l pou metòd kesyon li yo."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Sokrates",
+          "B": "Platon",
+          "C": "Aristoteles",
+          "D": "Epikur"
+        },
+        "explanation": "Sokrates war ein antiker griechischer Philosoph, bekannt für seine Fragetechnik."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "سقراط",
+          "B": "أفلاطون",
+          "C": "أرسطو",
+          "D": "أبيقور"
+        },
+        "explanation": "كان سقراط فيلسوفًا يونانيًا قديمًا اشتهر بأسلوبه القائم على طرح الأسئلة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "苏格拉底",
+          "B": "柏拉图",
+          "C": "亚里士多德",
+          "D": "伊壁鸠鲁"
+        },
+        "explanation": "苏格拉底是古希腊哲学家，以提问式讨论方法闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-002",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Plato_portrait.svg",
+    "imageAlt": "Portrait de Platon",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Socrate",
+          "B": "Platon",
+          "C": "Pythagore",
+          "D": "Démocrite"
+        },
+        "explanation": "Platon fut un philosophe grec, élève de Socrate et fondateur de l'Académie d'Athènes."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Socrates",
+          "B": "Plato",
+          "C": "Pythagoras",
+          "D": "Democritus"
+        },
+        "explanation": "Plato was a Greek philosopher, a student of Socrates and founder of the Academy in Athens."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Sócrates",
+          "B": "Platón",
+          "C": "Pitágoras",
+          "D": "Demócrito"
+        },
+        "explanation": "Platón fue un filósofo griego, alumno de Sócrates y fundador de la Academia de Atenas."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Sócrates",
+          "B": "Platão",
+          "C": "Pitágoras",
+          "D": "Demócrito"
+        },
+        "explanation": "Platão foi um filósofo grego, aluno de Sócrates e fundador da Academia de Atenas."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Sokrat",
+          "B": "Platon",
+          "C": "Pitagò",
+          "D": "Demokrit"
+        },
+        "explanation": "Platon te yon filozòf grèk, elèv Sokrat ak fondatè Akademi Atèn."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Sokrates",
+          "B": "Platon",
+          "C": "Pythagoras",
+          "D": "Demokrit"
+        },
+        "explanation": "Platon war ein griechischer Philosoph, Schüler des Sokrates und Gründer der Akademie in Athen."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "سقراط",
+          "B": "أفلاطون",
+          "C": "فيثاغورس",
+          "D": "ديموقريطس"
+        },
+        "explanation": "كان أفلاطون فيلسوفًا يونانيًا وتلميذًا لسقراط ومؤسس أكاديمية أثينا."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "苏格拉底",
+          "B": "柏拉图",
+          "C": "毕达哥拉斯",
+          "D": "德谟克利特"
+        },
+        "explanation": "柏拉图是古希腊哲学家，曾师从苏格拉底，并创办了雅典学园。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-003",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aristotle_Altemps_Inv8575.jpg",
+    "imageAlt": "Buste d'Aristote",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Platon",
+          "B": "Socrate",
+          "C": "Aristote",
+          "D": "Zénon"
+        },
+        "explanation": "Aristote fut un philosophe grec, élève de Platon et précepteur d'Alexandre le Grand."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Plato",
+          "B": "Socrates",
+          "C": "Aristotle",
+          "D": "Zeno"
+        },
+        "explanation": "Aristotle was a Greek philosopher, student of Plato and tutor to Alexander the Great."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Platón",
+          "B": "Sócrates",
+          "C": "Aristóteles",
+          "D": "Zenón"
+        },
+        "explanation": "Aristóteles fue un filósofo griego, alumno de Platón y maestro de Alejandro Magno."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Platão",
+          "B": "Sócrates",
+          "C": "Aristóteles",
+          "D": "Zenão"
+        },
+        "explanation": "Aristóteles foi um filósofo grego, aluno de Platão e tutor de Alexandre, o Grande."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Platon",
+          "B": "Sokrat",
+          "C": "Aristòt",
+          "D": "Zenon"
+        },
+        "explanation": "Aristòt te yon filozòf grèk, elèv Platon epi pwofesè Aleksann Legran."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Platon",
+          "B": "Sokrates",
+          "C": "Aristoteles",
+          "D": "Zenon"
+        },
+        "explanation": "Aristoteles war ein griechischer Philosoph, Schüler Platons und Lehrer Alexanders des Großen."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "أفلاطون",
+          "B": "سقراط",
+          "C": "أرسطو",
+          "D": "زينون"
+        },
+        "explanation": "كان أرسطو فيلسوفًا يونانيًا وتلميذًا لأفلاطون ومعلّمًا للإسكندر الأكبر."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "柏拉图",
+          "B": "苏格拉底",
+          "C": "亚里士多德",
+          "D": "芝诺"
+        },
+        "explanation": "亚里士多德是古希腊哲学家，曾是柏拉图的学生，也是亚历山大大帝的老师。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-004",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Konfuzius-1770.jpg",
+    "imageAlt": "Portrait traditionnel de Confucius",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Lao Tseu",
+          "B": "Sun Tzu",
+          "C": "Mencius",
+          "D": "Confucius"
+        },
+        "explanation": "Confucius fut un penseur chinois dont les enseignements ont profondément marqué la philosophie et la société d'Asie de l'Est."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Laozi",
+          "B": "Sun Tzu",
+          "C": "Mencius",
+          "D": "Confucius"
+        },
+        "explanation": "Confucius was a Chinese thinker whose teachings deeply influenced East Asian philosophy and society."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Lao-Tse",
+          "B": "Sun Tzu",
+          "C": "Mencio",
+          "D": "Confucio"
+        },
+        "explanation": "Confucio fue un pensador chino cuyas enseñanzas influyeron profundamente en la filosofía y la sociedad de Asia oriental."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Lao Tsé",
+          "B": "Sun Tzu",
+          "C": "Mêncio",
+          "D": "Confúcio"
+        },
+        "explanation": "Confúcio foi um pensador chinês cujos ensinamentos influenciaram profundamente a filosofia e a sociedade do leste asiático."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Lao Tse",
+          "B": "Sun Tzu",
+          "C": "Mencius",
+          "D": "Konfisiyis"
+        },
+        "explanation": "Konfisiyis te yon panse chinwa ki te enfliyanse anpil filozofi ak sosyete Azi de Lès."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Laozi",
+          "B": "Sunzi",
+          "C": "Mengzi",
+          "D": "Konfuzius"
+        },
+        "explanation": "Konfuzius war ein chinesischer Denker, dessen Lehren die Philosophie und Gesellschaft Ostasiens stark prägten."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "لاوتسه",
+          "B": "سون تزو",
+          "C": "منسيوس",
+          "D": "كونفوشيوس"
+        },
+        "explanation": "كان كونفوشيوس مفكرًا صينيًا أثّرت تعاليمه بعمق في فلسفة ومجتمعات شرق آسيا."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "老子",
+          "B": "孙子",
+          "C": "孟子",
+          "D": "孔子"
+        },
+        "explanation": "孔子是中国思想家，他的学说深刻影响了东亚哲学与社会。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-005",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gandhara_Buddha_(tnm).jpeg",
+    "imageAlt": "Représentation ancienne du Bouddha",
+    "translations": {
+      "fr": {
+        "question": "Quelle figure spirituelle et philosophique est représentée ?",
+        "options": {
+          "A": "Bouddha",
+          "B": "Confucius",
+          "C": "Lao Tseu",
+          "D": "Mahavira"
+        },
+        "explanation": "Bouddha, également appelé Siddhartha Gautama, est à l'origine de la tradition bouddhiste."
+      },
+      "en": {
+        "question": "Which spiritual and philosophical figure is shown?",
+        "options": {
+          "A": "Buddha",
+          "B": "Confucius",
+          "C": "Laozi",
+          "D": "Mahavira"
+        },
+        "explanation": "Buddha, also known as Siddhartha Gautama, is the founder of the Buddhist tradition."
+      },
+      "es": {
+        "question": "¿Qué figura espiritual y filosófica aparece?",
+        "options": {
+          "A": "Buda",
+          "B": "Confucio",
+          "C": "Lao-Tse",
+          "D": "Majavira"
+        },
+        "explanation": "Buda, también conocido como Siddhartha Gautama, es el fundador de la tradición budista."
+      },
+      "pt": {
+        "question": "Qual figura espiritual e filosófica aparece?",
+        "options": {
+          "A": "Buda",
+          "B": "Confúcio",
+          "C": "Lao Tsé",
+          "D": "Mahavira"
+        },
+        "explanation": "Buda, também conhecido como Siddhartha Gautama, está na origem da tradição budista."
+      },
+      "ht": {
+        "question": "Ki pèsonaj espirityèl ak filozofik ki parèt la?",
+        "options": {
+          "A": "Bouda",
+          "B": "Konfisiyis",
+          "C": "Lao Tse",
+          "D": "Mahavira"
+        },
+        "explanation": "Bouda, yo rele l Siddhartha Gautama tou, se fondatè tradisyon bouddis la."
+      },
+      "de": {
+        "question": "Welche spirituelle und philosophische Persönlichkeit ist dargestellt?",
+        "options": {
+          "A": "Buddha",
+          "B": "Konfuzius",
+          "C": "Laozi",
+          "D": "Mahavira"
+        },
+        "explanation": "Buddha, auch Siddhartha Gautama genannt, steht am Ursprung der buddhistischen Tradition."
+      },
+      "ar": {
+        "question": "أي شخصية روحية وفلسفية تظهر في الصورة؟",
+        "options": {
+          "A": "بوذا",
+          "B": "كونفوشيوس",
+          "C": "لاوتسه",
+          "D": "ماهافيرا"
+        },
+        "explanation": "بوذا، المعروف أيضًا باسم سيدهارتا غوتاما، هو مؤسس التقليد البوذي."
+      },
+      "zh-CN": {
+        "question": "图中是哪位精神与哲学人物？",
+        "options": {
+          "A": "佛陀",
+          "B": "孔子",
+          "C": "老子",
+          "D": "大雄"
+        },
+        "explanation": "佛陀又称悉达多·乔达摩，是佛教传统的创始者。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-006",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Avicenna_(980_-_1037).jpg",
+    "imageAlt": "Représentation d'Avicenne",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Al-Farabi",
+          "B": "Avicenne",
+          "C": "Averroès",
+          "D": "Al-Kindi"
+        },
+        "explanation": "Avicenne fut un philosophe et médecin persan dont les travaux ont influencé les traditions savantes du monde islamique et de l'Europe."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Al-Farabi",
+          "B": "Avicenna",
+          "C": "Averroes",
+          "D": "Al-Kindi"
+        },
+        "explanation": "Avicenna was a Persian philosopher and physician whose works influenced scholarship in the Islamic world and Europe."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Al-Farabi",
+          "B": "Avicena",
+          "C": "Averroes",
+          "D": "Al-Kindi"
+        },
+        "explanation": "Avicena fue un filósofo y médico persa cuyas obras influyeron en el pensamiento del mundo islámico y de Europa."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Al-Farabi",
+          "B": "Avicena",
+          "C": "Averróis",
+          "D": "Al-Kindi"
+        },
+        "explanation": "Avicena foi um filósofo e médico persa cujas obras influenciaram o pensamento no mundo islâmico e na Europa."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Al-Farabi",
+          "B": "Avicenne",
+          "C": "Averroès",
+          "D": "Al-Kindi"
+        },
+        "explanation": "Avicenne te yon filozòf ak doktè pès ki te enfliyanse panse nan mond islamik la ak Ewòp."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Al-Farabi",
+          "B": "Avicenna",
+          "C": "Averroes",
+          "D": "Al-Kindi"
+        },
+        "explanation": "Avicenna war ein persischer Philosoph und Arzt, dessen Werke die Gelehrsamkeit in der islamischen Welt und Europa beeinflussten."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "الفارابي",
+          "B": "ابن سينا",
+          "C": "ابن رشد",
+          "D": "الكندي"
+        },
+        "explanation": "كان ابن سينا فيلسوفًا وطبيبًا فارسيًا أثّرت أعماله في الفكر بالعالم الإسلامي وأوروبا."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "法拉比",
+          "B": "阿维森纳",
+          "C": "阿威罗伊",
+          "D": "肯迪"
+        },
+        "explanation": "阿维森纳是波斯哲学家和医生，他的著作影响了伊斯兰世界和欧洲的学术发展。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-007",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/St-thomas-aquinas.jpg",
+    "imageAlt": "Portrait de Thomas d'Aquin",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Saint Augustin",
+          "B": "Anselme de Cantorbéry",
+          "C": "Thomas d'Aquin",
+          "D": "Albert le Grand"
+        },
+        "explanation": "Thomas d'Aquin fut un philosophe et théologien médiéval qui chercha à articuler la pensée d'Aristote et la théologie chrétienne."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Saint Augustine",
+          "B": "Anselm of Canterbury",
+          "C": "Thomas Aquinas",
+          "D": "Albertus Magnus"
+        },
+        "explanation": "Thomas Aquinas was a medieval philosopher and theologian who sought to connect Aristotle's thought with Christian theology."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "San Agustín",
+          "B": "Anselmo de Canterbury",
+          "C": "Tomás de Aquino",
+          "D": "Alberto Magno"
+        },
+        "explanation": "Tomás de Aquino fue un filósofo y teólogo medieval que relacionó el pensamiento de Aristóteles con la teología cristiana."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Santo Agostinho",
+          "B": "Anselmo de Cantuária",
+          "C": "Tomás de Aquino",
+          "D": "Alberto Magno"
+        },
+        "explanation": "Tomás de Aquino foi um filósofo e teólogo medieval que relacionou o pensamento de Aristóteles à teologia cristã."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Sen Ogisten",
+          "B": "Anselm nan Canterbury",
+          "C": "Toma d'Aken",
+          "D": "Albert Legran"
+        },
+        "explanation": "Toma d'Aken te yon filozòf ak teyolojyen nan Mwayennaj ki te chèche mete panse Aristòt ansanm ak teyoloji kretyen."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Augustinus",
+          "B": "Anselm von Canterbury",
+          "C": "Thomas von Aquin",
+          "D": "Albertus Magnus"
+        },
+        "explanation": "Thomas von Aquin war ein mittelalterlicher Philosoph und Theologe, der Aristoteles' Denken mit christlicher Theologie verband."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "القديس أوغسطين",
+          "B": "أنسلم من كانتربري",
+          "C": "توما الأكويني",
+          "D": "ألبرت الكبير"
+        },
+        "explanation": "كان توما الأكويني فيلسوفًا ولاهوتيًا في العصور الوسطى، وسعى إلى الربط بين فكر أرسطو واللاهوت المسيحي."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "圣奥古斯丁",
+          "B": "坎特伯雷的安瑟伦",
+          "C": "托马斯·阿奎那",
+          "D": "大阿尔伯特"
+        },
+        "explanation": "托马斯·阿奎那是中世纪哲学家和神学家，尝试将亚里士多德思想与基督教神学结合。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-008",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Immanuel_Kant_portrait_c1790.jpg",
+    "imageAlt": "Portrait d'Immanuel Kant",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Georg Hegel",
+          "B": "Arthur Schopenhauer",
+          "C": "Friedrich Nietzsche",
+          "D": "Immanuel Kant"
+        },
+        "explanation": "Immanuel Kant fut un philosophe allemand majeur des Lumières, connu notamment pour sa réflexion sur la connaissance et la morale."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Georg Hegel",
+          "B": "Arthur Schopenhauer",
+          "C": "Friedrich Nietzsche",
+          "D": "Immanuel Kant"
+        },
+        "explanation": "Immanuel Kant was a major German Enlightenment philosopher, known for his work on knowledge and morality."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Georg Hegel",
+          "B": "Arthur Schopenhauer",
+          "C": "Friedrich Nietzsche",
+          "D": "Immanuel Kant"
+        },
+        "explanation": "Immanuel Kant fue un importante filósofo alemán de la Ilustración, conocido por sus reflexiones sobre el conocimiento y la moral."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Georg Hegel",
+          "B": "Arthur Schopenhauer",
+          "C": "Friedrich Nietzsche",
+          "D": "Immanuel Kant"
+        },
+        "explanation": "Immanuel Kant foi um importante filósofo alemão do Iluminismo, conhecido por suas reflexões sobre conhecimento e moral."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Georg Hegel",
+          "B": "Arthur Schopenhauer",
+          "C": "Friedrich Nietzsche",
+          "D": "Immanuel Kant"
+        },
+        "explanation": "Immanuel Kant te yon gwo filozòf alman nan epòk Limyè yo, li te ekri sou konesans ak moralite."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Georg Hegel",
+          "B": "Arthur Schopenhauer",
+          "C": "Friedrich Nietzsche",
+          "D": "Immanuel Kant"
+        },
+        "explanation": "Immanuel Kant war ein bedeutender deutscher Aufklärungsphilosoph, bekannt für seine Überlegungen zu Erkenntnis und Moral."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "غيورغ هيغل",
+          "B": "آرثر شوبنهاور",
+          "C": "فريدريش نيتشه",
+          "D": "إيمانويل كانط"
+        },
+        "explanation": "كان إيمانويل كانط فيلسوفًا ألمانيًا بارزًا في عصر التنوير، واشتهر بأفكاره حول المعرفة والأخلاق."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "格奥尔格·黑格尔",
+          "B": "阿图尔·叔本华",
+          "C": "弗里德里希·尼采",
+          "D": "伊曼努尔·康德"
+        },
+        "explanation": "伊曼努尔·康德是德国启蒙运动的重要哲学家，以对知识和道德的研究闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-009",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rene_Descartes.jpg",
+    "imageAlt": "Portrait de René Descartes",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "René Descartes",
+          "B": "Blaise Pascal",
+          "C": "Voltaire",
+          "D": "Denis Diderot"
+        },
+        "explanation": "René Descartes fut un philosophe et mathématicien français, souvent associé au rationalisme moderne."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "René Descartes",
+          "B": "Blaise Pascal",
+          "C": "Voltaire",
+          "D": "Denis Diderot"
+        },
+        "explanation": "René Descartes was a French philosopher and mathematician, often associated with modern rationalism."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "René Descartes",
+          "B": "Blaise Pascal",
+          "C": "Voltaire",
+          "D": "Denis Diderot"
+        },
+        "explanation": "René Descartes fue un filósofo y matemático francés, asociado con frecuencia al racionalismo moderno."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "René Descartes",
+          "B": "Blaise Pascal",
+          "C": "Voltaire",
+          "D": "Denis Diderot"
+        },
+        "explanation": "René Descartes foi um filósofo e matemático francês, frequentemente associado ao racionalismo moderno."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "René Descartes",
+          "B": "Blaise Pascal",
+          "C": "Voltaire",
+          "D": "Denis Diderot"
+        },
+        "explanation": "René Descartes te yon filozòf ak matematisyen franse, yo souvan asosye l ak rasyonalis modèn."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "René Descartes",
+          "B": "Blaise Pascal",
+          "C": "Voltaire",
+          "D": "Denis Diderot"
+        },
+        "explanation": "René Descartes war ein französischer Philosoph und Mathematiker, der häufig mit dem modernen Rationalismus verbunden wird."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "رينيه ديكارت",
+          "B": "بليز باسكال",
+          "C": "فولتير",
+          "D": "دينيس ديدرو"
+        },
+        "explanation": "كان رينيه ديكارت فيلسوفًا وعالم رياضيات فرنسيًا، ويرتبط غالبًا بالعقلانية الحديثة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "勒内·笛卡尔",
+          "B": "布莱士·帕斯卡",
+          "C": "伏尔泰",
+          "D": "丹尼斯·狄德罗"
+        },
+        "explanation": "勒内·笛卡尔是法国哲学家和数学家，通常被视为现代理性主义的重要代表。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-010",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Marx.jpg",
+    "imageAlt": "Portrait de Karl Marx",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Friedrich Engels",
+          "B": "Karl Marx",
+          "C": "Vladimir Lénine",
+          "D": "Mikhaïl Bakounine"
+        },
+        "explanation": "Karl Marx fut un philosophe et économiste allemand, connu pour ses analyses du capitalisme et de la société."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Friedrich Engels",
+          "B": "Karl Marx",
+          "C": "Vladimir Lenin",
+          "D": "Mikhail Bakunin"
+        },
+        "explanation": "Karl Marx was a German philosopher and economist known for his analyses of capitalism and society."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Friedrich Engels",
+          "B": "Karl Marx",
+          "C": "Vladimir Lenin",
+          "D": "Mijaíl Bakunin"
+        },
+        "explanation": "Karl Marx fue un filósofo y economista alemán, conocido por sus análisis del capitalismo y la sociedad."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Friedrich Engels",
+          "B": "Karl Marx",
+          "C": "Vladimir Lenin",
+          "D": "Mikhail Bakunin"
+        },
+        "explanation": "Karl Marx foi um filósofo e economista alemão, conhecido por suas análises do capitalismo e da sociedade."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Friedrich Engels",
+          "B": "Karl Marx",
+          "C": "Vladimir Lenin",
+          "D": "Mikhail Bakunin"
+        },
+        "explanation": "Karl Marx te yon filozòf ak ekonomis alman, li te konnen pou analiz li sou kapitalis ak sosyete."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Friedrich Engels",
+          "B": "Karl Marx",
+          "C": "Wladimir Lenin",
+          "D": "Michail Bakunin"
+        },
+        "explanation": "Karl Marx war ein deutscher Philosoph und Ökonom, bekannt für seine Analysen des Kapitalismus und der Gesellschaft."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "فريدريك إنجلز",
+          "B": "كارل ماركس",
+          "C": "فلاديمير لينين",
+          "D": "ميخائيل باكونين"
+        },
+        "explanation": "كان كارل ماركس فيلسوفًا واقتصاديًا ألمانيًا، واشتهر بتحليلاته للرأسمالية والمجتمع."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "弗里德里希·恩格斯",
+          "B": "卡尔·马克思",
+          "C": "弗拉基米尔·列宁",
+          "D": "米哈伊尔·巴枯宁"
+        },
+        "explanation": "卡尔·马克思是德国哲学家和经济学家，以对资本主义和社会的分析而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-011",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nietzsche1882_smaller.jpeg",
+    "imageAlt": "Portrait de Friedrich Nietzsche",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Arthur Schopenhauer",
+          "B": "Søren Kierkegaard",
+          "C": "Friedrich Nietzsche",
+          "D": "Martin Heidegger"
+        },
+        "explanation": "Friedrich Nietzsche fut un philosophe allemand du XIXe siècle, connu pour ses critiques de la morale et de la culture."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Arthur Schopenhauer",
+          "B": "Søren Kierkegaard",
+          "C": "Friedrich Nietzsche",
+          "D": "Martin Heidegger"
+        },
+        "explanation": "Friedrich Nietzsche was a nineteenth-century German philosopher known for his critiques of morality and culture."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Arthur Schopenhauer",
+          "B": "Søren Kierkegaard",
+          "C": "Friedrich Nietzsche",
+          "D": "Martin Heidegger"
+        },
+        "explanation": "Friedrich Nietzsche fue un filósofo alemán del siglo XIX, conocido por sus críticas a la moral y la cultura."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Arthur Schopenhauer",
+          "B": "Søren Kierkegaard",
+          "C": "Friedrich Nietzsche",
+          "D": "Martin Heidegger"
+        },
+        "explanation": "Friedrich Nietzsche foi um filósofo alemão do século XIX, conhecido por suas críticas à moral e à cultura."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Arthur Schopenhauer",
+          "B": "Søren Kierkegaard",
+          "C": "Friedrich Nietzsche",
+          "D": "Martin Heidegger"
+        },
+        "explanation": "Friedrich Nietzsche te yon filozòf alman nan 19yèm syèk la, li te kritike moralite ak kilti."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Arthur Schopenhauer",
+          "B": "Søren Kierkegaard",
+          "C": "Friedrich Nietzsche",
+          "D": "Martin Heidegger"
+        },
+        "explanation": "Friedrich Nietzsche war ein deutscher Philosoph des 19. Jahrhunderts, bekannt für seine Kritik an Moral und Kultur."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "آرثر شوبنهاور",
+          "B": "سورين كيركغارد",
+          "C": "فريدريش نيتشه",
+          "D": "مارتن هايدغر"
+        },
+        "explanation": "كان فريدريش نيتشه فيلسوفًا ألمانيًا في القرن التاسع عشر، واشتهر بنقده للأخلاق والثقافة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "阿图尔·叔本华",
+          "B": "索伦·克尔凯郭尔",
+          "C": "弗里德里希·尼采",
+          "D": "马丁·海德格尔"
+        },
+        "explanation": "弗里德里希·尼采是十九世纪德国哲学家，以批判道德观念和文化而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-012",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Jacques_Rousseau_(painted_portrait).jpg",
+    "imageAlt": "Portrait de Jean-Jacques Rousseau",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Denis Diderot",
+          "C": "Montesquieu",
+          "D": "Jean-Jacques Rousseau"
+        },
+        "explanation": "Jean-Jacques Rousseau fut un philosophe des Lumières, auteur du Contrat social."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Denis Diderot",
+          "C": "Montesquieu",
+          "D": "Jean-Jacques Rousseau"
+        },
+        "explanation": "Jean-Jacques Rousseau was an Enlightenment philosopher and author of The Social Contract."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Denis Diderot",
+          "C": "Montesquieu",
+          "D": "Jean-Jacques Rousseau"
+        },
+        "explanation": "Jean-Jacques Rousseau fue un filósofo de la Ilustración y autor de El contrato social."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Denis Diderot",
+          "C": "Montesquieu",
+          "D": "Jean-Jacques Rousseau"
+        },
+        "explanation": "Jean-Jacques Rousseau foi um filósofo do Iluminismo e autor de O contrato social."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Denis Diderot",
+          "C": "Montesquieu",
+          "D": "Jean-Jacques Rousseau"
+        },
+        "explanation": "Jean-Jacques Rousseau te yon filozòf nan epòk Limyè yo, epi li te ekri Kontra Sosyal la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Denis Diderot",
+          "C": "Montesquieu",
+          "D": "Jean-Jacques Rousseau"
+        },
+        "explanation": "Jean-Jacques Rousseau war ein Aufklärungsphilosoph und Autor des Gesellschaftsvertrags."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "فولتير",
+          "B": "دينيس ديدرو",
+          "C": "مونتسكيو",
+          "D": "جان جاك روسو"
+        },
+        "explanation": "كان جان جاك روسو فيلسوفًا من عصر التنوير ومؤلف كتاب العقد الاجتماعي."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "伏尔泰",
+          "B": "丹尼斯·狄德罗",
+          "C": "孟德斯鸠",
+          "D": "让-雅克·卢梭"
+        },
+        "explanation": "让-雅克·卢梭是启蒙运动哲学家，也是《社会契约论》的作者。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-013",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_David_Hume_Esq_(4672915).jpg",
+    "imageAlt": "Portrait de David Hume",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Francis Bacon",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "David Hume fut un philosophe écossais connu pour ses travaux sur l'expérience, la connaissance et la causalité."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Francis Bacon",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "David Hume was a Scottish philosopher known for his work on experience, knowledge and causation."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Francis Bacon",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "David Hume fue un filósofo escocés conocido por sus trabajos sobre la experiencia, el conocimiento y la causalidad."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Francis Bacon",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "David Hume foi um filósofo escocês conhecido por seus estudos sobre experiência, conhecimento e causalidade."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Francis Bacon",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "David Hume te yon filozòf ekosè ki te etidye eksperyans, konesans ak relasyon kòz ak efè."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Francis Bacon",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "David Hume war ein schottischer Philosoph, bekannt für seine Arbeiten über Erfahrung, Wissen und Kausalität."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "ديفيد هيوم",
+          "B": "جون لوك",
+          "C": "فرانسيس بيكون",
+          "D": "توماس هوبز"
+        },
+        "explanation": "كان ديفيد هيوم فيلسوفًا اسكتلنديًا اشتهر بأعماله حول التجربة والمعرفة والسببية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "大卫·休谟",
+          "B": "约翰·洛克",
+          "C": "弗朗西斯·培根",
+          "D": "托马斯·霍布斯"
+        },
+        "explanation": "大卫·休谟是苏格兰哲学家，以研究经验、知识和因果关系而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-014",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Locke_(4673783).jpg",
+    "imageAlt": "Portrait de John Locke",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Thomas Hobbes",
+          "D": "George Berkeley"
+        },
+        "explanation": "John Locke fut un philosophe anglais dont les idées ont influencé la pensée politique libérale et la théorie de la connaissance."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Thomas Hobbes",
+          "D": "George Berkeley"
+        },
+        "explanation": "John Locke was an English philosopher whose ideas influenced liberal political thought and theories of knowledge."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Thomas Hobbes",
+          "D": "George Berkeley"
+        },
+        "explanation": "John Locke fue un filósofo inglés cuyas ideas influyeron en el pensamiento político liberal y la teoría del conocimiento."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Thomas Hobbes",
+          "D": "George Berkeley"
+        },
+        "explanation": "John Locke foi um filósofo inglês cujas ideias influenciaram o pensamento político liberal e a teoria do conhecimento."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Thomas Hobbes",
+          "D": "George Berkeley"
+        },
+        "explanation": "John Locke te yon filozòf angle ki te enfliyanse panse politik liberal ak teyori konesans."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "David Hume",
+          "B": "John Locke",
+          "C": "Thomas Hobbes",
+          "D": "George Berkeley"
+        },
+        "explanation": "John Locke war ein englischer Philosoph, dessen Ideen das liberale politische Denken und die Erkenntnistheorie beeinflussten."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "ديفيد هيوم",
+          "B": "جون لوك",
+          "C": "توماس هوبز",
+          "D": "جورج بيركلي"
+        },
+        "explanation": "كان جون لوك فيلسوفًا إنجليزيًا أثّرت أفكاره في الفكر السياسي الليبرالي ونظرية المعرفة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "大卫·休谟",
+          "B": "约翰·洛克",
+          "C": "托马斯·霍布斯",
+          "D": "乔治·贝克莱"
+        },
+        "explanation": "约翰·洛克是英国哲学家，其思想影响了自由主义政治思想和知识理论。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-015",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedictus_de_Spinoza_-_Franz_Wulfhagen_-_1664.jpg",
+    "imageAlt": "Portrait de Baruch Spinoza",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Gottfried Leibniz",
+          "B": "René Descartes",
+          "C": "Baruch Spinoza",
+          "D": "John Locke"
+        },
+        "explanation": "Baruch Spinoza fut un philosophe du XVIIe siècle, connu pour sa réflexion sur Dieu, la nature et la liberté."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Gottfried Leibniz",
+          "B": "René Descartes",
+          "C": "Baruch Spinoza",
+          "D": "John Locke"
+        },
+        "explanation": "Baruch Spinoza was a seventeenth-century philosopher known for his thought on God, nature and freedom."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Gottfried Leibniz",
+          "B": "René Descartes",
+          "C": "Baruch Spinoza",
+          "D": "John Locke"
+        },
+        "explanation": "Baruch Spinoza fue un filósofo del siglo XVII, conocido por sus reflexiones sobre Dios, la naturaleza y la libertad."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Gottfried Leibniz",
+          "B": "René Descartes",
+          "C": "Baruch Spinoza",
+          "D": "John Locke"
+        },
+        "explanation": "Baruch Spinoza foi um filósofo do século XVII, conhecido por suas reflexões sobre Deus, a natureza e a liberdade."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Gottfried Leibniz",
+          "B": "René Descartes",
+          "C": "Baruch Spinoza",
+          "D": "John Locke"
+        },
+        "explanation": "Baruch Spinoza te yon filozòf nan 17yèm syèk la, li te reflechi sou Bondye, lanati ak libète."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Gottfried Leibniz",
+          "B": "René Descartes",
+          "C": "Baruch Spinoza",
+          "D": "John Locke"
+        },
+        "explanation": "Baruch Spinoza war ein Philosoph des 17. Jahrhunderts, bekannt für seine Gedanken über Gott, Natur und Freiheit."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "غوتفريد لايبنتس",
+          "B": "رينيه ديكارت",
+          "C": "باروخ سبينوزا",
+          "D": "جون لوك"
+        },
+        "explanation": "كان باروخ سبينوزا فيلسوفًا من القرن السابع عشر، واشتهر بأفكاره حول الله والطبيعة والحرية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "戈特弗里德·莱布尼茨",
+          "B": "勒内·笛卡尔",
+          "C": "巴鲁赫·斯宾诺莎",
+          "D": "约翰·洛克"
+        },
+        "explanation": "巴鲁赫·斯宾诺莎是十七世纪哲学家，以对上帝、自然和自由的思考而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-016",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottfried_Wilhelm_Leibniz_c1700.jpg",
+    "imageAlt": "Portrait de Gottfried Wilhelm Leibniz",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Isaac Newton",
+          "B": "Blaise Pascal",
+          "C": "René Descartes",
+          "D": "Gottfried Wilhelm Leibniz"
+        },
+        "explanation": "Leibniz fut un philosophe et mathématicien allemand, également connu pour avoir développé le calcul infinitésimal indépendamment de Newton."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Isaac Newton",
+          "B": "Blaise Pascal",
+          "C": "René Descartes",
+          "D": "Gottfried Wilhelm Leibniz"
+        },
+        "explanation": "Leibniz was a German philosopher and mathematician who independently developed calculus alongside Newton."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Isaac Newton",
+          "B": "Blaise Pascal",
+          "C": "René Descartes",
+          "D": "Gottfried Wilhelm Leibniz"
+        },
+        "explanation": "Leibniz fue un filósofo y matemático alemán que desarrolló el cálculo infinitesimal de forma independiente de Newton."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Isaac Newton",
+          "B": "Blaise Pascal",
+          "C": "René Descartes",
+          "D": "Gottfried Wilhelm Leibniz"
+        },
+        "explanation": "Leibniz foi um filósofo e matemático alemão que desenvolveu o cálculo infinitesimal independentemente de Newton."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Isaac Newton",
+          "B": "Blaise Pascal",
+          "C": "René Descartes",
+          "D": "Gottfried Wilhelm Leibniz"
+        },
+        "explanation": "Leibniz te yon filozòf ak matematisyen alman ki te devlope kalkil enfinitesimal poukont li, menm jan ak Newton."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Isaac Newton",
+          "B": "Blaise Pascal",
+          "C": "René Descartes",
+          "D": "Gottfried Wilhelm Leibniz"
+        },
+        "explanation": "Leibniz war ein deutscher Philosoph und Mathematiker, der die Infinitesimalrechnung unabhängig von Newton entwickelte."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "إسحاق نيوتن",
+          "B": "بليز باسكال",
+          "C": "رينيه ديكارت",
+          "D": "غوتفريد فيلهلم لايبنتس"
+        },
+        "explanation": "كان لايبنتس فيلسوفًا وعالم رياضيات ألمانيًا، وطوّر حساب التفاضل والتكامل بصورة مستقلة عن نيوتن."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "艾萨克·牛顿",
+          "B": "布莱士·帕斯卡",
+          "C": "勒内·笛卡尔",
+          "D": "戈特弗里德·威廉·莱布尼茨"
+        },
+        "explanation": "莱布尼茨是德国哲学家和数学家，他独立于牛顿发展了微积分。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-017",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Lord_Bacon_(4672400).jpg",
+    "imageAlt": "Portrait de Francis Bacon",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Francis Bacon",
+          "B": "Thomas More",
+          "C": "John Locke",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "Francis Bacon fut un philosophe anglais qui défendit l'observation et l'expérimentation dans l'étude de la nature."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Francis Bacon",
+          "B": "Thomas More",
+          "C": "John Locke",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "Francis Bacon was an English philosopher who advocated observation and experimentation in the study of nature."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Francis Bacon",
+          "B": "Tomás Moro",
+          "C": "John Locke",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "Francis Bacon fue un filósofo inglés que defendió la observación y la experimentación en el estudio de la naturaleza."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Francis Bacon",
+          "B": "Thomas More",
+          "C": "John Locke",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "Francis Bacon foi um filósofo inglês que defendeu a observação e a experimentação no estudo da natureza."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Francis Bacon",
+          "B": "Thomas More",
+          "C": "John Locke",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "Francis Bacon te yon filozòf angle ki te ankouraje obsèvasyon ak eksperimantasyon pou etidye lanati."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Francis Bacon",
+          "B": "Thomas Morus",
+          "C": "John Locke",
+          "D": "Thomas Hobbes"
+        },
+        "explanation": "Francis Bacon war ein englischer Philosoph, der Beobachtung und Experimente bei der Erforschung der Natur befürwortete."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "فرانسيس بيكون",
+          "B": "توماس مور",
+          "C": "جون لوك",
+          "D": "توماس هوبز"
+        },
+        "explanation": "كان فرانسيس بيكون فيلسوفًا إنجليزيًا دعا إلى الملاحظة والتجربة في دراسة الطبيعة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "弗朗西斯·培根",
+          "B": "托马斯·莫尔",
+          "C": "约翰·洛克",
+          "D": "托马斯·霍布斯"
+        },
+        "explanation": "弗朗西斯·培根是英国哲学家，主张通过观察和实验研究自然。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-018",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Thomas_Hobbes_Malmesburiensis_(4670898).jpg",
+    "imageAlt": "Portrait de Thomas Hobbes",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "John Locke",
+          "B": "Thomas Hobbes",
+          "C": "Francis Bacon",
+          "D": "David Hume"
+        },
+        "explanation": "Thomas Hobbes fut un philosophe anglais, auteur du Léviathan et théoricien du contrat social."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "John Locke",
+          "B": "Thomas Hobbes",
+          "C": "Francis Bacon",
+          "D": "David Hume"
+        },
+        "explanation": "Thomas Hobbes was an English philosopher, author of Leviathan and a theorist of the social contract."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "John Locke",
+          "B": "Thomas Hobbes",
+          "C": "Francis Bacon",
+          "D": "David Hume"
+        },
+        "explanation": "Thomas Hobbes fue un filósofo inglés, autor de Leviatán y teórico del contrato social."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "John Locke",
+          "B": "Thomas Hobbes",
+          "C": "Francis Bacon",
+          "D": "David Hume"
+        },
+        "explanation": "Thomas Hobbes foi um filósofo inglês, autor de Leviatã e teórico do contrato social."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "John Locke",
+          "B": "Thomas Hobbes",
+          "C": "Francis Bacon",
+          "D": "David Hume"
+        },
+        "explanation": "Thomas Hobbes te yon filozòf angle, otè liv Leviathan ak yon teyorisyen kontra sosyal la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "John Locke",
+          "B": "Thomas Hobbes",
+          "C": "Francis Bacon",
+          "D": "David Hume"
+        },
+        "explanation": "Thomas Hobbes war ein englischer Philosoph, Autor des Leviathan und Theoretiker des Gesellschaftsvertrags."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "جون لوك",
+          "B": "توماس هوبز",
+          "C": "فرانسيس بيكون",
+          "D": "ديفيد هيوم"
+        },
+        "explanation": "كان توماس هوبز فيلسوفًا إنجليزيًا ومؤلف كتاب لوياثان ومنظّرًا لفكرة العقد الاجتماعي."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "约翰·洛克",
+          "B": "托马斯·霍布斯",
+          "C": "弗朗西斯·培根",
+          "D": "大卫·休谟"
+        },
+        "explanation": "托马斯·霍布斯是英国哲学家，也是《利维坦》的作者和社会契约理论家。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-019",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Seifert_Hypatia.jpg",
+    "imageAlt": "Portrait artistique d'Hypatie d'Alexandrie",
+    "translations": {
+      "fr": {
+        "question": "Quelle philosophe de l'Antiquité est représentée sur cette image ?",
+        "options": {
+          "A": "Aspasie",
+          "B": "Diotime",
+          "C": "Hypatie",
+          "D": "Sappho"
+        },
+        "explanation": "Hypatie d'Alexandrie fut une philosophe et mathématicienne de l'Antiquité tardive, associée à l'école néoplatonicienne."
+      },
+      "en": {
+        "question": "Which ancient philosopher is shown in this image?",
+        "options": {
+          "A": "Aspasia",
+          "B": "Diotima",
+          "C": "Hypatia",
+          "D": "Sappho"
+        },
+        "explanation": "Hypatia of Alexandria was a late antique philosopher and mathematician associated with Neoplatonism."
+      },
+      "es": {
+        "question": "¿Qué filósofa de la Antigüedad aparece en esta imagen?",
+        "options": {
+          "A": "Aspasia",
+          "B": "Diotima",
+          "C": "Hipatia",
+          "D": "Safo"
+        },
+        "explanation": "Hipatia de Alejandría fue una filósofa y matemática de la Antigüedad tardía, vinculada al neoplatonismo."
+      },
+      "pt": {
+        "question": "Qual filósofa da Antiguidade aparece nesta imagem?",
+        "options": {
+          "A": "Aspásia",
+          "B": "Diotima",
+          "C": "Hipátia",
+          "D": "Safo"
+        },
+        "explanation": "Hipátia de Alexandria foi uma filósofa e matemática da Antiguidade tardia, ligada ao neoplatonismo."
+      },
+      "ht": {
+        "question": "Ki filozòf fanm nan tan lontan ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Aspasia",
+          "B": "Diotima",
+          "C": "Hypatia",
+          "D": "Sappho"
+        },
+        "explanation": "Hypatia nan Aleksandri te yon filozòf ak matematisyen nan fen Antikite, ki te asosye ak neoplatonis."
+      },
+      "de": {
+        "question": "Welche antike Philosophin ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Aspasia",
+          "B": "Diotima",
+          "C": "Hypatia",
+          "D": "Sappho"
+        },
+        "explanation": "Hypatia von Alexandria war eine spätantike Philosophin und Mathematikerin, die dem Neuplatonismus zugeordnet wird."
+      },
+      "ar": {
+        "question": "أي فيلسوفة من العصور القديمة تظهر في الصورة؟",
+        "options": {
+          "A": "أسبازيا",
+          "B": "ديوتيما",
+          "C": "هيباتيا",
+          "D": "صافو"
+        },
+        "explanation": "كانت هيباتيا الإسكندرانية فيلسوفة وعالمة رياضيات في أواخر العصور القديمة، وارتبطت بالأفلاطونية المحدثة."
+      },
+      "zh-CN": {
+        "question": "图片中是哪位古代女性哲学家？",
+        "options": {
+          "A": "阿斯帕西娅",
+          "B": "狄奥提玛",
+          "C": "希帕提娅",
+          "D": "萨福"
+        },
+        "explanation": "亚历山大的希帕提娅是古典晚期的哲学家和数学家，与新柏拉图主义学派有关。"
+      }
+    }
+  },
+  {
+    "id": "PEO-006-020",
+    "categoryId": "people",
+    "seriesId": "PEO-006",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denis_Diderot_by_Claude_Bornet.jpg",
+    "imageAlt": "Portrait de Denis Diderot",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Montesquieu",
+          "C": "Jean-Jacques Rousseau",
+          "D": "Denis Diderot"
+        },
+        "explanation": "Denis Diderot fut un philosophe des Lumières et l'un des principaux responsables de la direction de l'Encyclopédie."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Montesquieu",
+          "C": "Jean-Jacques Rousseau",
+          "D": "Denis Diderot"
+        },
+        "explanation": "Denis Diderot was an Enlightenment philosopher and one of the main editors of the Encyclopédie."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Montesquieu",
+          "C": "Jean-Jacques Rousseau",
+          "D": "Denis Diderot"
+        },
+        "explanation": "Denis Diderot fue un filósofo de la Ilustración y uno de los principales responsables de la dirección de la Enciclopedia."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Montesquieu",
+          "C": "Jean-Jacques Rousseau",
+          "D": "Denis Diderot"
+        },
+        "explanation": "Denis Diderot foi um filósofo do Iluminismo e um dos principais responsáveis pela direção da Enciclopédia."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Montesquieu",
+          "C": "Jean-Jacques Rousseau",
+          "D": "Denis Diderot"
+        },
+        "explanation": "Denis Diderot te yon filozòf nan epòk Limyè yo epi youn nan prensipal moun ki te dirije Ansiklopedi a."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Voltaire",
+          "B": "Montesquieu",
+          "C": "Jean-Jacques Rousseau",
+          "D": "Denis Diderot"
+        },
+        "explanation": "Denis Diderot war ein Aufklärungsphilosoph und einer der wichtigsten Herausgeber der Encyclopédie."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "فولتير",
+          "B": "مونتسكيو",
+          "C": "جان جاك روسو",
+          "D": "دينيس ديدرو"
+        },
+        "explanation": "كان دينيس ديدرو فيلسوفًا من عصر التنوير وأحد أبرز المشرفين على تحرير الموسوعة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "伏尔泰",
+          "B": "孟德斯鸠",
+          "C": "让-雅克·卢梭",
+          "D": "丹尼斯·狄德罗"
+        },
+        "explanation": "丹尼斯·狄德罗是启蒙运动哲学家，也是《百科全书》的主要编辑者之一。"
+      }
+    }
+  }
+]

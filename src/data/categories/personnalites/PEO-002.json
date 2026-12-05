@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-002-001",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Victoria%201844.jpg",
+    "imageAlt": "Photographie de Victoria du Royaume-Uni",
+    "translations": {
+      "fr": {
+        "question": "Quelle reine britannique a régné pendant une grande partie du XIXe siècle, durant l’époque victorienne ?",
+        "options": {
+          "A": "Victoria du Royaume-Uni",
+          "B": "Elizabeth II",
+          "C": "Marguerite II",
+          "D": "Wilhelmine des Pays-Bas"
+        },
+        "explanation": "La bonne réponse est Victoria du Royaume-Uni."
+      },
+      "en": {
+        "question": "The United Kingdom’s nineteenth-century monarch who gave her name to the Victorian era was Queen Victoria.",
+        "options": {
+          "A": "Victoria du Royaume-Uni",
+          "B": "Elizabeth II",
+          "C": "Marguerite II",
+          "D": "Wilhelmine des Pays-Bas"
+        },
+        "explanation": "The correct answer is Victoria du Royaume-Uni."
+      },
+      "es": {
+        "question": "La monarca británica del siglo XIX que dio nombre a la época victoriana fue la reina Victoria.",
+        "options": {
+          "A": "Victoria du Royaume-Uni",
+          "B": "Elizabeth II",
+          "C": "Marguerite II",
+          "D": "Wilhelmine des Pays-Bas"
+        },
+        "explanation": "La respuesta correcta es Victoria du Royaume-Uni."
+      },
+      "pt": {
+        "question": "A monarca britânica do século XIX que deu nome à era vitoriana foi a rainha Vitória.",
+        "options": {
+          "A": "Victoria du Royaume-Uni",
+          "B": "Elizabeth II",
+          "C": "Marguerite II",
+          "D": "Wilhelmine des Pays-Bas"
+        },
+        "explanation": "A resposta correta é Victoria du Royaume-Uni."
+      },
+      "ht": {
+        "question": "Rèn Wayòm Ini ki bay epòk viktoryen an non li a se Rèn Victoria.",
+        "options": {
+          "A": "Victoria du Royaume-Uni",
+          "B": "Elizabeth II",
+          "C": "Marguerite II",
+          "D": "Wilhelmine des Pays-Bas"
+        },
+        "explanation": "Bon repons lan se Victoria du Royaume-Uni."
+      },
+      "de": {
+        "question": "Die britische Monarchin, die der viktorianischen Epoche ihren Namen gab, war Königin Victoria.",
+        "options": {
+          "A": "Victoria du Royaume-Uni",
+          "B": "Elizabeth II",
+          "C": "Marguerite II",
+          "D": "Wilhelmine des Pays-Bas"
+        },
+        "explanation": "Die richtige Antwort ist Victoria du Royaume-Uni."
+      },
+      "ar": {
+        "question": "الملكة البريطانية التي سُمّيت الحقبة الفيكتورية باسمها هي الملكة فيكتوريا.",
+        "options": {
+          "A": "Victoria du Royaume-Uni",
+          "B": "Elizabeth II",
+          "C": "Marguerite II",
+          "D": "Wilhelmine des Pays-Bas"
+        },
+        "explanation": "الإجابة الصحيحة هي Victoria du Royaume-Uni."
+      },
+      "zh-CN": {
+        "question": "为维多利亚时代命名的英国君主是维多利亚女王。",
+        "options": {
+          "A": "Victoria du Royaume-Uni",
+          "B": "Elizabeth II",
+          "C": "Marguerite II",
+          "D": "Wilhelmine des Pays-Bas"
+        },
+        "explanation": "正确答案是Victoria du Royaume-Uni。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-002",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20VII%20inaugure%20le%20stade%20des%20JO%20de%201908.jpg",
+    "imageAlt": "Photographie de Édouard VII",
+    "translations": {
+      "fr": {
+        "question": "Quel roi du Royaume-Uni a succédé à la reine Victoria en 1901 ?",
+        "options": {
+          "A": "George V",
+          "B": "George VI",
+          "C": "Édouard VIII",
+          "D": "Édouard VII"
+        },
+        "explanation": "La bonne réponse est Édouard VII."
+      },
+      "en": {
+        "question": "Edward VII succeeded his mother, Queen Victoria, in 1901.",
+        "options": {
+          "A": "George V",
+          "B": "George VI",
+          "C": "Édouard VIII",
+          "D": "Édouard VII"
+        },
+        "explanation": "The correct answer is Édouard VII."
+      },
+      "es": {
+        "question": "Eduardo VII sucedió a su madre, la reina Victoria, en 1901.",
+        "options": {
+          "A": "George V",
+          "B": "George VI",
+          "C": "Édouard VIII",
+          "D": "Édouard VII"
+        },
+        "explanation": "La respuesta correcta es Édouard VII."
+      },
+      "pt": {
+        "question": "Eduardo VII sucedeu à sua mãe, a rainha Vitória, em 1901.",
+        "options": {
+          "A": "George V",
+          "B": "George VI",
+          "C": "Édouard VIII",
+          "D": "Édouard VII"
+        },
+        "explanation": "A resposta correta é Édouard VII."
+      },
+      "ht": {
+        "question": "Edward VII te vin wa apre manman li, Rèn Victoria, an 1901.",
+        "options": {
+          "A": "George V",
+          "B": "George VI",
+          "C": "Édouard VIII",
+          "D": "Édouard VII"
+        },
+        "explanation": "Bon repons lan se Édouard VII."
+      },
+      "de": {
+        "question": "Eduard VII. folgte 1901 seiner Mutter, Königin Victoria, auf den Thron.",
+        "options": {
+          "A": "George V",
+          "B": "George VI",
+          "C": "Édouard VIII",
+          "D": "Édouard VII"
+        },
+        "explanation": "Die richtige Antwort ist Édouard VII."
+      },
+      "ar": {
+        "question": "خلف إدوارد السابع والدته الملكة فيكتوريا عام 1901.",
+        "options": {
+          "A": "George V",
+          "B": "George VI",
+          "C": "Édouard VIII",
+          "D": "Édouard VII"
+        },
+        "explanation": "الإجابة الصحيحة هي Édouard VII."
+      },
+      "zh-CN": {
+        "question": "爱德华七世于1901年继承了母亲维多利亚女王的王位。",
+        "options": {
+          "A": "George V",
+          "B": "George VI",
+          "C": "Édouard VIII",
+          "D": "Édouard VII"
+        },
+        "explanation": "正确答案是Édouard VII。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-003",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Geo.%20at%20Trooping%20of%20Colors%2C%20May%201911%20%28LOC%29.jpg",
+    "imageAlt": "Photographie de George V",
+    "translations": {
+      "fr": {
+        "question": "Quel roi britannique était sur le trône pendant la Première Guerre mondiale ?",
+        "options": {
+          "A": "Édouard VII",
+          "B": "Édouard VIII",
+          "C": "George V",
+          "D": "George VI"
+        },
+        "explanation": "La bonne réponse est George V."
+      },
+      "en": {
+        "question": "George V was the British monarch during the First World War.",
+        "options": {
+          "A": "Édouard VII",
+          "B": "Édouard VIII",
+          "C": "George V",
+          "D": "George VI"
+        },
+        "explanation": "The correct answer is George V."
+      },
+      "es": {
+        "question": "Jorge V fue el monarca británico durante la Primera Guerra Mundial.",
+        "options": {
+          "A": "Édouard VII",
+          "B": "Édouard VIII",
+          "C": "George V",
+          "D": "George VI"
+        },
+        "explanation": "La respuesta correcta es George V."
+      },
+      "pt": {
+        "question": "Jorge V foi o monarca britânico durante a Primeira Guerra Mundial.",
+        "options": {
+          "A": "Édouard VII",
+          "B": "Édouard VIII",
+          "C": "George V",
+          "D": "George VI"
+        },
+        "explanation": "A resposta correta é George V."
+      },
+      "ht": {
+        "question": "George V te monak britanik pandan Premye Gè Mondyal la.",
+        "options": {
+          "A": "Édouard VII",
+          "B": "Édouard VIII",
+          "C": "George V",
+          "D": "George VI"
+        },
+        "explanation": "Bon repons lan se George V."
+      },
+      "de": {
+        "question": "George V. war während des Ersten Weltkriegs britischer Monarch.",
+        "options": {
+          "A": "Édouard VII",
+          "B": "Édouard VIII",
+          "C": "George V",
+          "D": "George VI"
+        },
+        "explanation": "Die richtige Antwort ist George V."
+      },
+      "ar": {
+        "question": "كان جورج الخامس ملك بريطانيا خلال الحرب العالمية الأولى.",
+        "options": {
+          "A": "Édouard VII",
+          "B": "Édouard VIII",
+          "C": "George V",
+          "D": "George VI"
+        },
+        "explanation": "الإجابة الصحيحة هي George V."
+      },
+      "zh-CN": {
+        "question": "乔治五世是第一次世界大战期间的英国君主。",
+        "options": {
+          "A": "Édouard VII",
+          "B": "Édouard VIII",
+          "C": "George V",
+          "D": "George VI"
+        },
+        "explanation": "正确答案是George V。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-004",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Czar%20Nicholas%20II.jpg",
+    "imageAlt": "Photographie de Nicolas II de Russie",
+    "translations": {
+      "fr": {
+        "question": "Quel souverain fut le dernier empereur de Russie ?",
+        "options": {
+          "A": "Alexandre III",
+          "B": "Nicolas II",
+          "C": "Alexandre II",
+          "D": "Pierre Ier"
+        },
+        "explanation": "La bonne réponse est Nicolas II."
+      },
+      "en": {
+        "question": "Nicholas II was the last emperor of Russia; his reign ended in 1917.",
+        "options": {
+          "A": "Alexandre III",
+          "B": "Nicolas II",
+          "C": "Alexandre II",
+          "D": "Pierre Ier"
+        },
+        "explanation": "The correct answer is Nicolas II."
+      },
+      "es": {
+        "question": "Nicolás II fue el último emperador de Rusia; su reinado terminó en 1917.",
+        "options": {
+          "A": "Alexandre III",
+          "B": "Nicolas II",
+          "C": "Alexandre II",
+          "D": "Pierre Ier"
+        },
+        "explanation": "La respuesta correcta es Nicolas II."
+      },
+      "pt": {
+        "question": "Nicolau II foi o último imperador da Rússia; seu reinado terminou em 1917.",
+        "options": {
+          "A": "Alexandre III",
+          "B": "Nicolas II",
+          "C": "Alexandre II",
+          "D": "Pierre Ier"
+        },
+        "explanation": "A resposta correta é Nicolas II."
+      },
+      "ht": {
+        "question": "Nicholas II se te dènye anperè Larisi; rèy li te fini an 1917.",
+        "options": {
+          "A": "Alexandre III",
+          "B": "Nicolas II",
+          "C": "Alexandre II",
+          "D": "Pierre Ier"
+        },
+        "explanation": "Bon repons lan se Nicolas II."
+      },
+      "de": {
+        "question": "Nikolaus II. war der letzte Kaiser Russlands; seine Herrschaft endete 1917.",
+        "options": {
+          "A": "Alexandre III",
+          "B": "Nicolas II",
+          "C": "Alexandre II",
+          "D": "Pierre Ier"
+        },
+        "explanation": "Die richtige Antwort ist Nicolas II."
+      },
+      "ar": {
+        "question": "كان نيقولا الثاني آخر أباطرة روسيا، وانتهى حكمه عام 1917.",
+        "options": {
+          "A": "Alexandre III",
+          "B": "Nicolas II",
+          "C": "Alexandre II",
+          "D": "Pierre Ier"
+        },
+        "explanation": "الإجابة الصحيحة هي Nicolas II."
+      },
+      "zh-CN": {
+        "question": "尼古拉二世是俄罗斯最后一位皇帝，他的统治于1917年结束。",
+        "options": {
+          "A": "Alexandre III",
+          "B": "Nicolas II",
+          "C": "Alexandre II",
+          "D": "Pierre Ier"
+        },
+        "explanation": "正确答案是Nicolas II。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-005",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaiser%20Franz%20Joseph%201898%20zu%20Pferd.jpg",
+    "imageAlt": "Photographie de François-Joseph Ier",
+    "translations": {
+      "fr": {
+        "question": "Quel empereur a dirigé l’Autriche-Hongrie pendant la Première Guerre mondiale ?",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Napoléon III",
+          "D": "Charles Ier"
+        },
+        "explanation": "La bonne réponse est François-Joseph Ier."
+      },
+      "en": {
+        "question": "Franz Joseph I ruled Austria-Hungary until his death in 1916.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Napoléon III",
+          "D": "Charles Ier"
+        },
+        "explanation": "The correct answer is François-Joseph Ier."
+      },
+      "es": {
+        "question": "Francisco José I gobernó Austria-Hungría hasta su muerte en 1916.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Napoléon III",
+          "D": "Charles Ier"
+        },
+        "explanation": "La respuesta correcta es François-Joseph Ier."
+      },
+      "pt": {
+        "question": "Francisco José I governou a Áustria-Hungria até sua morte em 1916.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Napoléon III",
+          "D": "Charles Ier"
+        },
+        "explanation": "A resposta correta é François-Joseph Ier."
+      },
+      "ht": {
+        "question": "Franz Joseph I te dirije Otrich-Ongri jouk li mouri an 1916.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Napoléon III",
+          "D": "Charles Ier"
+        },
+        "explanation": "Bon repons lan se François-Joseph Ier."
+      },
+      "de": {
+        "question": "Franz Joseph I. regierte Österreich-Ungarn bis zu seinem Tod 1916.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Napoléon III",
+          "D": "Charles Ier"
+        },
+        "explanation": "Die richtige Antwort ist François-Joseph Ier."
+      },
+      "ar": {
+        "question": "حكم فرانتس يوزف الأول النمسا والمجر حتى وفاته عام 1916.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Napoléon III",
+          "D": "Charles Ier"
+        },
+        "explanation": "الإجابة الصحيحة هي François-Joseph Ier."
+      },
+      "zh-CN": {
+        "question": "弗朗茨·约瑟夫一世统治奥匈帝国直至1916年去世。",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Napoléon III",
+          "D": "Charles Ier"
+        },
+        "explanation": "正确答案是François-Joseph Ier。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-006",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20XIII%20et%20Wilbur%20Wright%20%28cropped%29.jpg",
+    "imageAlt": "Photographie de Alphonse XIII d’Espagne",
+    "translations": {
+      "fr": {
+        "question": "Quel roi d’Espagne a quitté le pays en 1931 après la proclamation de la République ?",
+        "options": {
+          "A": "Alphonse XII",
+          "B": "Juan Carlos Ier",
+          "C": "Philippe VI",
+          "D": "Alphonse XIII"
+        },
+        "explanation": "La bonne réponse est Alphonse XIII."
+      },
+      "en": {
+        "question": "Alfonso XIII left Spain in 1931 after the proclamation of the Second Republic.",
+        "options": {
+          "A": "Alphonse XII",
+          "B": "Juan Carlos Ier",
+          "C": "Philippe VI",
+          "D": "Alphonse XIII"
+        },
+        "explanation": "The correct answer is Alphonse XIII."
+      },
+      "es": {
+        "question": "Alfonso XIII salió de España en 1931 tras proclamarse la Segunda República.",
+        "options": {
+          "A": "Alphonse XII",
+          "B": "Juan Carlos Ier",
+          "C": "Philippe VI",
+          "D": "Alphonse XIII"
+        },
+        "explanation": "La respuesta correcta es Alphonse XIII."
+      },
+      "pt": {
+        "question": "Afonso XIII deixou a Espanha em 1931 após a proclamação da Segunda República.",
+        "options": {
+          "A": "Alphonse XII",
+          "B": "Juan Carlos Ier",
+          "C": "Philippe VI",
+          "D": "Alphonse XIII"
+        },
+        "explanation": "A resposta correta é Alphonse XIII."
+      },
+      "ht": {
+        "question": "Alfonso XIII te kite Espay an 1931 apre yo te pwoklame Dezyèm Repiblik la.",
+        "options": {
+          "A": "Alphonse XII",
+          "B": "Juan Carlos Ier",
+          "C": "Philippe VI",
+          "D": "Alphonse XIII"
+        },
+        "explanation": "Bon repons lan se Alphonse XIII."
+      },
+      "de": {
+        "question": "Alfons XIII. verließ Spanien 1931 nach der Ausrufung der Zweiten Republik.",
+        "options": {
+          "A": "Alphonse XII",
+          "B": "Juan Carlos Ier",
+          "C": "Philippe VI",
+          "D": "Alphonse XIII"
+        },
+        "explanation": "Die richtige Antwort ist Alphonse XIII."
+      },
+      "ar": {
+        "question": "غادر ألفونسو الثالث عشر إسبانيا عام 1931 بعد إعلان الجمهورية الثانية.",
+        "options": {
+          "A": "Alphonse XII",
+          "B": "Juan Carlos Ier",
+          "C": "Philippe VI",
+          "D": "Alphonse XIII"
+        },
+        "explanation": "الإجابة الصحيحة هي Alphonse XIII."
+      },
+      "zh-CN": {
+        "question": "阿方索十三世于1931年第二共和国成立后离开西班牙。",
+        "options": {
+          "A": "Alphonse XII",
+          "B": "Juan Carlos Ier",
+          "C": "Philippe VI",
+          "D": "Alphonse XIII"
+        },
+        "explanation": "正确答案是Alphonse XIII。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-007",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6nig%20Albert%20I%20beim%20Klettern%201910.jpg",
+    "imageAlt": "Photographie de Albert Ier de Belgique",
+    "translations": {
+      "fr": {
+        "question": "Quel roi des Belges était surnommé le « Roi-chevalier » pendant la Première Guerre mondiale ?",
+        "options": {
+          "A": "Baudouin",
+          "B": "Léopold III",
+          "C": "Albert Ier",
+          "D": "Léopold II"
+        },
+        "explanation": "La bonne réponse est Albert Ier."
+      },
+      "en": {
+        "question": "Albert I remained with the Belgian army during the First World War and became known as the Soldier King.",
+        "options": {
+          "A": "Baudouin",
+          "B": "Léopold III",
+          "C": "Albert Ier",
+          "D": "Léopold II"
+        },
+        "explanation": "The correct answer is Albert Ier."
+      },
+      "es": {
+        "question": "Alberto I permaneció junto al ejército belga durante la Primera Guerra Mundial y fue conocido como el Rey Soldado.",
+        "options": {
+          "A": "Baudouin",
+          "B": "Léopold III",
+          "C": "Albert Ier",
+          "D": "Léopold II"
+        },
+        "explanation": "La respuesta correcta es Albert Ier."
+      },
+      "pt": {
+        "question": "Alberto I permaneceu junto ao exército belga durante a Primeira Guerra Mundial e ficou conhecido como Rei Soldado.",
+        "options": {
+          "A": "Baudouin",
+          "B": "Léopold III",
+          "C": "Albert Ier",
+          "D": "Léopold II"
+        },
+        "explanation": "A resposta correta é Albert Ier."
+      },
+      "ht": {
+        "question": "Albert I te rete bò kote lame Bèlj la pandan Premye Gè Mondyal la; yo te rele l Wa-Sòlda.",
+        "options": {
+          "A": "Baudouin",
+          "B": "Léopold III",
+          "C": "Albert Ier",
+          "D": "Léopold II"
+        },
+        "explanation": "Bon repons lan se Albert Ier."
+      },
+      "de": {
+        "question": "Albert I. blieb während des Ersten Weltkriegs bei der belgischen Armee und wurde als Soldatenkönig bekannt.",
+        "options": {
+          "A": "Baudouin",
+          "B": "Léopold III",
+          "C": "Albert Ier",
+          "D": "Léopold II"
+        },
+        "explanation": "Die richtige Antwort ist Albert Ier."
+      },
+      "ar": {
+        "question": "ظل ألبرت الأول مع الجيش البلجيكي خلال الحرب العالمية الأولى، واشتهر بلقب الملك الجندي.",
+        "options": {
+          "A": "Baudouin",
+          "B": "Léopold III",
+          "C": "Albert Ier",
+          "D": "Léopold II"
+        },
+        "explanation": "الإجابة الصحيحة هي Albert Ier."
+      },
+      "zh-CN": {
+        "question": "阿尔贝一世在第一次世界大战期间与比利时军队并肩，因此被称为“士兵国王”。",
+        "options": {
+          "A": "Baudouin",
+          "B": "Léopold III",
+          "C": "Albert Ier",
+          "D": "Léopold II"
+        },
+        "explanation": "正确答案是Albert Ier。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-008",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Baumg1889%29%20K%C3%B6nig%20Christian%20IX.%20von%20D%C3%A4nemark.jpg",
+    "imageAlt": "Photographie de Christian IX de Danemark",
+    "translations": {
+      "fr": {
+        "question": "Quel roi danois fut surnommé le « beau-père de l’Europe » en raison des mariages de ses enfants ?",
+        "options": {
+          "A": "Frédéric IX",
+          "B": "Christian IX",
+          "C": "Frédéric VIII",
+          "D": "Christian X"
+        },
+        "explanation": "La bonne réponse est Christian IX."
+      },
+      "en": {
+        "question": "Several of Christian IX’s children married into European royal families, earning him the nickname Father-in-law of Europe.",
+        "options": {
+          "A": "Frédéric IX",
+          "B": "Christian IX",
+          "C": "Frédéric VIII",
+          "D": "Christian X"
+        },
+        "explanation": "The correct answer is Christian IX."
+      },
+      "es": {
+        "question": "Varios hijos de Cristián IX se casaron con miembros de familias reales europeas.",
+        "options": {
+          "A": "Frédéric IX",
+          "B": "Christian IX",
+          "C": "Frédéric VIII",
+          "D": "Christian X"
+        },
+        "explanation": "La respuesta correcta es Christian IX."
+      },
+      "pt": {
+        "question": "Vários filhos de Christian IX casaram-se com membros de famílias reais europeias.",
+        "options": {
+          "A": "Frédéric IX",
+          "B": "Christian IX",
+          "C": "Frédéric VIII",
+          "D": "Christian X"
+        },
+        "explanation": "A resposta correta é Christian IX."
+      },
+      "ht": {
+        "question": "Plizyè pitit Christian IX te marye ak moun nan fanmi wayal Ewòp.",
+        "options": {
+          "A": "Frédéric IX",
+          "B": "Christian IX",
+          "C": "Frédéric VIII",
+          "D": "Christian X"
+        },
+        "explanation": "Bon repons lan se Christian IX."
+      },
+      "de": {
+        "question": "Mehrere Kinder Christians IX. heirateten in europäische Königshäuser ein.",
+        "options": {
+          "A": "Frédéric IX",
+          "B": "Christian IX",
+          "C": "Frédéric VIII",
+          "D": "Christian X"
+        },
+        "explanation": "Die richtige Antwort ist Christian IX."
+      },
+      "ar": {
+        "question": "تزوج عدد من أبناء كريستيان التاسع من أفراد العائلات الملكية الأوروبية.",
+        "options": {
+          "A": "Frédéric IX",
+          "B": "Christian IX",
+          "C": "Frédéric VIII",
+          "D": "Christian X"
+        },
+        "explanation": "الإجابة الصحيحة هي Christian IX."
+      },
+      "zh-CN": {
+        "question": "克里斯蒂安九世的多名子女与欧洲王室成员联姻。",
+        "options": {
+          "A": "Frédéric IX",
+          "B": "Christian IX",
+          "C": "Frédéric VIII",
+          "D": "Christian X"
+        },
+        "explanation": "正确答案是Christian IX。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-009",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Gustaf%20V%20of%20Sweden%20playing%20tennis%20in%201923.jpg",
+    "imageAlt": "Photographie de Gustave V de Suède",
+    "translations": {
+      "fr": {
+        "question": "Quel roi de Suède était connu pour sa passion du tennis et jouait sous le pseudonyme « Mr G » ?",
+        "options": {
+          "A": "Gustave V",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Carl XVI Gustaf"
+        },
+        "explanation": "La bonne réponse est Gustave V."
+      },
+      "en": {
+        "question": "Gustaf V was passionate about tennis and sometimes played under the name “Mr G”.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Carl XVI Gustaf"
+        },
+        "explanation": "The correct answer is Gustave V."
+      },
+      "es": {
+        "question": "Gustavo V era aficionado al tenis y a veces jugaba con el nombre «Mr G».",
+        "options": {
+          "A": "Gustave V",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Carl XVI Gustaf"
+        },
+        "explanation": "La respuesta correcta es Gustave V."
+      },
+      "pt": {
+        "question": "Gustavo V era apaixonado por tênis e às vezes jogava com o nome “Mr G”.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Carl XVI Gustaf"
+        },
+        "explanation": "A resposta correta é Gustave V."
+      },
+      "ht": {
+        "question": "Gustaf V te renmen tenis anpil; pafwa li te jwe sou non “Mr G”.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Carl XVI Gustaf"
+        },
+        "explanation": "Bon repons lan se Gustave V."
+      },
+      "de": {
+        "question": "Gustaf V. war tennisbegeistert und spielte manchmal unter dem Namen „Mr G“.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Carl XVI Gustaf"
+        },
+        "explanation": "Die richtige Antwort ist Gustave V."
+      },
+      "ar": {
+        "question": "كان غوستاف الخامس شغوفًا بالتنس، وكان يلعب أحيانًا باسم «السيد جي».",
+        "options": {
+          "A": "Gustave V",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Carl XVI Gustaf"
+        },
+        "explanation": "الإجابة الصحيحة هي Gustave V."
+      },
+      "zh-CN": {
+        "question": "古斯塔夫五世热爱网球，有时使用“Mr G”的名字参赛。",
+        "options": {
+          "A": "Gustave V",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Carl XVI Gustaf"
+        },
+        "explanation": "正确答案是Gustave V。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-010",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Olav%20V%20of%20Norway%201960%20%28JOKAMT2He15A-2%29.tif",
+    "imageAlt": "Photographie de Olav V de Norvège",
+    "translations": {
+      "fr": {
+        "question": "Quel roi de Norvège, fils de Haakon VII, a régné de 1957 à 1991 ?",
+        "options": {
+          "A": "Harald V",
+          "B": "Haakon VII",
+          "C": "Oscar II",
+          "D": "Olav V"
+        },
+        "explanation": "La bonne réponse est Olav V."
+      },
+      "en": {
+        "question": "Olav V succeeded his father Haakon VII in 1957 and reigned until 1991.",
+        "options": {
+          "A": "Harald V",
+          "B": "Haakon VII",
+          "C": "Oscar II",
+          "D": "Olav V"
+        },
+        "explanation": "The correct answer is Olav V."
+      },
+      "es": {
+        "question": "Olav V sucedió a su padre Haakon VII en 1957 y reinó hasta 1991.",
+        "options": {
+          "A": "Harald V",
+          "B": "Haakon VII",
+          "C": "Oscar II",
+          "D": "Olav V"
+        },
+        "explanation": "La respuesta correcta es Olav V."
+      },
+      "pt": {
+        "question": "Olav V sucedeu seu pai Haakon VII em 1957 e reinou até 1991.",
+        "options": {
+          "A": "Harald V",
+          "B": "Haakon VII",
+          "C": "Oscar II",
+          "D": "Olav V"
+        },
+        "explanation": "A resposta correta é Olav V."
+      },
+      "ht": {
+        "question": "Olav V te ranplase papa li Haakon VII an 1957 epi li te gouvènen jouk 1991.",
+        "options": {
+          "A": "Harald V",
+          "B": "Haakon VII",
+          "C": "Oscar II",
+          "D": "Olav V"
+        },
+        "explanation": "Bon repons lan se Olav V."
+      },
+      "de": {
+        "question": "Olav V. folgte 1957 seinem Vater Haakon VII. und regierte bis 1991.",
+        "options": {
+          "A": "Harald V",
+          "B": "Haakon VII",
+          "C": "Oscar II",
+          "D": "Olav V"
+        },
+        "explanation": "Die richtige Antwort ist Olav V."
+      },
+      "ar": {
+        "question": "خلف أولاف الخامس والده هاكون السابع عام 1957 وحكم حتى عام 1991.",
+        "options": {
+          "A": "Harald V",
+          "B": "Haakon VII",
+          "C": "Oscar II",
+          "D": "Olav V"
+        },
+        "explanation": "الإجابة الصحيحة هي Olav V."
+      },
+      "zh-CN": {
+        "question": "奥拉夫五世于1957年继承父亲哈康七世的王位，统治至1991年。",
+        "options": {
+          "A": "Harald V",
+          "B": "Haakon VII",
+          "C": "Oscar II",
+          "D": "Olav V"
+        },
+        "explanation": "正确答案是Olav V。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-011",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/109.%20H.M.%20Kong%20Haakon%20VII%20-%20f%C3%B8dt%20i%201872%20-%20norsk%20konge%20fra%201905%20-%20no-nb%20digifoto%2020160111%2000011%20bldsa%20pk%20kgl0076.jpg",
+    "imageAlt": "Photographie de Haakon VII de Norvège",
+    "translations": {
+      "fr": {
+        "question": "Quel roi fut choisi pour régner sur la Norvège après sa séparation de la Suède en 1905 ?",
+        "options": {
+          "A": "Harald V",
+          "B": "Christian IX",
+          "C": "Haakon VII",
+          "D": "Olav V"
+        },
+        "explanation": "La bonne réponse est Haakon VII."
+      },
+      "en": {
+        "question": "Prince Carl of Denmark accepted the Norwegian crown in 1905 and took the name Haakon VII.",
+        "options": {
+          "A": "Harald V",
+          "B": "Christian IX",
+          "C": "Haakon VII",
+          "D": "Olav V"
+        },
+        "explanation": "The correct answer is Haakon VII."
+      },
+      "es": {
+        "question": "El príncipe Carlos de Dinamarca aceptó la corona noruega en 1905 y tomó el nombre de Haakon VII.",
+        "options": {
+          "A": "Harald V",
+          "B": "Christian IX",
+          "C": "Haakon VII",
+          "D": "Olav V"
+        },
+        "explanation": "La respuesta correcta es Haakon VII."
+      },
+      "pt": {
+        "question": "O príncipe Carlos da Dinamarca aceitou a coroa norueguesa em 1905 e adotou o nome Haakon VII.",
+        "options": {
+          "A": "Harald V",
+          "B": "Christian IX",
+          "C": "Haakon VII",
+          "D": "Olav V"
+        },
+        "explanation": "A resposta correta é Haakon VII."
+      },
+      "ht": {
+        "question": "Prens Carl nan Danmak te aksepte kouwòn Nòvèj la an 1905 epi li te pran non Haakon VII.",
+        "options": {
+          "A": "Harald V",
+          "B": "Christian IX",
+          "C": "Haakon VII",
+          "D": "Olav V"
+        },
+        "explanation": "Bon repons lan se Haakon VII."
+      },
+      "de": {
+        "question": "Prinz Carl von Dänemark nahm 1905 die norwegische Krone an und wurde Haakon VII.",
+        "options": {
+          "A": "Harald V",
+          "B": "Christian IX",
+          "C": "Haakon VII",
+          "D": "Olav V"
+        },
+        "explanation": "Die richtige Antwort ist Haakon VII."
+      },
+      "ar": {
+        "question": "قبل الأمير كارل من الدنمارك تاج النرويج عام 1905 واتخذ اسم هاكون السابع.",
+        "options": {
+          "A": "Harald V",
+          "B": "Christian IX",
+          "C": "Haakon VII",
+          "D": "Olav V"
+        },
+        "explanation": "الإجابة الصحيحة هي Haakon VII."
+      },
+      "zh-CN": {
+        "question": "丹麦王子卡尔于1905年接受挪威王位，并改名为哈康七世。",
+        "options": {
+          "A": "Harald V",
+          "B": "Christian IX",
+          "C": "Haakon VII",
+          "D": "Olav V"
+        },
+        "explanation": "正确答案是Haakon VII。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-012",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20XVI%20Gustaf%20of%20Sweden%20as%20cadet%20at%20Royal%20Swedish%20Naval%20Academy%201960s.jpg",
+    "imageAlt": "Photographie de Carl XVI Gustaf de Suède",
+    "translations": {
+      "fr": {
+        "question": "Quel roi de Suède est monté sur le trône en 1973 et est encore le souverain en 2026 ?",
+        "options": {
+          "A": "Oscar II",
+          "B": "Carl XVI Gustaf",
+          "C": "Gustave VI Adolphe",
+          "D": "Charles XV"
+        },
+        "explanation": "La bonne réponse est Carl XVI Gustaf."
+      },
+      "en": {
+        "question": "Carl XVI Gustaf became King of Sweden in 1973.",
+        "options": {
+          "A": "Oscar II",
+          "B": "Carl XVI Gustaf",
+          "C": "Gustave VI Adolphe",
+          "D": "Charles XV"
+        },
+        "explanation": "The correct answer is Carl XVI Gustaf."
+      },
+      "es": {
+        "question": "Carlos XVI Gustavo se convirtió en rey de Suecia en 1973.",
+        "options": {
+          "A": "Oscar II",
+          "B": "Carl XVI Gustaf",
+          "C": "Gustave VI Adolphe",
+          "D": "Charles XV"
+        },
+        "explanation": "La respuesta correcta es Carl XVI Gustaf."
+      },
+      "pt": {
+        "question": "Carlos XVI Gustavo tornou-se rei da Suécia em 1973.",
+        "options": {
+          "A": "Oscar II",
+          "B": "Carl XVI Gustaf",
+          "C": "Gustave VI Adolphe",
+          "D": "Charles XV"
+        },
+        "explanation": "A resposta correta é Carl XVI Gustaf."
+      },
+      "ht": {
+        "question": "Carl XVI Gustaf te vin wa Syèd an 1973.",
+        "options": {
+          "A": "Oscar II",
+          "B": "Carl XVI Gustaf",
+          "C": "Gustave VI Adolphe",
+          "D": "Charles XV"
+        },
+        "explanation": "Bon repons lan se Carl XVI Gustaf."
+      },
+      "de": {
+        "question": "Carl XVI. Gustaf wurde 1973 König von Schweden.",
+        "options": {
+          "A": "Oscar II",
+          "B": "Carl XVI Gustaf",
+          "C": "Gustave VI Adolphe",
+          "D": "Charles XV"
+        },
+        "explanation": "Die richtige Antwort ist Carl XVI Gustaf."
+      },
+      "ar": {
+        "question": "أصبح كارل السادس عشر غوستاف ملكًا للسويد عام 1973.",
+        "options": {
+          "A": "Oscar II",
+          "B": "Carl XVI Gustaf",
+          "C": "Gustave VI Adolphe",
+          "D": "Charles XV"
+        },
+        "explanation": "الإجابة الصحيحة هي Carl XVI Gustaf."
+      },
+      "zh-CN": {
+        "question": "卡尔十六世·古斯塔夫于1973年成为瑞典国王。",
+        "options": {
+          "A": "Oscar II",
+          "B": "Carl XVI Gustaf",
+          "C": "Gustave VI Adolphe",
+          "D": "Charles XV"
+        },
+        "explanation": "正确答案是Carl XVI Gustaf。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-013",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Denmark%27s%20royal%27s%20visiting%20Finland%201958%20%28JOKAHBL3D%20I09-1%29.tif",
+    "imageAlt": "Photographie de Margrethe II de Danemark",
+    "translations": {
+      "fr": {
+        "question": "Quelle reine du Danemark a abdiqué en janvier 2024 après un règne de plus de 50 ans ?",
+        "options": {
+          "A": "Margrethe II",
+          "B": "Anne-Marie",
+          "C": "Beatrix",
+          "D": "Élisabeth II"
+        },
+        "explanation": "La bonne réponse est Margrethe II."
+      },
+      "en": {
+        "question": "Margrethe II abdicated on 14 January 2024 in favor of her son Frederik X.",
+        "options": {
+          "A": "Margrethe II",
+          "B": "Anne-Marie",
+          "C": "Beatrix",
+          "D": "Élisabeth II"
+        },
+        "explanation": "The correct answer is Margrethe II."
+      },
+      "es": {
+        "question": "Margarita II abdicó el 14 de enero de 2024 en favor de su hijo Federico X.",
+        "options": {
+          "A": "Margrethe II",
+          "B": "Anne-Marie",
+          "C": "Beatrix",
+          "D": "Élisabeth II"
+        },
+        "explanation": "La respuesta correcta es Margrethe II."
+      },
+      "pt": {
+        "question": "Margrethe II abdicou em 14 de janeiro de 2024 em favor de seu filho Frederico X.",
+        "options": {
+          "A": "Margrethe II",
+          "B": "Anne-Marie",
+          "C": "Beatrix",
+          "D": "Élisabeth II"
+        },
+        "explanation": "A resposta correta é Margrethe II."
+      },
+      "ht": {
+        "question": "Margrethe II te abdike 14 janvye 2024 pou pitit gason li Frederik X.",
+        "options": {
+          "A": "Margrethe II",
+          "B": "Anne-Marie",
+          "C": "Beatrix",
+          "D": "Élisabeth II"
+        },
+        "explanation": "Bon repons lan se Margrethe II."
+      },
+      "de": {
+        "question": "Margrethe II. dankte am 14. Januar 2024 zugunsten ihres Sohnes Frederik X. ab.",
+        "options": {
+          "A": "Margrethe II",
+          "B": "Anne-Marie",
+          "C": "Beatrix",
+          "D": "Élisabeth II"
+        },
+        "explanation": "Die richtige Antwort ist Margrethe II."
+      },
+      "ar": {
+        "question": "تنازلت مارغريت الثانية عن العرش في 14 يناير 2024 لصالح ابنها فريدريك العاشر.",
+        "options": {
+          "A": "Margrethe II",
+          "B": "Anne-Marie",
+          "C": "Beatrix",
+          "D": "Élisabeth II"
+        },
+        "explanation": "الإجابة الصحيحة هي Margrethe II."
+      },
+      "zh-CN": {
+        "question": "玛格丽特二世于2024年1月14日退位，由其子腓特烈十世继位。",
+        "options": {
+          "A": "Margrethe II",
+          "B": "Anne-Marie",
+          "C": "Beatrix",
+          "D": "Élisabeth II"
+        },
+        "explanation": "正确答案是Margrethe II。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-014",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Haile%20Selassie%20I%201935.jpg",
+    "imageAlt": "Photographie de Haïlé Sélassié Ier d’Éthiopie",
+    "translations": {
+      "fr": {
+        "question": "Quel empereur d’Éthiopie prononça un discours célèbre devant la Société des Nations en 1936 ?",
+        "options": {
+          "A": "Ménélik II",
+          "B": "Tewodros II",
+          "C": "Yohannes IV",
+          "D": "Haïlé Sélassié Ier"
+        },
+        "explanation": "La bonne réponse est Haïlé Sélassié Ier."
+      },
+      "en": {
+        "question": "Haile Selassie addressed the League of Nations in 1936 to condemn Italy’s invasion of Ethiopia.",
+        "options": {
+          "A": "Ménélik II",
+          "B": "Tewodros II",
+          "C": "Yohannes IV",
+          "D": "Haïlé Sélassié Ier"
+        },
+        "explanation": "The correct answer is Haïlé Sélassié Ier."
+      },
+      "es": {
+        "question": "Haile Selassie habló ante la Sociedad de Naciones en 1936 para denunciar la invasión italiana de Etiopía.",
+        "options": {
+          "A": "Ménélik II",
+          "B": "Tewodros II",
+          "C": "Yohannes IV",
+          "D": "Haïlé Sélassié Ier"
+        },
+        "explanation": "La respuesta correcta es Haïlé Sélassié Ier."
+      },
+      "pt": {
+        "question": "Haile Selassie discursou na Liga das Nações em 1936 para denunciar a invasão italiana da Etiópia.",
+        "options": {
+          "A": "Ménélik II",
+          "B": "Tewodros II",
+          "C": "Yohannes IV",
+          "D": "Haïlé Sélassié Ier"
+        },
+        "explanation": "A resposta correta é Haïlé Sélassié Ier."
+      },
+      "ht": {
+        "question": "Haile Selassie te pale devan Lig Nasyon yo an 1936 pou denonse envazyon Itali nan peyi li.",
+        "options": {
+          "A": "Ménélik II",
+          "B": "Tewodros II",
+          "C": "Yohannes IV",
+          "D": "Haïlé Sélassié Ier"
+        },
+        "explanation": "Bon repons lan se Haïlé Sélassié Ier."
+      },
+      "de": {
+        "question": "Haile Selassie verurteilte 1936 vor dem Völkerbund den italienischen Einmarsch in Äthiopien.",
+        "options": {
+          "A": "Ménélik II",
+          "B": "Tewodros II",
+          "C": "Yohannes IV",
+          "D": "Haïlé Sélassié Ier"
+        },
+        "explanation": "Die richtige Antwort ist Haïlé Sélassié Ier."
+      },
+      "ar": {
+        "question": "خاطب هيلا سيلاسي عصبة الأمم عام 1936 لإدانة الغزو الإيطالي لإثيوبيا.",
+        "options": {
+          "A": "Ménélik II",
+          "B": "Tewodros II",
+          "C": "Yohannes IV",
+          "D": "Haïlé Sélassié Ier"
+        },
+        "explanation": "الإجابة الصحيحة هي Haïlé Sélassié Ier."
+      },
+      "zh-CN": {
+        "question": "海尔·塞拉西一世于1936年在国际联盟发表演讲，谴责意大利入侵埃塞俄比亚。",
+        "options": {
+          "A": "Ménélik II",
+          "B": "Tewodros II",
+          "C": "Yohannes IV",
+          "D": "Haïlé Sélassié Ier"
+        },
+        "explanation": "正确答案是Haïlé Sélassié Ier。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-015",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20of%20Bulgaria%20%28ca.%201917%29.jpg",
+    "imageAlt": "Photographie de Ferdinand Ier de Bulgarie",
+    "translations": {
+      "fr": {
+        "question": "Quel souverain bulgare proclama l’indépendance complète de la Bulgarie en 1908 et prit le titre de tsar ?",
+        "options": {
+          "A": "Siméon II",
+          "B": "Alexandre Ier",
+          "C": "Ferdinand Ier",
+          "D": "Boris III"
+        },
+        "explanation": "La bonne réponse est Ferdinand Ier."
+      },
+      "en": {
+        "question": "Ferdinand I declared Bulgaria’s full independence in 1908 and adopted the title of Tsar.",
+        "options": {
+          "A": "Siméon II",
+          "B": "Alexandre Ier",
+          "C": "Ferdinand Ier",
+          "D": "Boris III"
+        },
+        "explanation": "The correct answer is Ferdinand Ier."
+      },
+      "es": {
+        "question": "Fernando I proclamó la independencia plena de Bulgaria en 1908 y adoptó el título de zar.",
+        "options": {
+          "A": "Siméon II",
+          "B": "Alexandre Ier",
+          "C": "Ferdinand Ier",
+          "D": "Boris III"
+        },
+        "explanation": "La respuesta correcta es Ferdinand Ier."
+      },
+      "pt": {
+        "question": "Fernando I proclamou a independência plena da Bulgária em 1908 e adotou o título de czar.",
+        "options": {
+          "A": "Siméon II",
+          "B": "Alexandre Ier",
+          "C": "Ferdinand Ier",
+          "D": "Boris III"
+        },
+        "explanation": "A resposta correta é Ferdinand Ier."
+      },
+      "ht": {
+        "question": "Ferdinand I te pwoklame endepandans total Bilgari an 1908 epi li te pran tit tsar.",
+        "options": {
+          "A": "Siméon II",
+          "B": "Alexandre Ier",
+          "C": "Ferdinand Ier",
+          "D": "Boris III"
+        },
+        "explanation": "Bon repons lan se Ferdinand Ier."
+      },
+      "de": {
+        "question": "Ferdinand I. erklärte 1908 die vollständige Unabhängigkeit Bulgariens und nahm den Zarentitel an.",
+        "options": {
+          "A": "Siméon II",
+          "B": "Alexandre Ier",
+          "C": "Ferdinand Ier",
+          "D": "Boris III"
+        },
+        "explanation": "Die richtige Antwort ist Ferdinand Ier."
+      },
+      "ar": {
+        "question": "أعلن فرديناند الأول استقلال بلغاريا الكامل عام 1908 واتخذ لقب القيصر.",
+        "options": {
+          "A": "Siméon II",
+          "B": "Alexandre Ier",
+          "C": "Ferdinand Ier",
+          "D": "Boris III"
+        },
+        "explanation": "الإجابة الصحيحة هي Ferdinand Ier."
+      },
+      "zh-CN": {
+        "question": "斐迪南一世于1908年宣布保加利亚完全独立，并采用沙皇称号。",
+        "options": {
+          "A": "Siméon II",
+          "B": "Alexandre Ier",
+          "C": "Ferdinand Ier",
+          "D": "Boris III"
+        },
+        "explanation": "正确答案是Ferdinand Ier。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-016",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Oscar%20II%20of%20Sweden.jpg",
+    "imageAlt": "Photographie de Oscar II de Suède et de Norvège",
+    "translations": {
+      "fr": {
+        "question": "Quel roi fut le dernier souverain commun de Suède et de Norvège avant la dissolution de leur union en 1905 ?",
+        "options": {
+          "A": "Christian IX",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Gustave V"
+        },
+        "explanation": "La bonne réponse est Oscar II."
+      },
+      "en": {
+        "question": "Oscar II was the last monarch of the union between Sweden and Norway, which ended in 1905.",
+        "options": {
+          "A": "Christian IX",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Gustave V"
+        },
+        "explanation": "The correct answer is Oscar II."
+      },
+      "es": {
+        "question": "Óscar II fue el último monarca de la unión entre Suecia y Noruega, disuelta en 1905.",
+        "options": {
+          "A": "Christian IX",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Gustave V"
+        },
+        "explanation": "La respuesta correcta es Oscar II."
+      },
+      "pt": {
+        "question": "Oscar II foi o último monarca da união entre Suécia e Noruega, dissolvida em 1905.",
+        "options": {
+          "A": "Christian IX",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Gustave V"
+        },
+        "explanation": "A resposta correta é Oscar II."
+      },
+      "ht": {
+        "question": "Oscar II te dènye monak inyon Syèd ak Nòvèj la, ki te fini an 1905.",
+        "options": {
+          "A": "Christian IX",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Gustave V"
+        },
+        "explanation": "Bon repons lan se Oscar II."
+      },
+      "de": {
+        "question": "Oskar II. war der letzte Monarch der Union zwischen Schweden und Norwegen, die 1905 endete.",
+        "options": {
+          "A": "Christian IX",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Gustave V"
+        },
+        "explanation": "Die richtige Antwort ist Oscar II."
+      },
+      "ar": {
+        "question": "كان أوسكار الثاني آخر ملك للاتحاد بين السويد والنرويج قبل حله عام 1905.",
+        "options": {
+          "A": "Christian IX",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Gustave V"
+        },
+        "explanation": "الإجابة الصحيحة هي Oscar II."
+      },
+      "zh-CN": {
+        "question": "奥斯卡二世是瑞典与挪威联盟于1905年解体前的最后一位共同君主。",
+        "options": {
+          "A": "Christian IX",
+          "B": "Oscar II",
+          "C": "Charles XV",
+          "D": "Gustave V"
+        },
+        "explanation": "正确答案是Oscar II。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-017",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/S.M.%20Re%20Umberto%20I%20in%20Val%20di%20Gesso.png",
+    "imageAlt": "Photographie de Umberto Ier d’Italie",
+    "translations": {
+      "fr": {
+        "question": "Quel roi d’Italie fut assassiné en 1900 à Monza ?",
+        "options": {
+          "A": "Umberto Ier",
+          "B": "Victor-Emmanuel II",
+          "C": "Victor-Emmanuel III",
+          "D": "Umberto II"
+        },
+        "explanation": "La bonne réponse est Umberto Ier."
+      },
+      "en": {
+        "question": "Umberto I was assassinated in Monza in July 1900.",
+        "options": {
+          "A": "Umberto Ier",
+          "B": "Victor-Emmanuel II",
+          "C": "Victor-Emmanuel III",
+          "D": "Umberto II"
+        },
+        "explanation": "The correct answer is Umberto Ier."
+      },
+      "es": {
+        "question": "Humberto I fue asesinado en Monza en julio de 1900.",
+        "options": {
+          "A": "Umberto Ier",
+          "B": "Victor-Emmanuel II",
+          "C": "Victor-Emmanuel III",
+          "D": "Umberto II"
+        },
+        "explanation": "La respuesta correcta es Umberto Ier."
+      },
+      "pt": {
+        "question": "Umberto I foi assassinado em Monza em julho de 1900.",
+        "options": {
+          "A": "Umberto Ier",
+          "B": "Victor-Emmanuel II",
+          "C": "Victor-Emmanuel III",
+          "D": "Umberto II"
+        },
+        "explanation": "A resposta correta é Umberto Ier."
+      },
+      "ht": {
+        "question": "Yo te asasinen Umberto I nan Monza an jiyè 1900.",
+        "options": {
+          "A": "Umberto Ier",
+          "B": "Victor-Emmanuel II",
+          "C": "Victor-Emmanuel III",
+          "D": "Umberto II"
+        },
+        "explanation": "Bon repons lan se Umberto Ier."
+      },
+      "de": {
+        "question": "Umberto I. wurde im Juli 1900 in Monza ermordet.",
+        "options": {
+          "A": "Umberto Ier",
+          "B": "Victor-Emmanuel II",
+          "C": "Victor-Emmanuel III",
+          "D": "Umberto II"
+        },
+        "explanation": "Die richtige Antwort ist Umberto Ier."
+      },
+      "ar": {
+        "question": "اغتيل أومبرتو الأول في مونزا في يوليو 1900.",
+        "options": {
+          "A": "Umberto Ier",
+          "B": "Victor-Emmanuel II",
+          "C": "Victor-Emmanuel III",
+          "D": "Umberto II"
+        },
+        "explanation": "الإجابة الصحيحة هي Umberto Ier."
+      },
+      "zh-CN": {
+        "question": "翁贝托一世于1900年7月在蒙扎遇刺身亡。",
+        "options": {
+          "A": "Umberto Ier",
+          "B": "Victor-Emmanuel II",
+          "C": "Victor-Emmanuel III",
+          "D": "Umberto II"
+        },
+        "explanation": "正确答案是Umberto Ier。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-018",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Umbertoii.jpg",
+    "imageAlt": "Photographie de Umberto II d’Italie",
+    "translations": {
+      "fr": {
+        "question": "Quel roi fut le dernier roi d’Italie, pendant quelques semaines en 1946 ?",
+        "options": {
+          "A": "Victor-Emmanuel III",
+          "B": "Umberto Ier",
+          "C": "Charles-Albert",
+          "D": "Umberto II"
+        },
+        "explanation": "La bonne réponse est Umberto II."
+      },
+      "en": {
+        "question": "Umberto II was Italy’s last king before the republic was proclaimed in June 1946.",
+        "options": {
+          "A": "Victor-Emmanuel III",
+          "B": "Umberto Ier",
+          "C": "Charles-Albert",
+          "D": "Umberto II"
+        },
+        "explanation": "The correct answer is Umberto II."
+      },
+      "es": {
+        "question": "Umberto II fue el último rey de Italia antes de proclamarse la república en junio de 1946.",
+        "options": {
+          "A": "Victor-Emmanuel III",
+          "B": "Umberto Ier",
+          "C": "Charles-Albert",
+          "D": "Umberto II"
+        },
+        "explanation": "La respuesta correcta es Umberto II."
+      },
+      "pt": {
+        "question": "Umberto II foi o último rei da Itália antes da proclamação da república em junho de 1946.",
+        "options": {
+          "A": "Victor-Emmanuel III",
+          "B": "Umberto Ier",
+          "C": "Charles-Albert",
+          "D": "Umberto II"
+        },
+        "explanation": "A resposta correta é Umberto II."
+      },
+      "ht": {
+        "question": "Umberto II te dènye wa Itali anvan yo te pwoklame repiblik la an jen 1946.",
+        "options": {
+          "A": "Victor-Emmanuel III",
+          "B": "Umberto Ier",
+          "C": "Charles-Albert",
+          "D": "Umberto II"
+        },
+        "explanation": "Bon repons lan se Umberto II."
+      },
+      "de": {
+        "question": "Umberto II. war Italiens letzter König, bevor im Juni 1946 die Republik ausgerufen wurde.",
+        "options": {
+          "A": "Victor-Emmanuel III",
+          "B": "Umberto Ier",
+          "C": "Charles-Albert",
+          "D": "Umberto II"
+        },
+        "explanation": "Die richtige Antwort ist Umberto II."
+      },
+      "ar": {
+        "question": "كان أومبرتو الثاني آخر ملوك إيطاليا قبل إعلان الجمهورية في يونيو 1946.",
+        "options": {
+          "A": "Victor-Emmanuel III",
+          "B": "Umberto Ier",
+          "C": "Charles-Albert",
+          "D": "Umberto II"
+        },
+        "explanation": "الإجابة الصحيحة هي Umberto II."
+      },
+      "zh-CN": {
+        "question": "翁贝托二世是意大利最后一位国王，意大利于1946年6月宣布成立共和国。",
+        "options": {
+          "A": "Victor-Emmanuel III",
+          "B": "Umberto Ier",
+          "C": "Charles-Albert",
+          "D": "Umberto II"
+        },
+        "explanation": "正确答案是Umberto II。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-019",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20XV%201865%20fotograferad%20av%20Mathias%20Hansen.jpg",
+    "imageAlt": "Photographie de Charles XV de Suède",
+    "translations": {
+      "fr": {
+        "question": "Quel roi de Suède et de Norvège régna de 1859 à 1872 et fut connu comme Charles XV ?",
+        "options": {
+          "A": "Gustave V",
+          "B": "Charles XIV Jean",
+          "C": "Charles XV",
+          "D": "Oscar II"
+        },
+        "explanation": "La bonne réponse est Charles XV."
+      },
+      "en": {
+        "question": "Charles XV ruled Sweden and Norway from 1859 until his death in 1872.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Charles XIV Jean",
+          "C": "Charles XV",
+          "D": "Oscar II"
+        },
+        "explanation": "The correct answer is Charles XV."
+      },
+      "es": {
+        "question": "Carlos XV reinó en Suecia y Noruega desde 1859 hasta su muerte en 1872.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Charles XIV Jean",
+          "C": "Charles XV",
+          "D": "Oscar II"
+        },
+        "explanation": "La respuesta correcta es Charles XV."
+      },
+      "pt": {
+        "question": "Carlos XV reinou na Suécia e na Noruega de 1859 até sua morte em 1872.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Charles XIV Jean",
+          "C": "Charles XV",
+          "D": "Oscar II"
+        },
+        "explanation": "A resposta correta é Charles XV."
+      },
+      "ht": {
+        "question": "Charles XV te gouvènen Syèd ak Nòvèj depi 1859 jouk li mouri an 1872.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Charles XIV Jean",
+          "C": "Charles XV",
+          "D": "Oscar II"
+        },
+        "explanation": "Bon repons lan se Charles XV."
+      },
+      "de": {
+        "question": "Karl XV. regierte von 1859 bis zu seinem Tod 1872 über Schweden und Norwegen.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Charles XIV Jean",
+          "C": "Charles XV",
+          "D": "Oscar II"
+        },
+        "explanation": "Die richtige Antwort ist Charles XV."
+      },
+      "ar": {
+        "question": "حكم كارل الخامس عشر السويد والنرويج من عام 1859 حتى وفاته عام 1872.",
+        "options": {
+          "A": "Gustave V",
+          "B": "Charles XIV Jean",
+          "C": "Charles XV",
+          "D": "Oscar II"
+        },
+        "explanation": "الإجابة الصحيحة هي Charles XV."
+      },
+      "zh-CN": {
+        "question": "卡尔十五世从1859年统治瑞典和挪威，直至1872年去世。",
+        "options": {
+          "A": "Gustave V",
+          "B": "Charles XIV Jean",
+          "C": "Charles XV",
+          "D": "Oscar II"
+        },
+        "explanation": "正确答案是Charles XV。"
+      }
+    }
+  },
+  {
+    "id": "PEO-002-020",
+    "categoryId": "people",
+    "seriesId": "PEO-002",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaiser%20Wilhelm%20II%20and%20King%20Edward%20VII%20in%20Berlin%201909.jpeg",
+    "imageAlt": "Photographie de Guillaume II d’Allemagne",
+    "translations": {
+      "fr": {
+        "question": "Quel empereur allemand abdiqua à la fin de la Première Guerre mondiale en 1918 ?",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Guillaume Ier",
+          "D": "Frédéric III"
+        },
+        "explanation": "La bonne réponse est Guillaume II."
+      },
+      "en": {
+        "question": "Wilhelm II abdicated in November 1918, marking the end of the German monarchy.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Guillaume Ier",
+          "D": "Frédéric III"
+        },
+        "explanation": "The correct answer is Guillaume II."
+      },
+      "es": {
+        "question": "Guillermo II abdicó en noviembre de 1918, al final de la monarquía alemana.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Guillaume Ier",
+          "D": "Frédéric III"
+        },
+        "explanation": "La respuesta correcta es Guillaume II."
+      },
+      "pt": {
+        "question": "Guilherme II abdicou em novembro de 1918, marcando o fim da monarquia alemã.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Guillaume Ier",
+          "D": "Frédéric III"
+        },
+        "explanation": "A resposta correta é Guillaume II."
+      },
+      "ht": {
+        "question": "Wilhelm II te abdike nan novanm 1918, sa ki te make fen monachi Alman an.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Guillaume Ier",
+          "D": "Frédéric III"
+        },
+        "explanation": "Bon repons lan se Guillaume II."
+      },
+      "de": {
+        "question": "Wilhelm II. dankte im November 1918 ab; damit endete die deutsche Monarchie.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Guillaume Ier",
+          "D": "Frédéric III"
+        },
+        "explanation": "Die richtige Antwort ist Guillaume II."
+      },
+      "ar": {
+        "question": "تنازل فيلهلم الثاني عن العرش في نوفمبر 1918، مما أنهى الملكية الألمانية.",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Guillaume Ier",
+          "D": "Frédéric III"
+        },
+        "explanation": "الإجابة الصحيحة هي Guillaume II."
+      },
+      "zh-CN": {
+        "question": "威廉二世于1918年11月退位，德国君主制随之结束。",
+        "options": {
+          "A": "François-Joseph Ier",
+          "B": "Guillaume II",
+          "C": "Guillaume Ier",
+          "D": "Frédéric III"
+        },
+        "explanation": "正确答案是Guillaume II。"
+      }
+    }
+  }
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-005-001",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Napol%C3%A9on_Bonaparte_par_Paul_Delaroche.jpg",
+    "imageAlt": "Portrait de Napoléon Bonaparte",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Napoléon Bonaparte",
+          "B": "Jules César",
+          "C": "Alexandre le Grand",
+          "D": "Gengis Khan"
+        },
+        "explanation": "Napoléon Bonaparte fut un général français devenu empereur des Français."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Napoleon Bonaparte",
+          "B": "Julius Caesar",
+          "C": "Alexander the Great",
+          "D": "Genghis Khan"
+        },
+        "explanation": "Napoleon Bonaparte was a French general who became Emperor of the French."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Napoleón Bonaparte",
+          "B": "Julio César",
+          "C": "Alejandro Magno",
+          "D": "Gengis Kan"
+        },
+        "explanation": "Napoleón Bonaparte fue un general francés que llegó a ser emperador de los franceses."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Napoleão Bonaparte",
+          "B": "Júlio César",
+          "C": "Alexandre, o Grande",
+          "D": "Gengis Khan"
+        },
+        "explanation": "Napoleão Bonaparte foi um general francês que se tornou imperador dos franceses."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Napoleon Bonaparte",
+          "B": "Jil Seza",
+          "C": "Aleksann Legran",
+          "D": "Gengis Khan"
+        },
+        "explanation": "Napoleon Bonaparte te yon jeneral franse ki te vin anperè franse yo."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Napoleon Bonaparte",
+          "B": "Julius Caesar",
+          "C": "Alexander der Große",
+          "D": "Dschingis Khan"
+        },
+        "explanation": "Napoleon Bonaparte war ein französischer General und später Kaiser der Franzosen."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "نابليون بونابرت",
+          "B": "يوليوس قيصر",
+          "C": "الإسكندر الأكبر",
+          "D": "جنكيز خان"
+        },
+        "explanation": "كان نابليون بونابرت جنرالًا فرنسيًا أصبح إمبراطورًا للفرنسيين."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "拿破仑·波拿巴",
+          "B": "尤利乌斯·恺撒",
+          "C": "亚历山大大帝",
+          "D": "成吉思汗"
+        },
+        "explanation": "拿破仑·波拿巴是一位法国将军，后来成为法兰西皇帝。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-002",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Julius_Caesar.jpg",
+    "imageAlt": "Buste de Jules César",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Auguste",
+          "B": "Jules César",
+          "C": "Néron",
+          "D": "Marc Antoine"
+        },
+        "explanation": "Jules César fut un général et dirigeant romain qui joua un rôle majeur dans la fin de la République romaine."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Augustus",
+          "B": "Julius Caesar",
+          "C": "Nero",
+          "D": "Mark Antony"
+        },
+        "explanation": "Julius Caesar was a Roman general and leader who played a major role in the end of the Roman Republic."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Augusto",
+          "B": "Julio César",
+          "C": "Nerón",
+          "D": "Marco Antonio"
+        },
+        "explanation": "Julio César fue un general y dirigente romano que tuvo un papel importante en el final de la República romana."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Augusto",
+          "B": "Júlio César",
+          "C": "Nero",
+          "D": "Marco Antônio"
+        },
+        "explanation": "Júlio César foi um general e líder romano que teve um papel importante no fim da República Romana."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Ogist",
+          "B": "Jil Seza",
+          "C": "Neron",
+          "D": "Mak Antwàn"
+        },
+        "explanation": "Jil Seza te yon jeneral ak dirijan women ki te jwe yon gwo wòl nan fen Repiblik Women an."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Augustus",
+          "B": "Julius Caesar",
+          "C": "Nero",
+          "D": "Marcus Antonius"
+        },
+        "explanation": "Julius Caesar war ein römischer Feldherr und Politiker, der das Ende der römischen Republik maßgeblich beeinflusste."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "أغسطس",
+          "B": "يوليوس قيصر",
+          "C": "نيرون",
+          "D": "مارك أنطونيو"
+        },
+        "explanation": "كان يوليوس قيصر قائدًا رومانيًا لعب دورًا مهمًا في نهاية الجمهورية الرومانية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "奥古斯都",
+          "B": "尤利乌斯·恺撒",
+          "C": "尼禄",
+          "D": "马克·安东尼"
+        },
+        "explanation": "尤利乌斯·恺撒是罗马将领和政治人物，对罗马共和国的终结产生了重要影响。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-003",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Alexander_the_Great.jpg",
+    "imageAlt": "Buste d'Alexandre le Grand",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Philippe II",
+          "B": "Périclès",
+          "C": "Alexandre le Grand",
+          "D": "Léonidas"
+        },
+        "explanation": "Alexandre le Grand fut roi de Macédoine et dirigea une vaste campagne de conquêtes au IVe siècle avant notre ère."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Philip II",
+          "B": "Pericles",
+          "C": "Alexander the Great",
+          "D": "Leonidas"
+        },
+        "explanation": "Alexander the Great was king of Macedon and led a vast campaign of conquests in the fourth century BCE."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Filipo II",
+          "B": "Pericles",
+          "C": "Alejandro Magno",
+          "D": "Leónidas"
+        },
+        "explanation": "Alejandro Magno fue rey de Macedonia y dirigió numerosas conquistas en el siglo IV a. C."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Filipe II",
+          "B": "Péricles",
+          "C": "Alexandre, o Grande",
+          "D": "Leônidas"
+        },
+        "explanation": "Alexandre, o Grande, foi rei da Macedônia e liderou grandes conquistas no século IV a.C."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Filip II",
+          "B": "Perik",
+          "C": "Aleksann Legran",
+          "D": "Leonidas"
+        },
+        "explanation": "Aleksann Legran te wa Masedwàn epi li te dirije anpil konkèt nan katriyèm syèk anvan epòk nou an."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Philipp II.",
+          "B": "Perikles",
+          "C": "Alexander der Große",
+          "D": "Leonidas"
+        },
+        "explanation": "Alexander der Große war König von Makedonien und führte im vierten Jahrhundert v. Chr. zahlreiche Eroberungen an."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "فيليب الثاني",
+          "B": "بريكليس",
+          "C": "الإسكندر الأكبر",
+          "D": "ليونيداس"
+        },
+        "explanation": "كان الإسكندر الأكبر ملك مقدونيا وقاد حملات توسع واسعة في القرن الرابع قبل الميلاد."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "腓力二世",
+          "B": "伯里克利",
+          "C": "亚历山大大帝",
+          "D": "列奥尼达"
+        },
+        "explanation": "亚历山大大帝是马其顿国王，在公元前四世纪领导了大规模的征服行动。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-004",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Genghis_Khan.jpg",
+    "imageAlt": "Portrait historique de Gengis Khan",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Kubilai Khan",
+          "B": "Tamerlan",
+          "C": "Attila",
+          "D": "Gengis Khan"
+        },
+        "explanation": "Gengis Khan unifia plusieurs tribus mongoles et fonda l'Empire mongol au début du XIIIe siècle."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Kublai Khan",
+          "B": "Tamerlane",
+          "C": "Attila",
+          "D": "Genghis Khan"
+        },
+        "explanation": "Genghis Khan united several Mongol tribes and founded the Mongol Empire in the early thirteenth century."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Kublai Kan",
+          "B": "Tamerlán",
+          "C": "Atila",
+          "D": "Gengis Kan"
+        },
+        "explanation": "Gengis Kan unificó varias tribus mongolas y fundó el Imperio mongol a comienzos del siglo XIII."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Kublai Khan",
+          "B": "Tamerlão",
+          "C": "Átila",
+          "D": "Gengis Khan"
+        },
+        "explanation": "Gengis Khan unificou várias tribos mongóis e fundou o Império Mongol no início do século XIII."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Koubilaï Khan",
+          "B": "Tamerlan",
+          "C": "Attila",
+          "D": "Gengis Khan"
+        },
+        "explanation": "Gengis Khan te ini plizyè tribi mongòl epi li te fonde Anpi Mongòl la nan kòmansman 13yèm syèk la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Kublai Khan",
+          "B": "Tamerlan",
+          "C": "Attila",
+          "D": "Dschingis Khan"
+        },
+        "explanation": "Dschingis Khan vereinte mehrere mongolische Stämme und gründete Anfang des 13. Jahrhunderts das Mongolische Reich."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "قوبلاي خان",
+          "B": "تيمورلنك",
+          "C": "أتيلا",
+          "D": "جنكيز خان"
+        },
+        "explanation": "وحّد جنكيز خان عددًا من القبائل المغولية وأسّس الإمبراطورية المغولية في أوائل القرن الثالث عشر."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "忽必烈",
+          "B": "帖木儿",
+          "C": "阿提拉",
+          "D": "成吉思汗"
+        },
+        "explanation": "成吉思汗统一了多个蒙古部落，并于十三世纪初建立蒙古帝国。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-005",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Horatio_Nelson.webp",
+    "imageAlt": "Portrait de l'amiral Horatio Nelson",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Francis Drake",
+          "C": "James Cook",
+          "D": "Walter Raleigh"
+        },
+        "explanation": "Horatio Nelson fut un amiral britannique connu pour son rôle dans les guerres napoléoniennes, notamment à Trafalgar."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Francis Drake",
+          "C": "James Cook",
+          "D": "Walter Raleigh"
+        },
+        "explanation": "Horatio Nelson was a British admiral known for his role in the Napoleonic Wars, especially at Trafalgar."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Francis Drake",
+          "C": "James Cook",
+          "D": "Walter Raleigh"
+        },
+        "explanation": "Horatio Nelson fue un almirante británico conocido por su papel en las guerras napoleónicas, especialmente en Trafalgar."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Francis Drake",
+          "C": "James Cook",
+          "D": "Walter Raleigh"
+        },
+        "explanation": "Horatio Nelson foi um almirante britânico conhecido por sua participação nas guerras napoleônicas, especialmente em Trafalgar."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Francis Drake",
+          "C": "James Cook",
+          "D": "Walter Raleigh"
+        },
+        "explanation": "Horatio Nelson te yon admiral britanik ki te jwe yon wòl enpòtan nan lagè Napoleyon yo, sitou nan Trafalgar."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Francis Drake",
+          "C": "James Cook",
+          "D": "Walter Raleigh"
+        },
+        "explanation": "Horatio Nelson war ein britischer Admiral, der in den Napoleonischen Kriegen besonders bei Trafalgar bekannt wurde."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "هوراشيو نيلسون",
+          "B": "فرانسيس دريك",
+          "C": "جيمس كوك",
+          "D": "والتر رالي"
+        },
+        "explanation": "كان هوراشيو نيلسون أميرالًا بريطانيًا اشتهر بدوره في الحروب النابليونية، وخاصة في معركة طرف الغار."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "霍雷肖·纳尔逊",
+          "B": "弗朗西斯·德雷克",
+          "C": "詹姆斯·库克",
+          "D": "沃尔特·雷利"
+        },
+        "explanation": "霍雷肖·纳尔逊是英国海军将领，因在拿破仑战争中的表现，尤其是特拉法加海战而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-006",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Arthur_Wellesley,_Duke_of_Wellington_(4673879).jpg",
+    "imageAlt": "Portrait d'Arthur Wellesley, duc de Wellington",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Arthur Wellesley",
+          "C": "Napoléon Bonaparte",
+          "D": "Robert Clive"
+        },
+        "explanation": "Arthur Wellesley, duc de Wellington, fut un général britannique associé à la défaite de Napoléon à Waterloo."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Arthur Wellesley",
+          "C": "Napoleon Bonaparte",
+          "D": "Robert Clive"
+        },
+        "explanation": "Arthur Wellesley, Duke of Wellington, was a British general associated with Napoleon's defeat at Waterloo."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Arthur Wellesley",
+          "C": "Napoleón Bonaparte",
+          "D": "Robert Clive"
+        },
+        "explanation": "Arthur Wellesley, duque de Wellington, fue un general británico asociado con la derrota de Napoleón en Waterloo."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Arthur Wellesley",
+          "C": "Napoleão Bonaparte",
+          "D": "Robert Clive"
+        },
+        "explanation": "Arthur Wellesley, duque de Wellington, foi um general britânico associado à derrota de Napoleão em Waterloo."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Arthur Wellesley",
+          "C": "Napoleon Bonaparte",
+          "D": "Robert Clive"
+        },
+        "explanation": "Arthur Wellesley, Duke Wellington, te yon jeneral britanik ki asosye ak defèt Napoleon nan Waterloo."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Horatio Nelson",
+          "B": "Arthur Wellesley",
+          "C": "Napoleon Bonaparte",
+          "D": "Robert Clive"
+        },
+        "explanation": "Arthur Wellesley, Herzog von Wellington, war ein britischer General, der mit Napoleons Niederlage bei Waterloo verbunden ist."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "هوراشيو نيلسون",
+          "B": "آرثر ويليسلي",
+          "C": "نابليون بونابرت",
+          "D": "روبرت كلايف"
+        },
+        "explanation": "كان آرثر ويليسلي، دوق ويلينغتون، جنرالًا بريطانيًا ارتبط بهزيمة نابليون في واترلو."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "霍雷肖·纳尔逊",
+          "B": "阿瑟·韦尔斯利",
+          "C": "拿破仑·波拿巴",
+          "D": "罗伯特·克莱武"
+        },
+        "explanation": "惠灵顿公爵阿瑟·韦尔斯利是英国将领，与拿破仑在滑铁卢的失败有关。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-007",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulysses_grant_001.jpg",
+    "imageAlt": "Portrait du général Ulysses S. Grant",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Robert E. Lee",
+          "B": "William Sherman",
+          "C": "Ulysses S. Grant",
+          "D": "Stonewall Jackson"
+        },
+        "explanation": "Ulysses S. Grant fut un général de l'Union pendant la guerre de Sécession américaine, puis président des États-Unis."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Robert E. Lee",
+          "B": "William Sherman",
+          "C": "Ulysses S. Grant",
+          "D": "Stonewall Jackson"
+        },
+        "explanation": "Ulysses S. Grant was a Union general during the American Civil War and later became president of the United States."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Robert E. Lee",
+          "B": "William Sherman",
+          "C": "Ulysses S. Grant",
+          "D": "Stonewall Jackson"
+        },
+        "explanation": "Ulysses S. Grant fue un general de la Unión durante la Guerra Civil estadounidense y después presidente de Estados Unidos."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Robert E. Lee",
+          "B": "William Sherman",
+          "C": "Ulysses S. Grant",
+          "D": "Stonewall Jackson"
+        },
+        "explanation": "Ulysses S. Grant foi um general da União durante a Guerra Civil Americana e mais tarde presidente dos Estados Unidos."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Robert E. Lee",
+          "B": "William Sherman",
+          "C": "Ulysses S. Grant",
+          "D": "Stonewall Jackson"
+        },
+        "explanation": "Ulysses S. Grant te yon jeneral Inyon an pandan Gè Sivil Ameriken an, epi pita li te vin prezidan Etazini."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Robert E. Lee",
+          "B": "William Sherman",
+          "C": "Ulysses S. Grant",
+          "D": "Stonewall Jackson"
+        },
+        "explanation": "Ulysses S. Grant war ein General der Union im Amerikanischen Bürgerkrieg und wurde später Präsident der Vereinigten Staaten."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "روبرت إي لي",
+          "B": "ويليام شيرمان",
+          "C": "يوليسيس إس. غرانت",
+          "D": "ستونوول جاكسون"
+        },
+        "explanation": "كان يوليسيس إس. غرانت جنرالًا في جيش الاتحاد خلال الحرب الأهلية الأمريكية، ثم أصبح رئيسًا للولايات المتحدة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "罗伯特·李",
+          "B": "威廉·谢尔曼",
+          "C": "尤利西斯·S·格兰特",
+          "D": "斯通沃尔·杰克逊"
+        },
+        "explanation": "尤利西斯·S·格兰特是美国南北战争期间的联邦军将领，后来成为美国总统。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-008",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Patton.jpg",
+    "imageAlt": "Portrait du général George S. Patton",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Dwight Eisenhower",
+          "B": "Douglas MacArthur",
+          "C": "Omar Bradley",
+          "D": "George S. Patton"
+        },
+        "explanation": "George S. Patton fut un général américain de la Seconde Guerre mondiale, connu pour son commandement en Europe."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Dwight Eisenhower",
+          "B": "Douglas MacArthur",
+          "C": "Omar Bradley",
+          "D": "George S. Patton"
+        },
+        "explanation": "George S. Patton was an American general in World War II, known for his command in Europe."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Dwight Eisenhower",
+          "B": "Douglas MacArthur",
+          "C": "Omar Bradley",
+          "D": "George S. Patton"
+        },
+        "explanation": "George S. Patton fue un general estadounidense de la Segunda Guerra Mundial, conocido por su mando en Europa."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Dwight Eisenhower",
+          "B": "Douglas MacArthur",
+          "C": "Omar Bradley",
+          "D": "George S. Patton"
+        },
+        "explanation": "George S. Patton foi um general americano da Segunda Guerra Mundial, conhecido por seu comando na Europa."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Dwight Eisenhower",
+          "B": "Douglas MacArthur",
+          "C": "Omar Bradley",
+          "D": "George S. Patton"
+        },
+        "explanation": "George S. Patton te yon jeneral ameriken pandan Dezyèm Gè Mondyal la, li te konnen pou kòmandman li ann Ewòp."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Dwight Eisenhower",
+          "B": "Douglas MacArthur",
+          "C": "Omar Bradley",
+          "D": "George S. Patton"
+        },
+        "explanation": "George S. Patton war ein amerikanischer General im Zweiten Weltkrieg, bekannt für sein Kommando in Europa."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "دوايت أيزنهاور",
+          "B": "دوغلاس ماك آرثر",
+          "C": "عمر برادلي",
+          "D": "جورج باتون"
+        },
+        "explanation": "كان جورج باتون جنرالًا أمريكيًا في الحرب العالمية الثانية، واشتهر بقيادته في أوروبا."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "德怀特·艾森豪威尔",
+          "B": "道格拉斯·麦克阿瑟",
+          "C": "奥马尔·布拉德利",
+          "D": "乔治·巴顿"
+        },
+        "explanation": "乔治·巴顿是第二次世界大战期间的美国将领，以其在欧洲的指挥工作而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-009",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dwight_D._Eisenhower,_official_Presidential_portrait.jpg",
+    "imageAlt": "Portrait officiel de Dwight D. Eisenhower",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Dwight D. Eisenhower",
+          "B": "Harry Truman",
+          "C": "John Kennedy",
+          "D": "Lyndon Johnson"
+        },
+        "explanation": "Dwight D. Eisenhower fut le commandant suprême des forces alliées en Europe pendant la Seconde Guerre mondiale, puis président des États-Unis."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Dwight D. Eisenhower",
+          "B": "Harry Truman",
+          "C": "John Kennedy",
+          "D": "Lyndon Johnson"
+        },
+        "explanation": "Dwight D. Eisenhower was Supreme Commander of Allied forces in Europe during World War II and later president of the United States."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Dwight D. Eisenhower",
+          "B": "Harry Truman",
+          "C": "John Kennedy",
+          "D": "Lyndon Johnson"
+        },
+        "explanation": "Dwight D. Eisenhower fue comandante supremo de las fuerzas aliadas en Europa durante la Segunda Guerra Mundial y después presidente de Estados Unidos."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Dwight D. Eisenhower",
+          "B": "Harry Truman",
+          "C": "John Kennedy",
+          "D": "Lyndon Johnson"
+        },
+        "explanation": "Dwight D. Eisenhower foi comandante supremo das forças aliadas na Europa durante a Segunda Guerra Mundial e depois presidente dos Estados Unidos."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Dwight D. Eisenhower",
+          "B": "Harry Truman",
+          "C": "John Kennedy",
+          "D": "Lyndon Johnson"
+        },
+        "explanation": "Dwight D. Eisenhower te kòmandan siprèm fòs alye yo ann Ewòp pandan Dezyèm Gè Mondyal la, epi pita li te vin prezidan Etazini."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Dwight D. Eisenhower",
+          "B": "Harry Truman",
+          "C": "John Kennedy",
+          "D": "Lyndon Johnson"
+        },
+        "explanation": "Dwight D. Eisenhower war im Zweiten Weltkrieg Oberbefehlshaber der alliierten Streitkräfte in Europa und später Präsident der USA."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "دوايت أيزنهاور",
+          "B": "هاري ترومان",
+          "C": "جون كينيدي",
+          "D": "ليندون جونسون"
+        },
+        "explanation": "كان دوايت أيزنهاور القائد الأعلى لقوات الحلفاء في أوروبا خلال الحرب العالمية الثانية، ثم أصبح رئيسًا للولايات المتحدة."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "德怀特·D·艾森豪威尔",
+          "B": "哈里·杜鲁门",
+          "C": "约翰·肯尼迪",
+          "D": "林登·约翰逊"
+        },
+        "explanation": "德怀特·艾森豪威尔在第二次世界大战期间担任欧洲盟军最高指挥官，后来成为美国总统。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-010",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_General_Douglas_MacArthur.jpg",
+    "imageAlt": "Portrait du général Douglas MacArthur",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "George Marshall",
+          "B": "Douglas MacArthur",
+          "C": "George Patton",
+          "D": "Omar Bradley"
+        },
+        "explanation": "Douglas MacArthur fut un général américain qui occupa des fonctions de commandement importantes dans le Pacifique pendant la Seconde Guerre mondiale."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "George Marshall",
+          "B": "Douglas MacArthur",
+          "C": "George Patton",
+          "D": "Omar Bradley"
+        },
+        "explanation": "Douglas MacArthur was an American general who held important command positions in the Pacific during World War II."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "George Marshall",
+          "B": "Douglas MacArthur",
+          "C": "George Patton",
+          "D": "Omar Bradley"
+        },
+        "explanation": "Douglas MacArthur fue un general estadounidense que ocupó importantes puestos de mando en el Pacífico durante la Segunda Guerra Mundial."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "George Marshall",
+          "B": "Douglas MacArthur",
+          "C": "George Patton",
+          "D": "Omar Bradley"
+        },
+        "explanation": "Douglas MacArthur foi um general americano que ocupou importantes cargos de comando no Pacífico durante a Segunda Guerra Mundial."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "George Marshall",
+          "B": "Douglas MacArthur",
+          "C": "George Patton",
+          "D": "Omar Bradley"
+        },
+        "explanation": "Douglas MacArthur te yon jeneral ameriken ki te gen gwo responsablite kòmandman nan Pasifik la pandan Dezyèm Gè Mondyal la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "George Marshall",
+          "B": "Douglas MacArthur",
+          "C": "George Patton",
+          "D": "Omar Bradley"
+        },
+        "explanation": "Douglas MacArthur war ein amerikanischer General mit wichtigen Kommandofunktionen im Pazifik während des Zweiten Weltkriegs."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "جورج مارشال",
+          "B": "دوغلاس ماك آرثر",
+          "C": "جورج باتون",
+          "D": "عمر برادلي"
+        },
+        "explanation": "كان دوغلاس ماك آرثر جنرالًا أمريكيًا تولّى مناصب قيادية مهمة في المحيط الهادئ خلال الحرب العالمية الثانية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "乔治·马歇尔",
+          "B": "道格拉斯·麦克阿瑟",
+          "C": "乔治·巴顿",
+          "D": "奥马尔·布拉德利"
+        },
+        "explanation": "道格拉斯·麦克阿瑟是美国将领，在第二次世界大战期间担任太平洋地区的重要指挥职务。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-011",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Georgy_Zhukov.jpg",
+    "imageAlt": "Portrait du maréchal Gueorgui Joukov",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Vassili Tchouïkov",
+          "B": "Ivan Koniev",
+          "C": "Gueorgui Joukov",
+          "D": "Konstantin Rokossovski"
+        },
+        "explanation": "Gueorgui Joukov fut un maréchal soviétique qui occupa un rôle majeur dans la direction militaire de l'URSS pendant la Seconde Guerre mondiale."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Vasily Chuikov",
+          "B": "Ivan Konev",
+          "C": "Georgy Zhukov",
+          "D": "Konstantin Rokossovsky"
+        },
+        "explanation": "Georgy Zhukov was a Soviet marshal who played a major role in the USSR's military leadership during World War II."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Vasili Chuikov",
+          "B": "Iván Kónev",
+          "C": "Gueorgui Zhúkov",
+          "D": "Konstantín Rokossovski"
+        },
+        "explanation": "Gueorgui Zhúkov fue un mariscal soviético que desempeñó un papel importante en el mando militar de la URSS durante la Segunda Guerra Mundial."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Vassili Chuikov",
+          "B": "Ivan Konev",
+          "C": "Georgy Zhukov",
+          "D": "Konstantin Rokossovsky"
+        },
+        "explanation": "Georgy Zhukov foi um marechal soviético que teve um papel importante na liderança militar da URSS durante a Segunda Guerra Mundial."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Vasily Chuikov",
+          "B": "Ivan Konev",
+          "C": "Georgy Zhukov",
+          "D": "Konstantin Rokossovsky"
+        },
+        "explanation": "Georgy Zhukov te yon maréchal sovyetik ki te jwe yon gwo wòl nan direksyon militè Sovyetik la pandan Dezyèm Gè Mondyal la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Wassili Tschuikow",
+          "B": "Iwan Konew",
+          "C": "Georgi Schukow",
+          "D": "Konstantin Rokossowski"
+        },
+        "explanation": "Georgi Schukow war ein sowjetischer Marschall, der im Zweiten Weltkrieg eine bedeutende Rolle in der militärischen Führung der UdSSR spielte."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "فاسيلي تشويكوف",
+          "B": "إيفان كونيف",
+          "C": "غيورغي جوكوف",
+          "D": "كونستانتين روكوسوفسكي"
+        },
+        "explanation": "كان غيورغي جوكوف مارشالًا سوفيتيًا وأدى دورًا مهمًا في القيادة العسكرية للاتحاد السوفيتي خلال الحرب العالمية الثانية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "瓦西里·崔可夫",
+          "B": "伊万·科涅夫",
+          "C": "格奥尔吉·朱可夫",
+          "D": "康斯坦丁·罗科索夫斯基"
+        },
+        "explanation": "格奥尔吉·朱可夫是苏联元帅，在第二次世界大战期间对苏联军事指挥发挥了重要作用。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-012",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Erwin_Rommel.jpg",
+    "imageAlt": "Portrait d'Erwin Rommel",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Heinz Guderian",
+          "B": "Wilhelm Keitel",
+          "C": "Erich von Manstein",
+          "D": "Erwin Rommel"
+        },
+        "explanation": "Erwin Rommel fut un maréchal allemand de la Seconde Guerre mondiale, surnommé le Renard du désert."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Heinz Guderian",
+          "B": "Wilhelm Keitel",
+          "C": "Erich von Manstein",
+          "D": "Erwin Rommel"
+        },
+        "explanation": "Erwin Rommel was a German field marshal during World War II, nicknamed the Desert Fox."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Heinz Guderian",
+          "B": "Wilhelm Keitel",
+          "C": "Erich von Manstein",
+          "D": "Erwin Rommel"
+        },
+        "explanation": "Erwin Rommel fue un mariscal alemán durante la Segunda Guerra Mundial, apodado el Zorro del Desierto."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Heinz Guderian",
+          "B": "Wilhelm Keitel",
+          "C": "Erich von Manstein",
+          "D": "Erwin Rommel"
+        },
+        "explanation": "Erwin Rommel foi um marechal alemão durante a Segunda Guerra Mundial, conhecido como a Raposa do Deserto."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Heinz Guderian",
+          "B": "Wilhelm Keitel",
+          "C": "Erich von Manstein",
+          "D": "Erwin Rommel"
+        },
+        "explanation": "Erwin Rommel te yon maréchal alman pandan Dezyèm Gè Mondyal la, yo te rele l Renar Dezè a."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Heinz Guderian",
+          "B": "Wilhelm Keitel",
+          "C": "Erich von Manstein",
+          "D": "Erwin Rommel"
+        },
+        "explanation": "Erwin Rommel war ein deutscher Generalfeldmarschall im Zweiten Weltkrieg und wurde als Wüstenfuchs bezeichnet."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "هاينز غوديريان",
+          "B": "فيلهلم كايتل",
+          "C": "إريش فون مانشتاين",
+          "D": "إرفين رومل"
+        },
+        "explanation": "كان إرفين رومل قائدًا عسكريًا ألمانيًا خلال الحرب العالمية الثانية، وعُرف بلقب ثعلب الصحراء."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "海因茨·古德里安",
+          "B": "威廉·凯特尔",
+          "C": "埃里希·冯·曼施坦因",
+          "D": "埃尔温·隆美尔"
+        },
+        "explanation": "埃尔温·隆美尔是第二次世界大战期间的德国陆军元帅，绰号“沙漠之狐”。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-013",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mustafa_Kemal_Atat%C3%BCrk.png",
+    "imageAlt": "Portrait de Mustafa Kemal Atatürk",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Ismet İnönü",
+          "C": "Enver Pacha",
+          "D": "Mehmed V"
+        },
+        "explanation": "Mustafa Kemal Atatürk fut un chef militaire turc et le fondateur de la République de Turquie."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Ismet İnönü",
+          "C": "Enver Pasha",
+          "D": "Mehmed V"
+        },
+        "explanation": "Mustafa Kemal Atatürk was a Turkish military leader and the founder of the Republic of Turkey."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Ismet İnönü",
+          "C": "Enver Bajá",
+          "D": "Mehmed V"
+        },
+        "explanation": "Mustafa Kemal Atatürk fue un líder militar turco y fundador de la República de Turquía."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Ismet İnönü",
+          "C": "Enver Paxá",
+          "D": "Mehmed V"
+        },
+        "explanation": "Mustafa Kemal Atatürk foi um líder militar turco e fundador da República da Turquia."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Ismet İnönü",
+          "C": "Enver Pasha",
+          "D": "Mehmed V"
+        },
+        "explanation": "Mustafa Kemal Atatürk te yon lidè militè tik epi fondatè Repiblik Tiki a."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Mustafa Kemal Atatürk",
+          "B": "Ismet İnönü",
+          "C": "Enver Pascha",
+          "D": "Mehmed V."
+        },
+        "explanation": "Mustafa Kemal Atatürk war ein türkischer Militärführer und der Gründer der Republik Türkei."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "مصطفى كمال أتاتورك",
+          "B": "عصمت إينونو",
+          "C": "أنور باشا",
+          "D": "محمد الخامس"
+        },
+        "explanation": "كان مصطفى كمال أتاتورك قائدًا عسكريًا تركيًا ومؤسس الجمهورية التركية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "穆斯塔法·凯末尔·阿塔图尔克",
+          "B": "伊斯梅特·伊诺努",
+          "C": "恩维尔帕夏",
+          "D": "穆罕默德五世"
+        },
+        "explanation": "穆斯塔法·凯末尔·阿塔图尔克是土耳其军事领袖，也是土耳其共和国的缔造者。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-014",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%9D%B4%EC%88%9C%EC%8B%A0.jpg",
+    "imageAlt": "Portrait de l'amiral Yi Sun-sin",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Sejong le Grand",
+          "B": "Yi Sun-sin",
+          "C": "Gwanggaeto",
+          "D": "Kim Yu-sin"
+        },
+        "explanation": "Yi Sun-sin fut un amiral coréen de la dynastie Joseon, célèbre pour son rôle dans la défense de la Corée au XVIe siècle."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Sejong the Great",
+          "B": "Yi Sun-sin",
+          "C": "Gwanggaeto",
+          "D": "Kim Yu-sin"
+        },
+        "explanation": "Yi Sun-sin was a Korean admiral of the Joseon dynasty, known for his role in Korea's defense in the sixteenth century."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Sejong el Grande",
+          "B": "Yi Sun-sin",
+          "C": "Gwanggaeto",
+          "D": "Kim Yu-sin"
+        },
+        "explanation": "Yi Sun-sin fue un almirante coreano de la dinastía Joseon, conocido por su papel en la defensa de Corea en el siglo XVI."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Sejong, o Grande",
+          "B": "Yi Sun-sin",
+          "C": "Gwanggaeto",
+          "D": "Kim Yu-sin"
+        },
+        "explanation": "Yi Sun-sin foi um almirante coreano da dinastia Joseon, conhecido por seu papel na defesa da Coreia no século XVI."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Sejong Legran",
+          "B": "Yi Sun-sin",
+          "C": "Gwanggaeto",
+          "D": "Kim Yu-sin"
+        },
+        "explanation": "Yi Sun-sin te yon admiral koreyen nan dinasti Joseon, li te konnen pou wòl li nan defans Kore nan 16yèm syèk la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Sejong der Große",
+          "B": "Yi Sun-sin",
+          "C": "Gwanggaeto",
+          "D": "Kim Yu-sin"
+        },
+        "explanation": "Yi Sun-sin war ein koreanischer Admiral der Joseon-Dynastie, bekannt für seine Rolle bei der Verteidigung Koreas im 16. Jahrhundert."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "سيجونغ العظيم",
+          "B": "يي سون سين",
+          "C": "غوانغغيتو",
+          "D": "كيم يو سين"
+        },
+        "explanation": "كان يي سون سين أميرالًا كوريًا من سلالة جوسون، واشتهر بدوره في الدفاع عن كوريا في القرن السادس عشر."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "世宗大王",
+          "B": "李舜臣",
+          "C": "广开土王",
+          "D": "金庾信"
+        },
+        "explanation": "李舜臣是朝鲜王朝时期的韩国海军将领，以十六世纪保卫朝鲜的事迹闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-015",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tamerlane_image.jpg",
+    "imageAlt": "Portrait historique de Tamerlan",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Gengis Khan",
+          "B": "Batu Khan",
+          "C": "Tamerlan",
+          "D": "Kubilai Khan"
+        },
+        "explanation": "Tamerlan, également appelé Timur, fut un conquérant d'Asie centrale qui fonda l'Empire timouride."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Genghis Khan",
+          "B": "Batu Khan",
+          "C": "Tamerlane",
+          "D": "Kublai Khan"
+        },
+        "explanation": "Tamerlane, also known as Timur, was a Central Asian conqueror who founded the Timurid Empire."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Gengis Kan",
+          "B": "Batu Kan",
+          "C": "Tamerlán",
+          "D": "Kublai Kan"
+        },
+        "explanation": "Tamerlán, también conocido como Timur, fue un conquistador de Asia Central que fundó el Imperio timúrida."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Gengis Khan",
+          "B": "Batu Khan",
+          "C": "Tamerlão",
+          "D": "Kublai Khan"
+        },
+        "explanation": "Tamerlão, também conhecido como Timur, foi um conquistador da Ásia Central que fundou o Império Timúrida."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Gengis Khan",
+          "B": "Batu Khan",
+          "C": "Tamerlan",
+          "D": "Koubilaï Khan"
+        },
+        "explanation": "Tamerlan, yo rele l Timur tou, te yon konkiran nan Azi Santral ki te fonde Anpi Timourid la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Dschingis Khan",
+          "B": "Batu Khan",
+          "C": "Tamerlan",
+          "D": "Kublai Khan"
+        },
+        "explanation": "Tamerlan, auch Timur genannt, war ein Eroberer Zentralasiens und Gründer des Timuridenreiches."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "جنكيز خان",
+          "B": "باتو خان",
+          "C": "تيمورلنك",
+          "D": "قوبلاي خان"
+        },
+        "explanation": "كان تيمورلنك، المعروف أيضًا باسم تيمور، فاتحًا من آسيا الوسطى ومؤسس الدولة التيمورية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "成吉思汗",
+          "B": "拔都",
+          "C": "帖木儿",
+          "D": "忽必烈"
+        },
+        "explanation": "帖木儿又称 Timur，是中亚征服者，也是帖木儿帝国的建立者。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-016",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scipio_Africanus_the_Elder.jpg",
+    "imageAlt": "Buste attribué à Scipion l'Africain",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Hannibal",
+          "B": "Pompée",
+          "C": "Marius",
+          "D": "Scipion l'Africain"
+        },
+        "explanation": "Scipion l'Africain fut un général romain de l'Antiquité, connu pour son rôle dans la deuxième guerre punique."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Hannibal",
+          "B": "Pompey",
+          "C": "Marius",
+          "D": "Scipio Africanus"
+        },
+        "explanation": "Scipio Africanus was an ancient Roman general known for his role in the Second Punic War."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Aníbal",
+          "B": "Pompeyo",
+          "C": "Mario",
+          "D": "Escipión el Africano"
+        },
+        "explanation": "Escipión el Africano fue un general romano de la Antigüedad, conocido por su papel en la segunda guerra púnica."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Aníbal",
+          "B": "Pompeu",
+          "C": "Mário",
+          "D": "Cipião Africano"
+        },
+        "explanation": "Cipião Africano foi um general romano da Antiguidade, conhecido por seu papel na Segunda Guerra Púnica."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Anibal",
+          "B": "Pompe",
+          "C": "Marius",
+          "D": "Scipion Afriken an"
+        },
+        "explanation": "Scipion Afriken an te yon jeneral women nan tan lontan, li te konnen pou wòl li nan Dezyèm Gè Punik la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Hannibal",
+          "B": "Pompeius",
+          "C": "Marius",
+          "D": "Scipio Africanus"
+        },
+        "explanation": "Scipio Africanus war ein römischer Feldherr der Antike, bekannt für seine Rolle im Zweiten Punischen Krieg."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "حنبعل",
+          "B": "بومبي",
+          "C": "ماريوس",
+          "D": "سكيبيو الإفريقي"
+        },
+        "explanation": "كان سكيبيو الإفريقي قائدًا رومانيًا قديمًا واشتهر بدوره في الحرب البونيقية الثانية."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "汉尼拔",
+          "B": "庞培",
+          "C": "马略",
+          "D": "西庇阿·阿非利加努斯"
+        },
+        "explanation": "西庇阿·阿非利加努斯是古罗马将领，以其在第二次布匿战争中的作用而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-017",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/1st_Duke_of_Marlborough.jpg",
+    "imageAlt": "Portrait de John Churchill, duc de Marlborough",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "John Churchill",
+          "B": "Arthur Wellesley",
+          "C": "Horatio Nelson",
+          "D": "Robert Clive"
+        },
+        "explanation": "John Churchill, duc de Marlborough, fut un commandant militaire anglais actif à la fin du XVIIe et au début du XVIIIe siècle."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "John Churchill",
+          "B": "Arthur Wellesley",
+          "C": "Horatio Nelson",
+          "D": "Robert Clive"
+        },
+        "explanation": "John Churchill, Duke of Marlborough, was an English military commander active in the late seventeenth and early eighteenth centuries."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "John Churchill",
+          "B": "Arthur Wellesley",
+          "C": "Horatio Nelson",
+          "D": "Robert Clive"
+        },
+        "explanation": "John Churchill, duque de Marlborough, fue un comandante militar inglés activo a finales del siglo XVII y principios del XVIII."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "John Churchill",
+          "B": "Arthur Wellesley",
+          "C": "Horatio Nelson",
+          "D": "Robert Clive"
+        },
+        "explanation": "John Churchill, duque de Marlborough, foi um comandante militar inglês ativo no final do século XVII e início do século XVIII."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "John Churchill",
+          "B": "Arthur Wellesley",
+          "C": "Horatio Nelson",
+          "D": "Robert Clive"
+        },
+        "explanation": "John Churchill, Duke Marlborough, te yon kòmandan militè angle ki te aktif nan fen 17yèm syèk la ak kòmansman 18yèm syèk la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "John Churchill",
+          "B": "Arthur Wellesley",
+          "C": "Horatio Nelson",
+          "D": "Robert Clive"
+        },
+        "explanation": "John Churchill, Herzog von Marlborough, war ein englischer Heerführer im späten 17. und frühen 18. Jahrhundert."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "جون تشرشل",
+          "B": "آرثر ويليسلي",
+          "C": "هوراشيو نيلسون",
+          "D": "روبرت كلايف"
+        },
+        "explanation": "كان جون تشرشل، دوق مارلبورو، قائدًا عسكريًا إنجليزيًا نشطًا في أواخر القرن السابع عشر وبداية القرن الثامن عشر."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "约翰·丘吉尔",
+          "B": "阿瑟·韦尔斯利",
+          "C": "霍雷肖·纳尔逊",
+          "D": "罗伯特·克莱武"
+        },
+        "explanation": "马尔伯勒公爵约翰·丘吉尔是活跃于十七世纪末和十八世纪初的英国军事指挥官。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-018",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_II_of_Prussia.jpg",
+    "imageAlt": "Portrait de Frédéric II de Prusse",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Guillaume Ier",
+          "B": "Frédéric II de Prusse",
+          "C": "Frédéric-Guillaume III",
+          "D": "Charles XII de Suède"
+        },
+        "explanation": "Frédéric II, surnommé Frédéric le Grand, fut roi de Prusse et un dirigeant militaire du XVIIIe siècle."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "William I",
+          "B": "Frederick II of Prussia",
+          "C": "Frederick William III",
+          "D": "Charles XII of Sweden"
+        },
+        "explanation": "Frederick II, known as Frederick the Great, was King of Prussia and a military leader of the eighteenth century."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Guillermo I",
+          "B": "Federico II de Prusia",
+          "C": "Federico Guillermo III",
+          "D": "Carlos XII de Suecia"
+        },
+        "explanation": "Federico II, conocido como Federico el Grande, fue rey de Prusia y dirigente militar del siglo XVIII."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Guilherme I",
+          "B": "Frederico II da Prússia",
+          "C": "Frederico Guilherme III",
+          "D": "Carlos XII da Suécia"
+        },
+        "explanation": "Frederico II, conhecido como Frederico, o Grande, foi rei da Prússia e líder militar do século XVIII."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "William I",
+          "B": "Frederick II nan Lapris",
+          "C": "Frederick William III",
+          "D": "Charles XII nan Syèd"
+        },
+        "explanation": "Frederick II, yo rele Frederick Legran, te wa Lapris epi yon lidè militè nan 18yèm syèk la."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Wilhelm I.",
+          "B": "Friedrich II. von Preußen",
+          "C": "Friedrich Wilhelm III.",
+          "D": "Karl XII. von Schweden"
+        },
+        "explanation": "Friedrich II., bekannt als Friedrich der Große, war König von Preußen und ein militärischer Führer des 18. Jahrhunderts."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "فيلهلم الأول",
+          "B": "فريدريك الثاني ملك بروسيا",
+          "C": "فريدريك فيلهلم الثالث",
+          "D": "كارل الثاني عشر ملك السويد"
+        },
+        "explanation": "كان فريدريك الثاني، المعروف بفريدريك الكبير، ملك بروسيا وقائدًا عسكريًا في القرن الثامن عشر."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "威廉一世",
+          "B": "普鲁士的腓特烈二世",
+          "C": "腓特烈·威廉三世",
+          "D": "瑞典的卡尔十二世"
+        },
+        "explanation": "腓特烈二世又称腓特烈大帝，是普鲁士国王，也是十八世纪的军事统帅。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-019",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joan_of_arc.png",
+    "imageAlt": "Portrait historique de Jeanne d'Arc",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Aliénor d'Aquitaine",
+          "B": "Catherine de Médicis",
+          "C": "Jeanne d'Arc",
+          "D": "Blanche de Castille"
+        },
+        "explanation": "Jeanne d'Arc fut une figure française de la guerre de Cent Ans, associée à la défense du royaume de France."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Eleanor of Aquitaine",
+          "B": "Catherine de' Medici",
+          "C": "Joan of Arc",
+          "D": "Blanche of Castile"
+        },
+        "explanation": "Joan of Arc was a French figure of the Hundred Years' War, associated with the defense of the Kingdom of France."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Leonor de Aquitania",
+          "B": "Catalina de Médici",
+          "C": "Juana de Arco",
+          "D": "Blanca de Castilla"
+        },
+        "explanation": "Juana de Arco fue una figura francesa de la Guerra de los Cien Años, asociada con la defensa del reino de Francia."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Leonor da Aquitânia",
+          "B": "Catarina de Médici",
+          "C": "Joana d'Arc",
+          "D": "Branca de Castela"
+        },
+        "explanation": "Joana d'Arc foi uma figura francesa da Guerra dos Cem Anos, associada à defesa do reino da França."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Eleanor nan Akiten",
+          "B": "Catherine de Médicis",
+          "C": "Jeanne d'Arc",
+          "D": "Blanche nan Kastiy"
+        },
+        "explanation": "Jeanne d'Arc te yon pèsonaj franse nan Gè San Ane a, li asosye ak defans wayòm Lafrans."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Eleonore von Aquitanien",
+          "B": "Katharina von Medici",
+          "C": "Jeanne d'Arc",
+          "D": "Blanche von Kastilien"
+        },
+        "explanation": "Jeanne d'Arc war eine französische Persönlichkeit des Hundertjährigen Krieges und mit der Verteidigung Frankreichs verbunden."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "إليانور آكيتاين",
+          "B": "كاثرين دي ميديشي",
+          "C": "جان دارك",
+          "D": "بلانش القشتالية"
+        },
+        "explanation": "كانت جان دارك شخصية فرنسية في حرب المئة عام، وارتبط اسمها بالدفاع عن مملكة فرنسا."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "阿基坦的埃莉诺",
+          "B": "凯瑟琳·德·美第奇",
+          "C": "圣女贞德",
+          "D": "卡斯蒂利亚的布兰卡"
+        },
+        "explanation": "圣女贞德是百年战争时期的法国历史人物，与保卫法兰西王国有关。"
+      }
+    }
+  },
+  {
+    "id": "PEO-005-020",
+    "categoryId": "people",
+    "seriesId": "PEO-005",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlemagne.png",
+    "imageAlt": "Représentation historique de Charlemagne",
+    "translations": {
+      "fr": {
+        "question": "Qui est représenté sur cette image ?",
+        "options": {
+          "A": "Clovis",
+          "B": "Louis le Pieux",
+          "C": "Charles Martel",
+          "D": "Charlemagne"
+        },
+        "explanation": "Charlemagne fut roi des Francs puis empereur d'Occident. Il mena plusieurs campagnes militaires et agrandit considérablement son royaume."
+      },
+      "en": {
+        "question": "Who is shown in this image?",
+        "options": {
+          "A": "Clovis",
+          "B": "Louis the Pious",
+          "C": "Charles Martel",
+          "D": "Charlemagne"
+        },
+        "explanation": "Charlemagne was King of the Franks and later Emperor of the West. He led several military campaigns and greatly expanded his realm."
+      },
+      "es": {
+        "question": "¿Quién aparece en esta imagen?",
+        "options": {
+          "A": "Clodoveo",
+          "B": "Luis el Piadoso",
+          "C": "Carlos Martel",
+          "D": "Carlomagno"
+        },
+        "explanation": "Carlomagno fue rey de los francos y después emperador de Occidente. Dirigió varias campañas militares y amplió considerablemente su reino."
+      },
+      "pt": {
+        "question": "Quem aparece nesta imagem?",
+        "options": {
+          "A": "Clóvis",
+          "B": "Luís, o Piedoso",
+          "C": "Carlos Martel",
+          "D": "Carlos Magno"
+        },
+        "explanation": "Carlos Magno foi rei dos francos e depois imperador do Ocidente. Liderou várias campanhas militares e ampliou bastante seu reino."
+      },
+      "ht": {
+        "question": "Ki moun ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Clovis",
+          "B": "Louis Le Pye",
+          "C": "Charles Martel",
+          "D": "Charlemagne"
+        },
+        "explanation": "Charlemagne te wa Frank yo epi pita anperè Lwès la. Li te dirije plizyè kanpay militè epi li te elaji wayòm li anpil."
+      },
+      "de": {
+        "question": "Wer ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Chlodwig",
+          "B": "Ludwig der Fromme",
+          "C": "Karl Martell",
+          "D": "Karl der Große"
+        },
+        "explanation": "Karl der Große war König der Franken und später Kaiser des Westens. Er führte mehrere Feldzüge und vergrößerte sein Reich erheblich."
+      },
+      "ar": {
+        "question": "من يظهر في هذه الصورة؟",
+        "options": {
+          "A": "كلوفيس",
+          "B": "لويس الورع",
+          "C": "شارل مارتل",
+          "D": "شارلمان"
+        },
+        "explanation": "كان شارلمان ملكًا للفرنجة ثم إمبراطورًا للغرب. قاد حملات عسكرية متعددة ووسّع مملكته بشكل كبير."
+      },
+      "zh-CN": {
+        "question": "图片中是谁？",
+        "options": {
+          "A": "克洛维",
+          "B": "虔诚者路易",
+          "C": "查理·马特",
+          "D": "查理曼"
+        },
+        "explanation": "查理曼曾是法兰克国王，后来成为西方皇帝。他领导过多次军事行动，并大幅扩展了自己的领土。"
+      }
+    }
+  }
+]

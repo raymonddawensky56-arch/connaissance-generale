@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-003-001",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marco%20Polo%20portrait.jpg",
+    "imageAlt": "Portrait historique attribué à Marco Polo",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur ?",
+        "options": {
+          "A": "Marco Polo",
+          "B": "Vasco de Gama",
+          "C": "Christophe Colomb",
+          "D": "James Cook"
+        },
+        "explanation": "Marco Polo est un marchand et voyageur vénitien connu pour son récit de voyage en Asie."
+      },
+      "en": {
+        "question": "Who is this explorer?",
+        "options": {
+          "A": "Marco Polo",
+          "B": "Vasco da Gama",
+          "C": "Christopher Columbus",
+          "D": "James Cook"
+        },
+        "explanation": "Marco Polo was a Venetian merchant and traveler known for his account of journeys in Asia."
+      },
+      "es": {
+        "question": "¿Quién es este explorador?",
+        "options": {
+          "A": "Marco Polo",
+          "B": "Vasco da Gama",
+          "C": "Cristóbal Colón",
+          "D": "James Cook"
+        },
+        "explanation": "Marco Polo fue un comerciante y viajero veneciano conocido por sus viajes por Asia."
+      },
+      "pt": {
+        "question": "Quem é este explorador?",
+        "options": {
+          "A": "Marco Polo",
+          "B": "Vasco da Gama",
+          "C": "Cristóvão Colombo",
+          "D": "James Cook"
+        },
+        "explanation": "Marco Polo foi um comerciante e viajante veneziano conhecido pelas suas viagens pela Ásia."
+      },
+      "ht": {
+        "question": "Ki moun eksploratè sa a ye?",
+        "options": {
+          "A": "Marco Polo",
+          "B": "Vasco da Gama",
+          "C": "Kristòf Kolon",
+          "D": "James Cook"
+        },
+        "explanation": "Marco Polo se te yon machann ak vwayajè venisyen ki te rakonte vwayaj li ann Azi."
+      },
+      "de": {
+        "question": "Wer ist dieser Entdecker?",
+        "options": {
+          "A": "Marco Polo",
+          "B": "Vasco da Gama",
+          "C": "Christoph Kolumbus",
+          "D": "James Cook"
+        },
+        "explanation": "Marco Polo war ein venezianischer Händler und Reisender, bekannt für seine Berichte über Asien."
+      },
+      "ar": {
+        "question": "من هو هذا المستكشف؟",
+        "options": {
+          "A": "ماركو بولو",
+          "B": "فاسكو دا غاما",
+          "C": "كريستوفر كولومبوس",
+          "D": "جيمس كوك"
+        },
+        "explanation": "كان ماركو بولو تاجراً ومستكشفاً من البندقية اشتهر برحلاته إلى آسيا."
+      },
+      "zh-CN": {
+        "question": "这位探险家是谁？",
+        "options": {
+          "A": "马可·波罗",
+          "B": "达·伽马",
+          "C": "克里斯托弗·哥伦布",
+          "D": "詹姆斯·库克"
+        },
+        "explanation": "马可·波罗是威尼斯商人和旅行家，以其亚洲旅行记闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-002",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibn%20Battuta%2C%20Sayr%20mulhimah%20min%20al-Sharq%20wa-al-Gharb.png",
+    "imageAlt": "Illustration imaginaire représentant Ibn Battûta",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur représenté ?",
+        "options": {
+          "A": "Zheng He",
+          "B": "Ibn Battûta",
+          "C": "Marco Polo",
+          "D": "Léif Erikson"
+        },
+        "explanation": "Ibn Battûta était un grand voyageur marocain du XIVe siècle qui parcourut une vaste partie du monde connu."
+      },
+      "en": {
+        "question": "Who is the explorer depicted here?",
+        "options": {
+          "A": "Zheng He",
+          "B": "Ibn Battuta",
+          "C": "Marco Polo",
+          "D": "Leif Erikson"
+        },
+        "explanation": "Ibn Battuta was a 14th-century Moroccan traveler who journeyed across a vast part of the known world."
+      },
+      "es": {
+        "question": "¿Quién es el explorador representado?",
+        "options": {
+          "A": "Zheng He",
+          "B": "Ibn Battuta",
+          "C": "Marco Polo",
+          "D": "Leif Erikson"
+        },
+        "explanation": "Ibn Battuta fue un viajero marroquí del siglo XIV que recorrió gran parte del mundo conocido."
+      },
+      "pt": {
+        "question": "Quem é o explorador representado?",
+        "options": {
+          "A": "Zheng He",
+          "B": "Ibn Battuta",
+          "C": "Marco Polo",
+          "D": "Leif Erikson"
+        },
+        "explanation": "Ibn Battuta foi um viajante marroquino do século XIV que percorreu grande parte do mundo conhecido."
+      },
+      "ht": {
+        "question": "Ki moun eksploratè yo reprezante a ye?",
+        "options": {
+          "A": "Zheng He",
+          "B": "Ibn Battuta",
+          "C": "Marco Polo",
+          "D": "Leif Erikson"
+        },
+        "explanation": "Ibn Battuta se te yon vwayajè maròkèn nan 14yèm syèk la ki te vizite anpil rejyon nan mond lan."
+      },
+      "de": {
+        "question": "Wer ist der dargestellte Entdecker?",
+        "options": {
+          "A": "Zheng He",
+          "B": "Ibn Battuta",
+          "C": "Marco Polo",
+          "D": "Leif Erikson"
+        },
+        "explanation": "Ibn Battuta war ein marokkanischer Reisender des 14. Jahrhunderts, der große Teile der bekannten Welt bereiste."
+      },
+      "ar": {
+        "question": "من هو المستكشف المرسوم هنا؟",
+        "options": {
+          "A": "تشنغ خه",
+          "B": "ابن بطوطة",
+          "C": "ماركو بولو",
+          "D": "ليف إريكسون"
+        },
+        "explanation": "كان ابن بطوطة رحالة مغربياً في القرن الرابع عشر جاب مناطق واسعة من العالم المعروف."
+      },
+      "zh-CN": {
+        "question": "图中描绘的探险家是谁？",
+        "options": {
+          "A": "郑和",
+          "B": "伊本·白图泰",
+          "C": "马可·波罗",
+          "D": "莱夫·埃里克松"
+        },
+        "explanation": "伊本·白图泰是14世纪的摩洛哥旅行家，曾游历当时已知世界的广大地区。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-003",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Zheng%20He%2C%20published%20about%201600.jpg",
+    "imageAlt": "Portrait ancien de Zheng He, représentation historique",
+    "translations": {
+      "fr": {
+        "question": "Quel explorateur chinois est représenté sur cette image ?",
+        "options": {
+          "A": "Ibn Battûta",
+          "B": "James Cook",
+          "C": "Zheng He",
+          "D": "Vasco de Gama"
+        },
+        "explanation": "Zheng He était un amiral chinois qui dirigea plusieurs grandes expéditions maritimes au XVe siècle."
+      },
+      "en": {
+        "question": "Which Chinese explorer is shown in this image?",
+        "options": {
+          "A": "Ibn Battuta",
+          "B": "James Cook",
+          "C": "Zheng He",
+          "D": "Vasco da Gama"
+        },
+        "explanation": "Zheng He was a Chinese admiral who led several major maritime expeditions in the 15th century."
+      },
+      "es": {
+        "question": "¿Qué explorador chino aparece en esta imagen?",
+        "options": {
+          "A": "Ibn Battuta",
+          "B": "James Cook",
+          "C": "Zheng He",
+          "D": "Vasco da Gama"
+        },
+        "explanation": "Zheng He fue un almirante chino que dirigió grandes expediciones marítimas en el siglo XV."
+      },
+      "pt": {
+        "question": "Que explorador chinês aparece nesta imagem?",
+        "options": {
+          "A": "Ibn Battuta",
+          "B": "James Cook",
+          "C": "Zheng He",
+          "D": "Vasco da Gama"
+        },
+        "explanation": "Zheng He foi um almirante chinês que liderou grandes expedições marítimas no século XV."
+      },
+      "ht": {
+        "question": "Ki eksploratè chinwa ki parèt nan imaj sa a?",
+        "options": {
+          "A": "Ibn Battuta",
+          "B": "James Cook",
+          "C": "Zheng He",
+          "D": "Vasco da Gama"
+        },
+        "explanation": "Zheng He se te yon amiral chinwa ki te dirije plizyè gwo ekspedisyon sou lanmè nan 15yèm syèk la."
+      },
+      "de": {
+        "question": "Welcher chinesische Entdecker ist auf diesem Bild zu sehen?",
+        "options": {
+          "A": "Ibn Battuta",
+          "B": "James Cook",
+          "C": "Zheng He",
+          "D": "Vasco da Gama"
+        },
+        "explanation": "Zheng He war ein chinesischer Admiral, der im 15. Jahrhundert große Seeexpeditionen leitete."
+      },
+      "ar": {
+        "question": "أي مستكشف صيني يظهر في هذه الصورة؟",
+        "options": {
+          "A": "ابن بطوطة",
+          "B": "جيمس كوك",
+          "C": "تشنغ خه",
+          "D": "فاسكو دا غاما"
+        },
+        "explanation": "كان تشنغ خه أميرالاً صينياً قاد رحلات بحرية كبرى في القرن الخامس عشر."
+      },
+      "zh-CN": {
+        "question": "图中是哪位中国探险家？",
+        "options": {
+          "A": "伊本·白图泰",
+          "B": "詹姆斯·库克",
+          "C": "郑和",
+          "D": "达·伽马"
+        },
+        "explanation": "郑和是中国明代航海家和海军将领，曾在15世纪率领多次远航。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-004",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Possible%20portrait%20of%20Christopher%20Columbus.jpg",
+    "imageAlt": "Portrait traditionnel attribué à Christophe Colomb, attribution incertaine",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur associé aux voyages européens vers les Amériques ?",
+        "options": {
+          "A": "Amerigo Vespucci",
+          "B": "Ferdinand Magellan",
+          "C": "Hernán Cortés",
+          "D": "Christophe Colomb"
+        },
+        "explanation": "Christophe Colomb a dirigé en 1492 une expédition espagnole qui a atteint les Caraïbes."
+      },
+      "en": {
+        "question": "Who is this explorer associated with European voyages to the Americas?",
+        "options": {
+          "A": "Amerigo Vespucci",
+          "B": "Ferdinand Magellan",
+          "C": "Hernán Cortés",
+          "D": "Christopher Columbus"
+        },
+        "explanation": "Christopher Columbus led a Spanish expedition that reached the Caribbean in 1492."
+      },
+      "es": {
+        "question": "¿Quién es este explorador asociado con los viajes europeos a América?",
+        "options": {
+          "A": "Américo Vespucio",
+          "B": "Fernando de Magallanes",
+          "C": "Hernán Cortés",
+          "D": "Cristóbal Colón"
+        },
+        "explanation": "Cristóbal Colón dirigió una expedición española que llegó al Caribe en 1492."
+      },
+      "pt": {
+        "question": "Quem é este explorador associado às viagens europeias às Américas?",
+        "options": {
+          "A": "Américo Vespúcio",
+          "B": "Fernão de Magalhães",
+          "C": "Hernán Cortés",
+          "D": "Cristóvão Colombo"
+        },
+        "explanation": "Cristóvão Colombo liderou uma expedição espanhola que chegou às Caraíbas em 1492."
+      },
+      "ht": {
+        "question": "Ki eksploratè sa a ki asosye ak vwayaj Ewopeyen yo nan Amerik yo?",
+        "options": {
+          "A": "Amerigo Vespucci",
+          "B": "Ferdinand Magellan",
+          "C": "Hernán Cortés",
+          "D": "Kristòf Kolon"
+        },
+        "explanation": "Kristòf Kolon te dirije yon ekspedisyon panyòl ki te rive nan zile Karayib yo an 1492."
+      },
+      "de": {
+        "question": "Wer ist dieser Entdecker, der mit europäischen Reisen nach Amerika verbunden ist?",
+        "options": {
+          "A": "Amerigo Vespucci",
+          "B": "Ferdinand Magellan",
+          "C": "Hernán Cortés",
+          "D": "Christoph Kolumbus"
+        },
+        "explanation": "Christoph Kolumbus führte 1492 eine spanische Expedition an, die die Karibik erreichte."
+      },
+      "ar": {
+        "question": "من هو المستكشف المرتبط بالرحلات الأوروبية إلى الأمريكتين؟",
+        "options": {
+          "A": "أمريكو فسبوتشي",
+          "B": "فرديناند ماجلان",
+          "C": "هيرنان كورتيس",
+          "D": "كريستوفر كولومبوس"
+        },
+        "explanation": "قاد كريستوفر كولومبوس رحلة إسبانية وصلت إلى منطقة الكاريبي عام 1492."
+      },
+      "zh-CN": {
+        "question": "这位与欧洲人远航美洲有关的探险家是谁？",
+        "options": {
+          "A": "亚美利哥·韦斯普奇",
+          "B": "斐迪南·麦哲伦",
+          "C": "埃尔南·科尔特斯",
+          "D": "克里斯托弗·哥伦布"
+        },
+        "explanation": "克里斯托弗·哥伦布于1492年率领西班牙船队抵达加勒比地区。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-005",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20Magellan.jpg",
+    "imageAlt": "Portrait historique de Fernand de Magellan",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur dont l'expédition a réalisé le premier tour du monde ?",
+        "options": {
+          "A": "Fernand de Magellan",
+          "B": "James Cook",
+          "C": "Francis Drake",
+          "D": "Roald Amundsen"
+        },
+        "explanation": "L'expédition commandée initialement par Magellan a accompli le premier tour du monde, achevé en 1522 après sa mort."
+      },
+      "en": {
+        "question": "Who is this explorer whose expedition completed the first circumnavigation of the world?",
+        "options": {
+          "A": "Ferdinand Magellan",
+          "B": "James Cook",
+          "C": "Francis Drake",
+          "D": "Roald Amundsen"
+        },
+        "explanation": "The expedition initially led by Magellan completed the first circumnavigation in 1522, after his death."
+      },
+      "es": {
+        "question": "¿Quién es el explorador cuya expedición completó la primera vuelta al mundo?",
+        "options": {
+          "A": "Fernando de Magallanes",
+          "B": "James Cook",
+          "C": "Francis Drake",
+          "D": "Roald Amundsen"
+        },
+        "explanation": "La expedición dirigida inicialmente por Magallanes completó la primera vuelta al mundo en 1522, después de su muerte."
+      },
+      "pt": {
+        "question": "Quem é o explorador cuja expedição completou a primeira circum-navegação do mundo?",
+        "options": {
+          "A": "Fernão de Magalhães",
+          "B": "James Cook",
+          "C": "Francis Drake",
+          "D": "Roald Amundsen"
+        },
+        "explanation": "A expedição inicialmente comandada por Magalhães completou a primeira circum-navegação em 1522, após a sua morte."
+      },
+      "ht": {
+        "question": "Ki eksploratè ekspedisyon li te reyalize premye vwayaj wonn mond lan?",
+        "options": {
+          "A": "Ferdinand Magellan",
+          "B": "James Cook",
+          "C": "Francis Drake",
+          "D": "Roald Amundsen"
+        },
+        "explanation": "Ekspedisyon Magellan te kòmanse dirije a te fini premye vwayaj wonn mond lan an 1522, apre lanmò li."
+      },
+      "de": {
+        "question": "Wer ist der Entdecker, dessen Expedition die erste Weltumsegelung vollendete?",
+        "options": {
+          "A": "Ferdinand Magellan",
+          "B": "James Cook",
+          "C": "Francis Drake",
+          "D": "Roald Amundsen"
+        },
+        "explanation": "Die zunächst von Magellan geführte Expedition vollendete 1522 nach seinem Tod die erste Weltumsegelung."
+      },
+      "ar": {
+        "question": "من هو المستكشف الذي أكملت بعثته أول رحلة حول العالم؟",
+        "options": {
+          "A": "فرديناند ماجلان",
+          "B": "جيمس كوك",
+          "C": "فرانسيس دريك",
+          "D": "رولد أموندسن"
+        },
+        "explanation": "أكملت بعثة ماجلان أول رحلة حول العالم عام 1522 بعد وفاته."
+      },
+      "zh-CN": {
+        "question": "哪位探险家的船队完成了首次环球航行？",
+        "options": {
+          "A": "斐迪南·麦哲伦",
+          "B": "詹姆斯·库克",
+          "C": "弗朗西斯·德雷克",
+          "D": "罗尔德·阿蒙森"
+        },
+        "explanation": "麦哲伦最初率领的船队在他去世后于1522年完成了首次环球航行。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-006",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cavaleiro%20dito%20vasco%20da%20gama.jpg",
+    "imageAlt": "Portrait traditionnel attribué à Vasco de Gama",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur portugais qui a ouvert une route maritime vers l'Inde ?",
+        "options": {
+          "A": "Bartolomeu Dias",
+          "B": "Vasco de Gama",
+          "C": "Pedro Álvares Cabral",
+          "D": "Fernand de Magellan"
+        },
+        "explanation": "Vasco de Gama a atteint l'Inde par voie maritime en contournant l'Afrique en 1498."
+      },
+      "en": {
+        "question": "Who is this Portuguese explorer who opened a sea route to India?",
+        "options": {
+          "A": "Bartolomeu Dias",
+          "B": "Vasco da Gama",
+          "C": "Pedro Álvares Cabral",
+          "D": "Ferdinand Magellan"
+        },
+        "explanation": "Vasco da Gama reached India by sea around Africa in 1498."
+      },
+      "es": {
+        "question": "¿Quién es este explorador portugués que abrió una ruta marítima hacia la India?",
+        "options": {
+          "A": "Bartolomeu Dias",
+          "B": "Vasco da Gama",
+          "C": "Pedro Álvares Cabral",
+          "D": "Fernando de Magallanes"
+        },
+        "explanation": "Vasco da Gama llegó a la India por mar rodeando África en 1498."
+      },
+      "pt": {
+        "question": "Quem é este explorador português que abriu uma rota marítima para a Índia?",
+        "options": {
+          "A": "Bartolomeu Dias",
+          "B": "Vasco da Gama",
+          "C": "Pedro Álvares Cabral",
+          "D": "Fernão de Magalhães"
+        },
+        "explanation": "Vasco da Gama chegou à Índia por mar, contornando a África, em 1498."
+      },
+      "ht": {
+        "question": "Ki eksploratè pòtigè sa a ki te louvri yon wout maritim pou ale End?",
+        "options": {
+          "A": "Bartolomeu Dias",
+          "B": "Vasco da Gama",
+          "C": "Pedro Álvares Cabral",
+          "D": "Ferdinand Magellan"
+        },
+        "explanation": "Vasco da Gama te rive End pa lanmè, apre li te fè wonn Afrik, an 1498."
+      },
+      "de": {
+        "question": "Wer ist dieser portugiesische Entdecker, der einen Seeweg nach Indien eröffnete?",
+        "options": {
+          "A": "Bartolomeu Dias",
+          "B": "Vasco da Gama",
+          "C": "Pedro Álvares Cabral",
+          "D": "Ferdinand Magellan"
+        },
+        "explanation": "Vasco da Gama erreichte 1498 Indien auf dem Seeweg um Afrika herum."
+      },
+      "ar": {
+        "question": "من هو المستكشف البرتغالي الذي فتح طريقاً بحرياً إلى الهند؟",
+        "options": {
+          "A": "بارتولوميو دياز",
+          "B": "فاسكو دا غاما",
+          "C": "بيدرو ألفاريش كابرال",
+          "D": "فرديناند ماجلان"
+        },
+        "explanation": "وصل فاسكو دا غاما إلى الهند بحراً بعد الدوران حول أفريقيا عام 1498."
+      },
+      "zh-CN": {
+        "question": "哪位葡萄牙探险家开辟了通往印度的海上航线？",
+        "options": {
+          "A": "巴尔托洛梅乌·迪亚士",
+          "B": "瓦斯科·达·伽马",
+          "C": "佩德罗·卡布拉尔",
+          "D": "斐迪南·麦哲伦"
+        },
+        "explanation": "瓦斯科·达·伽马于1498年绕过非洲，从海路抵达印度。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-007",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Amerigo%20Vespucci.jpg",
+    "imageAlt": "Portrait historique d'Amerigo Vespucci",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur dont le prénom a inspiré le nom de l'Amérique ?",
+        "options": {
+          "A": "Christophe Colomb",
+          "B": "Hernán Cortés",
+          "C": "Amerigo Vespucci",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Amerigo Vespucci a contribué à faire comprendre que les terres explorées formaient un continent distinct de l'Asie."
+      },
+      "en": {
+        "question": "Who is this explorer whose first name inspired the name America?",
+        "options": {
+          "A": "Christopher Columbus",
+          "B": "Hernán Cortés",
+          "C": "Amerigo Vespucci",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Amerigo Vespucci helped establish that the lands explored were a continent distinct from Asia."
+      },
+      "es": {
+        "question": "¿Quién es el explorador cuyo nombre inspiró el nombre de América?",
+        "options": {
+          "A": "Cristóbal Colón",
+          "B": "Hernán Cortés",
+          "C": "Américo Vespucio",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Américo Vespucio contribuyó a reconocer que aquellas tierras formaban un continente distinto de Asia."
+      },
+      "pt": {
+        "question": "Quem é o explorador cujo nome inspirou o nome América?",
+        "options": {
+          "A": "Cristóvão Colombo",
+          "B": "Hernán Cortés",
+          "C": "Américo Vespúcio",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Américo Vespúcio ajudou a reconhecer que aquelas terras formavam um continente distinto da Ásia."
+      },
+      "ht": {
+        "question": "Ki eksploratè non li te sèvi kòm enspirasyon pou non Amerik la?",
+        "options": {
+          "A": "Kristòf Kolon",
+          "B": "Hernán Cortés",
+          "C": "Amerigo Vespucci",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Amerigo Vespucci te ede montre tè sa yo te fòme yon kontinan apa ak Azi."
+      },
+      "de": {
+        "question": "Welcher Entdecker gab mit seinem Vornamen Amerika seinen Namen?",
+        "options": {
+          "A": "Christoph Kolumbus",
+          "B": "Hernán Cortés",
+          "C": "Amerigo Vespucci",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Amerigo Vespucci trug dazu bei, dass die erkundeten Gebiete als eigener Kontinent erkannt wurden."
+      },
+      "ar": {
+        "question": "من هو المستكشف الذي ألهم اسمه تسمية قارة أمريكا؟",
+        "options": {
+          "A": "كريستوفر كولومبوس",
+          "B": "هيرنان كورتيس",
+          "C": "أمريكو فسبوتشي",
+          "D": "فرانسيسكو بيزارو"
+        },
+        "explanation": "ساهم أمريكو فسبوتشي في توضيح أن الأراضي المكتشفة قارة منفصلة عن آسيا."
+      },
+      "zh-CN": {
+        "question": "哪位探险家的名字启发了“美洲”这一名称？",
+        "options": {
+          "A": "克里斯托弗·哥伦布",
+          "B": "埃尔南·科尔特斯",
+          "C": "亚美利哥·韦斯普奇",
+          "D": "弗朗西斯科·皮萨罗"
+        },
+        "explanation": "亚美利哥·韦斯普奇帮助人们认识到这些新发现的土地是一个不同于亚洲的大陆。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-008",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Cook%20portrait.jpg",
+    "imageAlt": "Portrait gravé du capitaine James Cook",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur britannique connu pour ses voyages dans le Pacifique ?",
+        "options": {
+          "A": "Francis Drake",
+          "B": "Henry Hudson",
+          "C": "John Cabot",
+          "D": "James Cook"
+        },
+        "explanation": "James Cook a dirigé trois grandes expéditions dans l'océan Pacifique et cartographié de nombreuses régions."
+      },
+      "en": {
+        "question": "Who is this British explorer known for his voyages in the Pacific?",
+        "options": {
+          "A": "Francis Drake",
+          "B": "Henry Hudson",
+          "C": "John Cabot",
+          "D": "James Cook"
+        },
+        "explanation": "James Cook led three major expeditions in the Pacific and mapped many regions."
+      },
+      "es": {
+        "question": "¿Quién es este explorador británico conocido por sus viajes por el Pacífico?",
+        "options": {
+          "A": "Francis Drake",
+          "B": "Henry Hudson",
+          "C": "John Cabot",
+          "D": "James Cook"
+        },
+        "explanation": "James Cook dirigió tres grandes expediciones por el Pacífico y cartografió numerosas regiones."
+      },
+      "pt": {
+        "question": "Quem é este explorador britânico conhecido pelas viagens no Pacífico?",
+        "options": {
+          "A": "Francis Drake",
+          "B": "Henry Hudson",
+          "C": "John Cabot",
+          "D": "James Cook"
+        },
+        "explanation": "James Cook liderou três grandes expedições no Pacífico e cartografou muitas regiões."
+      },
+      "ht": {
+        "question": "Ki eksploratè britanik sa a ki te fè vwayaj nan Pasifik la?",
+        "options": {
+          "A": "Francis Drake",
+          "B": "Henry Hudson",
+          "C": "John Cabot",
+          "D": "James Cook"
+        },
+        "explanation": "James Cook te dirije twa gwo ekspedisyon nan Pasifik la epi li te trase kat anpil rejyon."
+      },
+      "de": {
+        "question": "Wer ist dieser britische Entdecker, der für seine Reisen im Pazifik bekannt ist?",
+        "options": {
+          "A": "Francis Drake",
+          "B": "Henry Hudson",
+          "C": "John Cabot",
+          "D": "James Cook"
+        },
+        "explanation": "James Cook leitete drei große Expeditionen im Pazifik und kartierte zahlreiche Regionen."
+      },
+      "ar": {
+        "question": "من هو المستكشف البريطاني المعروف برحلاته في المحيط الهادئ؟",
+        "options": {
+          "A": "فرانسيس دريك",
+          "B": "هنري هدسون",
+          "C": "جون كابوت",
+          "D": "جيمس كوك"
+        },
+        "explanation": "قاد جيمس كوك ثلاث رحلات استكشافية كبرى في المحيط الهادئ ورسم خرائط لمناطق عديدة."
+      },
+      "zh-CN": {
+        "question": "这位以太平洋航行为人熟知的英国探险家是谁？",
+        "options": {
+          "A": "弗朗西斯·德雷克",
+          "B": "亨利·哈德逊",
+          "C": "约翰·卡伯特",
+          "D": "詹姆斯·库克"
+        },
+        "explanation": "詹姆斯·库克曾率领三次大型太平洋远征，并绘制了许多地区的地图。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-009",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RoaldAmundsen.JPG",
+    "imageAlt": "Photographie de l'explorateur polaire Roald Amundsen",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur norvégien, premier à atteindre le pôle Sud ?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Fridtjof Nansen",
+          "C": "David Livingstone",
+          "D": "Ernest Shackleton"
+        },
+        "explanation": "Roald Amundsen et son équipe ont atteint le pôle Sud en décembre 1911."
+      },
+      "en": {
+        "question": "Who is this Norwegian explorer, the first to reach the South Pole?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Fridtjof Nansen",
+          "C": "David Livingstone",
+          "D": "Ernest Shackleton"
+        },
+        "explanation": "Roald Amundsen and his team reached the South Pole in December 1911."
+      },
+      "es": {
+        "question": "¿Quién es este explorador noruego, el primero en llegar al Polo Sur?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Fridtjof Nansen",
+          "C": "David Livingstone",
+          "D": "Ernest Shackleton"
+        },
+        "explanation": "Roald Amundsen y su equipo llegaron al Polo Sur en diciembre de 1911."
+      },
+      "pt": {
+        "question": "Quem é este explorador norueguês, o primeiro a chegar ao Polo Sul?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Fridtjof Nansen",
+          "C": "David Livingstone",
+          "D": "Ernest Shackleton"
+        },
+        "explanation": "Roald Amundsen e a sua equipa chegaram ao Polo Sul em dezembro de 1911."
+      },
+      "ht": {
+        "question": "Ki eksploratè nòvejyen sa a ki te premye rive nan Pòl Sid la?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Fridtjof Nansen",
+          "C": "David Livingstone",
+          "D": "Ernest Shackleton"
+        },
+        "explanation": "Roald Amundsen ak ekip li te rive nan Pòl Sid la nan mwa desanm 1911."
+      },
+      "de": {
+        "question": "Wer ist dieser norwegische Entdecker, der als Erster den Südpol erreichte?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Fridtjof Nansen",
+          "C": "David Livingstone",
+          "D": "Ernest Shackleton"
+        },
+        "explanation": "Roald Amundsen und sein Team erreichten den Südpol im Dezember 1911."
+      },
+      "ar": {
+        "question": "من هو المستكشف النرويجي الذي كان أول من وصل إلى القطب الجنوبي؟",
+        "options": {
+          "A": "رولد أموندسن",
+          "B": "فريتيوف نانسن",
+          "C": "ديفيد ليفينغستون",
+          "D": "إرنست شاكلتون"
+        },
+        "explanation": "وصل رولد أموندسن وفريقه إلى القطب الجنوبي في ديسمبر 1911."
+      },
+      "zh-CN": {
+        "question": "这位首位抵达南极点的挪威探险家是谁？",
+        "options": {
+          "A": "罗尔德·阿蒙森",
+          "B": "弗里乔夫·南森",
+          "C": "戴维·利文斯通",
+          "D": "欧内斯特·沙克尔顿"
+        },
+        "explanation": "罗尔德·阿蒙森和他的团队于1911年12月抵达南极点。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-010",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Davidlivingstone.jpg",
+    "imageAlt": "Portrait photographique de David Livingstone",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur écossais connu pour ses voyages en Afrique ?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "David Livingstone",
+          "C": "Roald Amundsen",
+          "D": "Marco Polo"
+        },
+        "explanation": "David Livingstone était un explorateur écossais qui a parcouru plusieurs régions d'Afrique australe et centrale."
+      },
+      "en": {
+        "question": "Who is this Scottish explorer known for his travels in Africa?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "David Livingstone",
+          "C": "Roald Amundsen",
+          "D": "Marco Polo"
+        },
+        "explanation": "David Livingstone was a Scottish explorer who traveled through parts of southern and central Africa."
+      },
+      "es": {
+        "question": "¿Quién es este explorador escocés conocido por sus viajes por África?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "David Livingstone",
+          "C": "Roald Amundsen",
+          "D": "Marco Polo"
+        },
+        "explanation": "David Livingstone fue un explorador escocés que recorrió regiones del África austral y central."
+      },
+      "pt": {
+        "question": "Quem é este explorador escocês conhecido pelas suas viagens em África?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "David Livingstone",
+          "C": "Roald Amundsen",
+          "D": "Marco Polo"
+        },
+        "explanation": "David Livingstone foi um explorador escocês que viajou por regiões da África Austral e Central."
+      },
+      "ht": {
+        "question": "Ki eksploratè ekosè sa a ki te fè anpil vwayaj ann Afrik?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "David Livingstone",
+          "C": "Roald Amundsen",
+          "D": "Marco Polo"
+        },
+        "explanation": "David Livingstone se te yon eksploratè ekosè ki te vwayaje nan plizyè rejyon ann Afrik sid ak santral."
+      },
+      "de": {
+        "question": "Wer ist dieser schottische Entdecker, der für seine Reisen in Afrika bekannt ist?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "David Livingstone",
+          "C": "Roald Amundsen",
+          "D": "Marco Polo"
+        },
+        "explanation": "David Livingstone war ein schottischer Entdecker, der Teile des südlichen und zentralen Afrikas bereiste."
+      },
+      "ar": {
+        "question": "من هو المستكشف الاسكتلندي المعروف برحلاته في أفريقيا؟",
+        "options": {
+          "A": "هنري هدسون",
+          "B": "ديفيد ليفينغستون",
+          "C": "رولد أموندسن",
+          "D": "ماركو بولو"
+        },
+        "explanation": "كان ديفيد ليفينغستون مستكشفاً اسكتلندياً جاب مناطق من أفريقيا الجنوبية والوسطى."
+      },
+      "zh-CN": {
+        "question": "这位以非洲探险闻名的苏格兰探险家是谁？",
+        "options": {
+          "A": "亨利·哈德逊",
+          "B": "戴维·利文斯通",
+          "C": "罗尔德·阿蒙森",
+          "D": "马可·波罗"
+        },
+        "explanation": "戴维·利文斯通是苏格兰探险家，曾游历非洲南部和中部的多个地区。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-011",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20de%20Hern%C3%A1n%20Cort%C3%A9s.jpg",
+    "imageAlt": "Portrait historique de Hernán Cortés",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet homme associé à la conquête de l'Empire aztèque ?",
+        "options": {
+          "A": "Francisco Pizarro",
+          "B": "Amerigo Vespucci",
+          "C": "Hernán Cortés",
+          "D": "John Cabot"
+        },
+        "explanation": "Hernán Cortés a dirigé la campagne espagnole qui a conduit à la chute de l'Empire aztèque au XVIe siècle."
+      },
+      "en": {
+        "question": "Who is this man associated with the conquest of the Aztec Empire?",
+        "options": {
+          "A": "Francisco Pizarro",
+          "B": "Amerigo Vespucci",
+          "C": "Hernán Cortés",
+          "D": "John Cabot"
+        },
+        "explanation": "Hernán Cortés led the Spanish campaign that resulted in the fall of the Aztec Empire in the 16th century."
+      },
+      "es": {
+        "question": "¿Quién es este hombre relacionado con la conquista del Imperio azteca?",
+        "options": {
+          "A": "Francisco Pizarro",
+          "B": "Américo Vespucio",
+          "C": "Hernán Cortés",
+          "D": "John Cabot"
+        },
+        "explanation": "Hernán Cortés dirigió la campaña española que condujo a la caída del Imperio azteca en el siglo XVI."
+      },
+      "pt": {
+        "question": "Quem é este homem associado à conquista do Império Asteca?",
+        "options": {
+          "A": "Francisco Pizarro",
+          "B": "Américo Vespúcio",
+          "C": "Hernán Cortés",
+          "D": "John Cabot"
+        },
+        "explanation": "Hernán Cortés liderou a campanha espanhola que levou à queda do Império Asteca no século XVI."
+      },
+      "ht": {
+        "question": "Ki moun sa a ki asosye ak konkèt Anpi Aztèk la?",
+        "options": {
+          "A": "Francisco Pizarro",
+          "B": "Amerigo Vespucci",
+          "C": "Hernán Cortés",
+          "D": "John Cabot"
+        },
+        "explanation": "Hernán Cortés te dirije kanpay panyòl ki te lakòz Anpi Aztèk la tonbe nan 16yèm syèk la."
+      },
+      "de": {
+        "question": "Wer ist dieser Mann, der mit der Eroberung des Aztekenreiches verbunden ist?",
+        "options": {
+          "A": "Francisco Pizarro",
+          "B": "Amerigo Vespucci",
+          "C": "Hernán Cortés",
+          "D": "John Cabot"
+        },
+        "explanation": "Hernán Cortés führte den spanischen Feldzug an, der im 16. Jahrhundert zum Fall des Aztekenreiches führte."
+      },
+      "ar": {
+        "question": "من هو الرجل المرتبط بغزو إمبراطورية الأزتك؟",
+        "options": {
+          "A": "فرانسيسكو بيزارو",
+          "B": "أمريكو فسبوتشي",
+          "C": "هيرنان كورتيس",
+          "D": "جون كابوت"
+        },
+        "explanation": "قاد هيرنان كورتيس الحملة الإسبانية التي أدت إلى سقوط إمبراطورية الأزتك في القرن السادس عشر."
+      },
+      "zh-CN": {
+        "question": "这位与征服阿兹特克帝国有关的人物是谁？",
+        "options": {
+          "A": "弗朗西斯科·皮萨罗",
+          "B": "亚美利哥·韦斯普奇",
+          "C": "埃尔南·科尔特斯",
+          "D": "约翰·卡伯特"
+        },
+        "explanation": "埃尔南·科尔特斯率领西班牙军队，于16世纪促成了阿兹特克帝国的覆灭。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-012",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Francisco%20Pizarro.jpg",
+    "imageAlt": "Portrait historique de Francisco Pizarro",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur espagnol associé à la conquête de l'Empire inca ?",
+        "options": {
+          "A": "Hernán Cortés",
+          "B": "Christophe Colomb",
+          "C": "John Cabot",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Francisco Pizarro a dirigé la conquête espagnole de l'Empire inca au XVIe siècle."
+      },
+      "en": {
+        "question": "Who is this Spanish explorer associated with the conquest of the Inca Empire?",
+        "options": {
+          "A": "Hernán Cortés",
+          "B": "Christopher Columbus",
+          "C": "John Cabot",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Francisco Pizarro led the Spanish conquest of the Inca Empire in the 16th century."
+      },
+      "es": {
+        "question": "¿Quién es este explorador español relacionado con la conquista del Imperio inca?",
+        "options": {
+          "A": "Hernán Cortés",
+          "B": "Cristóbal Colón",
+          "C": "John Cabot",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Francisco Pizarro dirigió la conquista española del Imperio inca en el siglo XVI."
+      },
+      "pt": {
+        "question": "Quem é este explorador espanhol associado à conquista do Império Inca?",
+        "options": {
+          "A": "Hernán Cortés",
+          "B": "Cristóvão Colombo",
+          "C": "John Cabot",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Francisco Pizarro liderou a conquista espanhola do Império Inca no século XVI."
+      },
+      "ht": {
+        "question": "Ki eksploratè panyòl sa a ki asosye ak konkèt Anpi Enka a?",
+        "options": {
+          "A": "Hernán Cortés",
+          "B": "Kristòf Kolon",
+          "C": "John Cabot",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Francisco Pizarro te dirije konkèt panyòl Anpi Enka a nan 16yèm syèk la."
+      },
+      "de": {
+        "question": "Wer ist dieser spanische Entdecker, der mit der Eroberung des Inkareiches verbunden ist?",
+        "options": {
+          "A": "Hernán Cortés",
+          "B": "Christoph Kolumbus",
+          "C": "John Cabot",
+          "D": "Francisco Pizarro"
+        },
+        "explanation": "Francisco Pizarro führte im 16. Jahrhundert die spanische Eroberung des Inkareiches an."
+      },
+      "ar": {
+        "question": "من هو المستكشف الإسباني المرتبط بغزو إمبراطورية الإنكا؟",
+        "options": {
+          "A": "هيرنان كورتيس",
+          "B": "كريستوفر كولومبوس",
+          "C": "جون كابوت",
+          "D": "فرانسيسكو بيزارو"
+        },
+        "explanation": "قاد فرانسيسكو بيزارو الغزو الإسباني لإمبراطورية الإنكا في القرن السادس عشر."
+      },
+      "zh-CN": {
+        "question": "这位与征服印加帝国有关的西班牙探险家是谁？",
+        "options": {
+          "A": "埃尔南·科尔特斯",
+          "B": "克里斯托弗·哥伦布",
+          "C": "约翰·卡伯特",
+          "D": "弗朗西斯科·皮萨罗"
+        },
+        "explanation": "弗朗西斯科·皮萨罗在16世纪率领西班牙人征服了印加帝国。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-013",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HenryHudson.jpg",
+    "imageAlt": "Gravure ancienne représentant Henry Hudson ; son apparence réelle est inconnue",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur anglais associé à l'exploration de l'Amérique du Nord ?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "John Cabot",
+          "C": "James Cook",
+          "D": "Francis Drake"
+        },
+        "explanation": "Henry Hudson a exploré plusieurs voies maritimes en Amérique du Nord. Aucun portrait authentique de lui n'est connu."
+      },
+      "en": {
+        "question": "Who is this English explorer associated with the exploration of North America?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "John Cabot",
+          "C": "James Cook",
+          "D": "Francis Drake"
+        },
+        "explanation": "Henry Hudson explored several waterways in North America. No authentic portrait of him is known."
+      },
+      "es": {
+        "question": "¿Quién es este explorador inglés relacionado con la exploración de América del Norte?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "John Cabot",
+          "C": "James Cook",
+          "D": "Francis Drake"
+        },
+        "explanation": "Henry Hudson exploró varias rutas marítimas de América del Norte. No se conoce ningún retrato auténtico suyo."
+      },
+      "pt": {
+        "question": "Quem é este explorador inglês associado à exploração da América do Norte?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "John Cabot",
+          "C": "James Cook",
+          "D": "Francis Drake"
+        },
+        "explanation": "Henry Hudson explorou várias vias marítimas na América do Norte. Não se conhece nenhum retrato autêntico dele."
+      },
+      "ht": {
+        "question": "Ki eksploratè anglè sa a ki te eksplore Amerik di Nò?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "John Cabot",
+          "C": "James Cook",
+          "D": "Francis Drake"
+        },
+        "explanation": "Henry Hudson te eksplore plizyè wout dlo nan Amerik di Nò. Pa gen okenn pòtrè otantik li ki konnen."
+      },
+      "de": {
+        "question": "Wer ist dieser englische Entdecker, der mit der Erforschung Nordamerikas verbunden ist?",
+        "options": {
+          "A": "Henry Hudson",
+          "B": "John Cabot",
+          "C": "James Cook",
+          "D": "Francis Drake"
+        },
+        "explanation": "Henry Hudson erforschte mehrere Wasserwege in Nordamerika. Ein authentisches Porträt von ihm ist nicht bekannt."
+      },
+      "ar": {
+        "question": "من هو المستكشف الإنجليزي المرتبط باستكشاف أمريكا الشمالية؟",
+        "options": {
+          "A": "هنري هدسون",
+          "B": "جون كابوت",
+          "C": "جيمس كوك",
+          "D": "فرانسيس دريك"
+        },
+        "explanation": "استكشف هنري هدسون عدة ممرات مائية في أمريكا الشمالية، ولا توجد صورة أصلية مؤكدة له."
+      },
+      "zh-CN": {
+        "question": "这位与北美探索有关的英国探险家是谁？",
+        "options": {
+          "A": "亨利·哈德逊",
+          "B": "约翰·卡伯特",
+          "C": "詹姆斯·库克",
+          "D": "弗朗西斯·德雷克"
+        },
+        "explanation": "亨利·哈德逊探索了北美的多条水道，但目前没有公认的真实肖像。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-014",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Cabot.jpg",
+    "imageAlt": "Portrait attribué à John Cabot",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur italien au service de l'Angleterre, associé à Terre-Neuve ?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Samuel de Champlain",
+          "D": "Henry Hudson"
+        },
+        "explanation": "John Cabot a exploré des régions de l'Atlantique nord pour le compte du roi d'Angleterre à la fin du XVe siècle."
+      },
+      "en": {
+        "question": "Who is this Italian explorer in English service, associated with Newfoundland?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Samuel de Champlain",
+          "D": "Henry Hudson"
+        },
+        "explanation": "John Cabot explored parts of the North Atlantic on behalf of the English crown in the late 15th century."
+      },
+      "es": {
+        "question": "¿Quién es este explorador italiano al servicio de Inglaterra, relacionado con Terranova?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Samuel de Champlain",
+          "D": "Henry Hudson"
+        },
+        "explanation": "John Cabot exploró regiones del Atlántico Norte al servicio de la corona inglesa a finales del siglo XV."
+      },
+      "pt": {
+        "question": "Quem é este explorador italiano ao serviço da Inglaterra, associado à Terra Nova?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Samuel de Champlain",
+          "D": "Henry Hudson"
+        },
+        "explanation": "John Cabot explorou regiões do Atlântico Norte ao serviço da coroa inglesa no final do século XV."
+      },
+      "ht": {
+        "question": "Ki eksploratè italyen sa a ki te travay pou Angletè epi ki asosye ak Newfoundland?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Samuel de Champlain",
+          "D": "Henry Hudson"
+        },
+        "explanation": "John Cabot te eksplore kèk rejyon nan Atlantik Nò pou kouwòn anglè a nan fen 15yèm syèk la."
+      },
+      "de": {
+        "question": "Wer ist dieser italienische Entdecker im englischen Dienst, der mit Neufundland verbunden ist?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Samuel de Champlain",
+          "D": "Henry Hudson"
+        },
+        "explanation": "John Cabot erkundete im späten 15. Jahrhundert im Auftrag der englischen Krone Teile des Nordatlantiks."
+      },
+      "ar": {
+        "question": "من هو المستكشف الإيطالي الذي عمل لصالح إنجلترا وارتبط بنيوفاوندلاند؟",
+        "options": {
+          "A": "جاك كارتييه",
+          "B": "جون كابوت",
+          "C": "صمويل دو شامبلان",
+          "D": "هنري هدسون"
+        },
+        "explanation": "استكشف جون كابوت مناطق من شمال المحيط الأطلسي لصالح التاج الإنجليزي في أواخر القرن الخامس عشر."
+      },
+      "zh-CN": {
+        "question": "这位受英格兰王室委托、与纽芬兰探索有关的意大利探险家是谁？",
+        "options": {
+          "A": "雅克·卡蒂埃",
+          "B": "约翰·卡伯特",
+          "C": "塞缪尔·德·尚普兰",
+          "D": "亨利·哈德逊"
+        },
+        "explanation": "约翰·卡伯特在15世纪末代表英格兰王室探索了北大西洋部分地区。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-015",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francis%20Drakes%20portrait%20in%20The%20World%20Encompassed.jpg",
+    "imageAlt": "Portrait historique de Sir Francis Drake",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce navigateur anglais connu pour avoir réalisé une circumnavigation ?",
+        "options": {
+          "A": "James Cook",
+          "B": "Henry Hudson",
+          "C": "Francis Drake",
+          "D": "John Cabot"
+        },
+        "explanation": "Francis Drake a dirigé une expédition qui a effectué une circumnavigation entre 1577 et 1580."
+      },
+      "en": {
+        "question": "Who is this English navigator known for completing a circumnavigation?",
+        "options": {
+          "A": "James Cook",
+          "B": "Henry Hudson",
+          "C": "Francis Drake",
+          "D": "John Cabot"
+        },
+        "explanation": "Francis Drake led an expedition that completed a circumnavigation between 1577 and 1580."
+      },
+      "es": {
+        "question": "¿Quién es este navegante inglés conocido por realizar una circunnavegación?",
+        "options": {
+          "A": "James Cook",
+          "B": "Henry Hudson",
+          "C": "Francis Drake",
+          "D": "John Cabot"
+        },
+        "explanation": "Francis Drake dirigió una expedición que completó una circunnavegación entre 1577 y 1580."
+      },
+      "pt": {
+        "question": "Quem é este navegador inglês conhecido por realizar uma circum-navegação?",
+        "options": {
+          "A": "James Cook",
+          "B": "Henry Hudson",
+          "C": "Francis Drake",
+          "D": "John Cabot"
+        },
+        "explanation": "Francis Drake liderou uma expedição que completou uma circum-navegação entre 1577 e 1580."
+      },
+      "ht": {
+        "question": "Ki navigatè anglè sa a ki te fè yon vwayaj wonn mond lan?",
+        "options": {
+          "A": "James Cook",
+          "B": "Henry Hudson",
+          "C": "Francis Drake",
+          "D": "John Cabot"
+        },
+        "explanation": "Francis Drake te dirije yon ekspedisyon ki te fè yon vwayaj wonn mond lan ant 1577 ak 1580."
+      },
+      "de": {
+        "question": "Wer ist dieser englische Seefahrer, der für eine Weltumsegelung bekannt ist?",
+        "options": {
+          "A": "James Cook",
+          "B": "Henry Hudson",
+          "C": "Francis Drake",
+          "D": "John Cabot"
+        },
+        "explanation": "Francis Drake leitete eine Expedition, die zwischen 1577 und 1580 die Welt umsegelte."
+      },
+      "ar": {
+        "question": "من هو الملاح الإنجليزي المعروف بإكمال رحلة حول العالم؟",
+        "options": {
+          "A": "جيمس كوك",
+          "B": "هنري هدسون",
+          "C": "فرانسيس دريك",
+          "D": "جون كابوت"
+        },
+        "explanation": "قاد فرانسيس دريك بعثة أكملت رحلة حول العالم بين عامي 1577 و1580."
+      },
+      "zh-CN": {
+        "question": "这位以完成环球航行而闻名的英国航海家是谁？",
+        "options": {
+          "A": "詹姆斯·库克",
+          "B": "亨利·哈德逊",
+          "C": "弗朗西斯·德雷克",
+          "D": "约翰·卡伯特"
+        },
+        "explanation": "弗朗西斯·德雷克率领的远征队于1577年至1580年间完成了环球航行。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-016",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Champlain.png",
+    "imageAlt": "Portrait traditionnel de Samuel de Champlain, représentation historique non authentifiée",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur français associé à la fondation de Québec ?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Henry Hudson",
+          "D": "Samuel de Champlain"
+        },
+        "explanation": "Samuel de Champlain a fondé la ville de Québec en 1608 et joué un rôle important dans l'exploration de la Nouvelle-France."
+      },
+      "en": {
+        "question": "Who is this French explorer associated with the founding of Quebec City?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Henry Hudson",
+          "D": "Samuel de Champlain"
+        },
+        "explanation": "Samuel de Champlain founded Quebec City in 1608 and played an important role in exploring New France."
+      },
+      "es": {
+        "question": "¿Quién es este explorador francés relacionado con la fundación de Quebec?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Henry Hudson",
+          "D": "Samuel de Champlain"
+        },
+        "explanation": "Samuel de Champlain fundó la ciudad de Quebec en 1608 y participó en la exploración de Nueva Francia."
+      },
+      "pt": {
+        "question": "Quem é este explorador francês associado à fundação da cidade de Quebec?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Henry Hudson",
+          "D": "Samuel de Champlain"
+        },
+        "explanation": "Samuel de Champlain fundou a cidade de Quebec em 1608 e participou na exploração da Nova França."
+      },
+      "ht": {
+        "question": "Ki eksploratè fransè sa a ki asosye ak fondasyon vil Kebèk?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Henry Hudson",
+          "D": "Samuel de Champlain"
+        },
+        "explanation": "Samuel de Champlain te fonde vil Kebèk an 1608 epi li te jwe yon gwo wòl nan eksplorasyon Nouvo Frans."
+      },
+      "de": {
+        "question": "Wer ist dieser französische Entdecker, der mit der Gründung von Québec verbunden ist?",
+        "options": {
+          "A": "Jacques Cartier",
+          "B": "John Cabot",
+          "C": "Henry Hudson",
+          "D": "Samuel de Champlain"
+        },
+        "explanation": "Samuel de Champlain gründete 1608 Québec und spielte eine wichtige Rolle bei der Erkundung Neufrankreichs."
+      },
+      "ar": {
+        "question": "من هو المستكشف الفرنسي المرتبط بتأسيس مدينة كيبيك؟",
+        "options": {
+          "A": "جاك كارتييه",
+          "B": "جون كابوت",
+          "C": "هنري هدسون",
+          "D": "صمويل دو شامبلان"
+        },
+        "explanation": "أسس صمويل دو شامبلان مدينة كيبيك عام 1608 وكان له دور مهم في استكشاف فرنسا الجديدة."
+      },
+      "zh-CN": {
+        "question": "这位与魁北克城建立有关的法国探险家是谁？",
+        "options": {
+          "A": "雅克·卡蒂埃",
+          "B": "约翰·卡伯特",
+          "C": "亨利·哈德逊",
+          "D": "塞缪尔·德·尚普兰"
+        },
+        "explanation": "塞缪尔·德·尚普兰于1608年建立魁北克城，并参与了新法兰西的探索。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-017",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/AbelTasman.jpg",
+    "imageAlt": "Détail d'une peinture représentant Abel Tasman avec sa famille",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur néerlandais associé à la découverte européenne de la Tasmanie ?",
+        "options": {
+          "A": "Abel Tasman",
+          "B": "James Cook",
+          "C": "Vasco de Gama",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Abel Tasman a atteint l'île aujourd'hui appelée Tasmanie en 1642 lors d'une expédition néerlandaise."
+      },
+      "en": {
+        "question": "Who is this Dutch explorer associated with the European discovery of Tasmania?",
+        "options": {
+          "A": "Abel Tasman",
+          "B": "James Cook",
+          "C": "Vasco da Gama",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Abel Tasman reached the island now called Tasmania in 1642 during a Dutch expedition."
+      },
+      "es": {
+        "question": "¿Quién es este explorador neerlandés relacionado con el descubrimiento europeo de Tasmania?",
+        "options": {
+          "A": "Abel Tasman",
+          "B": "James Cook",
+          "C": "Vasco da Gama",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Abel Tasman llegó en 1642 a la isla hoy llamada Tasmania durante una expedición neerlandesa."
+      },
+      "pt": {
+        "question": "Quem é este explorador neerlandês associado à descoberta europeia da Tasmânia?",
+        "options": {
+          "A": "Abel Tasman",
+          "B": "James Cook",
+          "C": "Vasco da Gama",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Abel Tasman chegou à ilha hoje chamada Tasmânia em 1642, durante uma expedição neerlandesa."
+      },
+      "ht": {
+        "question": "Ki eksploratè neyelandè sa a ki asosye ak dekouvèt Tasmani pa Ewopeyen yo?",
+        "options": {
+          "A": "Abel Tasman",
+          "B": "James Cook",
+          "C": "Vasco da Gama",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Abel Tasman te rive sou zile yo rele Tasmani jodi a an 1642 pandan yon ekspedisyon neyelandè."
+      },
+      "de": {
+        "question": "Wer ist dieser niederländische Entdecker, der mit der europäischen Entdeckung Tasmaniens verbunden ist?",
+        "options": {
+          "A": "Abel Tasman",
+          "B": "James Cook",
+          "C": "Vasco da Gama",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Abel Tasman erreichte 1642 während einer niederländischen Expedition die heute Tasmanien genannte Insel."
+      },
+      "ar": {
+        "question": "من هو المستكشف الهولندي المرتبط باكتشاف الأوروبيين لتسمانيا؟",
+        "options": {
+          "A": "أبيل تاسمان",
+          "B": "جيمس كوك",
+          "C": "فاسكو دا غاما",
+          "D": "بارتولوميو دياز"
+        },
+        "explanation": "وصل أبيل تاسمان إلى الجزيرة التي تُعرف اليوم بتسمانيا عام 1642 خلال رحلة هولندية."
+      },
+      "zh-CN": {
+        "question": "这位与欧洲人发现塔斯马尼亚有关的荷兰探险家是谁？",
+        "options": {
+          "A": "阿贝尔·塔斯曼",
+          "B": "詹姆斯·库克",
+          "C": "瓦斯科·达·伽马",
+          "D": "巴尔托洛梅乌·迪亚士"
+        },
+        "explanation": "阿贝尔·塔斯曼于1642年在一次荷兰远征中抵达今天称为塔斯马尼亚的岛屿。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-018",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20Cartier.jpg",
+    "imageAlt": "Portrait traditionnel attribué à Jacques Cartier ; aucune représentation authentique n'est confirmée",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur français associé à l'exploration du fleuve Saint-Laurent ?",
+        "options": {
+          "A": "Samuel de Champlain",
+          "B": "Jacques Cartier",
+          "C": "John Cabot",
+          "D": "Henry Hudson"
+        },
+        "explanation": "Jacques Cartier a exploré le golfe et le fleuve Saint-Laurent au XVIe siècle. Aucun portrait authentique de lui n'est connu."
+      },
+      "en": {
+        "question": "Who is this French explorer associated with the exploration of the St. Lawrence River?",
+        "options": {
+          "A": "Samuel de Champlain",
+          "B": "Jacques Cartier",
+          "C": "John Cabot",
+          "D": "Henry Hudson"
+        },
+        "explanation": "Jacques Cartier explored the Gulf and the St. Lawrence River in the 16th century. No authentic portrait of him is known."
+      },
+      "es": {
+        "question": "¿Quién es este explorador francés relacionado con la exploración del río San Lorenzo?",
+        "options": {
+          "A": "Samuel de Champlain",
+          "B": "Jacques Cartier",
+          "C": "John Cabot",
+          "D": "Henry Hudson"
+        },
+        "explanation": "Jacques Cartier exploró el golfo y el río San Lorenzo en el siglo XVI. No se conoce ningún retrato auténtico suyo."
+      },
+      "pt": {
+        "question": "Quem é este explorador francês associado à exploração do rio São Lourenço?",
+        "options": {
+          "A": "Samuel de Champlain",
+          "B": "Jacques Cartier",
+          "C": "John Cabot",
+          "D": "Henry Hudson"
+        },
+        "explanation": "Jacques Cartier explorou o golfo e o rio São Lourenço no século XVI. Não se conhece nenhum retrato autêntico dele."
+      },
+      "ht": {
+        "question": "Ki eksploratè fransè sa a ki asosye ak eksplorasyon Rivyè Sen-Loran an?",
+        "options": {
+          "A": "Samuel de Champlain",
+          "B": "Jacques Cartier",
+          "C": "John Cabot",
+          "D": "Henry Hudson"
+        },
+        "explanation": "Jacques Cartier te eksplore Gòlf ak Rivyè Sen-Loran an nan 16yèm syèk la. Pa gen pòtrè otantik li ki konfime."
+      },
+      "de": {
+        "question": "Wer ist dieser französische Entdecker, der mit der Erforschung des Sankt-Lorenz-Stroms verbunden ist?",
+        "options": {
+          "A": "Samuel de Champlain",
+          "B": "Jacques Cartier",
+          "C": "John Cabot",
+          "D": "Henry Hudson"
+        },
+        "explanation": "Jacques Cartier erforschte im 16. Jahrhundert den Sankt-Lorenz-Golf und den Fluss. Ein authentisches Porträt ist nicht bekannt."
+      },
+      "ar": {
+        "question": "من هو المستكشف الفرنسي المرتبط باستكشاف نهر سانت لورانس؟",
+        "options": {
+          "A": "صمويل دو شامبلان",
+          "B": "جاك كارتييه",
+          "C": "جون كابوت",
+          "D": "هنري هدسون"
+        },
+        "explanation": "استكشف جاك كارتييه خليج ونهر سانت لورانس في القرن السادس عشر، ولا توجد صورة أصلية مؤكدة له."
+      },
+      "zh-CN": {
+        "question": "这位与圣劳伦斯河探索有关的法国探险家是谁？",
+        "options": {
+          "A": "塞缪尔·德·尚普兰",
+          "B": "雅克·卡蒂埃",
+          "C": "约翰·卡伯特",
+          "D": "亨利·哈德逊"
+        },
+        "explanation": "雅克·卡蒂埃在16世纪探索了圣劳伦斯湾和圣劳伦斯河，但没有公认的真实肖像。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-019",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Fridtjof%20Nansen.jpg",
+    "imageAlt": "Portrait photographique de Fridtjof Nansen",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur norvégien connu pour ses expéditions dans l'Arctique ?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Ernest Shackleton",
+          "C": "Fridtjof Nansen",
+          "D": "David Livingstone"
+        },
+        "explanation": "Fridtjof Nansen était un explorateur polaire norvégien qui a mené d'importantes expéditions dans l'Arctique."
+      },
+      "en": {
+        "question": "Who is this Norwegian explorer known for his Arctic expeditions?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Ernest Shackleton",
+          "C": "Fridtjof Nansen",
+          "D": "David Livingstone"
+        },
+        "explanation": "Fridtjof Nansen was a Norwegian polar explorer who led important expeditions in the Arctic."
+      },
+      "es": {
+        "question": "¿Quién es este explorador noruego conocido por sus expediciones al Ártico?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Ernest Shackleton",
+          "C": "Fridtjof Nansen",
+          "D": "David Livingstone"
+        },
+        "explanation": "Fridtjof Nansen fue un explorador polar noruego que dirigió importantes expediciones en el Ártico."
+      },
+      "pt": {
+        "question": "Quem é este explorador norueguês conhecido pelas suas expedições ao Ártico?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Ernest Shackleton",
+          "C": "Fridtjof Nansen",
+          "D": "David Livingstone"
+        },
+        "explanation": "Fridtjof Nansen foi um explorador polar norueguês que liderou importantes expedições no Ártico."
+      },
+      "ht": {
+        "question": "Ki eksploratè nòvejyen sa a ki te fè ekspedisyon nan Aktik la?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Ernest Shackleton",
+          "C": "Fridtjof Nansen",
+          "D": "David Livingstone"
+        },
+        "explanation": "Fridtjof Nansen se te yon eksploratè polè nòvejyen ki te dirije gwo ekspedisyon nan Aktik la."
+      },
+      "de": {
+        "question": "Wer ist dieser norwegische Entdecker, der für seine Arktisexpeditionen bekannt ist?",
+        "options": {
+          "A": "Roald Amundsen",
+          "B": "Ernest Shackleton",
+          "C": "Fridtjof Nansen",
+          "D": "David Livingstone"
+        },
+        "explanation": "Fridtjof Nansen war ein norwegischer Polarforscher, der bedeutende Expeditionen in der Arktis leitete."
+      },
+      "ar": {
+        "question": "من هو المستكشف النرويجي المعروف برحلاته الاستكشافية في القطب الشمالي؟",
+        "options": {
+          "A": "رولد أموندسن",
+          "B": "إرنست شاكلتون",
+          "C": "فريتيوف نانسن",
+          "D": "ديفيد ليفينغستون"
+        },
+        "explanation": "كان فريتيوف نانسن مستكشفاً قطبياً نرويجياً قاد بعثات مهمة في القطب الشمالي."
+      },
+      "zh-CN": {
+        "question": "这位以北极探险闻名的挪威探险家是谁？",
+        "options": {
+          "A": "罗尔德·阿蒙森",
+          "B": "欧内斯特·沙克尔顿",
+          "C": "弗里乔夫·南森",
+          "D": "戴维·利文斯通"
+        },
+        "explanation": "弗里乔夫·南森是挪威极地探险家，曾率领重要的北极探险活动。"
+      }
+    }
+  },
+  {
+    "id": "PEO-003-020",
+    "categoryId": "people",
+    "seriesId": "PEO-003",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bartolomeu-Dias-217x300.jpg",
+    "imageAlt": "Représentation historique de Bartolomeu Dias",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet explorateur portugais connu pour avoir franchi le cap de Bonne-Espérance ?",
+        "options": {
+          "A": "Vasco de Gama",
+          "B": "Pedro Álvares Cabral",
+          "C": "Fernand de Magellan",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Bartolomeu Dias a franchi le cap de Bonne-Espérance en 1488, ouvrant une nouvelle perspective sur la route maritime vers l'océan Indien."
+      },
+      "en": {
+        "question": "Who is this Portuguese explorer known for rounding the Cape of Good Hope?",
+        "options": {
+          "A": "Vasco da Gama",
+          "B": "Pedro Álvares Cabral",
+          "C": "Ferdinand Magellan",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Bartolomeu Dias rounded the Cape of Good Hope in 1488, opening a new prospect for a sea route to the Indian Ocean."
+      },
+      "es": {
+        "question": "¿Quién es este explorador portugués conocido por doblar el cabo de Buena Esperanza?",
+        "options": {
+          "A": "Vasco da Gama",
+          "B": "Pedro Álvares Cabral",
+          "C": "Fernando de Magallanes",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Bartolomeu Dias dobló el cabo de Buena Esperanza en 1488, abriendo nuevas posibilidades para llegar al océano Índico por mar."
+      },
+      "pt": {
+        "question": "Quem é este explorador português conhecido por contornar o Cabo da Boa Esperança?",
+        "options": {
+          "A": "Vasco da Gama",
+          "B": "Pedro Álvares Cabral",
+          "C": "Fernão de Magalhães",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Bartolomeu Dias contornou o Cabo da Boa Esperança em 1488, abrindo novas possibilidades para a rota marítima até ao oceano Índico."
+      },
+      "ht": {
+        "question": "Ki eksploratè pòtigè sa a ki te pase nan Kap Bon Espwa a?",
+        "options": {
+          "A": "Vasco da Gama",
+          "B": "Pedro Álvares Cabral",
+          "C": "Ferdinand Magellan",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Bartolomeu Dias te pase nan Kap Bon Espwa a an 1488, sa ki te louvri nouvo posiblite pou rive nan Oseyan Endyen an pa lanmè."
+      },
+      "de": {
+        "question": "Wer ist dieser portugiesische Entdecker, der das Kap der Guten Hoffnung umrundete?",
+        "options": {
+          "A": "Vasco da Gama",
+          "B": "Pedro Álvares Cabral",
+          "C": "Ferdinand Magellan",
+          "D": "Bartolomeu Dias"
+        },
+        "explanation": "Bartolomeu Dias umrundete 1488 das Kap der Guten Hoffnung und eröffnete neue Möglichkeiten für einen Seeweg zum Indischen Ozean."
+      },
+      "ar": {
+        "question": "من هو المستكشف البرتغالي المعروف بالدوران حول رأس الرجاء الصالح؟",
+        "options": {
+          "A": "فاسكو دا غاما",
+          "B": "بيدرو ألفاريش كابرال",
+          "C": "فرديناند ماجلان",
+          "D": "بارتولوميو دياز"
+        },
+        "explanation": "دار بارتولوميو دياز حول رأس الرجاء الصالح عام 1488، مما فتح آفاقاً جديدة للطريق البحري إلى المحيط الهندي."
+      },
+      "zh-CN": {
+        "question": "这位以绕过好望角而闻名的葡萄牙探险家是谁？",
+        "options": {
+          "A": "瓦斯科·达·伽马",
+          "B": "佩德罗·卡布拉尔",
+          "C": "斐迪南·麦哲伦",
+          "D": "巴尔托洛梅乌·迪亚士"
+        },
+        "explanation": "巴尔托洛梅乌·迪亚士于1488年绕过好望角，为通往印度洋的海上航线开辟了新方向。"
+      }
+    }
+  }
+]

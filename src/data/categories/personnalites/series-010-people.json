@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-010-001",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci.jpg",
+    "imageAlt": "Portrait de Léonard de Vinci",
+    "translations": {
+      "fr": {
+        "question": "Quel artiste italien a peint La Joconde ?",
+        "options": {
+          "A": "Léonard de Vinci",
+          "B": "Michel-Ange",
+          "C": "Raphaël",
+          "D": "Donatello"
+        },
+        "explanation": "Léonard de Vinci a peint La Joconde, célèbre pour son sourire mystérieux."
+      },
+      "en": {
+        "question": "Which Italian artist painted the Mona Lisa?",
+        "options": {
+          "A": "Leonardo da Vinci",
+          "B": "Michelangelo",
+          "C": "Raphael",
+          "D": "Donatello"
+        },
+        "explanation": "Leonardo da Vinci painted the Mona Lisa, famous for its mysterious smile."
+      },
+      "es": {
+        "question": "¿Qué artista italiano pintó la Mona Lisa?",
+        "options": {
+          "A": "Leonardo da Vinci",
+          "B": "Miguel Ángel",
+          "C": "Rafael",
+          "D": "Donatello"
+        },
+        "explanation": "Leonardo da Vinci pintó la Mona Lisa, famosa por su sonrisa misteriosa."
+      },
+      "pt": {
+        "question": "Qual artista italiano pintou a Mona Lisa?",
+        "options": {
+          "A": "Leonardo da Vinci",
+          "B": "Michelangelo",
+          "C": "Rafael",
+          "D": "Donatello"
+        },
+        "explanation": "Leonardo da Vinci pintou a Mona Lisa, famosa pelo seu sorriso misterioso."
+      },
+      "ht": {
+        "question": "Ki atis italyen ki te pentire Mona Lisa?",
+        "options": {
+          "A": "Leonardo da Vinci",
+          "B": "Michelangelo",
+          "C": "Raphael",
+          "D": "Donatello"
+        },
+        "explanation": "Leonardo da Vinci te pentire Mona Lisa, yon tablo ki pi popilè pou souri misterye li."
+      },
+      "de": {
+        "question": "Welcher italienische Künstler malte die Mona Lisa?",
+        "options": {
+          "A": "Leonardo da Vinci",
+          "B": "Michelangelo",
+          "C": "Raffael",
+          "D": "Donatello"
+        },
+        "explanation": "Leonardo da Vinci malte die Mona Lisa, die für ihr geheimnisvolles Lächeln bekannt ist."
+      },
+      "ar": {
+        "question": "أي فنان إيطالي رسم لوحة الموناليزا؟",
+        "options": {
+          "A": "ليوناردو دا فينشي",
+          "B": "ميكيلانجيلو",
+          "C": "رافائيل",
+          "D": "دوناتيلو"
+        },
+        "explanation": "رسم ليوناردو دا فينشي لوحة الموناليزا المشهورة بابتسامتها الغامضة."
+      },
+      "zh-CN": {
+        "question": "哪位意大利艺术家创作了《蒙娜丽莎》？",
+        "options": {
+          "A": "列奥纳多·达·芬奇",
+          "B": "米开朗基罗",
+          "C": "拉斐尔",
+          "D": "多纳太罗"
+        },
+        "explanation": "列奥纳多·达·芬奇创作了以神秘微笑闻名的《蒙娜丽莎》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-002",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Daniele_da_Volterra.jpg",
+    "imageAlt": "Portrait de Michel-Ange",
+    "translations": {
+      "fr": {
+        "question": "Quel sculpteur a réalisé la célèbre statue de David ?",
+        "options": {
+          "A": "Bernin",
+          "B": "Michel-Ange",
+          "C": "Rodin",
+          "D": "Donatello"
+        },
+        "explanation": "Michel-Ange a sculpté le David, chef-d'œuvre de la Renaissance italienne."
+      },
+      "en": {
+        "question": "Which sculptor created the famous statue of David?",
+        "options": {
+          "A": "Bernini",
+          "B": "Michelangelo",
+          "C": "Rodin",
+          "D": "Donatello"
+        },
+        "explanation": "Michelangelo sculpted David, a masterpiece of the Italian Renaissance."
+      },
+      "es": {
+        "question": "¿Qué escultor creó la famosa estatua de David?",
+        "options": {
+          "A": "Bernini",
+          "B": "Miguel Ángel",
+          "C": "Rodin",
+          "D": "Donatello"
+        },
+        "explanation": "Miguel Ángel esculpió el David, una obra maestra del Renacimiento italiano."
+      },
+      "pt": {
+        "question": "Qual escultor criou a famosa estátua de David?",
+        "options": {
+          "A": "Bernini",
+          "B": "Michelangelo",
+          "C": "Rodin",
+          "D": "Donatello"
+        },
+        "explanation": "Michelangelo esculpiu o David, uma obra-prima do Renascimento italiano."
+      },
+      "ht": {
+        "question": "Ki eskiltè ki te fè pi popilè estati David la?",
+        "options": {
+          "A": "Bernini",
+          "B": "Michelangelo",
+          "C": "Rodin",
+          "D": "Donatello"
+        },
+        "explanation": "Michelangelo te eskilte David, yon gwo chèdèv Renesans italyen an."
+      },
+      "de": {
+        "question": "Welcher Bildhauer schuf die berühmte Statue David?",
+        "options": {
+          "A": "Bernini",
+          "B": "Michelangelo",
+          "C": "Rodin",
+          "D": "Donatello"
+        },
+        "explanation": "Michelangelo schuf David, ein Meisterwerk der italienischen Renaissance."
+      },
+      "ar": {
+        "question": "أي نحات صنع تمثال داود الشهير؟",
+        "options": {
+          "A": "برنيني",
+          "B": "ميكيلانجيلو",
+          "C": "رودان",
+          "D": "دوناتيلو"
+        },
+        "explanation": "نحت ميكيلانجيلو تمثال داود، وهو تحفة من عصر النهضة الإيطالية."
+      },
+      "zh-CN": {
+        "question": "哪位雕塑家创作了著名的大卫像？",
+        "options": {
+          "A": "贝尔尼尼",
+          "B": "米开朗基罗",
+          "C": "罗丹",
+          "D": "多纳太罗"
+        },
+        "explanation": "米开朗基罗创作了大卫像，这是意大利文艺复兴时期的杰作。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-003",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
+    "imageAlt": "Autoportrait de Vincent van Gogh",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre est l'auteur de La Nuit étoilée ?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Paul Cézanne",
+          "C": "Vincent van Gogh",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Vincent van Gogh a peint La Nuit étoilée en 1889."
+      },
+      "en": {
+        "question": "Which painter created The Starry Night?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Paul Cézanne",
+          "C": "Vincent van Gogh",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Vincent van Gogh painted The Starry Night in 1889."
+      },
+      "es": {
+        "question": "¿Qué pintor creó La noche estrellada?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Paul Cézanne",
+          "C": "Vincent van Gogh",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Vincent van Gogh pintó La noche estrellada en 1889."
+      },
+      "pt": {
+        "question": "Qual pintor criou A Noite Estrelada?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Paul Cézanne",
+          "C": "Vincent van Gogh",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Vincent van Gogh pintou A Noite Estrelada em 1889."
+      },
+      "ht": {
+        "question": "Ki pent ki te kreye tablo Lannwit Zetwal la?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Paul Cézanne",
+          "C": "Vincent van Gogh",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Vincent van Gogh te pentire Lannwit Zetwal la an 1889."
+      },
+      "de": {
+        "question": "Welcher Maler schuf das Gemälde Sternennacht?",
+        "options": {
+          "A": "Claude Monet",
+          "B": "Paul Cézanne",
+          "C": "Vincent van Gogh",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Vincent van Gogh malte die Sternennacht im Jahr 1889."
+      },
+      "ar": {
+        "question": "أي رسام رسم لوحة ليلة النجوم؟",
+        "options": {
+          "A": "كلود مونيه",
+          "B": "بول سيزان",
+          "C": "فنسنت فان غوخ",
+          "D": "بابلو بيكاسو"
+        },
+        "explanation": "رسم فنسنت فان غوخ لوحة ليلة النجوم عام 1889."
+      },
+      "zh-CN": {
+        "question": "哪位画家创作了《星月夜》？",
+        "options": {
+          "A": "克洛德·莫奈",
+          "B": "保罗·塞尚",
+          "C": "文森特·梵高",
+          "D": "巴勃罗·毕加索"
+        },
+        "explanation": "文森特·梵高于1889年创作了《星月夜》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-004",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_picasso_1.jpg",
+    "imageAlt": "Portrait de Pablo Picasso",
+    "translations": {
+      "fr": {
+        "question": "Quel artiste espagnol est l'un des fondateurs du cubisme ?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Francisco de Goya",
+          "C": "Joan Miró",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Pablo Picasso, avec Georges Braque, a joué un rôle majeur dans la naissance du cubisme."
+      },
+      "en": {
+        "question": "Which Spanish artist was one of the founders of Cubism?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Francisco de Goya",
+          "C": "Joan Miró",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Pablo Picasso, together with Georges Braque, played a major role in the birth of Cubism."
+      },
+      "es": {
+        "question": "¿Qué artista español fue uno de los fundadores del cubismo?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Francisco de Goya",
+          "C": "Joan Miró",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Pablo Picasso, junto con Georges Braque, desempeñó un papel fundamental en el nacimiento del cubismo."
+      },
+      "pt": {
+        "question": "Qual artista espanhol foi um dos fundadores do cubismo?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Francisco de Goya",
+          "C": "Joan Miró",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Pablo Picasso, junto com Georges Braque, teve um papel importante no nascimento do cubismo."
+      },
+      "ht": {
+        "question": "Ki atis panyòl ki te youn nan fondatè kibis la?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Francisco de Goya",
+          "C": "Joan Miró",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Pablo Picasso ak Georges Braque te jwe yon gwo wòl nan nesans kibis la."
+      },
+      "de": {
+        "question": "Welcher spanische Künstler war einer der Begründer des Kubismus?",
+        "options": {
+          "A": "Salvador Dalí",
+          "B": "Francisco de Goya",
+          "C": "Joan Miró",
+          "D": "Pablo Picasso"
+        },
+        "explanation": "Pablo Picasso spielte zusammen mit Georges Braque eine wichtige Rolle bei der Entstehung des Kubismus."
+      },
+      "ar": {
+        "question": "أي فنان إسباني كان من مؤسسي المدرسة التكعيبية؟",
+        "options": {
+          "A": "سلفادور دالي",
+          "B": "فرانسيسكو غويا",
+          "C": "خوان ميرو",
+          "D": "بابلو بيكاسو"
+        },
+        "explanation": "لعب بابلو بيكاسو، مع جورج براك، دورًا مهمًا في نشأة التكعيبية."
+      },
+      "zh-CN": {
+        "question": "哪位西班牙艺术家是立体主义的创始人之一？",
+        "options": {
+          "A": "萨尔瓦多·达利",
+          "B": "弗朗西斯科·戈雅",
+          "C": "胡安·米罗",
+          "D": "巴勃罗·毕加索"
+        },
+        "explanation": "巴勃罗·毕加索与乔治·布拉克共同推动了立体主义的诞生。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-005",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+    "imageAlt": "Photographie de Frida Kahlo",
+    "translations": {
+      "fr": {
+        "question": "Quelle artiste mexicaine est célèbre pour ses nombreux autoportraits ?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Georgia O'Keeffe",
+          "C": "Tamara de Lempicka",
+          "D": "Berthe Morisot"
+        },
+        "explanation": "Frida Kahlo a réalisé de nombreux autoportraits inspirés de sa vie et de son identité."
+      },
+      "en": {
+        "question": "Which Mexican artist is famous for her many self-portraits?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Georgia O'Keeffe",
+          "C": "Tamara de Lempicka",
+          "D": "Berthe Morisot"
+        },
+        "explanation": "Frida Kahlo created many self-portraits inspired by her life and identity."
+      },
+      "es": {
+        "question": "¿Qué artista mexicana es famosa por sus numerosos autorretratos?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Georgia O'Keeffe",
+          "C": "Tamara de Lempicka",
+          "D": "Berthe Morisot"
+        },
+        "explanation": "Frida Kahlo creó numerosos autorretratos inspirados en su vida y su identidad."
+      },
+      "pt": {
+        "question": "Qual artista mexicana é famosa por seus muitos autorretratos?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Georgia O'Keeffe",
+          "C": "Tamara de Lempicka",
+          "D": "Berthe Morisot"
+        },
+        "explanation": "Frida Kahlo criou muitos autorretratos inspirados em sua vida e identidade."
+      },
+      "ht": {
+        "question": "Ki atis meksikèn ki pi popilè pou anpil pòtrè li te fè tèt li?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Georgia O'Keeffe",
+          "C": "Tamara de Lempicka",
+          "D": "Berthe Morisot"
+        },
+        "explanation": "Frida Kahlo te fè anpil pòtrè tèt li ki te enspire pa lavi li ak idantite li."
+      },
+      "de": {
+        "question": "Welche mexikanische Künstlerin ist für ihre vielen Selbstporträts bekannt?",
+        "options": {
+          "A": "Frida Kahlo",
+          "B": "Georgia O'Keeffe",
+          "C": "Tamara de Lempicka",
+          "D": "Berthe Morisot"
+        },
+        "explanation": "Frida Kahlo schuf viele Selbstporträts, die von ihrem Leben und ihrer Identität inspiriert waren."
+      },
+      "ar": {
+        "question": "أي فنانة مكسيكية اشتهرت بصورها الذاتية العديدة؟",
+        "options": {
+          "A": "فريدا كاهلو",
+          "B": "جورجيا أوكيف",
+          "C": "تامارا دي ليمبيكا",
+          "D": "بيرث موريسو"
+        },
+        "explanation": "أنجزت فريدا كاهلو العديد من الصور الذاتية المستوحاة من حياتها وهويتها."
+      },
+      "zh-CN": {
+        "question": "哪位墨西哥女艺术家以大量自画像而闻名？",
+        "options": {
+          "A": "弗里达·卡罗",
+          "B": "乔治亚·欧姬芙",
+          "C": "塔玛拉·德·蓝碧嘉",
+          "D": "贝尔特·莫里索"
+        },
+        "explanation": "弗里达·卡罗创作了许多以她的生活和身份为灵感的自画像。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-006",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_1899_Nadar.jpg",
+    "imageAlt": "Portrait de Claude Monet",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre français a donné son nom au mouvement impressionniste avec son tableau Impression, soleil levant ?",
+        "options": {
+          "A": "Édouard Manet",
+          "B": "Claude Monet",
+          "C": "Paul Gauguin",
+          "D": "Auguste Renoir"
+        },
+        "explanation": "Le tableau Impression, soleil levant de Claude Monet a contribué à donner son nom à l'impressionnisme."
+      },
+      "en": {
+        "question": "Which French painter helped name Impressionism with his painting Impression, Sunrise?",
+        "options": {
+          "A": "Édouard Manet",
+          "B": "Claude Monet",
+          "C": "Paul Gauguin",
+          "D": "Auguste Renoir"
+        },
+        "explanation": "Claude Monet's painting Impression, Sunrise helped give Impressionism its name."
+      },
+      "es": {
+        "question": "¿Qué pintor francés ayudó a dar nombre al impresionismo con su obra Impresión, sol naciente?",
+        "options": {
+          "A": "Édouard Manet",
+          "B": "Claude Monet",
+          "C": "Paul Gauguin",
+          "D": "Auguste Renoir"
+        },
+        "explanation": "La obra Impresión, sol naciente de Claude Monet ayudó a dar nombre al impresionismo."
+      },
+      "pt": {
+        "question": "Qual pintor francês ajudou a dar nome ao impressionismo com sua obra Impressão, nascer do sol?",
+        "options": {
+          "A": "Édouard Manet",
+          "B": "Claude Monet",
+          "C": "Paul Gauguin",
+          "D": "Auguste Renoir"
+        },
+        "explanation": "A obra Impressão, nascer do sol, de Claude Monet, ajudou a dar nome ao impressionismo."
+      },
+      "ht": {
+        "question": "Ki pent franse ki te ede bay mouvman enpresyonis la non li ak tablo Enpresyon, solèy leve?",
+        "options": {
+          "A": "Édouard Manet",
+          "B": "Claude Monet",
+          "C": "Paul Gauguin",
+          "D": "Auguste Renoir"
+        },
+        "explanation": "Tablo Enpresyon, solèy leve Claude Monet la te ede bay enpresyonis la non li."
+      },
+      "de": {
+        "question": "Welcher französische Maler half mit seinem Bild Impression, Sonnenaufgang, dem Impressionismus seinen Namen zu geben?",
+        "options": {
+          "A": "Édouard Manet",
+          "B": "Claude Monet",
+          "C": "Paul Gauguin",
+          "D": "Auguste Renoir"
+        },
+        "explanation": "Claude Monets Bild Impression, Sonnenaufgang, trug zur Namensgebung des Impressionismus bei."
+      },
+      "ar": {
+        "question": "أي رسام فرنسي ساعدت لوحته انطباع، شروق الشمس في تسمية الحركة الانطباعية؟",
+        "options": {
+          "A": "إدوار مانيه",
+          "B": "كلود مونيه",
+          "C": "بول غوغان",
+          "D": "أوغست رينوار"
+        },
+        "explanation": "ساعدت لوحة انطباع، شروق الشمس لكلود مونيه في إطلاق اسم الانطباعية."
+      },
+      "zh-CN": {
+        "question": "哪位法国画家的《日出·印象》帮助印象派得名？",
+        "options": {
+          "A": "爱德华·马奈",
+          "B": "克洛德·莫奈",
+          "C": "保罗·高更",
+          "D": "奥古斯特·雷诺阿"
+        },
+        "explanation": "克洛德·莫奈的《日出·印象》帮助印象派获得了名称。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-007",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+    "imageAlt": "Autoportrait de Rembrandt",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre néerlandais est connu pour ses nombreux autoportraits et son utilisation de la lumière ?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Pieter Bruegel"
+        },
+        "explanation": "Rembrandt est célèbre pour ses autoportraits et sa maîtrise du clair-obscur."
+      },
+      "en": {
+        "question": "Which Dutch painter is known for his many self-portraits and use of light?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Pieter Bruegel"
+        },
+        "explanation": "Rembrandt is famous for his self-portraits and mastery of chiaroscuro."
+      },
+      "es": {
+        "question": "¿Qué pintor neerlandés es conocido por sus numerosos autorretratos y el uso de la luz?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Pieter Bruegel"
+        },
+        "explanation": "Rembrandt es famoso por sus autorretratos y su dominio del claroscuro."
+      },
+      "pt": {
+        "question": "Qual pintor neerlandês é conhecido por seus muitos autorretratos e pelo uso da luz?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Pieter Bruegel"
+        },
+        "explanation": "Rembrandt é famoso por seus autorretratos e pelo domínio do claro-escuro."
+      },
+      "ht": {
+        "question": "Ki pent neyelandè ki te konnen pou anpil pòtrè tèt li ak fason li sèvi ak limyè?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Pieter Bruegel"
+        },
+        "explanation": "Rembrandt te vin popilè pou pòtrè tèt li ak metriz li nan jwèt limyè ak lonbraj."
+      },
+      "de": {
+        "question": "Welcher niederländische Maler ist für seine vielen Selbstporträts und seinen Umgang mit Licht bekannt?",
+        "options": {
+          "A": "Johannes Vermeer",
+          "B": "Frans Hals",
+          "C": "Rembrandt",
+          "D": "Pieter Bruegel"
+        },
+        "explanation": "Rembrandt ist für seine Selbstporträts und seine Beherrschung von Licht und Schatten berühmt."
+      },
+      "ar": {
+        "question": "أي رسام هولندي اشتهر بصوره الذاتية العديدة واستخدامه للضوء؟",
+        "options": {
+          "A": "يوهانس فيرمير",
+          "B": "فرانس هالس",
+          "C": "رامبرانت",
+          "D": "بيتر بروغل"
+        },
+        "explanation": "اشتهر رامبرانت بصوره الذاتية وإتقانه لتقنية الضوء والظل."
+      },
+      "zh-CN": {
+        "question": "哪位荷兰画家以大量自画像和光线运用而闻名？",
+        "options": {
+          "A": "约翰内斯·维米尔",
+          "B": "弗兰斯·哈尔斯",
+          "C": "伦勃朗",
+          "D": "彼得·勃鲁盖尔"
+        },
+        "explanation": "伦勃朗以自画像和对明暗对比技法的掌握而闻名。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-008",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salvador_Dali_NYWTS.jpg",
+    "imageAlt": "Portrait de Salvador Dalí",
+    "translations": {
+      "fr": {
+        "question": "Quel peintre espagnol est associé au tableau La Persistance de la mémoire, avec ses montres molles ?",
+        "options": {
+          "A": "Joan Miró",
+          "B": "Diego Velázquez",
+          "C": "Francisco de Goya",
+          "D": "Salvador Dalí"
+        },
+        "explanation": "Salvador Dalí a peint La Persistance de la mémoire, une œuvre emblématique du surréalisme."
+      },
+      "en": {
+        "question": "Which Spanish painter is associated with The Persistence of Memory and its melting clocks?",
+        "options": {
+          "A": "Joan Miró",
+          "B": "Diego Velázquez",
+          "C": "Francisco de Goya",
+          "D": "Salvador Dalí"
+        },
+        "explanation": "Salvador Dalí painted The Persistence of Memory, an iconic Surrealist work."
+      },
+      "es": {
+        "question": "¿Qué pintor español está asociado con La persistencia de la memoria y sus relojes blandos?",
+        "options": {
+          "A": "Joan Miró",
+          "B": "Diego Velázquez",
+          "C": "Francisco de Goya",
+          "D": "Salvador Dalí"
+        },
+        "explanation": "Salvador Dalí pintó La persistencia de la memoria, una obra emblemática del surrealismo."
+      },
+      "pt": {
+        "question": "Qual pintor espanhol está associado à obra A Persistência da Memória e seus relógios derretidos?",
+        "options": {
+          "A": "Joan Miró",
+          "B": "Diego Velázquez",
+          "C": "Francisco de Goya",
+          "D": "Salvador Dalí"
+        },
+        "explanation": "Salvador Dalí pintou A Persistência da Memória, uma obra emblemática do surrealismo."
+      },
+      "ht": {
+        "question": "Ki pent panyòl ki asosye ak tablo Pèsistans memwa a ak mont ki sanble ap fonn yo?",
+        "options": {
+          "A": "Joan Miró",
+          "B": "Diego Velázquez",
+          "C": "Francisco de Goya",
+          "D": "Salvador Dalí"
+        },
+        "explanation": "Salvador Dalí te pentire Pèsistans memwa a, yon gwo zèv mouvman siréyalis la."
+      },
+      "de": {
+        "question": "Welcher spanische Maler ist mit dem Gemälde Die Beständigkeit der Erinnerung und seinen zerfließenden Uhren verbunden?",
+        "options": {
+          "A": "Joan Miró",
+          "B": "Diego Velázquez",
+          "C": "Francisco de Goya",
+          "D": "Salvador Dalí"
+        },
+        "explanation": "Salvador Dalí malte Die Beständigkeit der Erinnerung, ein berühmtes Werk des Surrealismus."
+      },
+      "ar": {
+        "question": "أي رسام إسباني ارتبط بلوحة إصرار الذاكرة وساعاتها الذائبة؟",
+        "options": {
+          "A": "خوان ميرو",
+          "B": "دييغو فيلاثكيث",
+          "C": "فرانسيسكو غويا",
+          "D": "سلفادور دالي"
+        },
+        "explanation": "رسم سلفادور دالي لوحة إصرار الذاكرة، وهي من أشهر أعمال السريالية."
+      },
+      "zh-CN": {
+        "question": "哪位西班牙画家与有着软化时钟的《记忆的永恒》有关？",
+        "options": {
+          "A": "胡安·米罗",
+          "B": "迭戈·委拉斯开兹",
+          "C": "弗朗西斯科·戈雅",
+          "D": "萨尔瓦多·达利"
+        },
+        "explanation": "萨尔瓦多·达利创作了《记忆的永恒》，这是超现实主义的代表作。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-009",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_van_Beethoven.jpg",
+    "imageAlt": "Portrait de Ludwig van Beethoven",
+    "translations": {
+      "fr": {
+        "question": "Quel compositeur allemand a écrit la Neuvième Symphonie ?",
+        "options": {
+          "A": "Ludwig van Beethoven",
+          "B": "Johann Sebastian Bach",
+          "C": "Richard Wagner",
+          "D": "Johannes Brahms"
+        },
+        "explanation": "Beethoven a composé sa Neuvième Symphonie, qui comprend l'Ode à la joie."
+      },
+      "en": {
+        "question": "Which German composer wrote the Ninth Symphony?",
+        "options": {
+          "A": "Ludwig van Beethoven",
+          "B": "Johann Sebastian Bach",
+          "C": "Richard Wagner",
+          "D": "Johannes Brahms"
+        },
+        "explanation": "Beethoven composed his Ninth Symphony, which includes the Ode to Joy."
+      },
+      "es": {
+        "question": "¿Qué compositor alemán escribió la Novena Sinfonía?",
+        "options": {
+          "A": "Ludwig van Beethoven",
+          "B": "Johann Sebastian Bach",
+          "C": "Richard Wagner",
+          "D": "Johannes Brahms"
+        },
+        "explanation": "Beethoven compuso su Novena Sinfonía, que incluye la Oda a la alegría."
+      },
+      "pt": {
+        "question": "Qual compositor alemão escreveu a Nona Sinfonia?",
+        "options": {
+          "A": "Ludwig van Beethoven",
+          "B": "Johann Sebastian Bach",
+          "C": "Richard Wagner",
+          "D": "Johannes Brahms"
+        },
+        "explanation": "Beethoven compôs sua Nona Sinfonia, que inclui a Ode à Alegria."
+      },
+      "ht": {
+        "question": "Ki konpozitè alman ki te ekri Nevyèm Senfoni a?",
+        "options": {
+          "A": "Ludwig van Beethoven",
+          "B": "Johann Sebastian Bach",
+          "C": "Richard Wagner",
+          "D": "Johannes Brahms"
+        },
+        "explanation": "Beethoven te konpoze Nevyèm Senfoni li a, ki gen ladan l Ode pou lajwa."
+      },
+      "de": {
+        "question": "Welcher deutsche Komponist schrieb die Neunte Sinfonie?",
+        "options": {
+          "A": "Ludwig van Beethoven",
+          "B": "Johann Sebastian Bach",
+          "C": "Richard Wagner",
+          "D": "Johannes Brahms"
+        },
+        "explanation": "Beethoven komponierte seine Neunte Sinfonie, die die Ode an die Freude enthält."
+      },
+      "ar": {
+        "question": "أي ملحن ألماني ألّف السيمفونية التاسعة؟",
+        "options": {
+          "A": "لودفيغ فان بيتهوفن",
+          "B": "يوهان سباستيان باخ",
+          "C": "ريتشارد فاغنر",
+          "D": "يوهانس برامز"
+        },
+        "explanation": "ألّف بيتهوفن سيمفونيته التاسعة التي تتضمن نشيد الفرح."
+      },
+      "zh-CN": {
+        "question": "哪位德国作曲家创作了《第九交响曲》？",
+        "options": {
+          "A": "路德维希· van·贝多芬",
+          "B": "约翰·塞巴斯蒂安·巴赫",
+          "C": "理查德·瓦格纳",
+          "D": "约翰内斯·勃拉姆斯"
+        },
+        "explanation": "贝多芬创作了《第九交响曲》，其中包含《欢乐颂》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-010",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolfgang-amadeus-mozart_1.jpg",
+    "imageAlt": "Portrait de Wolfgang Amadeus Mozart",
+    "translations": {
+      "fr": {
+        "question": "Quel compositeur autrichien a créé l'opéra La Flûte enchantée ?",
+        "options": {
+          "A": "Joseph Haydn",
+          "B": "Wolfgang Amadeus Mozart",
+          "C": "Franz Schubert",
+          "D": "Antonio Vivaldi"
+        },
+        "explanation": "Mozart a composé La Flûte enchantée, créée à Vienne en 1791."
+      },
+      "en": {
+        "question": "Which Austrian composer created the opera The Magic Flute?",
+        "options": {
+          "A": "Joseph Haydn",
+          "B": "Wolfgang Amadeus Mozart",
+          "C": "Franz Schubert",
+          "D": "Antonio Vivaldi"
+        },
+        "explanation": "Mozart composed The Magic Flute, which premiered in Vienna in 1791."
+      },
+      "es": {
+        "question": "¿Qué compositor austríaco creó la ópera La flauta mágica?",
+        "options": {
+          "A": "Joseph Haydn",
+          "B": "Wolfgang Amadeus Mozart",
+          "C": "Franz Schubert",
+          "D": "Antonio Vivaldi"
+        },
+        "explanation": "Mozart compuso La flauta mágica, estrenada en Viena en 1791."
+      },
+      "pt": {
+        "question": "Qual compositor austríaco criou a ópera A Flauta Mágica?",
+        "options": {
+          "A": "Joseph Haydn",
+          "B": "Wolfgang Amadeus Mozart",
+          "C": "Franz Schubert",
+          "D": "Antonio Vivaldi"
+        },
+        "explanation": "Mozart compôs A Flauta Mágica, apresentada pela primeira vez em Viena em 1791."
+      },
+      "ht": {
+        "question": "Ki konpozitè otrichyen ki te kreye opera Flit majik la?",
+        "options": {
+          "A": "Joseph Haydn",
+          "B": "Wolfgang Amadeus Mozart",
+          "C": "Franz Schubert",
+          "D": "Antonio Vivaldi"
+        },
+        "explanation": "Mozart te konpoze Flit majik la, ki te prezante pou premye fwa nan Vyèn an 1791."
+      },
+      "de": {
+        "question": "Welcher österreichische Komponist schuf die Oper Die Zauberflöte?",
+        "options": {
+          "A": "Joseph Haydn",
+          "B": "Wolfgang Amadeus Mozart",
+          "C": "Franz Schubert",
+          "D": "Antonio Vivaldi"
+        },
+        "explanation": "Mozart komponierte Die Zauberflöte, die 1791 in Wien uraufgeführt wurde."
+      },
+      "ar": {
+        "question": "أي ملحن نمساوي ألّف أوبرا الناي السحري؟",
+        "options": {
+          "A": "جوزيف هايدن",
+          "B": "فولفغانغ أماديوس موزارت",
+          "C": "فرانز شوبرت",
+          "D": "أنطونيو فيفالدي"
+        },
+        "explanation": "ألّف موزارت أوبرا الناي السحري التي عُرضت لأول مرة في فيينا عام 1791."
+      },
+      "zh-CN": {
+        "question": "哪位奥地利作曲家创作了歌剧《魔笛》？",
+        "options": {
+          "A": "约瑟夫·海顿",
+          "B": "沃尔夫冈·阿马德乌斯·莫扎特",
+          "C": "弗朗茨·舒伯特",
+          "D": "安东尼奥·维瓦尔第"
+        },
+        "explanation": "莫扎特创作了《魔笛》，该歌剧于1791年在维也纳首演。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-011",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg",
+    "imageAlt": "Portrait de Johann Sebastian Bach",
+    "translations": {
+      "fr": {
+        "question": "Quel compositeur allemand est connu pour les Concertos brandebourgeois ?",
+        "options": {
+          "A": "Georg Friedrich Haendel",
+          "B": "Ludwig van Beethoven",
+          "C": "Johann Sebastian Bach",
+          "D": "Felix Mendelssohn"
+        },
+        "explanation": "Johann Sebastian Bach a composé les six Concertos brandebourgeois."
+      },
+      "en": {
+        "question": "Which German composer is known for the Brandenburg Concertos?",
+        "options": {
+          "A": "George Frideric Handel",
+          "B": "Ludwig van Beethoven",
+          "C": "Johann Sebastian Bach",
+          "D": "Felix Mendelssohn"
+        },
+        "explanation": "Johann Sebastian Bach composed the six Brandenburg Concertos."
+      },
+      "es": {
+        "question": "¿Qué compositor alemán es conocido por los Conciertos de Brandeburgo?",
+        "options": {
+          "A": "Georg Friedrich Händel",
+          "B": "Ludwig van Beethoven",
+          "C": "Johann Sebastian Bach",
+          "D": "Felix Mendelssohn"
+        },
+        "explanation": "Johann Sebastian Bach compuso los seis Conciertos de Brandeburgo."
+      },
+      "pt": {
+        "question": "Qual compositor alemão é conhecido pelos Concertos de Brandemburgo?",
+        "options": {
+          "A": "Georg Friedrich Händel",
+          "B": "Ludwig van Beethoven",
+          "C": "Johann Sebastian Bach",
+          "D": "Felix Mendelssohn"
+        },
+        "explanation": "Johann Sebastian Bach compôs os seis Concertos de Brandemburgo."
+      },
+      "ht": {
+        "question": "Ki konpozitè alman ki pi konnen pou Konsè Brandenburg yo?",
+        "options": {
+          "A": "Georg Friedrich Händel",
+          "B": "Ludwig van Beethoven",
+          "C": "Johann Sebastian Bach",
+          "D": "Felix Mendelssohn"
+        },
+        "explanation": "Johann Sebastian Bach te konpoze sis Konsè Brandenburg yo."
+      },
+      "de": {
+        "question": "Welcher deutsche Komponist ist für die Brandenburgischen Konzerte bekannt?",
+        "options": {
+          "A": "Georg Friedrich Händel",
+          "B": "Ludwig van Beethoven",
+          "C": "Johann Sebastian Bach",
+          "D": "Felix Mendelssohn"
+        },
+        "explanation": "Johann Sebastian Bach komponierte die sechs Brandenburgischen Konzerte."
+      },
+      "ar": {
+        "question": "أي ملحن ألماني اشتهر بكونشرتات براندنبورغ؟",
+        "options": {
+          "A": "جورج فريدريك هاندل",
+          "B": "لودفيغ فان بيتهوفن",
+          "C": "يوهان سباستيان باخ",
+          "D": "فيليكس مندلسون"
+        },
+        "explanation": "ألّف يوهان سباستيان باخ كونشرتات براندنبورغ الستة."
+      },
+      "zh-CN": {
+        "question": "哪位德国作曲家以《勃兰登堡协奏曲》闻名？",
+        "options": {
+          "A": "格奥尔格·弗里德里希·亨德尔",
+          "B": "路德维希· van·贝多芬",
+          "C": "约翰·塞巴斯蒂安·巴赫",
+          "D": "费利克斯·门德尔松"
+        },
+        "explanation": "约翰·塞巴斯蒂安·巴赫创作了六首《勃兰登堡协奏曲》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-012",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Chopin.jpg",
+    "imageAlt": "Portrait de Frédéric Chopin",
+    "translations": {
+      "fr": {
+        "question": "Quel compositeur polonais est particulièrement célèbre pour ses œuvres pour piano ?",
+        "options": {
+          "A": "Franz Liszt",
+          "B": "Claude Debussy",
+          "C": "Erik Satie",
+          "D": "Frédéric Chopin"
+        },
+        "explanation": "Frédéric Chopin a composé principalement pour le piano, notamment des nocturnes et des mazurkas."
+      },
+      "en": {
+        "question": "Which Polish composer is especially famous for his piano works?",
+        "options": {
+          "A": "Franz Liszt",
+          "B": "Claude Debussy",
+          "C": "Erik Satie",
+          "D": "Frédéric Chopin"
+        },
+        "explanation": "Frédéric Chopin composed mainly for the piano, including nocturnes and mazurkas."
+      },
+      "es": {
+        "question": "¿Qué compositor polaco es especialmente famoso por sus obras para piano?",
+        "options": {
+          "A": "Franz Liszt",
+          "B": "Claude Debussy",
+          "C": "Erik Satie",
+          "D": "Frédéric Chopin"
+        },
+        "explanation": "Frédéric Chopin compuso principalmente para piano, incluidos nocturnos y mazurcas."
+      },
+      "pt": {
+        "question": "Qual compositor polonês é especialmente famoso por suas obras para piano?",
+        "options": {
+          "A": "Franz Liszt",
+          "B": "Claude Debussy",
+          "C": "Erik Satie",
+          "D": "Frédéric Chopin"
+        },
+        "explanation": "Frédéric Chopin compôs principalmente para piano, incluindo noturnos e mazurcas."
+      },
+      "ht": {
+        "question": "Ki konpozitè polonè ki pi popilè pou mizik li te ekri pou pyano?",
+        "options": {
+          "A": "Franz Liszt",
+          "B": "Claude Debussy",
+          "C": "Erik Satie",
+          "D": "Frédéric Chopin"
+        },
+        "explanation": "Frédéric Chopin te konpoze sitou pou pyano, tankou noktin ak mazurka."
+      },
+      "de": {
+        "question": "Welcher polnische Komponist ist besonders für seine Klavierwerke bekannt?",
+        "options": {
+          "A": "Franz Liszt",
+          "B": "Claude Debussy",
+          "C": "Erik Satie",
+          "D": "Frédéric Chopin"
+        },
+        "explanation": "Frédéric Chopin komponierte hauptsächlich für Klavier, darunter Nocturnes und Mazurken."
+      },
+      "ar": {
+        "question": "أي ملحن بولندي اشتهر بشكل خاص بأعماله الموسيقية للبيانو؟",
+        "options": {
+          "A": "فرانز ليست",
+          "B": "كلود ديبوسي",
+          "C": "إريك ساتي",
+          "D": "فريديريك شوبان"
+        },
+        "explanation": "ألّف فريديريك شوبان أساسًا للبيانو، ومن أعماله المقطوعات الليلية والمازوركا."
+      },
+      "zh-CN": {
+        "question": "哪位波兰作曲家尤其以钢琴作品闻名？",
+        "options": {
+          "A": "弗朗茨·李斯特",
+          "B": "克洛德·德彪西",
+          "C": "埃里克·萨蒂",
+          "D": "弗雷德里克·肖邦"
+        },
+        "explanation": "弗雷德里克·肖邦主要创作钢琴作品，包括夜曲和玛祖卡舞曲。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-013",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Armstrong.jpg",
+    "imageAlt": "Portrait de Louis Armstrong",
+    "translations": {
+      "fr": {
+        "question": "Quel musicien américain était surnommé Satchmo et était célèbre pour sa trompette ?",
+        "options": {
+          "A": "Louis Armstrong",
+          "B": "Duke Ellington",
+          "C": "Miles Davis",
+          "D": "Charlie Parker"
+        },
+        "explanation": "Louis Armstrong était un trompettiste et chanteur majeur de l'histoire du jazz."
+      },
+      "en": {
+        "question": "Which American musician was nicknamed Satchmo and was famous for his trumpet?",
+        "options": {
+          "A": "Louis Armstrong",
+          "B": "Duke Ellington",
+          "C": "Miles Davis",
+          "D": "Charlie Parker"
+        },
+        "explanation": "Louis Armstrong was a major trumpeter and singer in jazz history."
+      },
+      "es": {
+        "question": "¿Qué músico estadounidense era apodado Satchmo y era famoso por su trompeta?",
+        "options": {
+          "A": "Louis Armstrong",
+          "B": "Duke Ellington",
+          "C": "Miles Davis",
+          "D": "Charlie Parker"
+        },
+        "explanation": "Louis Armstrong fue un trompetista y cantante fundamental en la historia del jazz."
+      },
+      "pt": {
+        "question": "Qual músico americano era apelidado de Satchmo e era famoso por seu trompete?",
+        "options": {
+          "A": "Louis Armstrong",
+          "B": "Duke Ellington",
+          "C": "Miles Davis",
+          "D": "Charlie Parker"
+        },
+        "explanation": "Louis Armstrong foi um importante trompetista e cantor da história do jazz."
+      },
+      "ht": {
+        "question": "Ki mizisyen ameriken yo te rele Satchmo, ki te pi popilè pou twonpèt li?",
+        "options": {
+          "A": "Louis Armstrong",
+          "B": "Duke Ellington",
+          "C": "Miles Davis",
+          "D": "Charlie Parker"
+        },
+        "explanation": "Louis Armstrong se te yon gwo twonpetis ak chantè nan istwa mizik jazz la."
+      },
+      "de": {
+        "question": "Welcher amerikanische Musiker trug den Spitznamen Satchmo und war für seine Trompete bekannt?",
+        "options": {
+          "A": "Louis Armstrong",
+          "B": "Duke Ellington",
+          "C": "Miles Davis",
+          "D": "Charlie Parker"
+        },
+        "explanation": "Louis Armstrong war ein bedeutender Trompeter und Sänger der Jazzgeschichte."
+      },
+      "ar": {
+        "question": "أي موسيقي أمريكي لُقّب ساتشمو واشتهر بعزف البوق؟",
+        "options": {
+          "A": "لويس أرمسترونغ",
+          "B": "ديوك إلينغتون",
+          "C": "مايلز ديفيس",
+          "D": "تشارلي باركر"
+        },
+        "explanation": "كان لويس أرمسترونغ عازف بوق ومغنيًا بارزًا في تاريخ موسيقى الجاز."
+      },
+      "zh-CN": {
+        "question": "哪位美国音乐家被称为萨奇莫，并以小号演奏闻名？",
+        "options": {
+          "A": "路易斯·阿姆斯特朗",
+          "B": "杜克·艾灵顿",
+          "C": "迈尔斯·戴维斯",
+          "D": "查理·帕克"
+        },
+        "explanation": "路易斯·阿姆斯特朗是爵士乐历史上重要的小号手和歌手。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-014",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob_Marley_1976.jpg",
+    "imageAlt": "Portrait de Bob Marley",
+    "translations": {
+      "fr": {
+        "question": "Quel chanteur jamaïcain est devenu une figure mondiale du reggae ?",
+        "options": {
+          "A": "Jimmy Cliff",
+          "B": "Bob Marley",
+          "C": "Peter Tosh",
+          "D": "Shaggy"
+        },
+        "explanation": "Bob Marley a contribué à faire connaître le reggae dans le monde entier."
+      },
+      "en": {
+        "question": "Which Jamaican singer became a worldwide figure of reggae?",
+        "options": {
+          "A": "Jimmy Cliff",
+          "B": "Bob Marley",
+          "C": "Peter Tosh",
+          "D": "Shaggy"
+        },
+        "explanation": "Bob Marley helped bring reggae music to audiences around the world."
+      },
+      "es": {
+        "question": "¿Qué cantante jamaicano se convirtió en una figura mundial del reggae?",
+        "options": {
+          "A": "Jimmy Cliff",
+          "B": "Bob Marley",
+          "C": "Peter Tosh",
+          "D": "Shaggy"
+        },
+        "explanation": "Bob Marley contribuyó a dar a conocer el reggae en todo el mundo."
+      },
+      "pt": {
+        "question": "Qual cantor jamaicano se tornou uma figura mundial do reggae?",
+        "options": {
+          "A": "Jimmy Cliff",
+          "B": "Bob Marley",
+          "C": "Peter Tosh",
+          "D": "Shaggy"
+        },
+        "explanation": "Bob Marley ajudou a divulgar o reggae em todo o mundo."
+      },
+      "ht": {
+        "question": "Ki chantè jamayiken ki te vin yon gwo figi nan mizik reggae atravè lemond?",
+        "options": {
+          "A": "Jimmy Cliff",
+          "B": "Bob Marley",
+          "C": "Peter Tosh",
+          "D": "Shaggy"
+        },
+        "explanation": "Bob Marley te ede fè mizik reggae vin konnen nan tout mond lan."
+      },
+      "de": {
+        "question": "Welcher jamaikanische Sänger wurde zu einer weltweiten Ikone des Reggae?",
+        "options": {
+          "A": "Jimmy Cliff",
+          "B": "Bob Marley",
+          "C": "Peter Tosh",
+          "D": "Shaggy"
+        },
+        "explanation": "Bob Marley trug dazu bei, Reggae weltweit bekannt zu machen."
+      },
+      "ar": {
+        "question": "أي مغنٍ جامايكي أصبح شخصية عالمية في موسيقى الريغي؟",
+        "options": {
+          "A": "جيمي كليف",
+          "B": "بوب مارلي",
+          "C": "بيتر توش",
+          "D": "شاغي"
+        },
+        "explanation": "ساهم بوب مارلي في نشر موسيقى الريغي في جميع أنحاء العالم."
+      },
+      "zh-CN": {
+        "question": "哪位牙买加歌手成为雷鬼音乐的世界级代表人物？",
+        "options": {
+          "A": "吉米·克利夫",
+          "B": "鲍勃·马利",
+          "C": "彼得·托什",
+          "D": "夏奇"
+        },
+        "explanation": "鲍勃·马利帮助雷鬼音乐走向了全世界。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-015",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Jackson_1984.jpg",
+    "imageAlt": "Portrait de Michael Jackson",
+    "translations": {
+      "fr": {
+        "question": "Quel chanteur américain était surnommé le roi de la pop ?",
+        "options": {
+          "A": "Prince",
+          "B": "Stevie Wonder",
+          "C": "Michael Jackson",
+          "D": "James Brown"
+        },
+        "explanation": "Michael Jackson est mondialement connu sous le surnom de roi de la pop."
+      },
+      "en": {
+        "question": "Which American singer was nicknamed the King of Pop?",
+        "options": {
+          "A": "Prince",
+          "B": "Stevie Wonder",
+          "C": "Michael Jackson",
+          "D": "James Brown"
+        },
+        "explanation": "Michael Jackson is widely known by the nickname King of Pop."
+      },
+      "es": {
+        "question": "¿Qué cantante estadounidense era apodado el rey del pop?",
+        "options": {
+          "A": "Prince",
+          "B": "Stevie Wonder",
+          "C": "Michael Jackson",
+          "D": "James Brown"
+        },
+        "explanation": "Michael Jackson es conocido mundialmente como el rey del pop."
+      },
+      "pt": {
+        "question": "Qual cantor americano era apelidado de rei do pop?",
+        "options": {
+          "A": "Prince",
+          "B": "Stevie Wonder",
+          "C": "Michael Jackson",
+          "D": "James Brown"
+        },
+        "explanation": "Michael Jackson é conhecido mundialmente pelo apelido de rei do pop."
+      },
+      "ht": {
+        "question": "Ki chantè ameriken yo te rele wa mizik pop la?",
+        "options": {
+          "A": "Prince",
+          "B": "Stevie Wonder",
+          "C": "Michael Jackson",
+          "D": "James Brown"
+        },
+        "explanation": "Michael Jackson konnen toupatou sou non wa mizik pop la."
+      },
+      "de": {
+        "question": "Welcher amerikanische Sänger wurde als King of Pop bezeichnet?",
+        "options": {
+          "A": "Prince",
+          "B": "Stevie Wonder",
+          "C": "Michael Jackson",
+          "D": "James Brown"
+        },
+        "explanation": "Michael Jackson ist weltweit unter dem Beinamen King of Pop bekannt."
+      },
+      "ar": {
+        "question": "أي مغنٍ أمريكي لُقّب بملك البوب؟",
+        "options": {
+          "A": "برنس",
+          "B": "ستيفي وندر",
+          "C": "مايكل جاكسون",
+          "D": "جيمس براون"
+        },
+        "explanation": "اشتهر مايكل جاكسون عالميًا بلقب ملك البوب."
+      },
+      "zh-CN": {
+        "question": "哪位美国歌手被称为流行音乐之王？",
+        "options": {
+          "A": "普林斯",
+          "B": "史蒂夫·旺达",
+          "C": "迈克尔·杰克逊",
+          "D": "詹姆斯·布朗"
+        },
+        "explanation": "迈克尔·杰克逊因流行音乐之王的称号而闻名世界。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-016",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aretha_Franklin_1968.jpg",
+    "imageAlt": "Portrait d'Aretha Franklin",
+    "translations": {
+      "fr": {
+        "question": "Quelle chanteuse américaine était surnommée la reine de la soul ?",
+        "options": {
+          "A": "Diana Ross",
+          "B": "Tina Turner",
+          "C": "Whitney Houston",
+          "D": "Aretha Franklin"
+        },
+        "explanation": "Aretha Franklin est connue comme la reine de la soul grâce à sa voix et à son influence musicale."
+      },
+      "en": {
+        "question": "Which American singer was nicknamed the Queen of Soul?",
+        "options": {
+          "A": "Diana Ross",
+          "B": "Tina Turner",
+          "C": "Whitney Houston",
+          "D": "Aretha Franklin"
+        },
+        "explanation": "Aretha Franklin is known as the Queen of Soul for her voice and musical influence."
+      },
+      "es": {
+        "question": "¿Qué cantante estadounidense era apodada la reina del soul?",
+        "options": {
+          "A": "Diana Ross",
+          "B": "Tina Turner",
+          "C": "Whitney Houston",
+          "D": "Aretha Franklin"
+        },
+        "explanation": "Aretha Franklin es conocida como la reina del soul por su voz y su influencia musical."
+      },
+      "pt": {
+        "question": "Qual cantora americana era apelidada de rainha do soul?",
+        "options": {
+          "A": "Diana Ross",
+          "B": "Tina Turner",
+          "C": "Whitney Houston",
+          "D": "Aretha Franklin"
+        },
+        "explanation": "Aretha Franklin é conhecida como a rainha do soul por sua voz e influência musical."
+      },
+      "ht": {
+        "question": "Ki chantèz ameriken yo te rele rèn mizik soul la?",
+        "options": {
+          "A": "Diana Ross",
+          "B": "Tina Turner",
+          "C": "Whitney Houston",
+          "D": "Aretha Franklin"
+        },
+        "explanation": "Aretha Franklin te rele rèn soul la poutèt vwa li ak enfliyans li nan mizik."
+      },
+      "de": {
+        "question": "Welche amerikanische Sängerin wurde als Queen of Soul bezeichnet?",
+        "options": {
+          "A": "Diana Ross",
+          "B": "Tina Turner",
+          "C": "Whitney Houston",
+          "D": "Aretha Franklin"
+        },
+        "explanation": "Aretha Franklin ist wegen ihrer Stimme und ihres musikalischen Einflusses als Queen of Soul bekannt."
+      },
+      "ar": {
+        "question": "أي مغنية أمريكية لُقّبت بملكة موسيقى السول؟",
+        "options": {
+          "A": "ديانا روس",
+          "B": "تينا تيرنر",
+          "C": "ويتني هيوستن",
+          "D": "أريثا فرانكلين"
+        },
+        "explanation": "عُرفت أريثا فرانكلين بملكة السول بفضل صوتها وتأثيرها الموسيقي."
+      },
+      "zh-CN": {
+        "question": "哪位美国女歌手被称为灵魂乐女王？",
+        "options": {
+          "A": "戴安娜·罗斯",
+          "B": "蒂娜·特纳",
+          "C": "惠特妮·休斯顿",
+          "D": "艾瑞莎·富兰克林"
+        },
+        "explanation": "艾瑞莎·富兰克林凭借她的嗓音和音乐影响力被称为灵魂乐女王。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-017",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Freddie_Mercury_1984.jpg",
+    "imageAlt": "Portrait de Freddie Mercury",
+    "translations": {
+      "fr": {
+        "question": "Quel chanteur était le célèbre leader du groupe britannique Queen ?",
+        "options": {
+          "A": "Freddie Mercury",
+          "B": "David Bowie",
+          "C": "Mick Jagger",
+          "D": "Elton John"
+        },
+        "explanation": "Freddie Mercury était le chanteur principal du groupe Queen."
+      },
+      "en": {
+        "question": "Which singer was the famous frontman of the British band Queen?",
+        "options": {
+          "A": "Freddie Mercury",
+          "B": "David Bowie",
+          "C": "Mick Jagger",
+          "D": "Elton John"
+        },
+        "explanation": "Freddie Mercury was the lead singer of the band Queen."
+      },
+      "es": {
+        "question": "¿Qué cantante fue el famoso líder del grupo británico Queen?",
+        "options": {
+          "A": "Freddie Mercury",
+          "B": "David Bowie",
+          "C": "Mick Jagger",
+          "D": "Elton John"
+        },
+        "explanation": "Freddie Mercury fue el cantante principal del grupo Queen."
+      },
+      "pt": {
+        "question": "Qual cantor foi o famoso vocalista da banda britânica Queen?",
+        "options": {
+          "A": "Freddie Mercury",
+          "B": "David Bowie",
+          "C": "Mick Jagger",
+          "D": "Elton John"
+        },
+        "explanation": "Freddie Mercury foi o vocalista principal da banda Queen."
+      },
+      "ht": {
+        "question": "Ki chantè ki te lidè vokal pi popilè gwoup britanik Queen lan?",
+        "options": {
+          "A": "Freddie Mercury",
+          "B": "David Bowie",
+          "C": "Mick Jagger",
+          "D": "Elton John"
+        },
+        "explanation": "Freddie Mercury te chantè prensipal gwoup Queen lan."
+      },
+      "de": {
+        "question": "Welcher Sänger war der berühmte Frontmann der britischen Band Queen?",
+        "options": {
+          "A": "Freddie Mercury",
+          "B": "David Bowie",
+          "C": "Mick Jagger",
+          "D": "Elton John"
+        },
+        "explanation": "Freddie Mercury war der Leadsänger der Band Queen."
+      },
+      "ar": {
+        "question": "أي مغنٍ كان قائد فرقة كوين البريطانية الشهير؟",
+        "options": {
+          "A": "فريدي ميركوري",
+          "B": "ديفيد بوي",
+          "C": "ميك جاغر",
+          "D": "إلتون جون"
+        },
+        "explanation": "كان فريدي ميركوري المغني الرئيسي في فرقة كوين."
+      },
+      "zh-CN": {
+        "question": "哪位歌手是英国皇后乐队著名的主唱？",
+        "options": {
+          "A": "弗雷迪·默丘里",
+          "B": "大卫·鲍伊",
+          "C": "米克·贾格尔",
+          "D": "埃尔顿·约翰"
+        },
+        "explanation": "弗雷迪·默丘里是皇后乐队的主唱。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-018",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis_Presley_1970.jpg",
+    "imageAlt": "Portrait d'Elvis Presley",
+    "translations": {
+      "fr": {
+        "question": "Quel chanteur américain était surnommé le roi du rock and roll ?",
+        "options": {
+          "A": "Chuck Berry",
+          "B": "Elvis Presley",
+          "C": "Buddy Holly",
+          "D": "Jerry Lee Lewis"
+        },
+        "explanation": "Elvis Presley est souvent appelé le roi du rock and roll pour son influence sur cette musique."
+      },
+      "en": {
+        "question": "Which American singer was nicknamed the King of Rock and Roll?",
+        "options": {
+          "A": "Chuck Berry",
+          "B": "Elvis Presley",
+          "C": "Buddy Holly",
+          "D": "Jerry Lee Lewis"
+        },
+        "explanation": "Elvis Presley is often called the King of Rock and Roll because of his influence on the music."
+      },
+      "es": {
+        "question": "¿Qué cantante estadounidense era apodado el rey del rock and roll?",
+        "options": {
+          "A": "Chuck Berry",
+          "B": "Elvis Presley",
+          "C": "Buddy Holly",
+          "D": "Jerry Lee Lewis"
+        },
+        "explanation": "Elvis Presley suele ser llamado el rey del rock and roll por su influencia en esta música."
+      },
+      "pt": {
+        "question": "Qual cantor americano era apelidado de rei do rock and roll?",
+        "options": {
+          "A": "Chuck Berry",
+          "B": "Elvis Presley",
+          "C": "Buddy Holly",
+          "D": "Jerry Lee Lewis"
+        },
+        "explanation": "Elvis Presley é frequentemente chamado de rei do rock and roll por sua influência nesse estilo musical."
+      },
+      "ht": {
+        "question": "Ki chantè ameriken yo te rele wa rock and roll la?",
+        "options": {
+          "A": "Chuck Berry",
+          "B": "Elvis Presley",
+          "C": "Buddy Holly",
+          "D": "Jerry Lee Lewis"
+        },
+        "explanation": "Yo souvan rele Elvis Presley wa rock and roll la poutèt gwo enfliyans li sou mizik sa a."
+      },
+      "de": {
+        "question": "Welcher amerikanische Sänger wurde als King of Rock and Roll bezeichnet?",
+        "options": {
+          "A": "Chuck Berry",
+          "B": "Elvis Presley",
+          "C": "Buddy Holly",
+          "D": "Jerry Lee Lewis"
+        },
+        "explanation": "Elvis Presley wird wegen seines Einflusses auf diese Musik oft King of Rock and Roll genannt."
+      },
+      "ar": {
+        "question": "أي مغنٍ أمريكي لُقّب بملك موسيقى الروك أند رول؟",
+        "options": {
+          "A": "تشاك بيري",
+          "B": "إلفيس بريسلي",
+          "C": "بادي هولي",
+          "D": "جيري لي لويس"
+        },
+        "explanation": "غالبًا ما يُلقب إلفيس بريسلي بملك الروك أند رول بسبب تأثيره في هذا النوع الموسيقي."
+      },
+      "zh-CN": {
+        "question": "哪位美国歌手被称为摇滚乐之王？",
+        "options": {
+          "A": "查克·贝里",
+          "B": "埃尔维斯·普雷斯利",
+          "C": "巴迪·霍利",
+          "D": "杰瑞·李·刘易斯"
+        },
+        "explanation": "埃尔维斯·普雷斯利因对摇滚乐的影响而常被称为摇滚乐之王。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-019",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Billie_Holiday_1949.jpg",
+    "imageAlt": "Portrait de Billie Holiday",
+    "translations": {
+      "fr": {
+        "question": "Quelle chanteuse américaine de jazz est connue pour la chanson Strange Fruit ?",
+        "options": {
+          "A": "Ella Fitzgerald",
+          "B": "Sarah Vaughan",
+          "C": "Billie Holiday",
+          "D": "Nina Simone"
+        },
+        "explanation": "Billie Holiday a interprété Strange Fruit, une chanson marquante de l'histoire du jazz."
+      },
+      "en": {
+        "question": "Which American jazz singer is known for the song Strange Fruit?",
+        "options": {
+          "A": "Ella Fitzgerald",
+          "B": "Sarah Vaughan",
+          "C": "Billie Holiday",
+          "D": "Nina Simone"
+        },
+        "explanation": "Billie Holiday performed Strange Fruit, a landmark song in jazz history."
+      },
+      "es": {
+        "question": "¿Qué cantante estadounidense de jazz es conocida por la canción Strange Fruit?",
+        "options": {
+          "A": "Ella Fitzgerald",
+          "B": "Sarah Vaughan",
+          "C": "Billie Holiday",
+          "D": "Nina Simone"
+        },
+        "explanation": "Billie Holiday interpretó Strange Fruit, una canción importante en la historia del jazz."
+      },
+      "pt": {
+        "question": "Qual cantora americana de jazz é conhecida pela canção Strange Fruit?",
+        "options": {
+          "A": "Ella Fitzgerald",
+          "B": "Sarah Vaughan",
+          "C": "Billie Holiday",
+          "D": "Nina Simone"
+        },
+        "explanation": "Billie Holiday interpretou Strange Fruit, uma canção marcante na história do jazz."
+      },
+      "ht": {
+        "question": "Ki chantèz jazz ameriken ki konnen pou chante Strange Fruit la?",
+        "options": {
+          "A": "Ella Fitzgerald",
+          "B": "Sarah Vaughan",
+          "C": "Billie Holiday",
+          "D": "Nina Simone"
+        },
+        "explanation": "Billie Holiday te chante Strange Fruit, yon chante ki make istwa jazz la."
+      },
+      "de": {
+        "question": "Welche amerikanische Jazzsängerin ist für das Lied Strange Fruit bekannt?",
+        "options": {
+          "A": "Ella Fitzgerald",
+          "B": "Sarah Vaughan",
+          "C": "Billie Holiday",
+          "D": "Nina Simone"
+        },
+        "explanation": "Billie Holiday sang Strange Fruit, ein bedeutendes Lied der Jazzgeschichte."
+      },
+      "ar": {
+        "question": "أي مغنية جاز أمريكية اشتهرت بأغنية Strange Fruit؟",
+        "options": {
+          "A": "إيلا فيتزجيرالد",
+          "B": "سارة فوغان",
+          "C": "بيلي هوليداي",
+          "D": "نينا سيمون"
+        },
+        "explanation": "غنت بيلي هوليداي أغنية Strange Fruit التي تُعد محطة مهمة في تاريخ الجاز."
+      },
+      "zh-CN": {
+        "question": "哪位美国爵士女歌手以歌曲《奇异果实》闻名？",
+        "options": {
+          "A": "艾拉·菲茨杰拉德",
+          "B": "莎拉·沃恩",
+          "C": "比莉·哈乐黛",
+          "D": "妮娜·西蒙"
+        },
+        "explanation": "比莉·哈乐黛演唱了《奇异果实》，这首歌在爵士乐史上意义重大。"
+      }
+    }
+  },
+  {
+    "id": "PEO-010-020",
+    "categoryId": "people",
+    "seriesId": "PEO-010",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rihanna_2018.jpg",
+    "imageAlt": "Portrait de Rihanna",
+    "translations": {
+      "fr": {
+        "question": "Quelle chanteuse originaire de la Barbade a connu un succès international avec Umbrella ?",
+        "options": {
+          "A": "Beyoncé",
+          "B": "Alicia Keys",
+          "C": "Shakira",
+          "D": "Rihanna"
+        },
+        "explanation": "Rihanna, née à la Barbade, a connu un grand succès international avec la chanson Umbrella."
+      },
+      "en": {
+        "question": "Which singer from Barbados achieved international success with Umbrella?",
+        "options": {
+          "A": "Beyoncé",
+          "B": "Alicia Keys",
+          "C": "Shakira",
+          "D": "Rihanna"
+        },
+        "explanation": "Rihanna, born in Barbados, achieved major international success with the song Umbrella."
+      },
+      "es": {
+        "question": "¿Qué cantante de Barbados alcanzó el éxito internacional con Umbrella?",
+        "options": {
+          "A": "Beyoncé",
+          "B": "Alicia Keys",
+          "C": "Shakira",
+          "D": "Rihanna"
+        },
+        "explanation": "Rihanna, nacida en Barbados, alcanzó un gran éxito internacional con la canción Umbrella."
+      },
+      "pt": {
+        "question": "Qual cantora de Barbados alcançou sucesso internacional com Umbrella?",
+        "options": {
+          "A": "Beyoncé",
+          "B": "Alicia Keys",
+          "C": "Shakira",
+          "D": "Rihanna"
+        },
+        "explanation": "Rihanna, nascida em Barbados, alcançou grande sucesso internacional com a canção Umbrella."
+      },
+      "ht": {
+        "question": "Ki chantèz ki soti Barbad ki te jwenn gwo siksè entènasyonal ak chante Umbrella a?",
+        "options": {
+          "A": "Beyoncé",
+          "B": "Alicia Keys",
+          "C": "Shakira",
+          "D": "Rihanna"
+        },
+        "explanation": "Rihanna, ki fèt Barbad, te jwenn anpil siksè entènasyonal ak chante Umbrella a."
+      },
+      "de": {
+        "question": "Welche Sängerin aus Barbados erzielte mit Umbrella internationalen Erfolg?",
+        "options": {
+          "A": "Beyoncé",
+          "B": "Alicia Keys",
+          "C": "Shakira",
+          "D": "Rihanna"
+        },
+        "explanation": "Rihanna, geboren auf Barbados, erzielte mit dem Lied Umbrella großen internationalen Erfolg."
+      },
+      "ar": {
+        "question": "أي مغنية من بربادوس حققت نجاحًا عالميًا بأغنية Umbrella؟",
+        "options": {
+          "A": "بيونسيه",
+          "B": "أليشيا كيز",
+          "C": "شاكيرا",
+          "D": "ريهانا"
+        },
+        "explanation": "حققت ريهانا، المولودة في بربادوس، نجاحًا عالميًا كبيرًا بأغنية Umbrella."
+      },
+      "zh-CN": {
+        "question": "哪位来自巴巴多斯的歌手凭借歌曲《Umbrella》获得国际成功？",
+        "options": {
+          "A": "碧昂丝",
+          "B": "艾丽西亚·凯斯",
+          "C": "夏奇拉",
+          "D": "蕾哈娜"
+        },
+        "explanation": "出生于巴巴多斯的蕾哈娜凭借歌曲《Umbrella》获得了巨大的国际成功。"
+      }
+    }
+  }
+]

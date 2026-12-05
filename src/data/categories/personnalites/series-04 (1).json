@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-004-001",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toussaint-Louverture.jpg",
+    "imageAlt": "Portrait de Toussaint Louverture",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce héros de la révolution haïtienne ?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Toussaint Louverture a joué un rôle majeur dans la révolution de Saint-Domingue."
+      },
+      "en": {
+        "question": "Who is this hero of the Haitian Revolution?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Toussaint Louverture played a major role in the revolution of Saint-Domingue."
+      },
+      "es": {
+        "question": "¿Quién es este héroe de la Revolución haitiana?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Toussaint Louverture desempeñó un papel importante en la revolución de Saint-Domingue."
+      },
+      "pt": {
+        "question": "Quem é este herói da Revolução Haitiana?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Toussaint Louverture teve um papel importante na revolução de Saint-Domingue."
+      },
+      "ht": {
+        "question": "Ki moun ewo Revolisyon Ayisyen sa a ye?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Toussaint Louverture te jwe yon gwo wòl nan revolisyon Sen Domeng lan."
+      },
+      "de": {
+        "question": "Wer ist dieser Held der Haitianischen Revolution?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Toussaint Louverture spielte eine wichtige Rolle in der Revolution von Saint-Domingue."
+      },
+      "ar": {
+        "question": "من هو بطل الثورة الهايتية هذا؟",
+        "options": {
+          "A": "توسان لوفرتير",
+          "B": "جان جاك ديسالين",
+          "C": "ألكسندر بيتيون",
+          "D": "هنري كريستوف"
+        },
+        "explanation": "لعب توسان لوفرتير دوراً مهماً في ثورة سان دومينغ."
+      },
+      "zh-CN": {
+        "question": "这位海地革命英雄是谁？",
+        "options": {
+          "A": "杜桑·卢维杜尔",
+          "B": "让-雅克·德萨林",
+          "C": "亚历山大·佩蒂翁",
+          "D": "亨利·克里斯托夫"
+        },
+        "explanation": "杜桑·卢维杜尔在圣多明各革命中发挥了重要作用。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-002",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Jacques%20Dessalines.jpg",
+    "imageAlt": "Portrait historique de Jean-Jacques Dessalines",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet homme proclamé empereur d'Haïti après l'indépendance ?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Jean-Jacques Dessalines a proclamé l'indépendance d'Haïti le 1er janvier 1804."
+      },
+      "en": {
+        "question": "Who was proclaimed Emperor of Haiti after independence?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Jean-Jacques Dessalines proclaimed Haiti's independence on January 1, 1804."
+      },
+      "es": {
+        "question": "¿Quién fue proclamado emperador de Haití después de la independencia?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Jean-Jacques Dessalines proclamó la independencia de Haití el 1 de enero de 1804."
+      },
+      "pt": {
+        "question": "Quem foi proclamado imperador do Haiti após a independência?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Jean-Jacques Dessalines proclamou a independência do Haiti em 1 de janeiro de 1804."
+      },
+      "ht": {
+        "question": "Ki moun yo te pwoklame anperè Ayiti apre endepandans lan?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Jean-Jacques Dessalines te pwoklame endepandans Ayiti nan dat 1ye janvye 1804."
+      },
+      "de": {
+        "question": "Wer wurde nach der Unabhängigkeit zum Kaiser von Haiti erklärt?",
+        "options": {
+          "A": "Toussaint Louverture",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Jean-Jacques Dessalines erklärte am 1. Januar 1804 die Unabhängigkeit Haitis."
+      },
+      "ar": {
+        "question": "من أُعلن إمبراطوراً لهايتي بعد الاستقلال؟",
+        "options": {
+          "A": "توسان لوفرتير",
+          "B": "جان جاك ديسالين",
+          "C": "ألكسندر بيتيون",
+          "D": "هنري كريستوف"
+        },
+        "explanation": "أعلن جان جاك ديسالين استقلال هايتي في الأول من يناير عام 1804."
+      },
+      "zh-CN": {
+        "question": "海地独立后，谁被宣布为皇帝？",
+        "options": {
+          "A": "杜桑·卢维杜尔",
+          "B": "让-雅克·德萨林",
+          "C": "亚历山大·佩蒂翁",
+          "D": "亨利·克里斯托夫"
+        },
+        "explanation": "让-雅克·德萨林于1804年1月1日宣布海地独立。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-003",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20du%20pr%C3%A9sident%20Alexandre%20P%C3%A9tion.jpg",
+    "imageAlt": "Portrait d'Alexandre Pétion",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant haïtien qui a soutenu Simón Bolívar ?",
+        "options": {
+          "A": "Henri Christophe",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Toussaint Louverture"
+        },
+        "explanation": "Alexandre Pétion a apporté un soutien important à Simón Bolívar dans sa lutte pour l'indépendance de l'Amérique du Sud."
+      },
+      "en": {
+        "question": "Who was this Haitian leader who supported Simón Bolívar?",
+        "options": {
+          "A": "Henri Christophe",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Toussaint Louverture"
+        },
+        "explanation": "Alexandre Pétion provided important support to Simón Bolívar in the struggle for South American independence."
+      },
+      "es": {
+        "question": "¿Quién fue este líder haitiano que apoyó a Simón Bolívar?",
+        "options": {
+          "A": "Henri Christophe",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Toussaint Louverture"
+        },
+        "explanation": "Alexandre Pétion apoyó a Simón Bolívar en la lucha por la independencia de América del Sur."
+      },
+      "pt": {
+        "question": "Quem foi este líder haitiano que apoiou Simón Bolívar?",
+        "options": {
+          "A": "Henri Christophe",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Toussaint Louverture"
+        },
+        "explanation": "Alexandre Pétion apoiou Simón Bolívar na luta pela independência da América do Sul."
+      },
+      "ht": {
+        "question": "Ki lidè ayisyen sa a ki te soutni Simón Bolívar?",
+        "options": {
+          "A": "Henri Christophe",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Toussaint Louverture"
+        },
+        "explanation": "Alexandre Pétion te bay Simón Bolívar anpil sipò nan lit pou endepandans Amerik di Sid."
+      },
+      "de": {
+        "question": "Wer war dieser haitianische Führer, der Simón Bolívar unterstützte?",
+        "options": {
+          "A": "Henri Christophe",
+          "B": "Jean-Jacques Dessalines",
+          "C": "Alexandre Pétion",
+          "D": "Toussaint Louverture"
+        },
+        "explanation": "Alexandre Pétion unterstützte Simón Bolívar im Kampf um die Unabhängigkeit Südamerikas."
+      },
+      "ar": {
+        "question": "من هو الزعيم الهايتي الذي دعم سيمون بوليفار؟",
+        "options": {
+          "A": "هنري كريستوف",
+          "B": "جان جاك ديسالين",
+          "C": "ألكسندر بيتيون",
+          "D": "توسان لوفرتير"
+        },
+        "explanation": "قدم ألكسندر بيتيون دعماً مهماً لسيمون بوليفار في نضاله من أجل استقلال أمريكا الجنوبية."
+      },
+      "zh-CN": {
+        "question": "这位支持西蒙·玻利瓦尔的海地领导人是谁？",
+        "options": {
+          "A": "亨利·克里斯托夫",
+          "B": "让-雅克·德萨林",
+          "C": "亚历山大·佩蒂翁",
+          "D": "杜桑·卢维杜尔"
+        },
+        "explanation": "亚历山大·佩蒂翁支持西蒙·玻利瓦尔争取南美洲独立。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-004",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Christophe.jpg",
+    "imageAlt": "Portrait historique du roi Henri Christophe",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant devenu roi dans le nord d'Haïti ?",
+        "options": {
+          "A": "Alexandre Pétion",
+          "B": "Toussaint Louverture",
+          "C": "Jean-Jacques Dessalines",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Henri Christophe fut l'un des dirigeants de l'Haïti indépendante et devint roi dans le nord du pays."
+      },
+      "en": {
+        "question": "Who was this leader who became king in northern Haiti?",
+        "options": {
+          "A": "Alexandre Pétion",
+          "B": "Toussaint Louverture",
+          "C": "Jean-Jacques Dessalines",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Henri Christophe was a leader of independent Haiti and became king in the north of the country."
+      },
+      "es": {
+        "question": "¿Quién fue este líder que se convirtió en rey en el norte de Haití?",
+        "options": {
+          "A": "Alexandre Pétion",
+          "B": "Toussaint Louverture",
+          "C": "Jean-Jacques Dessalines",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Henri Christophe fue uno de los dirigentes del Haití independiente y se convirtió en rey en el norte del país."
+      },
+      "pt": {
+        "question": "Quem foi este líder que se tornou rei no norte do Haiti?",
+        "options": {
+          "A": "Alexandre Pétion",
+          "B": "Toussaint Louverture",
+          "C": "Jean-Jacques Dessalines",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Henri Christophe foi um dos líderes do Haiti independente e tornou-se rei no norte do país."
+      },
+      "ht": {
+        "question": "Ki lidè sa a ki te vin wa nan nò Ayiti?",
+        "options": {
+          "A": "Alexandre Pétion",
+          "B": "Toussaint Louverture",
+          "C": "Jean-Jacques Dessalines",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Henri Christophe te youn nan lidè Ayiti endepandan yo epi li te vin wa nan nò peyi a."
+      },
+      "de": {
+        "question": "Wer war dieser Anführer, der im Norden Haitis König wurde?",
+        "options": {
+          "A": "Alexandre Pétion",
+          "B": "Toussaint Louverture",
+          "C": "Jean-Jacques Dessalines",
+          "D": "Henri Christophe"
+        },
+        "explanation": "Henri Christophe war einer der Führer des unabhängigen Haiti und wurde im Norden des Landes König."
+      },
+      "ar": {
+        "question": "من هو الزعيم الذي أصبح ملكاً في شمال هايتي؟",
+        "options": {
+          "A": "ألكسندر بيتيون",
+          "B": "توسان لوفرتير",
+          "C": "جان جاك ديسالين",
+          "D": "هنري كريستوف"
+        },
+        "explanation": "كان هنري كريستوف أحد قادة هايتي المستقلة وأصبح ملكاً في شمال البلاد."
+      },
+      "zh-CN": {
+        "question": "这位后来成为海地北部国王的领导人是谁？",
+        "options": {
+          "A": "亚历山大·佩蒂翁",
+          "B": "杜桑·卢维杜尔",
+          "C": "让-雅克·德萨林",
+          "D": "亨利·克里斯托夫"
+        },
+        "explanation": "亨利·克里斯托夫是海地独立后的领导人之一，后来成为该国北部的国王。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-005",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sim%C3%B3n%20Bol%C3%ADvar.jpg",
+    "imageAlt": "Portrait de Simón Bolívar",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce héros surnommé le Libérateur de l'Amérique du Sud ?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Simón Bolívar a joué un rôle central dans l'indépendance de plusieurs pays sud-américains."
+      },
+      "en": {
+        "question": "Who is this hero known as the Liberator of South America?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Simón Bolívar played a central role in the independence of several South American countries."
+      },
+      "es": {
+        "question": "¿Quién es este héroe conocido como el Libertador de América del Sur?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Simón Bolívar desempeñó un papel central en la independencia de varios países sudamericanos."
+      },
+      "pt": {
+        "question": "Quem é este herói conhecido como o Libertador da América do Sul?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Simón Bolívar teve um papel central na independência de vários países sul-americanos."
+      },
+      "ht": {
+        "question": "Ki ewo yo rele Liberatè Amerik di Sid la?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Simón Bolívar te jwe yon wòl santral nan endepandans plizyè peyi nan Amerik di Sid."
+      },
+      "de": {
+        "question": "Wer ist dieser Held, der als Befreier Südamerikas bekannt ist?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Simón Bolívar spielte eine zentrale Rolle bei der Unabhängigkeit mehrerer südamerikanischer Länder."
+      },
+      "ar": {
+        "question": "من هو البطل المعروف بمحرر أمريكا الجنوبية؟",
+        "options": {
+          "A": "سيمون بوليفار",
+          "B": "خوسيه دي سان مارتين",
+          "C": "برناردو أوهيغينز",
+          "D": "ميغيل إيدالغو"
+        },
+        "explanation": "لعب سيمون بوليفار دوراً محورياً في استقلال عدة دول في أمريكا الجنوبية."
+      },
+      "zh-CN": {
+        "question": "这位被称为南美洲解放者的英雄是谁？",
+        "options": {
+          "A": "西蒙·玻利瓦尔",
+          "B": "何塞·德·圣马丁",
+          "C": "贝尔纳多·奥希金斯",
+          "D": "米格尔·伊达尔戈"
+        },
+        "explanation": "西蒙·玻利瓦尔在多个南美国家的独立运动中发挥了核心作用。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-006",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jose%20de%20San%20Martin.jpg",
+    "imageAlt": "Photographie de José de San Martín",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce général associé à l'indépendance de l'Argentine, du Chili et du Pérou ?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "José Martí"
+        },
+        "explanation": "José de San Martín a dirigé des campagnes décisives pour l'indépendance de plusieurs pays d'Amérique du Sud."
+      },
+      "en": {
+        "question": "Who was this general associated with the independence of Argentina, Chile and Peru?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "José Martí"
+        },
+        "explanation": "José de San Martín led decisive campaigns for the independence of several South American countries."
+      },
+      "es": {
+        "question": "¿Quién fue este general relacionado con la independencia de Argentina, Chile y Perú?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "José Martí"
+        },
+        "explanation": "José de San Martín dirigió campañas decisivas por la independencia de varios países sudamericanos."
+      },
+      "pt": {
+        "question": "Quem foi este general associado à independência da Argentina, do Chile e do Peru?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "José Martí"
+        },
+        "explanation": "José de San Martín liderou campanhas decisivas pela independência de vários países sul-americanos."
+      },
+      "ht": {
+        "question": "Ki jeneral sa a ki asosye ak endepandans Ajantin, Chili ak Pewou?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "José Martí"
+        },
+        "explanation": "José de San Martín te dirije kanpay enpòtan pou endepandans plizyè peyi nan Amerik di Sid."
+      },
+      "de": {
+        "question": "Wer war dieser General, der mit der Unabhängigkeit Argentiniens, Chiles und Perus verbunden ist?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José de San Martín",
+          "C": "Bernardo O'Higgins",
+          "D": "José Martí"
+        },
+        "explanation": "José de San Martín führte entscheidende Feldzüge für die Unabhängigkeit mehrerer südamerikanischer Länder."
+      },
+      "ar": {
+        "question": "من هو الجنرال المرتبط باستقلال الأرجنتين وتشيلي وبيرو؟",
+        "options": {
+          "A": "سيمون بوليفار",
+          "B": "خوسيه دي سان مارتين",
+          "C": "برناردو أوهيغينز",
+          "D": "خوسيه مارتي"
+        },
+        "explanation": "قاد خوسيه دي سان مارتين حملات حاسمة لاستقلال عدة دول في أمريكا الجنوبية."
+      },
+      "zh-CN": {
+        "question": "这位与阿根廷、智利和秘鲁独立有关的将军是谁？",
+        "options": {
+          "A": "西蒙·玻利瓦尔",
+          "B": "何塞·德·圣马丁",
+          "C": "贝尔纳多·奥希金斯",
+          "D": "何塞·马蒂"
+        },
+        "explanation": "何塞·德·圣马丁领导了推动多个南美国家独立的重要战役。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-007",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ohiggins.jpg",
+    "imageAlt": "Portrait de Bernardo O'Higgins",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant considéré comme l'un des pères de l'indépendance du Chili ?",
+        "options": {
+          "A": "José de San Martín",
+          "B": "Simón Bolívar",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Bernardo O'Higgins fut une figure essentielle de l'indépendance du Chili, proclamée en 1818."
+      },
+      "en": {
+        "question": "Who is this leader considered one of the fathers of Chilean independence?",
+        "options": {
+          "A": "José de San Martín",
+          "B": "Simón Bolívar",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Bernardo O'Higgins was a key figure in Chilean independence, proclaimed in 1818."
+      },
+      "es": {
+        "question": "¿Quién es este líder considerado uno de los padres de la independencia de Chile?",
+        "options": {
+          "A": "José de San Martín",
+          "B": "Simón Bolívar",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Bernardo O'Higgins fue una figura esencial de la independencia de Chile, proclamada en 1818."
+      },
+      "pt": {
+        "question": "Quem é este líder considerado um dos pais da independência do Chile?",
+        "options": {
+          "A": "José de San Martín",
+          "B": "Simón Bolívar",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Bernardo O'Higgins foi uma figura essencial da independência do Chile, proclamada em 1818."
+      },
+      "ht": {
+        "question": "Ki lidè yo konsidere kòm youn nan papa endepandans Chili a?",
+        "options": {
+          "A": "José de San Martín",
+          "B": "Simón Bolívar",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Bernardo O'Higgins te yon gwo pèsonalite nan endepandans Chili, ki te pwoklame an 1818."
+      },
+      "de": {
+        "question": "Wer gilt als einer der Väter der chilenischen Unabhängigkeit?",
+        "options": {
+          "A": "José de San Martín",
+          "B": "Simón Bolívar",
+          "C": "Bernardo O'Higgins",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Bernardo O'Higgins war eine Schlüsselfigur der 1818 erklärten chilenischen Unabhängigkeit."
+      },
+      "ar": {
+        "question": "من هو القائد الذي يُعد أحد آباء استقلال تشيلي؟",
+        "options": {
+          "A": "خوسيه دي سان مارتين",
+          "B": "سيمون بوليفار",
+          "C": "برناردو أوهيغينز",
+          "D": "ميغيل إيدالغو"
+        },
+        "explanation": "كان برناردو أوهيغينز شخصية أساسية في استقلال تشيلي الذي أُعلن عام 1818."
+      },
+      "zh-CN": {
+        "question": "这位被视为智利独立奠基者之一的领导人是谁？",
+        "options": {
+          "A": "何塞·德·圣马丁",
+          "B": "西蒙·玻利瓦尔",
+          "C": "贝尔纳多·奥希金斯",
+          "D": "米格尔·伊达尔戈"
+        },
+        "explanation": "贝尔纳多·奥希金斯是智利独立的重要人物，智利于1818年宣布独立。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-008",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Miguel%20Hidalgo%20retrato.png",
+    "imageAlt": "Portrait historique de Miguel Hidalgo",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce prêtre mexicain associé au début de la guerre d'indépendance du Mexique ?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "José Martí",
+          "C": "Emiliano Zapata",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Miguel Hidalgo a lancé l'appel de Dolores en 1810, événement majeur du début de l'indépendance mexicaine."
+      },
+      "en": {
+        "question": "Who was this Mexican priest associated with the beginning of the Mexican War of Independence?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "José Martí",
+          "C": "Emiliano Zapata",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Miguel Hidalgo issued the Cry of Dolores in 1810, a major event at the beginning of Mexican independence."
+      },
+      "es": {
+        "question": "¿Quién fue este sacerdote mexicano relacionado con el inicio de la guerra de independencia de México?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "José Martí",
+          "C": "Emiliano Zapata",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Miguel Hidalgo lanzó el Grito de Dolores en 1810, un acontecimiento clave del inicio de la independencia mexicana."
+      },
+      "pt": {
+        "question": "Quem foi este sacerdote mexicano associado ao início da guerra de independência do México?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "José Martí",
+          "C": "Emiliano Zapata",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Miguel Hidalgo lançou o Grito de Dolores em 1810, um acontecimento importante no início da independência mexicana."
+      },
+      "ht": {
+        "question": "Ki prèt meksiken sa a ki asosye ak kòmansman lagè endepandans Meksik la?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "José Martí",
+          "C": "Emiliano Zapata",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Miguel Hidalgo te lanse apèl Dolores la an 1810, yon evènman enpòtan nan kòmansman endepandans Meksik."
+      },
+      "de": {
+        "question": "Wer war dieser mexikanische Priester, der mit dem Beginn des mexikanischen Unabhängigkeitskrieges verbunden ist?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "José Martí",
+          "C": "Emiliano Zapata",
+          "D": "Miguel Hidalgo"
+        },
+        "explanation": "Miguel Hidalgo rief 1810 den Aufstand von Dolores aus, ein wichtiges Ereignis zu Beginn der mexikanischen Unabhängigkeit."
+      },
+      "ar": {
+        "question": "من هو الكاهن المكسيكي المرتبط ببداية حرب استقلال المكسيك؟",
+        "options": {
+          "A": "خوسيه ماريا موريلوس",
+          "B": "خوسيه مارتي",
+          "C": "إميليانو زاباتا",
+          "D": "ميغيل إيدالغو"
+        },
+        "explanation": "أطلق ميغيل إيدالغو نداء دولوريس عام 1810، وهو حدث مهم في بداية استقلال المكسيك."
+      },
+      "zh-CN": {
+        "question": "这位与墨西哥独立战争开端有关的墨西哥神父是谁？",
+        "options": {
+          "A": "何塞·玛丽亚·莫雷洛斯",
+          "B": "何塞·马蒂",
+          "C": "埃米利亚诺·萨帕塔",
+          "D": "米格尔·伊达尔戈"
+        },
+        "explanation": "米格尔·伊达尔戈于1810年发起多洛雷斯呼声，这是墨西哥独立运动初期的重要事件。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-009",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mexico.JoseMariaMorelos.01.jpg",
+    "imageAlt": "Portrait de José María Morelos",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce chef insurgé qui a poursuivi la lutte pour l'indépendance du Mexique après Hidalgo ?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "Miguel Hidalgo",
+          "C": "José Martí",
+          "D": "Emiliano Zapata"
+        },
+        "explanation": "José María Morelos a dirigé plusieurs campagnes importantes dans le mouvement indépendantiste mexicain."
+      },
+      "en": {
+        "question": "Who was this insurgent leader who continued Mexico's independence struggle after Hidalgo?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "Miguel Hidalgo",
+          "C": "José Martí",
+          "D": "Emiliano Zapata"
+        },
+        "explanation": "José María Morelos led several important campaigns in the Mexican independence movement."
+      },
+      "es": {
+        "question": "¿Quién fue este líder insurgente que continuó la lucha por la independencia de México después de Hidalgo?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "Miguel Hidalgo",
+          "C": "José Martí",
+          "D": "Emiliano Zapata"
+        },
+        "explanation": "José María Morelos dirigió varias campañas importantes del movimiento independentista mexicano."
+      },
+      "pt": {
+        "question": "Quem foi este líder insurgente que continuou a luta pela independência do México depois de Hidalgo?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "Miguel Hidalgo",
+          "C": "José Martí",
+          "D": "Emiliano Zapata"
+        },
+        "explanation": "José María Morelos liderou várias campanhas importantes do movimento de independência mexicano."
+      },
+      "ht": {
+        "question": "Ki lidè rebèl sa a ki te kontinye lit pou endepandans Meksik apre Hidalgo?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "Miguel Hidalgo",
+          "C": "José Martí",
+          "D": "Emiliano Zapata"
+        },
+        "explanation": "José María Morelos te dirije plizyè kanpay enpòtan nan mouvman endepandans Meksik la."
+      },
+      "de": {
+        "question": "Wer war dieser Aufstandsführer, der nach Hidalgo den Kampf um Mexikos Unabhängigkeit fortsetzte?",
+        "options": {
+          "A": "José María Morelos",
+          "B": "Miguel Hidalgo",
+          "C": "José Martí",
+          "D": "Emiliano Zapata"
+        },
+        "explanation": "José María Morelos leitete mehrere wichtige Feldzüge in der mexikanischen Unabhängigkeitsbewegung."
+      },
+      "ar": {
+        "question": "من هو قائد التمرد الذي واصل النضال من أجل استقلال المكسيك بعد إيدالغو؟",
+        "options": {
+          "A": "خوسيه ماريا موريلوس",
+          "B": "ميغيل إيدالغو",
+          "C": "خوسيه مارتي",
+          "D": "إميليانو زاباتا"
+        },
+        "explanation": "قاد خوسيه ماريا موريلوس عدة حملات مهمة في حركة استقلال المكسيك."
+      },
+      "zh-CN": {
+        "question": "这位在伊达尔戈之后继续推动墨西哥独立斗争的起义领袖是谁？",
+        "options": {
+          "A": "何塞·玛丽亚·莫雷洛斯",
+          "B": "米格尔·伊达尔戈",
+          "C": "何塞·马蒂",
+          "D": "埃米利亚诺·萨帕塔"
+        },
+        "explanation": "何塞·玛丽亚·莫雷洛斯领导了墨西哥独立运动中的多次重要行动。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-010",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9%20Mart%C3%AD%20retrato%20hecho%20en%201869.jpg",
+    "imageAlt": "Portrait de José Martí",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet écrivain et penseur considéré comme un héros de l'indépendance cubaine ?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José Martí",
+          "C": "Miguel Hidalgo",
+          "D": "José de San Martín"
+        },
+        "explanation": "José Martí fut une figure intellectuelle et politique majeure de la lutte pour l'indépendance de Cuba."
+      },
+      "en": {
+        "question": "Who was this writer and thinker considered a hero of Cuban independence?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José Martí",
+          "C": "Miguel Hidalgo",
+          "D": "José de San Martín"
+        },
+        "explanation": "José Martí was a major intellectual and political figure in the struggle for Cuban independence."
+      },
+      "es": {
+        "question": "¿Quién fue este escritor y pensador considerado héroe de la independencia cubana?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José Martí",
+          "C": "Miguel Hidalgo",
+          "D": "José de San Martín"
+        },
+        "explanation": "José Martí fue una figura intelectual y política fundamental en la lucha por la independencia de Cuba."
+      },
+      "pt": {
+        "question": "Quem foi este escritor e pensador considerado herói da independência cubana?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José Martí",
+          "C": "Miguel Hidalgo",
+          "D": "José de San Martín"
+        },
+        "explanation": "José Martí foi uma importante figura intelectual e política na luta pela independência de Cuba."
+      },
+      "ht": {
+        "question": "Ki ekriven ak pansè sa a yo konsidere kòm yon ewo endepandans Kiba?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José Martí",
+          "C": "Miguel Hidalgo",
+          "D": "José de San Martín"
+        },
+        "explanation": "José Martí te yon gwo pèsonalite entelektyèl ak politik nan lit pou endepandans Kiba."
+      },
+      "de": {
+        "question": "Wer war dieser Schriftsteller und Denker, der als Held der kubanischen Unabhängigkeit gilt?",
+        "options": {
+          "A": "Simón Bolívar",
+          "B": "José Martí",
+          "C": "Miguel Hidalgo",
+          "D": "José de San Martín"
+        },
+        "explanation": "José Martí war eine bedeutende intellektuelle und politische Persönlichkeit im Kampf um Kubas Unabhängigkeit."
+      },
+      "ar": {
+        "question": "من هو الكاتب والمفكر الذي يُعد بطلاً لاستقلال كوبا؟",
+        "options": {
+          "A": "سيمون بوليفار",
+          "B": "خوسيه مارتي",
+          "C": "ميغيل إيدالغو",
+          "D": "خوسيه دي سان مارتين"
+        },
+        "explanation": "كان خوسيه مارتي شخصية فكرية وسياسية بارزة في النضال من أجل استقلال كوبا."
+      },
+      "zh-CN": {
+        "question": "这位被视为古巴独立英雄的作家和思想家是谁？",
+        "options": {
+          "A": "西蒙·玻利瓦尔",
+          "B": "何塞·马蒂",
+          "C": "米格尔·伊达尔戈",
+          "D": "何塞·德·圣马丁"
+        },
+        "explanation": "何塞·马蒂是古巴独立斗争中的重要思想家和政治人物。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-011",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/General%20George%20Washington.jpg",
+    "imageAlt": "Portrait de George Washington",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce chef de l'indépendance américaine devenu le premier président des États-Unis ?",
+        "options": {
+          "A": "Thomas Jefferson",
+          "B": "Benjamin Franklin",
+          "C": "George Washington",
+          "D": "John Adams"
+        },
+        "explanation": "George Washington a commandé l'armée continentale pendant la guerre d'indépendance américaine."
+      },
+      "en": {
+        "question": "Who was this American independence leader who became the first president of the United States?",
+        "options": {
+          "A": "Thomas Jefferson",
+          "B": "Benjamin Franklin",
+          "C": "George Washington",
+          "D": "John Adams"
+        },
+        "explanation": "George Washington commanded the Continental Army during the American Revolutionary War."
+      },
+      "es": {
+        "question": "¿Quién fue este líder de la independencia estadounidense que se convirtió en el primer presidente de Estados Unidos?",
+        "options": {
+          "A": "Thomas Jefferson",
+          "B": "Benjamin Franklin",
+          "C": "George Washington",
+          "D": "John Adams"
+        },
+        "explanation": "George Washington comandó el Ejército Continental durante la Guerra de Independencia de Estados Unidos."
+      },
+      "pt": {
+        "question": "Quem foi este líder da independência americana que se tornou o primeiro presidente dos Estados Unidos?",
+        "options": {
+          "A": "Thomas Jefferson",
+          "B": "Benjamin Franklin",
+          "C": "George Washington",
+          "D": "John Adams"
+        },
+        "explanation": "George Washington comandou o Exército Continental durante a Guerra da Independência Americana."
+      },
+      "ht": {
+        "question": "Ki lidè endepandans ameriken sa a ki te vin premye prezidan Etazini?",
+        "options": {
+          "A": "Thomas Jefferson",
+          "B": "Benjamin Franklin",
+          "C": "George Washington",
+          "D": "John Adams"
+        },
+        "explanation": "George Washington te kòmande Lame Kontinantal la pandan Lagè Endepandans Amerik la."
+      },
+      "de": {
+        "question": "Wer war dieser Anführer der amerikanischen Unabhängigkeit, der erster Präsident der USA wurde?",
+        "options": {
+          "A": "Thomas Jefferson",
+          "B": "Benjamin Franklin",
+          "C": "George Washington",
+          "D": "John Adams"
+        },
+        "explanation": "George Washington führte während des Amerikanischen Unabhängigkeitskrieges die Kontinentalarmee."
+      },
+      "ar": {
+        "question": "من هو قائد الاستقلال الأمريكي الذي أصبح أول رئيس للولايات المتحدة؟",
+        "options": {
+          "A": "توماس جيفرسون",
+          "B": "بنجامين فرانكلين",
+          "C": "جورج واشنطن",
+          "D": "جون آدامز"
+        },
+        "explanation": "قاد جورج واشنطن الجيش القاري خلال حرب الاستقلال الأمريكية."
+      },
+      "zh-CN": {
+        "question": "这位美国独立运动领袖、后来成为美国首任总统的人是谁？",
+        "options": {
+          "A": "托马斯·杰斐逊",
+          "B": "本杰明·富兰克林",
+          "C": "乔治·华盛顿",
+          "D": "约翰·亚当斯"
+        },
+        "explanation": "乔治·华盛顿在美国独立战争期间指挥大陆军。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-012",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Jefferson.jpg",
+    "imageAlt": "Portrait de Thomas Jefferson",
+    "translations": {
+      "fr": {
+        "question": "Qui est cet homme qui a rédigé une grande partie de la Déclaration d'indépendance américaine ?",
+        "options": {
+          "A": "George Washington",
+          "B": "John Adams",
+          "C": "Benjamin Franklin",
+          "D": "Thomas Jefferson"
+        },
+        "explanation": "Thomas Jefferson est le principal rédacteur de la Déclaration d'indépendance des États-Unis de 1776."
+      },
+      "en": {
+        "question": "Who was this man who wrote much of the American Declaration of Independence?",
+        "options": {
+          "A": "George Washington",
+          "B": "John Adams",
+          "C": "Benjamin Franklin",
+          "D": "Thomas Jefferson"
+        },
+        "explanation": "Thomas Jefferson was the principal author of the United States Declaration of Independence in 1776."
+      },
+      "es": {
+        "question": "¿Quién fue el hombre que redactó gran parte de la Declaración de Independencia estadounidense?",
+        "options": {
+          "A": "George Washington",
+          "B": "John Adams",
+          "C": "Benjamin Franklin",
+          "D": "Thomas Jefferson"
+        },
+        "explanation": "Thomas Jefferson fue el principal autor de la Declaración de Independencia de Estados Unidos de 1776."
+      },
+      "pt": {
+        "question": "Quem foi o homem que redigiu grande parte da Declaração de Independência americana?",
+        "options": {
+          "A": "George Washington",
+          "B": "John Adams",
+          "C": "Benjamin Franklin",
+          "D": "Thomas Jefferson"
+        },
+        "explanation": "Thomas Jefferson foi o principal autor da Declaração de Independência dos Estados Unidos de 1776."
+      },
+      "ht": {
+        "question": "Ki moun sa a ki te ekri yon gwo pati nan Deklarasyon Endepandans Amerik la?",
+        "options": {
+          "A": "George Washington",
+          "B": "John Adams",
+          "C": "Benjamin Franklin",
+          "D": "Thomas Jefferson"
+        },
+        "explanation": "Thomas Jefferson se te prensipal otè Deklarasyon Endepandans Etazini an 1776."
+      },
+      "de": {
+        "question": "Wer verfasste einen großen Teil der amerikanischen Unabhängigkeitserklärung?",
+        "options": {
+          "A": "George Washington",
+          "B": "John Adams",
+          "C": "Benjamin Franklin",
+          "D": "Thomas Jefferson"
+        },
+        "explanation": "Thomas Jefferson war der Hauptverfasser der Unabhängigkeitserklärung der Vereinigten Staaten von 1776."
+      },
+      "ar": {
+        "question": "من هو الرجل الذي كتب جزءاً كبيراً من إعلان الاستقلال الأمريكي؟",
+        "options": {
+          "A": "جورج واشنطن",
+          "B": "جون آدامز",
+          "C": "بنجامين فرانكلين",
+          "D": "توماس جيفرسون"
+        },
+        "explanation": "كان توماس جيفرسون الكاتب الرئيسي لإعلان استقلال الولايات المتحدة عام 1776."
+      },
+      "zh-CN": {
+        "question": "这位起草了美国《独立宣言》大部分内容的人是谁？",
+        "options": {
+          "A": "乔治·华盛顿",
+          "B": "约翰·亚当斯",
+          "C": "本杰明·富兰克林",
+          "D": "托马斯·杰斐逊"
+        },
+        "explanation": "托马斯·杰斐逊是1776年美国《独立宣言》的主要起草者。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-013",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Gandhi.jpg",
+    "imageAlt": "Photographie de Mahatma Gandhi",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant du mouvement pour l'indépendance de l'Inde ?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Jawaharlal Nehru",
+          "C": "Subhas Chandra Bose",
+          "D": "Muhammad Ali Jinnah"
+        },
+        "explanation": "Mahatma Gandhi a dirigé un mouvement de résistance non violente contre la domination britannique en Inde."
+      },
+      "en": {
+        "question": "Who was this leader of India's independence movement?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Jawaharlal Nehru",
+          "C": "Subhas Chandra Bose",
+          "D": "Muhammad Ali Jinnah"
+        },
+        "explanation": "Mahatma Gandhi led a nonviolent resistance movement against British rule in India."
+      },
+      "es": {
+        "question": "¿Quién fue este líder del movimiento por la independencia de la India?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Jawaharlal Nehru",
+          "C": "Subhas Chandra Bose",
+          "D": "Muhammad Ali Jinnah"
+        },
+        "explanation": "Mahatma Gandhi dirigió un movimiento de resistencia no violenta contra el dominio británico en la India."
+      },
+      "pt": {
+        "question": "Quem foi este líder do movimento pela independência da Índia?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Jawaharlal Nehru",
+          "C": "Subhas Chandra Bose",
+          "D": "Muhammad Ali Jinnah"
+        },
+        "explanation": "Mahatma Gandhi liderou um movimento de resistência não violenta contra o domínio britânico na Índia."
+      },
+      "ht": {
+        "question": "Ki lidè mouvman pou endepandans End lan?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Jawaharlal Nehru",
+          "C": "Subhas Chandra Bose",
+          "D": "Muhammad Ali Jinnah"
+        },
+        "explanation": "Mahatma Gandhi te dirije yon mouvman rezistans san vyolans kont dominasyon britanik nan peyi End."
+      },
+      "de": {
+        "question": "Wer war dieser Anführer der indischen Unabhängigkeitsbewegung?",
+        "options": {
+          "A": "Mahatma Gandhi",
+          "B": "Jawaharlal Nehru",
+          "C": "Subhas Chandra Bose",
+          "D": "Muhammad Ali Jinnah"
+        },
+        "explanation": "Mahatma Gandhi führte eine gewaltfreie Widerstandsbewegung gegen die britische Herrschaft in Indien."
+      },
+      "ar": {
+        "question": "من هو زعيم حركة استقلال الهند هذا؟",
+        "options": {
+          "A": "المهاتما غاندي",
+          "B": "جواهر لال نهرو",
+          "C": "سوبهاس تشاندرا بوس",
+          "D": "محمد علي جناح"
+        },
+        "explanation": "قاد المهاتما غاندي حركة مقاومة سلمية ضد الحكم البريطاني في الهند."
+      },
+      "zh-CN": {
+        "question": "这位印度独立运动领袖是谁？",
+        "options": {
+          "A": "圣雄甘地",
+          "B": "贾瓦哈拉尔·尼赫鲁",
+          "C": "苏巴斯·钱德拉·鲍斯",
+          "D": "穆罕默德·阿里·真纳"
+        },
+        "explanation": "圣雄甘地主导了反对英国统治的非暴力抵抗运动。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-014",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20photo%20of%20Dr.%20Kwame%20Nkrumah%20%281%29.jpg",
+    "imageAlt": "Portrait photographique de Kwame Nkrumah",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant devenu le premier président du Ghana indépendant ?",
+        "options": {
+          "A": "Jomo Kenyatta",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Kwame Nkrumah a conduit le Ghana vers l'indépendance en 1957 et en est devenu le premier président."
+      },
+      "en": {
+        "question": "Who became the first president of independent Ghana?",
+        "options": {
+          "A": "Jomo Kenyatta",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Kwame Nkrumah led Ghana to independence in 1957 and became its first president."
+      },
+      "es": {
+        "question": "¿Quién se convirtió en el primer presidente del Ghana independiente?",
+        "options": {
+          "A": "Jomo Kenyatta",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Kwame Nkrumah condujo a Ghana a la independencia en 1957 y se convirtió en su primer presidente."
+      },
+      "pt": {
+        "question": "Quem se tornou o primeiro presidente do Gana independente?",
+        "options": {
+          "A": "Jomo Kenyatta",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Kwame Nkrumah conduziu o Gana à independência em 1957 e tornou-se o seu primeiro presidente."
+      },
+      "ht": {
+        "question": "Ki moun ki te vin premye prezidan Gana endepandan?",
+        "options": {
+          "A": "Jomo Kenyatta",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Kwame Nkrumah te mennen Gana nan endepandans an 1957 epi li te vin premye prezidan li."
+      },
+      "de": {
+        "question": "Wer wurde der erste Präsident des unabhängigen Ghana?",
+        "options": {
+          "A": "Jomo Kenyatta",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Kwame Nkrumah führte Ghana 1957 in die Unabhängigkeit und wurde sein erster Präsident."
+      },
+      "ar": {
+        "question": "من أصبح أول رئيس لغانا المستقلة؟",
+        "options": {
+          "A": "جومو كينياتا",
+          "B": "كوامي نكروما",
+          "C": "باتريس لومومبا",
+          "D": "أميلكار كابرال"
+        },
+        "explanation": "قاد كوامي نكروما غانا إلى الاستقلال عام 1957 وأصبح أول رئيس لها."
+      },
+      "zh-CN": {
+        "question": "谁成为独立后加纳的第一任总统？",
+        "options": {
+          "A": "乔莫·肯雅塔",
+          "B": "夸梅·恩克鲁玛",
+          "C": "帕特里斯·卢蒙巴",
+          "D": "阿米尔卡·卡布拉尔"
+        },
+        "explanation": "夸梅·恩克鲁玛带领加纳于1957年独立，并成为该国首任总统。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-015",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrice%20Lumumba%20official%20portrait.jpg",
+    "imageAlt": "Portrait officiel de Patrice Lumumba",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant congolais devenu le premier Premier ministre du Congo indépendant ?",
+        "options": {
+          "A": "Kwame Nkrumah",
+          "B": "Jomo Kenyatta",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Patrice Lumumba fut le premier Premier ministre de la République démocratique du Congo indépendante en 1960."
+      },
+      "en": {
+        "question": "Who became the first prime minister of independent Congo?",
+        "options": {
+          "A": "Kwame Nkrumah",
+          "B": "Jomo Kenyatta",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Patrice Lumumba became the first prime minister of the independent Democratic Republic of the Congo in 1960."
+      },
+      "es": {
+        "question": "¿Quién fue el primer primer ministro del Congo independiente?",
+        "options": {
+          "A": "Kwame Nkrumah",
+          "B": "Jomo Kenyatta",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Patrice Lumumba fue el primer primer ministro de la República Democrática del Congo independiente en 1960."
+      },
+      "pt": {
+        "question": "Quem foi o primeiro primeiro-ministro do Congo independente?",
+        "options": {
+          "A": "Kwame Nkrumah",
+          "B": "Jomo Kenyatta",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Patrice Lumumba foi o primeiro primeiro-ministro da República Democrática do Congo independente em 1960."
+      },
+      "ht": {
+        "question": "Ki moun ki te premye premye minis Kongo endepandan an?",
+        "options": {
+          "A": "Kwame Nkrumah",
+          "B": "Jomo Kenyatta",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Patrice Lumumba te premye premye minis Repiblik Demokratik Kongo endepandan an an 1960."
+      },
+      "de": {
+        "question": "Wer wurde der erste Premierminister des unabhängigen Kongo?",
+        "options": {
+          "A": "Kwame Nkrumah",
+          "B": "Jomo Kenyatta",
+          "C": "Patrice Lumumba",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Patrice Lumumba wurde 1960 der erste Premierminister der unabhängigen Demokratischen Republik Kongo."
+      },
+      "ar": {
+        "question": "من أصبح أول رئيس وزراء للكونغو المستقلة؟",
+        "options": {
+          "A": "كوامي نكروما",
+          "B": "جومو كينياتا",
+          "C": "باتريس لومومبا",
+          "D": "أميلكار كابرال"
+        },
+        "explanation": "أصبح باتريس لومومبا أول رئيس وزراء لجمهورية الكونغو الديمقراطية المستقلة عام 1960."
+      },
+      "zh-CN": {
+        "question": "谁成为独立后刚果的第一任总理？",
+        "options": {
+          "A": "夸梅·恩克鲁玛",
+          "B": "乔莫·肯雅塔",
+          "C": "帕特里斯·卢蒙巴",
+          "D": "阿米尔卡·卡布拉尔"
+        },
+        "explanation": "帕特里斯·卢蒙巴于1960年成为刚果民主共和国独立后的首任总理。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-016",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Amilcar%20Cabral.jpg",
+    "imageAlt": "Photographie d'Amílcar Cabral",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant associé à la lutte pour l'indépendance de la Guinée-Bissau et du Cap-Vert ?",
+        "options": {
+          "A": "Patrice Lumumba",
+          "B": "Kwame Nkrumah",
+          "C": "Jomo Kenyatta",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Amílcar Cabral fut l'un des principaux dirigeants du mouvement pour l'indépendance de la Guinée-Bissau et du Cap-Vert."
+      },
+      "en": {
+        "question": "Who was this leader associated with the struggle for the independence of Guinea-Bissau and Cape Verde?",
+        "options": {
+          "A": "Patrice Lumumba",
+          "B": "Kwame Nkrumah",
+          "C": "Jomo Kenyatta",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Amílcar Cabral was one of the leading figures in the independence movement of Guinea-Bissau and Cape Verde."
+      },
+      "es": {
+        "question": "¿Quién fue este líder asociado con la lucha por la independencia de Guinea-Bisáu y Cabo Verde?",
+        "options": {
+          "A": "Patrice Lumumba",
+          "B": "Kwame Nkrumah",
+          "C": "Jomo Kenyatta",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Amílcar Cabral fue uno de los principales dirigentes del movimiento independentista de Guinea-Bisáu y Cabo Verde."
+      },
+      "pt": {
+        "question": "Quem foi este líder associado à luta pela independência da Guiné-Bissau e de Cabo Verde?",
+        "options": {
+          "A": "Patrice Lumumba",
+          "B": "Kwame Nkrumah",
+          "C": "Jomo Kenyatta",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Amílcar Cabral foi um dos principais líderes do movimento pela independência da Guiné-Bissau e de Cabo Verde."
+      },
+      "ht": {
+        "question": "Ki lidè sa a ki asosye ak lit pou endepandans Gine-Bisao ak Kap Vè?",
+        "options": {
+          "A": "Patrice Lumumba",
+          "B": "Kwame Nkrumah",
+          "C": "Jomo Kenyatta",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Amílcar Cabral te youn nan prensipal lidè mouvman endepandans Gine-Bisao ak Kap Vè."
+      },
+      "de": {
+        "question": "Wer war dieser Anführer im Unabhängigkeitskampf von Guinea-Bissau und Kap Verde?",
+        "options": {
+          "A": "Patrice Lumumba",
+          "B": "Kwame Nkrumah",
+          "C": "Jomo Kenyatta",
+          "D": "Amílcar Cabral"
+        },
+        "explanation": "Amílcar Cabral war einer der führenden Köpfe der Unabhängigkeitsbewegung in Guinea-Bissau und Kap Verde."
+      },
+      "ar": {
+        "question": "من هو القائد المرتبط بالنضال من أجل استقلال غينيا بيساو والرأس الأخضر؟",
+        "options": {
+          "A": "باتريس لومومبا",
+          "B": "كوامي نكروما",
+          "C": "جومو كينياتا",
+          "D": "أميلكار كابرال"
+        },
+        "explanation": "كان أميلكار كابرال أحد أبرز قادة حركة استقلال غينيا بيساو والرأس الأخضر."
+      },
+      "zh-CN": {
+        "question": "这位与几内亚比绍和佛得角独立斗争有关的领导人是谁？",
+        "options": {
+          "A": "帕特里斯·卢蒙巴",
+          "B": "夸梅·恩克鲁玛",
+          "C": "乔莫·肯雅塔",
+          "D": "阿米尔卡·卡布拉尔"
+        },
+        "explanation": "阿米尔卡·卡布拉尔是几内亚比绍和佛得角独立运动的重要领导人之一。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-017",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukarno.jpg",
+    "imageAlt": "Portrait de Sukarno",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant devenu le premier président de l'Indonésie indépendante ?",
+        "options": {
+          "A": "Sukarno",
+          "B": "Suharto",
+          "C": "Mohammad Hatta",
+          "D": "Joko Widodo"
+        },
+        "explanation": "Sukarno a proclamé l'indépendance de l'Indonésie avec Mohammad Hatta en 1945."
+      },
+      "en": {
+        "question": "Who became the first president of independent Indonesia?",
+        "options": {
+          "A": "Sukarno",
+          "B": "Suharto",
+          "C": "Mohammad Hatta",
+          "D": "Joko Widodo"
+        },
+        "explanation": "Sukarno proclaimed Indonesia's independence with Mohammad Hatta in 1945."
+      },
+      "es": {
+        "question": "¿Quién se convirtió en el primer presidente de la Indonesia independiente?",
+        "options": {
+          "A": "Sukarno",
+          "B": "Suharto",
+          "C": "Mohammad Hatta",
+          "D": "Joko Widodo"
+        },
+        "explanation": "Sukarno proclamó la independencia de Indonesia junto con Mohammad Hatta en 1945."
+      },
+      "pt": {
+        "question": "Quem se tornou o primeiro presidente da Indonésia independente?",
+        "options": {
+          "A": "Sukarno",
+          "B": "Suharto",
+          "C": "Mohammad Hatta",
+          "D": "Joko Widodo"
+        },
+        "explanation": "Sukarno proclamou a independência da Indonésia com Mohammad Hatta em 1945."
+      },
+      "ht": {
+        "question": "Ki moun ki te vin premye prezidan Endonezi endepandan?",
+        "options": {
+          "A": "Sukarno",
+          "B": "Suharto",
+          "C": "Mohammad Hatta",
+          "D": "Joko Widodo"
+        },
+        "explanation": "Sukarno te pwoklame endepandans Endonezi ansanm ak Mohammad Hatta an 1945."
+      },
+      "de": {
+        "question": "Wer wurde der erste Präsident des unabhängigen Indonesien?",
+        "options": {
+          "A": "Sukarno",
+          "B": "Suharto",
+          "C": "Mohammad Hatta",
+          "D": "Joko Widodo"
+        },
+        "explanation": "Sukarno erklärte 1945 gemeinsam mit Mohammad Hatta die Unabhängigkeit Indonesiens."
+      },
+      "ar": {
+        "question": "من أصبح أول رئيس لإندونيسيا المستقلة؟",
+        "options": {
+          "A": "سوكارنو",
+          "B": "سوهارتو",
+          "C": "محمد حatta",
+          "D": "جوكو ويدودو"
+        },
+        "explanation": "أعلن سوكارنو استقلال إندونيسيا مع محمد حatta عام 1945."
+      },
+      "zh-CN": {
+        "question": "谁成为独立印度尼西亚的第一任总统？",
+        "options": {
+          "A": "苏加诺",
+          "B": "苏哈托",
+          "C": "穆罕默德·哈达",
+          "D": "佐科·维多多"
+        },
+        "explanation": "苏加诺与穆罕默德·哈达于1945年宣布印度尼西亚独立。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-018",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ho%20Chi%20Minh%20-%201946%20Portrait.jpg",
+    "imageAlt": "Portrait de Hồ Chí Minh",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant vietnamien qui a proclamé l'indépendance du Vietnam en 1945 ?",
+        "options": {
+          "A": "Ngô Đình Diệm",
+          "B": "Hô Chi Minh",
+          "C": "Võ Nguyên Giáp",
+          "D": "Bao Dai"
+        },
+        "explanation": "Hô Chi Minh a proclamé la République démocratique du Vietnam le 2 septembre 1945."
+      },
+      "en": {
+        "question": "Who was this Vietnamese leader who proclaimed Vietnam's independence in 1945?",
+        "options": {
+          "A": "Ngô Đình Diệm",
+          "B": "Ho Chi Minh",
+          "C": "Võ Nguyên Giáp",
+          "D": "Bao Dai"
+        },
+        "explanation": "Ho Chi Minh proclaimed the Democratic Republic of Vietnam on September 2, 1945."
+      },
+      "es": {
+        "question": "¿Quién fue este líder vietnamita que proclamó la independencia de Vietnam en 1945?",
+        "options": {
+          "A": "Ngô Đình Diệm",
+          "B": "Ho Chi Minh",
+          "C": "Võ Nguyên Giáp",
+          "D": "Bao Dai"
+        },
+        "explanation": "Ho Chi Minh proclamó la República Democrática de Vietnam el 2 de septiembre de 1945."
+      },
+      "pt": {
+        "question": "Quem foi este líder vietnamita que proclamou a independência do Vietname em 1945?",
+        "options": {
+          "A": "Ngô Đình Diệm",
+          "B": "Ho Chi Minh",
+          "C": "Võ Nguyên Giáp",
+          "D": "Bao Dai"
+        },
+        "explanation": "Ho Chi Minh proclamou a República Democrática do Vietname em 2 de setembro de 1945."
+      },
+      "ht": {
+        "question": "Ki lidè vyetnamyen sa a ki te pwoklame endepandans Vyetnam an 1945?",
+        "options": {
+          "A": "Ngô Đình Diệm",
+          "B": "Hô Chi Minh",
+          "C": "Võ Nguyên Giáp",
+          "D": "Bao Dai"
+        },
+        "explanation": "Hô Chi Minh te pwoklame Repiblik Demokratik Vyetnam nan dat 2 septanm 1945."
+      },
+      "de": {
+        "question": "Wer war dieser vietnamesische Führer, der 1945 die Unabhängigkeit Vietnams erklärte?",
+        "options": {
+          "A": "Ngô Đình Diệm",
+          "B": "Hồ Chí Minh",
+          "C": "Võ Nguyên Giáp",
+          "D": "Bao Dai"
+        },
+        "explanation": "Hồ Chí Minh rief am 2. September 1945 die Demokratische Republik Vietnam aus."
+      },
+      "ar": {
+        "question": "من هو الزعيم الفيتنامي الذي أعلن استقلال فيتنام عام 1945؟",
+        "options": {
+          "A": "نغو دينه ديم",
+          "B": "هو تشي منه",
+          "C": "فو نغوين جياب",
+          "D": "باو داي"
+        },
+        "explanation": "أعلن هو تشي منه قيام جمهورية فيتنام الديمقراطية في 2 سبتمبر 1945."
+      },
+      "zh-CN": {
+        "question": "这位于1945年宣布越南独立的越南领导人是谁？",
+        "options": {
+          "A": "吴廷琰",
+          "B": "胡志明",
+          "C": "武元甲",
+          "D": "保大"
+        },
+        "explanation": "胡志明于1945年9月2日宣布成立越南民主共和国。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-019",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sun%20Yat%20Sen%20portrait.jpg",
+    "imageAlt": "Portrait de Sun Yat-sen",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce révolutionnaire chinois souvent appelé le père de la Chine républicaine ?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Zhou Enlai",
+          "C": "Sun Yat-sen",
+          "D": "Deng Xiaoping"
+        },
+        "explanation": "Sun Yat-sen a joué un rôle majeur dans la révolution de 1911 qui a mis fin à la dynastie Qing."
+      },
+      "en": {
+        "question": "Who was this Chinese revolutionary often called the father of republican China?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Zhou Enlai",
+          "C": "Sun Yat-sen",
+          "D": "Deng Xiaoping"
+        },
+        "explanation": "Sun Yat-sen played a major role in the 1911 revolution that ended the Qing dynasty."
+      },
+      "es": {
+        "question": "¿Quién fue este revolucionario chino llamado a menudo padre de la China republicana?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Zhou Enlai",
+          "C": "Sun Yat-sen",
+          "D": "Deng Xiaoping"
+        },
+        "explanation": "Sun Yat-sen desempeñó un papel importante en la revolución de 1911 que puso fin a la dinastía Qing."
+      },
+      "pt": {
+        "question": "Quem foi este revolucionário chinês frequentemente chamado de pai da China republicana?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Zhou Enlai",
+          "C": "Sun Yat-sen",
+          "D": "Deng Xiaoping"
+        },
+        "explanation": "Sun Yat-sen teve um papel importante na revolução de 1911 que pôs fim à dinastia Qing."
+      },
+      "ht": {
+        "question": "Ki revolisyonè chinwa sa a yo rele souvan papa Lachin repibliken an?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Zhou Enlai",
+          "C": "Sun Yat-sen",
+          "D": "Deng Xiaoping"
+        },
+        "explanation": "Sun Yat-sen te jwe yon gwo wòl nan revolisyon 1911 lan ki te mete fen ak dinasti Qing lan."
+      },
+      "de": {
+        "question": "Wer war dieser chinesische Revolutionär, der oft als Vater des republikanischen China bezeichnet wird?",
+        "options": {
+          "A": "Mao Zedong",
+          "B": "Zhou Enlai",
+          "C": "Sun Yat-sen",
+          "D": "Deng Xiaoping"
+        },
+        "explanation": "Sun Yat-sen spielte eine wichtige Rolle in der Revolution von 1911, die die Qing-Dynastie beendete."
+      },
+      "ar": {
+        "question": "من هو الثوري الصيني الذي يُلقب غالباً بأبي الصين الجمهورية؟",
+        "options": {
+          "A": "ماو تسي تونغ",
+          "B": "تشو إن لاي",
+          "C": "سون يات سين",
+          "D": "دنغ شياو بينغ"
+        },
+        "explanation": "لعب سون يات سين دوراً مهماً في ثورة عام 1911 التي أنهت حكم أسرة تشينغ."
+      },
+      "zh-CN": {
+        "question": "这位常被称为中华民国之父的中国革命家是谁？",
+        "options": {
+          "A": "毛泽东",
+          "B": "周恩来",
+          "C": "孙中山",
+          "D": "邓小平"
+        },
+        "explanation": "孙中山在结束清朝统治的1911年革命中发挥了重要作用。"
+      }
+    }
+  },
+  {
+    "id": "PEO-004-020",
+    "categoryId": "people",
+    "seriesId": "PEO-004",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jomo%20Kenyatta.jpg",
+    "imageAlt": "Photographie de Jomo Kenyatta",
+    "translations": {
+      "fr": {
+        "question": "Qui est ce dirigeant kényan devenu le premier président du Kenya indépendant ?",
+        "options": {
+          "A": "Julius Nyerere",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Jomo Kenyatta"
+        },
+        "explanation": "Jomo Kenyatta est devenu le premier président du Kenya après l'indépendance du pays en 1963."
+      },
+      "en": {
+        "question": "Who became the first president of independent Kenya?",
+        "options": {
+          "A": "Julius Nyerere",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Jomo Kenyatta"
+        },
+        "explanation": "Jomo Kenyatta became Kenya's first president after the country gained independence in 1963."
+      },
+      "es": {
+        "question": "¿Quién se convirtió en el primer presidente del Kenia independiente?",
+        "options": {
+          "A": "Julius Nyerere",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Jomo Kenyatta"
+        },
+        "explanation": "Jomo Kenyatta se convirtió en el primer presidente de Kenia tras la independencia del país en 1963."
+      },
+      "pt": {
+        "question": "Quem se tornou o primeiro presidente do Quénia independente?",
+        "options": {
+          "A": "Julius Nyerere",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Jomo Kenyatta"
+        },
+        "explanation": "Jomo Kenyatta tornou-se o primeiro presidente do Quénia após a independência do país em 1963."
+      },
+      "ht": {
+        "question": "Ki moun ki te vin premye prezidan Kenya endepandan?",
+        "options": {
+          "A": "Julius Nyerere",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Jomo Kenyatta"
+        },
+        "explanation": "Jomo Kenyatta te vin premye prezidan Kenya apre peyi a te pran endepandans an 1963."
+      },
+      "de": {
+        "question": "Wer wurde der erste Präsident des unabhängigen Kenia?",
+        "options": {
+          "A": "Julius Nyerere",
+          "B": "Kwame Nkrumah",
+          "C": "Patrice Lumumba",
+          "D": "Jomo Kenyatta"
+        },
+        "explanation": "Jomo Kenyatta wurde nach der Unabhängigkeit Kenias im Jahr 1963 dessen erster Präsident."
+      },
+      "ar": {
+        "question": "من أصبح أول رئيس لكينيا المستقلة؟",
+        "options": {
+          "A": "جوليوس نيريري",
+          "B": "كوامي نكروما",
+          "C": "باتريس لومومبا",
+          "D": "جومو كينياتا"
+        },
+        "explanation": "أصبح جومو كينياتا أول رئيس لكينيا بعد استقلالها عام 1963."
+      },
+      "zh-CN": {
+        "question": "谁成为独立后肯尼亚的第一任总统？",
+        "options": {
+          "A": "朱利叶斯·尼雷尔",
+          "B": "夸梅·恩克鲁玛",
+          "C": "帕特里斯·卢蒙巴",
+          "D": "乔莫·肯雅塔"
+        },
+        "explanation": "肯尼亚于1963年独立后，乔莫·肯雅塔成为该国首任总统。"
+      }
+    }
+  }
+]

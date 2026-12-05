@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "PEO-009-001",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare.jpg",
+    "imageAlt": "Portrait traditionnel de William Shakespeare",
+    "translations": {
+      "fr": {
+        "question": "Qui a écrit la tragédie Roméo et Juliette ?",
+        "options": {
+          "A": "Charles Dickens",
+          "B": "William Shakespeare",
+          "C": "Victor Hugo",
+          "D": "Molière"
+        },
+        "explanation": "William Shakespeare est l'auteur de Roméo et Juliette."
+      },
+      "en": {
+        "question": "Who wrote the tragedy Romeo and Juliet?",
+        "options": {
+          "A": "Charles Dickens",
+          "B": "William Shakespeare",
+          "C": "Victor Hugo",
+          "D": "Molière"
+        },
+        "explanation": "William Shakespeare wrote Romeo and Juliet."
+      },
+      "es": {
+        "question": "¿Quién escribió la tragedia Romeo y Julieta?",
+        "options": {
+          "A": "Charles Dickens",
+          "B": "William Shakespeare",
+          "C": "Victor Hugo",
+          "D": "Molière"
+        },
+        "explanation": "William Shakespeare escribió Romeo y Julieta."
+      },
+      "pt": {
+        "question": "Quem escreveu a tragédia Romeu e Julieta?",
+        "options": {
+          "A": "Charles Dickens",
+          "B": "William Shakespeare",
+          "C": "Victor Hugo",
+          "D": "Molière"
+        },
+        "explanation": "William Shakespeare escreveu Romeu e Julieta."
+      },
+      "ht": {
+        "question": "Ki moun ki te ekri trajedi Wòmeyo ak Jilyèt la?",
+        "options": {
+          "A": "Charles Dickens",
+          "B": "William Shakespeare",
+          "C": "Victor Hugo",
+          "D": "Molière"
+        },
+        "explanation": "William Shakespeare se otè Wòmeyo ak Jilyèt."
+      },
+      "de": {
+        "question": "Wer schrieb die Tragödie Romeo und Julia?",
+        "options": {
+          "A": "Charles Dickens",
+          "B": "William Shakespeare",
+          "C": "Victor Hugo",
+          "D": "Molière"
+        },
+        "explanation": "William Shakespeare schrieb Romeo und Julia."
+      },
+      "ar": {
+        "question": "من كتب مأساة روميو وجولييت؟",
+        "options": {
+          "A": "تشارلز ديكنز",
+          "B": "ويليام شكسبير",
+          "C": "فيكتور هوغو",
+          "D": "موليير"
+        },
+        "explanation": "ويليام شكسبير هو مؤلف روميو وجولييت."
+      },
+      "zh-CN": {
+        "question": "谁创作了悲剧《罗密欧与朱丽叶》？",
+        "options": {
+          "A": "查尔斯·狄更斯",
+          "B": "威廉·莎士比亚",
+          "C": "维克多·雨果",
+          "D": "莫里哀"
+        },
+        "explanation": "威廉·莎士比亚创作了《罗密欧与朱丽叶》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-002",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor_Hugo.jpg",
+    "imageAlt": "Portrait de Victor Hugo",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain français a écrit Les Misérables ?",
+        "options": {
+          "A": "Émile Zola",
+          "B": "Alexandre Dumas",
+          "C": "Jules Verne",
+          "D": "Victor Hugo"
+        },
+        "explanation": "Victor Hugo a publié Les Misérables en 1862."
+      },
+      "en": {
+        "question": "Which French writer wrote Les Misérables?",
+        "options": {
+          "A": "Émile Zola",
+          "B": "Alexandre Dumas",
+          "C": "Jules Verne",
+          "D": "Victor Hugo"
+        },
+        "explanation": "Victor Hugo published Les Misérables in 1862."
+      },
+      "es": {
+        "question": "¿Qué escritor francés escribió Los miserables?",
+        "options": {
+          "A": "Émile Zola",
+          "B": "Alexandre Dumas",
+          "C": "Jules Verne",
+          "D": "Victor Hugo"
+        },
+        "explanation": "Victor Hugo publicó Los miserables en 1862."
+      },
+      "pt": {
+        "question": "Qual escritor francês escreveu Os Miseráveis?",
+        "options": {
+          "A": "Émile Zola",
+          "B": "Alexandre Dumas",
+          "C": "Jules Verne",
+          "D": "Victor Hugo"
+        },
+        "explanation": "Victor Hugo publicou Os Miseráveis em 1862."
+      },
+      "ht": {
+        "question": "Ki ekriven franse ki te ekri Les Misérables?",
+        "options": {
+          "A": "Émile Zola",
+          "B": "Alexandre Dumas",
+          "C": "Jules Verne",
+          "D": "Victor Hugo"
+        },
+        "explanation": "Victor Hugo te pibliye Les Misérables an 1862."
+      },
+      "de": {
+        "question": "Welcher französische Schriftsteller schrieb Les Misérables?",
+        "options": {
+          "A": "Émile Zola",
+          "B": "Alexandre Dumas",
+          "C": "Jules Verne",
+          "D": "Victor Hugo"
+        },
+        "explanation": "Victor Hugo veröffentlichte Les Misérables im Jahr 1862."
+      },
+      "ar": {
+        "question": "أي كاتب فرنسي ألّف رواية البؤساء؟",
+        "options": {
+          "A": "إميل زولا",
+          "B": "ألكسندر دوما",
+          "C": "جول فيرن",
+          "D": "فيكتور هوغو"
+        },
+        "explanation": "نشر فيكتور هوغو رواية البؤساء عام 1862."
+      },
+      "zh-CN": {
+        "question": "哪位法国作家创作了《悲惨世界》？",
+        "options": {
+          "A": "埃米尔·左拉",
+          "B": "大仲马",
+          "C": "儒勒·凡尔纳",
+          "D": "维克多·雨果"
+        },
+        "explanation": "维克多·雨果于1862年出版了《悲惨世界》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-003",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Moliere_-_Nicolas_Mignard.jpg",
+    "imageAlt": "Portrait peint de Molière",
+    "translations": {
+      "fr": {
+        "question": "Quel dramaturge français a écrit Le Malade imaginaire ?",
+        "options": {
+          "A": "Molière",
+          "B": "Racine",
+          "C": "Corneille",
+          "D": "Voltaire"
+        },
+        "explanation": "Molière est l'auteur de cette célèbre comédie."
+      },
+      "en": {
+        "question": "Which French playwright wrote The Imaginary Invalid?",
+        "options": {
+          "A": "Molière",
+          "B": "Racine",
+          "C": "Corneille",
+          "D": "Voltaire"
+        },
+        "explanation": "Molière wrote this famous comedy."
+      },
+      "es": {
+        "question": "¿Qué dramaturgo francés escribió El enfermo imaginario?",
+        "options": {
+          "A": "Molière",
+          "B": "Racine",
+          "C": "Corneille",
+          "D": "Voltaire"
+        },
+        "explanation": "Molière es el autor de esta famosa comedia."
+      },
+      "pt": {
+        "question": "Qual dramaturgo francês escreveu O Doente Imaginário?",
+        "options": {
+          "A": "Molière",
+          "B": "Racine",
+          "C": "Corneille",
+          "D": "Voltaire"
+        },
+        "explanation": "Molière é o autor desta famosa comédia."
+      },
+      "ht": {
+        "question": "Ki otè teyat franse ki te ekri Le Malade imaginaire?",
+        "options": {
+          "A": "Molière",
+          "B": "Racine",
+          "C": "Corneille",
+          "D": "Voltaire"
+        },
+        "explanation": "Molière se otè komedi sa a ki byen koni."
+      },
+      "de": {
+        "question": "Welcher französische Dramatiker schrieb Der eingebildete Kranke?",
+        "options": {
+          "A": "Molière",
+          "B": "Racine",
+          "C": "Corneille",
+          "D": "Voltaire"
+        },
+        "explanation": "Molière ist der Autor dieser berühmten Komödie."
+      },
+      "ar": {
+        "question": "أي كاتب مسرحي فرنسي ألّف مسرحية المريض الوهمي؟",
+        "options": {
+          "A": "موليير",
+          "B": "راسين",
+          "C": "كورني",
+          "D": "فولتير"
+        },
+        "explanation": "موليير هو مؤلف هذه الكوميديا الشهيرة."
+      },
+      "zh-CN": {
+        "question": "哪位法国剧作家创作了《无病呻吟》？",
+        "options": {
+          "A": "莫里哀",
+          "B": "拉辛",
+          "C": "高乃依",
+          "D": "伏尔泰"
+        },
+        "explanation": "莫里哀是这部著名喜剧的作者。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-004",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jane_Austen_cropped.jpg",
+    "imageAlt": "Portrait de Jane Austen",
+    "translations": {
+      "fr": {
+        "question": "Quelle romancière anglaise a écrit Orgueil et Préjugés ?",
+        "options": {
+          "A": "Mary Shelley",
+          "B": "Virginia Woolf",
+          "C": "Jane Austen",
+          "D": "Emily Brontë"
+        },
+        "explanation": "Jane Austen a publié Orgueil et Préjugés en 1813."
+      },
+      "en": {
+        "question": "Which English novelist wrote Pride and Prejudice?",
+        "options": {
+          "A": "Mary Shelley",
+          "B": "Virginia Woolf",
+          "C": "Jane Austen",
+          "D": "Emily Brontë"
+        },
+        "explanation": "Jane Austen published Pride and Prejudice in 1813."
+      },
+      "es": {
+        "question": "¿Qué novelista inglesa escribió Orgullo y prejuicio?",
+        "options": {
+          "A": "Mary Shelley",
+          "B": "Virginia Woolf",
+          "C": "Jane Austen",
+          "D": "Emily Brontë"
+        },
+        "explanation": "Jane Austen publicó Orgullo y prejuicio en 1813."
+      },
+      "pt": {
+        "question": "Qual romancista inglesa escreveu Orgulho e Preconceito?",
+        "options": {
+          "A": "Mary Shelley",
+          "B": "Virginia Woolf",
+          "C": "Jane Austen",
+          "D": "Emily Brontë"
+        },
+        "explanation": "Jane Austen publicou Orgulho e Preconceito em 1813."
+      },
+      "ht": {
+        "question": "Ki romansyè angle ki te ekri Pride and Prejudice?",
+        "options": {
+          "A": "Mary Shelley",
+          "B": "Virginia Woolf",
+          "C": "Jane Austen",
+          "D": "Emily Brontë"
+        },
+        "explanation": "Jane Austen te pibliye Pride and Prejudice an 1813."
+      },
+      "de": {
+        "question": "Welche englische Romanautorin schrieb Stolz und Vorurteil?",
+        "options": {
+          "A": "Mary Shelley",
+          "B": "Virginia Woolf",
+          "C": "Jane Austen",
+          "D": "Emily Brontë"
+        },
+        "explanation": "Jane Austen veröffentlichte Stolz und Vorurteil 1813."
+      },
+      "ar": {
+        "question": "أي روائية إنجليزية كتبت رواية كبرياء وتحامل؟",
+        "options": {
+          "A": "ماري شيلي",
+          "B": "فرجينيا وولف",
+          "C": "جين أوستن",
+          "D": "إميلي برونتي"
+        },
+        "explanation": "نشرت جين أوستن رواية كبرياء وتحامل عام 1813."
+      },
+      "zh-CN": {
+        "question": "哪位英国女小说家创作了《傲慢与偏见》？",
+        "options": {
+          "A": "玛丽·雪莱",
+          "B": "弗吉尼亚·伍尔夫",
+          "C": "简·奥斯汀",
+          "D": "艾米莉·勃朗特"
+        },
+        "explanation": "简·奥斯汀于1813年出版了《傲慢与偏见》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-005",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Dickens_1842.jpeg",
+    "imageAlt": "Portrait de Charles Dickens",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain britannique a créé le personnage d'Oliver Twist ?",
+        "options": {
+          "A": "Mark Twain",
+          "B": "Charles Dickens",
+          "C": "Oscar Wilde",
+          "D": "Arthur Conan Doyle"
+        },
+        "explanation": "Oliver Twist est le héros d'un roman de Charles Dickens."
+      },
+      "en": {
+        "question": "Which British writer created the character Oliver Twist?",
+        "options": {
+          "A": "Mark Twain",
+          "B": "Charles Dickens",
+          "C": "Oscar Wilde",
+          "D": "Arthur Conan Doyle"
+        },
+        "explanation": "Oliver Twist is the main character of a novel by Charles Dickens."
+      },
+      "es": {
+        "question": "¿Qué escritor británico creó el personaje de Oliver Twist?",
+        "options": {
+          "A": "Mark Twain",
+          "B": "Charles Dickens",
+          "C": "Oscar Wilde",
+          "D": "Arthur Conan Doyle"
+        },
+        "explanation": "Oliver Twist es el protagonista de una novela de Charles Dickens."
+      },
+      "pt": {
+        "question": "Qual escritor britânico criou o personagem Oliver Twist?",
+        "options": {
+          "A": "Mark Twain",
+          "B": "Charles Dickens",
+          "C": "Oscar Wilde",
+          "D": "Arthur Conan Doyle"
+        },
+        "explanation": "Oliver Twist é o protagonista de um romance de Charles Dickens."
+      },
+      "ht": {
+        "question": "Ki ekriven britanik ki te kreye pèsonaj Oliver Twist la?",
+        "options": {
+          "A": "Mark Twain",
+          "B": "Charles Dickens",
+          "C": "Oscar Wilde",
+          "D": "Arthur Conan Doyle"
+        },
+        "explanation": "Oliver Twist se pèsonaj prensipal yon woman Charles Dickens."
+      },
+      "de": {
+        "question": "Welcher britische Schriftsteller schuf die Figur Oliver Twist?",
+        "options": {
+          "A": "Mark Twain",
+          "B": "Charles Dickens",
+          "C": "Oscar Wilde",
+          "D": "Arthur Conan Doyle"
+        },
+        "explanation": "Oliver Twist ist die Hauptfigur eines Romans von Charles Dickens."
+      },
+      "ar": {
+        "question": "أي كاتب بريطاني ابتكر شخصية أوليفر تويست؟",
+        "options": {
+          "A": "مارك توين",
+          "B": "تشارلز ديكنز",
+          "C": "أوسكار وايلد",
+          "D": "آرثر كونان دويل"
+        },
+        "explanation": "أوليفر تويست هو بطل رواية لتشارلز ديكنز."
+      },
+      "zh-CN": {
+        "question": "哪位英国作家创造了奥利弗·退斯特这一人物？",
+        "options": {
+          "A": "马克·吐温",
+          "B": "查尔斯·狄更斯",
+          "C": "奥斯卡·王尔德",
+          "D": "阿瑟·柯南·道尔"
+        },
+        "explanation": "奥利弗·退斯特是查尔斯·狄更斯一部小说的主人公。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-006",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L.N.Tolstoy_Prokudin-Gorsky.jpg",
+    "imageAlt": "Photographie de Léon Tolstoï",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain russe a écrit Guerre et Paix ?",
+        "options": {
+          "A": "Fiodor Dostoïevski",
+          "B": "Anton Tchekhov",
+          "C": "Maxime Gorki",
+          "D": "Léon Tolstoï"
+        },
+        "explanation": "Guerre et Paix est un grand roman de Léon Tolstoï."
+      },
+      "en": {
+        "question": "Which Russian writer wrote War and Peace?",
+        "options": {
+          "A": "Fyodor Dostoevsky",
+          "B": "Anton Chekhov",
+          "C": "Maxim Gorky",
+          "D": "Leo Tolstoy"
+        },
+        "explanation": "War and Peace is a major novel by Leo Tolstoy."
+      },
+      "es": {
+        "question": "¿Qué escritor ruso escribió Guerra y paz?",
+        "options": {
+          "A": "Fiódor Dostoyevski",
+          "B": "Antón Chéjov",
+          "C": "Máximo Gorki",
+          "D": "León Tolstói"
+        },
+        "explanation": "Guerra y paz es una gran novela de León Tolstói."
+      },
+      "pt": {
+        "question": "Qual escritor russo escreveu Guerra e Paz?",
+        "options": {
+          "A": "Fiódor Dostoiévski",
+          "B": "Anton Tchekhov",
+          "C": "Máximo Gorki",
+          "D": "Liev Tolstói"
+        },
+        "explanation": "Guerra e Paz é um grande romance de Liev Tolstói."
+      },
+      "ht": {
+        "question": "Ki ekriven ris ki te ekri Lagè ak Lapè?",
+        "options": {
+          "A": "Fiodò Dostoievski",
+          "B": "Anton Tchekhov",
+          "C": "Maksim Gorki",
+          "D": "Léon Tolstoï"
+        },
+        "explanation": "Lagè ak Lapè se yon gwo woman Léon Tolstoï."
+      },
+      "de": {
+        "question": "Welcher russische Schriftsteller schrieb Krieg und Frieden?",
+        "options": {
+          "A": "Fjodor Dostojewski",
+          "B": "Anton Tschechow",
+          "C": "Maxim Gorki",
+          "D": "Leo Tolstoi"
+        },
+        "explanation": "Krieg und Frieden ist ein bedeutender Roman von Leo Tolstoi."
+      },
+      "ar": {
+        "question": "أي كاتب روسي ألّف رواية الحرب والسلام؟",
+        "options": {
+          "A": "فيودور دوستويفسكي",
+          "B": "أنطون تشيخوف",
+          "C": "مكسيم غوركي",
+          "D": "ليو تولستوي"
+        },
+        "explanation": "الحرب والسلام رواية شهيرة لليو تولستوي."
+      },
+      "zh-CN": {
+        "question": "哪位俄罗斯作家创作了《战争与和平》？",
+        "options": {
+          "A": "陀思妥耶夫斯基",
+          "B": "契诃夫",
+          "C": "高尔基",
+          "D": "列夫·托尔斯泰"
+        },
+        "explanation": "《战争与和平》是列夫·托尔斯泰的重要小说。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-007",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante_Alighieri.jpg",
+    "imageAlt": "Portrait artistique de Dante Alighieri",
+    "translations": {
+      "fr": {
+        "question": "Quel poète italien est l'auteur de La Divine Comédie ?",
+        "options": {
+          "A": "Dante Alighieri",
+          "B": "Pétrarque",
+          "C": "Boccace",
+          "D": "Virgile"
+        },
+        "explanation": "Dante a écrit La Divine Comédie, œuvre majeure de la littérature italienne."
+      },
+      "en": {
+        "question": "Which Italian poet wrote The Divine Comedy?",
+        "options": {
+          "A": "Dante Alighieri",
+          "B": "Petrarch",
+          "C": "Boccaccio",
+          "D": "Virgil"
+        },
+        "explanation": "Dante wrote The Divine Comedy, a major work of Italian literature."
+      },
+      "es": {
+        "question": "¿Qué poeta italiano escribió La divina comedia?",
+        "options": {
+          "A": "Dante Alighieri",
+          "B": "Petrarca",
+          "C": "Boccaccio",
+          "D": "Virgilio"
+        },
+        "explanation": "Dante escribió La divina comedia, una obra fundamental de la literatura italiana."
+      },
+      "pt": {
+        "question": "Qual poeta italiano escreveu A Divina Comédia?",
+        "options": {
+          "A": "Dante Alighieri",
+          "B": "Petrarca",
+          "C": "Boccaccio",
+          "D": "Virgílio"
+        },
+        "explanation": "Dante escreveu A Divina Comédia, uma obra central da literatura italiana."
+      },
+      "ht": {
+        "question": "Ki powèt italyen ki te ekri La Divine Comédie?",
+        "options": {
+          "A": "Dante Alighieri",
+          "B": "Petrarca",
+          "C": "Boccaccio",
+          "D": "Virgil"
+        },
+        "explanation": "Dante te ekri La Divine Comédie, yon gwo zèv literati italyen."
+      },
+      "de": {
+        "question": "Welcher italienische Dichter schrieb die Göttliche Komödie?",
+        "options": {
+          "A": "Dante Alighieri",
+          "B": "Petrarca",
+          "C": "Boccaccio",
+          "D": "Vergil"
+        },
+        "explanation": "Dante schrieb die Göttliche Komödie, ein Hauptwerk der italienischen Literatur."
+      },
+      "ar": {
+        "question": "أي شاعر إيطالي ألّف الكوميديا الإلهية؟",
+        "options": {
+          "A": "دانتي أليغييري",
+          "B": "بترارك",
+          "C": "بوكاتشيو",
+          "D": "فرجيل"
+        },
+        "explanation": "ألّف دانتي الكوميديا الإلهية، وهي من أهم أعمال الأدب الإيطالي."
+      },
+      "zh-CN": {
+        "question": "哪位意大利诗人创作了《神曲》？",
+        "options": {
+          "A": "但丁·阿利吉耶里",
+          "B": "彼特拉克",
+          "C": "薄伽丘",
+          "D": "维吉尔"
+        },
+        "explanation": "但丁创作了意大利文学的重要作品《神曲》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-008",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goethe_(Stieler_1828).jpg",
+    "imageAlt": "Portrait de Johann Wolfgang von Goethe",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain allemand a écrit Faust ?",
+        "options": {
+          "A": "Friedrich Schiller",
+          "B": "Thomas Mann",
+          "C": "Johann Wolfgang von Goethe",
+          "D": "Hermann Hesse"
+        },
+        "explanation": "Goethe est l'auteur de la célèbre œuvre dramatique Faust."
+      },
+      "en": {
+        "question": "Which German writer wrote Faust?",
+        "options": {
+          "A": "Friedrich Schiller",
+          "B": "Thomas Mann",
+          "C": "Johann Wolfgang von Goethe",
+          "D": "Hermann Hesse"
+        },
+        "explanation": "Goethe wrote the famous dramatic work Faust."
+      },
+      "es": {
+        "question": "¿Qué escritor alemán escribió Fausto?",
+        "options": {
+          "A": "Friedrich Schiller",
+          "B": "Thomas Mann",
+          "C": "Johann Wolfgang von Goethe",
+          "D": "Hermann Hesse"
+        },
+        "explanation": "Goethe es el autor de la famosa obra dramática Fausto."
+      },
+      "pt": {
+        "question": "Qual escritor alemão escreveu Fausto?",
+        "options": {
+          "A": "Friedrich Schiller",
+          "B": "Thomas Mann",
+          "C": "Johann Wolfgang von Goethe",
+          "D": "Hermann Hesse"
+        },
+        "explanation": "Goethe é o autor da famosa obra dramática Fausto."
+      },
+      "ht": {
+        "question": "Ki ekriven alman ki te ekri Faust?",
+        "options": {
+          "A": "Friedrich Schiller",
+          "B": "Thomas Mann",
+          "C": "Johann Wolfgang von Goethe",
+          "D": "Hermann Hesse"
+        },
+        "explanation": "Goethe se otè gwo zèv dramatik Faust la."
+      },
+      "de": {
+        "question": "Welcher deutsche Schriftsteller schrieb Faust?",
+        "options": {
+          "A": "Friedrich Schiller",
+          "B": "Thomas Mann",
+          "C": "Johann Wolfgang von Goethe",
+          "D": "Hermann Hesse"
+        },
+        "explanation": "Goethe ist der Autor des berühmten dramatischen Werks Faust."
+      },
+      "ar": {
+        "question": "أي كاتب ألماني ألّف فاوست؟",
+        "options": {
+          "A": "فريدريش شيلر",
+          "B": "توماس مان",
+          "C": "يوهان فولفغانغ فون غوته",
+          "D": "هيرمان هيسه"
+        },
+        "explanation": "غوته هو مؤلف العمل الدرامي الشهير فاوست."
+      },
+      "zh-CN": {
+        "question": "哪位德国作家创作了《浮士德》？",
+        "options": {
+          "A": "弗里德里希·席勒",
+          "B": "托马斯·曼",
+          "C": "约翰·沃尔夫冈·冯·歌德",
+          "D": "赫尔曼·黑塞"
+        },
+        "explanation": "歌德是著名戏剧作品《浮士德》的作者。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-009",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Twain_by_AF_Bradley.jpg",
+    "imageAlt": "Portrait de Mark Twain",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain américain a écrit Les Aventures de Tom Sawyer ?",
+        "options": {
+          "A": "Ernest Hemingway",
+          "B": "Mark Twain",
+          "C": "Herman Melville",
+          "D": "John Steinbeck"
+        },
+        "explanation": "Mark Twain a publié Les Aventures de Tom Sawyer en 1876."
+      },
+      "en": {
+        "question": "Which American writer wrote The Adventures of Tom Sawyer?",
+        "options": {
+          "A": "Ernest Hemingway",
+          "B": "Mark Twain",
+          "C": "Herman Melville",
+          "D": "John Steinbeck"
+        },
+        "explanation": "Mark Twain published The Adventures of Tom Sawyer in 1876."
+      },
+      "es": {
+        "question": "¿Qué escritor estadounidense escribió Las aventuras de Tom Sawyer?",
+        "options": {
+          "A": "Ernest Hemingway",
+          "B": "Mark Twain",
+          "C": "Herman Melville",
+          "D": "John Steinbeck"
+        },
+        "explanation": "Mark Twain publicó Las aventuras de Tom Sawyer en 1876."
+      },
+      "pt": {
+        "question": "Qual escritor americano escreveu As Aventuras de Tom Sawyer?",
+        "options": {
+          "A": "Ernest Hemingway",
+          "B": "Mark Twain",
+          "C": "Herman Melville",
+          "D": "John Steinbeck"
+        },
+        "explanation": "Mark Twain publicou As Aventuras de Tom Sawyer em 1876."
+      },
+      "ht": {
+        "question": "Ki ekriven ameriken ki te ekri The Adventures of Tom Sawyer?",
+        "options": {
+          "A": "Ernest Hemingway",
+          "B": "Mark Twain",
+          "C": "Herman Melville",
+          "D": "John Steinbeck"
+        },
+        "explanation": "Mark Twain te pibliye The Adventures of Tom Sawyer an 1876."
+      },
+      "de": {
+        "question": "Welcher amerikanische Schriftsteller schrieb Die Abenteuer des Tom Sawyer?",
+        "options": {
+          "A": "Ernest Hemingway",
+          "B": "Mark Twain",
+          "C": "Herman Melville",
+          "D": "John Steinbeck"
+        },
+        "explanation": "Mark Twain veröffentlichte Die Abenteuer des Tom Sawyer 1876."
+      },
+      "ar": {
+        "question": "أي كاتب أمريكي ألّف مغامرات توم سوير؟",
+        "options": {
+          "A": "إرنست همنغواي",
+          "B": "مارك توين",
+          "C": "هيرمان ملفيل",
+          "D": "جون شتاينبك"
+        },
+        "explanation": "نشر مارك توين مغامرات توم سوير عام 1876."
+      },
+      "zh-CN": {
+        "question": "哪位美国作家创作了《汤姆·索亚历险记》？",
+        "options": {
+          "A": "欧内斯特·海明威",
+          "B": "马克·吐温",
+          "C": "赫尔曼·梅尔维尔",
+          "D": "约翰·斯坦贝克"
+        },
+        "explanation": "马克·吐温于1876年出版了《汤姆·索亚历险记》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-010",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules_Verne_by_Nadar.jpg",
+    "imageAlt": "Photographie de Jules Verne",
+    "translations": {
+      "fr": {
+        "question": "Quel romancier français a écrit Vingt mille lieues sous les mers ?",
+        "options": {
+          "A": "Alexandre Dumas",
+          "B": "Émile Zola",
+          "C": "Honoré de Balzac",
+          "D": "Jules Verne"
+        },
+        "explanation": "Jules Verne est l'auteur de ce roman d'aventure et d'anticipation."
+      },
+      "en": {
+        "question": "Which French novelist wrote Twenty Thousand Leagues Under the Seas?",
+        "options": {
+          "A": "Alexandre Dumas",
+          "B": "Émile Zola",
+          "C": "Honoré de Balzac",
+          "D": "Jules Verne"
+        },
+        "explanation": "Jules Verne wrote this adventure and science-fiction novel."
+      },
+      "es": {
+        "question": "¿Qué novelista francés escribió Veinte mil leguas de viaje submarino?",
+        "options": {
+          "A": "Alexandre Dumas",
+          "B": "Émile Zola",
+          "C": "Honoré de Balzac",
+          "D": "Jules Verne"
+        },
+        "explanation": "Jules Verne es el autor de esta novela de aventuras y anticipación."
+      },
+      "pt": {
+        "question": "Qual romancista francês escreveu Vinte Mil Léguas Submarinas?",
+        "options": {
+          "A": "Alexandre Dumas",
+          "B": "Émile Zola",
+          "C": "Honoré de Balzac",
+          "D": "Jules Verne"
+        },
+        "explanation": "Jules Verne é o autor deste romance de aventura e ficção científica."
+      },
+      "ht": {
+        "question": "Ki romansyè franse ki te ekri Vingt mille lieues sous les mers?",
+        "options": {
+          "A": "Alexandre Dumas",
+          "B": "Émile Zola",
+          "C": "Honoré de Balzac",
+          "D": "Jules Verne"
+        },
+        "explanation": "Jules Verne se otè woman avanti ak syans-fiksyon sa a."
+      },
+      "de": {
+        "question": "Welcher französische Romanautor schrieb 20.000 Meilen unter dem Meer?",
+        "options": {
+          "A": "Alexandre Dumas",
+          "B": "Émile Zola",
+          "C": "Honoré de Balzac",
+          "D": "Jules Verne"
+        },
+        "explanation": "Jules Verne schrieb diesen Abenteuer- und Zukunftsroman."
+      },
+      "ar": {
+        "question": "أي روائي فرنسي ألّف عشرون ألف فرسخ تحت البحر؟",
+        "options": {
+          "A": "ألكسندر دوما",
+          "B": "إميل زولا",
+          "C": "أونوريه دي بلزاك",
+          "D": "جول فيرن"
+        },
+        "explanation": "جول فيرن هو مؤلف رواية المغامرات والخيال العلمي هذه."
+      },
+      "zh-CN": {
+        "question": "哪位法国小说家创作了《海底两万里》？",
+        "options": {
+          "A": "大仲马",
+          "B": "埃米尔·左拉",
+          "C": "巴尔扎克",
+          "D": "儒勒·凡尔纳"
+        },
+        "explanation": "儒勒·凡尔纳创作了这部冒险与科幻小说。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-011",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Allan_Poe_2.jpg",
+    "imageAlt": "Portrait d'Edgar Allan Poe",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain américain est l'auteur du poème Le Corbeau ?",
+        "options": {
+          "A": "Edgar Allan Poe",
+          "B": "Walt Whitman",
+          "C": "Robert Frost",
+          "D": "Langston Hughes"
+        },
+        "explanation": "Edgar Allan Poe a publié le poème Le Corbeau en 1845."
+      },
+      "en": {
+        "question": "Which American writer wrote the poem The Raven?",
+        "options": {
+          "A": "Edgar Allan Poe",
+          "B": "Walt Whitman",
+          "C": "Robert Frost",
+          "D": "Langston Hughes"
+        },
+        "explanation": "Edgar Allan Poe published The Raven in 1845."
+      },
+      "es": {
+        "question": "¿Qué escritor estadounidense escribió el poema El cuervo?",
+        "options": {
+          "A": "Edgar Allan Poe",
+          "B": "Walt Whitman",
+          "C": "Robert Frost",
+          "D": "Langston Hughes"
+        },
+        "explanation": "Edgar Allan Poe publicó El cuervo en 1845."
+      },
+      "pt": {
+        "question": "Qual escritor americano escreveu o poema O Corvo?",
+        "options": {
+          "A": "Edgar Allan Poe",
+          "B": "Walt Whitman",
+          "C": "Robert Frost",
+          "D": "Langston Hughes"
+        },
+        "explanation": "Edgar Allan Poe publicou O Corvo em 1845."
+      },
+      "ht": {
+        "question": "Ki ekriven ameriken ki te ekri powèm The Raven an?",
+        "options": {
+          "A": "Edgar Allan Poe",
+          "B": "Walt Whitman",
+          "C": "Robert Frost",
+          "D": "Langston Hughes"
+        },
+        "explanation": "Edgar Allan Poe te pibliye powèm The Raven an 1845."
+      },
+      "de": {
+        "question": "Welcher amerikanische Schriftsteller schrieb das Gedicht Der Rabe?",
+        "options": {
+          "A": "Edgar Allan Poe",
+          "B": "Walt Whitman",
+          "C": "Robert Frost",
+          "D": "Langston Hughes"
+        },
+        "explanation": "Edgar Allan Poe veröffentlichte Der Rabe im Jahr 1845."
+      },
+      "ar": {
+        "question": "أي كاتب أمريكي ألّف قصيدة الغراب؟",
+        "options": {
+          "A": "إدغار آلان بو",
+          "B": "والت ويتمان",
+          "C": "روبرت فروست",
+          "D": "لانغستون هيوز"
+        },
+        "explanation": "نشر إدغار آلان بو قصيدة الغراب عام 1845."
+      },
+      "zh-CN": {
+        "question": "哪位美国作家创作了诗歌《乌鸦》？",
+        "options": {
+          "A": "埃德加·爱伦·坡",
+          "B": "沃尔特·惠特曼",
+          "C": "罗伯特·弗罗斯特",
+          "D": "兰斯顿·休斯"
+        },
+        "explanation": "埃德加·爱伦·坡于1845年发表了《乌鸦》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-012",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rabindranath_Tagore.jpg",
+    "imageAlt": "Photographie de Rabindranath Tagore",
+    "translations": {
+      "fr": {
+        "question": "Quel poète indien a reçu le prix Nobel de littérature en 1913 ?",
+        "options": {
+          "A": "Kahlil Gibran",
+          "B": "Rumi",
+          "C": "Rabindranath Tagore",
+          "D": "Pablo Neruda"
+        },
+        "explanation": "Tagore a été le premier écrivain asiatique à recevoir le prix Nobel de littérature."
+      },
+      "en": {
+        "question": "Which Indian poet received the Nobel Prize in Literature in 1913?",
+        "options": {
+          "A": "Kahlil Gibran",
+          "B": "Rumi",
+          "C": "Rabindranath Tagore",
+          "D": "Pablo Neruda"
+        },
+        "explanation": "Tagore was the first Asian writer to receive the Nobel Prize in Literature."
+      },
+      "es": {
+        "question": "¿Qué poeta indio recibió el Nobel de Literatura en 1913?",
+        "options": {
+          "A": "Kahlil Gibran",
+          "B": "Rumi",
+          "C": "Rabindranath Tagore",
+          "D": "Pablo Neruda"
+        },
+        "explanation": "Tagore fue el primer escritor asiático en recibir el Nobel de Literatura."
+      },
+      "pt": {
+        "question": "Qual poeta indiano recebeu o Nobel de Literatura em 1913?",
+        "options": {
+          "A": "Kahlil Gibran",
+          "B": "Rumi",
+          "C": "Rabindranath Tagore",
+          "D": "Pablo Neruda"
+        },
+        "explanation": "Tagore foi o primeiro escritor asiático a receber o Nobel de Literatura."
+      },
+      "ht": {
+        "question": "Ki powèt endyen ki te resevwa Pri Nobel Literati an 1913?",
+        "options": {
+          "A": "Kahlil Gibran",
+          "B": "Rumi",
+          "C": "Rabindranath Tagore",
+          "D": "Pablo Neruda"
+        },
+        "explanation": "Tagore se premye ekriven azyatik ki te resevwa Pri Nobel Literati."
+      },
+      "de": {
+        "question": "Welcher indische Dichter erhielt 1913 den Nobelpreis für Literatur?",
+        "options": {
+          "A": "Kahlil Gibran",
+          "B": "Rumi",
+          "C": "Rabindranath Tagore",
+          "D": "Pablo Neruda"
+        },
+        "explanation": "Tagore war der erste asiatische Schriftsteller mit dem Literaturnobelpreis."
+      },
+      "ar": {
+        "question": "أي شاعر هندي حصل على جائزة نوبل في الأدب عام 1913؟",
+        "options": {
+          "A": "جبران خليل جبران",
+          "B": "الرومي",
+          "C": "رابندرانات طاغور",
+          "D": "بابلو نيرودا"
+        },
+        "explanation": "كان طاغور أول كاتب آسيوي يحصل على نوبل في الأدب."
+      },
+      "zh-CN": {
+        "question": "哪位印度诗人于1913年获得诺贝尔文学奖？",
+        "options": {
+          "A": "纪伯伦",
+          "B": "鲁米",
+          "C": "拉宾德拉纳特·泰戈尔",
+          "D": "巴勃罗·聂鲁达"
+        },
+        "explanation": "泰戈尔是首位获得诺贝尔文学奖的亚洲作家。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-013",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Kahlil_Gibran.jpg",
+    "imageAlt": "Portrait de Kahlil Gibran",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain libano-américain a écrit Le Prophète ?",
+        "options": {
+          "A": "Amin Maalouf",
+          "B": "Kahlil Gibran",
+          "C": "Naguib Mahfouz",
+          "D": "Taha Hussein"
+        },
+        "explanation": "Le Prophète est l'œuvre la plus connue de Kahlil Gibran."
+      },
+      "en": {
+        "question": "Which Lebanese-American writer wrote The Prophet?",
+        "options": {
+          "A": "Amin Maalouf",
+          "B": "Kahlil Gibran",
+          "C": "Naguib Mahfouz",
+          "D": "Taha Hussein"
+        },
+        "explanation": "The Prophet is Kahlil Gibran's best-known work."
+      },
+      "es": {
+        "question": "¿Qué escritor libanés-estadounidense escribió El profeta?",
+        "options": {
+          "A": "Amin Maalouf",
+          "B": "Kahlil Gibran",
+          "C": "Naguib Mahfuz",
+          "D": "Taha Hussein"
+        },
+        "explanation": "El profeta es la obra más conocida de Kahlil Gibran."
+      },
+      "pt": {
+        "question": "Qual escritor libanês-americano escreveu O Profeta?",
+        "options": {
+          "A": "Amin Maalouf",
+          "B": "Kahlil Gibran",
+          "C": "Naguib Mahfouz",
+          "D": "Taha Hussein"
+        },
+        "explanation": "O Profeta é a obra mais conhecida de Kahlil Gibran."
+      },
+      "ht": {
+        "question": "Ki ekriven libanè-ameriken ki te ekri The Prophet?",
+        "options": {
+          "A": "Amin Maalouf",
+          "B": "Kahlil Gibran",
+          "C": "Naguib Mahfouz",
+          "D": "Taha Hussein"
+        },
+        "explanation": "The Prophet se zèv Kahlil Gibran ki pi popilè."
+      },
+      "de": {
+        "question": "Welcher libanesisch-amerikanische Schriftsteller schrieb Der Prophet?",
+        "options": {
+          "A": "Amin Maalouf",
+          "B": "Kahlil Gibran",
+          "C": "Naguib Mahfouz",
+          "D": "Taha Hussein"
+        },
+        "explanation": "Der Prophet ist Kahlil Gibrans bekanntestes Werk."
+      },
+      "ar": {
+        "question": "أي كاتب لبناني أمريكي ألّف كتاب النبي؟",
+        "options": {
+          "A": "أمين معلوف",
+          "B": "جبران خليل جبران",
+          "C": "نجيب محفوظ",
+          "D": "طه حسين"
+        },
+        "explanation": "النبي هو أشهر أعمال جبران خليل جبران."
+      },
+      "zh-CN": {
+        "question": "哪位黎巴嫩裔美国作家创作了《先知》？",
+        "options": {
+          "A": "阿明·马卢夫",
+          "B": "纪伯伦",
+          "C": "纳吉布·马哈福兹",
+          "D": "塔哈·侯赛因"
+        },
+        "explanation": "《先知》是纪伯伦最著名的作品。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-014",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily_dickinson.png",
+    "imageAlt": "Représentation artistique d'Emily Dickinson, non authentifiée",
+    "translations": {
+      "fr": {
+        "question": "Quelle poétesse américaine est connue pour ses nombreux poèmes publiés après sa mort ?",
+        "options": {
+          "A": "Sylvia Plath",
+          "B": "Maya Angelou",
+          "C": "Walt Whitman",
+          "D": "Emily Dickinson"
+        },
+        "explanation": "Une grande partie de l'œuvre d'Emily Dickinson a été publiée après son décès. Cette image est une représentation retouchée, pas un portrait fidèle."
+      },
+      "en": {
+        "question": "Which American poet is known for many poems published after her death?",
+        "options": {
+          "A": "Sylvia Plath",
+          "B": "Maya Angelou",
+          "C": "Walt Whitman",
+          "D": "Emily Dickinson"
+        },
+        "explanation": "Much of Emily Dickinson's work was published after her death. This image is an altered representation, not an authentic portrait."
+      },
+      "es": {
+        "question": "¿Qué poeta estadounidense es conocida por muchos poemas publicados después de su muerte?",
+        "options": {
+          "A": "Sylvia Plath",
+          "B": "Maya Angelou",
+          "C": "Walt Whitman",
+          "D": "Emily Dickinson"
+        },
+        "explanation": "Gran parte de la obra de Emily Dickinson se publicó después de su muerte. Esta imagen es una representación modificada."
+      },
+      "pt": {
+        "question": "Qual poeta americana é conhecida por muitos poemas publicados após sua morte?",
+        "options": {
+          "A": "Sylvia Plath",
+          "B": "Maya Angelou",
+          "C": "Walt Whitman",
+          "D": "Emily Dickinson"
+        },
+        "explanation": "Grande parte da obra de Emily Dickinson foi publicada após sua morte. Esta imagem é uma representação alterada."
+      },
+      "ht": {
+        "question": "Ki powèt ameriken yo konnen pou anpil powèm yo te pibliye apre lanmò li?",
+        "options": {
+          "A": "Sylvia Plath",
+          "B": "Maya Angelou",
+          "C": "Walt Whitman",
+          "D": "Emily Dickinson"
+        },
+        "explanation": "Yo te pibliye anpil nan travay Emily Dickinson apre lanmò li. Imaj sa a se yon reprezantasyon modifye."
+      },
+      "de": {
+        "question": "Welche amerikanische Dichterin ist für viele erst nach ihrem Tod veröffentlichte Gedichte bekannt?",
+        "options": {
+          "A": "Sylvia Plath",
+          "B": "Maya Angelou",
+          "C": "Walt Whitman",
+          "D": "Emily Dickinson"
+        },
+        "explanation": "Viele Werke Emily Dickinsons wurden erst nach ihrem Tod veröffentlicht. Dieses Bild ist eine bearbeitete Darstellung."
+      },
+      "ar": {
+        "question": "أي شاعرة أمريكية اشتهرت بقصائد كثيرة نُشرت بعد وفاتها؟",
+        "options": {
+          "A": "سيلفيا بلاث",
+          "B": "مايا أنجيلو",
+          "C": "والت ويتمان",
+          "D": "إميلي ديكنسون"
+        },
+        "explanation": "نُشر جزء كبير من أعمال إميلي ديكنسون بعد وفاتها. هذه الصورة تمثيل فني معدل."
+      },
+      "zh-CN": {
+        "question": "哪位美国女诗人以大量身后发表的诗作而闻名？",
+        "options": {
+          "A": "西尔维娅·普拉斯",
+          "B": "玛雅·安吉洛",
+          "C": "沃尔特·惠特曼",
+          "D": "艾米莉·狄金森"
+        },
+        "explanation": "艾米莉·狄金森的许多作品在她去世后才出版。此图是经过修改的艺术表现。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-015",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar_Wilde_Sarony.jpg",
+    "imageAlt": "Photographie d'Oscar Wilde",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain irlandais a écrit Le Portrait de Dorian Gray ?",
+        "options": {
+          "A": "Oscar Wilde",
+          "B": "James Joyce",
+          "C": "Samuel Beckett",
+          "D": "Bram Stoker"
+        },
+        "explanation": "Oscar Wilde a publié son célèbre roman en 1890."
+      },
+      "en": {
+        "question": "Which Irish writer wrote The Picture of Dorian Gray?",
+        "options": {
+          "A": "Oscar Wilde",
+          "B": "James Joyce",
+          "C": "Samuel Beckett",
+          "D": "Bram Stoker"
+        },
+        "explanation": "Oscar Wilde published his famous novel in 1890."
+      },
+      "es": {
+        "question": "¿Qué escritor irlandés escribió El retrato de Dorian Gray?",
+        "options": {
+          "A": "Oscar Wilde",
+          "B": "James Joyce",
+          "C": "Samuel Beckett",
+          "D": "Bram Stoker"
+        },
+        "explanation": "Oscar Wilde publicó su famosa novela en 1890."
+      },
+      "pt": {
+        "question": "Qual escritor irlandês escreveu O Retrato de Dorian Gray?",
+        "options": {
+          "A": "Oscar Wilde",
+          "B": "James Joyce",
+          "C": "Samuel Beckett",
+          "D": "Bram Stoker"
+        },
+        "explanation": "Oscar Wilde publicou seu famoso romance em 1890."
+      },
+      "ht": {
+        "question": "Ki ekriven irlandè ki te ekri The Picture of Dorian Gray?",
+        "options": {
+          "A": "Oscar Wilde",
+          "B": "James Joyce",
+          "C": "Samuel Beckett",
+          "D": "Bram Stoker"
+        },
+        "explanation": "Oscar Wilde te pibliye woman li a an 1890."
+      },
+      "de": {
+        "question": "Welcher irische Schriftsteller schrieb Das Bildnis des Dorian Gray?",
+        "options": {
+          "A": "Oscar Wilde",
+          "B": "James Joyce",
+          "C": "Samuel Beckett",
+          "D": "Bram Stoker"
+        },
+        "explanation": "Oscar Wilde veröffentlichte seinen berühmten Roman 1890."
+      },
+      "ar": {
+        "question": "أي كاتب أيرلندي ألّف صورة دوريان غراي؟",
+        "options": {
+          "A": "أوسكار وايلد",
+          "B": "جيمس جويس",
+          "C": "صمويل بيكيت",
+          "D": "برام ستوكر"
+        },
+        "explanation": "نشر أوسكار وايلد روايته الشهيرة عام 1890."
+      },
+      "zh-CN": {
+        "question": "哪位爱尔兰作家创作了《道林·格雷的画像》？",
+        "options": {
+          "A": "奥斯卡·王尔德",
+          "B": "詹姆斯·乔伊斯",
+          "C": "塞缪尔·贝克特",
+          "D": "布拉姆·斯托克"
+        },
+        "explanation": "奥斯卡·王尔德于1890年出版了这部著名小说。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-016",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz_Kafka_1917.jpg",
+    "imageAlt": "Photographie de Franz Kafka",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain est l'auteur du roman La Métamorphose ?",
+        "options": {
+          "A": "Albert Camus",
+          "B": "Hermann Hesse",
+          "C": "Franz Kafka",
+          "D": "Thomas Mann"
+        },
+        "explanation": "Franz Kafka a publié La Métamorphose en 1915."
+      },
+      "en": {
+        "question": "Which writer wrote the novella The Metamorphosis?",
+        "options": {
+          "A": "Albert Camus",
+          "B": "Hermann Hesse",
+          "C": "Franz Kafka",
+          "D": "Thomas Mann"
+        },
+        "explanation": "Franz Kafka published The Metamorphosis in 1915."
+      },
+      "es": {
+        "question": "¿Qué escritor es el autor de la novela corta La metamorfosis?",
+        "options": {
+          "A": "Albert Camus",
+          "B": "Hermann Hesse",
+          "C": "Franz Kafka",
+          "D": "Thomas Mann"
+        },
+        "explanation": "Franz Kafka publicó La metamorfosis en 1915."
+      },
+      "pt": {
+        "question": "Qual escritor é o autor da novela A Metamorfose?",
+        "options": {
+          "A": "Albert Camus",
+          "B": "Hermann Hesse",
+          "C": "Franz Kafka",
+          "D": "Thomas Mann"
+        },
+        "explanation": "Franz Kafka publicou A Metamorfose em 1915."
+      },
+      "ht": {
+        "question": "Ki ekriven ki te ekri woman kout La Métamorphose la?",
+        "options": {
+          "A": "Albert Camus",
+          "B": "Hermann Hesse",
+          "C": "Franz Kafka",
+          "D": "Thomas Mann"
+        },
+        "explanation": "Franz Kafka te pibliye La Métamorphose an 1915."
+      },
+      "de": {
+        "question": "Welcher Schriftsteller schrieb die Erzählung Die Verwandlung?",
+        "options": {
+          "A": "Albert Camus",
+          "B": "Hermann Hesse",
+          "C": "Franz Kafka",
+          "D": "Thomas Mann"
+        },
+        "explanation": "Franz Kafka veröffentlichte Die Verwandlung 1915."
+      },
+      "ar": {
+        "question": "أي كاتب ألّف الرواية القصيرة التحول؟",
+        "options": {
+          "A": "ألبير كامو",
+          "B": "هيرمان هيسه",
+          "C": "فرانتس كافكا",
+          "D": "توماس مان"
+        },
+        "explanation": "نشر فرانتس كافكا رواية التحول عام 1915."
+      },
+      "zh-CN": {
+        "question": "哪位作家创作了中篇小说《变形记》？",
+        "options": {
+          "A": "阿尔贝·加缪",
+          "B": "赫尔曼·黑塞",
+          "C": "弗兰茨·卡夫卡",
+          "D": "托马斯·曼"
+        },
+        "explanation": "弗兰茨·卡夫卡于1915年发表了《变形记》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-017",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "D",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandre_Dumas_by_Nadar.jpg",
+    "imageAlt": "Photographie d'Alexandre Dumas",
+    "translations": {
+      "fr": {
+        "question": "Quel écrivain français a écrit Les Trois Mousquetaires ?",
+        "options": {
+          "A": "Victor Hugo",
+          "B": "Jules Verne",
+          "C": "Honoré de Balzac",
+          "D": "Alexandre Dumas"
+        },
+        "explanation": "Alexandre Dumas a publié Les Trois Mousquetaires en 1844."
+      },
+      "en": {
+        "question": "Which French writer wrote The Three Musketeers?",
+        "options": {
+          "A": "Victor Hugo",
+          "B": "Jules Verne",
+          "C": "Honoré de Balzac",
+          "D": "Alexandre Dumas"
+        },
+        "explanation": "Alexandre Dumas published The Three Musketeers in 1844."
+      },
+      "es": {
+        "question": "¿Qué escritor francés escribió Los tres mosqueteros?",
+        "options": {
+          "A": "Victor Hugo",
+          "B": "Jules Verne",
+          "C": "Honoré de Balzac",
+          "D": "Alexandre Dumas"
+        },
+        "explanation": "Alexandre Dumas publicó Los tres mosqueteros en 1844."
+      },
+      "pt": {
+        "question": "Qual escritor francês escreveu Os Três Mosqueteiros?",
+        "options": {
+          "A": "Victor Hugo",
+          "B": "Jules Verne",
+          "C": "Honoré de Balzac",
+          "D": "Alexandre Dumas"
+        },
+        "explanation": "Alexandre Dumas publicou Os Três Mosqueteiros em 1844."
+      },
+      "ht": {
+        "question": "Ki ekriven franse ki te ekri Les Trois Mousquetaires?",
+        "options": {
+          "A": "Victor Hugo",
+          "B": "Jules Verne",
+          "C": "Honoré de Balzac",
+          "D": "Alexandre Dumas"
+        },
+        "explanation": "Alexandre Dumas te pibliye Les Trois Mousquetaires an 1844."
+      },
+      "de": {
+        "question": "Welcher französische Schriftsteller schrieb Die drei Musketiere?",
+        "options": {
+          "A": "Victor Hugo",
+          "B": "Jules Verne",
+          "C": "Honoré de Balzac",
+          "D": "Alexandre Dumas"
+        },
+        "explanation": "Alexandre Dumas veröffentlichte Die drei Musketiere 1844."
+      },
+      "ar": {
+        "question": "أي كاتب فرنسي ألّف الفرسان الثلاثة؟",
+        "options": {
+          "A": "فيكتور هوغو",
+          "B": "جول فيرن",
+          "C": "أونوريه دي بلزاك",
+          "D": "ألكسندر دوما"
+        },
+        "explanation": "نشر ألكسندر دوما رواية الفرسان الثلاثة عام 1844."
+      },
+      "zh-CN": {
+        "question": "哪位法国作家创作了《三个火枪手》？",
+        "options": {
+          "A": "维克多·雨果",
+          "B": "儒勒·凡尔纳",
+          "C": "巴尔扎克",
+          "D": "大仲马"
+        },
+        "explanation": "大仲马于1844年出版了《三个火枪手》。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-018",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "B",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_Neruda_1966.jpg",
+    "imageAlt": "Portrait de Pablo Neruda",
+    "translations": {
+      "fr": {
+        "question": "Quel poète chilien a reçu le prix Nobel de littérature en 1971 ?",
+        "options": {
+          "A": "Gabriela Mistral",
+          "B": "Pablo Neruda",
+          "C": "Octavio Paz",
+          "D": "Jorge Luis Borges"
+        },
+        "explanation": "Pablo Neruda a reçu le prix Nobel de littérature en 1971."
+      },
+      "en": {
+        "question": "Which Chilean poet received the Nobel Prize in Literature in 1971?",
+        "options": {
+          "A": "Gabriela Mistral",
+          "B": "Pablo Neruda",
+          "C": "Octavio Paz",
+          "D": "Jorge Luis Borges"
+        },
+        "explanation": "Pablo Neruda received the Nobel Prize in Literature in 1971."
+      },
+      "es": {
+        "question": "¿Qué poeta chileno recibió el Nobel de Literatura en 1971?",
+        "options": {
+          "A": "Gabriela Mistral",
+          "B": "Pablo Neruda",
+          "C": "Octavio Paz",
+          "D": "Jorge Luis Borges"
+        },
+        "explanation": "Pablo Neruda recibió el Nobel de Literatura en 1971."
+      },
+      "pt": {
+        "question": "Qual poeta chileno recebeu o Nobel de Literatura em 1971?",
+        "options": {
+          "A": "Gabriela Mistral",
+          "B": "Pablo Neruda",
+          "C": "Octavio Paz",
+          "D": "Jorge Luis Borges"
+        },
+        "explanation": "Pablo Neruda recebeu o Nobel de Literatura em 1971."
+      },
+      "ht": {
+        "question": "Ki powèt chilyen ki te resevwa Pri Nobel Literati an 1971?",
+        "options": {
+          "A": "Gabriela Mistral",
+          "B": "Pablo Neruda",
+          "C": "Octavio Paz",
+          "D": "Jorge Luis Borges"
+        },
+        "explanation": "Pablo Neruda te resevwa Pri Nobel Literati an 1971."
+      },
+      "de": {
+        "question": "Welcher chilenische Dichter erhielt 1971 den Nobelpreis für Literatur?",
+        "options": {
+          "A": "Gabriela Mistral",
+          "B": "Pablo Neruda",
+          "C": "Octavio Paz",
+          "D": "Jorge Luis Borges"
+        },
+        "explanation": "Pablo Neruda erhielt 1971 den Literaturnobelpreis."
+      },
+      "ar": {
+        "question": "أي شاعر تشيلي حصل على جائزة نوبل في الأدب عام 1971؟",
+        "options": {
+          "A": "غابرييلا ميسترال",
+          "B": "بابلو نيرودا",
+          "C": "أوكتافيو باث",
+          "D": "خورخي لويس بورخيس"
+        },
+        "explanation": "حصل بابلو نيرودا على جائزة نوبل في الأدب عام 1971."
+      },
+      "zh-CN": {
+        "question": "哪位智利诗人于1971年获得诺贝尔文学奖？",
+        "options": {
+          "A": "加夫列拉·米斯特拉尔",
+          "B": "巴勃罗·聂鲁达",
+          "C": "奥克塔维奥·帕斯",
+          "D": "豪尔赫·路易斯·博尔赫斯"
+        },
+        "explanation": "巴勃罗·聂鲁达于1971年获得诺贝尔文学奖。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-019",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "A",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maya_Angelou,_2008.jpg",
+    "imageAlt": "Photographie de Maya Angelou",
+    "translations": {
+      "fr": {
+        "question": "Quelle écrivaine américaine a publié le récit autobiographique Je sais pourquoi chante l'oiseau en cage ?",
+        "options": {
+          "A": "Maya Angelou",
+          "B": "Toni Morrison",
+          "C": "Alice Walker",
+          "D": "Zora Neale Hurston"
+        },
+        "explanation": "Maya Angelou a publié ce récit autobiographique en 1969."
+      },
+      "en": {
+        "question": "Which American writer published the autobiography I Know Why the Caged Bird Sings?",
+        "options": {
+          "A": "Maya Angelou",
+          "B": "Toni Morrison",
+          "C": "Alice Walker",
+          "D": "Zora Neale Hurston"
+        },
+        "explanation": "Maya Angelou published this autobiography in 1969."
+      },
+      "es": {
+        "question": "¿Qué escritora estadounidense publicó la autobiografía Yo sé por qué canta el pájaro enjaulado?",
+        "options": {
+          "A": "Maya Angelou",
+          "B": "Toni Morrison",
+          "C": "Alice Walker",
+          "D": "Zora Neale Hurston"
+        },
+        "explanation": "Maya Angelou publicó esta autobiografía en 1969."
+      },
+      "pt": {
+        "question": "Qual escritora americana publicou a autobiografia Eu Sei Por Que o Pássaro Canta na Gaiola?",
+        "options": {
+          "A": "Maya Angelou",
+          "B": "Toni Morrison",
+          "C": "Alice Walker",
+          "D": "Zora Neale Hurston"
+        },
+        "explanation": "Maya Angelou publicou essa autobiografia em 1969."
+      },
+      "ht": {
+        "question": "Ki ekriven ameriken ki te pibliye liv otobiyografik I Know Why the Caged Bird Sings?",
+        "options": {
+          "A": "Maya Angelou",
+          "B": "Toni Morrison",
+          "C": "Alice Walker",
+          "D": "Zora Neale Hurston"
+        },
+        "explanation": "Maya Angelou te pibliye liv sa a an 1969."
+      },
+      "de": {
+        "question": "Welche amerikanische Schriftstellerin veröffentlichte Ich weiß, warum der gefangene Vogel singt?",
+        "options": {
+          "A": "Maya Angelou",
+          "B": "Toni Morrison",
+          "C": "Alice Walker",
+          "D": "Zora Neale Hurston"
+        },
+        "explanation": "Maya Angelou veröffentlichte diese Autobiografie 1969."
+      },
+      "ar": {
+        "question": "أي كاتبة أمريكية نشرت سيرتها الذاتية أعرف لماذا يغرد الطائر الحبيس؟",
+        "options": {
+          "A": "مايا أنجيلو",
+          "B": "توني موريسون",
+          "C": "أليس ووكر",
+          "D": "زورا نيل هيرستون"
+        },
+        "explanation": "نشرت مايا أنجيلو هذه السيرة الذاتية عام 1969."
+      },
+      "zh-CN": {
+        "question": "哪位美国作家出版了自传体作品《我知道笼中鸟为何歌唱》？",
+        "options": {
+          "A": "玛雅·安吉洛",
+          "B": "托妮·莫里森",
+          "C": "艾丽斯·沃克",
+          "D": "佐拉·尼尔·赫斯顿"
+        },
+        "explanation": "玛雅·安吉洛于1969年出版了这部自传作品。"
+      }
+    }
+  },
+  {
+    "id": "PEO-009-020",
+    "categoryId": "people",
+    "seriesId": "PEO-009",
+    "correctOptionId": "C",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumi_portrait.jpg",
+    "imageAlt": "Représentation artistique traditionnelle de Rumi",
+    "translations": {
+      "fr": {
+        "question": "Quel poète persan du XIIIe siècle est connu pour ses œuvres mystiques et spirituelles ?",
+        "options": {
+          "A": "Hafez",
+          "B": "Omar Khayyam",
+          "C": "Rumi",
+          "D": "Saadi"
+        },
+        "explanation": "Rumi est un poète persan du XIIIe siècle célèbre pour sa poésie mystique. Les représentations de son visage sont généralement artistiques."
+      },
+      "en": {
+        "question": "Which 13th-century Persian poet is known for mystical and spiritual works?",
+        "options": {
+          "A": "Hafez",
+          "B": "Omar Khayyam",
+          "C": "Rumi",
+          "D": "Saadi"
+        },
+        "explanation": "Rumi was a 13th-century Persian poet known for mystical poetry. Images of him are generally artistic representations."
+      },
+      "es": {
+        "question": "¿Qué poeta persa del siglo XIII es conocido por sus obras místicas y espirituales?",
+        "options": {
+          "A": "Hafez",
+          "B": "Omar Khayyam",
+          "C": "Rumi",
+          "D": "Saadi"
+        },
+        "explanation": "Rumi fue un poeta persa del siglo XIII conocido por su poesía mística. Sus imágenes suelen ser representaciones artísticas."
+      },
+      "pt": {
+        "question": "Qual poeta persa do século XIII é conhecido por suas obras místicas e espirituais?",
+        "options": {
+          "A": "Hafez",
+          "B": "Omar Khayyam",
+          "C": "Rumi",
+          "D": "Saadi"
+        },
+        "explanation": "Rumi foi um poeta persa do século XIII conhecido por sua poesia mística. Suas imagens são geralmente representações artísticas."
+      },
+      "ht": {
+        "question": "Ki powèt pèsan nan 13yèm syèk la ki te konnen pou zèv mistik ak espirityèl li yo?",
+        "options": {
+          "A": "Hafez",
+          "B": "Omar Khayyam",
+          "C": "Rumi",
+          "D": "Saadi"
+        },
+        "explanation": "Rumi se yon powèt pèsan nan 13yèm syèk la ki te ekri pwezi mistik. Imaj li yo se reprezantasyon atistik."
+      },
+      "de": {
+        "question": "Welcher persische Dichter des 13. Jahrhunderts ist für mystische und spirituelle Werke bekannt?",
+        "options": {
+          "A": "Hafez",
+          "B": "Omar Khayyam",
+          "C": "Rumi",
+          "D": "Saadi"
+        },
+        "explanation": "Rumi war ein persischer Dichter des 13. Jahrhunderts. Darstellungen seines Gesichts sind meist künstlerisch."
+      },
+      "ar": {
+        "question": "أي شاعر فارسي من القرن الثالث عشر اشتهر بأعماله الصوفية والروحية؟",
+        "options": {
+          "A": "حافظ",
+          "B": "عمر الخيام",
+          "C": "الرومي",
+          "D": "السعدي"
+        },
+        "explanation": "كان الرومي شاعرًا فارسيًا في القرن الثالث عشر واشتهر بشعره الصوفي. صوره المتداولة تمثيلات فنية."
+      },
+      "zh-CN": {
+        "question": "哪位13世纪波斯诗人以神秘主义和精神主题作品闻名？",
+        "options": {
+          "A": "哈菲兹",
+          "B": "奥马尔·海亚姆",
+          "C": "鲁米",
+          "D": "萨迪"
+        },
+        "explanation": "鲁米是13世纪波斯诗人，以神秘主义诗歌闻名。其肖像通常属于艺术创作。"
+      }
+    }
+  }
+]
