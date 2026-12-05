@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "FLA-001-001",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/ca.png",
+    "imageAlt": "Drapeau du Canada",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Canada",
+          "B": "Autriche",
+          "C": "Danemark",
+          "D": "Pérou"
+        },
+        "explanation": "Ce drapeau rouge et blanc avec une feuille d'érable représente le Canada."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Canada",
+          "B": "Austria",
+          "C": "Denmark",
+          "D": "Peru"
+        },
+        "explanation": "This red and white flag with a maple leaf represents Canada."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Canadá",
+          "B": "Austria",
+          "C": "Dinamarca",
+          "D": "Perú"
+        },
+        "explanation": "Esta bandera roja y blanca con una hoja de arce representa a Canadá."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Canadá",
+          "B": "Áustria",
+          "C": "Dinamarca",
+          "D": "Peru"
+        },
+        "explanation": "Esta bandeira vermelha e branca com uma folha de bordo representa o Canadá."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Kanada",
+          "B": "Otrich",
+          "C": "Danmak",
+          "D": "Perou"
+        },
+        "explanation": "Drapo wouj ak blan sa a ki gen yon fèy erab reprezante Kanada."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Kanada",
+          "B": "Österreich",
+          "C": "Dänemark",
+          "D": "Peru"
+        },
+        "explanation": "Diese rot-weiße Flagge mit einem Ahornblatt steht für Kanada."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "كندا",
+          "B": "النمسا",
+          "C": "الدنمارك",
+          "D": "بيرو"
+        },
+        "explanation": "يمثل هذا العلم الأحمر والأبيض الذي يحمل ورقة قيقب دولة كندا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "加拿大",
+          "B": "奥地利",
+          "C": "丹麦",
+          "D": "秘鲁"
+        },
+        "explanation": "这面带有枫叶的红白旗帜代表加拿大。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-002",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/us.png",
+    "imageAlt": "Drapeau des États-Unis",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Australie",
+          "B": "États-Unis",
+          "C": "Royaume-Uni",
+          "D": "Liberia"
+        },
+        "explanation": "Les étoiles et les bandes rouges et blanches caractérisent le drapeau des États-Unis."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Australia",
+          "B": "United States",
+          "C": "United Kingdom",
+          "D": "Liberia"
+        },
+        "explanation": "The stars and red and white stripes identify the United States flag."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Australia",
+          "B": "Estados Unidos",
+          "C": "Reino Unido",
+          "D": "Liberia"
+        },
+        "explanation": "Las estrellas y las franjas rojas y blancas identifican la bandera de Estados Unidos."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Austrália",
+          "B": "Estados Unidos",
+          "C": "Reino Unido",
+          "D": "Libéria"
+        },
+        "explanation": "As estrelas e as faixas vermelhas e brancas identificam a bandeira dos Estados Unidos."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Ostrali",
+          "B": "Etazini",
+          "C": "Wayòm Ini",
+          "D": "Liberya"
+        },
+        "explanation": "Etwal yo ak bann wouj ak blan yo fè konnen se drapo Etazini."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Australien",
+          "B": "Vereinigte Staaten",
+          "C": "Vereinigtes Königreich",
+          "D": "Liberia"
+        },
+        "explanation": "Die Sterne und roten und weißen Streifen kennzeichnen die Flagge der Vereinigten Staaten."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "أستراليا",
+          "B": "الولايات المتحدة",
+          "C": "المملكة المتحدة",
+          "D": "ليبيريا"
+        },
+        "explanation": "تُميز النجوم والخطوط الحمراء والبيضاء علم الولايات المتحدة."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "澳大利亚",
+          "B": "美国",
+          "C": "英国",
+          "D": "利比里亚"
+        },
+        "explanation": "星星和红白条纹是美国国旗的特征。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-003",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/mx.png",
+    "imageAlt": "Drapeau du Mexique",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Italie",
+          "B": "Irlande",
+          "C": "Mexique",
+          "D": "Hongrie"
+        },
+        "explanation": "Le drapeau vert, blanc et rouge avec un emblème au centre représente le Mexique."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Italy",
+          "B": "Ireland",
+          "C": "Mexico",
+          "D": "Hungary"
+        },
+        "explanation": "The green, white and red flag with an emblem in the center represents Mexico."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Italia",
+          "B": "Irlanda",
+          "C": "México",
+          "D": "Hungría"
+        },
+        "explanation": "La bandera verde, blanca y roja con un emblema central representa a México."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Itália",
+          "B": "Irlanda",
+          "C": "México",
+          "D": "Hungria"
+        },
+        "explanation": "A bandeira verde, branca e vermelha com um emblema central representa o México."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Itali",
+          "B": "Iland",
+          "C": "Meksik",
+          "D": "Ongri"
+        },
+        "explanation": "Drapo vèt, blan ak wouj ki gen yon anblèm nan mitan an reprezante Meksik."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Italien",
+          "B": "Irland",
+          "C": "Mexiko",
+          "D": "Ungarn"
+        },
+        "explanation": "Die grün-weiß-rote Flagge mit einem Wappen in der Mitte steht für Mexiko."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "إيطاليا",
+          "B": "أيرلندا",
+          "C": "المكسيك",
+          "D": "المجر"
+        },
+        "explanation": "يمثل العلم الأخضر والأبيض والأحمر الذي يحمل شعارًا في الوسط دولة المكسيك."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "意大利",
+          "B": "爱尔兰",
+          "C": "墨西哥",
+          "D": "匈牙利"
+        },
+        "explanation": "这面中央带有徽章的绿白红三色旗代表墨西哥。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-004",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/fr.png",
+    "imageAlt": "Drapeau de la France",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Pays-Bas",
+          "B": "Russie",
+          "C": "Croatie",
+          "D": "France"
+        },
+        "explanation": "Le drapeau bleu, blanc et rouge en bandes verticales représente la France."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Netherlands",
+          "B": "Russia",
+          "C": "Croatia",
+          "D": "France"
+        },
+        "explanation": "The blue, white and red vertical stripes represent France."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Países Bajos",
+          "B": "Rusia",
+          "C": "Croacia",
+          "D": "Francia"
+        },
+        "explanation": "Las franjas verticales azules, blancas y rojas representan a Francia."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Países Baixos",
+          "B": "Rússia",
+          "C": "Croácia",
+          "D": "França"
+        },
+        "explanation": "As faixas verticais azuis, brancas e vermelhas representam a França."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Peyi Ba",
+          "B": "Larisi",
+          "C": "Kwoasi",
+          "D": "Frans"
+        },
+        "explanation": "Bann ble, blan ak wouj ki kanpe vètikal yo reprezante Frans."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Niederlande",
+          "B": "Russland",
+          "C": "Kroatien",
+          "D": "Frankreich"
+        },
+        "explanation": "Die senkrechten blauen, weißen und roten Streifen stehen für Frankreich."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "هولندا",
+          "B": "روسيا",
+          "C": "كرواتيا",
+          "D": "فرنسا"
+        },
+        "explanation": "تمثل الأشرطة العمودية الزرقاء والبيضاء والحمراء دولة فرنسا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "荷兰",
+          "B": "俄罗斯",
+          "C": "克罗地亚",
+          "D": "法国"
+        },
+        "explanation": "蓝、白、红三条竖向色带代表法国。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-005",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/br.png",
+    "imageAlt": "Drapeau du Brésil",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Brésil",
+          "B": "Bolivie",
+          "C": "Équateur",
+          "D": "Paraguay"
+        },
+        "explanation": "Le fond vert, le losange jaune et le globe bleu caractérisent le drapeau du Brésil."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Brazil",
+          "B": "Bolivia",
+          "C": "Ecuador",
+          "D": "Paraguay"
+        },
+        "explanation": "The green field, yellow diamond and blue globe identify Brazil's flag."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Brasil",
+          "B": "Bolivia",
+          "C": "Ecuador",
+          "D": "Paraguay"
+        },
+        "explanation": "El fondo verde, el rombo amarillo y el globo azul identifican la bandera de Brasil."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Brasil",
+          "B": "Bolívia",
+          "C": "Equador",
+          "D": "Paraguai"
+        },
+        "explanation": "O fundo verde, o losango amarelo e o globo azul identificam a bandeira do Brasil."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Brezil",
+          "B": "Bolivi",
+          "C": "Ekwatè",
+          "D": "Paragwe"
+        },
+        "explanation": "Koulè vèt la, lozanj jòn nan ak glòb ble a fè konnen se drapo Brezil."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Brasilien",
+          "B": "Bolivien",
+          "C": "Ecuador",
+          "D": "Paraguay"
+        },
+        "explanation": "Der grüne Hintergrund, die gelbe Raute und der blaue Globus kennzeichnen Brasilien."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "البرازيل",
+          "B": "بوليفيا",
+          "C": "الإكوادور",
+          "D": "باراغواي"
+        },
+        "explanation": "يميز الخلفية الخضراء والمعين الأصفر والكرة الزرقاء علم البرازيل."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "巴西",
+          "B": "玻利维亚",
+          "C": "厄瓜多尔",
+          "D": "巴拉圭"
+        },
+        "explanation": "绿色底色、黄色菱形和蓝色球体是巴西国旗的特征。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-006",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/ar.png",
+    "imageAlt": "Drapeau de l'Argentine",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Uruguay",
+          "B": "Argentine",
+          "C": "Honduras",
+          "D": "Guatemala"
+        },
+        "explanation": "Les trois bandes bleu ciel et blanches avec un soleil au centre représentent l'Argentine."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Uruguay",
+          "B": "Argentina",
+          "C": "Honduras",
+          "D": "Guatemala"
+        },
+        "explanation": "The light blue and white stripes with a sun in the center represent Argentina."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Uruguay",
+          "B": "Argentina",
+          "C": "Honduras",
+          "D": "Guatemala"
+        },
+        "explanation": "Las franjas celestes y blancas con un sol en el centro representan a Argentina."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Uruguai",
+          "B": "Argentina",
+          "C": "Honduras",
+          "D": "Guatemala"
+        },
+        "explanation": "As faixas azul-celeste e brancas com um sol no centro representam a Argentina."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Irigwe",
+          "B": "Ajantin",
+          "C": "Ondiras",
+          "D": "Gwatemala"
+        },
+        "explanation": "Bann ble pal ak blan yo ansanm ak solèy ki nan mitan an reprezante Ajantin."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Uruguay",
+          "B": "Argentinien",
+          "C": "Honduras",
+          "D": "Guatemala"
+        },
+        "explanation": "Die hellblauen und weißen Streifen mit einer Sonne in der Mitte stehen für Argentinien."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "أوروغواي",
+          "B": "الأرجنتين",
+          "C": "هندوراس",
+          "D": "غواتيمالا"
+        },
+        "explanation": "تمثل الخطوط السماوية والبيضاء مع الشمس في الوسط دولة الأرجنتين."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "乌拉圭",
+          "B": "阿根廷",
+          "C": "洪都拉斯",
+          "D": "危地马拉"
+        },
+        "explanation": "带有中央太阳图案的浅蓝白条纹旗代表阿根廷。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-007",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/cl.png",
+    "imageAlt": "Drapeau du Chili",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Cuba",
+          "B": "Panama",
+          "C": "Chili",
+          "D": "Liberia"
+        },
+        "explanation": "L'étoile blanche sur un carré bleu et les bandes blanche et rouge représentent le Chili."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Cuba",
+          "B": "Panama",
+          "C": "Chile",
+          "D": "Liberia"
+        },
+        "explanation": "The white star in a blue square and the white and red stripes represent Chile."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Cuba",
+          "B": "Panamá",
+          "C": "Chile",
+          "D": "Liberia"
+        },
+        "explanation": "La estrella blanca en un cuadrado azul y las franjas blanca y roja representan a Chile."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Cuba",
+          "B": "Panamá",
+          "C": "Chile",
+          "D": "Libéria"
+        },
+        "explanation": "A estrela branca em um quadrado azul e as faixas branca e vermelha representam o Chile."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Kiba",
+          "B": "Panama",
+          "C": "Chili",
+          "D": "Liberya"
+        },
+        "explanation": "Etwal blan an nan kare ble a ak bann blan ak wouj yo reprezante Chili."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Kuba",
+          "B": "Panama",
+          "C": "Chile",
+          "D": "Liberia"
+        },
+        "explanation": "Der weiße Stern im blauen Feld sowie die weißen und roten Streifen stehen für Chile."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "كوبا",
+          "B": "بنما",
+          "C": "تشيلي",
+          "D": "ليبيريا"
+        },
+        "explanation": "يمثل النجمة البيضاء في المربع الأزرق والخطان الأبيض والأحمر دولة تشيلي."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "古巴",
+          "B": "巴拿马",
+          "C": "智利",
+          "D": "利比里亚"
+        },
+        "explanation": "蓝色方框中的白色星星以及白红条纹代表智利。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-008",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/co.png",
+    "imageAlt": "Drapeau de la Colombie",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Venezuela",
+          "B": "Équateur",
+          "C": "Roumanie",
+          "D": "Colombie"
+        },
+        "explanation": "Les bandes jaune, bleue et rouge représentent la Colombie."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Venezuela",
+          "B": "Ecuador",
+          "C": "Romania",
+          "D": "Colombia"
+        },
+        "explanation": "The yellow, blue and red stripes represent Colombia."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Venezuela",
+          "B": "Ecuador",
+          "C": "Rumanía",
+          "D": "Colombia"
+        },
+        "explanation": "Las franjas amarilla, azul y roja representan a Colombia."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Venezuela",
+          "B": "Equador",
+          "C": "Romênia",
+          "D": "Colômbia"
+        },
+        "explanation": "As faixas amarela, azul e vermelha representam a Colômbia."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Venezyela",
+          "B": "Ekwatè",
+          "C": "Woumani",
+          "D": "Kolonbi"
+        },
+        "explanation": "Bann jòn, ble ak wouj yo reprezante Kolonbi."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Venezuela",
+          "B": "Ecuador",
+          "C": "Rumänien",
+          "D": "Kolumbien"
+        },
+        "explanation": "Die gelben, blauen und roten Streifen stehen für Kolumbien."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "فنزويلا",
+          "B": "الإكوادور",
+          "C": "رومانيا",
+          "D": "كولومبيا"
+        },
+        "explanation": "تمثل الأشرطة الصفراء والزرقاء والحمراء دولة كولومبيا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "委内瑞拉",
+          "B": "厄瓜多尔",
+          "C": "罗马尼亚",
+          "D": "哥伦比亚"
+        },
+        "explanation": "黄、蓝、红三色横条代表哥伦比亚。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-009",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/de.png",
+    "imageAlt": "Drapeau de l'Allemagne",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Allemagne",
+          "B": "Belgique",
+          "C": "Espagne",
+          "D": "Lituanie"
+        },
+        "explanation": "Les trois bandes horizontales noire, rouge et or représentent l'Allemagne."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Germany",
+          "B": "Belgium",
+          "C": "Spain",
+          "D": "Lithuania"
+        },
+        "explanation": "The black, red and gold horizontal stripes represent Germany."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Alemania",
+          "B": "Bélgica",
+          "C": "España",
+          "D": "Lituania"
+        },
+        "explanation": "Las franjas horizontales negra, roja y dorada representan a Alemania."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Alemanha",
+          "B": "Bélgica",
+          "C": "Espanha",
+          "D": "Lituânia"
+        },
+        "explanation": "As faixas horizontais preta, vermelha e dourada representam a Alemanha."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Almay",
+          "B": "Bèljik",
+          "C": "Espay",
+          "D": "Lityani"
+        },
+        "explanation": "Bann nwa, wouj ak jòn an liy orizontal yo reprezante Almay."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Deutschland",
+          "B": "Belgien",
+          "C": "Spanien",
+          "D": "Litauen"
+        },
+        "explanation": "Die waagerechten schwarzen, roten und goldenen Streifen stehen für Deutschland."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "ألمانيا",
+          "B": "بلجيكا",
+          "C": "إسبانيا",
+          "D": "ليتوانيا"
+        },
+        "explanation": "تمثل الأشرطة الأفقية السوداء والحمراء والذهبية دولة ألمانيا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "德国",
+          "B": "比利时",
+          "C": "西班牙",
+          "D": "立陶宛"
+        },
+        "explanation": "黑、红、金三条横向色带代表德国。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-010",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/it.png",
+    "imageAlt": "Drapeau de l'Italie",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Mexique",
+          "B": "Italie",
+          "C": "Hongrie",
+          "D": "Irlande"
+        },
+        "explanation": "Les bandes verticales verte, blanche et rouge représentent l'Italie."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Mexico",
+          "B": "Italy",
+          "C": "Hungary",
+          "D": "Ireland"
+        },
+        "explanation": "The green, white and red vertical stripes represent Italy."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "México",
+          "B": "Italia",
+          "C": "Hungría",
+          "D": "Irlanda"
+        },
+        "explanation": "Las franjas verticales verde, blanca y roja representan a Italia."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "México",
+          "B": "Itália",
+          "C": "Hungria",
+          "D": "Irlanda"
+        },
+        "explanation": "As faixas verticais verde, branca e vermelha representam a Itália."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Meksik",
+          "B": "Itali",
+          "C": "Ongri",
+          "D": "Iland"
+        },
+        "explanation": "Bann vèt, blan ak wouj ki kanpe vètikal yo reprezante Itali."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Mexiko",
+          "B": "Italien",
+          "C": "Ungarn",
+          "D": "Irland"
+        },
+        "explanation": "Die senkrechten grünen, weißen und roten Streifen stehen für Italien."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "المكسيك",
+          "B": "إيطاليا",
+          "C": "المجر",
+          "D": "أيرلندا"
+        },
+        "explanation": "تمثل الأشرطة العمودية الخضراء والبيضاء والحمراء دولة إيطاليا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "墨西哥",
+          "B": "意大利",
+          "C": "匈牙利",
+          "D": "爱尔兰"
+        },
+        "explanation": "绿、白、红三条竖向色带代表意大利。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-011",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/es.png",
+    "imageAlt": "Drapeau de l'Espagne",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Portugal",
+          "B": "Andorre",
+          "C": "Espagne",
+          "D": "Roumanie"
+        },
+        "explanation": "Les bandes rouge, jaune et rouge avec les armoiries représentent l'Espagne."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Portugal",
+          "B": "Andorra",
+          "C": "Spain",
+          "D": "Romania"
+        },
+        "explanation": "The red, yellow and red stripes with the coat of arms represent Spain."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Portugal",
+          "B": "Andorra",
+          "C": "España",
+          "D": "Rumanía"
+        },
+        "explanation": "Las franjas roja, amarilla y roja con el escudo representan a España."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Portugal",
+          "B": "Andorra",
+          "C": "Espanha",
+          "D": "Romênia"
+        },
+        "explanation": "As faixas vermelha, amarela e vermelha com o brasão representam a Espanha."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Pòtigal",
+          "B": "Andò",
+          "C": "Espay",
+          "D": "Woumani"
+        },
+        "explanation": "Bann wouj, jòn ak wouj ki gen anblèm nan reprezante Espay."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Portugal",
+          "B": "Andorra",
+          "C": "Spanien",
+          "D": "Rumänien"
+        },
+        "explanation": "Die roten und gelben Streifen mit dem Wappen stehen für Spanien."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "البرتغال",
+          "B": "أندورا",
+          "C": "إسبانيا",
+          "D": "رومانيا"
+        },
+        "explanation": "تمثل الأشرطة الحمراء والصفراء مع الشعار دولة إسبانيا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "葡萄牙",
+          "B": "安道尔",
+          "C": "西班牙",
+          "D": "罗马尼亚"
+        },
+        "explanation": "带有国徽的红黄红横条旗代表西班牙。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-012",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/pt.png",
+    "imageAlt": "Drapeau du Portugal",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Espagne",
+          "B": "Italie",
+          "C": "Brésil",
+          "D": "Portugal"
+        },
+        "explanation": "Le drapeau vert et rouge avec les armoiries au centre représente le Portugal."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Spain",
+          "B": "Italy",
+          "C": "Brazil",
+          "D": "Portugal"
+        },
+        "explanation": "The green and red flag with the coat of arms represents Portugal."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "España",
+          "B": "Italia",
+          "C": "Brasil",
+          "D": "Portugal"
+        },
+        "explanation": "La bandera verde y roja con el escudo representa a Portugal."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Espanha",
+          "B": "Itália",
+          "C": "Brasil",
+          "D": "Portugal"
+        },
+        "explanation": "A bandeira verde e vermelha com o brasão representa Portugal."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Espay",
+          "B": "Itali",
+          "C": "Brezil",
+          "D": "Pòtigal"
+        },
+        "explanation": "Drapo vèt ak wouj ki gen anblèm nan reprezante Pòtigal."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Spanien",
+          "B": "Italien",
+          "C": "Brasilien",
+          "D": "Portugal"
+        },
+        "explanation": "Die grün-rote Flagge mit dem Wappen steht für Portugal."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "إسبانيا",
+          "B": "إيطاليا",
+          "C": "البرازيل",
+          "D": "البرتغال"
+        },
+        "explanation": "يمثل العلم الأخضر والأحمر الذي يحمل الشعار دولة البرتغال."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "西班牙",
+          "B": "意大利",
+          "C": "巴西",
+          "D": "葡萄牙"
+        },
+        "explanation": "带有国徽的绿红双色旗代表葡萄牙。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-013",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/nl.png",
+    "imageAlt": "Drapeau des Pays-Bas",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Pays-Bas",
+          "B": "Luxembourg",
+          "C": "Russie",
+          "D": "Serbie"
+        },
+        "explanation": "Les bandes horizontales rouge, blanche et bleue représentent les Pays-Bas."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Netherlands",
+          "B": "Luxembourg",
+          "C": "Russia",
+          "D": "Serbia"
+        },
+        "explanation": "The horizontal red, white and blue stripes represent the Netherlands."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Países Bajos",
+          "B": "Luxemburgo",
+          "C": "Rusia",
+          "D": "Serbia"
+        },
+        "explanation": "Las franjas horizontales roja, blanca y azul representan a los Países Bajos."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Países Baixos",
+          "B": "Luxemburgo",
+          "C": "Rússia",
+          "D": "Sérvia"
+        },
+        "explanation": "As faixas horizontais vermelha, branca e azul representam os Países Baixos."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Peyi Ba",
+          "B": "Liksanbou",
+          "C": "Larisi",
+          "D": "Sèbi"
+        },
+        "explanation": "Bann wouj, blan ak ble ki orizontal yo reprezante Peyi Ba."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Niederlande",
+          "B": "Luxemburg",
+          "C": "Russland",
+          "D": "Serbien"
+        },
+        "explanation": "Die waagerechten roten, weißen und blauen Streifen stehen für die Niederlande."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "هولندا",
+          "B": "لوكسمبورغ",
+          "C": "روسيا",
+          "D": "صربيا"
+        },
+        "explanation": "تمثل الأشرطة الأفقية الحمراء والبيضاء والزرقاء دولة هولندا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "荷兰",
+          "B": "卢森堡",
+          "C": "俄罗斯",
+          "D": "塞尔维亚"
+        },
+        "explanation": "红、白、蓝三条横向色带代表荷兰。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-014",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/be.png",
+    "imageAlt": "Drapeau de la Belgique",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Allemagne",
+          "B": "Belgique",
+          "C": "Roumanie",
+          "D": "Tchad"
+        },
+        "explanation": "Les bandes verticales noire, jaune et rouge représentent la Belgique."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Germany",
+          "B": "Belgium",
+          "C": "Romania",
+          "D": "Chad"
+        },
+        "explanation": "The black, yellow and red vertical stripes represent Belgium."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Alemania",
+          "B": "Bélgica",
+          "C": "Rumanía",
+          "D": "Chad"
+        },
+        "explanation": "Las franjas verticales negra, amarilla y roja representan a Bélgica."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Alemanha",
+          "B": "Bélgica",
+          "C": "Romênia",
+          "D": "Chade"
+        },
+        "explanation": "As faixas verticais preta, amarela e vermelha representam a Bélgica."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Almay",
+          "B": "Bèljik",
+          "C": "Woumani",
+          "D": "Chad"
+        },
+        "explanation": "Bann nwa, jòn ak wouj ki kanpe vètikal yo reprezante Bèljik."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Deutschland",
+          "B": "Belgien",
+          "C": "Rumänien",
+          "D": "Tschad"
+        },
+        "explanation": "Die senkrechten schwarzen, gelben und roten Streifen stehen für Belgien."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "ألمانيا",
+          "B": "بلجيكا",
+          "C": "رومانيا",
+          "D": "تشاد"
+        },
+        "explanation": "تمثل الأشرطة العمودية السوداء والصفراء والحمراء دولة بلجيكا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "德国",
+          "B": "比利时",
+          "C": "罗马尼亚",
+          "D": "乍得"
+        },
+        "explanation": "黑、黄、红三条竖向色带代表比利时。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-015",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/ch.png",
+    "imageAlt": "Drapeau de la Suisse",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Danemark",
+          "B": "Géorgie",
+          "C": "Suisse",
+          "D": "Tonga"
+        },
+        "explanation": "La croix blanche sur fond rouge représente la Suisse."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Denmark",
+          "B": "Georgia",
+          "C": "Switzerland",
+          "D": "Tonga"
+        },
+        "explanation": "The white cross on a red background represents Switzerland."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Dinamarca",
+          "B": "Georgia",
+          "C": "Suiza",
+          "D": "Tonga"
+        },
+        "explanation": "La cruz blanca sobre fondo rojo representa a Suiza."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Dinamarca",
+          "B": "Geórgia",
+          "C": "Suíça",
+          "D": "Tonga"
+        },
+        "explanation": "A cruz branca sobre fundo vermelho representa a Suíça."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Danmak",
+          "B": "Jòji",
+          "C": "Swis",
+          "D": "Tonga"
+        },
+        "explanation": "Kwa blan sou fon wouj la reprezante Swis."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Dänemark",
+          "B": "Georgien",
+          "C": "Schweiz",
+          "D": "Tonga"
+        },
+        "explanation": "Das weiße Kreuz auf rotem Grund steht für die Schweiz."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "الدنمارك",
+          "B": "جورجيا",
+          "C": "سويسرا",
+          "D": "تونغا"
+        },
+        "explanation": "يمثل الصليب الأبيض على الخلفية الحمراء دولة سويسرا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "丹麦",
+          "B": "格鲁吉亚",
+          "C": "瑞士",
+          "D": "汤加"
+        },
+        "explanation": "红色背景上的白色十字代表瑞士。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-016",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/se.png",
+    "imageAlt": "Drapeau de la Suède",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Finlande",
+          "B": "Norvège",
+          "C": "Islande",
+          "D": "Suède"
+        },
+        "explanation": "La croix jaune sur fond bleu représente la Suède."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Finland",
+          "B": "Norway",
+          "C": "Iceland",
+          "D": "Sweden"
+        },
+        "explanation": "The yellow cross on a blue background represents Sweden."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Finlandia",
+          "B": "Noruega",
+          "C": "Islandia",
+          "D": "Suecia"
+        },
+        "explanation": "La cruz amarilla sobre fondo azul representa a Suecia."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Finlândia",
+          "B": "Noruega",
+          "C": "Islândia",
+          "D": "Suécia"
+        },
+        "explanation": "A cruz amarela sobre fundo azul representa a Suécia."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Fenlann",
+          "B": "Nòvèj",
+          "C": "Islann",
+          "D": "Syèd"
+        },
+        "explanation": "Kwa jòn sou fon ble a reprezante Syèd."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Finnland",
+          "B": "Norwegen",
+          "C": "Island",
+          "D": "Schweden"
+        },
+        "explanation": "Das gelbe Kreuz auf blauem Grund steht für Schweden."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "فنلندا",
+          "B": "النرويج",
+          "C": "آيسلندا",
+          "D": "السويد"
+        },
+        "explanation": "يمثل الصليب الأصفر على الخلفية الزرقاء دولة السويد."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "芬兰",
+          "B": "挪威",
+          "C": "冰岛",
+          "D": "瑞典"
+        },
+        "explanation": "蓝色背景上的黄色十字代表瑞典。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-017",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "A",
+    "imageUrl": "https://flagcdn.com/w320/no.png",
+    "imageAlt": "Drapeau de la Norvège",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Norvège",
+          "B": "Islande",
+          "C": "Danemark",
+          "D": "Finlande"
+        },
+        "explanation": "La croix bleue bordée de blanc sur fond rouge représente la Norvège."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Norway",
+          "B": "Iceland",
+          "C": "Denmark",
+          "D": "Finland"
+        },
+        "explanation": "The blue cross outlined in white on a red background represents Norway."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Noruega",
+          "B": "Islandia",
+          "C": "Dinamarca",
+          "D": "Finlandia"
+        },
+        "explanation": "La cruz azul bordeada de blanco sobre fondo rojo representa a Noruega."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Noruega",
+          "B": "Islândia",
+          "C": "Dinamarca",
+          "D": "Finlândia"
+        },
+        "explanation": "A cruz azul contornada de branco sobre fundo vermelho representa a Noruega."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Nòvèj",
+          "B": "Islann",
+          "C": "Danmak",
+          "D": "Fenlann"
+        },
+        "explanation": "Kwa ble ki gen rebò blan sou fon wouj la reprezante Nòvèj."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Norwegen",
+          "B": "Island",
+          "C": "Dänemark",
+          "D": "Finnland"
+        },
+        "explanation": "Das blau-weiß umrandete Kreuz auf rotem Grund steht für Norwegen."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "النرويج",
+          "B": "آيسلندا",
+          "C": "الدنمارك",
+          "D": "فنلندا"
+        },
+        "explanation": "يمثل الصليب الأزرق المحاط بالأبيض على خلفية حمراء دولة النرويج."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "挪威",
+          "B": "冰岛",
+          "C": "丹麦",
+          "D": "芬兰"
+        },
+        "explanation": "红色背景上带白边的蓝色十字代表挪威。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-018",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "B",
+    "imageUrl": "https://flagcdn.com/w320/jp.png",
+    "imageAlt": "Drapeau du Japon",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Bangladesh",
+          "B": "Japon",
+          "C": "Palaos",
+          "D": "Laos"
+        },
+        "explanation": "Le disque rouge au centre du fond blanc représente le soleil sur le drapeau japonais."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Bangladesh",
+          "B": "Japan",
+          "C": "Palau",
+          "D": "Laos"
+        },
+        "explanation": "The red disc in the center of the white field represents the sun on Japan's flag."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Bangladés",
+          "B": "Japón",
+          "C": "Palaos",
+          "D": "Laos"
+        },
+        "explanation": "El disco rojo en el centro del fondo blanco representa el sol en la bandera japonesa."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Bangladesh",
+          "B": "Japão",
+          "C": "Palau",
+          "D": "Laos"
+        },
+        "explanation": "O disco vermelho no centro do fundo branco representa o sol na bandeira japonesa."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Bangladèch",
+          "B": "Japon",
+          "C": "Palau",
+          "D": "Laòs"
+        },
+        "explanation": "Sèk wouj ki nan mitan fon blan an reprezante solèy la sou drapo Japon."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Bangladesch",
+          "B": "Japan",
+          "C": "Palau",
+          "D": "Laos"
+        },
+        "explanation": "Die rote Scheibe in der Mitte des weißen Feldes stellt die Sonne auf Japans Flagge dar."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "بنغلاديش",
+          "B": "اليابان",
+          "C": "بالاو",
+          "D": "لاوس"
+        },
+        "explanation": "تمثل الدائرة الحمراء في وسط الخلفية البيضاء الشمس في علم اليابان."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "孟加拉国",
+          "B": "日本",
+          "C": "帕劳",
+          "D": "老挝"
+        },
+        "explanation": "白色背景中央的红色圆盘代表日本国旗上的太阳。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-019",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "C",
+    "imageUrl": "https://flagcdn.com/w320/au.png",
+    "imageAlt": "Drapeau de l'Australie",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Nouvelle-Zélande",
+          "B": "Fidji",
+          "C": "Australie",
+          "D": "Tuvalu"
+        },
+        "explanation": "L'Union Jack et les étoiles blanches figurent sur le drapeau de l'Australie."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "New Zealand",
+          "B": "Fiji",
+          "C": "Australia",
+          "D": "Tuvalu"
+        },
+        "explanation": "The Union Jack and white stars appear on Australia's flag."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Nueva Zelanda",
+          "B": "Fiyi",
+          "C": "Australia",
+          "D": "Tuvalu"
+        },
+        "explanation": "La Union Jack y las estrellas blancas aparecen en la bandera de Australia."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Nova Zelândia",
+          "B": "Fiji",
+          "C": "Austrália",
+          "D": "Tuvalu"
+        },
+        "explanation": "A Union Jack e as estrelas brancas aparecem na bandeira da Austrália."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Nouvèl Zelann",
+          "B": "Fidji",
+          "C": "Ostrali",
+          "D": "Touvalou"
+        },
+        "explanation": "Union Jack la ak etwal blan yo parèt sou drapo Ostrali."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Neuseeland",
+          "B": "Fidschi",
+          "C": "Australien",
+          "D": "Tuvalu"
+        },
+        "explanation": "Der Union Jack und die weißen Sterne sind auf der Flagge Australiens zu sehen."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "نيوزيلندا",
+          "B": "فيجي",
+          "C": "أستراليا",
+          "D": "توفالو"
+        },
+        "explanation": "يظهر علم الاتحاد البريطاني والنجوم البيضاء على علم أستراليا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "新西兰",
+          "B": "斐济",
+          "C": "澳大利亚",
+          "D": "图瓦卢"
+        },
+        "explanation": "澳大利亚国旗上有英国国旗图案和白色星星。"
+      }
+    }
+  },
+  {
+    "id": "FLA-001-020",
+    "categoryId": "flags",
+    "seriesId": "FLA-001",
+    "correctOptionId": "D",
+    "imageUrl": "https://flagcdn.com/w320/za.png",
+    "imageAlt": "Drapeau de l'Afrique du Sud",
+    "translations": {
+      "fr": {
+        "question": "À quel pays appartient ce drapeau ?",
+        "options": {
+          "A": "Namibie",
+          "B": "Kenya",
+          "C": "Zimbabwe",
+          "D": "Afrique du Sud"
+        },
+        "explanation": "Le motif multicolore en forme de Y caractérise le drapeau de l'Afrique du Sud."
+      },
+      "en": {
+        "question": "Which country does this flag belong to?",
+        "options": {
+          "A": "Namibia",
+          "B": "Kenya",
+          "C": "Zimbabwe",
+          "D": "South Africa"
+        },
+        "explanation": "The multicolored Y-shaped design identifies South Africa's flag."
+      },
+      "es": {
+        "question": "¿A qué país pertenece esta bandera?",
+        "options": {
+          "A": "Namibia",
+          "B": "Kenia",
+          "C": "Zimbabue",
+          "D": "Sudáfrica"
+        },
+        "explanation": "El diseño multicolor en forma de Y identifica la bandera de Sudáfrica."
+      },
+      "pt": {
+        "question": "A que país pertence esta bandeira?",
+        "options": {
+          "A": "Namíbia",
+          "B": "Quênia",
+          "C": "Zimbábue",
+          "D": "África do Sul"
+        },
+        "explanation": "O desenho multicolorido em forma de Y identifica a bandeira da África do Sul."
+      },
+      "ht": {
+        "question": "Ki peyi drapo sa a reprezante?",
+        "options": {
+          "A": "Namibi",
+          "B": "Kenya",
+          "C": "Zimbabwe",
+          "D": "Afrik di Sid"
+        },
+        "explanation": "Desen plizyè koulè ki gen fòm Y a karakterize drapo Afrik di Sid."
+      },
+      "de": {
+        "question": "Zu welchem Land gehört diese Flagge?",
+        "options": {
+          "A": "Namibia",
+          "B": "Kenia",
+          "C": "Simbabwe",
+          "D": "Südafrika"
+        },
+        "explanation": "Das mehrfarbige Y-förmige Muster kennzeichnet die Flagge Südafrikas."
+      },
+      "ar": {
+        "question": "إلى أي دولة ينتمي هذا العلم؟",
+        "options": {
+          "A": "ناميبيا",
+          "B": "كينيا",
+          "C": "زيمبابوي",
+          "D": "جنوب أفريقيا"
+        },
+        "explanation": "يميز التصميم متعدد الألوان على شكل حرف Y علم جنوب أفريقيا."
+      },
+      "zh-CN": {
+        "question": "这面国旗属于哪个国家？",
+        "options": {
+          "A": "纳米比亚",
+          "B": "肯尼亚",
+          "C": "津巴布韦",
+          "D": "南非"
+        },
+        "explanation": "彩色的Y形图案是南非国旗的显著特征。"
+      }
+    }
+  }
+]
