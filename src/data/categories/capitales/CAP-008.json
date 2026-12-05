@@ -1,0 +1,1727 @@
+{
+  "seriesId": "CAP-008",
+  "categoryId": "capitals",
+  "title": "Afrique, première partie",
+  "questions": [
+    {
+      "id": "CAP-008-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale administrative de l'Afrique du Sud ?",
+          "options": {
+            "A": "Pretoria",
+            "B": "Le Cap",
+            "C": "Bloemfontein",
+            "D": "Durban"
+          },
+          "explanation": "Pretoria est la capitale administrative et exécutive. Le Cap est la capitale législative et Bloemfontein est traditionnellement la capitale judiciaire."
+        },
+        "en": {
+          "question": "What is the administrative capital of South Africa?",
+          "options": {
+            "A": "Pretoria",
+            "B": "Cape Town",
+            "C": "Bloemfontein",
+            "D": "Durban"
+          },
+          "explanation": "Pretoria is the administrative and executive capital. Cape Town is the legislative capital, while Bloemfontein is traditionally the judicial capital."
+        },
+        "es": {
+          "question": "¿Cuál es la capital administrativa de Sudáfrica?",
+          "options": {
+            "A": "Pretoria",
+            "B": "Ciudad del Cabo",
+            "C": "Bloemfontein",
+            "D": "Durban"
+          },
+          "explanation": "Pretoria es la capital administrativa y ejecutiva. Ciudad del Cabo es la legislativa y Bloemfontein es tradicionalmente la judicial."
+        },
+        "pt": {
+          "question": "Qual é a capital administrativa da África do Sul?",
+          "options": {
+            "A": "Pretória",
+            "B": "Cidade do Cabo",
+            "C": "Bloemfontein",
+            "D": "Durban"
+          },
+          "explanation": "Pretória é a capital administrativa e executiva. A Cidade do Cabo é a legislativa e Bloemfontein é tradicionalmente a judicial."
+        },
+        "ht": {
+          "question": "Ki kapital administratif Afrik di Sid?",
+          "options": {
+            "A": "Pretoria",
+            "B": "Cape Town",
+            "C": "Bloemfontein",
+            "D": "Durban"
+          },
+          "explanation": "Pretoria se kapital administratif ak egzekitif la. Cape Town se kapital lejislatif la, epi Bloemfontein se kapital jidisyè tradisyonèl la."
+        },
+        "de": {
+          "question": "Was ist die Verwaltungshauptstadt Südafrikas?",
+          "options": {
+            "A": "Pretoria",
+            "B": "Kapstadt",
+            "C": "Bloemfontein",
+            "D": "Durban"
+          },
+          "explanation": "Pretoria ist die Verwaltungs- und Exekutivhauptstadt. Kapstadt ist die Legislative und Bloemfontein traditionell die Judikative."
+        },
+        "ar": {
+          "question": "ما العاصمة الإدارية لجنوب أفريقيا؟",
+          "options": {
+            "A": "بريتوريا",
+            "B": "كيب تاون",
+            "C": "بلومفونتين",
+            "D": "ديربان"
+          },
+          "explanation": "بريتوريا هي العاصمة الإدارية والتنفيذية. كيب تاون هي العاصمة التشريعية وبلومفونتين تقليدياً القضائية."
+        },
+        "zh-CN": {
+          "question": "南非的行政首都是哪里？",
+          "options": {
+            "A": "比勒陀利亚",
+            "B": "开普敦",
+            "C": "布隆方丹",
+            "D": "德班"
+          },
+          "explanation": "比勒陀利亚是行政和行政权力中心。开普敦是立法首都，布隆方丹传统上是司法首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Algérie ?",
+          "options": {
+            "A": "Oran",
+            "B": "Alger",
+            "C": "Constantine",
+            "D": "Annaba"
+          },
+          "explanation": "Alger est la capitale de l'Algérie."
+        },
+        "en": {
+          "question": "What is the capital of Algeria?",
+          "options": {
+            "A": "Oran",
+            "B": "Algiers",
+            "C": "Constantine",
+            "D": "Annaba"
+          },
+          "explanation": "Algiers is the capital of Algeria."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Argelia?",
+          "options": {
+            "A": "Orán",
+            "B": "Argel",
+            "C": "Constantina",
+            "D": "Annaba"
+          },
+          "explanation": "Argel es la capital de Argelia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Argélia?",
+          "options": {
+            "A": "Orã",
+            "B": "Argel",
+            "C": "Constantina",
+            "D": "Annaba"
+          },
+          "explanation": "Argel é a capital da Argélia."
+        },
+        "ht": {
+          "question": "Ki kapital Aljeri?",
+          "options": {
+            "A": "Oran",
+            "B": "Alje",
+            "C": "Konstantin",
+            "D": "Annaba"
+          },
+          "explanation": "Alje se kapital Aljeri."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Algeriens?",
+          "options": {
+            "A": "Oran",
+            "B": "Algier",
+            "C": "Constantine",
+            "D": "Annaba"
+          },
+          "explanation": "Algier ist die Hauptstadt Algeriens."
+        },
+        "ar": {
+          "question": "ما عاصمة الجزائر؟",
+          "options": {
+            "A": "وهران",
+            "B": "الجزائر",
+            "C": "قسنطينة",
+            "D": "عنابة"
+          },
+          "explanation": "مدينة الجزائر هي عاصمة البلاد."
+        },
+        "zh-CN": {
+          "question": "阿尔及利亚的首都是哪里？",
+          "options": {
+            "A": "奥兰",
+            "B": "阿尔及尔",
+            "C": "君士坦丁",
+            "D": "安纳巴"
+          },
+          "explanation": "阿尔及尔是阿尔及利亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Angola ?",
+          "options": {
+            "A": "Benguela",
+            "B": "Lobito",
+            "C": "Luanda",
+            "D": "Huambo"
+          },
+          "explanation": "Luanda est la capitale de l'Angola."
+        },
+        "en": {
+          "question": "What is the capital of Angola?",
+          "options": {
+            "A": "Benguela",
+            "B": "Lobito",
+            "C": "Luanda",
+            "D": "Huambo"
+          },
+          "explanation": "Luanda is the capital of Angola."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Angola?",
+          "options": {
+            "A": "Benguela",
+            "B": "Lobito",
+            "C": "Luanda",
+            "D": "Huambo"
+          },
+          "explanation": "Luanda es la capital de Angola."
+        },
+        "pt": {
+          "question": "Qual é a capital de Angola?",
+          "options": {
+            "A": "Benguela",
+            "B": "Lobito",
+            "C": "Luanda",
+            "D": "Huambo"
+          },
+          "explanation": "Luanda é a capital de Angola."
+        },
+        "ht": {
+          "question": "Ki kapital Angola?",
+          "options": {
+            "A": "Benguela",
+            "B": "Lobito",
+            "C": "Luanda",
+            "D": "Huambo"
+          },
+          "explanation": "Luanda se kapital Angola."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Angolas?",
+          "options": {
+            "A": "Benguela",
+            "B": "Lobito",
+            "C": "Luanda",
+            "D": "Huambo"
+          },
+          "explanation": "Luanda ist die Hauptstadt Angolas."
+        },
+        "ar": {
+          "question": "ما عاصمة أنغولا؟",
+          "options": {
+            "A": "بنغيلا",
+            "B": "لوبيتو",
+            "C": "لواندا",
+            "D": "هوامبو"
+          },
+          "explanation": "لواندا هي عاصمة أنغولا."
+        },
+        "zh-CN": {
+          "question": "安哥拉的首都是哪里？",
+          "options": {
+            "A": "本格拉",
+            "B": "洛比托",
+            "C": "罗安达",
+            "D": "万博"
+          },
+          "explanation": "罗安达是安哥拉的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale officielle du Bénin ?",
+          "options": {
+            "A": "Cotonou",
+            "B": "Parakou",
+            "C": "Abomey",
+            "D": "Porto-Novo"
+          },
+          "explanation": "Porto-Novo est la capitale officielle du Bénin. Cotonou accueille le siège du gouvernement et constitue le principal centre économique."
+        },
+        "en": {
+          "question": "What is the official capital of Benin?",
+          "options": {
+            "A": "Cotonou",
+            "B": "Parakou",
+            "C": "Abomey",
+            "D": "Porto-Novo"
+          },
+          "explanation": "Porto-Novo is Benin's official capital. Cotonou hosts the seat of government and is the main economic center."
+        },
+        "es": {
+          "question": "¿Cuál es la capital oficial de Benín?",
+          "options": {
+            "A": "Cotonú",
+            "B": "Parakou",
+            "C": "Abomey",
+            "D": "Porto Novo"
+          },
+          "explanation": "Porto Novo es la capital oficial de Benín. Cotonú alberga la sede del gobierno y es el principal centro económico."
+        },
+        "pt": {
+          "question": "Qual é a capital oficial do Benim?",
+          "options": {
+            "A": "Cotonou",
+            "B": "Parakou",
+            "C": "Abomey",
+            "D": "Porto-Novo"
+          },
+          "explanation": "Porto-Novo é a capital oficial do Benim. Cotonou abriga a sede do governo e é o principal centro econômico."
+        },
+        "ht": {
+          "question": "Ki kapital ofisyèl Benen?",
+          "options": {
+            "A": "Cotonou",
+            "B": "Parakou",
+            "C": "Abomey",
+            "D": "Porto-Novo"
+          },
+          "explanation": "Porto-Novo se kapital ofisyèl Benen. Cotonou se kote gouvènman an chita epi se prensipal sant ekonomik la."
+        },
+        "de": {
+          "question": "Was ist die offizielle Hauptstadt Benins?",
+          "options": {
+            "A": "Cotonou",
+            "B": "Parakou",
+            "C": "Abomey",
+            "D": "Porto-Novo"
+          },
+          "explanation": "Porto-Novo ist die offizielle Hauptstadt Benins. In Cotonou befindet sich der Regierungssitz und das wichtigste Wirtschaftszentrum."
+        },
+        "ar": {
+          "question": "ما العاصمة الرسمية لبنين؟",
+          "options": {
+            "A": "كوتونو",
+            "B": "باراكو",
+            "C": "أبومي",
+            "D": "بورتو نوفو"
+          },
+          "explanation": "بورتو نوفو هي العاصمة الرسمية لبنين. وتضم كوتونو مقر الحكومة وهي المركز الاقتصادي الرئيسي."
+        },
+        "zh-CN": {
+          "question": "贝宁的官方首都是哪里？",
+          "options": {
+            "A": "科托努",
+            "B": "帕拉库",
+            "C": "阿波美",
+            "D": "波多诺伏"
+          },
+          "explanation": "波多诺伏是贝宁的官方首都。科托努是政府所在地，也是主要经济中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-005",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Botswana ?",
+          "options": {
+            "A": "Gaborone",
+            "B": "Francistown",
+            "C": "Maun",
+            "D": "Serowe"
+          },
+          "explanation": "Gaborone est la capitale du Botswana."
+        },
+        "en": {
+          "question": "What is the capital of Botswana?",
+          "options": {
+            "A": "Gaborone",
+            "B": "Francistown",
+            "C": "Maun",
+            "D": "Serowe"
+          },
+          "explanation": "Gaborone is the capital of Botswana."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Botsuana?",
+          "options": {
+            "A": "Gaborone",
+            "B": "Francistown",
+            "C": "Maun",
+            "D": "Serowe"
+          },
+          "explanation": "Gaborone es la capital de Botsuana."
+        },
+        "pt": {
+          "question": "Qual é a capital do Botsuana?",
+          "options": {
+            "A": "Gaborone",
+            "B": "Francistown",
+            "C": "Maun",
+            "D": "Serowe"
+          },
+          "explanation": "Gaborone é a capital do Botsuana."
+        },
+        "ht": {
+          "question": "Ki kapital Botswan?",
+          "options": {
+            "A": "Gaborone",
+            "B": "Francistown",
+            "C": "Maun",
+            "D": "Serowe"
+          },
+          "explanation": "Gaborone se kapital Botswan."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Botswanas?",
+          "options": {
+            "A": "Gaborone",
+            "B": "Francistown",
+            "C": "Maun",
+            "D": "Serowe"
+          },
+          "explanation": "Gaborone ist die Hauptstadt Botswanas."
+        },
+        "ar": {
+          "question": "ما عاصمة بوتسوانا؟",
+          "options": {
+            "A": "غابورون",
+            "B": "فرانسيس تاون",
+            "C": "ماون",
+            "D": "سيروي"
+          },
+          "explanation": "غابورون هي عاصمة بوتسوانا."
+        },
+        "zh-CN": {
+          "question": "博茨瓦纳的首都是哪里？",
+          "options": {
+            "A": "哈博罗内",
+            "B": "弗朗西斯敦",
+            "C": "马翁",
+            "D": "塞罗韦"
+          },
+          "explanation": "哈博罗内是博茨瓦纳的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Burkina Faso ?",
+          "options": {
+            "A": "Bobo-Dioulasso",
+            "B": "Ouagadougou",
+            "C": "Koudougou",
+            "D": "Banfora"
+          },
+          "explanation": "Ouagadougou est la capitale du Burkina Faso."
+        },
+        "en": {
+          "question": "What is the capital of Burkina Faso?",
+          "options": {
+            "A": "Bobo-Dioulasso",
+            "B": "Ouagadougou",
+            "C": "Koudougou",
+            "D": "Banfora"
+          },
+          "explanation": "Ouagadougou is the capital of Burkina Faso."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Burkina Faso?",
+          "options": {
+            "A": "Bobo-Dioulasso",
+            "B": "Uagadugú",
+            "C": "Koudougou",
+            "D": "Banfora"
+          },
+          "explanation": "Uagadugú es la capital de Burkina Faso."
+        },
+        "pt": {
+          "question": "Qual é a capital de Burkina Faso?",
+          "options": {
+            "A": "Bobo-Dioulasso",
+            "B": "Uagadugu",
+            "C": "Koudougou",
+            "D": "Banfora"
+          },
+          "explanation": "Uagadugu é a capital de Burkina Faso."
+        },
+        "ht": {
+          "question": "Ki kapital Boukina Faso?",
+          "options": {
+            "A": "Bobo-Dioulasso",
+            "B": "Ouagadougou",
+            "C": "Koudougou",
+            "D": "Banfora"
+          },
+          "explanation": "Ouagadougou se kapital Boukina Faso."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Burkina Faso?",
+          "options": {
+            "A": "Bobo-Dioulasso",
+            "B": "Ouagadougou",
+            "C": "Koudougou",
+            "D": "Banfora"
+          },
+          "explanation": "Ouagadougou ist die Hauptstadt von Burkina Faso."
+        },
+        "ar": {
+          "question": "ما عاصمة بوركينا فاسو؟",
+          "options": {
+            "A": "بوبو ديولاسو",
+            "B": "واغادوغو",
+            "C": "كودوغو",
+            "D": "بانفورا"
+          },
+          "explanation": "واغادوغو هي عاصمة بوركينا فاسو."
+        },
+        "zh-CN": {
+          "question": "布基纳法索的首都是哪里？",
+          "options": {
+            "A": "博博迪乌拉索",
+            "B": "瓦加杜古",
+            "C": "库杜古",
+            "D": "班福拉"
+          },
+          "explanation": "瓦加杜古是布基纳法索的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Burundi ?",
+          "options": {
+            "A": "Bujumbura",
+            "B": "Ngozi",
+            "C": "Gitega",
+            "D": "Rumonge"
+          },
+          "explanation": "Gitega est la capitale politique du Burundi depuis 2019. Bujumbura reste sa principale ville économique."
+        },
+        "en": {
+          "question": "What is the capital of Burundi?",
+          "options": {
+            "A": "Bujumbura",
+            "B": "Ngozi",
+            "C": "Gitega",
+            "D": "Rumonge"
+          },
+          "explanation": "Gitega has been Burundi's political capital since 2019. Bujumbura remains its main economic city."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Burundi?",
+          "options": {
+            "A": "Buyumbura",
+            "B": "Ngozi",
+            "C": "Gitega",
+            "D": "Rumonge"
+          },
+          "explanation": "Gitega es la capital política de Burundi desde 2019. Buyumbura sigue siendo su principal ciudad económica."
+        },
+        "pt": {
+          "question": "Qual é a capital do Burundi?",
+          "options": {
+            "A": "Bujumbura",
+            "B": "Ngozi",
+            "C": "Gitega",
+            "D": "Rumonge"
+          },
+          "explanation": "Gitega é a capital política do Burundi desde 2019. Bujumbura continua sendo sua principal cidade econômica."
+        },
+        "ht": {
+          "question": "Ki kapital Burundi?",
+          "options": {
+            "A": "Bujumbura",
+            "B": "Ngozi",
+            "C": "Gitega",
+            "D": "Rumonge"
+          },
+          "explanation": "Gitega se kapital politik Burundi depi 2019. Bujumbura rete prensipal vil ekonomik peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Burundis?",
+          "options": {
+            "A": "Bujumbura",
+            "B": "Ngozi",
+            "C": "Gitega",
+            "D": "Rumonge"
+          },
+          "explanation": "Gitega ist seit 2019 die politische Hauptstadt Burundis. Bujumbura bleibt die wichtigste Wirtschaftsmetropole."
+        },
+        "ar": {
+          "question": "ما عاصمة بوروندي؟",
+          "options": {
+            "A": "بوجومبورا",
+            "B": "نغوزي",
+            "C": "غيتيغا",
+            "D": "رومونغي"
+          },
+          "explanation": "غيتيغا هي العاصمة السياسية لبوروندي منذ عام 2019. وتظل بوجومبورا مركزها الاقتصادي الرئيسي."
+        },
+        "zh-CN": {
+          "question": "布隆迪的首都是哪里？",
+          "options": {
+            "A": "布琼布拉",
+            "B": "恩戈齐",
+            "C": "基特加",
+            "D": "鲁蒙盖"
+          },
+          "explanation": "基特加自2019年起成为布隆迪的政治首都。布琼布拉仍是主要经济城市。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Cabo Verde ?",
+          "options": {
+            "A": "Mindelo",
+            "B": "Assomada",
+            "C": "Tarrafal",
+            "D": "Praia"
+          },
+          "explanation": "Praia est la capitale du Cabo Verde, situé dans l'océan Atlantique."
+        },
+        "en": {
+          "question": "What is the capital of Cabo Verde?",
+          "options": {
+            "A": "Mindelo",
+            "B": "Assomada",
+            "C": "Tarrafal",
+            "D": "Praia"
+          },
+          "explanation": "Praia is the capital of Cabo Verde, located in the Atlantic Ocean."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Cabo Verde?",
+          "options": {
+            "A": "Mindelo",
+            "B": "Assomada",
+            "C": "Tarrafal",
+            "D": "Praia"
+          },
+          "explanation": "Praia es la capital de Cabo Verde, situado en el océano Atlántico."
+        },
+        "pt": {
+          "question": "Qual é a capital de Cabo Verde?",
+          "options": {
+            "A": "Mindelo",
+            "B": "Assomada",
+            "C": "Tarrafal",
+            "D": "Praia"
+          },
+          "explanation": "Praia é a capital de Cabo Verde, localizado no oceano Atlântico."
+        },
+        "ht": {
+          "question": "Ki kapital Kap Vè?",
+          "options": {
+            "A": "Mindelo",
+            "B": "Assomada",
+            "C": "Tarrafal",
+            "D": "Praia"
+          },
+          "explanation": "Praia se kapital Kap Vè, yon peyi ki nan Oseyan Atlantik la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Cabo Verde?",
+          "options": {
+            "A": "Mindelo",
+            "B": "Assomada",
+            "C": "Tarrafal",
+            "D": "Praia"
+          },
+          "explanation": "Praia ist die Hauptstadt von Cabo Verde im Atlantischen Ozean."
+        },
+        "ar": {
+          "question": "ما عاصمة الرأس الأخضر؟",
+          "options": {
+            "A": "مينديلو",
+            "B": "أسومادا",
+            "C": "تارافال",
+            "D": "برايا"
+          },
+          "explanation": "برايا هي عاصمة الرأس الأخضر الواقع في المحيط الأطلسي."
+        },
+        "zh-CN": {
+          "question": "佛得角的首都是哪里？",
+          "options": {
+            "A": "明德卢",
+            "B": "阿索马达",
+            "C": "塔拉法尔",
+            "D": "普拉亚"
+          },
+          "explanation": "普拉亚是位于大西洋的佛得角的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Cameroun ?",
+          "options": {
+            "A": "Yaoundé",
+            "B": "Douala",
+            "C": "Garoua",
+            "D": "Bamenda"
+          },
+          "explanation": "Yaoundé est la capitale du Cameroun. Douala est sa principale ville portuaire et économique."
+        },
+        "en": {
+          "question": "What is the capital of Cameroon?",
+          "options": {
+            "A": "Yaoundé",
+            "B": "Douala",
+            "C": "Garoua",
+            "D": "Bamenda"
+          },
+          "explanation": "Yaoundé is the capital of Cameroon. Douala is its main port and economic city."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Camerún?",
+          "options": {
+            "A": "Yaundé",
+            "B": "Duala",
+            "C": "Garua",
+            "D": "Bamenda"
+          },
+          "explanation": "Yaundé es la capital de Camerún. Duala es su principal ciudad portuaria y económica."
+        },
+        "pt": {
+          "question": "Qual é a capital dos Camarões?",
+          "options": {
+            "A": "Yaoundé",
+            "B": "Douala",
+            "C": "Garoua",
+            "D": "Bamenda"
+          },
+          "explanation": "Yaoundé é a capital dos Camarões. Douala é sua principal cidade portuária e econômica."
+        },
+        "ht": {
+          "question": "Ki kapital Kamewoun?",
+          "options": {
+            "A": "Yaoundé",
+            "B": "Douala",
+            "C": "Garoua",
+            "D": "Bamenda"
+          },
+          "explanation": "Yaoundé se kapital Kamewoun. Douala se prensipal vil pò ak ekonomik li."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Kameruns?",
+          "options": {
+            "A": "Yaoundé",
+            "B": "Douala",
+            "C": "Garoua",
+            "D": "Bamenda"
+          },
+          "explanation": "Yaoundé ist die Hauptstadt Kameruns. Douala ist die wichtigste Hafen- und Wirtschaftsstadt."
+        },
+        "ar": {
+          "question": "ما عاصمة الكاميرون؟",
+          "options": {
+            "A": "ياوندي",
+            "B": "دوالا",
+            "C": "غاروا",
+            "D": "بامندا"
+          },
+          "explanation": "ياوندي هي عاصمة الكاميرون. دوالا هي أهم مدنها الساحلية والاقتصادية."
+        },
+        "zh-CN": {
+          "question": "喀麦隆的首都是哪里？",
+          "options": {
+            "A": "雅温得",
+            "B": "杜阿拉",
+            "C": "加鲁阿",
+            "D": "巴门达"
+          },
+          "explanation": "雅温得是喀麦隆的首都。杜阿拉是该国主要港口和经济城市。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la République centrafricaine ?",
+          "options": {
+            "A": "Berbérati",
+            "B": "Bangui",
+            "C": "Bambari",
+            "D": "Bossangoa"
+          },
+          "explanation": "Bangui est la capitale de la République centrafricaine."
+        },
+        "en": {
+          "question": "What is the capital of the Central African Republic?",
+          "options": {
+            "A": "Berbérati",
+            "B": "Bangui",
+            "C": "Bambari",
+            "D": "Bossangoa"
+          },
+          "explanation": "Bangui is the capital of the Central African Republic."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de la República Centroafricana?",
+          "options": {
+            "A": "Berbérati",
+            "B": "Bangui",
+            "C": "Bambari",
+            "D": "Bossangoa"
+          },
+          "explanation": "Bangui es la capital de la República Centroafricana."
+        },
+        "pt": {
+          "question": "Qual é a capital da República Centro-Africana?",
+          "options": {
+            "A": "Berbérati",
+            "B": "Bangui",
+            "C": "Bambari",
+            "D": "Bossangoa"
+          },
+          "explanation": "Bangui é a capital da República Centro-Africana."
+        },
+        "ht": {
+          "question": "Ki kapital Repiblik Afrik Santral?",
+          "options": {
+            "A": "Berbérati",
+            "B": "Bangui",
+            "C": "Bambari",
+            "D": "Bossangoa"
+          },
+          "explanation": "Bangui se kapital Repiblik Afrik Santral."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Zentralafrikanischen Republik?",
+          "options": {
+            "A": "Berbérati",
+            "B": "Bangui",
+            "C": "Bambari",
+            "D": "Bossangoa"
+          },
+          "explanation": "Bangui ist die Hauptstadt der Zentralafrikanischen Republik."
+        },
+        "ar": {
+          "question": "ما عاصمة جمهورية أفريقيا الوسطى؟",
+          "options": {
+            "A": "بيربيراتي",
+            "B": "بانغي",
+            "C": "بامباري",
+            "D": "بوسانغوا"
+          },
+          "explanation": "بانغي هي عاصمة جمهورية أفريقيا الوسطى."
+        },
+        "zh-CN": {
+          "question": "中非共和国的首都是哪里？",
+          "options": {
+            "A": "贝贝拉蒂",
+            "B": "班吉",
+            "C": "班巴里",
+            "D": "博桑戈阿"
+          },
+          "explanation": "班吉是中非共和国的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-011",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Tchad ?",
+          "options": {
+            "A": "Moundou",
+            "B": "Abéché",
+            "C": "N'Djamena",
+            "D": "Sarh"
+          },
+          "explanation": "N'Djamena est la capitale du Tchad."
+        },
+        "en": {
+          "question": "What is the capital of Chad?",
+          "options": {
+            "A": "Moundou",
+            "B": "Abéché",
+            "C": "N'Djamena",
+            "D": "Sarh"
+          },
+          "explanation": "N'Djamena is the capital of Chad."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Chad?",
+          "options": {
+            "A": "Moundou",
+            "B": "Abéché",
+            "C": "Yamena",
+            "D": "Sarh"
+          },
+          "explanation": "Yamena es la capital de Chad."
+        },
+        "pt": {
+          "question": "Qual é a capital do Chade?",
+          "options": {
+            "A": "Moundou",
+            "B": "Abéché",
+            "C": "N'Djamena",
+            "D": "Sarh"
+          },
+          "explanation": "N'Djamena é a capital do Chade."
+        },
+        "ht": {
+          "question": "Ki kapital Chad?",
+          "options": {
+            "A": "Moundou",
+            "B": "Abéché",
+            "C": "N'Djamena",
+            "D": "Sarh"
+          },
+          "explanation": "N'Djamena se kapital Chad."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt des Tschad?",
+          "options": {
+            "A": "Moundou",
+            "B": "Abéché",
+            "C": "N'Djamena",
+            "D": "Sarh"
+          },
+          "explanation": "N'Djamena ist die Hauptstadt des Tschad."
+        },
+        "ar": {
+          "question": "ما عاصمة تشاد؟",
+          "options": {
+            "A": "موندو",
+            "B": "أبشي",
+            "C": "نجامينا",
+            "D": "سار"
+          },
+          "explanation": "نجامينا هي عاصمة تشاد."
+        },
+        "zh-CN": {
+          "question": "乍得的首都是哪里？",
+          "options": {
+            "A": "蒙杜",
+            "B": "阿贝歇",
+            "C": "恩贾梅纳",
+            "D": "萨尔"
+          },
+          "explanation": "恩贾梅纳是乍得的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-012",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Comores ?",
+          "options": {
+            "A": "Mutsamudu",
+            "B": "Fomboni",
+            "C": "Domoni",
+            "D": "Moroni"
+          },
+          "explanation": "Moroni est la capitale de l'Union des Comores."
+        },
+        "en": {
+          "question": "What is the capital of the Comoros?",
+          "options": {
+            "A": "Mutsamudu",
+            "B": "Fomboni",
+            "C": "Domoni",
+            "D": "Moroni"
+          },
+          "explanation": "Moroni is the capital of the Union of the Comoros."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Comoras?",
+          "options": {
+            "A": "Mutsamudu",
+            "B": "Fomboni",
+            "C": "Domoni",
+            "D": "Moroni"
+          },
+          "explanation": "Moroni es la capital de la Unión de las Comoras."
+        },
+        "pt": {
+          "question": "Qual é a capital das Comores?",
+          "options": {
+            "A": "Mutsamudu",
+            "B": "Fomboni",
+            "C": "Domoni",
+            "D": "Moroni"
+          },
+          "explanation": "Moroni é a capital da União das Comores."
+        },
+        "ht": {
+          "question": "Ki kapital Komò yo?",
+          "options": {
+            "A": "Mutsamudu",
+            "B": "Fomboni",
+            "C": "Domoni",
+            "D": "Moroni"
+          },
+          "explanation": "Moroni se kapital Inyon Komò yo."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Komoren?",
+          "options": {
+            "A": "Mutsamudu",
+            "B": "Fomboni",
+            "C": "Domoni",
+            "D": "Moroni"
+          },
+          "explanation": "Moroni ist die Hauptstadt der Union der Komoren."
+        },
+        "ar": {
+          "question": "ما عاصمة جزر القمر؟",
+          "options": {
+            "A": "متساماودو",
+            "B": "فومبوني",
+            "C": "دوموني",
+            "D": "موروني"
+          },
+          "explanation": "موروني هي عاصمة اتحاد جزر القمر."
+        },
+        "zh-CN": {
+          "question": "科摩罗的首都是哪里？",
+          "options": {
+            "A": "穆察穆杜",
+            "B": "丰博尼",
+            "C": "多莫尼",
+            "D": "莫罗尼"
+          },
+          "explanation": "莫罗尼是科摩罗联盟的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-013",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la République du Congo ?",
+          "options": {
+            "A": "Brazzaville",
+            "B": "Pointe-Noire",
+            "C": "Dolisie",
+            "D": "Owando"
+          },
+          "explanation": "Brazzaville est la capitale de la République du Congo, aussi appelée Congo-Brazzaville."
+        },
+        "en": {
+          "question": "What is the capital of the Republic of the Congo?",
+          "options": {
+            "A": "Brazzaville",
+            "B": "Pointe-Noire",
+            "C": "Dolisie",
+            "D": "Owando"
+          },
+          "explanation": "Brazzaville is the capital of the Republic of the Congo, also known as Congo-Brazzaville."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de la República del Congo?",
+          "options": {
+            "A": "Brazzaville",
+            "B": "Pointe-Noire",
+            "C": "Dolisie",
+            "D": "Owando"
+          },
+          "explanation": "Brazzaville es la capital de la República del Congo, también llamada Congo-Brazzaville."
+        },
+        "pt": {
+          "question": "Qual é a capital da República do Congo?",
+          "options": {
+            "A": "Brazzaville",
+            "B": "Pointe-Noire",
+            "C": "Dolisie",
+            "D": "Owando"
+          },
+          "explanation": "Brazzaville é a capital da República do Congo, também chamada Congo-Brazzaville."
+        },
+        "ht": {
+          "question": "Ki kapital Repiblik Kongo a?",
+          "options": {
+            "A": "Brazzaville",
+            "B": "Pointe-Noire",
+            "C": "Dolisie",
+            "D": "Owando"
+          },
+          "explanation": "Brazzaville se kapital Repiblik Kongo a, yo rele l tou Kongo-Brazzaville."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Republik Kongo?",
+          "options": {
+            "A": "Brazzaville",
+            "B": "Pointe-Noire",
+            "C": "Dolisie",
+            "D": "Owando"
+          },
+          "explanation": "Brazzaville ist die Hauptstadt der Republik Kongo, auch Kongo-Brazzaville genannt."
+        },
+        "ar": {
+          "question": "ما عاصمة جمهورية الكونغو؟",
+          "options": {
+            "A": "برازافيل",
+            "B": "بوانت نوار",
+            "C": "دوليسي",
+            "D": "أواندو"
+          },
+          "explanation": "برازافيل هي عاصمة جمهورية الكونغو، المعروفة أيضاً باسم كونغو برازافيل."
+        },
+        "zh-CN": {
+          "question": "刚果共和国的首都是哪里？",
+          "options": {
+            "A": "布拉柴维尔",
+            "B": "黑角",
+            "C": "多利西",
+            "D": "奥万多"
+          },
+          "explanation": "布拉柴维尔是刚果共和国的首都，也称刚果（布）。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-014",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la République démocratique du Congo ?",
+          "options": {
+            "A": "Lubumbashi",
+            "B": "Kinshasa",
+            "C": "Goma",
+            "D": "Kisangani"
+          },
+          "explanation": "Kinshasa est la capitale de la République démocratique du Congo, aussi appelée Congo-Kinshasa."
+        },
+        "en": {
+          "question": "What is the capital of the Democratic Republic of the Congo?",
+          "options": {
+            "A": "Lubumbashi",
+            "B": "Kinshasa",
+            "C": "Goma",
+            "D": "Kisangani"
+          },
+          "explanation": "Kinshasa is the capital of the Democratic Republic of the Congo, also known as Congo-Kinshasa."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de la República Democrática del Congo?",
+          "options": {
+            "A": "Lubumbashi",
+            "B": "Kinshasa",
+            "C": "Goma",
+            "D": "Kisangani"
+          },
+          "explanation": "Kinshasa es la capital de la República Democrática del Congo, también llamada Congo-Kinshasa."
+        },
+        "pt": {
+          "question": "Qual é a capital da República Democrática do Congo?",
+          "options": {
+            "A": "Lubumbashi",
+            "B": "Kinshasa",
+            "C": "Goma",
+            "D": "Kisangani"
+          },
+          "explanation": "Kinshasa é a capital da República Democrática do Congo, também chamada Congo-Kinshasa."
+        },
+        "ht": {
+          "question": "Ki kapital Repiblik Demokratik Kongo a?",
+          "options": {
+            "A": "Lubumbashi",
+            "B": "Kinshasa",
+            "C": "Goma",
+            "D": "Kisangani"
+          },
+          "explanation": "Kinshasa se kapital Repiblik Demokratik Kongo a, yo rele l tou Kongo-Kinshasa."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Demokratischen Republik Kongo?",
+          "options": {
+            "A": "Lubumbashi",
+            "B": "Kinshasa",
+            "C": "Goma",
+            "D": "Kisangani"
+          },
+          "explanation": "Kinshasa ist die Hauptstadt der Demokratischen Republik Kongo, auch Kongo-Kinshasa genannt."
+        },
+        "ar": {
+          "question": "ما عاصمة جمهورية الكونغو الديمقراطية؟",
+          "options": {
+            "A": "لوبومباشي",
+            "B": "كينشاسا",
+            "C": "غوما",
+            "D": "كيسانغاني"
+          },
+          "explanation": "كينشاسا هي عاصمة جمهورية الكونغو الديمقراطية، المعروفة أيضاً باسم كونغو كينشاسا."
+        },
+        "zh-CN": {
+          "question": "刚果民主共和国的首都是哪里？",
+          "options": {
+            "A": "卢本巴希",
+            "B": "金沙萨",
+            "C": "戈马",
+            "D": "基桑加尼"
+          },
+          "explanation": "金沙萨是刚果民主共和国的首都，也称刚果（金）。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-015",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale officielle de la Côte d'Ivoire ?",
+          "options": {
+            "A": "Abidjan",
+            "B": "Bouaké",
+            "C": "Yamoussoukro",
+            "D": "San-Pédro"
+          },
+          "explanation": "Yamoussoukro est la capitale politique et administrative officielle. Abidjan demeure le principal centre économique et accueille plusieurs institutions."
+        },
+        "en": {
+          "question": "What is the official capital of Côte d'Ivoire?",
+          "options": {
+            "A": "Abidjan",
+            "B": "Bouaké",
+            "C": "Yamoussoukro",
+            "D": "San-Pédro"
+          },
+          "explanation": "Yamoussoukro is the official political and administrative capital. Abidjan remains the main economic center and hosts several institutions."
+        },
+        "es": {
+          "question": "¿Cuál es la capital oficial de Costa de Marfil?",
+          "options": {
+            "A": "Abiyán",
+            "B": "Bouaké",
+            "C": "Yamusukro",
+            "D": "San-Pédro"
+          },
+          "explanation": "Yamusukro es la capital política y administrativa oficial. Abiyán sigue siendo el principal centro económico y alberga varias instituciones."
+        },
+        "pt": {
+          "question": "Qual é a capital oficial da Costa do Marfim?",
+          "options": {
+            "A": "Abidjan",
+            "B": "Bouaké",
+            "C": "Yamoussoukro",
+            "D": "San-Pédro"
+          },
+          "explanation": "Yamoussoukro é a capital política e administrativa oficial. Abidjan continua sendo o principal centro econômico e abriga várias instituições."
+        },
+        "ht": {
+          "question": "Ki kapital ofisyèl Kòt Divwa?",
+          "options": {
+            "A": "Abidjan",
+            "B": "Bouaké",
+            "C": "Yamoussoukro",
+            "D": "San-Pédro"
+          },
+          "explanation": "Yamoussoukro se kapital politik ak administratif ofisyèl la. Abidjan rete prensipal sant ekonomik la epi li gen plizyè enstitisyon."
+        },
+        "de": {
+          "question": "Was ist die offizielle Hauptstadt der Elfenbeinküste?",
+          "options": {
+            "A": "Abidjan",
+            "B": "Bouaké",
+            "C": "Yamoussoukro",
+            "D": "San-Pédro"
+          },
+          "explanation": "Yamoussoukro ist die offizielle politische und administrative Hauptstadt. Abidjan bleibt das wichtigste Wirtschaftszentrum und beherbergt mehrere Institutionen."
+        },
+        "ar": {
+          "question": "ما العاصمة الرسمية لكوت ديفوار؟",
+          "options": {
+            "A": "أبيدجان",
+            "B": "بواكي",
+            "C": "ياموسوكرو",
+            "D": "سان بيدرو"
+          },
+          "explanation": "ياموسوكرو هي العاصمة السياسية والإدارية الرسمية. وتظل أبيدجان المركز الاقتصادي الرئيسي وتضم عدة مؤسسات."
+        },
+        "zh-CN": {
+          "question": "科特迪瓦的官方首都是哪里？",
+          "options": {
+            "A": "阿比让",
+            "B": "布瓦凯",
+            "C": "亚穆苏克罗",
+            "D": "圣佩德罗"
+          },
+          "explanation": "亚穆苏克罗是官方政治和行政首都。阿比让仍是主要经济中心，并设有多个机构。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-016",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Djibouti ?",
+          "options": {
+            "A": "Tadjourah",
+            "B": "Obock",
+            "C": "Ali Sabieh",
+            "D": "Djibouti"
+          },
+          "explanation": "La ville de Djibouti est la capitale du pays qui porte le même nom."
+        },
+        "en": {
+          "question": "What is the capital of Djibouti?",
+          "options": {
+            "A": "Tadjourah",
+            "B": "Obock",
+            "C": "Ali Sabieh",
+            "D": "Djibouti"
+          },
+          "explanation": "Djibouti City is the capital of the country of the same name."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Yibuti?",
+          "options": {
+            "A": "Tadjourah",
+            "B": "Obock",
+            "C": "Ali Sabieh",
+            "D": "Yibuti"
+          },
+          "explanation": "La ciudad de Yibuti es la capital del país del mismo nombre."
+        },
+        "pt": {
+          "question": "Qual é a capital do Djibuti?",
+          "options": {
+            "A": "Tadjourah",
+            "B": "Obock",
+            "C": "Ali Sabieh",
+            "D": "Djibuti"
+          },
+          "explanation": "A cidade de Djibuti é a capital do país com o mesmo nome."
+        },
+        "ht": {
+          "question": "Ki kapital Djibouti?",
+          "options": {
+            "A": "Tadjourah",
+            "B": "Obock",
+            "C": "Ali Sabieh",
+            "D": "Djibouti"
+          },
+          "explanation": "Vil Djibouti se kapital peyi ki pote menm non an."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Dschibutis?",
+          "options": {
+            "A": "Tadjourah",
+            "B": "Obock",
+            "C": "Ali Sabieh",
+            "D": "Dschibuti"
+          },
+          "explanation": "Die Stadt Dschibuti ist die Hauptstadt des gleichnamigen Landes."
+        },
+        "ar": {
+          "question": "ما عاصمة جيبوتي؟",
+          "options": {
+            "A": "تاجورة",
+            "B": "أوبوك",
+            "C": "علي صبيح",
+            "D": "جيبوتي"
+          },
+          "explanation": "مدينة جيبوتي هي عاصمة الدولة التي تحمل الاسم نفسه."
+        },
+        "zh-CN": {
+          "question": "吉布提的首都是哪里？",
+          "options": {
+            "A": "塔朱拉",
+            "B": "奥博克",
+            "C": "阿里萨比赫",
+            "D": "吉布提市"
+          },
+          "explanation": "吉布提市是同名国家的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-017",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Égypte ?",
+          "options": {
+            "A": "Le Caire",
+            "B": "Alexandrie",
+            "C": "Gizeh",
+            "D": "Louxor"
+          },
+          "explanation": "Le Caire est la capitale de l'Égypte."
+        },
+        "en": {
+          "question": "What is the capital of Egypt?",
+          "options": {
+            "A": "Cairo",
+            "B": "Alexandria",
+            "C": "Giza",
+            "D": "Luxor"
+          },
+          "explanation": "Cairo is the capital of Egypt."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Egipto?",
+          "options": {
+            "A": "El Cairo",
+            "B": "Alejandría",
+            "C": "Guiza",
+            "D": "Lúxor"
+          },
+          "explanation": "El Cairo es la capital de Egipto."
+        },
+        "pt": {
+          "question": "Qual é a capital do Egito?",
+          "options": {
+            "A": "Cairo",
+            "B": "Alexandria",
+            "C": "Gizé",
+            "D": "Luxor"
+          },
+          "explanation": "Cairo é a capital do Egito."
+        },
+        "ht": {
+          "question": "Ki kapital Ejip?",
+          "options": {
+            "A": "Cairo",
+            "B": "Alexandria",
+            "C": "Giza",
+            "D": "Luxor"
+          },
+          "explanation": "Cairo se kapital Ejip."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Ägyptens?",
+          "options": {
+            "A": "Kairo",
+            "B": "Alexandria",
+            "C": "Gizeh",
+            "D": "Luxor"
+          },
+          "explanation": "Kairo ist die Hauptstadt Ägyptens."
+        },
+        "ar": {
+          "question": "ما عاصمة مصر؟",
+          "options": {
+            "A": "القاهرة",
+            "B": "الإسكندرية",
+            "C": "الجيزة",
+            "D": "الأقصر"
+          },
+          "explanation": "القاهرة هي عاصمة مصر."
+        },
+        "zh-CN": {
+          "question": "埃及的首都是哪里？",
+          "options": {
+            "A": "开罗",
+            "B": "亚历山大",
+            "C": "吉萨",
+            "D": "卢克索"
+          },
+          "explanation": "开罗是埃及的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-018",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la nouvelle capitale officielle de la Guinée équatoriale depuis 2026 ?",
+          "options": {
+            "A": "Malabo",
+            "B": "Ciudad de la Paz",
+            "C": "Bata",
+            "D": "Ebebiyín"
+          },
+          "explanation": "Ciudad de la Paz a été déclarée capitale officielle en janvier 2026. Le transfert des institutions depuis Malabo est progressif."
+        },
+        "en": {
+          "question": "What has been the official capital of Equatorial Guinea since 2026?",
+          "options": {
+            "A": "Malabo",
+            "B": "Ciudad de la Paz",
+            "C": "Bata",
+            "D": "Ebebiyín"
+          },
+          "explanation": "Ciudad de la Paz was declared the official capital in January 2026. The transfer of institutions from Malabo is gradual."
+        },
+        "es": {
+          "question": "¿Cuál es la nueva capital oficial de Guinea Ecuatorial desde 2026?",
+          "options": {
+            "A": "Malabo",
+            "B": "Ciudad de la Paz",
+            "C": "Bata",
+            "D": "Ebebiyín"
+          },
+          "explanation": "Ciudad de la Paz fue declarada capital oficial en enero de 2026. El traslado de las instituciones desde Malabo es gradual."
+        },
+        "pt": {
+          "question": "Qual é a nova capital oficial da Guiné Equatorial desde 2026?",
+          "options": {
+            "A": "Malabo",
+            "B": "Ciudad de la Paz",
+            "C": "Bata",
+            "D": "Ebebiyín"
+          },
+          "explanation": "Ciudad de la Paz foi declarada capital oficial em janeiro de 2026. A transferência das instituições de Malabo é gradual."
+        },
+        "ht": {
+          "question": "Ki nouvo kapital ofisyèl Gine Ekwatoryal depi 2026?",
+          "options": {
+            "A": "Malabo",
+            "B": "Ciudad de la Paz",
+            "C": "Bata",
+            "D": "Ebebiyín"
+          },
+          "explanation": "Yo te deklare Ciudad de la Paz kapital ofisyèl nan janvye 2026. Transfè enstitisyon yo soti Malabo ap fèt piti piti."
+        },
+        "de": {
+          "question": "Was ist seit 2026 die neue offizielle Hauptstadt Äquatorialguineas?",
+          "options": {
+            "A": "Malabo",
+            "B": "Ciudad de la Paz",
+            "C": "Bata",
+            "D": "Ebebiyín"
+          },
+          "explanation": "Ciudad de la Paz wurde im Januar 2026 zur offiziellen Hauptstadt erklärt. Die Verlegung der Institutionen aus Malabo erfolgt schrittweise."
+        },
+        "ar": {
+          "question": "ما العاصمة الرسمية الجديدة لغينيا الاستوائية منذ عام 2026؟",
+          "options": {
+            "A": "مالابو",
+            "B": "سيوداد دي لا باز",
+            "C": "باتا",
+            "D": "إيبيبيين"
+          },
+          "explanation": "أُعلنت سيوداد دي لا باز عاصمة رسمية في يناير 2026. ويجري نقل المؤسسات من مالابو تدريجياً."
+        },
+        "zh-CN": {
+          "question": "自2026年以来，赤道几内亚新的官方首都是哪里？",
+          "options": {
+            "A": "马拉博",
+            "B": "和平之城",
+            "C": "巴塔",
+            "D": "埃贝比因"
+          },
+          "explanation": "和平之城于2026年1月被宣布为官方首都。政府机构从马拉博逐步迁移。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-019",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Érythrée ?",
+          "options": {
+            "A": "Massawa",
+            "B": "Keren",
+            "C": "Asmara",
+            "D": "Assab"
+          },
+          "explanation": "Asmara est la capitale de l'Érythrée."
+        },
+        "en": {
+          "question": "What is the capital of Eritrea?",
+          "options": {
+            "A": "Massawa",
+            "B": "Keren",
+            "C": "Asmara",
+            "D": "Assab"
+          },
+          "explanation": "Asmara is the capital of Eritrea."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Eritrea?",
+          "options": {
+            "A": "Massawa",
+            "B": "Keren",
+            "C": "Asmara",
+            "D": "Assab"
+          },
+          "explanation": "Asmara es la capital de Eritrea."
+        },
+        "pt": {
+          "question": "Qual é a capital da Eritreia?",
+          "options": {
+            "A": "Massawa",
+            "B": "Keren",
+            "C": "Asmara",
+            "D": "Assab"
+          },
+          "explanation": "Asmara é a capital da Eritreia."
+        },
+        "ht": {
+          "question": "Ki kapital Eritre?",
+          "options": {
+            "A": "Massawa",
+            "B": "Keren",
+            "C": "Asmara",
+            "D": "Assab"
+          },
+          "explanation": "Asmara se kapital Eritre."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Eritreas?",
+          "options": {
+            "A": "Massawa",
+            "B": "Keren",
+            "C": "Asmara",
+            "D": "Assab"
+          },
+          "explanation": "Asmara ist die Hauptstadt Eritreas."
+        },
+        "ar": {
+          "question": "ما عاصمة إريتريا؟",
+          "options": {
+            "A": "مصوع",
+            "B": "كرن",
+            "C": "أسمرة",
+            "D": "عصب"
+          },
+          "explanation": "أسمرة هي عاصمة إريتريا."
+        },
+        "zh-CN": {
+          "question": "厄立特里亚的首都是哪里？",
+          "options": {
+            "A": "马萨瓦",
+            "B": "克伦",
+            "C": "阿斯马拉",
+            "D": "阿萨布"
+          },
+          "explanation": "阿斯马拉是厄立特里亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-008-020",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale administrative de l'Eswatini ?",
+          "options": {
+            "A": "Lobamba",
+            "B": "Manzini",
+            "C": "Nhlangano",
+            "D": "Mbabane"
+          },
+          "explanation": "Mbabane est la capitale administrative de l'Eswatini. Lobamba est le siège du Parlement et la capitale royale et législative."
+        },
+        "en": {
+          "question": "What is the administrative capital of Eswatini?",
+          "options": {
+            "A": "Lobamba",
+            "B": "Manzini",
+            "C": "Nhlangano",
+            "D": "Mbabane"
+          },
+          "explanation": "Mbabane is Eswatini's administrative capital. Lobamba is the seat of Parliament and the royal and legislative capital."
+        },
+        "es": {
+          "question": "¿Cuál es la capital administrativa de Esuatini?",
+          "options": {
+            "A": "Lobamba",
+            "B": "Manzini",
+            "C": "Nhlangano",
+            "D": "Mbabane"
+          },
+          "explanation": "Mbabane es la capital administrativa de Esuatini. Lobamba es la sede del Parlamento y la capital real y legislativa."
+        },
+        "pt": {
+          "question": "Qual é a capital administrativa de Essuatíni?",
+          "options": {
+            "A": "Lobamba",
+            "B": "Manzini",
+            "C": "Nhlangano",
+            "D": "Mbabane"
+          },
+          "explanation": "Mbabane é a capital administrativa de Essuatíni. Lobamba é a sede do Parlamento e a capital real e legislativa."
+        },
+        "ht": {
+          "question": "Ki kapital administratif Eswatini?",
+          "options": {
+            "A": "Lobamba",
+            "B": "Manzini",
+            "C": "Nhlangano",
+            "D": "Mbabane"
+          },
+          "explanation": "Mbabane se kapital administratif Eswatini. Lobamba se kote Palman an ye, epi se kapital wayal ak lejislatif la."
+        },
+        "de": {
+          "question": "Was ist die Verwaltungshauptstadt Eswatinis?",
+          "options": {
+            "A": "Lobamba",
+            "B": "Manzini",
+            "C": "Nhlangano",
+            "D": "Mbabane"
+          },
+          "explanation": "Mbabane ist die Verwaltungshauptstadt Eswatinis. Lobamba ist Sitz des Parlaments sowie die königliche und legislative Hauptstadt."
+        },
+        "ar": {
+          "question": "ما العاصمة الإدارية لإسواتيني؟",
+          "options": {
+            "A": "لوبامبا",
+            "B": "مانزيني",
+            "C": "نهلانغانو",
+            "D": "مباباني"
+          },
+          "explanation": "مباباني هي العاصمة الإدارية لإسواتيني. أما لوبامبا فهي مقر البرلمان والعاصمة الملكية والتشريعية."
+        },
+        "zh-CN": {
+          "question": "斯威士兰的行政首都是哪里？",
+          "options": {
+            "A": "洛班巴",
+            "B": "曼齐尼",
+            "C": "恩赫兰加诺",
+            "D": "姆巴巴内"
+          },
+          "explanation": "姆巴巴内是斯威士兰的行政首都。洛班巴是议会所在地，也是王室和立法首都。"
+        }
+      }
+    }
+  ]
+}

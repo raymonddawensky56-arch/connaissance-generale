@@ -1,0 +1,1737 @@
+{
+  "id": "CAP-009",
+  "categoryId": "capitals",
+  "seriesId": "CAP-009",
+  "title": {
+    "fr": "Afrique, deuxième partie",
+    "en": "Africa, Part Two",
+    "es": "África, segunda parte",
+    "pt": "África, segunda parte",
+    "ht": "Afrik, dezyèm pati",
+    "de": "Afrika, zweiter Teil",
+    "ar": "أفريقيا، الجزء الثاني",
+    "zh-CN": "非洲第二部分"
+  },
+  "questions": [
+    {
+      "id": "CAP-009-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Éthiopie ?",
+          "options": {
+            "A": "Addis-Abeba",
+            "B": "Nairobi",
+            "C": "Kampala",
+            "D": "Khartoum"
+          },
+          "explanation": "Addis-Abeba est la capitale de l'Éthiopie et accueille le siège de l'Union africaine."
+        },
+        "en": {
+          "question": "What is the capital of Ethiopia?",
+          "options": {
+            "A": "Addis Ababa",
+            "B": "Nairobi",
+            "C": "Kampala",
+            "D": "Khartoum"
+          },
+          "explanation": "Addis Ababa is Ethiopia's capital and hosts the headquarters of the African Union."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Etiopía?",
+          "options": {
+            "A": "Adís Abeba",
+            "B": "Nairobi",
+            "C": "Kampala",
+            "D": "Jartum"
+          },
+          "explanation": "Adís Abeba es la capital de Etiopía y alberga la sede de la Unión Africana."
+        },
+        "pt": {
+          "question": "Qual é a capital da Etiópia?",
+          "options": {
+            "A": "Adis Abeba",
+            "B": "Nairóbi",
+            "C": "Campala",
+            "D": "Cartum"
+          },
+          "explanation": "Adis Abeba é a capital da Etiópia e acolhe a sede da União Africana."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Etyopi?",
+          "options": {
+            "A": "Addis-Abeba",
+            "B": "Nairobi",
+            "C": "Kampala",
+            "D": "Khartoum"
+          },
+          "explanation": "Addis-Abeba se kapital Etyopi epi se la katye jeneral Inyon Afriken an ye."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Äthiopiens?",
+          "options": {
+            "A": "Addis Abeba",
+            "B": "Nairobi",
+            "C": "Kampala",
+            "D": "Khartum"
+          },
+          "explanation": "Addis Abeba ist die Hauptstadt Äthiopiens und Sitz der Afrikanischen Union."
+        },
+        "ar": {
+          "question": "ما عاصمة إثيوبيا؟",
+          "options": {
+            "A": "أديس أبابا",
+            "B": "نيروبي",
+            "C": "كمبالا",
+            "D": "الخرطوم"
+          },
+          "explanation": "أديس أبابا هي عاصمة إثيوبيا ومقر الاتحاد الأفريقي."
+        },
+        "zh-CN": {
+          "question": "埃塞俄比亚的首都是哪里？",
+          "options": {
+            "A": "亚的斯亚贝巴",
+            "B": "内罗毕",
+            "C": "坎帕拉",
+            "D": "喀土穆"
+          },
+          "explanation": "亚的斯亚贝巴是埃塞俄比亚的首都，也是非洲联盟总部所在地。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Gabon ?",
+          "options": {
+            "A": "Port-Gentil",
+            "B": "Libreville",
+            "C": "Franceville",
+            "D": "Oyem"
+          },
+          "explanation": "Libreville est la capitale du Gabon, située sur la côte atlantique."
+        },
+        "en": {
+          "question": "What is the capital of Gabon?",
+          "options": {
+            "A": "Port-Gentil",
+            "B": "Libreville",
+            "C": "Franceville",
+            "D": "Oyem"
+          },
+          "explanation": "Libreville is Gabon's capital, located on the Atlantic coast."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Gabón?",
+          "options": {
+            "A": "Port-Gentil",
+            "B": "Libreville",
+            "C": "Franceville",
+            "D": "Oyem"
+          },
+          "explanation": "Libreville es la capital de Gabón y está situada en la costa atlántica."
+        },
+        "pt": {
+          "question": "Qual é a capital do Gabão?",
+          "options": {
+            "A": "Port-Gentil",
+            "B": "Libreville",
+            "C": "Franceville",
+            "D": "Oyem"
+          },
+          "explanation": "Libreville é a capital do Gabão, situada na costa atlântica."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Gabon?",
+          "options": {
+            "A": "Port-Gentil",
+            "B": "Libreville",
+            "C": "Franceville",
+            "D": "Oyem"
+          },
+          "explanation": "Libreville se kapital Gabon, li sitiye sou kòt Oseyan Atlantik la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Gabuns?",
+          "options": {
+            "A": "Port-Gentil",
+            "B": "Libreville",
+            "C": "Franceville",
+            "D": "Oyem"
+          },
+          "explanation": "Libreville ist die Hauptstadt Gabuns und liegt an der Atlantikküste."
+        },
+        "ar": {
+          "question": "ما عاصمة الغابون؟",
+          "options": {
+            "A": "بورت جنتيل",
+            "B": "ليبرفيل",
+            "C": "فرانسفيل",
+            "D": "أويم"
+          },
+          "explanation": "ليبرفيل هي عاصمة الغابون وتقع على ساحل المحيط الأطلسي."
+        },
+        "zh-CN": {
+          "question": "加蓬的首都是哪里？",
+          "options": {
+            "A": "让蒂尔港",
+            "B": "利伯维尔",
+            "C": "弗朗斯维尔",
+            "D": "奥耶姆"
+          },
+          "explanation": "利伯维尔是加蓬的首都，位于大西洋沿岸。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Gambie ?",
+          "options": {
+            "A": "Serekunda",
+            "B": "Brikama",
+            "C": "Banjul",
+            "D": "Farafenni"
+          },
+          "explanation": "Banjul est la capitale de la Gambie, située à l'embouchure du fleuve Gambie."
+        },
+        "en": {
+          "question": "What is the capital of The Gambia?",
+          "options": {
+            "A": "Serekunda",
+            "B": "Brikama",
+            "C": "Banjul",
+            "D": "Farafenni"
+          },
+          "explanation": "Banjul is the capital of The Gambia, located at the mouth of the Gambia River."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Gambia?",
+          "options": {
+            "A": "Serekunda",
+            "B": "Brikama",
+            "C": "Banjul",
+            "D": "Farafenni"
+          },
+          "explanation": "Banjul es la capital de Gambia y se encuentra en la desembocadura del río Gambia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Gâmbia?",
+          "options": {
+            "A": "Serekunda",
+            "B": "Brikama",
+            "C": "Banjul",
+            "D": "Farafenni"
+          },
+          "explanation": "Banjul é a capital da Gâmbia, situada na foz do rio Gâmbia."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Gambi?",
+          "options": {
+            "A": "Serekunda",
+            "B": "Brikama",
+            "C": "Banjul",
+            "D": "Farafenni"
+          },
+          "explanation": "Banjul se kapital Gambi, li toupre kote Rivyè Gambi a debouche."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Gambias?",
+          "options": {
+            "A": "Serekunda",
+            "B": "Brikama",
+            "C": "Banjul",
+            "D": "Farafenni"
+          },
+          "explanation": "Banjul ist die Hauptstadt Gambias und liegt an der Mündung des Gambia-Flusses."
+        },
+        "ar": {
+          "question": "ما عاصمة غامبيا؟",
+          "options": {
+            "A": "سيريكوندا",
+            "B": "بريكاما",
+            "C": "بانجول",
+            "D": "فارافيني"
+          },
+          "explanation": "بانجول هي عاصمة غامبيا وتقع عند مصب نهر غامبيا."
+        },
+        "zh-CN": {
+          "question": "冈比亚的首都是哪里？",
+          "options": {
+            "A": "塞雷昆达",
+            "B": "布里卡马",
+            "C": "班珠尔",
+            "D": "法拉芬尼"
+          },
+          "explanation": "班珠尔是冈比亚的首都，位于冈比亚河入海口附近。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Ghana ?",
+          "options": {
+            "A": "Kumasi",
+            "B": "Tamale",
+            "C": "Sekondi-Takoradi",
+            "D": "Accra"
+          },
+          "explanation": "Accra est la capitale du Ghana et son principal centre politique."
+        },
+        "en": {
+          "question": "What is the capital of Ghana?",
+          "options": {
+            "A": "Kumasi",
+            "B": "Tamale",
+            "C": "Sekondi-Takoradi",
+            "D": "Accra"
+          },
+          "explanation": "Accra is Ghana's capital and its main political center."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Ghana?",
+          "options": {
+            "A": "Kumasi",
+            "B": "Tamale",
+            "C": "Sekondi-Takoradi",
+            "D": "Acra"
+          },
+          "explanation": "Acra es la capital de Ghana y su principal centro político."
+        },
+        "pt": {
+          "question": "Qual é a capital do Gana?",
+          "options": {
+            "A": "Kumasi",
+            "B": "Tamale",
+            "C": "Sekondi-Takoradi",
+            "D": "Acra"
+          },
+          "explanation": "Acra é a capital do Gana e o seu principal centro político."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Gana?",
+          "options": {
+            "A": "Kumasi",
+            "B": "Tamale",
+            "C": "Sekondi-Takoradi",
+            "D": "Accra"
+          },
+          "explanation": "Accra se kapital Gana epi se prensipal sant politik peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Ghanas?",
+          "options": {
+            "A": "Kumasi",
+            "B": "Tamale",
+            "C": "Sekondi-Takoradi",
+            "D": "Accra"
+          },
+          "explanation": "Accra ist die Hauptstadt Ghanas und sein wichtigstes politisches Zentrum."
+        },
+        "ar": {
+          "question": "ما عاصمة غانا؟",
+          "options": {
+            "A": "كوماسي",
+            "B": "تامالي",
+            "C": "سيكوندي تاكورادي",
+            "D": "أكرا"
+          },
+          "explanation": "أكرا هي عاصمة غانا ومركزها السياسي الرئيسي."
+        },
+        "zh-CN": {
+          "question": "加纳的首都是哪里？",
+          "options": {
+            "A": "库马西",
+            "B": "塔马利",
+            "C": "塞康第-塔科拉迪",
+            "D": "阿克拉"
+          },
+          "explanation": "阿克拉是加纳的首都，也是该国主要的政治中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-005",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Guinée ?",
+          "options": {
+            "A": "Conakry",
+            "B": "Kindia",
+            "C": "Labé",
+            "D": "Kankan"
+          },
+          "explanation": "Conakry est la capitale de la Guinée, sur la côte atlantique."
+        },
+        "en": {
+          "question": "What is the capital of Guinea?",
+          "options": {
+            "A": "Conakry",
+            "B": "Kindia",
+            "C": "Labé",
+            "D": "Kankan"
+          },
+          "explanation": "Conakry is Guinea's capital, on the Atlantic coast."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Guinea?",
+          "options": {
+            "A": "Conakri",
+            "B": "Kindia",
+            "C": "Labé",
+            "D": "Kankan"
+          },
+          "explanation": "Conakri es la capital de Guinea y está situada en la costa atlántica."
+        },
+        "pt": {
+          "question": "Qual é a capital da Guiné?",
+          "options": {
+            "A": "Conacri",
+            "B": "Kindia",
+            "C": "Labé",
+            "D": "Kankan"
+          },
+          "explanation": "Conacri é a capital da Guiné, situada na costa atlântica."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Gine?",
+          "options": {
+            "A": "Conakry",
+            "B": "Kindia",
+            "C": "Labé",
+            "D": "Kankan"
+          },
+          "explanation": "Conakry se kapital Gine, sou kòt Oseyan Atlantik la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Guineas?",
+          "options": {
+            "A": "Conakry",
+            "B": "Kindia",
+            "C": "Labé",
+            "D": "Kankan"
+          },
+          "explanation": "Conakry ist die Hauptstadt Guineas an der Atlantikküste."
+        },
+        "ar": {
+          "question": "ما عاصمة غينيا؟",
+          "options": {
+            "A": "كوناكري",
+            "B": "كينديا",
+            "C": "لابيه",
+            "D": "كانكان"
+          },
+          "explanation": "كوناكري هي عاصمة غينيا وتقع على ساحل المحيط الأطلسي."
+        },
+        "zh-CN": {
+          "question": "几内亚的首都是哪里？",
+          "options": {
+            "A": "科纳克里",
+            "B": "金迪亚",
+            "C": "拉贝",
+            "D": "康康"
+          },
+          "explanation": "科纳克里是几内亚的首都，位于大西洋沿岸。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Guinée-Bissau ?",
+          "options": {
+            "A": "Bafatá",
+            "B": "Bissau",
+            "C": "Gabú",
+            "D": "Cacheu"
+          },
+          "explanation": "Bissau est la capitale de la Guinée-Bissau, située près de l'océan Atlantique."
+        },
+        "en": {
+          "question": "What is the capital of Guinea-Bissau?",
+          "options": {
+            "A": "Bafatá",
+            "B": "Bissau",
+            "C": "Gabú",
+            "D": "Cacheu"
+          },
+          "explanation": "Bissau is the capital of Guinea-Bissau, near the Atlantic Ocean."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Guinea-Bisáu?",
+          "options": {
+            "A": "Bafatá",
+            "B": "Bisáu",
+            "C": "Gabú",
+            "D": "Cacheu"
+          },
+          "explanation": "Bisáu es la capital de Guinea-Bisáu, cerca del océano Atlántico."
+        },
+        "pt": {
+          "question": "Qual é a capital da Guiné-Bissau?",
+          "options": {
+            "A": "Bafatá",
+            "B": "Bissau",
+            "C": "Gabú",
+            "D": "Cacheu"
+          },
+          "explanation": "Bissau é a capital da Guiné-Bissau, perto do oceano Atlântico."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Gine-Bisao?",
+          "options": {
+            "A": "Bafatá",
+            "B": "Bissau",
+            "C": "Gabú",
+            "D": "Cacheu"
+          },
+          "explanation": "Bissau se kapital Gine-Bisao, toupre Oseyan Atlantik la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Guinea-Bissaus?",
+          "options": {
+            "A": "Bafatá",
+            "B": "Bissau",
+            "C": "Gabú",
+            "D": "Cacheu"
+          },
+          "explanation": "Bissau ist die Hauptstadt Guinea-Bissaus und liegt nahe dem Atlantik."
+        },
+        "ar": {
+          "question": "ما عاصمة غينيا بيساو؟",
+          "options": {
+            "A": "بافاتá",
+            "B": "بيساو",
+            "C": "غابو",
+            "D": "كاشيو"
+          },
+          "explanation": "بيساو هي عاصمة غينيا بيساو وتقع بالقرب من المحيط الأطلسي."
+        },
+        "zh-CN": {
+          "question": "几内亚比绍的首都是哪里？",
+          "options": {
+            "A": "巴法塔",
+            "B": "比绍",
+            "C": "加布",
+            "D": "卡谢乌"
+          },
+          "explanation": "比绍是几内亚比绍的首都，靠近大西洋。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Kenya ?",
+          "options": {
+            "A": "Mombasa",
+            "B": "Kisumu",
+            "C": "Nairobi",
+            "D": "Nakuru"
+          },
+          "explanation": "Nairobi est la capitale du Kenya et un important centre régional d'affaires."
+        },
+        "en": {
+          "question": "What is the capital of Kenya?",
+          "options": {
+            "A": "Mombasa",
+            "B": "Kisumu",
+            "C": "Nairobi",
+            "D": "Nakuru"
+          },
+          "explanation": "Nairobi is Kenya's capital and an important regional business center."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Kenia?",
+          "options": {
+            "A": "Mombasa",
+            "B": "Kisumu",
+            "C": "Nairobi",
+            "D": "Nakuru"
+          },
+          "explanation": "Nairobi es la capital de Kenia y un importante centro regional de negocios."
+        },
+        "pt": {
+          "question": "Qual é a capital do Quénia?",
+          "options": {
+            "A": "Mombaça",
+            "B": "Kisumu",
+            "C": "Nairóbi",
+            "D": "Nakuru"
+          },
+          "explanation": "Nairóbi é a capital do Quénia e um importante centro regional de negócios."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Kenya?",
+          "options": {
+            "A": "Mombasa",
+            "B": "Kisumu",
+            "C": "Nairobi",
+            "D": "Nakuru"
+          },
+          "explanation": "Nairobi se kapital Kenya epi se yon gwo sant komèsyal nan rejyon an."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Kenias?",
+          "options": {
+            "A": "Mombasa",
+            "B": "Kisumu",
+            "C": "Nairobi",
+            "D": "Nakuru"
+          },
+          "explanation": "Nairobi ist die Hauptstadt Kenias und ein wichtiges regionales Wirtschaftszentrum."
+        },
+        "ar": {
+          "question": "ما عاصمة كينيا؟",
+          "options": {
+            "A": "مومباسا",
+            "B": "كيسومو",
+            "C": "نيروبي",
+            "D": "ناكورو"
+          },
+          "explanation": "نيروبي هي عاصمة كينيا ومركز تجاري مهم في المنطقة."
+        },
+        "zh-CN": {
+          "question": "肯尼亚的首都是哪里？",
+          "options": {
+            "A": "蒙巴萨",
+            "B": "基苏木",
+            "C": "内罗毕",
+            "D": "纳库鲁"
+          },
+          "explanation": "内罗毕是肯尼亚的首都，也是该地区重要的商业中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Lesotho ?",
+          "options": {
+            "A": "Mafeteng",
+            "B": "Leribe",
+            "C": "Mokhotlong",
+            "D": "Maseru"
+          },
+          "explanation": "Maseru est la capitale du Lesotho, un pays entièrement entouré par l'Afrique du Sud."
+        },
+        "en": {
+          "question": "What is the capital of Lesotho?",
+          "options": {
+            "A": "Mafeteng",
+            "B": "Leribe",
+            "C": "Mokhotlong",
+            "D": "Maseru"
+          },
+          "explanation": "Maseru is Lesotho's capital. The country is entirely surrounded by South Africa."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Lesoto?",
+          "options": {
+            "A": "Mafeteng",
+            "B": "Leribe",
+            "C": "Mokhotlong",
+            "D": "Maseru"
+          },
+          "explanation": "Maseru es la capital de Lesoto, un país completamente rodeado por Sudáfrica."
+        },
+        "pt": {
+          "question": "Qual é a capital do Lesoto?",
+          "options": {
+            "A": "Mafeteng",
+            "B": "Leribe",
+            "C": "Mokhotlong",
+            "D": "Maseru"
+          },
+          "explanation": "Maseru é a capital do Lesoto, um país totalmente rodeado pela África do Sul."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Lesoto?",
+          "options": {
+            "A": "Mafeteng",
+            "B": "Leribe",
+            "C": "Mokhotlong",
+            "D": "Maseru"
+          },
+          "explanation": "Maseru se kapital Lesoto, yon peyi ki antoure nèt ak Lafrik di Sid."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Lesothos?",
+          "options": {
+            "A": "Mafeteng",
+            "B": "Leribe",
+            "C": "Mokhotlong",
+            "D": "Maseru"
+          },
+          "explanation": "Maseru ist die Hauptstadt Lesothos, das vollständig von Südafrika umgeben ist."
+        },
+        "ar": {
+          "question": "ما عاصمة ليسوتو؟",
+          "options": {
+            "A": "مافيتينغ",
+            "B": "ليريب",
+            "C": "موخوتلونغ",
+            "D": "ماسيرو"
+          },
+          "explanation": "ماسيرو هي عاصمة ليسوتو، وهي دولة تحيط بها جنوب أفريقيا بالكامل."
+        },
+        "zh-CN": {
+          "question": "莱索托的首都是哪里？",
+          "options": {
+            "A": "马费滕",
+            "B": "莱里贝",
+            "C": "莫霍特隆",
+            "D": "马塞卢"
+          },
+          "explanation": "马塞卢是莱索托的首都，莱索托完全被南非包围。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Liberia ?",
+          "options": {
+            "A": "Monrovia",
+            "B": "Gbarnga",
+            "C": "Buchanan",
+            "D": "Ganta"
+          },
+          "explanation": "Monrovia est la capitale du Liberia, sur la côte de l'océan Atlantique."
+        },
+        "en": {
+          "question": "What is the capital of Liberia?",
+          "options": {
+            "A": "Monrovia",
+            "B": "Gbarnga",
+            "C": "Buchanan",
+            "D": "Ganta"
+          },
+          "explanation": "Monrovia is Liberia's capital, on the Atlantic coast."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Liberia?",
+          "options": {
+            "A": "Monrovia",
+            "B": "Gbarnga",
+            "C": "Buchanan",
+            "D": "Ganta"
+          },
+          "explanation": "Monrovia es la capital de Liberia y está situada en la costa atlántica."
+        },
+        "pt": {
+          "question": "Qual é a capital da Libéria?",
+          "options": {
+            "A": "Monróvia",
+            "B": "Gbarnga",
+            "C": "Buchanan",
+            "D": "Ganta"
+          },
+          "explanation": "Monróvia é a capital da Libéria, situada na costa atlântica."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Liberya?",
+          "options": {
+            "A": "Monrovia",
+            "B": "Gbarnga",
+            "C": "Buchanan",
+            "D": "Ganta"
+          },
+          "explanation": "Monrovia se kapital Liberya, sou kòt Oseyan Atlantik la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Liberias?",
+          "options": {
+            "A": "Monrovia",
+            "B": "Gbarnga",
+            "C": "Buchanan",
+            "D": "Ganta"
+          },
+          "explanation": "Monrovia ist die Hauptstadt Liberias an der Atlantikküste."
+        },
+        "ar": {
+          "question": "ما عاصمة ليبيريا؟",
+          "options": {
+            "A": "مونروفيا",
+            "B": "غبارنغا",
+            "C": "بوكانان",
+            "D": "غانتا"
+          },
+          "explanation": "مونروفيا هي عاصمة ليبيريا وتقع على ساحل المحيط الأطلسي."
+        },
+        "zh-CN": {
+          "question": "利比里亚的首都是哪里？",
+          "options": {
+            "A": "蒙罗维亚",
+            "B": "格巴尔恩加",
+            "C": "布坎南",
+            "D": "甘塔"
+          },
+          "explanation": "蒙罗维亚是利比里亚的首都，位于大西洋沿岸。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Libye ?",
+          "options": {
+            "A": "Benghazi",
+            "B": "Tripoli",
+            "C": "Misrata",
+            "D": "Sabha"
+          },
+          "explanation": "Tripoli est la capitale de la Libye, située au nord-ouest du pays."
+        },
+        "en": {
+          "question": "What is the capital of Libya?",
+          "options": {
+            "A": "Benghazi",
+            "B": "Tripoli",
+            "C": "Misrata",
+            "D": "Sabha"
+          },
+          "explanation": "Tripoli is Libya's capital, located in the northwest of the country."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Libia?",
+          "options": {
+            "A": "Bengasi",
+            "B": "Trípoli",
+            "C": "Misrata",
+            "D": "Sabha"
+          },
+          "explanation": "Trípoli es la capital de Libia y se encuentra en el noroeste del país."
+        },
+        "pt": {
+          "question": "Qual é a capital da Líbia?",
+          "options": {
+            "A": "Bengasi",
+            "B": "Trípoli",
+            "C": "Misrata",
+            "D": "Sabha"
+          },
+          "explanation": "Trípoli é a capital da Líbia, situada no noroeste do país."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Libi?",
+          "options": {
+            "A": "Benghazi",
+            "B": "Tripoli",
+            "C": "Misrata",
+            "D": "Sabha"
+          },
+          "explanation": "Tripoli se kapital Libi, nan nòdwès peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Libyens?",
+          "options": {
+            "A": "Bengasi",
+            "B": "Tripolis",
+            "C": "Misrata",
+            "D": "Sabha"
+          },
+          "explanation": "Tripolis ist die Hauptstadt Libyens und liegt im Nordwesten des Landes."
+        },
+        "ar": {
+          "question": "ما عاصمة ليبيا؟",
+          "options": {
+            "A": "بنغازي",
+            "B": "طرابلس",
+            "C": "مصراتة",
+            "D": "سبها"
+          },
+          "explanation": "طرابلس هي عاصمة ليبيا وتقع في شمال غرب البلاد."
+        },
+        "zh-CN": {
+          "question": "利比亚的首都是哪里？",
+          "options": {
+            "A": "班加西",
+            "B": "的黎波里",
+            "C": "米苏拉塔",
+            "D": "塞卜哈"
+          },
+          "explanation": "的黎波里是利比亚的首都，位于该国西北部。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-011",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Madagascar ?",
+          "options": {
+            "A": "Toamasina",
+            "B": "Mahajanga",
+            "C": "Antananarivo",
+            "D": "Toliara"
+          },
+          "explanation": "Antananarivo est la capitale de Madagascar, située dans les hautes terres centrales."
+        },
+        "en": {
+          "question": "What is the capital of Madagascar?",
+          "options": {
+            "A": "Toamasina",
+            "B": "Mahajanga",
+            "C": "Antananarivo",
+            "D": "Toliara"
+          },
+          "explanation": "Antananarivo is Madagascar's capital, located in the central highlands."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Madagascar?",
+          "options": {
+            "A": "Toamasina",
+            "B": "Mahajanga",
+            "C": "Antananarivo",
+            "D": "Toliara"
+          },
+          "explanation": "Antananarivo es la capital de Madagascar y está situada en las tierras altas centrales."
+        },
+        "pt": {
+          "question": "Qual é a capital de Madagáscar?",
+          "options": {
+            "A": "Toamasina",
+            "B": "Mahajanga",
+            "C": "Antananarivo",
+            "D": "Toliara"
+          },
+          "explanation": "Antananarivo é a capital de Madagáscar, situada nas terras altas centrais."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Madagaska?",
+          "options": {
+            "A": "Toamasina",
+            "B": "Mahajanga",
+            "C": "Antananarivo",
+            "D": "Toliara"
+          },
+          "explanation": "Antananarivo se kapital Madagaska, nan zòn mòn ki nan sant zile a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Madagaskars?",
+          "options": {
+            "A": "Toamasina",
+            "B": "Mahajanga",
+            "C": "Antananarivo",
+            "D": "Toliara"
+          },
+          "explanation": "Antananarivo ist die Hauptstadt Madagaskars und liegt im zentralen Hochland."
+        },
+        "ar": {
+          "question": "ما عاصمة مدغشقر؟",
+          "options": {
+            "A": "تواماسينا",
+            "B": "ماهاجانغا",
+            "C": "أنتاناناريفو",
+            "D": "توليارا"
+          },
+          "explanation": "أنتاناناريفو هي عاصمة مدغشقر وتقع في المرتفعات الوسطى."
+        },
+        "zh-CN": {
+          "question": "马达加斯加的首都是哪里？",
+          "options": {
+            "A": "图阿马西纳",
+            "B": "马哈赞加",
+            "C": "塔那那利佛",
+            "D": "图利亚拉"
+          },
+          "explanation": "塔那那利佛是马达加斯加的首都，位于中部高地。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-012",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Malawi ?",
+          "options": {
+            "A": "Blantyre",
+            "B": "Mzuzu",
+            "C": "Zomba",
+            "D": "Lilongwe"
+          },
+          "explanation": "Lilongwe est la capitale du Malawi depuis 1975."
+        },
+        "en": {
+          "question": "What is the capital of Malawi?",
+          "options": {
+            "A": "Blantyre",
+            "B": "Mzuzu",
+            "C": "Zomba",
+            "D": "Lilongwe"
+          },
+          "explanation": "Lilongwe has been Malawi's capital since 1975."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Malaui?",
+          "options": {
+            "A": "Blantyre",
+            "B": "Mzuzu",
+            "C": "Zomba",
+            "D": "Lilongüe"
+          },
+          "explanation": "Lilongüe es la capital de Malaui desde 1975."
+        },
+        "pt": {
+          "question": "Qual é a capital do Malawi?",
+          "options": {
+            "A": "Blantyre",
+            "B": "Mzuzu",
+            "C": "Zomba",
+            "D": "Lilongwe"
+          },
+          "explanation": "Lilongwe é a capital do Malawi desde 1975."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Malawi?",
+          "options": {
+            "A": "Blantyre",
+            "B": "Mzuzu",
+            "C": "Zomba",
+            "D": "Lilongwe"
+          },
+          "explanation": "Lilongwe se kapital Malawi depi lane 1975."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Malawis?",
+          "options": {
+            "A": "Blantyre",
+            "B": "Mzuzu",
+            "C": "Zomba",
+            "D": "Lilongwe"
+          },
+          "explanation": "Lilongwe ist seit 1975 die Hauptstadt Malawis."
+        },
+        "ar": {
+          "question": "ما عاصمة ملاوي؟",
+          "options": {
+            "A": "بلانتير",
+            "B": "مزوزو",
+            "C": "زومبا",
+            "D": "ليلونغوي"
+          },
+          "explanation": "ليلونغوي هي عاصمة ملاوي منذ عام 1975."
+        },
+        "zh-CN": {
+          "question": "马拉维的首都是哪里？",
+          "options": {
+            "A": "布兰太尔",
+            "B": "姆祖祖",
+            "C": "松巴",
+            "D": "利隆圭"
+          },
+          "explanation": "利隆圭自1975年以来一直是马拉维的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-013",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Mali ?",
+          "options": {
+            "A": "Bamako",
+            "B": "Sikasso",
+            "C": "Mopti",
+            "D": "Ségou"
+          },
+          "explanation": "Bamako est la capitale du Mali, sur les rives du fleuve Niger."
+        },
+        "en": {
+          "question": "What is the capital of Mali?",
+          "options": {
+            "A": "Bamako",
+            "B": "Sikasso",
+            "C": "Mopti",
+            "D": "Ségou"
+          },
+          "explanation": "Bamako is Mali's capital, on the banks of the Niger River."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Malí?",
+          "options": {
+            "A": "Bamako",
+            "B": "Sikasso",
+            "C": "Mopti",
+            "D": "Segú"
+          },
+          "explanation": "Bamako es la capital de Malí y está situada a orillas del río Níger."
+        },
+        "pt": {
+          "question": "Qual é a capital do Mali?",
+          "options": {
+            "A": "Bamako",
+            "B": "Sikasso",
+            "C": "Mopti",
+            "D": "Segou"
+          },
+          "explanation": "Bamako é a capital do Mali, situada às margens do rio Níger."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Mali?",
+          "options": {
+            "A": "Bamako",
+            "B": "Sikasso",
+            "C": "Mopti",
+            "D": "Ségou"
+          },
+          "explanation": "Bamako se kapital Mali, sou bò Rivyè Nijè a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Malis?",
+          "options": {
+            "A": "Bamako",
+            "B": "Sikasso",
+            "C": "Mopti",
+            "D": "Ségou"
+          },
+          "explanation": "Bamako ist die Hauptstadt Malis und liegt am Niger."
+        },
+        "ar": {
+          "question": "ما عاصمة مالي؟",
+          "options": {
+            "A": "باماكو",
+            "B": "سيكاسو",
+            "C": "موبتي",
+            "D": "سيغو"
+          },
+          "explanation": "باماكو هي عاصمة مالي وتقع على ضفاف نهر النيجر."
+        },
+        "zh-CN": {
+          "question": "马里的首都是哪里？",
+          "options": {
+            "A": "巴马科",
+            "B": "锡卡索",
+            "C": "莫普提",
+            "D": "塞古"
+          },
+          "explanation": "巴马科是马里的首都，位于尼日尔河畔。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-014",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Mauritanie ?",
+          "options": {
+            "A": "Nouadhibou",
+            "B": "Nouakchott",
+            "C": "Atar",
+            "D": "Rosso"
+          },
+          "explanation": "Nouakchott est la capitale de la Mauritanie, sur la côte atlantique."
+        },
+        "en": {
+          "question": "What is the capital of Mauritania?",
+          "options": {
+            "A": "Nouadhibou",
+            "B": "Nouakchott",
+            "C": "Atar",
+            "D": "Rosso"
+          },
+          "explanation": "Nouakchott is Mauritania's capital, on the Atlantic coast."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Mauritania?",
+          "options": {
+            "A": "Nuadibú",
+            "B": "Nuakchot",
+            "C": "Atar",
+            "D": "Rosso"
+          },
+          "explanation": "Nuakchot es la capital de Mauritania y está situada en la costa atlántica."
+        },
+        "pt": {
+          "question": "Qual é a capital da Mauritânia?",
+          "options": {
+            "A": "Nouadhibou",
+            "B": "Nouakchott",
+            "C": "Atar",
+            "D": "Rosso"
+          },
+          "explanation": "Nouakchott é a capital da Mauritânia, situada na costa atlântica."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Moritani?",
+          "options": {
+            "A": "Nouadhibou",
+            "B": "Nouakchott",
+            "C": "Atar",
+            "D": "Rosso"
+          },
+          "explanation": "Nouakchott se kapital Moritani, sou kòt Oseyan Atlantik la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Mauretaniens?",
+          "options": {
+            "A": "Nouadhibou",
+            "B": "Nouakchott",
+            "C": "Atar",
+            "D": "Rosso"
+          },
+          "explanation": "Nouakchott ist die Hauptstadt Mauretaniens an der Atlantikküste."
+        },
+        "ar": {
+          "question": "ما عاصمة موريتانيا؟",
+          "options": {
+            "A": "نواذيبو",
+            "B": "نواكشوط",
+            "C": "أطار",
+            "D": "روصو"
+          },
+          "explanation": "نواكشوط هي عاصمة موريتانيا وتقع على ساحل المحيط الأطلسي."
+        },
+        "zh-CN": {
+          "question": "毛里塔尼亚的首都是哪里？",
+          "options": {
+            "A": "努瓦迪布",
+            "B": "努瓦克肖特",
+            "C": "阿塔尔",
+            "D": "罗索"
+          },
+          "explanation": "努瓦克肖特是毛里塔尼亚的首都，位于大西洋沿岸。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-015",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'île Maurice ?",
+          "options": {
+            "A": "Curepipe",
+            "B": "Vacoas",
+            "C": "Port-Louis",
+            "D": "Mahébourg"
+          },
+          "explanation": "Port-Louis est la capitale de la République de Maurice, située sur la côte nord-ouest de l'île principale."
+        },
+        "en": {
+          "question": "What is the capital of Mauritius?",
+          "options": {
+            "A": "Curepipe",
+            "B": "Vacoas",
+            "C": "Port Louis",
+            "D": "Mahébourg"
+          },
+          "explanation": "Port Louis is the capital of Mauritius, on the northwest coast of the main island."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Mauricio?",
+          "options": {
+            "A": "Curepipe",
+            "B": "Vacoas",
+            "C": "Port Louis",
+            "D": "Mahébourg"
+          },
+          "explanation": "Port Louis es la capital de Mauricio y está situada en la costa noroeste de la isla principal."
+        },
+        "pt": {
+          "question": "Qual é a capital das Maurícias?",
+          "options": {
+            "A": "Curepipe",
+            "B": "Vacoas",
+            "C": "Port Louis",
+            "D": "Mahébourg"
+          },
+          "explanation": "Port Louis é a capital das Maurícias, na costa noroeste da ilha principal."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Moris?",
+          "options": {
+            "A": "Curepipe",
+            "B": "Vacoas",
+            "C": "Port-Louis",
+            "D": "Mahébourg"
+          },
+          "explanation": "Port-Louis se kapital Moris, sou bò nòdwès zile prensipal la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Mauritius?",
+          "options": {
+            "A": "Curepipe",
+            "B": "Vacoas",
+            "C": "Port Louis",
+            "D": "Mahébourg"
+          },
+          "explanation": "Port Louis ist die Hauptstadt von Mauritius und liegt an der Nordwestküste der Hauptinsel."
+        },
+        "ar": {
+          "question": "ما عاصمة موريشيوس؟",
+          "options": {
+            "A": "كوريبيب",
+            "B": "فاكواس",
+            "C": "بورت لويس",
+            "D": "ماهéبورغ"
+          },
+          "explanation": "بورت لويس هي عاصمة موريشيوس وتقع على الساحل الشمالي الغربي للجزيرة الرئيسية."
+        },
+        "zh-CN": {
+          "question": "毛里求斯的首都是哪里？",
+          "options": {
+            "A": "居尔皮普",
+            "B": "瓦科阿",
+            "C": "路易港",
+            "D": "马埃堡"
+          },
+          "explanation": "路易港是毛里求斯的首都，位于主岛西北海岸。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-016",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Maroc ?",
+          "options": {
+            "A": "Casablanca",
+            "B": "Marrakech",
+            "C": "Fès",
+            "D": "Rabat"
+          },
+          "explanation": "Rabat est la capitale politique et administrative du Maroc. Casablanca est sa plus grande ville."
+        },
+        "en": {
+          "question": "What is the capital of Morocco?",
+          "options": {
+            "A": "Casablanca",
+            "B": "Marrakech",
+            "C": "Fez",
+            "D": "Rabat"
+          },
+          "explanation": "Rabat is Morocco's political and administrative capital. Casablanca is its largest city."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Marruecos?",
+          "options": {
+            "A": "Casablanca",
+            "B": "Marrakech",
+            "C": "Fez",
+            "D": "Rabat"
+          },
+          "explanation": "Rabat es la capital política y administrativa de Marruecos. Casablanca es su ciudad más grande."
+        },
+        "pt": {
+          "question": "Qual é a capital de Marrocos?",
+          "options": {
+            "A": "Casablanca",
+            "B": "Marraquexe",
+            "C": "Fez",
+            "D": "Rabat"
+          },
+          "explanation": "Rabat é a capital política e administrativa de Marrocos. Casablanca é a sua maior cidade."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Mawòk?",
+          "options": {
+            "A": "Casablanca",
+            "B": "Marrakech",
+            "C": "Fès",
+            "D": "Rabat"
+          },
+          "explanation": "Rabat se kapital politik ak administratif Mawòk. Casablanca se pi gwo vil peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Marokkos?",
+          "options": {
+            "A": "Casablanca",
+            "B": "Marrakesch",
+            "C": "Fès",
+            "D": "Rabat"
+          },
+          "explanation": "Rabat ist die politische und administrative Hauptstadt Marokkos. Casablanca ist die größte Stadt."
+        },
+        "ar": {
+          "question": "ما عاصمة المغرب؟",
+          "options": {
+            "A": "الدار البيضاء",
+            "B": "مراكش",
+            "C": "فاس",
+            "D": "الرباط"
+          },
+          "explanation": "الرباط هي العاصمة السياسية والإدارية للمغرب، أما الدار البيضاء فهي أكبر مدنه."
+        },
+        "zh-CN": {
+          "question": "摩洛哥的首都是哪里？",
+          "options": {
+            "A": "卡萨布兰卡",
+            "B": "马拉喀什",
+            "C": "非斯",
+            "D": "拉巴特"
+          },
+          "explanation": "拉巴特是摩洛哥的政治和行政首都，卡萨布兰卡是该国最大的城市。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-017",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Mozambique ?",
+          "options": {
+            "A": "Maputo",
+            "B": "Beira",
+            "C": "Nampula",
+            "D": "Chimoio"
+          },
+          "explanation": "Maputo est la capitale du Mozambique, située dans le sud du pays."
+        },
+        "en": {
+          "question": "What is the capital of Mozambique?",
+          "options": {
+            "A": "Maputo",
+            "B": "Beira",
+            "C": "Nampula",
+            "D": "Chimoio"
+          },
+          "explanation": "Maputo is Mozambique's capital, located in the south of the country."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Mozambique?",
+          "options": {
+            "A": "Maputo",
+            "B": "Beira",
+            "C": "Nampula",
+            "D": "Chimoio"
+          },
+          "explanation": "Maputo es la capital de Mozambique y está situada en el sur del país."
+        },
+        "pt": {
+          "question": "Qual é a capital de Moçambique?",
+          "options": {
+            "A": "Maputo",
+            "B": "Beira",
+            "C": "Nampula",
+            "D": "Chimoio"
+          },
+          "explanation": "Maputo é a capital de Moçambique, situada no sul do país."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Mozanbik?",
+          "options": {
+            "A": "Maputo",
+            "B": "Beira",
+            "C": "Nampula",
+            "D": "Chimoio"
+          },
+          "explanation": "Maputo se kapital Mozanbik, nan sid peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Mosambiks?",
+          "options": {
+            "A": "Maputo",
+            "B": "Beira",
+            "C": "Nampula",
+            "D": "Chimoio"
+          },
+          "explanation": "Maputo ist die Hauptstadt Mosambiks und liegt im Süden des Landes."
+        },
+        "ar": {
+          "question": "ما عاصمة موزمبيق؟",
+          "options": {
+            "A": "مابوتو",
+            "B": "بيرا",
+            "C": "نامبولا",
+            "D": "شيمويو"
+          },
+          "explanation": "مابوتو هي عاصمة موزمبيق وتقع في جنوب البلاد."
+        },
+        "zh-CN": {
+          "question": "莫桑比克的首都是哪里？",
+          "options": {
+            "A": "马普托",
+            "B": "贝拉",
+            "C": "楠普拉",
+            "D": "希莫尤"
+          },
+          "explanation": "马普托是莫桑比克的首都，位于该国南部。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-018",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Namibie ?",
+          "options": {
+            "A": "Swakopmund",
+            "B": "Windhoek",
+            "C": "Walvis Bay",
+            "D": "Oshakati"
+          },
+          "explanation": "Windhoek est la capitale de la Namibie, située dans le centre du pays."
+        },
+        "en": {
+          "question": "What is the capital of Namibia?",
+          "options": {
+            "A": "Swakopmund",
+            "B": "Windhoek",
+            "C": "Walvis Bay",
+            "D": "Oshakati"
+          },
+          "explanation": "Windhoek is Namibia's capital, located in the center of the country."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Namibia?",
+          "options": {
+            "A": "Swakopmund",
+            "B": "Windhoek",
+            "C": "Walvis Bay",
+            "D": "Oshakati"
+          },
+          "explanation": "Windhoek es la capital de Namibia y está situada en el centro del país."
+        },
+        "pt": {
+          "question": "Qual é a capital da Namíbia?",
+          "options": {
+            "A": "Swakopmund",
+            "B": "Windhoek",
+            "C": "Walvis Bay",
+            "D": "Oshakati"
+          },
+          "explanation": "Windhoek é a capital da Namíbia, situada no centro do país."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Namibi?",
+          "options": {
+            "A": "Swakopmund",
+            "B": "Windhoek",
+            "C": "Walvis Bay",
+            "D": "Oshakati"
+          },
+          "explanation": "Windhoek se kapital Namibi, nan mitan peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Namibias?",
+          "options": {
+            "A": "Swakopmund",
+            "B": "Windhoek",
+            "C": "Walvis Bay",
+            "D": "Oshakati"
+          },
+          "explanation": "Windhoek ist die Hauptstadt Namibias und liegt im Landesinneren."
+        },
+        "ar": {
+          "question": "ما عاصمة ناميبيا؟",
+          "options": {
+            "A": "سواكوبموند",
+            "B": "ويندهوك",
+            "C": "خليج والفيس",
+            "D": "أوشاكاتي"
+          },
+          "explanation": "ويندهوك هي عاصمة ناميبيا وتقع في وسط البلاد."
+        },
+        "zh-CN": {
+          "question": "纳米比亚的首都是哪里？",
+          "options": {
+            "A": "斯瓦科普蒙德",
+            "B": "温得和克",
+            "C": "鲸湾港",
+            "D": "奥沙卡蒂"
+          },
+          "explanation": "温得和克是纳米比亚的首都，位于该国中部。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-019",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Niger ?",
+          "options": {
+            "A": "Zinder",
+            "B": "Maradi",
+            "C": "Niamey",
+            "D": "Agadez"
+          },
+          "explanation": "Niamey est la capitale du Niger, située sur la rive du fleuve Niger."
+        },
+        "en": {
+          "question": "What is the capital of Niger?",
+          "options": {
+            "A": "Zinder",
+            "B": "Maradi",
+            "C": "Niamey",
+            "D": "Agadez"
+          },
+          "explanation": "Niamey is Niger's capital, located on the banks of the Niger River."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Níger?",
+          "options": {
+            "A": "Zinder",
+            "B": "Maradi",
+            "C": "Niamey",
+            "D": "Agadez"
+          },
+          "explanation": "Niamey es la capital de Níger y está situada a orillas del río Níger."
+        },
+        "pt": {
+          "question": "Qual é a capital do Níger?",
+          "options": {
+            "A": "Zinder",
+            "B": "Maradi",
+            "C": "Niamey",
+            "D": "Agadez"
+          },
+          "explanation": "Niamey é a capital do Níger, situada às margens do rio Níger."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Nijè?",
+          "options": {
+            "A": "Zinder",
+            "B": "Maradi",
+            "C": "Niamey",
+            "D": "Agadez"
+          },
+          "explanation": "Niamey se kapital Nijè, sou bò Rivyè Nijè a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Nigers?",
+          "options": {
+            "A": "Zinder",
+            "B": "Maradi",
+            "C": "Niamey",
+            "D": "Agadez"
+          },
+          "explanation": "Niamey ist die Hauptstadt Nigers und liegt am Niger-Fluss."
+        },
+        "ar": {
+          "question": "ما عاصمة النيجر؟",
+          "options": {
+            "A": "زيندر",
+            "B": "مارادي",
+            "C": "نيامي",
+            "D": "أغاديز"
+          },
+          "explanation": "نيامي هي عاصمة النيجر وتقع على ضفاف نهر النيجر."
+        },
+        "zh-CN": {
+          "question": "尼日尔的首都是哪里？",
+          "options": {
+            "A": "津德尔",
+            "B": "马拉迪",
+            "C": "尼亚美",
+            "D": "阿加德兹"
+          },
+          "explanation": "尼亚美是尼日尔的首都，位于尼日尔河畔。"
+        }
+      }
+    },
+    {
+      "id": "CAP-009-020",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Nigeria ?",
+          "options": {
+            "A": "Lagos",
+            "B": "Kano",
+            "C": "Ibadan",
+            "D": "Abuja"
+          },
+          "explanation": "Abuja est la capitale du Nigeria depuis 1991. Lagos reste sa plus grande ville."
+        },
+        "en": {
+          "question": "What is the capital of Nigeria?",
+          "options": {
+            "A": "Lagos",
+            "B": "Kano",
+            "C": "Ibadan",
+            "D": "Abuja"
+          },
+          "explanation": "Abuja has been Nigeria's capital since 1991. Lagos remains its largest city."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Nigeria?",
+          "options": {
+            "A": "Lagos",
+            "B": "Kano",
+            "C": "Ibadan",
+            "D": "Abuya"
+          },
+          "explanation": "Abuya es la capital de Nigeria desde 1991. Lagos sigue siendo su ciudad más grande."
+        },
+        "pt": {
+          "question": "Qual é a capital da Nigéria?",
+          "options": {
+            "A": "Lagos",
+            "B": "Kano",
+            "C": "Ibadan",
+            "D": "Abuja"
+          },
+          "explanation": "Abuja é a capital da Nigéria desde 1991. Lagos continua a ser a sua maior cidade."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Nijerya?",
+          "options": {
+            "A": "Lagos",
+            "B": "Kano",
+            "C": "Ibadan",
+            "D": "Abuja"
+          },
+          "explanation": "Abuja se kapital Nijerya depi 1991. Lagos rete pi gwo vil peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Nigerias?",
+          "options": {
+            "A": "Lagos",
+            "B": "Kano",
+            "C": "Ibadan",
+            "D": "Abuja"
+          },
+          "explanation": "Abuja ist seit 1991 die Hauptstadt Nigerias. Lagos ist weiterhin die größte Stadt."
+        },
+        "ar": {
+          "question": "ما عاصمة نيجيريا؟",
+          "options": {
+            "A": "لاغوس",
+            "B": "كانو",
+            "C": "إبادان",
+            "D": "أبوجا"
+          },
+          "explanation": "أبوجا هي عاصمة نيجيريا منذ عام 1991، بينما لا تزال لاغوس أكبر مدن البلاد."
+        },
+        "zh-CN": {
+          "question": "尼日利亚的首都是哪里？",
+          "options": {
+            "A": "拉各斯",
+            "B": "卡诺",
+            "C": "伊巴丹",
+            "D": "阿布贾"
+          },
+          "explanation": "阿布贾自1991年起成为尼日利亚首都，拉各斯仍是该国最大城市。"
+        }
+      }
+    }
+  ]
+}

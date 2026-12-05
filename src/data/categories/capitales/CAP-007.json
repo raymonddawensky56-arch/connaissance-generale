@@ -1,0 +1,1727 @@
+{
+  "seriesId": "CAP-007",
+  "categoryId": "capitals",
+  "title": "Asie et Océanie",
+  "questions": [
+    {
+      "id": "CAP-007-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Chypre ?",
+          "options": {
+            "A": "Nicosie",
+            "B": "Limassol",
+            "C": "Larnaca",
+            "D": "Paphos"
+          },
+          "explanation": "Nicosie est la capitale de Chypre."
+        },
+        "en": {
+          "question": "What is the capital of Cyprus?",
+          "options": {
+            "A": "Nicosia",
+            "B": "Limassol",
+            "C": "Larnaca",
+            "D": "Paphos"
+          },
+          "explanation": "Nicosia is the capital of Cyprus."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Chipre?",
+          "options": {
+            "A": "Nicosia",
+            "B": "Limassol",
+            "C": "Lárnaca",
+            "D": "Pafos"
+          },
+          "explanation": "Nicosia es la capital de Chipre."
+        },
+        "pt": {
+          "question": "Qual é a capital de Chipre?",
+          "options": {
+            "A": "Nicósia",
+            "B": "Limassol",
+            "C": "Larnaca",
+            "D": "Pafos"
+          },
+          "explanation": "Nicósia é a capital de Chipre."
+        },
+        "ht": {
+          "question": "Ki kapital Chip?",
+          "options": {
+            "A": "Nikosia",
+            "B": "Limassol",
+            "C": "Larnaca",
+            "D": "Pafos"
+          },
+          "explanation": "Nikosia se kapital Chip."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Zyperns?",
+          "options": {
+            "A": "Nikosia",
+            "B": "Limassol",
+            "C": "Larnaka",
+            "D": "Paphos"
+          },
+          "explanation": "Nikosia ist die Hauptstadt Zyperns."
+        },
+        "ar": {
+          "question": "ما عاصمة قبرص؟",
+          "options": {
+            "A": "نيقوسيا",
+            "B": "ليماسول",
+            "C": "لارنكا",
+            "D": "بافوس"
+          },
+          "explanation": "نيقوسيا هي عاصمة قبرص."
+        },
+        "zh-CN": {
+          "question": "塞浦路斯的首都是哪里？",
+          "options": {
+            "A": "尼科西亚",
+            "B": "利马索尔",
+            "C": "拉纳卡",
+            "D": "帕福斯"
+          },
+          "explanation": "尼科西亚是塞浦路斯的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Géorgie ?",
+          "options": {
+            "A": "Batoumi",
+            "B": "Tbilissi",
+            "C": "Koutaïssi",
+            "D": "Gori"
+          },
+          "explanation": "Tbilissi est la capitale de la Géorgie."
+        },
+        "en": {
+          "question": "What is the capital of Georgia?",
+          "options": {
+            "A": "Batumi",
+            "B": "Tbilisi",
+            "C": "Kutaisi",
+            "D": "Gori"
+          },
+          "explanation": "Tbilisi is the capital of Georgia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Georgia?",
+          "options": {
+            "A": "Batumi",
+            "B": "Tiflis",
+            "C": "Kutaisi",
+            "D": "Gori"
+          },
+          "explanation": "Tiflis es la capital de Georgia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Geórgia?",
+          "options": {
+            "A": "Batumi",
+            "B": "Tbilisi",
+            "C": "Kutaisi",
+            "D": "Gori"
+          },
+          "explanation": "Tbilisi é a capital da Geórgia."
+        },
+        "ht": {
+          "question": "Ki kapital Jòji?",
+          "options": {
+            "A": "Batumi",
+            "B": "Tbilisi",
+            "C": "Kutaisi",
+            "D": "Gori"
+          },
+          "explanation": "Tbilisi se kapital Jòji."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Georgiens?",
+          "options": {
+            "A": "Batumi",
+            "B": "Tiflis",
+            "C": "Kutaissi",
+            "D": "Gori"
+          },
+          "explanation": "Tiflis ist die Hauptstadt Georgiens."
+        },
+        "ar": {
+          "question": "ما عاصمة جورجيا؟",
+          "options": {
+            "A": "باتومي",
+            "B": "تبليسي",
+            "C": "كوتايسي",
+            "D": "غوري"
+          },
+          "explanation": "تبليسي هي عاصمة جورجيا."
+        },
+        "zh-CN": {
+          "question": "格鲁吉亚的首都是哪里？",
+          "options": {
+            "A": "巴统",
+            "B": "第比利斯",
+            "C": "库塔伊西",
+            "D": "哥里"
+          },
+          "explanation": "第比利斯是格鲁吉亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Turquie ?",
+          "options": {
+            "A": "Istanbul",
+            "B": "Izmir",
+            "C": "Ankara",
+            "D": "Antalya"
+          },
+          "explanation": "Ankara est la capitale de la Turquie, et non Istanbul."
+        },
+        "en": {
+          "question": "What is the capital of Turkey?",
+          "options": {
+            "A": "Istanbul",
+            "B": "Izmir",
+            "C": "Ankara",
+            "D": "Antalya"
+          },
+          "explanation": "Ankara is the capital of Turkey, not Istanbul."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Turquía?",
+          "options": {
+            "A": "Estambul",
+            "B": "Esmirna",
+            "C": "Ankara",
+            "D": "Antalya"
+          },
+          "explanation": "Ankara es la capital de Turquía, no Estambul."
+        },
+        "pt": {
+          "question": "Qual é a capital da Turquia?",
+          "options": {
+            "A": "Istambul",
+            "B": "Izmir",
+            "C": "Ancara",
+            "D": "Antália"
+          },
+          "explanation": "Ancara é a capital da Turquia, não Istambul."
+        },
+        "ht": {
+          "question": "Ki kapital Latiki?",
+          "options": {
+            "A": "Istanbul",
+            "B": "Izmir",
+            "C": "Ankara",
+            "D": "Antalya"
+          },
+          "explanation": "Ankara se kapital Latiki, se pa Istanbul."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Türkei?",
+          "options": {
+            "A": "Istanbul",
+            "B": "Izmir",
+            "C": "Ankara",
+            "D": "Antalya"
+          },
+          "explanation": "Ankara ist die Hauptstadt der Türkei, nicht Istanbul."
+        },
+        "ar": {
+          "question": "ما عاصمة تركيا؟",
+          "options": {
+            "A": "إسطنبول",
+            "B": "إزمير",
+            "C": "أنقرة",
+            "D": "أنطاليا"
+          },
+          "explanation": "أنقرة هي عاصمة تركيا وليست إسطنبول."
+        },
+        "zh-CN": {
+          "question": "土耳其的首都是哪里？",
+          "options": {
+            "A": "伊斯坦布尔",
+            "B": "伊兹密尔",
+            "C": "安卡拉",
+            "D": "安塔利亚"
+          },
+          "explanation": "安卡拉是土耳其的首都，而不是伊斯坦布尔。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Émirats arabes unis ?",
+          "options": {
+            "A": "Dubaï",
+            "B": "Charjah",
+            "C": "Ajman",
+            "D": "Abou Dabi"
+          },
+          "explanation": "Abou Dabi est la capitale des Émirats arabes unis."
+        },
+        "en": {
+          "question": "What is the capital of the United Arab Emirates?",
+          "options": {
+            "A": "Dubai",
+            "B": "Sharjah",
+            "C": "Ajman",
+            "D": "Abu Dhabi"
+          },
+          "explanation": "Abu Dhabi is the capital of the United Arab Emirates."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de los Emiratos Árabes Unidos?",
+          "options": {
+            "A": "Dubái",
+            "B": "Sharjah",
+            "C": "Ajmán",
+            "D": "Abu Dabi"
+          },
+          "explanation": "Abu Dabi es la capital de los Emiratos Árabes Unidos."
+        },
+        "pt": {
+          "question": "Qual é a capital dos Emirados Árabes Unidos?",
+          "options": {
+            "A": "Dubai",
+            "B": "Sharjah",
+            "C": "Ajman",
+            "D": "Abu Dhabi"
+          },
+          "explanation": "Abu Dhabi é a capital dos Emirados Árabes Unidos."
+        },
+        "ht": {
+          "question": "Ki kapital Emira Arab Ini yo?",
+          "options": {
+            "A": "Dubai",
+            "B": "Sharjah",
+            "C": "Ajman",
+            "D": "Abou Dabi"
+          },
+          "explanation": "Abou Dabi se kapital Emira Arab Ini yo."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Vereinigten Arabischen Emirate?",
+          "options": {
+            "A": "Dubai",
+            "B": "Schardscha",
+            "C": "Adschman",
+            "D": "Abu Dhabi"
+          },
+          "explanation": "Abu Dhabi ist die Hauptstadt der Vereinigten Arabischen Emirate."
+        },
+        "ar": {
+          "question": "ما عاصمة الإمارات العربية المتحدة؟",
+          "options": {
+            "A": "دبي",
+            "B": "الشارقة",
+            "C": "عجمان",
+            "D": "أبوظبي"
+          },
+          "explanation": "أبوظبي هي عاصمة الإمارات العربية المتحدة."
+        },
+        "zh-CN": {
+          "question": "阿拉伯联合酋长国的首都是哪里？",
+          "options": {
+            "A": "迪拜",
+            "B": "沙迦",
+            "C": "阿治曼",
+            "D": "阿布扎比"
+          },
+          "explanation": "阿布扎比是阿拉伯联合酋长国的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-005",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Ouzbékistan ?",
+          "options": {
+            "A": "Tachkent",
+            "B": "Samarcande",
+            "C": "Boukhara",
+            "D": "Khiva"
+          },
+          "explanation": "Tachkent est la capitale de l'Ouzbékistan."
+        },
+        "en": {
+          "question": "What is the capital of Uzbekistan?",
+          "options": {
+            "A": "Tashkent",
+            "B": "Samarkand",
+            "C": "Bukhara",
+            "D": "Khiva"
+          },
+          "explanation": "Tashkent is the capital of Uzbekistan."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Uzbekistán?",
+          "options": {
+            "A": "Taskent",
+            "B": "Samarcanda",
+            "C": "Bujará",
+            "D": "Jiva"
+          },
+          "explanation": "Taskent es la capital de Uzbekistán."
+        },
+        "pt": {
+          "question": "Qual é a capital do Uzbequistão?",
+          "options": {
+            "A": "Tashkent",
+            "B": "Samarcanda",
+            "C": "Bukhara",
+            "D": "Khiva"
+          },
+          "explanation": "Tashkent é a capital do Uzbequistão."
+        },
+        "ht": {
+          "question": "Ki kapital Ouzbekistan?",
+          "options": {
+            "A": "Tachkent",
+            "B": "Samarkand",
+            "C": "Bukhara",
+            "D": "Khiva"
+          },
+          "explanation": "Tachkent se kapital Ouzbekistan."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Usbekistans?",
+          "options": {
+            "A": "Taschkent",
+            "B": "Samarkand",
+            "C": "Buchara",
+            "D": "Chiwa"
+          },
+          "explanation": "Taschkent ist die Hauptstadt Usbekistans."
+        },
+        "ar": {
+          "question": "ما عاصمة أوزبكستان؟",
+          "options": {
+            "A": "طشقند",
+            "B": "سمرقند",
+            "C": "بخارى",
+            "D": "خيوة"
+          },
+          "explanation": "طشقند هي عاصمة أوزبكستان."
+        },
+        "zh-CN": {
+          "question": "乌兹别克斯坦的首都是哪里？",
+          "options": {
+            "A": "塔什干",
+            "B": "撒马尔罕",
+            "C": "布哈拉",
+            "D": "希瓦"
+          },
+          "explanation": "塔什干是乌兹别克斯坦的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Vietnam ?",
+          "options": {
+            "A": "Hô Chi Minh-Ville",
+            "B": "Hanoï",
+            "C": "Da Nang",
+            "D": "Huê"
+          },
+          "explanation": "Hanoï est la capitale du Vietnam."
+        },
+        "en": {
+          "question": "What is the capital of Vietnam?",
+          "options": {
+            "A": "Ho Chi Minh City",
+            "B": "Hanoi",
+            "C": "Da Nang",
+            "D": "Hue"
+          },
+          "explanation": "Hanoi is the capital of Vietnam."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Vietnam?",
+          "options": {
+            "A": "Ciudad Ho Chi Minh",
+            "B": "Hanói",
+            "C": "Da Nang",
+            "D": "Huế"
+          },
+          "explanation": "Hanói es la capital de Vietnam."
+        },
+        "pt": {
+          "question": "Qual é a capital do Vietnã?",
+          "options": {
+            "A": "Cidade de Ho Chi Minh",
+            "B": "Hanói",
+            "C": "Da Nang",
+            "D": "Huế"
+          },
+          "explanation": "Hanói é a capital do Vietnã."
+        },
+        "ht": {
+          "question": "Ki kapital Vyetnam?",
+          "options": {
+            "A": "Vil Ho Chi Minh",
+            "B": "Hanoi",
+            "C": "Da Nang",
+            "D": "Hue"
+          },
+          "explanation": "Hanoi se kapital Vyetnam."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Vietnams?",
+          "options": {
+            "A": "Ho-Chi-Minh-Stadt",
+            "B": "Hanoi",
+            "C": "Da Nang",
+            "D": "Huế"
+          },
+          "explanation": "Hanoi ist die Hauptstadt Vietnams."
+        },
+        "ar": {
+          "question": "ما عاصمة فيتنام؟",
+          "options": {
+            "A": "مدينة هو تشي منه",
+            "B": "هانوي",
+            "C": "دا نانغ",
+            "D": "هوي"
+          },
+          "explanation": "هانوي هي عاصمة فيتنام."
+        },
+        "zh-CN": {
+          "question": "越南的首都是哪里？",
+          "options": {
+            "A": "胡志明市",
+            "B": "河内",
+            "C": "岘港",
+            "D": "顺化"
+          },
+          "explanation": "河内是越南的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Yémen ?",
+          "options": {
+            "A": "Aden",
+            "B": "Taëz",
+            "C": "Sanaa",
+            "D": "Hodeïda"
+          },
+          "explanation": "Sanaa est la capitale constitutionnelle du Yémen. Aden accueille le gouvernement reconnu internationalement comme siège temporaire."
+        },
+        "en": {
+          "question": "What is the capital of Yemen?",
+          "options": {
+            "A": "Aden",
+            "B": "Taiz",
+            "C": "Sana'a",
+            "D": "Hodeidah"
+          },
+          "explanation": "Sana'a is Yemen's constitutional capital. Aden hosts the internationally recognized government as a temporary seat."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Yemen?",
+          "options": {
+            "A": "Adén",
+            "B": "Taiz",
+            "C": "Saná",
+            "D": "Hodeida"
+          },
+          "explanation": "Saná es la capital constitucional de Yemen. Adén acoge temporalmente al gobierno reconocido internacionalmente."
+        },
+        "pt": {
+          "question": "Qual é a capital do Iêmen?",
+          "options": {
+            "A": "Áden",
+            "B": "Taiz",
+            "C": "Sana'a",
+            "D": "Hodeida"
+          },
+          "explanation": "Sana'a é a capital constitucional do Iêmen. Áden abriga temporariamente o governo reconhecido internacionalmente."
+        },
+        "ht": {
+          "question": "Ki kapital Yemèn?",
+          "options": {
+            "A": "Aden",
+            "B": "Taiz",
+            "C": "Sana'a",
+            "D": "Hodeida"
+          },
+          "explanation": "Sana'a se kapital konstitisyonèl Yemèn. Aden sèvi kòm syèj tanporè gouvènman yo rekonèt entènasyonalman."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt des Jemen?",
+          "options": {
+            "A": "Aden",
+            "B": "Taiz",
+            "C": "Sanaa",
+            "D": "Hudaida"
+          },
+          "explanation": "Sanaa ist die verfassungsmäßige Hauptstadt des Jemen. Aden dient der international anerkannten Regierung als vorübergehender Sitz."
+        },
+        "ar": {
+          "question": "ما عاصمة اليمن؟",
+          "options": {
+            "A": "عدن",
+            "B": "تعز",
+            "C": "صنعاء",
+            "D": "الحديدة"
+          },
+          "explanation": "صنعاء هي العاصمة الدستورية لليمن، بينما تستضيف عدن الحكومة المعترف بها دولياً كمقر مؤقت."
+        },
+        "zh-CN": {
+          "question": "也门的首都是哪里？",
+          "options": {
+            "A": "亚丁",
+            "B": "塔伊兹",
+            "C": "萨那",
+            "D": "荷台达"
+          },
+          "explanation": "萨那是也门宪法规定的首都。亚丁是国际承认的政府临时所在地。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Australie ?",
+          "options": {
+            "A": "Sydney",
+            "B": "Melbourne",
+            "C": "Perth",
+            "D": "Canberra"
+          },
+          "explanation": "Canberra est la capitale de l'Australie."
+        },
+        "en": {
+          "question": "What is the capital of Australia?",
+          "options": {
+            "A": "Sydney",
+            "B": "Melbourne",
+            "C": "Perth",
+            "D": "Canberra"
+          },
+          "explanation": "Canberra is the capital of Australia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Australia?",
+          "options": {
+            "A": "Sídney",
+            "B": "Melbourne",
+            "C": "Perth",
+            "D": "Canberra"
+          },
+          "explanation": "Canberra es la capital de Australia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Austrália?",
+          "options": {
+            "A": "Sydney",
+            "B": "Melbourne",
+            "C": "Perth",
+            "D": "Camberra"
+          },
+          "explanation": "Camberra é a capital da Austrália."
+        },
+        "ht": {
+          "question": "Ki kapital Ostrali?",
+          "options": {
+            "A": "Sydney",
+            "B": "Melbourne",
+            "C": "Perth",
+            "D": "Canberra"
+          },
+          "explanation": "Canberra se kapital Ostrali."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Australiens?",
+          "options": {
+            "A": "Sydney",
+            "B": "Melbourne",
+            "C": "Perth",
+            "D": "Canberra"
+          },
+          "explanation": "Canberra ist die Hauptstadt Australiens."
+        },
+        "ar": {
+          "question": "ما عاصمة أستراليا؟",
+          "options": {
+            "A": "سيدني",
+            "B": "ملبورن",
+            "C": "بيرث",
+            "D": "كانبيرا"
+          },
+          "explanation": "كانبيرا هي عاصمة أستراليا."
+        },
+        "zh-CN": {
+          "question": "澳大利亚的首都是哪里？",
+          "options": {
+            "A": "悉尼",
+            "B": "墨尔本",
+            "C": "珀斯",
+            "D": "堪培拉"
+          },
+          "explanation": "堪培拉是澳大利亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Fidji ?",
+          "options": {
+            "A": "Suva",
+            "B": "Nadi",
+            "C": "Lautoka",
+            "D": "Labasa"
+          },
+          "explanation": "Suva est la capitale des Fidji."
+        },
+        "en": {
+          "question": "What is the capital of Fiji?",
+          "options": {
+            "A": "Suva",
+            "B": "Nadi",
+            "C": "Lautoka",
+            "D": "Labasa"
+          },
+          "explanation": "Suva is the capital of Fiji."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Fiyi?",
+          "options": {
+            "A": "Suva",
+            "B": "Nadi",
+            "C": "Lautoka",
+            "D": "Labasa"
+          },
+          "explanation": "Suva es la capital de Fiyi."
+        },
+        "pt": {
+          "question": "Qual é a capital de Fiji?",
+          "options": {
+            "A": "Suva",
+            "B": "Nadi",
+            "C": "Lautoka",
+            "D": "Labasa"
+          },
+          "explanation": "Suva é a capital de Fiji."
+        },
+        "ht": {
+          "question": "Ki kapital Fidji?",
+          "options": {
+            "A": "Suva",
+            "B": "Nadi",
+            "C": "Lautoka",
+            "D": "Labasa"
+          },
+          "explanation": "Suva se kapital Fidji."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Fidschis?",
+          "options": {
+            "A": "Suva",
+            "B": "Nadi",
+            "C": "Lautoka",
+            "D": "Labasa"
+          },
+          "explanation": "Suva ist die Hauptstadt Fidschis."
+        },
+        "ar": {
+          "question": "ما عاصمة فيجي؟",
+          "options": {
+            "A": "سوفا",
+            "B": "نادي",
+            "C": "لاوتوكا",
+            "D": "لاباسا"
+          },
+          "explanation": "سوفا هي عاصمة فيجي."
+        },
+        "zh-CN": {
+          "question": "斐济的首都是哪里？",
+          "options": {
+            "A": "苏瓦",
+            "B": "楠迪",
+            "C": "劳托卡",
+            "D": "拉巴萨"
+          },
+          "explanation": "苏瓦是斐济的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Kiribati ?",
+          "options": {
+            "A": "Betio",
+            "B": "Tarawa-Sud",
+            "C": "Kiritimati",
+            "D": "Bairiki"
+          },
+          "explanation": "Tarawa-Sud est le centre politique et la capitale de Kiribati."
+        },
+        "en": {
+          "question": "What is the capital of Kiribati?",
+          "options": {
+            "A": "Betio",
+            "B": "South Tarawa",
+            "C": "Kiritimati",
+            "D": "Bairiki"
+          },
+          "explanation": "South Tarawa is the political center and capital of Kiribati."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Kiribati?",
+          "options": {
+            "A": "Betio",
+            "B": "Tarawa Sur",
+            "C": "Kiritimati",
+            "D": "Bairiki"
+          },
+          "explanation": "Tarawa Sur es el centro político y la capital de Kiribati."
+        },
+        "pt": {
+          "question": "Qual é a capital de Kiribati?",
+          "options": {
+            "A": "Betio",
+            "B": "Tarawa do Sul",
+            "C": "Kiritimati",
+            "D": "Bairiki"
+          },
+          "explanation": "Tarawa do Sul é o centro político e a capital de Kiribati."
+        },
+        "ht": {
+          "question": "Ki kapital Kiribati?",
+          "options": {
+            "A": "Betio",
+            "B": "Tarawa Sid",
+            "C": "Kiritimati",
+            "D": "Bairiki"
+          },
+          "explanation": "Tarawa Sid se sant politik ak kapital Kiribati."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Kiribati?",
+          "options": {
+            "A": "Betio",
+            "B": "South Tarawa",
+            "C": "Kiritimati",
+            "D": "Bairiki"
+          },
+          "explanation": "South Tarawa ist das politische Zentrum und die Hauptstadt von Kiribati."
+        },
+        "ar": {
+          "question": "ما عاصمة كيريباتي؟",
+          "options": {
+            "A": "بيتييو",
+            "B": "جنوب تاراوا",
+            "C": "كيريتيماس",
+            "D": "بايريكي"
+          },
+          "explanation": "جنوب تاراوا هي المركز السياسي وعاصمة كيريباتي."
+        },
+        "zh-CN": {
+          "question": "基里巴斯的首都是哪里？",
+          "options": {
+            "A": "贝蒂奥",
+            "B": "南塔拉瓦",
+            "C": "圣诞岛",
+            "D": "拜里基"
+          },
+          "explanation": "南塔拉瓦是基里巴斯的政治中心和首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-011",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Îles Marshall ?",
+          "options": {
+            "A": "Ebeye",
+            "B": "Jaluit",
+            "C": "Majuro",
+            "D": "Kwajalein"
+          },
+          "explanation": "Majuro est la capitale des Îles Marshall."
+        },
+        "en": {
+          "question": "What is the capital of the Marshall Islands?",
+          "options": {
+            "A": "Ebeye",
+            "B": "Jaluit",
+            "C": "Majuro",
+            "D": "Kwajalein"
+          },
+          "explanation": "Majuro is the capital of the Marshall Islands."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de las Islas Marshall?",
+          "options": {
+            "A": "Ebeye",
+            "B": "Jaluit",
+            "C": "Majuro",
+            "D": "Kwajalein"
+          },
+          "explanation": "Majuro es la capital de las Islas Marshall."
+        },
+        "pt": {
+          "question": "Qual é a capital das Ilhas Marshall?",
+          "options": {
+            "A": "Ebeye",
+            "B": "Jaluit",
+            "C": "Majuro",
+            "D": "Kwajalein"
+          },
+          "explanation": "Majuro é a capital das Ilhas Marshall."
+        },
+        "ht": {
+          "question": "Ki kapital Zile Marshall yo?",
+          "options": {
+            "A": "Ebeye",
+            "B": "Jaluit",
+            "C": "Majuro",
+            "D": "Kwajalein"
+          },
+          "explanation": "Majuro se kapital Zile Marshall yo."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Marshallinseln?",
+          "options": {
+            "A": "Ebeye",
+            "B": "Jaluit",
+            "C": "Majuro",
+            "D": "Kwajalein"
+          },
+          "explanation": "Majuro ist die Hauptstadt der Marshallinseln."
+        },
+        "ar": {
+          "question": "ما عاصمة جزر مارشال؟",
+          "options": {
+            "A": "إيباي",
+            "B": "جالويت",
+            "C": "ماجورو",
+            "D": "كواجالين"
+          },
+          "explanation": "ماجورو هي عاصمة جزر مارشال."
+        },
+        "zh-CN": {
+          "question": "马绍尔群岛的首都是哪里？",
+          "options": {
+            "A": "埃贝耶",
+            "B": "贾卢伊特",
+            "C": "马朱罗",
+            "D": "夸贾林"
+          },
+          "explanation": "马朱罗是马绍尔群岛的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-012",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des États fédérés de Micronésie ?",
+          "options": {
+            "A": "Kolonia",
+            "B": "Weno",
+            "C": "Tofol",
+            "D": "Palikir"
+          },
+          "explanation": "Palikir est la capitale des États fédérés de Micronésie."
+        },
+        "en": {
+          "question": "What is the capital of the Federated States of Micronesia?",
+          "options": {
+            "A": "Kolonia",
+            "B": "Weno",
+            "C": "Tofol",
+            "D": "Palikir"
+          },
+          "explanation": "Palikir is the capital of the Federated States of Micronesia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de los Estados Federados de Micronesia?",
+          "options": {
+            "A": "Kolonia",
+            "B": "Weno",
+            "C": "Tofol",
+            "D": "Palikir"
+          },
+          "explanation": "Palikir es la capital de los Estados Federados de Micronesia."
+        },
+        "pt": {
+          "question": "Qual é a capital dos Estados Federados da Micronésia?",
+          "options": {
+            "A": "Kolonia",
+            "B": "Weno",
+            "C": "Tofol",
+            "D": "Palikir"
+          },
+          "explanation": "Palikir é a capital dos Estados Federados da Micronésia."
+        },
+        "ht": {
+          "question": "Ki kapital Eta Federasyon Mikwonezi yo?",
+          "options": {
+            "A": "Kolonia",
+            "B": "Weno",
+            "C": "Tofol",
+            "D": "Palikir"
+          },
+          "explanation": "Palikir se kapital Eta Federasyon Mikwonezi yo."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Föderierten Staaten von Mikronesien?",
+          "options": {
+            "A": "Kolonia",
+            "B": "Weno",
+            "C": "Tofol",
+            "D": "Palikir"
+          },
+          "explanation": "Palikir ist die Hauptstadt der Föderierten Staaten von Mikronesien."
+        },
+        "ar": {
+          "question": "ما عاصمة ولايات ميكرونيسيا المتحدة؟",
+          "options": {
+            "A": "كولونيا",
+            "B": "وينو",
+            "C": "توفول",
+            "D": "باليكير"
+          },
+          "explanation": "باليكير هي عاصمة ولايات ميكرونيسيا المتحدة."
+        },
+        "zh-CN": {
+          "question": "密克罗尼西亚联邦的首都是哪里？",
+          "options": {
+            "A": "科洛尼亚",
+            "B": "韦诺",
+            "C": "托福尔",
+            "D": "帕利基尔"
+          },
+          "explanation": "帕利基尔是密克罗尼西亚联邦的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-013",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle localité sert de capitale de facto à Nauru ?",
+          "options": {
+            "A": "Yaren",
+            "B": "Aiwo",
+            "C": "Anabar",
+            "D": "Meneng"
+          },
+          "explanation": "Nauru n'a pas de capitale officiellement désignée. Yaren accueille les principales institutions gouvernementales."
+        },
+        "en": {
+          "question": "Which locality serves as Nauru's de facto capital?",
+          "options": {
+            "A": "Yaren",
+            "B": "Aiwo",
+            "C": "Anabar",
+            "D": "Meneng"
+          },
+          "explanation": "Nauru has no officially designated capital. Yaren hosts the main government institutions."
+        },
+        "es": {
+          "question": "¿Qué localidad funciona como capital de facto de Nauru?",
+          "options": {
+            "A": "Yaren",
+            "B": "Aiwo",
+            "C": "Anabar",
+            "D": "Meneng"
+          },
+          "explanation": "Nauru no tiene una capital designada oficialmente. Yaren alberga las principales instituciones gubernamentales."
+        },
+        "pt": {
+          "question": "Qual localidade funciona como capital de facto de Nauru?",
+          "options": {
+            "A": "Yaren",
+            "B": "Aiwo",
+            "C": "Anabar",
+            "D": "Meneng"
+          },
+          "explanation": "Nauru não possui uma capital oficialmente designada. Yaren abriga as principais instituições governamentais."
+        },
+        "ht": {
+          "question": "Ki lokalite ki sèvi kòm kapital defakto Nauru?",
+          "options": {
+            "A": "Yaren",
+            "B": "Aiwo",
+            "C": "Anabar",
+            "D": "Meneng"
+          },
+          "explanation": "Nauru pa gen yon kapital ofisyèlman deziyen. Yaren se kote prensipal enstitisyon gouvènman yo ye."
+        },
+        "de": {
+          "question": "Welcher Ort dient als De-facto-Hauptstadt von Nauru?",
+          "options": {
+            "A": "Yaren",
+            "B": "Aiwo",
+            "C": "Anabar",
+            "D": "Meneng"
+          },
+          "explanation": "Nauru hat keine offiziell festgelegte Hauptstadt. In Yaren befinden sich die wichtigsten Regierungsinstitutionen."
+        },
+        "ar": {
+          "question": "أي منطقة تُعد العاصمة الفعلية لناورو؟",
+          "options": {
+            "A": "يارين",
+            "B": "أيوو",
+            "C": "أنابار",
+            "D": "مينينغ"
+          },
+          "explanation": "لا توجد لناورو عاصمة محددة رسمياً. وتضم يارين المؤسسات الحكومية الرئيسية."
+        },
+        "zh-CN": {
+          "question": "瑙鲁哪一地区被视为事实上的首都？",
+          "options": {
+            "A": "亚伦",
+            "B": "艾沃",
+            "C": "阿纳巴尔",
+            "D": "梅嫩"
+          },
+          "explanation": "瑙鲁没有正式指定的首都。亚伦设有主要政府机构。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-014",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+          "options": {
+            "A": "Auckland",
+            "B": "Wellington",
+            "C": "Christchurch",
+            "D": "Hamilton"
+          },
+          "explanation": "Wellington est la capitale de la Nouvelle-Zélande."
+        },
+        "en": {
+          "question": "What is the capital of New Zealand?",
+          "options": {
+            "A": "Auckland",
+            "B": "Wellington",
+            "C": "Christchurch",
+            "D": "Hamilton"
+          },
+          "explanation": "Wellington is the capital of New Zealand."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Nueva Zelanda?",
+          "options": {
+            "A": "Auckland",
+            "B": "Wellington",
+            "C": "Christchurch",
+            "D": "Hamilton"
+          },
+          "explanation": "Wellington es la capital de Nueva Zelanda."
+        },
+        "pt": {
+          "question": "Qual é a capital da Nova Zelândia?",
+          "options": {
+            "A": "Auckland",
+            "B": "Wellington",
+            "C": "Christchurch",
+            "D": "Hamilton"
+          },
+          "explanation": "Wellington é a capital da Nova Zelândia."
+        },
+        "ht": {
+          "question": "Ki kapital Nouvèl Zelann?",
+          "options": {
+            "A": "Auckland",
+            "B": "Wellington",
+            "C": "Christchurch",
+            "D": "Hamilton"
+          },
+          "explanation": "Wellington se kapital Nouvèl Zelann."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Neuseelands?",
+          "options": {
+            "A": "Auckland",
+            "B": "Wellington",
+            "C": "Christchurch",
+            "D": "Hamilton"
+          },
+          "explanation": "Wellington ist die Hauptstadt Neuseelands."
+        },
+        "ar": {
+          "question": "ما عاصمة نيوزيلندا؟",
+          "options": {
+            "A": "أوكلاند",
+            "B": "ويلينغتون",
+            "C": "كرايستشيرش",
+            "D": "هاميلتون"
+          },
+          "explanation": "ويلينغتون هي عاصمة نيوزيلندا."
+        },
+        "zh-CN": {
+          "question": "新西兰的首都是哪里？",
+          "options": {
+            "A": "奥克兰",
+            "B": "惠灵顿",
+            "C": "基督城",
+            "D": "汉密尔顿"
+          },
+          "explanation": "惠灵顿是新西兰的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-015",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Palaos ?",
+          "options": {
+            "A": "Koror",
+            "B": "Melekeok",
+            "C": "Ngerulmud",
+            "D": "Airai"
+          },
+          "explanation": "Ngerulmud, situé dans l'État de Melekeok, est la capitale des Palaos."
+        },
+        "en": {
+          "question": "What is the capital of Palau?",
+          "options": {
+            "A": "Koror",
+            "B": "Melekeok",
+            "C": "Ngerulmud",
+            "D": "Airai"
+          },
+          "explanation": "Ngerulmud, located in Melekeok State, is the capital of Palau."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Palaos?",
+          "options": {
+            "A": "Koror",
+            "B": "Melekeok",
+            "C": "Ngerulmud",
+            "D": "Airai"
+          },
+          "explanation": "Ngerulmud, situado en el estado de Melekeok, es la capital de Palaos."
+        },
+        "pt": {
+          "question": "Qual é a capital de Palau?",
+          "options": {
+            "A": "Koror",
+            "B": "Melekeok",
+            "C": "Ngerulmud",
+            "D": "Airai"
+          },
+          "explanation": "Ngerulmud, localizado no estado de Melekeok, é a capital de Palau."
+        },
+        "ht": {
+          "question": "Ki kapital Palao?",
+          "options": {
+            "A": "Koror",
+            "B": "Melekeok",
+            "C": "Ngerulmud",
+            "D": "Airai"
+          },
+          "explanation": "Ngerulmud, ki nan eta Melekeok, se kapital Palao."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Palau?",
+          "options": {
+            "A": "Koror",
+            "B": "Melekeok",
+            "C": "Ngerulmud",
+            "D": "Airai"
+          },
+          "explanation": "Ngerulmud im Bundesstaat Melekeok ist die Hauptstadt von Palau."
+        },
+        "ar": {
+          "question": "ما عاصمة بالاو؟",
+          "options": {
+            "A": "كورور",
+            "B": "ميليكيوك",
+            "C": "نغيرولمود",
+            "D": "آيراي"
+          },
+          "explanation": "نغيرولمود، الواقعة في ولاية ميليكيوك، هي عاصمة بالاو."
+        },
+        "zh-CN": {
+          "question": "帕劳的首都是哪里？",
+          "options": {
+            "A": "科罗尔",
+            "B": "梅莱凯奥克",
+            "C": "恩吉鲁穆德",
+            "D": "艾拉伊"
+          },
+          "explanation": "恩吉鲁穆德位于梅莱凯奥克州，是帕劳的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-016",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+          "options": {
+            "A": "Lae",
+            "B": "Madang",
+            "C": "Mount Hagen",
+            "D": "Port Moresby"
+          },
+          "explanation": "Port Moresby est la capitale de la Papouasie-Nouvelle-Guinée."
+        },
+        "en": {
+          "question": "What is the capital of Papua New Guinea?",
+          "options": {
+            "A": "Lae",
+            "B": "Madang",
+            "C": "Mount Hagen",
+            "D": "Port Moresby"
+          },
+          "explanation": "Port Moresby is the capital of Papua New Guinea."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Papúa Nueva Guinea?",
+          "options": {
+            "A": "Lae",
+            "B": "Madang",
+            "C": "Monte Hagen",
+            "D": "Puerto Moresby"
+          },
+          "explanation": "Puerto Moresby es la capital de Papúa Nueva Guinea."
+        },
+        "pt": {
+          "question": "Qual é a capital da Papua-Nova Guiné?",
+          "options": {
+            "A": "Lae",
+            "B": "Madang",
+            "C": "Monte Hagen",
+            "D": "Port Moresby"
+          },
+          "explanation": "Port Moresby é a capital da Papua-Nova Guiné."
+        },
+        "ht": {
+          "question": "Ki kapital Papwazi Nouvèl Gine?",
+          "options": {
+            "A": "Lae",
+            "B": "Madang",
+            "C": "Mount Hagen",
+            "D": "Port Moresby"
+          },
+          "explanation": "Port Moresby se kapital Papwazi Nouvèl Gine."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Papua-Neuguineas?",
+          "options": {
+            "A": "Lae",
+            "B": "Madang",
+            "C": "Mount Hagen",
+            "D": "Port Moresby"
+          },
+          "explanation": "Port Moresby ist die Hauptstadt Papua-Neuguineas."
+        },
+        "ar": {
+          "question": "ما عاصمة بابوا غينيا الجديدة؟",
+          "options": {
+            "A": "لاي",
+            "B": "مادانغ",
+            "C": "ماونت هاغن",
+            "D": "بورت مورسبي"
+          },
+          "explanation": "بورت مورسبي هي عاصمة بابوا غينيا الجديدة."
+        },
+        "zh-CN": {
+          "question": "巴布亚新几内亚的首都是哪里？",
+          "options": {
+            "A": "莱城",
+            "B": "马当",
+            "C": "哈根山",
+            "D": "莫尔兹比港"
+          },
+          "explanation": "莫尔兹比港是巴布亚新几内亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-017",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Samoa ?",
+          "options": {
+            "A": "Apia",
+            "B": "Salelologa",
+            "C": "Vaitele",
+            "D": "Faleula"
+          },
+          "explanation": "Apia est la capitale des Samoa."
+        },
+        "en": {
+          "question": "What is the capital of Samoa?",
+          "options": {
+            "A": "Apia",
+            "B": "Salelologa",
+            "C": "Vaitele",
+            "D": "Faleula"
+          },
+          "explanation": "Apia is the capital of Samoa."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Samoa?",
+          "options": {
+            "A": "Apia",
+            "B": "Salelologa",
+            "C": "Vaitele",
+            "D": "Faleula"
+          },
+          "explanation": "Apia es la capital de Samoa."
+        },
+        "pt": {
+          "question": "Qual é a capital de Samoa?",
+          "options": {
+            "A": "Apia",
+            "B": "Salelologa",
+            "C": "Vaitele",
+            "D": "Faleula"
+          },
+          "explanation": "Apia é a capital de Samoa."
+        },
+        "ht": {
+          "question": "Ki kapital Samoa?",
+          "options": {
+            "A": "Apia",
+            "B": "Salelologa",
+            "C": "Vaitele",
+            "D": "Faleula"
+          },
+          "explanation": "Apia se kapital Samoa."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Samoas?",
+          "options": {
+            "A": "Apia",
+            "B": "Salelologa",
+            "C": "Vaitele",
+            "D": "Faleula"
+          },
+          "explanation": "Apia ist die Hauptstadt Samoas."
+        },
+        "ar": {
+          "question": "ما عاصمة ساموا؟",
+          "options": {
+            "A": "أبيا",
+            "B": "ساليلولوغا",
+            "C": "فايتيله",
+            "D": "فاليوولا"
+          },
+          "explanation": "أبيا هي عاصمة ساموا."
+        },
+        "zh-CN": {
+          "question": "萨摩亚的首都是哪里？",
+          "options": {
+            "A": "阿皮亚",
+            "B": "萨莱洛洛加",
+            "C": "瓦伊特莱",
+            "D": "法莱乌拉"
+          },
+          "explanation": "阿皮亚是萨摩亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-018",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Îles Salomon ?",
+          "options": {
+            "A": "Gizo",
+            "B": "Honiara",
+            "C": "Auki",
+            "D": "Tulagi"
+          },
+          "explanation": "Honiara est la capitale des Îles Salomon."
+        },
+        "en": {
+          "question": "What is the capital of the Solomon Islands?",
+          "options": {
+            "A": "Gizo",
+            "B": "Honiara",
+            "C": "Auki",
+            "D": "Tulagi"
+          },
+          "explanation": "Honiara is the capital of the Solomon Islands."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de las Islas Salomón?",
+          "options": {
+            "A": "Gizo",
+            "B": "Honiara",
+            "C": "Auki",
+            "D": "Tulagi"
+          },
+          "explanation": "Honiara es la capital de las Islas Salomón."
+        },
+        "pt": {
+          "question": "Qual é a capital das Ilhas Salomão?",
+          "options": {
+            "A": "Gizo",
+            "B": "Honiara",
+            "C": "Auki",
+            "D": "Tulagi"
+          },
+          "explanation": "Honiara é a capital das Ilhas Salomão."
+        },
+        "ht": {
+          "question": "Ki kapital Zile Salomon yo?",
+          "options": {
+            "A": "Gizo",
+            "B": "Honiara",
+            "C": "Auki",
+            "D": "Tulagi"
+          },
+          "explanation": "Honiara se kapital Zile Salomon yo."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Salomonen?",
+          "options": {
+            "A": "Gizo",
+            "B": "Honiara",
+            "C": "Auki",
+            "D": "Tulagi"
+          },
+          "explanation": "Honiara ist die Hauptstadt der Salomonen."
+        },
+        "ar": {
+          "question": "ما عاصمة جزر سليمان؟",
+          "options": {
+            "A": "غيزو",
+            "B": "هونيارا",
+            "C": "أوكي",
+            "D": "تولاغي"
+          },
+          "explanation": "هونيارا هي عاصمة جزر سليمان."
+        },
+        "zh-CN": {
+          "question": "所罗门群岛的首都是哪里？",
+          "options": {
+            "A": "吉佐",
+            "B": "霍尼亚拉",
+            "C": "奥基",
+            "D": "图拉吉"
+          },
+          "explanation": "霍尼亚拉是所罗门群岛的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-019",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Tonga ?",
+          "options": {
+            "A": "Neiafu",
+            "B": "Pangai",
+            "C": "Nuku'alofa",
+            "D": "Ohonua"
+          },
+          "explanation": "Nuku'alofa est la capitale du royaume des Tonga."
+        },
+        "en": {
+          "question": "What is the capital of Tonga?",
+          "options": {
+            "A": "Neiafu",
+            "B": "Pangai",
+            "C": "Nuku'alofa",
+            "D": "Ohonua"
+          },
+          "explanation": "Nuku'alofa is the capital of the Kingdom of Tonga."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Tonga?",
+          "options": {
+            "A": "Neiafu",
+            "B": "Pangai",
+            "C": "Nukualofa",
+            "D": "Ohonua"
+          },
+          "explanation": "Nukualofa es la capital del Reino de Tonga."
+        },
+        "pt": {
+          "question": "Qual é a capital de Tonga?",
+          "options": {
+            "A": "Neiafu",
+            "B": "Pangai",
+            "C": "Nuku'alofa",
+            "D": "Ohonua"
+          },
+          "explanation": "Nuku'alofa é a capital do Reino de Tonga."
+        },
+        "ht": {
+          "question": "Ki kapital Tonga?",
+          "options": {
+            "A": "Neiafu",
+            "B": "Pangai",
+            "C": "Nuku'alofa",
+            "D": "Ohonua"
+          },
+          "explanation": "Nuku'alofa se kapital Wayòm Tonga."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Tongas?",
+          "options": {
+            "A": "Neiafu",
+            "B": "Pangai",
+            "C": "Nuku'alofa",
+            "D": "Ohonua"
+          },
+          "explanation": "Nuku'alofa ist die Hauptstadt des Königreichs Tonga."
+        },
+        "ar": {
+          "question": "ما عاصمة تونغا؟",
+          "options": {
+            "A": "نيافو",
+            "B": "بانغاي",
+            "C": "نوكوالوفا",
+            "D": "أوهونوا"
+          },
+          "explanation": "نوكوالوفا هي عاصمة مملكة تونغا."
+        },
+        "zh-CN": {
+          "question": "汤加的首都是哪里？",
+          "options": {
+            "A": "内亚富",
+            "B": "潘盖",
+            "C": "努库阿洛法",
+            "D": "奥洪阿"
+          },
+          "explanation": "努库阿洛法是汤加王国的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-007-020",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Vanuatu ?",
+          "options": {
+            "A": "Luganville",
+            "B": "Isangel",
+            "C": "Lakatoro",
+            "D": "Port-Vila"
+          },
+          "explanation": "Port-Vila est la capitale du Vanuatu."
+        },
+        "en": {
+          "question": "What is the capital of Vanuatu?",
+          "options": {
+            "A": "Luganville",
+            "B": "Isangel",
+            "C": "Lakatoro",
+            "D": "Port Vila"
+          },
+          "explanation": "Port Vila is the capital of Vanuatu."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Vanuatu?",
+          "options": {
+            "A": "Luganville",
+            "B": "Isangel",
+            "C": "Lakatoro",
+            "D": "Port Vila"
+          },
+          "explanation": "Port Vila es la capital de Vanuatu."
+        },
+        "pt": {
+          "question": "Qual é a capital de Vanuatu?",
+          "options": {
+            "A": "Luganville",
+            "B": "Isangel",
+            "C": "Lakatoro",
+            "D": "Port Vila"
+          },
+          "explanation": "Port Vila é a capital de Vanuatu."
+        },
+        "ht": {
+          "question": "Ki kapital Vanwatou?",
+          "options": {
+            "A": "Luganville",
+            "B": "Isangel",
+            "C": "Lakatoro",
+            "D": "Port Vila"
+          },
+          "explanation": "Port Vila se kapital Vanwatou."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Vanuatu?",
+          "options": {
+            "A": "Luganville",
+            "B": "Isangel",
+            "C": "Lakatoro",
+            "D": "Port Vila"
+          },
+          "explanation": "Port Vila ist die Hauptstadt von Vanuatu."
+        },
+        "ar": {
+          "question": "ما عاصمة فانواتو؟",
+          "options": {
+            "A": "لوغانفيل",
+            "B": "إيسانغيل",
+            "C": "لاكاتورو",
+            "D": "بورت فيلا"
+          },
+          "explanation": "بورت فيلا هي عاصمة فانواتو."
+        },
+        "zh-CN": {
+          "question": "瓦努阿图的首都是哪里？",
+          "options": {
+            "A": "卢甘维尔",
+            "B": "伊桑格尔",
+            "C": "拉卡托罗",
+            "D": "维拉港"
+          },
+          "explanation": "维拉港是瓦努阿图的首都。"
+        }
+      }
+    }
+  ]
+}

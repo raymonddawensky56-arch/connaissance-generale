@@ -1,0 +1,1727 @@
+{
+  "seriesId": "CAP-006",
+  "categoryId": "capitals",
+  "title": "Asie, deuxième partie",
+  "questions": [
+    {
+      "id": "CAP-006-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Liban ?",
+          "options": {
+            "A": "Beyrouth",
+            "B": "Damas",
+            "C": "Amman",
+            "D": "Bagdad"
+          },
+          "explanation": "Beyrouth est la capitale du Liban."
+        },
+        "en": {
+          "question": "What is the capital of Lebanon?",
+          "options": {
+            "A": "Beirut",
+            "B": "Damascus",
+            "C": "Amman",
+            "D": "Baghdad"
+          },
+          "explanation": "Beirut is the capital of Lebanon."
+        },
+        "es": {
+          "question": "¿Cuál es la capital del Líbano?",
+          "options": {
+            "A": "Beirut",
+            "B": "Damasco",
+            "C": "Amán",
+            "D": "Bagdad"
+          },
+          "explanation": "Beirut es la capital del Líbano."
+        },
+        "pt": {
+          "question": "Qual é a capital do Líbano?",
+          "options": {
+            "A": "Beirute",
+            "B": "Damasco",
+            "C": "Amã",
+            "D": "Bagdá"
+          },
+          "explanation": "Beirute é a capital do Líbano."
+        },
+        "ht": {
+          "question": "Ki kapital Liban?",
+          "options": {
+            "A": "Beirut",
+            "B": "Damas",
+            "C": "Amman",
+            "D": "Bagdad"
+          },
+          "explanation": "Beirut se kapital Liban."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt des Libanon?",
+          "options": {
+            "A": "Beirut",
+            "B": "Damaskus",
+            "C": "Amman",
+            "D": "Bagdad"
+          },
+          "explanation": "Beirut ist die Hauptstadt des Libanon."
+        },
+        "ar": {
+          "question": "ما عاصمة لبنان؟",
+          "options": {
+            "A": "بيروت",
+            "B": "دمشق",
+            "C": "عمّان",
+            "D": "بغداد"
+          },
+          "explanation": "بيروت هي عاصمة لبنان."
+        },
+        "zh-CN": {
+          "question": "黎巴嫩的首都是哪里？",
+          "options": {
+            "A": "贝鲁特",
+            "B": "大马士革",
+            "C": "安曼",
+            "D": "巴格达"
+          },
+          "explanation": "贝鲁特是黎巴嫩的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Malaisie ?",
+          "options": {
+            "A": "George Town",
+            "B": "Kuala Lumpur",
+            "C": "Johor Bahru",
+            "D": "Kota Kinabalu"
+          },
+          "explanation": "Kuala Lumpur est la capitale nationale de la Malaisie. Putrajaya accueille le gouvernement fédéral."
+        },
+        "en": {
+          "question": "What is the capital of Malaysia?",
+          "options": {
+            "A": "George Town",
+            "B": "Kuala Lumpur",
+            "C": "Johor Bahru",
+            "D": "Kota Kinabalu"
+          },
+          "explanation": "Kuala Lumpur is Malaysia's national capital. Putrajaya is the federal administrative center."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Malasia?",
+          "options": {
+            "A": "George Town",
+            "B": "Kuala Lumpur",
+            "C": "Johor Bahru",
+            "D": "Kota Kinabalu"
+          },
+          "explanation": "Kuala Lumpur es la capital nacional de Malasia. Putrajaya es el centro administrativo federal."
+        },
+        "pt": {
+          "question": "Qual é a capital da Malásia?",
+          "options": {
+            "A": "George Town",
+            "B": "Kuala Lumpur",
+            "C": "Johor Bahru",
+            "D": "Kota Kinabalu"
+          },
+          "explanation": "Kuala Lumpur é a capital nacional da Malásia. Putrajaya é o centro administrativo federal."
+        },
+        "ht": {
+          "question": "Ki kapital Malezi?",
+          "options": {
+            "A": "George Town",
+            "B": "Kuala Lumpur",
+            "C": "Johor Bahru",
+            "D": "Kota Kinabalu"
+          },
+          "explanation": "Kuala Lumpur se kapital nasyonal Malezi. Putrajaya se sant administrasyon federal la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Malaysias?",
+          "options": {
+            "A": "George Town",
+            "B": "Kuala Lumpur",
+            "C": "Johor Bahru",
+            "D": "Kota Kinabalu"
+          },
+          "explanation": "Kuala Lumpur ist die Hauptstadt Malaysias. Putrajaya ist das Verwaltungszentrum der Bundesregierung."
+        },
+        "ar": {
+          "question": "ما عاصمة ماليزيا؟",
+          "options": {
+            "A": "جورج تاون",
+            "B": "كوالالمبور",
+            "C": "جوهور باهرو",
+            "D": "كوتا كينابالو"
+          },
+          "explanation": "كوالالمبور هي عاصمة ماليزيا، أما بوتراجايا فهي المركز الإداري للحكومة الاتحادية."
+        },
+        "zh-CN": {
+          "question": "马来西亚的首都是哪里？",
+          "options": {
+            "A": "乔治市",
+            "B": "吉隆坡",
+            "C": "新山",
+            "D": "亚庇"
+          },
+          "explanation": "吉隆坡是马来西亚的首都，布城是联邦政府行政中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Maldives ?",
+          "options": {
+            "A": "Addu",
+            "B": "Fuvahmulah",
+            "C": "Malé",
+            "D": "Kulhudhuffushi"
+          },
+          "explanation": "Malé est la capitale des Maldives."
+        },
+        "en": {
+          "question": "What is the capital of the Maldives?",
+          "options": {
+            "A": "Addu",
+            "B": "Fuvahmulah",
+            "C": "Malé",
+            "D": "Kulhudhuffushi"
+          },
+          "explanation": "Malé is the capital of the Maldives."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Maldivas?",
+          "options": {
+            "A": "Addu",
+            "B": "Fuvahmulah",
+            "C": "Malé",
+            "D": "Kulhudhuffushi"
+          },
+          "explanation": "Malé es la capital de Maldivas."
+        },
+        "pt": {
+          "question": "Qual é a capital das Maldivas?",
+          "options": {
+            "A": "Addu",
+            "B": "Fuvahmulah",
+            "C": "Malé",
+            "D": "Kulhudhuffushi"
+          },
+          "explanation": "Malé é a capital das Maldivas."
+        },
+        "ht": {
+          "question": "Ki kapital Maldiv yo?",
+          "options": {
+            "A": "Addu",
+            "B": "Fuvahmulah",
+            "C": "Malé",
+            "D": "Kulhudhuffushi"
+          },
+          "explanation": "Malé se kapital Maldiv yo."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Malediven?",
+          "options": {
+            "A": "Addu",
+            "B": "Fuvahmulah",
+            "C": "Malé",
+            "D": "Kulhudhuffushi"
+          },
+          "explanation": "Malé ist die Hauptstadt der Malediven."
+        },
+        "ar": {
+          "question": "ما عاصمة جزر المالديف؟",
+          "options": {
+            "A": "أدو",
+            "B": "فوفاه مولاه",
+            "C": "ماليه",
+            "D": "كولهودهوفوشي"
+          },
+          "explanation": "ماليه هي عاصمة جزر المالديف."
+        },
+        "zh-CN": {
+          "question": "马尔代夫的首都是哪里？",
+          "options": {
+            "A": "阿杜",
+            "B": "富瓦穆拉",
+            "C": "马累",
+            "D": "库尔胡杜福希"
+          },
+          "explanation": "马累是马尔代夫的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Mongolie ?",
+          "options": {
+            "A": "Erdenet",
+            "B": "Darkhan",
+            "C": "Choibalsan",
+            "D": "Oulan-Bator"
+          },
+          "explanation": "Oulan-Bator est la capitale de la Mongolie."
+        },
+        "en": {
+          "question": "What is the capital of Mongolia?",
+          "options": {
+            "A": "Erdenet",
+            "B": "Darkhan",
+            "C": "Choibalsan",
+            "D": "Ulaanbaatar"
+          },
+          "explanation": "Ulaanbaatar is the capital of Mongolia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Mongolia?",
+          "options": {
+            "A": "Erdenet",
+            "B": "Darkhan",
+            "C": "Choibalsan",
+            "D": "Ulán Bator"
+          },
+          "explanation": "Ulán Bator es la capital de Mongolia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Mongólia?",
+          "options": {
+            "A": "Erdenet",
+            "B": "Darkhan",
+            "C": "Choibalsan",
+            "D": "Ulan Bator"
+          },
+          "explanation": "Ulan Bator é a capital da Mongólia."
+        },
+        "ht": {
+          "question": "Ki kapital Mongoli?",
+          "options": {
+            "A": "Erdenet",
+            "B": "Darkhan",
+            "C": "Choibalsan",
+            "D": "Ulan Bator"
+          },
+          "explanation": "Ulan Bator se kapital Mongoli."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Mongolei?",
+          "options": {
+            "A": "Erdenet",
+            "B": "Darkhan",
+            "C": "Choibalsan",
+            "D": "Ulaanbaatar"
+          },
+          "explanation": "Ulaanbaatar ist die Hauptstadt der Mongolei."
+        },
+        "ar": {
+          "question": "ما عاصمة منغوليا؟",
+          "options": {
+            "A": "إردينيت",
+            "B": "دارخان",
+            "C": "تشويبالسان",
+            "D": "أولان باتور"
+          },
+          "explanation": "أولان باتور هي عاصمة منغوليا."
+        },
+        "zh-CN": {
+          "question": "蒙古国的首都是哪里？",
+          "options": {
+            "A": "额尔登特",
+            "B": "达尔汗",
+            "C": "乔巴山",
+            "D": "乌兰巴托"
+          },
+          "explanation": "乌兰巴托是蒙古国的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-005",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Myanmar (Birmanie) ?",
+          "options": {
+            "A": "Naypyidaw",
+            "B": "Yangon",
+            "C": "Mandalay",
+            "D": "Bago"
+          },
+          "explanation": "Naypyidaw est la capitale du Myanmar depuis 2005."
+        },
+        "en": {
+          "question": "What is the capital of Myanmar?",
+          "options": {
+            "A": "Naypyidaw",
+            "B": "Yangon",
+            "C": "Mandalay",
+            "D": "Bago"
+          },
+          "explanation": "Naypyidaw has been Myanmar's capital since 2005."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Myanmar?",
+          "options": {
+            "A": "Naypyidaw",
+            "B": "Yangón",
+            "C": "Mandalay",
+            "D": "Bago"
+          },
+          "explanation": "Naypyidaw es la capital de Myanmar desde 2005."
+        },
+        "pt": {
+          "question": "Qual é a capital de Mianmar?",
+          "options": {
+            "A": "Naypyidaw",
+            "B": "Yangon",
+            "C": "Mandalay",
+            "D": "Bago"
+          },
+          "explanation": "Naypyidaw é a capital de Mianmar desde 2005."
+        },
+        "ht": {
+          "question": "Ki kapital Myanma?",
+          "options": {
+            "A": "Naypyidaw",
+            "B": "Yangon",
+            "C": "Mandalay",
+            "D": "Bago"
+          },
+          "explanation": "Naypyidaw se kapital Myanma depi 2005."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Myanmars?",
+          "options": {
+            "A": "Naypyidaw",
+            "B": "Yangon",
+            "C": "Mandalay",
+            "D": "Bago"
+          },
+          "explanation": "Naypyidaw ist seit 2005 die Hauptstadt Myanmars."
+        },
+        "ar": {
+          "question": "ما عاصمة ميانمار؟",
+          "options": {
+            "A": "نايبيداو",
+            "B": "يانغون",
+            "C": "ماندالاي",
+            "D": "باغو"
+          },
+          "explanation": "نايبيداو هي عاصمة ميانمار منذ عام 2005."
+        },
+        "zh-CN": {
+          "question": "缅甸的首都是哪里？",
+          "options": {
+            "A": "内比都",
+            "B": "仰光",
+            "C": "曼德勒",
+            "D": "勃固"
+          },
+          "explanation": "内比都是缅甸自2005年以来的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Népal ?",
+          "options": {
+            "A": "Pokhara",
+            "B": "Katmandou",
+            "C": "Lalitpur",
+            "D": "Biratnagar"
+          },
+          "explanation": "Katmandou est la capitale du Népal."
+        },
+        "en": {
+          "question": "What is the capital of Nepal?",
+          "options": {
+            "A": "Pokhara",
+            "B": "Kathmandu",
+            "C": "Lalitpur",
+            "D": "Biratnagar"
+          },
+          "explanation": "Kathmandu is the capital of Nepal."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Nepal?",
+          "options": {
+            "A": "Pokhara",
+            "B": "Katmandú",
+            "C": "Lalitpur",
+            "D": "Biratnagar"
+          },
+          "explanation": "Katmandú es la capital de Nepal."
+        },
+        "pt": {
+          "question": "Qual é a capital do Nepal?",
+          "options": {
+            "A": "Pokhara",
+            "B": "Catmandu",
+            "C": "Lalitpur",
+            "D": "Biratnagar"
+          },
+          "explanation": "Catmandu é a capital do Nepal."
+        },
+        "ht": {
+          "question": "Ki kapital Nepal?",
+          "options": {
+            "A": "Pokhara",
+            "B": "Katmandou",
+            "C": "Lalitpur",
+            "D": "Biratnagar"
+          },
+          "explanation": "Katmandou se kapital Nepal."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Nepals?",
+          "options": {
+            "A": "Pokhara",
+            "B": "Kathmandu",
+            "C": "Lalitpur",
+            "D": "Biratnagar"
+          },
+          "explanation": "Kathmandu ist die Hauptstadt Nepals."
+        },
+        "ar": {
+          "question": "ما عاصمة نيبال؟",
+          "options": {
+            "A": "بوخارا",
+            "B": "كاتماندو",
+            "C": "لاليتبور",
+            "D": "بيراتناغار"
+          },
+          "explanation": "كاتماندو هي عاصمة نيبال."
+        },
+        "zh-CN": {
+          "question": "尼泊尔的首都是哪里？",
+          "options": {
+            "A": "博卡拉",
+            "B": "加德满都",
+            "C": "拉利特布尔",
+            "D": "比拉特纳加尔"
+          },
+          "explanation": "加德满都是尼泊尔的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Corée du Nord ?",
+          "options": {
+            "A": "Séoul",
+            "B": "Kaesong",
+            "C": "Pyongyang",
+            "D": "Wonsan"
+          },
+          "explanation": "Pyongyang est la capitale de la Corée du Nord."
+        },
+        "en": {
+          "question": "What is the capital of North Korea?",
+          "options": {
+            "A": "Seoul",
+            "B": "Kaesong",
+            "C": "Pyongyang",
+            "D": "Wonsan"
+          },
+          "explanation": "Pyongyang is the capital of North Korea."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Corea del Norte?",
+          "options": {
+            "A": "Seúl",
+            "B": "Kaesong",
+            "C": "Pionyang",
+            "D": "Wonsan"
+          },
+          "explanation": "Pionyang es la capital de Corea del Norte."
+        },
+        "pt": {
+          "question": "Qual é a capital da Coreia do Norte?",
+          "options": {
+            "A": "Seul",
+            "B": "Kaesong",
+            "C": "Pyongyang",
+            "D": "Wonsan"
+          },
+          "explanation": "Pyongyang é a capital da Coreia do Norte."
+        },
+        "ht": {
+          "question": "Ki kapital Kore di Nò?",
+          "options": {
+            "A": "Seoul",
+            "B": "Kaesong",
+            "C": "Pyongyang",
+            "D": "Wonsan"
+          },
+          "explanation": "Pyongyang se kapital Kore di Nò."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Nordkoreas?",
+          "options": {
+            "A": "Seoul",
+            "B": "Kaesong",
+            "C": "Pjöngjang",
+            "D": "Wonsan"
+          },
+          "explanation": "Pjöngjang ist die Hauptstadt Nordkoreas."
+        },
+        "ar": {
+          "question": "ما عاصمة كوريا الشمالية؟",
+          "options": {
+            "A": "سيول",
+            "B": "كايسونغ",
+            "C": "بيونغ يانغ",
+            "D": "وونسان"
+          },
+          "explanation": "بيونغ يانغ هي عاصمة كوريا الشمالية."
+        },
+        "zh-CN": {
+          "question": "朝鲜的首都是哪里？",
+          "options": {
+            "A": "首尔",
+            "B": "开城",
+            "C": "平壤",
+            "D": "元山"
+          },
+          "explanation": "平壤是朝鲜的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale d'Oman ?",
+          "options": {
+            "A": "Salalah",
+            "B": "Nizwa",
+            "C": "Sohar",
+            "D": "Mascate"
+          },
+          "explanation": "Mascate est la capitale du sultanat d'Oman."
+        },
+        "en": {
+          "question": "What is the capital of Oman?",
+          "options": {
+            "A": "Salalah",
+            "B": "Nizwa",
+            "C": "Sohar",
+            "D": "Muscat"
+          },
+          "explanation": "Muscat is the capital of the Sultanate of Oman."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Omán?",
+          "options": {
+            "A": "Salalah",
+            "B": "Nizwa",
+            "C": "Sohar",
+            "D": "Mascate"
+          },
+          "explanation": "Mascate es la capital del sultanato de Omán."
+        },
+        "pt": {
+          "question": "Qual é a capital de Omã?",
+          "options": {
+            "A": "Salalah",
+            "B": "Nizwa",
+            "C": "Sohar",
+            "D": "Mascate"
+          },
+          "explanation": "Mascate é a capital do sultanato de Omã."
+        },
+        "ht": {
+          "question": "Ki kapital Omàn?",
+          "options": {
+            "A": "Salalah",
+            "B": "Nizwa",
+            "C": "Sohar",
+            "D": "Maskat"
+          },
+          "explanation": "Maskat se kapital sultanat Omàn."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Omans?",
+          "options": {
+            "A": "Salalah",
+            "B": "Nizwa",
+            "C": "Sohar",
+            "D": "Maskat"
+          },
+          "explanation": "Maskat ist die Hauptstadt des Sultanats Oman."
+        },
+        "ar": {
+          "question": "ما عاصمة سلطنة عُمان؟",
+          "options": {
+            "A": "صلالة",
+            "B": "نزوى",
+            "C": "صحار",
+            "D": "مسقط"
+          },
+          "explanation": "مسقط هي عاصمة سلطنة عُمان."
+        },
+        "zh-CN": {
+          "question": "阿曼的首都是哪里？",
+          "options": {
+            "A": "塞拉莱",
+            "B": "尼兹瓦",
+            "C": "苏哈尔",
+            "D": "马斯喀特"
+          },
+          "explanation": "马斯喀特是阿曼苏丹国的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Pakistan ?",
+          "options": {
+            "A": "Islamabad",
+            "B": "Karachi",
+            "C": "Lahore",
+            "D": "Peshawar"
+          },
+          "explanation": "Islamabad est la capitale du Pakistan."
+        },
+        "en": {
+          "question": "What is the capital of Pakistan?",
+          "options": {
+            "A": "Islamabad",
+            "B": "Karachi",
+            "C": "Lahore",
+            "D": "Peshawar"
+          },
+          "explanation": "Islamabad is the capital of Pakistan."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Pakistán?",
+          "options": {
+            "A": "Islamabad",
+            "B": "Karachi",
+            "C": "Lahore",
+            "D": "Peshawar"
+          },
+          "explanation": "Islamabad es la capital de Pakistán."
+        },
+        "pt": {
+          "question": "Qual é a capital do Paquistão?",
+          "options": {
+            "A": "Islamabad",
+            "B": "Carachi",
+            "C": "Lahore",
+            "D": "Peshawar"
+          },
+          "explanation": "Islamabad é a capital do Paquistão."
+        },
+        "ht": {
+          "question": "Ki kapital Pakistan?",
+          "options": {
+            "A": "Islamabad",
+            "B": "Karachi",
+            "C": "Lahore",
+            "D": "Peshawar"
+          },
+          "explanation": "Islamabad se kapital Pakistan."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Pakistans?",
+          "options": {
+            "A": "Islamabad",
+            "B": "Karatschi",
+            "C": "Lahore",
+            "D": "Peschawar"
+          },
+          "explanation": "Islamabad ist die Hauptstadt Pakistans."
+        },
+        "ar": {
+          "question": "ما عاصمة باكستان؟",
+          "options": {
+            "A": "إسلام آباد",
+            "B": "كراتشي",
+            "C": "لاهور",
+            "D": "بيشاور"
+          },
+          "explanation": "إسلام آباد هي عاصمة باكستان."
+        },
+        "zh-CN": {
+          "question": "巴基斯坦的首都是哪里？",
+          "options": {
+            "A": "伊斯兰堡",
+            "B": "卡拉奇",
+            "C": "拉合尔",
+            "D": "白沙瓦"
+          },
+          "explanation": "伊斯兰堡是巴基斯坦的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle ville est revendiquée comme capitale de la Palestine ?",
+          "options": {
+            "A": "Ramallah",
+            "B": "Jérusalem-Est",
+            "C": "Gaza",
+            "D": "Naplouse"
+          },
+          "explanation": "La Palestine revendique Jérusalem-Est comme capitale. Ramallah accueille une grande partie de son administration."
+        },
+        "en": {
+          "question": "Which city is claimed as the capital of Palestine?",
+          "options": {
+            "A": "Ramallah",
+            "B": "East Jerusalem",
+            "C": "Gaza",
+            "D": "Nablus"
+          },
+          "explanation": "Palestine claims East Jerusalem as its capital. Much of its administration operates from Ramallah."
+        },
+        "es": {
+          "question": "¿Qué ciudad reclama Palestina como su capital?",
+          "options": {
+            "A": "Ramala",
+            "B": "Jerusalén Este",
+            "C": "Gaza",
+            "D": "Nablus"
+          },
+          "explanation": "Palestina reclama Jerusalén Este como capital. Gran parte de su administración funciona desde Ramala."
+        },
+        "pt": {
+          "question": "Qual cidade a Palestina reivindica como sua capital?",
+          "options": {
+            "A": "Ramallah",
+            "B": "Jerusalém Oriental",
+            "C": "Gaza",
+            "D": "Nablus"
+          },
+          "explanation": "A Palestina reivindica Jerusalém Oriental como capital. Grande parte de sua administração funciona em Ramallah."
+        },
+        "ht": {
+          "question": "Ki vil Palestin reklame kòm kapital li?",
+          "options": {
+            "A": "Ramallah",
+            "B": "Jerizalèm Lès",
+            "C": "Gaza",
+            "D": "Nablus"
+          },
+          "explanation": "Palestin reklame Jerizalèm Lès kòm kapital li. Anpil nan administrasyon li fonksyone nan Ramallah."
+        },
+        "de": {
+          "question": "Welche Stadt beansprucht Palästina als Hauptstadt?",
+          "options": {
+            "A": "Ramallah",
+            "B": "Ostjerusalem",
+            "C": "Gaza",
+            "D": "Nablus"
+          },
+          "explanation": "Palästina beansprucht Ostjerusalem als Hauptstadt. Ein großer Teil der Verwaltung befindet sich in Ramallah."
+        },
+        "ar": {
+          "question": "ما المدينة التي تطالب بها فلسطين عاصمة لها؟",
+          "options": {
+            "A": "رام الله",
+            "B": "القدس الشرقية",
+            "C": "غزة",
+            "D": "نابلس"
+          },
+          "explanation": "تطالب فلسطين بالقدس الشرقية عاصمة لها، وتعمل أجزاء كبيرة من إدارتها من رام الله."
+        },
+        "zh-CN": {
+          "question": "巴勒斯坦宣称哪座城市为其首都？",
+          "options": {
+            "A": "拉姆安拉",
+            "B": "东耶路撒冷",
+            "C": "加沙",
+            "D": "纳布卢斯"
+          },
+          "explanation": "巴勒斯坦宣称东耶路撒冷为首都，其许多行政机构设在拉姆安拉。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-011",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Philippines ?",
+          "options": {
+            "A": "Cebu",
+            "B": "Davao",
+            "C": "Manille",
+            "D": "Quezon City"
+          },
+          "explanation": "Manille est la capitale des Philippines."
+        },
+        "en": {
+          "question": "What is the capital of the Philippines?",
+          "options": {
+            "A": "Cebu",
+            "B": "Davao",
+            "C": "Manila",
+            "D": "Quezon City"
+          },
+          "explanation": "Manila is the capital of the Philippines."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Filipinas?",
+          "options": {
+            "A": "Cebú",
+            "B": "Dávao",
+            "C": "Manila",
+            "D": "Ciudad Quezón"
+          },
+          "explanation": "Manila es la capital de Filipinas."
+        },
+        "pt": {
+          "question": "Qual é a capital das Filipinas?",
+          "options": {
+            "A": "Cebu",
+            "B": "Davao",
+            "C": "Manila",
+            "D": "Quezon City"
+          },
+          "explanation": "Manila é a capital das Filipinas."
+        },
+        "ht": {
+          "question": "Ki kapital Filipin?",
+          "options": {
+            "A": "Cebu",
+            "B": "Davao",
+            "C": "Manila",
+            "D": "Quezon City"
+          },
+          "explanation": "Manila se kapital Filipin."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Philippinen?",
+          "options": {
+            "A": "Cebu",
+            "B": "Davao",
+            "C": "Manila",
+            "D": "Quezon City"
+          },
+          "explanation": "Manila ist die Hauptstadt der Philippinen."
+        },
+        "ar": {
+          "question": "ما عاصمة الفلبين؟",
+          "options": {
+            "A": "سيبو",
+            "B": "دافاو",
+            "C": "مانيلا",
+            "D": "مدينة كيزون"
+          },
+          "explanation": "مانيلا هي عاصمة الفلبين."
+        },
+        "zh-CN": {
+          "question": "菲律宾的首都是哪里？",
+          "options": {
+            "A": "宿务",
+            "B": "达沃",
+            "C": "马尼拉",
+            "D": "奎松市"
+          },
+          "explanation": "马尼拉是菲律宾的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-012",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Qatar ?",
+          "options": {
+            "A": "Al Rayyan",
+            "B": "Al Wakrah",
+            "C": "Lusail",
+            "D": "Doha"
+          },
+          "explanation": "Doha est la capitale du Qatar."
+        },
+        "en": {
+          "question": "What is the capital of Qatar?",
+          "options": {
+            "A": "Al Rayyan",
+            "B": "Al Wakrah",
+            "C": "Lusail",
+            "D": "Doha"
+          },
+          "explanation": "Doha is the capital of Qatar."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Catar?",
+          "options": {
+            "A": "Al Rayyan",
+            "B": "Al Wakrah",
+            "C": "Lusail",
+            "D": "Doha"
+          },
+          "explanation": "Doha es la capital de Catar."
+        },
+        "pt": {
+          "question": "Qual é a capital do Catar?",
+          "options": {
+            "A": "Al Rayyan",
+            "B": "Al Wakrah",
+            "C": "Lusail",
+            "D": "Doha"
+          },
+          "explanation": "Doha é a capital do Catar."
+        },
+        "ht": {
+          "question": "Ki kapital Katar?",
+          "options": {
+            "A": "Al Rayyan",
+            "B": "Al Wakrah",
+            "C": "Lusail",
+            "D": "Doha"
+          },
+          "explanation": "Doha se kapital Katar."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Katars?",
+          "options": {
+            "A": "Al Rayyan",
+            "B": "Al Wakrah",
+            "C": "Lusail",
+            "D": "Doha"
+          },
+          "explanation": "Doha ist die Hauptstadt Katars."
+        },
+        "ar": {
+          "question": "ما عاصمة قطر؟",
+          "options": {
+            "A": "الريان",
+            "B": "الوكرة",
+            "C": "لوسيل",
+            "D": "الدوحة"
+          },
+          "explanation": "الدوحة هي عاصمة قطر."
+        },
+        "zh-CN": {
+          "question": "卡塔尔的首都是哪里？",
+          "options": {
+            "A": "赖扬",
+            "B": "沃克拉",
+            "C": "卢赛尔",
+            "D": "多哈"
+          },
+          "explanation": "多哈是卡塔尔的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-013",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Arabie saoudite ?",
+          "options": {
+            "A": "Riyad",
+            "B": "Djeddah",
+            "C": "La Mecque",
+            "D": "Médine"
+          },
+          "explanation": "Riyad est la capitale de l'Arabie saoudite."
+        },
+        "en": {
+          "question": "What is the capital of Saudi Arabia?",
+          "options": {
+            "A": "Riyadh",
+            "B": "Jeddah",
+            "C": "Mecca",
+            "D": "Medina"
+          },
+          "explanation": "Riyadh is the capital of Saudi Arabia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Arabia Saudita?",
+          "options": {
+            "A": "Riad",
+            "B": "Yeda",
+            "C": "La Meca",
+            "D": "Medina"
+          },
+          "explanation": "Riad es la capital de Arabia Saudita."
+        },
+        "pt": {
+          "question": "Qual é a capital da Arábia Saudita?",
+          "options": {
+            "A": "Riade",
+            "B": "Jeddah",
+            "C": "Meca",
+            "D": "Medina"
+          },
+          "explanation": "Riade é a capital da Arábia Saudita."
+        },
+        "ht": {
+          "question": "Ki kapital Arabi Sawoudit?",
+          "options": {
+            "A": "Riyad",
+            "B": "Jeddah",
+            "C": "Lamèk",
+            "D": "Medina"
+          },
+          "explanation": "Riyad se kapital Arabi Sawoudit."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Saudi-Arabiens?",
+          "options": {
+            "A": "Riad",
+            "B": "Dschidda",
+            "C": "Mekka",
+            "D": "Medina"
+          },
+          "explanation": "Riad ist die Hauptstadt Saudi-Arabiens."
+        },
+        "ar": {
+          "question": "ما عاصمة المملكة العربية السعودية؟",
+          "options": {
+            "A": "الرياض",
+            "B": "جدة",
+            "C": "مكة المكرمة",
+            "D": "المدينة المنورة"
+          },
+          "explanation": "الرياض هي عاصمة المملكة العربية السعودية."
+        },
+        "zh-CN": {
+          "question": "沙特阿拉伯的首都是哪里？",
+          "options": {
+            "A": "利雅得",
+            "B": "吉达",
+            "C": "麦加",
+            "D": "麦地那"
+          },
+          "explanation": "利雅得是沙特阿拉伯的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-014",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Singapour ?",
+          "options": {
+            "A": "Jurong",
+            "B": "Singapour",
+            "C": "Woodlands",
+            "D": "Tampines"
+          },
+          "explanation": "Singapour est une cité-État dont la ville principale constitue également la capitale."
+        },
+        "en": {
+          "question": "What is the capital of Singapore?",
+          "options": {
+            "A": "Jurong",
+            "B": "Singapore",
+            "C": "Woodlands",
+            "D": "Tampines"
+          },
+          "explanation": "Singapore is a city-state, and its principal city is also its capital."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Singapur?",
+          "options": {
+            "A": "Jurong",
+            "B": "Singapur",
+            "C": "Woodlands",
+            "D": "Tampines"
+          },
+          "explanation": "Singapur es una ciudad-Estado y su ciudad principal también es su capital."
+        },
+        "pt": {
+          "question": "Qual é a capital de Singapura?",
+          "options": {
+            "A": "Jurong",
+            "B": "Singapura",
+            "C": "Woodlands",
+            "D": "Tampines"
+          },
+          "explanation": "Singapura é uma cidade-Estado, e sua principal cidade também é sua capital."
+        },
+        "ht": {
+          "question": "Ki kapital Singapore?",
+          "options": {
+            "A": "Jurong",
+            "B": "Singapore",
+            "C": "Woodlands",
+            "D": "Tampines"
+          },
+          "explanation": "Singapore se yon vil-eta, epi vil prensipal li se kapital li tou."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Singapurs?",
+          "options": {
+            "A": "Jurong",
+            "B": "Singapur",
+            "C": "Woodlands",
+            "D": "Tampines"
+          },
+          "explanation": "Singapur ist ein Stadtstaat, dessen wichtigste Stadt zugleich die Hauptstadt ist."
+        },
+        "ar": {
+          "question": "ما عاصمة سنغافورة؟",
+          "options": {
+            "A": "جورونغ",
+            "B": "سنغافورة",
+            "C": "وودلاندز",
+            "D": "تامبينيس"
+          },
+          "explanation": "سنغافورة دولة مدينة، ومدينتها الرئيسية هي عاصمتها أيضاً."
+        },
+        "zh-CN": {
+          "question": "新加坡的首都是哪里？",
+          "options": {
+            "A": "裕廊",
+            "B": "新加坡",
+            "C": "兀兰",
+            "D": "淡滨尼"
+          },
+          "explanation": "新加坡是一个城邦，其主要城市同时也是首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-015",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Corée du Sud ?",
+          "options": {
+            "A": "Busan",
+            "B": "Incheon",
+            "C": "Séoul",
+            "D": "Daegu"
+          },
+          "explanation": "Séoul est la capitale de la Corée du Sud."
+        },
+        "en": {
+          "question": "What is the capital of South Korea?",
+          "options": {
+            "A": "Busan",
+            "B": "Incheon",
+            "C": "Seoul",
+            "D": "Daegu"
+          },
+          "explanation": "Seoul is the capital of South Korea."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Corea del Sur?",
+          "options": {
+            "A": "Busan",
+            "B": "Incheon",
+            "C": "Seúl",
+            "D": "Daegu"
+          },
+          "explanation": "Seúl es la capital de Corea del Sur."
+        },
+        "pt": {
+          "question": "Qual é a capital da Coreia do Sul?",
+          "options": {
+            "A": "Busan",
+            "B": "Incheon",
+            "C": "Seul",
+            "D": "Daegu"
+          },
+          "explanation": "Seul é a capital da Coreia do Sul."
+        },
+        "ht": {
+          "question": "Ki kapital Kore di Sid?",
+          "options": {
+            "A": "Busan",
+            "B": "Incheon",
+            "C": "Seoul",
+            "D": "Daegu"
+          },
+          "explanation": "Seoul se kapital Kore di Sid."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Südkoreas?",
+          "options": {
+            "A": "Busan",
+            "B": "Incheon",
+            "C": "Seoul",
+            "D": "Daegu"
+          },
+          "explanation": "Seoul ist die Hauptstadt Südkoreas."
+        },
+        "ar": {
+          "question": "ما عاصمة كوريا الجنوبية؟",
+          "options": {
+            "A": "بوسان",
+            "B": "إنتشون",
+            "C": "سيول",
+            "D": "دايغو"
+          },
+          "explanation": "سيول هي عاصمة كوريا الجنوبية."
+        },
+        "zh-CN": {
+          "question": "韩国的首都是哪里？",
+          "options": {
+            "A": "釜山",
+            "B": "仁川",
+            "C": "首尔",
+            "D": "大邱"
+          },
+          "explanation": "首尔是韩国的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-016",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale législative du Sri Lanka ?",
+          "options": {
+            "A": "Colombo",
+            "B": "Kandy",
+            "C": "Galle",
+            "D": "Sri Jayawardenepura Kotte"
+          },
+          "explanation": "Sri Jayawardenepura Kotte accueille le Parlement. Colombo reste le principal centre commercial et administratif."
+        },
+        "en": {
+          "question": "What is the legislative capital of Sri Lanka?",
+          "options": {
+            "A": "Colombo",
+            "B": "Kandy",
+            "C": "Galle",
+            "D": "Sri Jayawardenepura Kotte"
+          },
+          "explanation": "Sri Jayawardenepura Kotte is home to Parliament. Colombo remains the main commercial and administrative center."
+        },
+        "es": {
+          "question": "¿Cuál es la capital legislativa de Sri Lanka?",
+          "options": {
+            "A": "Colombo",
+            "B": "Kandy",
+            "C": "Galle",
+            "D": "Sri Jayawardenepura Kotte"
+          },
+          "explanation": "Sri Jayawardenepura Kotte alberga el Parlamento. Colombo sigue siendo el principal centro comercial y administrativo."
+        },
+        "pt": {
+          "question": "Qual é a capital legislativa do Sri Lanka?",
+          "options": {
+            "A": "Colombo",
+            "B": "Kandy",
+            "C": "Galle",
+            "D": "Sri Jayawardenepura Kotte"
+          },
+          "explanation": "Sri Jayawardenepura Kotte abriga o Parlamento. Colombo continua sendo o principal centro comercial e administrativo."
+        },
+        "ht": {
+          "question": "Ki kapital lejislatif Sri Lanka?",
+          "options": {
+            "A": "Colombo",
+            "B": "Kandy",
+            "C": "Galle",
+            "D": "Sri Jayawardenepura Kotte"
+          },
+          "explanation": "Sri Jayawardenepura Kotte se kote Palman an ye. Colombo rete prensipal sant komèsyal ak administratif la."
+        },
+        "de": {
+          "question": "Was ist die gesetzgebende Hauptstadt Sri Lankas?",
+          "options": {
+            "A": "Colombo",
+            "B": "Kandy",
+            "C": "Galle",
+            "D": "Sri Jayawardenepura Kotte"
+          },
+          "explanation": "Sri Jayawardenepura Kotte ist Sitz des Parlaments. Colombo bleibt das wichtigste Handels- und Verwaltungszentrum."
+        },
+        "ar": {
+          "question": "ما العاصمة التشريعية لسريلانكا؟",
+          "options": {
+            "A": "كولومبو",
+            "B": "كاندي",
+            "C": "غالي",
+            "D": "سري جاياواردنابورا كوتي"
+          },
+          "explanation": "تضم سري جاياواردنابورا كوتي البرلمان، بينما تظل كولومبو المركز التجاري والإداري الرئيسي."
+        },
+        "zh-CN": {
+          "question": "斯里兰卡的立法首都是哪里？",
+          "options": {
+            "A": "科伦坡",
+            "B": "康提",
+            "C": "加勒",
+            "D": "斯里贾亚瓦德纳普拉科特"
+          },
+          "explanation": "斯里贾亚瓦德纳普拉科特是议会所在地。科伦坡仍是主要商业和行政中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-017",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Syrie ?",
+          "options": {
+            "A": "Damas",
+            "B": "Alep",
+            "C": "Homs",
+            "D": "Lattaquié"
+          },
+          "explanation": "Damas est la capitale de la Syrie."
+        },
+        "en": {
+          "question": "What is the capital of Syria?",
+          "options": {
+            "A": "Damascus",
+            "B": "Aleppo",
+            "C": "Homs",
+            "D": "Latakia"
+          },
+          "explanation": "Damascus is the capital of Syria."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Siria?",
+          "options": {
+            "A": "Damasco",
+            "B": "Alepo",
+            "C": "Homs",
+            "D": "Latakia"
+          },
+          "explanation": "Damasco es la capital de Siria."
+        },
+        "pt": {
+          "question": "Qual é a capital da Síria?",
+          "options": {
+            "A": "Damasco",
+            "B": "Aleppo",
+            "C": "Homs",
+            "D": "Latakia"
+          },
+          "explanation": "Damasco é a capital da Síria."
+        },
+        "ht": {
+          "question": "Ki kapital Siri?",
+          "options": {
+            "A": "Damas",
+            "B": "Aleppo",
+            "C": "Homs",
+            "D": "Latakia"
+          },
+          "explanation": "Damas se kapital Siri."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Syriens?",
+          "options": {
+            "A": "Damaskus",
+            "B": "Aleppo",
+            "C": "Homs",
+            "D": "Latakia"
+          },
+          "explanation": "Damaskus ist die Hauptstadt Syriens."
+        },
+        "ar": {
+          "question": "ما عاصمة سوريا؟",
+          "options": {
+            "A": "دمشق",
+            "B": "حلب",
+            "C": "حمص",
+            "D": "اللاذقية"
+          },
+          "explanation": "دمشق هي عاصمة سوريا."
+        },
+        "zh-CN": {
+          "question": "叙利亚的首都是哪里？",
+          "options": {
+            "A": "大马士革",
+            "B": "阿勒颇",
+            "C": "霍姆斯",
+            "D": "拉塔基亚"
+          },
+          "explanation": "大马士革是叙利亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-018",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Tadjikistan ?",
+          "options": {
+            "A": "Khujand",
+            "B": "Douchanbé",
+            "C": "Kulob",
+            "D": "Bokhtar"
+          },
+          "explanation": "Douchanbé est la capitale du Tadjikistan."
+        },
+        "en": {
+          "question": "What is the capital of Tajikistan?",
+          "options": {
+            "A": "Khujand",
+            "B": "Dushanbe",
+            "C": "Kulob",
+            "D": "Bokhtar"
+          },
+          "explanation": "Dushanbe is the capital of Tajikistan."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Tayikistán?",
+          "options": {
+            "A": "Khujand",
+            "B": "Dusambé",
+            "C": "Kulob",
+            "D": "Bokhtar"
+          },
+          "explanation": "Dusambé es la capital de Tayikistán."
+        },
+        "pt": {
+          "question": "Qual é a capital do Tajiquistão?",
+          "options": {
+            "A": "Khujand",
+            "B": "Duchambé",
+            "C": "Kulob",
+            "D": "Bokhtar"
+          },
+          "explanation": "Duchambé é a capital do Tajiquistão."
+        },
+        "ht": {
+          "question": "Ki kapital Tadjikistan?",
+          "options": {
+            "A": "Khujand",
+            "B": "Douchanbe",
+            "C": "Kulob",
+            "D": "Bokhtar"
+          },
+          "explanation": "Douchanbe se kapital Tadjikistan."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Tadschikistans?",
+          "options": {
+            "A": "Chudschand",
+            "B": "Duschanbe",
+            "C": "Kulob",
+            "D": "Bokhtar"
+          },
+          "explanation": "Duschanbe ist die Hauptstadt Tadschikistans."
+        },
+        "ar": {
+          "question": "ما عاصمة طاجيكستان؟",
+          "options": {
+            "A": "خوجاند",
+            "B": "دوشنبه",
+            "C": "كولوب",
+            "D": "بوختر"
+          },
+          "explanation": "دوشنبه هي عاصمة طاجيكستان."
+        },
+        "zh-CN": {
+          "question": "塔吉克斯坦的首都是哪里？",
+          "options": {
+            "A": "苦盏",
+            "B": "杜尚别",
+            "C": "库洛布",
+            "D": "博赫塔尔"
+          },
+          "explanation": "杜尚别是塔吉克斯坦的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-019",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Thaïlande ?",
+          "options": {
+            "A": "Chiang Mai",
+            "B": "Phuket",
+            "C": "Bangkok",
+            "D": "Pattaya"
+          },
+          "explanation": "Bangkok est la capitale de la Thaïlande."
+        },
+        "en": {
+          "question": "What is the capital of Thailand?",
+          "options": {
+            "A": "Chiang Mai",
+            "B": "Phuket",
+            "C": "Bangkok",
+            "D": "Pattaya"
+          },
+          "explanation": "Bangkok is the capital of Thailand."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Tailandia?",
+          "options": {
+            "A": "Chiang Mai",
+            "B": "Phuket",
+            "C": "Bangkok",
+            "D": "Pattaya"
+          },
+          "explanation": "Bangkok es la capital de Tailandia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Tailândia?",
+          "options": {
+            "A": "Chiang Mai",
+            "B": "Phuket",
+            "C": "Bangkok",
+            "D": "Pattaya"
+          },
+          "explanation": "Bangkok é a capital da Tailândia."
+        },
+        "ht": {
+          "question": "Ki kapital Tayilann?",
+          "options": {
+            "A": "Chiang Mai",
+            "B": "Phuket",
+            "C": "Bangkok",
+            "D": "Pattaya"
+          },
+          "explanation": "Bangkok se kapital Tayilann."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Thailands?",
+          "options": {
+            "A": "Chiang Mai",
+            "B": "Phuket",
+            "C": "Bangkok",
+            "D": "Pattaya"
+          },
+          "explanation": "Bangkok ist die Hauptstadt Thailands."
+        },
+        "ar": {
+          "question": "ما عاصمة تايلاند؟",
+          "options": {
+            "A": "شيانغ ماي",
+            "B": "بوكيت",
+            "C": "بانكوك",
+            "D": "باتايا"
+          },
+          "explanation": "بانكوك هي عاصمة تايلاند."
+        },
+        "zh-CN": {
+          "question": "泰国的首都是哪里？",
+          "options": {
+            "A": "清迈",
+            "B": "普吉岛",
+            "C": "曼谷",
+            "D": "芭堤雅"
+          },
+          "explanation": "曼谷是泰国的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-006-020",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Timor oriental ?",
+          "options": {
+            "A": "Baucau",
+            "B": "Suai",
+            "C": "Maliana",
+            "D": "Dili"
+          },
+          "explanation": "Dili est la capitale du Timor oriental."
+        },
+        "en": {
+          "question": "What is the capital of Timor-Leste?",
+          "options": {
+            "A": "Baucau",
+            "B": "Suai",
+            "C": "Maliana",
+            "D": "Dili"
+          },
+          "explanation": "Dili is the capital of Timor-Leste."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Timor Oriental?",
+          "options": {
+            "A": "Baucau",
+            "B": "Suai",
+            "C": "Maliana",
+            "D": "Dili"
+          },
+          "explanation": "Dili es la capital de Timor Oriental."
+        },
+        "pt": {
+          "question": "Qual é a capital de Timor-Leste?",
+          "options": {
+            "A": "Baucau",
+            "B": "Suai",
+            "C": "Maliana",
+            "D": "Díli"
+          },
+          "explanation": "Díli é a capital de Timor-Leste."
+        },
+        "ht": {
+          "question": "Ki kapital Timò oryantal?",
+          "options": {
+            "A": "Baucau",
+            "B": "Suai",
+            "C": "Maliana",
+            "D": "Dili"
+          },
+          "explanation": "Dili se kapital Timò oryantal."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von Timor-Leste?",
+          "options": {
+            "A": "Baucau",
+            "B": "Suai",
+            "C": "Maliana",
+            "D": "Dili"
+          },
+          "explanation": "Dili ist die Hauptstadt von Timor-Leste."
+        },
+        "ar": {
+          "question": "ما عاصمة تيمور الشرقية؟",
+          "options": {
+            "A": "باوكاو",
+            "B": "سواي",
+            "C": "ماليانا",
+            "D": "ديلي"
+          },
+          "explanation": "ديلي هي عاصمة تيمور الشرقية."
+        },
+        "zh-CN": {
+          "question": "东帝汶的首都是哪里？",
+          "options": {
+            "A": "包考",
+            "B": "苏艾",
+            "C": "马利亚纳",
+            "D": "帝力"
+          },
+          "explanation": "帝力是东帝汶的首都。"
+        }
+      }
+    }
+  ]
+}

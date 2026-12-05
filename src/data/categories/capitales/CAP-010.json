@@ -1,0 +1,1737 @@
+{
+  "id": "CAP-010",
+  "categoryId": "capitals",
+  "seriesId": "CAP-010",
+  "title": {
+    "fr": "Afrique, troisième partie",
+    "en": "Africa, Part Three",
+    "es": "África, tercera parte",
+    "pt": "África, terceira parte",
+    "ht": "Afrik, twazyèm pati",
+    "de": "Afrika, dritter Teil",
+    "ar": "أفريقيا، الجزء الثالث",
+    "zh-CN": "非洲第三部分"
+  },
+  "questions": [
+    {
+      "id": "CAP-010-001",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Rwanda ?",
+          "options": {
+            "A": "Kigali",
+            "B": "Butare",
+            "C": "Gisenyi",
+            "D": "Ruhengeri"
+          },
+          "explanation": "Kigali est la capitale du Rwanda."
+        },
+        "en": {
+          "question": "What is the capital of Rwanda?",
+          "options": {
+            "A": "Kigali",
+            "B": "Butare",
+            "C": "Gisenyi",
+            "D": "Ruhengeri"
+          },
+          "explanation": "Kigali is the capital of Rwanda."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Ruanda?",
+          "options": {
+            "A": "Kigali",
+            "B": "Butare",
+            "C": "Gisenyi",
+            "D": "Ruhengeri"
+          },
+          "explanation": "Kigali es la capital de Ruanda."
+        },
+        "pt": {
+          "question": "Qual é a capital do Ruanda?",
+          "options": {
+            "A": "Kigali",
+            "B": "Butare",
+            "C": "Gisenyi",
+            "D": "Ruhengeri"
+          },
+          "explanation": "Kigali é a capital do Ruanda."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Rwanda?",
+          "options": {
+            "A": "Kigali",
+            "B": "Butare",
+            "C": "Gisenyi",
+            "D": "Ruhengeri"
+          },
+          "explanation": "Kigali se kapital Rwanda."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Ruandas?",
+          "options": {
+            "A": "Kigali",
+            "B": "Butare",
+            "C": "Gisenyi",
+            "D": "Ruhengeri"
+          },
+          "explanation": "Kigali ist die Hauptstadt Ruandas."
+        },
+        "ar": {
+          "question": "ما عاصمة رواندا؟",
+          "options": {
+            "A": "كيغالي",
+            "B": "بوتاري",
+            "C": "غيسيني",
+            "D": "روهنغيري"
+          },
+          "explanation": "كيغالي هي عاصمة رواندا."
+        },
+        "zh-CN": {
+          "question": "卢旺达的首都是哪里？",
+          "options": {
+            "A": "基加利",
+            "B": "布塔雷",
+            "C": "吉塞尼",
+            "D": "鲁亨盖里"
+          },
+          "explanation": "基加利是卢旺达的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-002",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Sao Tomé-et-Principe ?",
+          "options": {
+            "A": "Santo António",
+            "B": "São Tomé",
+            "C": "Neves",
+            "D": "Trindade"
+          },
+          "explanation": "São Tomé est la capitale de l'État insulaire de Sao Tomé-et-Principe."
+        },
+        "en": {
+          "question": "What is the capital of São Tomé and Príncipe?",
+          "options": {
+            "A": "Santo António",
+            "B": "São Tomé",
+            "C": "Neves",
+            "D": "Trindade"
+          },
+          "explanation": "São Tomé is the capital of the island country of São Tomé and Príncipe."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Santo Tomé y Príncipe?",
+          "options": {
+            "A": "Santo António",
+            "B": "São Tomé",
+            "C": "Neves",
+            "D": "Trindade"
+          },
+          "explanation": "São Tomé es la capital de Santo Tomé y Príncipe."
+        },
+        "pt": {
+          "question": "Qual é a capital de São Tomé e Príncipe?",
+          "options": {
+            "A": "Santo António",
+            "B": "São Tomé",
+            "C": "Neves",
+            "D": "Trindade"
+          },
+          "explanation": "São Tomé é a capital de São Tomé e Príncipe."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Sao Tome ak Prinsip?",
+          "options": {
+            "A": "Santo António",
+            "B": "São Tomé",
+            "C": "Neves",
+            "D": "Trindade"
+          },
+          "explanation": "São Tomé se kapital peyi Sao Tome ak Prinsip."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von São Tomé und Príncipe?",
+          "options": {
+            "A": "Santo António",
+            "B": "São Tomé",
+            "C": "Neves",
+            "D": "Trindade"
+          },
+          "explanation": "São Tomé ist die Hauptstadt von São Tomé und Príncipe."
+        },
+        "ar": {
+          "question": "ما عاصمة ساو تومي وبرينسيب؟",
+          "options": {
+            "A": "سانتو أنطونيو",
+            "B": "ساو تومي",
+            "C": "نيفيس",
+            "D": "ترينداد"
+          },
+          "explanation": "ساو تومي هي عاصمة دولة ساو تومي وبرينسيب."
+        },
+        "zh-CN": {
+          "question": "圣多美和普林西比的首都是哪里？",
+          "options": {
+            "A": "圣安东尼奥",
+            "B": "圣多美",
+            "C": "内维斯",
+            "D": "特林达迪"
+          },
+          "explanation": "圣多美是圣多美和普林西比的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-003",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Sénégal ?",
+          "options": {
+            "A": "Thiès",
+            "B": "Saint-Louis",
+            "C": "Dakar",
+            "D": "Kaolack"
+          },
+          "explanation": "Dakar est la capitale du Sénégal, située sur la presqu'île du Cap-Vert."
+        },
+        "en": {
+          "question": "What is the capital of Senegal?",
+          "options": {
+            "A": "Thiès",
+            "B": "Saint-Louis",
+            "C": "Dakar",
+            "D": "Kaolack"
+          },
+          "explanation": "Dakar is Senegal's capital, located on the Cap-Vert Peninsula."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Senegal?",
+          "options": {
+            "A": "Thiès",
+            "B": "Saint-Louis",
+            "C": "Dakar",
+            "D": "Kaolack"
+          },
+          "explanation": "Dakar es la capital de Senegal y está situada en la península de Cabo Verde."
+        },
+        "pt": {
+          "question": "Qual é a capital do Senegal?",
+          "options": {
+            "A": "Thiès",
+            "B": "Saint-Louis",
+            "C": "Dakar",
+            "D": "Kaolack"
+          },
+          "explanation": "Dakar é a capital do Senegal, situada na península de Cabo Verde."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Senegal?",
+          "options": {
+            "A": "Thiès",
+            "B": "Saint-Louis",
+            "C": "Dakar",
+            "D": "Kaolack"
+          },
+          "explanation": "Dakar se kapital Senegal, sou preskil Kap Vè a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Senegals?",
+          "options": {
+            "A": "Thiès",
+            "B": "Saint-Louis",
+            "C": "Dakar",
+            "D": "Kaolack"
+          },
+          "explanation": "Dakar ist die Hauptstadt Senegals und liegt auf der Cap-Vert-Halbinsel."
+        },
+        "ar": {
+          "question": "ما عاصمة السنغال؟",
+          "options": {
+            "A": "تييس",
+            "B": "سان لويس",
+            "C": "داكار",
+            "D": "كاولاك"
+          },
+          "explanation": "داكار هي عاصمة السنغال وتقع في شبه جزيرة الرأس الأخضر."
+        },
+        "zh-CN": {
+          "question": "塞内加尔的首都是哪里？",
+          "options": {
+            "A": "捷斯",
+            "B": "圣路易",
+            "C": "达喀尔",
+            "D": "考拉克"
+          },
+          "explanation": "达喀尔是塞内加尔的首都，位于佛得角半岛。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale des Seychelles ?",
+          "options": {
+            "A": "Anse Boileau",
+            "B": "Beau Vallon",
+            "C": "Takamaka",
+            "D": "Victoria"
+          },
+          "explanation": "Victoria est la capitale des Seychelles, sur l'île de Mahé."
+        },
+        "en": {
+          "question": "What is the capital of Seychelles?",
+          "options": {
+            "A": "Anse Boileau",
+            "B": "Beau Vallon",
+            "C": "Takamaka",
+            "D": "Victoria"
+          },
+          "explanation": "Victoria is the capital of Seychelles, on the island of Mahé."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Seychelles?",
+          "options": {
+            "A": "Anse Boileau",
+            "B": "Beau Vallon",
+            "C": "Takamaka",
+            "D": "Victoria"
+          },
+          "explanation": "Victoria es la capital de Seychelles y está en la isla de Mahé."
+        },
+        "pt": {
+          "question": "Qual é a capital das Seicheles?",
+          "options": {
+            "A": "Anse Boileau",
+            "B": "Beau Vallon",
+            "C": "Takamaka",
+            "D": "Victoria"
+          },
+          "explanation": "Victoria é a capital das Seicheles, na ilha de Mahé."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Sesel?",
+          "options": {
+            "A": "Anse Boileau",
+            "B": "Beau Vallon",
+            "C": "Takamaka",
+            "D": "Victoria"
+          },
+          "explanation": "Victoria se kapital Sesel, sou zile Mahé."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Seychellen?",
+          "options": {
+            "A": "Anse Boileau",
+            "B": "Beau Vallon",
+            "C": "Takamaka",
+            "D": "Victoria"
+          },
+          "explanation": "Victoria ist die Hauptstadt der Seychellen auf der Insel Mahé."
+        },
+        "ar": {
+          "question": "ما عاصمة سيشل؟",
+          "options": {
+            "A": "أنس بوالو",
+            "B": "بو فالون",
+            "C": "تاكاماكا",
+            "D": "فيكتوريا"
+          },
+          "explanation": "فيكتوريا هي عاصمة سيشل وتقع في جزيرة ماهيه."
+        },
+        "zh-CN": {
+          "question": "塞舌尔的首都是哪里？",
+          "options": {
+            "A": "布瓦洛湾",
+            "B": "博瓦隆",
+            "C": "塔卡马卡",
+            "D": "维多利亚"
+          },
+          "explanation": "维多利亚是塞舌尔的首都，位于马埃岛。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-005",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Sierra Leone ?",
+          "options": {
+            "A": "Freetown",
+            "B": "Bo",
+            "C": "Kenema",
+            "D": "Makeni"
+          },
+          "explanation": "Freetown est la capitale de la Sierra Leone, sur la côte atlantique."
+        },
+        "en": {
+          "question": "What is the capital of Sierra Leone?",
+          "options": {
+            "A": "Freetown",
+            "B": "Bo",
+            "C": "Kenema",
+            "D": "Makeni"
+          },
+          "explanation": "Freetown is Sierra Leone's capital, on the Atlantic coast."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Sierra Leona?",
+          "options": {
+            "A": "Freetown",
+            "B": "Bo",
+            "C": "Kenema",
+            "D": "Makeni"
+          },
+          "explanation": "Freetown es la capital de Sierra Leona y está situada en la costa atlántica."
+        },
+        "pt": {
+          "question": "Qual é a capital da Serra Leoa?",
+          "options": {
+            "A": "Freetown",
+            "B": "Bo",
+            "C": "Kenema",
+            "D": "Makeni"
+          },
+          "explanation": "Freetown é a capital da Serra Leoa, na costa atlântica."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Syera Leyòn?",
+          "options": {
+            "A": "Freetown",
+            "B": "Bo",
+            "C": "Kenema",
+            "D": "Makeni"
+          },
+          "explanation": "Freetown se kapital Syera Leyòn, sou kòt Atlantik la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Sierra Leones?",
+          "options": {
+            "A": "Freetown",
+            "B": "Bo",
+            "C": "Kenema",
+            "D": "Makeni"
+          },
+          "explanation": "Freetown ist die Hauptstadt Sierra Leones an der Atlantikküste."
+        },
+        "ar": {
+          "question": "ما عاصمة سيراليون؟",
+          "options": {
+            "A": "فريتاون",
+            "B": "بو",
+            "C": "كينما",
+            "D": "ماكيني"
+          },
+          "explanation": "فريتاون هي عاصمة سيراليون وتقع على ساحل المحيط الأطلسي."
+        },
+        "zh-CN": {
+          "question": "塞拉利昂的首都是哪里？",
+          "options": {
+            "A": "弗里敦",
+            "B": "博城",
+            "C": "凯内马",
+            "D": "马克尼"
+          },
+          "explanation": "弗里敦是塞拉利昂的首都，位于大西洋沿岸。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-006",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Somalie ?",
+          "options": {
+            "A": "Hargeisa",
+            "B": "Mogadiscio",
+            "C": "Kismayo",
+            "D": "Bosaso"
+          },
+          "explanation": "Mogadiscio est la capitale de la Somalie, sur la côte de l'océan Indien."
+        },
+        "en": {
+          "question": "What is the capital of Somalia?",
+          "options": {
+            "A": "Hargeisa",
+            "B": "Mogadishu",
+            "C": "Kismayo",
+            "D": "Bosaso"
+          },
+          "explanation": "Mogadishu is Somalia's capital, on the Indian Ocean coast."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Somalia?",
+          "options": {
+            "A": "Hargeisa",
+            "B": "Mogadiscio",
+            "C": "Kismayo",
+            "D": "Bosaso"
+          },
+          "explanation": "Mogadiscio es la capital de Somalia y está situada en la costa del océano Índico."
+        },
+        "pt": {
+          "question": "Qual é a capital da Somália?",
+          "options": {
+            "A": "Hargeisa",
+            "B": "Mogadíscio",
+            "C": "Kismayo",
+            "D": "Bosaso"
+          },
+          "explanation": "Mogadíscio é a capital da Somália, na costa do oceano Índico."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Somali?",
+          "options": {
+            "A": "Hargeisa",
+            "B": "Mogadiscio",
+            "C": "Kismayo",
+            "D": "Bosaso"
+          },
+          "explanation": "Mogadiscio se kapital Somali, sou kòt Oseyan Endyen an."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Somalias?",
+          "options": {
+            "A": "Hargeisa",
+            "B": "Mogadischu",
+            "C": "Kismayo",
+            "D": "Bosaso"
+          },
+          "explanation": "Mogadischu ist die Hauptstadt Somalias an der Küste des Indischen Ozeans."
+        },
+        "ar": {
+          "question": "ما عاصمة الصومال؟",
+          "options": {
+            "A": "هرجيسا",
+            "B": "مقديشو",
+            "C": "كيسمايو",
+            "D": "بوصاصو"
+          },
+          "explanation": "مقديشو هي عاصمة الصومال وتقع على ساحل المحيط الهندي."
+        },
+        "zh-CN": {
+          "question": "索马里的首都是哪里？",
+          "options": {
+            "A": "哈尔格萨",
+            "B": "摩加迪沙",
+            "C": "基斯马尤",
+            "D": "博萨索"
+          },
+          "explanation": "摩加迪沙是索马里的首都，位于印度洋沿岸。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-007",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Soudan ?",
+          "options": {
+            "A": "Port-Soudan",
+            "B": "Omdourman",
+            "C": "Khartoum",
+            "D": "Kassala"
+          },
+          "explanation": "Khartoum est la capitale du Soudan, au confluent du Nil Bleu et du Nil Blanc."
+        },
+        "en": {
+          "question": "What is the capital of Sudan?",
+          "options": {
+            "A": "Port Sudan",
+            "B": "Omdurman",
+            "C": "Khartoum",
+            "D": "Kassala"
+          },
+          "explanation": "Khartoum is Sudan's capital, at the meeting point of the Blue and White Nile."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Sudán?",
+          "options": {
+            "A": "Puerto Sudán",
+            "B": "Omdurmán",
+            "C": "Jartum",
+            "D": "Kassala"
+          },
+          "explanation": "Jartum es la capital de Sudán, donde se unen el Nilo Azul y el Nilo Blanco."
+        },
+        "pt": {
+          "question": "Qual é a capital do Sudão?",
+          "options": {
+            "A": "Port Sudan",
+            "B": "Omdurman",
+            "C": "Cartum",
+            "D": "Kassala"
+          },
+          "explanation": "Cartum é a capital do Sudão, na confluência do Nilo Azul com o Nilo Branco."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Soudan?",
+          "options": {
+            "A": "Port Soudan",
+            "B": "Omdourman",
+            "C": "Khartoum",
+            "D": "Kassala"
+          },
+          "explanation": "Khartoum se kapital Soudan, kote Nil Ble a ak Nil Blan an rankontre."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt des Sudan?",
+          "options": {
+            "A": "Port Sudan",
+            "B": "Omdurman",
+            "C": "Khartum",
+            "D": "Kassala"
+          },
+          "explanation": "Khartum ist die Hauptstadt des Sudan, am Zusammenfluss von Blauem und Weißem Nil."
+        },
+        "ar": {
+          "question": "ما عاصمة السودان؟",
+          "options": {
+            "A": "بورتسودان",
+            "B": "أم درمان",
+            "C": "الخرطوم",
+            "D": "كسلا"
+          },
+          "explanation": "الخرطوم هي عاصمة السودان عند ملتقى النيل الأزرق والنيل الأبيض."
+        },
+        "zh-CN": {
+          "question": "苏丹的首都是哪里？",
+          "options": {
+            "A": "苏丹港",
+            "B": "恩图曼",
+            "C": "喀土穆",
+            "D": "卡萨拉"
+          },
+          "explanation": "喀土穆是苏丹的首都，位于青尼罗河与白尼罗河交汇处。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-008",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Soudan du Sud ?",
+          "options": {
+            "A": "Wau",
+            "B": "Malakal",
+            "C": "Bor",
+            "D": "Djouba"
+          },
+          "explanation": "Djouba est la capitale du Soudan du Sud."
+        },
+        "en": {
+          "question": "What is the capital of South Sudan?",
+          "options": {
+            "A": "Wau",
+            "B": "Malakal",
+            "C": "Bor",
+            "D": "Juba"
+          },
+          "explanation": "Juba is the capital of South Sudan."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Sudán del Sur?",
+          "options": {
+            "A": "Wau",
+            "B": "Malakal",
+            "C": "Bor",
+            "D": "Yuba"
+          },
+          "explanation": "Yuba es la capital de Sudán del Sur."
+        },
+        "pt": {
+          "question": "Qual é a capital do Sudão do Sul?",
+          "options": {
+            "A": "Wau",
+            "B": "Malakal",
+            "C": "Bor",
+            "D": "Juba"
+          },
+          "explanation": "Juba é a capital do Sudão do Sul."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Soudan disid?",
+          "options": {
+            "A": "Wau",
+            "B": "Malakal",
+            "C": "Bor",
+            "D": "Juba"
+          },
+          "explanation": "Juba se kapital Soudan disid."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt des Südsudan?",
+          "options": {
+            "A": "Wau",
+            "B": "Malakal",
+            "C": "Bor",
+            "D": "Juba"
+          },
+          "explanation": "Juba ist die Hauptstadt des Südsudan."
+        },
+        "ar": {
+          "question": "ما عاصمة جنوب السودان؟",
+          "options": {
+            "A": "واو",
+            "B": "ملكال",
+            "C": "بور",
+            "D": "جوبا"
+          },
+          "explanation": "جوبا هي عاصمة جنوب السودان."
+        },
+        "zh-CN": {
+          "question": "南苏丹的首都是哪里？",
+          "options": {
+            "A": "瓦乌",
+            "B": "马拉卡勒",
+            "C": "博尔",
+            "D": "朱巴"
+          },
+          "explanation": "朱巴是南苏丹的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-009",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Tanzanie ?",
+          "options": {
+            "A": "Dodoma",
+            "B": "Dar es Salaam",
+            "C": "Arusha",
+            "D": "Mwanza"
+          },
+          "explanation": "Dodoma est la capitale officielle de la Tanzanie. Dar es Salaam reste son principal centre économique."
+        },
+        "en": {
+          "question": "What is the capital of Tanzania?",
+          "options": {
+            "A": "Dodoma",
+            "B": "Dar es Salaam",
+            "C": "Arusha",
+            "D": "Mwanza"
+          },
+          "explanation": "Dodoma is Tanzania's official capital. Dar es Salaam remains its main economic center."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Tanzania?",
+          "options": {
+            "A": "Dodoma",
+            "B": "Dar es Salaam",
+            "C": "Arusha",
+            "D": "Mwanza"
+          },
+          "explanation": "Dodoma es la capital oficial de Tanzania. Dar es Salaam sigue siendo su principal centro económico."
+        },
+        "pt": {
+          "question": "Qual é a capital da Tanzânia?",
+          "options": {
+            "A": "Dodoma",
+            "B": "Dar es Salaam",
+            "C": "Arusha",
+            "D": "Mwanza"
+          },
+          "explanation": "Dodoma é a capital oficial da Tanzânia. Dar es Salaam continua a ser o seu principal centro económico."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Tanzani?",
+          "options": {
+            "A": "Dodoma",
+            "B": "Dar es Salaam",
+            "C": "Arusha",
+            "D": "Mwanza"
+          },
+          "explanation": "Dodoma se kapital ofisyèl Tanzani. Dar es Salaam rete prensipal sant ekonomik li."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Tansanias?",
+          "options": {
+            "A": "Dodoma",
+            "B": "Daressalam",
+            "C": "Arusha",
+            "D": "Mwanza"
+          },
+          "explanation": "Dodoma ist die offizielle Hauptstadt Tansanias. Daressalam bleibt das wichtigste Wirtschaftszentrum."
+        },
+        "ar": {
+          "question": "ما عاصمة تنزانيا؟",
+          "options": {
+            "A": "دودوما",
+            "B": "دار السلام",
+            "C": "أروشا",
+            "D": "موانزا"
+          },
+          "explanation": "دودوما هي العاصمة الرسمية لتنزانيا، بينما تظل دار السلام مركزها الاقتصادي الرئيسي."
+        },
+        "zh-CN": {
+          "question": "坦桑尼亚的首都是哪里？",
+          "options": {
+            "A": "多多马",
+            "B": "达累斯萨拉姆",
+            "C": "阿鲁沙",
+            "D": "姆万扎"
+          },
+          "explanation": "多多马是坦桑尼亚的法定首都，达累斯萨拉姆仍是其主要经济中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-010",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Togo ?",
+          "options": {
+            "A": "Kara",
+            "B": "Lomé",
+            "C": "Sokodé",
+            "D": "Atakpamé"
+          },
+          "explanation": "Lomé est la capitale du Togo, sur le golfe de Guinée."
+        },
+        "en": {
+          "question": "What is the capital of Togo?",
+          "options": {
+            "A": "Kara",
+            "B": "Lomé",
+            "C": "Sokodé",
+            "D": "Atakpamé"
+          },
+          "explanation": "Lomé is Togo's capital, on the Gulf of Guinea."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Togo?",
+          "options": {
+            "A": "Kara",
+            "B": "Lomé",
+            "C": "Sokodé",
+            "D": "Atakpamé"
+          },
+          "explanation": "Lomé es la capital de Togo, situada en el golfo de Guinea."
+        },
+        "pt": {
+          "question": "Qual é a capital do Togo?",
+          "options": {
+            "A": "Kara",
+            "B": "Lomé",
+            "C": "Sokodé",
+            "D": "Atakpamé"
+          },
+          "explanation": "Lomé é a capital do Togo, no golfo da Guiné."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Togo?",
+          "options": {
+            "A": "Kara",
+            "B": "Lomé",
+            "C": "Sokodé",
+            "D": "Atakpamé"
+          },
+          "explanation": "Lomé se kapital Togo, sou Gòlf Gine a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Togos?",
+          "options": {
+            "A": "Kara",
+            "B": "Lomé",
+            "C": "Sokodé",
+            "D": "Atakpamé"
+          },
+          "explanation": "Lomé ist die Hauptstadt Togos am Golf von Guinea."
+        },
+        "ar": {
+          "question": "ما عاصمة توغو؟",
+          "options": {
+            "A": "كارا",
+            "B": "لومي",
+            "C": "سوكودي",
+            "D": "أتاكامي"
+          },
+          "explanation": "لومي هي عاصمة توغو وتقع على خليج غينيا."
+        },
+        "zh-CN": {
+          "question": "多哥的首都是哪里？",
+          "options": {
+            "A": "卡拉",
+            "B": "洛美",
+            "C": "索科德",
+            "D": "阿塔帕梅"
+          },
+          "explanation": "洛美是多哥的首都，位于几内亚湾沿岸。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-011",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Tunisie ?",
+          "options": {
+            "A": "Sfax",
+            "B": "Sousse",
+            "C": "Tunis",
+            "D": "Kairouan"
+          },
+          "explanation": "Tunis est la capitale de la Tunisie, dans le nord du pays."
+        },
+        "en": {
+          "question": "What is the capital of Tunisia?",
+          "options": {
+            "A": "Sfax",
+            "B": "Sousse",
+            "C": "Tunis",
+            "D": "Kairouan"
+          },
+          "explanation": "Tunis is Tunisia's capital, in the north of the country."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Túnez?",
+          "options": {
+            "A": "Sfax",
+            "B": "Susa",
+            "C": "Túnez",
+            "D": "Kairuán"
+          },
+          "explanation": "Túnez es la capital del país y está situada en el norte."
+        },
+        "pt": {
+          "question": "Qual é a capital da Tunísia?",
+          "options": {
+            "A": "Sfax",
+            "B": "Sousse",
+            "C": "Tunes",
+            "D": "Cairuão"
+          },
+          "explanation": "Tunes é a capital da Tunísia, no norte do país."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Tinizi?",
+          "options": {
+            "A": "Sfax",
+            "B": "Sousse",
+            "C": "Tunis",
+            "D": "Kairouan"
+          },
+          "explanation": "Tunis se kapital Tinizi, nan nò peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Tunesiens?",
+          "options": {
+            "A": "Sfax",
+            "B": "Sousse",
+            "C": "Tunis",
+            "D": "Kairouan"
+          },
+          "explanation": "Tunis ist die Hauptstadt Tunesiens im Norden des Landes."
+        },
+        "ar": {
+          "question": "ما عاصمة تونس؟",
+          "options": {
+            "A": "صفاقس",
+            "B": "سوسة",
+            "C": "تونس",
+            "D": "القيروان"
+          },
+          "explanation": "تونس هي عاصمة البلاد وتقع في شمالها."
+        },
+        "zh-CN": {
+          "question": "突尼斯的首都是哪里？",
+          "options": {
+            "A": "斯法克斯",
+            "B": "苏塞",
+            "C": "突尼斯市",
+            "D": "凯鲁万"
+          },
+          "explanation": "突尼斯市是突尼斯的首都，位于该国北部。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-012",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Ouganda ?",
+          "options": {
+            "A": "Entebbe",
+            "B": "Jinja",
+            "C": "Gulu",
+            "D": "Kampala"
+          },
+          "explanation": "Kampala est la capitale de l'Ouganda, près du lac Victoria."
+        },
+        "en": {
+          "question": "What is the capital of Uganda?",
+          "options": {
+            "A": "Entebbe",
+            "B": "Jinja",
+            "C": "Gulu",
+            "D": "Kampala"
+          },
+          "explanation": "Kampala is Uganda's capital, near Lake Victoria."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Uganda?",
+          "options": {
+            "A": "Entebbe",
+            "B": "Jinja",
+            "C": "Gulu",
+            "D": "Kampala"
+          },
+          "explanation": "Kampala es la capital de Uganda, cerca del lago Victoria."
+        },
+        "pt": {
+          "question": "Qual é a capital do Uganda?",
+          "options": {
+            "A": "Entebbe",
+            "B": "Jinja",
+            "C": "Gulu",
+            "D": "Kampala"
+          },
+          "explanation": "Kampala é a capital do Uganda, perto do lago Vitória."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Ouganda?",
+          "options": {
+            "A": "Entebbe",
+            "B": "Jinja",
+            "C": "Gulu",
+            "D": "Kampala"
+          },
+          "explanation": "Kampala se kapital Ouganda, toupre Lak Viktorya."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Ugandas?",
+          "options": {
+            "A": "Entebbe",
+            "B": "Jinja",
+            "C": "Gulu",
+            "D": "Kampala"
+          },
+          "explanation": "Kampala ist die Hauptstadt Ugandas und liegt nahe dem Victoriasee."
+        },
+        "ar": {
+          "question": "ما عاصمة أوغندا؟",
+          "options": {
+            "A": "عنتيبي",
+            "B": "جينجا",
+            "C": "غولو",
+            "D": "كمبالا"
+          },
+          "explanation": "كمبالا هي عاصمة أوغندا وتقع بالقرب من بحيرة فيكتوريا."
+        },
+        "zh-CN": {
+          "question": "乌干达的首都是哪里？",
+          "options": {
+            "A": "恩德培",
+            "B": "金贾",
+            "C": "古卢",
+            "D": "坎帕拉"
+          },
+          "explanation": "坎帕拉是乌干达的首都，靠近维多利亚湖。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-013",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Zambie ?",
+          "options": {
+            "A": "Lusaka",
+            "B": "Kitwe",
+            "C": "Ndola",
+            "D": "Livingstone"
+          },
+          "explanation": "Lusaka est la capitale de la Zambie et son principal centre politique."
+        },
+        "en": {
+          "question": "What is the capital of Zambia?",
+          "options": {
+            "A": "Lusaka",
+            "B": "Kitwe",
+            "C": "Ndola",
+            "D": "Livingstone"
+          },
+          "explanation": "Lusaka is Zambia's capital and its main political center."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Zambia?",
+          "options": {
+            "A": "Lusaka",
+            "B": "Kitwe",
+            "C": "Ndola",
+            "D": "Livingstone"
+          },
+          "explanation": "Lusaka es la capital de Zambia y su principal centro político."
+        },
+        "pt": {
+          "question": "Qual é a capital da Zâmbia?",
+          "options": {
+            "A": "Lusaka",
+            "B": "Kitwe",
+            "C": "Ndola",
+            "D": "Livingstone"
+          },
+          "explanation": "Lusaka é a capital da Zâmbia e o seu principal centro político."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Zanbi?",
+          "options": {
+            "A": "Lusaka",
+            "B": "Kitwe",
+            "C": "Ndola",
+            "D": "Livingstone"
+          },
+          "explanation": "Lusaka se kapital Zanbi epi se prensipal sant politik peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Sambias?",
+          "options": {
+            "A": "Lusaka",
+            "B": "Kitwe",
+            "C": "Ndola",
+            "D": "Livingstone"
+          },
+          "explanation": "Lusaka ist die Hauptstadt Sambias und sein wichtigstes politisches Zentrum."
+        },
+        "ar": {
+          "question": "ما عاصمة زامبيا؟",
+          "options": {
+            "A": "لوساكا",
+            "B": "كيتوي",
+            "C": "ندولا",
+            "D": "ليفينغستون"
+          },
+          "explanation": "لوساكا هي عاصمة زامبيا ومركزها السياسي الرئيسي."
+        },
+        "zh-CN": {
+          "question": "赞比亚的首都是哪里？",
+          "options": {
+            "A": "卢萨卡",
+            "B": "基特韦",
+            "C": "恩多拉",
+            "D": "利文斯顿"
+          },
+          "explanation": "卢萨卡是赞比亚的首都，也是该国主要的政治中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-014",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Zimbabwe ?",
+          "options": {
+            "A": "Bulawayo",
+            "B": "Harare",
+            "C": "Mutare",
+            "D": "Gweru"
+          },
+          "explanation": "Harare est la capitale du Zimbabwe."
+        },
+        "en": {
+          "question": "What is the capital of Zimbabwe?",
+          "options": {
+            "A": "Bulawayo",
+            "B": "Harare",
+            "C": "Mutare",
+            "D": "Gweru"
+          },
+          "explanation": "Harare is the capital of Zimbabwe."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Zimbabue?",
+          "options": {
+            "A": "Bulawayo",
+            "B": "Harare",
+            "C": "Mutare",
+            "D": "Gweru"
+          },
+          "explanation": "Harare es la capital de Zimbabue."
+        },
+        "pt": {
+          "question": "Qual é a capital do Zimbábue?",
+          "options": {
+            "A": "Bulawayo",
+            "B": "Harare",
+            "C": "Mutare",
+            "D": "Gweru"
+          },
+          "explanation": "Harare é a capital do Zimbábue."
+        },
+        "ht": {
+          "question": "Ki kapital peyi Zimbabwe?",
+          "options": {
+            "A": "Bulawayo",
+            "B": "Harare",
+            "C": "Mutare",
+            "D": "Gweru"
+          },
+          "explanation": "Harare se kapital Zimbabwe."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Simbabwes?",
+          "options": {
+            "A": "Bulawayo",
+            "B": "Harare",
+            "C": "Mutare",
+            "D": "Gweru"
+          },
+          "explanation": "Harare ist die Hauptstadt Simbabwes."
+        },
+        "ar": {
+          "question": "ما عاصمة زيمبابوي؟",
+          "options": {
+            "A": "بولاوايو",
+            "B": "هراري",
+            "C": "موتاري",
+            "D": "غويرو"
+          },
+          "explanation": "هراري هي عاصمة زيمبابوي."
+        },
+        "zh-CN": {
+          "question": "津巴布韦的首都是哪里？",
+          "options": {
+            "A": "布拉瓦约",
+            "B": "哈拉雷",
+            "C": "穆塔雷",
+            "D": "圭鲁"
+          },
+          "explanation": "哈拉雷是津巴布韦的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-015",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel est le chef-lieu de La Réunion, territoire français de l'océan Indien ?",
+          "options": {
+            "A": "Saint-Paul",
+            "B": "Saint-Pierre",
+            "C": "Saint-Denis",
+            "D": "Le Tampon"
+          },
+          "explanation": "Saint-Denis est le chef-lieu administratif de La Réunion, département français d'outre-mer."
+        },
+        "en": {
+          "question": "What is the administrative capital of Réunion, a French territory in the Indian Ocean?",
+          "options": {
+            "A": "Saint-Paul",
+            "B": "Saint-Pierre",
+            "C": "Saint-Denis",
+            "D": "Le Tampon"
+          },
+          "explanation": "Saint-Denis is the administrative capital of Réunion, a French overseas department."
+        },
+        "es": {
+          "question": "¿Cuál es la capital administrativa de Reunión, territorio francés del océano Índico?",
+          "options": {
+            "A": "Saint-Paul",
+            "B": "Saint-Pierre",
+            "C": "Saint-Denis",
+            "D": "Le Tampon"
+          },
+          "explanation": "Saint-Denis es la capital administrativa de Reunión, departamento francés de ultramar."
+        },
+        "pt": {
+          "question": "Qual é a capital administrativa da Reunião, território francês no oceano Índico?",
+          "options": {
+            "A": "Saint-Paul",
+            "B": "Saint-Pierre",
+            "C": "Saint-Denis",
+            "D": "Le Tampon"
+          },
+          "explanation": "Saint-Denis é a capital administrativa da Reunião, departamento ultramarino francês."
+        },
+        "ht": {
+          "question": "Ki vil ki sant administratif zile Reyinyon an, yon teritwa fransè nan Oseyan Endyen an?",
+          "options": {
+            "A": "Saint-Paul",
+            "B": "Saint-Pierre",
+            "C": "Saint-Denis",
+            "D": "Le Tampon"
+          },
+          "explanation": "Saint-Denis se sant administratif Reyinyon, yon depatman fransè lòt bò dlo."
+        },
+        "de": {
+          "question": "Was ist die Verwaltungshauptstadt von Réunion, einem französischen Gebiet im Indischen Ozean?",
+          "options": {
+            "A": "Saint-Paul",
+            "B": "Saint-Pierre",
+            "C": "Saint-Denis",
+            "D": "Le Tampon"
+          },
+          "explanation": "Saint-Denis ist die Verwaltungshauptstadt von Réunion, einem französischen Überseedepartement."
+        },
+        "ar": {
+          "question": "ما العاصمة الإدارية لريونيون، وهي إقليم فرنسي في المحيط الهندي؟",
+          "options": {
+            "A": "سان بول",
+            "B": "سان بيير",
+            "C": "سان دوني",
+            "D": "لو تامبون"
+          },
+          "explanation": "سان دوني هي العاصمة الإدارية لريونيون، وهي مقاطعة فرنسية وراء البحار."
+        },
+        "zh-CN": {
+          "question": "印度洋上的法国海外省留尼汪的行政中心是哪座城市？",
+          "options": {
+            "A": "圣保罗",
+            "B": "圣皮埃尔",
+            "C": "圣但尼",
+            "D": "勒唐蓬"
+          },
+          "explanation": "圣但尼是留尼汪的行政中心，留尼汪是法国海外省。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-016",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quel est le chef-lieu de Mayotte, département français d'outre-mer ?",
+          "options": {
+            "A": "Dzaoudzi",
+            "B": "Koungou",
+            "C": "Bandrélé",
+            "D": "Mamoudzou"
+          },
+          "explanation": "Mamoudzou est le chef-lieu administratif de Mayotte."
+        },
+        "en": {
+          "question": "What is the administrative capital of Mayotte, a French overseas department?",
+          "options": {
+            "A": "Dzaoudzi",
+            "B": "Koungou",
+            "C": "Bandrélé",
+            "D": "Mamoudzou"
+          },
+          "explanation": "Mamoudzou is the administrative capital of Mayotte."
+        },
+        "es": {
+          "question": "¿Cuál es la capital administrativa de Mayotte, departamento francés de ultramar?",
+          "options": {
+            "A": "Dzaoudzi",
+            "B": "Koungou",
+            "C": "Bandrélé",
+            "D": "Mamoudzou"
+          },
+          "explanation": "Mamoudzou es la capital administrativa de Mayotte."
+        },
+        "pt": {
+          "question": "Qual é a capital administrativa de Mayotte, departamento ultramarino francês?",
+          "options": {
+            "A": "Dzaoudzi",
+            "B": "Koungou",
+            "C": "Bandrélé",
+            "D": "Mamoudzou"
+          },
+          "explanation": "Mamoudzou é a capital administrativa de Mayotte."
+        },
+        "ht": {
+          "question": "Ki vil ki sant administratif Mayotte, yon depatman fransè lòt bò dlo?",
+          "options": {
+            "A": "Dzaoudzi",
+            "B": "Koungou",
+            "C": "Bandrélé",
+            "D": "Mamoudzou"
+          },
+          "explanation": "Mamoudzou se sant administratif Mayotte."
+        },
+        "de": {
+          "question": "Was ist die Verwaltungshauptstadt von Mayotte, einem französischen Überseedepartement?",
+          "options": {
+            "A": "Dzaoudzi",
+            "B": "Koungou",
+            "C": "Bandrélé",
+            "D": "Mamoudzou"
+          },
+          "explanation": "Mamoudzou ist die Verwaltungshauptstadt von Mayotte."
+        },
+        "ar": {
+          "question": "ما العاصمة الإدارية لمايوت، وهي مقاطعة فرنسية وراء البحار؟",
+          "options": {
+            "A": "دزاودزي",
+            "B": "كونغو",
+            "C": "باندريلي",
+            "D": "مامودزو"
+          },
+          "explanation": "مامودزو هي العاصمة الإدارية لمايوت."
+        },
+        "zh-CN": {
+          "question": "法国海外省马约特的行政中心是哪座城市？",
+          "options": {
+            "A": "扎乌济",
+            "B": "孔古",
+            "C": "邦德雷莱",
+            "D": "马穆楚"
+          },
+          "explanation": "马穆楚是马约特的行政中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-017",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelles villes sont les deux capitales co-officielles des îles Canaries, communauté autonome espagnole ?",
+          "options": {
+            "A": "Santa Cruz de Tenerife et Las Palmas de Gran Canaria",
+            "B": "Madrid et Barcelone",
+            "C": "Séville et Malaga",
+            "D": "Ceuta et Melilla"
+          },
+          "explanation": "Les îles Canaries ont deux capitales co-officielles : Santa Cruz de Tenerife et Las Palmas de Gran Canaria."
+        },
+        "en": {
+          "question": "Which cities are the two co-capitals of the Canary Islands, an autonomous community of Spain?",
+          "options": {
+            "A": "Santa Cruz de Tenerife and Las Palmas de Gran Canaria",
+            "B": "Madrid and Barcelona",
+            "C": "Seville and Málaga",
+            "D": "Ceuta and Melilla"
+          },
+          "explanation": "The Canary Islands have two co-capitals: Santa Cruz de Tenerife and Las Palmas de Gran Canaria."
+        },
+        "es": {
+          "question": "¿Qué ciudades son las dos capitales compartidas de las islas Canarias, comunidad autónoma española?",
+          "options": {
+            "A": "Santa Cruz de Tenerife y Las Palmas de Gran Canaria",
+            "B": "Madrid y Barcelona",
+            "C": "Sevilla y Málaga",
+            "D": "Ceuta y Melilla"
+          },
+          "explanation": "Las islas Canarias tienen dos capitales compartidas: Santa Cruz de Tenerife y Las Palmas de Gran Canaria."
+        },
+        "pt": {
+          "question": "Quais cidades são as duas capitais cooficiais das Ilhas Canárias, comunidade autónoma espanhola?",
+          "options": {
+            "A": "Santa Cruz de Tenerife e Las Palmas de Gran Canaria",
+            "B": "Madrid e Barcelona",
+            "C": "Sevilha e Málaga",
+            "D": "Ceuta e Melilla"
+          },
+          "explanation": "As Ilhas Canárias têm duas capitais cooficiais: Santa Cruz de Tenerife e Las Palmas de Gran Canaria."
+        },
+        "ht": {
+          "question": "Ki de vil ki de kapital ofisyèl Zile Kanari yo, yon kominote otonòm nan peyi Espay?",
+          "options": {
+            "A": "Santa Cruz de Tenerife ak Las Palmas de Gran Canaria",
+            "B": "Madrid ak Barcelona",
+            "C": "Seville ak Malaga",
+            "D": "Ceuta ak Melilla"
+          },
+          "explanation": "Zile Kanari yo gen de kapital ofisyèl: Santa Cruz de Tenerife ak Las Palmas de Gran Canaria."
+        },
+        "de": {
+          "question": "Welche Städte sind die beiden gleichberechtigten Hauptstädte der Kanarischen Inseln, einer autonomen Gemeinschaft Spaniens?",
+          "options": {
+            "A": "Santa Cruz de Tenerife und Las Palmas de Gran Canaria",
+            "B": "Madrid und Barcelona",
+            "C": "Sevilla und Málaga",
+            "D": "Ceuta und Melilla"
+          },
+          "explanation": "Die Kanarischen Inseln haben zwei gleichberechtigte Hauptstädte: Santa Cruz de Tenerife und Las Palmas de Gran Canaria."
+        },
+        "ar": {
+          "question": "ما المدينتان اللتان تشتركان في صفة العاصمة لجزر الكناري، وهي منطقة حكم ذاتي إسبانية؟",
+          "options": {
+            "A": "سانتا كروز دي تينيريفي ولاس بالماس دي غران كناريا",
+            "B": "مدريد وبرشلونة",
+            "C": "إشبيلية ومالقة",
+            "D": "سبتة ومليلية"
+          },
+          "explanation": "لجزر الكناري عاصمتان مشتركتان: سانتا كروز دي تينيريفي ولاس بالماس دي غران كناريا."
+        },
+        "zh-CN": {
+          "question": "西班牙加那利群岛自治区的两座共同首府是哪两座城市？",
+          "options": {
+            "A": "圣克鲁斯-德特内里费和大加那利岛拉斯帕尔马斯",
+            "B": "马德里和巴塞罗那",
+            "C": "塞维利亚和马拉加",
+            "D": "休达和梅利利亚"
+          },
+          "explanation": "加那利群岛有两座共同首府：圣克鲁斯-德特内里费和大加那利岛拉斯帕尔马斯。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-018",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quel est le centre administratif de Ceuta, ville autonome espagnole située en Afrique du Nord ?",
+          "options": {
+            "A": "Tétouan",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Tanger"
+          },
+          "explanation": "La ville de Ceuta est elle-même le centre administratif de cette ville autonome espagnole."
+        },
+        "en": {
+          "question": "What is the administrative center of Ceuta, a Spanish autonomous city in North Africa?",
+          "options": {
+            "A": "Tétouan",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Tangier"
+          },
+          "explanation": "The city of Ceuta itself is the administrative center of this Spanish autonomous city."
+        },
+        "es": {
+          "question": "¿Cuál es el centro administrativo de Ceuta, ciudad autónoma española situada en el norte de África?",
+          "options": {
+            "A": "Tetuán",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Tánger"
+          },
+          "explanation": "La propia ciudad de Ceuta es el centro administrativo de esta ciudad autónoma española."
+        },
+        "pt": {
+          "question": "Qual é o centro administrativo de Ceuta, cidade autónoma espanhola no Norte de África?",
+          "options": {
+            "A": "Tetuão",
+            "B": "Ceuta",
+            "C": "Melilha",
+            "D": "Tânger"
+          },
+          "explanation": "A própria cidade de Ceuta é o centro administrativo desta cidade autónoma espanhola."
+        },
+        "ht": {
+          "question": "Ki sant administratif Ceuta, yon vil otonòm panyòl ki nan Afrik di Nò?",
+          "options": {
+            "A": "Tétouan",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Tangier"
+          },
+          "explanation": "Vil Ceuta a se sant administratif pwòp teritwa otonòm panyòl sa a."
+        },
+        "de": {
+          "question": "Was ist das Verwaltungszentrum von Ceuta, einer spanischen autonomen Stadt in Nordafrika?",
+          "options": {
+            "A": "Tétouan",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Tanger"
+          },
+          "explanation": "Die Stadt Ceuta selbst ist das Verwaltungszentrum dieser spanischen autonomen Stadt."
+        },
+        "ar": {
+          "question": "ما المركز الإداري لمدينة سبتة، وهي مدينة ذات حكم ذاتي إسبانية في شمال أفريقيا؟",
+          "options": {
+            "A": "تطوان",
+            "B": "سبتة",
+            "C": "مليلية",
+            "D": "طنجة"
+          },
+          "explanation": "مدينة سبتة نفسها هي المركز الإداري لهذه المدينة الإسبانية ذات الحكم الذاتي."
+        },
+        "zh-CN": {
+          "question": "位于北非的西班牙自治市休达，其行政中心是哪座城市？",
+          "options": {
+            "A": "得土安",
+            "B": "休达",
+            "C": "梅利利亚",
+            "D": "丹吉尔"
+          },
+          "explanation": "休达市本身就是这座西班牙自治市的行政中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-019",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quel est le centre administratif de Melilla, ville autonome espagnole située en Afrique du Nord ?",
+          "options": {
+            "A": "Nador",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Al Hoceïma"
+          },
+          "explanation": "La ville de Melilla est elle-même le centre administratif de cette ville autonome espagnole."
+        },
+        "en": {
+          "question": "What is the administrative center of Melilla, a Spanish autonomous city in North Africa?",
+          "options": {
+            "A": "Nador",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Al Hoceima"
+          },
+          "explanation": "The city of Melilla itself is the administrative center of this Spanish autonomous city."
+        },
+        "es": {
+          "question": "¿Cuál es el centro administrativo de Melilla, ciudad autónoma española situada en el norte de África?",
+          "options": {
+            "A": "Nador",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Alhucemas"
+          },
+          "explanation": "La propia ciudad de Melilla es el centro administrativo de esta ciudad autónoma española."
+        },
+        "pt": {
+          "question": "Qual é o centro administrativo de Melilha, cidade autónoma espanhola no Norte de África?",
+          "options": {
+            "A": "Nador",
+            "B": "Ceuta",
+            "C": "Melilha",
+            "D": "Al Hoceima"
+          },
+          "explanation": "A própria cidade de Melilha é o centro administrativo desta cidade autónoma espanhola."
+        },
+        "ht": {
+          "question": "Ki sant administratif Melilla, yon vil otonòm panyòl ki nan Afrik di Nò?",
+          "options": {
+            "A": "Nador",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Al Hoceïma"
+          },
+          "explanation": "Vil Melilla a se sant administratif pwòp teritwa otonòm panyòl sa a."
+        },
+        "de": {
+          "question": "Was ist das Verwaltungszentrum von Melilla, einer spanischen autonomen Stadt in Nordafrika?",
+          "options": {
+            "A": "Nador",
+            "B": "Ceuta",
+            "C": "Melilla",
+            "D": "Al Hoceima"
+          },
+          "explanation": "Die Stadt Melilla selbst ist das Verwaltungszentrum dieser spanischen autonomen Stadt."
+        },
+        "ar": {
+          "question": "ما المركز الإداري لمدينة مليلية، وهي مدينة ذات حكم ذاتي إسبانية في شمال أفريقيا؟",
+          "options": {
+            "A": "الناظور",
+            "B": "سبتة",
+            "C": "مليلية",
+            "D": "الحسيمة"
+          },
+          "explanation": "مدينة مليلية نفسها هي المركز الإداري لهذه المدينة الإسبانية ذات الحكم الذاتي."
+        },
+        "zh-CN": {
+          "question": "位于北非的西班牙自治市梅利利亚，其行政中心是哪座城市？",
+          "options": {
+            "A": "纳祖尔",
+            "B": "休达",
+            "C": "梅利利亚",
+            "D": "胡塞马"
+          },
+          "explanation": "梅利利亚市本身就是这座西班牙自治市的行政中心。"
+        }
+      }
+    },
+    {
+      "id": "CAP-010-020",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Sainte-Hélène, territoire britannique d'outre-mer dans l'Atlantique Sud ?",
+          "options": {
+            "A": "Georgetown",
+            "B": "Jamestown (Gambie)",
+            "C": "Longwood",
+            "D": "Jamestown"
+          },
+          "explanation": "Jamestown est la capitale et le principal centre administratif de l'île de Sainte-Hélène."
+        },
+        "en": {
+          "question": "What is the capital of Saint Helena, a British Overseas Territory in the South Atlantic?",
+          "options": {
+            "A": "Georgetown",
+            "B": "Jamestown (The Gambia)",
+            "C": "Longwood",
+            "D": "Jamestown"
+          },
+          "explanation": "Jamestown is the capital and main administrative center of the island of Saint Helena."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Santa Elena, territorio británico de ultramar en el Atlántico Sur?",
+          "options": {
+            "A": "Georgetown",
+            "B": "Jamestown (Gambia)",
+            "C": "Longwood",
+            "D": "Jamestown"
+          },
+          "explanation": "Jamestown es la capital y el principal centro administrativo de la isla de Santa Elena."
+        },
+        "pt": {
+          "question": "Qual é a capital de Santa Helena, território britânico ultramarino no Atlântico Sul?",
+          "options": {
+            "A": "Georgetown",
+            "B": "Jamestown (Gâmbia)",
+            "C": "Longwood",
+            "D": "Jamestown"
+          },
+          "explanation": "Jamestown é a capital e o principal centro administrativo da ilha de Santa Helena."
+        },
+        "ht": {
+          "question": "Ki kapital zile Sent Elèn, yon teritwa britanik lòt bò dlo nan Atlantik Sid la?",
+          "options": {
+            "A": "Georgetown",
+            "B": "Jamestown (Gambi)",
+            "C": "Longwood",
+            "D": "Jamestown"
+          },
+          "explanation": "Jamestown se kapital ak prensipal sant administratif zile Sent Elèn."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt von St. Helena, einem britischen Überseegebiet im Südatlantik?",
+          "options": {
+            "A": "Georgetown",
+            "B": "Jamestown (Gambia)",
+            "C": "Longwood",
+            "D": "Jamestown"
+          },
+          "explanation": "Jamestown ist die Hauptstadt und das wichtigste Verwaltungszentrum der Insel St. Helena."
+        },
+        "ar": {
+          "question": "ما عاصمة سانت هيلينا، وهي إقليم بريطاني وراء البحار في جنوب المحيط الأطلسي؟",
+          "options": {
+            "A": "جورج تاون",
+            "B": "جيمستاون (غامبيا)",
+            "C": "لونغوود",
+            "D": "جيمستاون"
+          },
+          "explanation": "جيمستاون هي عاصمة جزيرة سانت هيلينا ومركزها الإداري الرئيسي."
+        },
+        "zh-CN": {
+          "question": "南大西洋上的英国海外领地圣赫勒拿岛，其首府是哪座城市？",
+          "options": {
+            "A": "乔治敦",
+            "B": "詹姆斯敦（冈比亚）",
+            "C": "朗伍德",
+            "D": "詹姆斯敦"
+          },
+          "explanation": "詹姆斯敦是圣赫勒拿岛的首府和主要行政中心。"
+        }
+      }
+    }
+  ]
+}

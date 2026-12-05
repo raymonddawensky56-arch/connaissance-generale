@@ -1,0 +1,1766 @@
+{
+  "seriesId": "CAP-004",
+  "categoryId": "capitals",
+  "questions": [
+    {
+      "id": "CAP-004-001",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Liechtenstein ?",
+          "options": {
+            "A": "Vaduz",
+            "B": "Balzers",
+            "C": "Schaan",
+            "D": "Triesen"
+          },
+          "explanation": "Vaduz est la capitale du Liechtenstein."
+        },
+        "en": {
+          "question": "What is the capital of Liechtenstein?",
+          "options": {
+            "A": "Vaduz",
+            "B": "Balzers",
+            "C": "Schaan",
+            "D": "Triesen"
+          },
+          "explanation": "Vaduz is the capital of Liechtenstein."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Liechtenstein?",
+          "options": {
+            "A": "Vaduz",
+            "B": "Balzers",
+            "C": "Schaan",
+            "D": "Triesen"
+          },
+          "explanation": "Vaduz es la capital de Liechtenstein."
+        },
+        "pt": {
+          "question": "Qual é a capital de Liechtenstein?",
+          "options": {
+            "A": "Vaduz",
+            "B": "Balzers",
+            "C": "Schaan",
+            "D": "Triesen"
+          },
+          "explanation": "Vaduz é a capital de Liechtenstein."
+        },
+        "ht": {
+          "question": "Ki kapital Liechtenstein?",
+          "options": {
+            "A": "Vaduz",
+            "B": "Balzers",
+            "C": "Schaan",
+            "D": "Triesen"
+          },
+          "explanation": "Vaduz se kapital Liechtenstein."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Liechtensteins?",
+          "options": {
+            "A": "Vaduz",
+            "B": "Balzers",
+            "C": "Schaan",
+            "D": "Triesen"
+          },
+          "explanation": "Vaduz ist die Hauptstadt Liechtensteins."
+        },
+        "ar": {
+          "question": "ما عاصمة ليختنشتاين؟",
+          "options": {
+            "A": "فادوتس",
+            "B": "بالزرس",
+            "C": "شان",
+            "D": "تريزن"
+          },
+          "explanation": "فادوتس هي عاصمة ليختنشتاين."
+        },
+        "zh-CN": {
+          "question": "列支敦士登的首都是哪里？",
+          "options": {
+            "A": "瓦杜兹",
+            "B": "巴尔策斯",
+            "C": "沙恩",
+            "D": "特里森"
+          },
+          "explanation": "瓦杜兹是列支敦士登的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-002",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Lituanie ?",
+          "options": {
+            "A": "Kaunas",
+            "B": "Vilnius",
+            "C": "Klaipėda",
+            "D": "Šiauliai"
+          },
+          "explanation": "Vilnius est la capitale de la Lituanie."
+        },
+        "en": {
+          "question": "What is the capital of Lithuania?",
+          "options": {
+            "A": "Kaunas",
+            "B": "Vilnius",
+            "C": "Klaipėda",
+            "D": "Šiauliai"
+          },
+          "explanation": "Vilnius is the capital of Lithuania."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Lituania?",
+          "options": {
+            "A": "Kaunas",
+            "B": "Vilna",
+            "C": "Klaipėda",
+            "D": "Šiauliai"
+          },
+          "explanation": "Vilna es la capital de Lituania."
+        },
+        "pt": {
+          "question": "Qual é a capital da Lituânia?",
+          "options": {
+            "A": "Kaunas",
+            "B": "Vilnius",
+            "C": "Klaipėda",
+            "D": "Šiauliai"
+          },
+          "explanation": "Vilnius é a capital da Lituânia."
+        },
+        "ht": {
+          "question": "Ki kapital Lityani?",
+          "options": {
+            "A": "Kaunas",
+            "B": "Vilnius",
+            "C": "Klaipėda",
+            "D": "Šiauliai"
+          },
+          "explanation": "Vilnius se kapital Lityani."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Litauens?",
+          "options": {
+            "A": "Kaunas",
+            "B": "Vilnius",
+            "C": "Klaipėda",
+            "D": "Šiauliai"
+          },
+          "explanation": "Vilnius ist die Hauptstadt Litauens."
+        },
+        "ar": {
+          "question": "ما عاصمة ليتوانيا؟",
+          "options": {
+            "A": "كاوناس",
+            "B": "فيلنيوس",
+            "C": "كلايبيدا",
+            "D": "شياولياي"
+          },
+          "explanation": "فيلنيوس هي عاصمة ليتوانيا."
+        },
+        "zh-CN": {
+          "question": "立陶宛的首都是哪里？",
+          "options": {
+            "A": "考纳斯",
+            "B": "维尔纽斯",
+            "C": "克莱佩达",
+            "D": "希奥利艾"
+          },
+          "explanation": "维尔纽斯是立陶宛的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-003",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Luxembourg ?",
+          "options": {
+            "A": "Esch-sur-Alzette",
+            "B": "Differdange",
+            "C": "Luxembourg",
+            "D": "Dudelange"
+          },
+          "explanation": "Luxembourg est la capitale du pays."
+        },
+        "en": {
+          "question": "What is the capital of Luxembourg?",
+          "options": {
+            "A": "Esch-sur-Alzette",
+            "B": "Differdange",
+            "C": "Luxembourg City",
+            "D": "Dudelange"
+          },
+          "explanation": "Luxembourg City is the capital of the country."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Luxemburgo?",
+          "options": {
+            "A": "Esch-sur-Alzette",
+            "B": "Differdange",
+            "C": "Luxemburgo",
+            "D": "Dudelange"
+          },
+          "explanation": "Luxemburgo es la capital del país."
+        },
+        "pt": {
+          "question": "Qual é a capital de Luxemburgo?",
+          "options": {
+            "A": "Esch-sur-Alzette",
+            "B": "Differdange",
+            "C": "Luxemburgo",
+            "D": "Dudelange"
+          },
+          "explanation": "Luxemburgo é a capital do país."
+        },
+        "ht": {
+          "question": "Ki kapital Liksanbou?",
+          "options": {
+            "A": "Esch-sur-Alzette",
+            "B": "Differdange",
+            "C": "Liksanbou",
+            "D": "Dudelange"
+          },
+          "explanation": "Liksanbou se kapital peyi a."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Luxemburgs?",
+          "options": {
+            "A": "Esch-sur-Alzette",
+            "B": "Differdange",
+            "C": "Luxemburg",
+            "D": "Dudelange"
+          },
+          "explanation": "Luxemburg ist die Hauptstadt des Landes."
+        },
+        "ar": {
+          "question": "ما عاصمة لوكسمبورغ؟",
+          "options": {
+            "A": "إيش سور ألزيت",
+            "B": "ديفردانج",
+            "C": "لوكسمبورغ",
+            "D": "دوديلانج"
+          },
+          "explanation": "لوكسمبورغ هي عاصمة البلاد."
+        },
+        "zh-CN": {
+          "question": "卢森堡的首都是哪里？",
+          "options": {
+            "A": "埃施叙尔阿尔泽特",
+            "B": "迪弗当日",
+            "C": "卢森堡市",
+            "D": "迪德朗日"
+          },
+          "explanation": "卢森堡市是该国首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-004",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Malte ?",
+          "options": {
+            "A": "Mdina",
+            "B": "Sliema",
+            "C": "Birkirkara",
+            "D": "La Valette"
+          },
+          "explanation": "La Valette est la capitale de Malte."
+        },
+        "en": {
+          "question": "What is the capital of Malta?",
+          "options": {
+            "A": "Mdina",
+            "B": "Sliema",
+            "C": "Birkirkara",
+            "D": "Valletta"
+          },
+          "explanation": "Valletta is the capital of Malta."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Malta?",
+          "options": {
+            "A": "Mdina",
+            "B": "Sliema",
+            "C": "Birkirkara",
+            "D": "La Valeta"
+          },
+          "explanation": "La Valeta es la capital de Malta."
+        },
+        "pt": {
+          "question": "Qual é a capital de Malta?",
+          "options": {
+            "A": "Mdina",
+            "B": "Sliema",
+            "C": "Birkirkara",
+            "D": "Valeta"
+          },
+          "explanation": "Valeta é a capital de Malta."
+        },
+        "ht": {
+          "question": "Ki kapital Malta?",
+          "options": {
+            "A": "Mdina",
+            "B": "Sliema",
+            "C": "Birkirkara",
+            "D": "Valletta"
+          },
+          "explanation": "Valletta se kapital Malta."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Maltas?",
+          "options": {
+            "A": "Mdina",
+            "B": "Sliema",
+            "C": "Birkirkara",
+            "D": "Valletta"
+          },
+          "explanation": "Valletta ist die Hauptstadt Maltas."
+        },
+        "ar": {
+          "question": "ما عاصمة مالطا؟",
+          "options": {
+            "A": "مدينا",
+            "B": "سليما",
+            "C": "بيركيركارا",
+            "D": "فاليتا"
+          },
+          "explanation": "فاليتا هي عاصمة مالطا."
+        },
+        "zh-CN": {
+          "question": "马耳他的首都是哪里？",
+          "options": {
+            "A": "姆迪纳",
+            "B": "斯利马",
+            "C": "比尔基卡拉",
+            "D": "瓦莱塔"
+          },
+          "explanation": "瓦莱塔是马耳他的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-005",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Moldavie ?",
+          "options": {
+            "A": "Chișinău",
+            "B": "Bălți",
+            "C": "Tiraspol",
+            "D": "Cahul"
+          },
+          "explanation": "Chișinău est la capitale de la Moldavie."
+        },
+        "en": {
+          "question": "What is the capital of Moldova?",
+          "options": {
+            "A": "Chișinău",
+            "B": "Bălți",
+            "C": "Tiraspol",
+            "D": "Cahul"
+          },
+          "explanation": "Chișinău is the capital of Moldova."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Moldavia?",
+          "options": {
+            "A": "Chisináu",
+            "B": "Bălți",
+            "C": "Tiráspol",
+            "D": "Cahul"
+          },
+          "explanation": "Chisináu es la capital de Moldavia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Moldávia?",
+          "options": {
+            "A": "Quixinau",
+            "B": "Bălți",
+            "C": "Tiraspol",
+            "D": "Cahul"
+          },
+          "explanation": "Quixinau é a capital da Moldávia."
+        },
+        "ht": {
+          "question": "Ki kapital Moldavi?",
+          "options": {
+            "A": "Chișinău",
+            "B": "Bălți",
+            "C": "Tiraspol",
+            "D": "Cahul"
+          },
+          "explanation": "Chișinău se kapital Moldavi."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Moldaus?",
+          "options": {
+            "A": "Chișinău",
+            "B": "Bălți",
+            "C": "Tiraspol",
+            "D": "Cahul"
+          },
+          "explanation": "Chișinău ist die Hauptstadt Moldaus."
+        },
+        "ar": {
+          "question": "ما عاصمة مولدوفا؟",
+          "options": {
+            "A": "كيشيناو",
+            "B": "بالتي",
+            "C": "تيراسبول",
+            "D": "كاهول"
+          },
+          "explanation": "كيشيناو هي عاصمة مولدوفا."
+        },
+        "zh-CN": {
+          "question": "摩尔多瓦的首都是哪里？",
+          "options": {
+            "A": "基希讷乌",
+            "B": "伯尔兹",
+            "C": "蒂拉斯波尔",
+            "D": "卡胡尔"
+          },
+          "explanation": "基希讷乌是摩尔多瓦的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-006",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Monaco ?",
+          "options": {
+            "A": "Monte-Carlo",
+            "B": "Monaco",
+            "C": "Fontvieille",
+            "D": "La Condamine"
+          },
+          "explanation": "Monaco est une cité-État dont le territoire constitue sa capitale."
+        },
+        "en": {
+          "question": "What is the capital of Monaco?",
+          "options": {
+            "A": "Monte Carlo",
+            "B": "Monaco",
+            "C": "Fontvieille",
+            "D": "La Condamine"
+          },
+          "explanation": "Monaco is a city-state whose territory constitutes its capital."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Mónaco?",
+          "options": {
+            "A": "Montecarlo",
+            "B": "Mónaco",
+            "C": "Fontvieille",
+            "D": "La Condamine"
+          },
+          "explanation": "Mónaco es una ciudad-Estado cuyo territorio constituye su capital."
+        },
+        "pt": {
+          "question": "Qual é a capital de Mônaco?",
+          "options": {
+            "A": "Monte Carlo",
+            "B": "Mônaco",
+            "C": "Fontvieille",
+            "D": "La Condamine"
+          },
+          "explanation": "Mônaco é uma cidade-Estado cujo território constitui sua capital."
+        },
+        "ht": {
+          "question": "Ki kapital Monako?",
+          "options": {
+            "A": "Monte-Carlo",
+            "B": "Monako",
+            "C": "Fontvieille",
+            "D": "La Condamine"
+          },
+          "explanation": "Monako se yon vil-eta; tout teritwa li sèvi kòm kapital."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Monacos?",
+          "options": {
+            "A": "Monte-Carlo",
+            "B": "Monaco",
+            "C": "Fontvieille",
+            "D": "La Condamine"
+          },
+          "explanation": "Monaco ist ein Stadtstaat, dessen Gebiet zugleich seine Hauptstadt bildet."
+        },
+        "ar": {
+          "question": "ما عاصمة موناكو؟",
+          "options": {
+            "A": "مونت كارلو",
+            "B": "موناكو",
+            "C": "فونتفيل",
+            "D": "لا كوندامين"
+          },
+          "explanation": "موناكو دولة مدينة، وتشكل أراضيها عاصمتها."
+        },
+        "zh-CN": {
+          "question": "摩纳哥的首都是哪里？",
+          "options": {
+            "A": "蒙特卡洛",
+            "B": "摩纳哥",
+            "C": "丰维耶",
+            "D": "拉孔达米纳"
+          },
+          "explanation": "摩纳哥是一个城邦，其领土本身就是首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-007",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Monténégro ?",
+          "options": {
+            "A": "Kotor",
+            "B": "Budva",
+            "C": "Podgorica",
+            "D": "Cetinje"
+          },
+          "explanation": "Podgorica est la capitale du Monténégro. Cetinje est l'ancienne capitale royale."
+        },
+        "en": {
+          "question": "What is the capital of Montenegro?",
+          "options": {
+            "A": "Kotor",
+            "B": "Budva",
+            "C": "Podgorica",
+            "D": "Cetinje"
+          },
+          "explanation": "Podgorica is Montenegro's capital. Cetinje is the old royal capital."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Montenegro?",
+          "options": {
+            "A": "Kotor",
+            "B": "Budva",
+            "C": "Podgorica",
+            "D": "Cetinje"
+          },
+          "explanation": "Podgorica es la capital de Montenegro. Cetinje es la antigua capital real."
+        },
+        "pt": {
+          "question": "Qual é a capital de Montenegro?",
+          "options": {
+            "A": "Kotor",
+            "B": "Budva",
+            "C": "Podgorica",
+            "D": "Cetinje"
+          },
+          "explanation": "Podgorica é a capital de Montenegro. Cetinje é a antiga capital real."
+        },
+        "ht": {
+          "question": "Ki kapital Montenegwo?",
+          "options": {
+            "A": "Kotor",
+            "B": "Budva",
+            "C": "Podgorica",
+            "D": "Cetinje"
+          },
+          "explanation": "Podgorica se kapital Montenegwo. Cetinje se ansyen kapital wayal la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Montenegros?",
+          "options": {
+            "A": "Kotor",
+            "B": "Budva",
+            "C": "Podgorica",
+            "D": "Cetinje"
+          },
+          "explanation": "Podgorica ist die Hauptstadt Montenegros. Cetinje ist die alte Königstadt."
+        },
+        "ar": {
+          "question": "ما عاصمة الجبل الأسود؟",
+          "options": {
+            "A": "كوتور",
+            "B": "بودفا",
+            "C": "بودغوريتسا",
+            "D": "سيتينيي"
+          },
+          "explanation": "بودغوريتسا هي عاصمة الجبل الأسود، وسيتينيي العاصمة الملكية السابقة."
+        },
+        "zh-CN": {
+          "question": "黑山的首都是哪里？",
+          "options": {
+            "A": "科托尔",
+            "B": "布德瓦",
+            "C": "波德戈里察",
+            "D": "采蒂涅"
+          },
+          "explanation": "波德戈里察是黑山首都，采蒂涅是旧王室首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-008",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Macédoine du Nord ?",
+          "options": {
+            "A": "Ohrid",
+            "B": "Bitola",
+            "C": "Prilep",
+            "D": "Skopje"
+          },
+          "explanation": "Skopje est la capitale de la Macédoine du Nord."
+        },
+        "en": {
+          "question": "What is the capital of North Macedonia?",
+          "options": {
+            "A": "Ohrid",
+            "B": "Bitola",
+            "C": "Prilep",
+            "D": "Skopje"
+          },
+          "explanation": "Skopje is the capital of North Macedonia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Macedonia del Norte?",
+          "options": {
+            "A": "Ohrid",
+            "B": "Bitola",
+            "C": "Prilep",
+            "D": "Skopie"
+          },
+          "explanation": "Skopie es la capital de Macedonia del Norte."
+        },
+        "pt": {
+          "question": "Qual é a capital da Macedônia do Norte?",
+          "options": {
+            "A": "Ohrid",
+            "B": "Bitola",
+            "C": "Prilep",
+            "D": "Skopje"
+          },
+          "explanation": "Skopje é a capital da Macedônia do Norte."
+        },
+        "ht": {
+          "question": "Ki kapital Masedwàn di Nò?",
+          "options": {
+            "A": "Ohrid",
+            "B": "Bitola",
+            "C": "Prilep",
+            "D": "Skopje"
+          },
+          "explanation": "Skopje se kapital Masedwàn di Nò."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Nordmazedoniens?",
+          "options": {
+            "A": "Ohrid",
+            "B": "Bitola",
+            "C": "Prilep",
+            "D": "Skopje"
+          },
+          "explanation": "Skopje ist die Hauptstadt Nordmazedoniens."
+        },
+        "ar": {
+          "question": "ما عاصمة مقدونيا الشمالية؟",
+          "options": {
+            "A": "أوهريد",
+            "B": "بيتولا",
+            "C": "بريليب",
+            "D": "سكوبيه"
+          },
+          "explanation": "سكوبيه هي عاصمة مقدونيا الشمالية."
+        },
+        "zh-CN": {
+          "question": "北马其顿的首都是哪里？",
+          "options": {
+            "A": "奥赫里德",
+            "B": "比托拉",
+            "C": "普里莱普",
+            "D": "斯科普里"
+          },
+          "explanation": "斯科普里是北马其顿的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-009",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Norvège ?",
+          "options": {
+            "A": "Oslo",
+            "B": "Bergen",
+            "C": "Trondheim",
+            "D": "Stavanger"
+          },
+          "explanation": "Oslo est la capitale de la Norvège."
+        },
+        "en": {
+          "question": "What is the capital of Norway?",
+          "options": {
+            "A": "Oslo",
+            "B": "Bergen",
+            "C": "Trondheim",
+            "D": "Stavanger"
+          },
+          "explanation": "Oslo is the capital of Norway."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Noruega?",
+          "options": {
+            "A": "Oslo",
+            "B": "Bergen",
+            "C": "Trondheim",
+            "D": "Stavanger"
+          },
+          "explanation": "Oslo es la capital de Noruega."
+        },
+        "pt": {
+          "question": "Qual é a capital da Noruega?",
+          "options": {
+            "A": "Oslo",
+            "B": "Bergen",
+            "C": "Trondheim",
+            "D": "Stavanger"
+          },
+          "explanation": "Oslo é a capital da Noruega."
+        },
+        "ht": {
+          "question": "Ki kapital Nòvèj?",
+          "options": {
+            "A": "Oslo",
+            "B": "Bergen",
+            "C": "Trondheim",
+            "D": "Stavanger"
+          },
+          "explanation": "Oslo se kapital Nòvèj."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Norwegens?",
+          "options": {
+            "A": "Oslo",
+            "B": "Bergen",
+            "C": "Trondheim",
+            "D": "Stavanger"
+          },
+          "explanation": "Oslo ist die Hauptstadt Norwegens."
+        },
+        "ar": {
+          "question": "ما عاصمة النرويج؟",
+          "options": {
+            "A": "أوسلو",
+            "B": "بيرغن",
+            "C": "تروندهايم",
+            "D": "ستافنغر"
+          },
+          "explanation": "أوسلو هي عاصمة النرويج."
+        },
+        "zh-CN": {
+          "question": "挪威的首都是哪里？",
+          "options": {
+            "A": "奥斯陆",
+            "B": "卑尔根",
+            "C": "特隆赫姆",
+            "D": "斯塔万格"
+          },
+          "explanation": "奥斯陆是挪威的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-010",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Pologne ?",
+          "options": {
+            "A": "Cracovie",
+            "B": "Varsovie",
+            "C": "Gdańsk",
+            "D": "Łódź"
+          },
+          "explanation": "Varsovie est la capitale de la Pologne."
+        },
+        "en": {
+          "question": "What is the capital of Poland?",
+          "options": {
+            "A": "Kraków",
+            "B": "Warsaw",
+            "C": "Gdańsk",
+            "D": "Łódź"
+          },
+          "explanation": "Warsaw is the capital of Poland."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Polonia?",
+          "options": {
+            "A": "Cracovia",
+            "B": "Varsovia",
+            "C": "Gdańsk",
+            "D": "Łódź"
+          },
+          "explanation": "Varsovia es la capital de Polonia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Polônia?",
+          "options": {
+            "A": "Cracóvia",
+            "B": "Varsóvia",
+            "C": "Gdańsk",
+            "D": "Łódź"
+          },
+          "explanation": "Varsóvia é a capital da Polônia."
+        },
+        "ht": {
+          "question": "Ki kapital Polòy?",
+          "options": {
+            "A": "Kraków",
+            "B": "Varsòvi",
+            "C": "Gdańsk",
+            "D": "Łódź"
+          },
+          "explanation": "Varsòvi se kapital Polòy."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Polens?",
+          "options": {
+            "A": "Krakau",
+            "B": "Warschau",
+            "C": "Danzig",
+            "D": "Łódź"
+          },
+          "explanation": "Warschau ist die Hauptstadt Polens."
+        },
+        "ar": {
+          "question": "ما عاصمة بولندا؟",
+          "options": {
+            "A": "كراكوف",
+            "B": "وارسو",
+            "C": "غدانسك",
+            "D": "وودج"
+          },
+          "explanation": "وارسو هي عاصمة بولندا."
+        },
+        "zh-CN": {
+          "question": "波兰的首都是哪里？",
+          "options": {
+            "A": "克拉科夫",
+            "B": "华沙",
+            "C": "格但斯克",
+            "D": "罗兹"
+          },
+          "explanation": "华沙是波兰的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-011",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale du Portugal ?",
+          "options": {
+            "A": "Porto",
+            "B": "Coimbra",
+            "C": "Lisbonne",
+            "D": "Faro"
+          },
+          "explanation": "Lisbonne est la capitale du Portugal."
+        },
+        "en": {
+          "question": "What is the capital of Portugal?",
+          "options": {
+            "A": "Porto",
+            "B": "Coimbra",
+            "C": "Lisbon",
+            "D": "Faro"
+          },
+          "explanation": "Lisbon is the capital of Portugal."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Portugal?",
+          "options": {
+            "A": "Oporto",
+            "B": "Coímbra",
+            "C": "Lisboa",
+            "D": "Faro"
+          },
+          "explanation": "Lisboa es la capital de Portugal."
+        },
+        "pt": {
+          "question": "Qual é a capital de Portugal?",
+          "options": {
+            "A": "Porto",
+            "B": "Coimbra",
+            "C": "Lisboa",
+            "D": "Faro"
+          },
+          "explanation": "Lisboa é a capital de Portugal."
+        },
+        "ht": {
+          "question": "Ki kapital Pòtigal?",
+          "options": {
+            "A": "Porto",
+            "B": "Coimbra",
+            "C": "Lisbon",
+            "D": "Faro"
+          },
+          "explanation": "Lisbon se kapital Pòtigal."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Portugals?",
+          "options": {
+            "A": "Porto",
+            "B": "Coimbra",
+            "C": "Lissabon",
+            "D": "Faro"
+          },
+          "explanation": "Lissabon ist die Hauptstadt Portugals."
+        },
+        "ar": {
+          "question": "ما عاصمة البرتغال؟",
+          "options": {
+            "A": "بورتو",
+            "B": "كويمبرا",
+            "C": "لشبونة",
+            "D": "فارو"
+          },
+          "explanation": "لشبونة هي عاصمة البرتغال."
+        },
+        "zh-CN": {
+          "question": "葡萄牙的首都是哪里？",
+          "options": {
+            "A": "波尔图",
+            "B": "科英布拉",
+            "C": "里斯本",
+            "D": "法鲁"
+          },
+          "explanation": "里斯本是葡萄牙的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-012",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Roumanie ?",
+          "options": {
+            "A": "Cluj-Napoca",
+            "B": "Timișoara",
+            "C": "Iași",
+            "D": "Bucarest"
+          },
+          "explanation": "Bucarest est la capitale de la Roumanie."
+        },
+        "en": {
+          "question": "What is the capital of Romania?",
+          "options": {
+            "A": "Cluj-Napoca",
+            "B": "Timișoara",
+            "C": "Iași",
+            "D": "Bucharest"
+          },
+          "explanation": "Bucharest is the capital of Romania."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Rumanía?",
+          "options": {
+            "A": "Cluj-Napoca",
+            "B": "Timișoara",
+            "C": "Iași",
+            "D": "Bucarest"
+          },
+          "explanation": "Bucarest es la capital de Rumanía."
+        },
+        "pt": {
+          "question": "Qual é a capital da Romênia?",
+          "options": {
+            "A": "Cluj-Napoca",
+            "B": "Timișoara",
+            "C": "Iași",
+            "D": "Bucareste"
+          },
+          "explanation": "Bucareste é a capital da Romênia."
+        },
+        "ht": {
+          "question": "Ki kapital Woumani?",
+          "options": {
+            "A": "Cluj-Napoca",
+            "B": "Timișoara",
+            "C": "Iași",
+            "D": "Bikaresti"
+          },
+          "explanation": "Bikaresti se kapital Woumani."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Rumäniens?",
+          "options": {
+            "A": "Cluj-Napoca",
+            "B": "Timișoara",
+            "C": "Iași",
+            "D": "Bukarest"
+          },
+          "explanation": "Bukarest ist die Hauptstadt Rumäniens."
+        },
+        "ar": {
+          "question": "ما عاصمة رومانيا؟",
+          "options": {
+            "A": "كلوج نابوكا",
+            "B": "تيميشوارا",
+            "C": "ياش",
+            "D": "بوخارست"
+          },
+          "explanation": "بوخارست هي عاصمة رومانيا."
+        },
+        "zh-CN": {
+          "question": "罗马尼亚的首都是哪里？",
+          "options": {
+            "A": "克卢日-纳波卡",
+            "B": "蒂米什瓦拉",
+            "C": "雅西",
+            "D": "布加勒斯特"
+          },
+          "explanation": "布加勒斯特是罗马尼亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-013",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Russie ?",
+          "options": {
+            "A": "Moscou",
+            "B": "Saint-Pétersbourg",
+            "C": "Kazan",
+            "D": "Novossibirsk"
+          },
+          "explanation": "Moscou est la capitale de la Russie."
+        },
+        "en": {
+          "question": "What is the capital of Russia?",
+          "options": {
+            "A": "Moscow",
+            "B": "Saint Petersburg",
+            "C": "Kazan",
+            "D": "Novosibirsk"
+          },
+          "explanation": "Moscow is the capital of Russia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Rusia?",
+          "options": {
+            "A": "Moscú",
+            "B": "San Petersburgo",
+            "C": "Kazán",
+            "D": "Novosibirsk"
+          },
+          "explanation": "Moscú es la capital de Rusia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Rússia?",
+          "options": {
+            "A": "Moscou",
+            "B": "São Petersburgo",
+            "C": "Kazan",
+            "D": "Novosibirsk"
+          },
+          "explanation": "Moscou é a capital da Rússia."
+        },
+        "ht": {
+          "question": "Ki kapital Larisi?",
+          "options": {
+            "A": "Moskou",
+            "B": "Sen-Petersbou",
+            "C": "Kazan",
+            "D": "Novosibirsk"
+          },
+          "explanation": "Moskou se kapital Larisi."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Russlands?",
+          "options": {
+            "A": "Moskau",
+            "B": "Sankt Petersburg",
+            "C": "Kasan",
+            "D": "Nowosibirsk"
+          },
+          "explanation": "Moskau ist die Hauptstadt Russlands."
+        },
+        "ar": {
+          "question": "ما عاصمة روسيا؟",
+          "options": {
+            "A": "موسكو",
+            "B": "سانت بطرسبرغ",
+            "C": "قازان",
+            "D": "نوفوسيبيرسك"
+          },
+          "explanation": "موسكو هي عاصمة روسيا."
+        },
+        "zh-CN": {
+          "question": "俄罗斯的首都是哪里？",
+          "options": {
+            "A": "莫斯科",
+            "B": "圣彼得堡",
+            "C": "喀山",
+            "D": "新西伯利亚"
+          },
+          "explanation": "莫斯科是俄罗斯的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-014",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de Saint-Marin ?",
+          "options": {
+            "A": "Serravalle",
+            "B": "Saint-Marin",
+            "C": "Borgo Maggiore",
+            "D": "Domagnano"
+          },
+          "explanation": "La ville de Saint-Marin est la capitale de la république."
+        },
+        "en": {
+          "question": "What is the capital of San Marino?",
+          "options": {
+            "A": "Serravalle",
+            "B": "San Marino",
+            "C": "Borgo Maggiore",
+            "D": "Domagnano"
+          },
+          "explanation": "The city of San Marino is the capital of the republic."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de San Marino?",
+          "options": {
+            "A": "Serravalle",
+            "B": "San Marino",
+            "C": "Borgo Maggiore",
+            "D": "Domagnano"
+          },
+          "explanation": "La ciudad de San Marino es la capital de la república."
+        },
+        "pt": {
+          "question": "Qual é a capital de San Marino?",
+          "options": {
+            "A": "Serravalle",
+            "B": "San Marino",
+            "C": "Borgo Maggiore",
+            "D": "Domagnano"
+          },
+          "explanation": "A cidade de San Marino é a capital da república."
+        },
+        "ht": {
+          "question": "Ki kapital San Marino?",
+          "options": {
+            "A": "Serravalle",
+            "B": "San Marino",
+            "C": "Borgo Maggiore",
+            "D": "Domagnano"
+          },
+          "explanation": "Vil San Marino se kapital repiblik la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt San Marinos?",
+          "options": {
+            "A": "Serravalle",
+            "B": "San Marino",
+            "C": "Borgo Maggiore",
+            "D": "Domagnano"
+          },
+          "explanation": "Die Stadt San Marino ist die Hauptstadt der Republik."
+        },
+        "ar": {
+          "question": "ما عاصمة سان مارينو؟",
+          "options": {
+            "A": "سيرافالي",
+            "B": "سان مارينو",
+            "C": "بورغو ماجوري",
+            "D": "دومانيانو"
+          },
+          "explanation": "مدينة سان مارينو هي عاصمة الجمهورية."
+        },
+        "zh-CN": {
+          "question": "圣马力诺的首都是哪里？",
+          "options": {
+            "A": "塞拉瓦莱",
+            "B": "圣马力诺市",
+            "C": "博尔戈马焦雷",
+            "D": "多马尼亚诺"
+          },
+          "explanation": "圣马力诺市是该共和国的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-015",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Serbie ?",
+          "options": {
+            "A": "Novi Sad",
+            "B": "Niš",
+            "C": "Belgrade",
+            "D": "Kragujevac"
+          },
+          "explanation": "Belgrade est la capitale de la Serbie."
+        },
+        "en": {
+          "question": "What is the capital of Serbia?",
+          "options": {
+            "A": "Novi Sad",
+            "B": "Niš",
+            "C": "Belgrade",
+            "D": "Kragujevac"
+          },
+          "explanation": "Belgrade is the capital of Serbia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Serbia?",
+          "options": {
+            "A": "Novi Sad",
+            "B": "Niš",
+            "C": "Belgrado",
+            "D": "Kragujevac"
+          },
+          "explanation": "Belgrado es la capital de Serbia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Sérvia?",
+          "options": {
+            "A": "Novi Sad",
+            "B": "Niš",
+            "C": "Belgrado",
+            "D": "Kragujevac"
+          },
+          "explanation": "Belgrado é a capital da Sérvia."
+        },
+        "ht": {
+          "question": "Ki kapital Sèbi?",
+          "options": {
+            "A": "Novi Sad",
+            "B": "Niš",
+            "C": "Bèlgrad",
+            "D": "Kragujevac"
+          },
+          "explanation": "Bèlgrad se kapital Sèbi."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Serbiens?",
+          "options": {
+            "A": "Novi Sad",
+            "B": "Niš",
+            "C": "Belgrad",
+            "D": "Kragujevac"
+          },
+          "explanation": "Belgrad ist die Hauptstadt Serbiens."
+        },
+        "ar": {
+          "question": "ما عاصمة صربيا؟",
+          "options": {
+            "A": "نوفي ساد",
+            "B": "نيش",
+            "C": "بلغراد",
+            "D": "كراغوييفاتس"
+          },
+          "explanation": "بلغراد هي عاصمة صربيا."
+        },
+        "zh-CN": {
+          "question": "塞尔维亚的首都是哪里？",
+          "options": {
+            "A": "诺维萨德",
+            "B": "尼什",
+            "C": "贝尔格莱德",
+            "D": "克拉古耶瓦茨"
+          },
+          "explanation": "贝尔格莱德是塞尔维亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-016",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Slovaquie ?",
+          "options": {
+            "A": "Košice",
+            "B": "Prešov",
+            "C": "Žilina",
+            "D": "Bratislava"
+          },
+          "explanation": "Bratislava est la capitale de la Slovaquie."
+        },
+        "en": {
+          "question": "What is the capital of Slovakia?",
+          "options": {
+            "A": "Košice",
+            "B": "Prešov",
+            "C": "Žilina",
+            "D": "Bratislava"
+          },
+          "explanation": "Bratislava is the capital of Slovakia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Eslovaquia?",
+          "options": {
+            "A": "Košice",
+            "B": "Prešov",
+            "C": "Žilina",
+            "D": "Bratislava"
+          },
+          "explanation": "Bratislava es la capital de Eslovaquia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Eslováquia?",
+          "options": {
+            "A": "Košice",
+            "B": "Prešov",
+            "C": "Žilina",
+            "D": "Bratislava"
+          },
+          "explanation": "Bratislava é a capital da Eslováquia."
+        },
+        "ht": {
+          "question": "Ki kapital Slovaki?",
+          "options": {
+            "A": "Košice",
+            "B": "Prešov",
+            "C": "Žilina",
+            "D": "Bratislava"
+          },
+          "explanation": "Bratislava se kapital Slovaki."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Slowakei?",
+          "options": {
+            "A": "Košice",
+            "B": "Prešov",
+            "C": "Žilina",
+            "D": "Bratislava"
+          },
+          "explanation": "Bratislava ist die Hauptstadt der Slowakei."
+        },
+        "ar": {
+          "question": "ما عاصمة سلوفاكيا؟",
+          "options": {
+            "A": "كوشيتسه",
+            "B": "بريشوف",
+            "C": "جيلينا",
+            "D": "براتيسلافا"
+          },
+          "explanation": "براتيسلافا هي عاصمة سلوفاكيا."
+        },
+        "zh-CN": {
+          "question": "斯洛伐克的首都是哪里？",
+          "options": {
+            "A": "科希策",
+            "B": "普雷绍夫",
+            "C": "日利纳",
+            "D": "布拉迪斯拉发"
+          },
+          "explanation": "布拉迪斯拉发是斯洛伐克的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-017",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "A",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Slovénie ?",
+          "options": {
+            "A": "Ljubljana",
+            "B": "Maribor",
+            "C": "Celje",
+            "D": "Koper"
+          },
+          "explanation": "Ljubljana est la capitale de la Slovénie."
+        },
+        "en": {
+          "question": "What is the capital of Slovenia?",
+          "options": {
+            "A": "Ljubljana",
+            "B": "Maribor",
+            "C": "Celje",
+            "D": "Koper"
+          },
+          "explanation": "Ljubljana is the capital of Slovenia."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Eslovenia?",
+          "options": {
+            "A": "Liubliana",
+            "B": "Maribor",
+            "C": "Celje",
+            "D": "Koper"
+          },
+          "explanation": "Liubliana es la capital de Eslovenia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Eslovênia?",
+          "options": {
+            "A": "Liubliana",
+            "B": "Maribor",
+            "C": "Celje",
+            "D": "Koper"
+          },
+          "explanation": "Liubliana é a capital da Eslovênia."
+        },
+        "ht": {
+          "question": "Ki kapital Sloveni?",
+          "options": {
+            "A": "Ljubljana",
+            "B": "Maribor",
+            "C": "Celje",
+            "D": "Koper"
+          },
+          "explanation": "Ljubljana se kapital Sloveni."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Sloweniens?",
+          "options": {
+            "A": "Ljubljana",
+            "B": "Maribor",
+            "C": "Celje",
+            "D": "Koper"
+          },
+          "explanation": "Ljubljana ist die Hauptstadt Sloweniens."
+        },
+        "ar": {
+          "question": "ما عاصمة سلوفينيا؟",
+          "options": {
+            "A": "ليوبليانا",
+            "B": "ماريبور",
+            "C": "تسيليه",
+            "D": "كوبر"
+          },
+          "explanation": "ليوبليانا هي عاصمة سلوفينيا."
+        },
+        "zh-CN": {
+          "question": "斯洛文尼亚的首都是哪里？",
+          "options": {
+            "A": "卢布尔雅那",
+            "B": "马里博尔",
+            "C": "采列",
+            "D": "科佩尔"
+          },
+          "explanation": "卢布尔雅那是斯洛文尼亚的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-018",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "B",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de l'Espagne ?",
+          "options": {
+            "A": "Barcelone",
+            "B": "Madrid",
+            "C": "Séville",
+            "D": "Valence"
+          },
+          "explanation": "Madrid est la capitale de l'Espagne."
+        },
+        "en": {
+          "question": "What is the capital of Spain?",
+          "options": {
+            "A": "Barcelona",
+            "B": "Madrid",
+            "C": "Seville",
+            "D": "Valencia"
+          },
+          "explanation": "Madrid is the capital of Spain."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de España?",
+          "options": {
+            "A": "Barcelona",
+            "B": "Madrid",
+            "C": "Sevilla",
+            "D": "Valencia"
+          },
+          "explanation": "Madrid es la capital de España."
+        },
+        "pt": {
+          "question": "Qual é a capital da Espanha?",
+          "options": {
+            "A": "Barcelona",
+            "B": "Madri",
+            "C": "Sevilha",
+            "D": "Valência"
+          },
+          "explanation": "Madri é a capital da Espanha."
+        },
+        "ht": {
+          "question": "Ki kapital Espay?",
+          "options": {
+            "A": "Barcelona",
+            "B": "Madrid",
+            "C": "Sevil",
+            "D": "Valencia"
+          },
+          "explanation": "Madrid se kapital Espay."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Spaniens?",
+          "options": {
+            "A": "Barcelona",
+            "B": "Madrid",
+            "C": "Sevilla",
+            "D": "Valencia"
+          },
+          "explanation": "Madrid ist die Hauptstadt Spaniens."
+        },
+        "ar": {
+          "question": "ما عاصمة إسبانيا؟",
+          "options": {
+            "A": "برشلونة",
+            "B": "مدريد",
+            "C": "إشبيلية",
+            "D": "فالنسيا"
+          },
+          "explanation": "مدريد هي عاصمة إسبانيا."
+        },
+        "zh-CN": {
+          "question": "西班牙的首都是哪里？",
+          "options": {
+            "A": "巴塞罗那",
+            "B": "马德里",
+            "C": "塞维利亚",
+            "D": "瓦伦西亚"
+          },
+          "explanation": "马德里是西班牙的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-019",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "C",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Suède ?",
+          "options": {
+            "A": "Göteborg",
+            "B": "Malmö",
+            "C": "Stockholm",
+            "D": "Uppsala"
+          },
+          "explanation": "Stockholm est la capitale de la Suède."
+        },
+        "en": {
+          "question": "What is the capital of Sweden?",
+          "options": {
+            "A": "Gothenburg",
+            "B": "Malmö",
+            "C": "Stockholm",
+            "D": "Uppsala"
+          },
+          "explanation": "Stockholm is the capital of Sweden."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Suecia?",
+          "options": {
+            "A": "Gotemburgo",
+            "B": "Malmö",
+            "C": "Estocolmo",
+            "D": "Upsala"
+          },
+          "explanation": "Estocolmo es la capital de Suecia."
+        },
+        "pt": {
+          "question": "Qual é a capital da Suécia?",
+          "options": {
+            "A": "Gotemburgo",
+            "B": "Malmö",
+            "C": "Estocolmo",
+            "D": "Uppsala"
+          },
+          "explanation": "Estocolmo é a capital da Suécia."
+        },
+        "ht": {
+          "question": "Ki kapital Syèd?",
+          "options": {
+            "A": "Göteborg",
+            "B": "Malmö",
+            "C": "Stockholm",
+            "D": "Uppsala"
+          },
+          "explanation": "Stockholm se kapital Syèd."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt Schwedens?",
+          "options": {
+            "A": "Göteborg",
+            "B": "Malmö",
+            "C": "Stockholm",
+            "D": "Uppsala"
+          },
+          "explanation": "Stockholm ist die Hauptstadt Schwedens."
+        },
+        "ar": {
+          "question": "ما عاصمة السويد؟",
+          "options": {
+            "A": "غوتنبرغ",
+            "B": "مالمو",
+            "C": "ستوكهولم",
+            "D": "أوبسالا"
+          },
+          "explanation": "ستوكهولم هي عاصمة السويد."
+        },
+        "zh-CN": {
+          "question": "瑞典的首都是哪里？",
+          "options": {
+            "A": "哥德堡",
+            "B": "马尔默",
+            "C": "斯德哥尔摩",
+            "D": "乌普萨拉"
+          },
+          "explanation": "斯德哥尔摩是瑞典的首都。"
+        }
+      }
+    },
+    {
+      "id": "CAP-004-020",
+      "categoryId": "capitals",
+      "seriesId": "CAP-004",
+      "correctOptionId": "D",
+      "translations": {
+        "fr": {
+          "question": "Quelle est la capitale de la Suisse ?",
+          "options": {
+            "A": "Zurich",
+            "B": "Genève",
+            "C": "Lausanne",
+            "D": "Berne"
+          },
+          "explanation": "Berne est la ville fédérale et le siège des autorités fédérales suisses, généralement considérée comme la capitale."
+        },
+        "en": {
+          "question": "What is the capital of Switzerland?",
+          "options": {
+            "A": "Zurich",
+            "B": "Geneva",
+            "C": "Lausanne",
+            "D": "Bern"
+          },
+          "explanation": "Bern is Switzerland's federal city and seat of federal authorities, commonly regarded as its capital."
+        },
+        "es": {
+          "question": "¿Cuál es la capital de Suiza?",
+          "options": {
+            "A": "Zúrich",
+            "B": "Ginebra",
+            "C": "Lausana",
+            "D": "Berna"
+          },
+          "explanation": "Berna es la ciudad federal y sede de las autoridades federales suizas, generalmente considerada la capital."
+        },
+        "pt": {
+          "question": "Qual é a capital da Suíça?",
+          "options": {
+            "A": "Zurique",
+            "B": "Genebra",
+            "C": "Lausana",
+            "D": "Berna"
+          },
+          "explanation": "Berna é a cidade federal e sede das autoridades federais suíças, geralmente considerada a capital."
+        },
+        "ht": {
+          "question": "Ki kapital Swis?",
+          "options": {
+            "A": "Zurich",
+            "B": "Jenèv",
+            "C": "Lausanne",
+            "D": "Berne"
+          },
+          "explanation": "Berne se vil federal ak kote otorite federal Swis yo chita; yo konsidere li kòm kapital la."
+        },
+        "de": {
+          "question": "Was ist die Hauptstadt der Schweiz?",
+          "options": {
+            "A": "Zürich",
+            "B": "Genf",
+            "C": "Lausanne",
+            "D": "Bern"
+          },
+          "explanation": "Bern ist die Bundesstadt und Sitz der Bundesbehörden und gilt allgemein als Hauptstadt."
+        },
+        "ar": {
+          "question": "ما عاصمة سويسرا؟",
+          "options": {
+            "A": "زيورخ",
+            "B": "جنيف",
+            "C": "لوزان",
+            "D": "برن"
+          },
+          "explanation": "برن هي المدينة الفدرالية ومقر السلطات الاتحادية السويسرية، وتُعد عادةً العاصمة."
+        },
+        "zh-CN": {
+          "question": "瑞士的首都是哪里？",
+          "options": {
+            "A": "苏黎世",
+            "B": "日内瓦",
+            "C": "洛桑",
+            "D": "伯尔尼"
+          },
+          "explanation": "伯尔尼是瑞士联邦政府所在地，通常被视为该国首都。"
+        }
+      }
+    }
+  ]
+}
