@@ -1,54 +1,4 @@
 
-name: Global Quiz Android Build
-
-on:
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-      - master
-
-permissions:
-  contents: read
-
-jobs:
-  build-android:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Get project
-        uses: actions/checkout@v4
-
-      - name: Install Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Install Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 17
-
-      - name: Install project dependencies
-        run: |
-          npm install
-          npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6 sharp
-
-      - name: Configure Capacitor
-        run: |
-          cat > capacitor.config.ts <<'EOF'
-          import type { CapacitorConfig } from '@capacitor/cli';
-
-          const config: CapacitorConfig = {
-            appId: 'com.globalquiz.app',
-            appName: 'Global Quiz',
-            webDir: 'dist'
-          };
-
-          export default config;
-          EOF
-
       - name: Download and prepare offline question images
         run: |
           node <<'NODE'
@@ -67,62 +17,34 @@ jobs:
 
           function getJsonFiles(dir) {
             let files = [];
-
             for (const item of fs.readdirSync(dir, { withFileTypes: true })) {
               const fullPath = path.join(dir, item.name);
-
-              if (item.isDirectory()) {
-                files = files.concat(getJsonFiles(fullPath));
-              } else if (item.isFile() && item.name.endsWith('.json')) {
-                files.push(fullPath);
-              }
+              if (item.isDirectory()) files = files.concat(getJsonFiles(fullPath));
+              else if (item.isFile() && item.name.endsWith('.json')) files.push(fullPath);
             }
-
             return files;
           }
 
           const downloaded = new Map();
-
-          const sleep = ms =>
-            new Promise(resolve => setTimeout(resolve, ms));
+          const missing = [];
+          const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
           function getRetryDelay(response, attempt) {
             const retryAfter = response?.headers?.get('retry-after');
-
             if (retryAfter) {
               const seconds = Number(retryAfter);
-
-              if (Number.isFinite(seconds)) {
-                return Math.max(1000, seconds * 1000);
-              }
-
+              if (Number.isFinite(seconds)) return Math.min(120000, Math.max(1000, seconds * 1000));
               const date = Date.parse(retryAfter);
-
-              if (!Number.isNaN(date)) {
-                return Math.max(1000, date - Date.now());
-              }
+              if (!Number.isNaN(date)) return Math.min(120000, Math.max(1000, date - Date.now()));
             }
-
             return Math.min(5000 * (2 ** (attempt - 1)), 120000);
           }
 
           async function downloadImage(url) {
-            if (downloaded.has(url)) {
-              return downloaded.get(url);
-            }
+            if (downloaded.has(url)) return downloaded.get(url);
 
             const parsedUrl = new URL(url);
-
-            if (!['http:', 'https:'].includes(parsedUrl.protocol)) {
-              throw new Error('URL d’image non prise en charge: ' + url);
-            }
-
-            const hash = crypto
-              .createHash('sha256')
-              .update(url)
-              .digest('hex')
-              .slice(0, 12);
-
+            const hash = crypto.createHash('sha256').update(url).digest('hex').slice(0, 12);
             const originalName = path.basename(parsedUrl.pathname);
             const safeName = originalName.replace(/[^a-zA-Z0-9._-]/g, '_') || 'image.img';
             const filename = `${hash}-${safeName}`;
@@ -130,7 +52,6 @@ jobs:
 
             if (!fs.existsSync(destination)) {
               let success = false;
-              let lastError;
 
               for (let attempt = 1; attempt <= 6; attempt++) {
                 let response;
@@ -146,65 +67,52 @@ jobs:
                     signal: AbortSignal.timeout(60000)
                   });
 
+                  if (response.status === 404 || response.status === 410) {
+                    console.log(`[IMAGE IGNORÉE] HTTP ${response.status}: ${url}`);
+                    missing.push({ url, status: response.status });
+                    downloaded.set(url, null);
+                    return null;
+                  }
+
                   if (!response.ok) {
-                    const status = response.status;
-
-                    if (status === 429 || status >= 500) {
-                      const error = new Error(`HTTP ${status}`);
-                      error.retryable = true;
-                      throw error;
-                    }
-
-                    throw new Error(`HTTP ${status}`);
+                    const error = new Error(`HTTP ${response.status}`);
+                    error.retryable = response.status === 429 || response.status >= 500;
+                    throw error;
                   }
 
                   const contentType = response.headers.get('content-type') || '';
-
                   if (!contentType.toLowerCase().startsWith('image/')) {
-                    throw new Error(
-                      'Le fichier reçu n’est pas une image: ' + contentType
-                    );
+                    throw new Error('Le fichier reçu n’est pas une image: ' + contentType);
                   }
 
                   const buffer = Buffer.from(await response.arrayBuffer());
-
-                  if (buffer.length === 0) {
-                    throw new Error('Image vide');
-                  }
+                  if (!buffer.length) throw new Error('Image vide');
 
                   fs.writeFileSync(destination, buffer);
                   success = true;
-
                   console.log('[OK]', filename);
                   break;
 
                 } catch (error) {
-                  lastError = error;
-
-                  const retryable =
-                    error.retryable ||
+                  const retryable = error.retryable ||
                     error.name === 'TimeoutError' ||
                     error.name === 'AbortError' ||
                     error.name === 'TypeError';
 
                   if (!retryable || attempt === 6) {
-                    throw error;
+                    console.error(`[IMAGE ÉCHOUÉE] ${url}: ${error.message}`);
+                    missing.push({ url, status: error.message });
+                    downloaded.set(url, null);
+                    return null;
                   }
 
                   const delay = getRetryDelay(response, attempt);
-
-                  console.log(
-                    `[ATTENTE] ${error.message}. Nouvelle tentative dans ${Math.ceil(delay / 1000)} secondes.`
-                  );
-
+                  console.log(`[ATTENTE] ${error.message}. Nouvelle tentative dans ${Math.ceil(delay / 1000)} secondes.`);
                   await sleep(delay);
                 }
               }
 
-              if (!success) {
-                throw lastError || new Error('Téléchargement impossible: ' + url);
-              }
-
+              if (!success) return null;
               await sleep(700);
             } else {
               console.log('[EXISTANT]', filename);
@@ -212,7 +120,6 @@ jobs:
 
             const localPath = `/images/${filename}`;
             downloaded.set(url, localPath);
-
             return localPath;
           }
 
@@ -226,18 +133,16 @@ jobs:
 
             if (value && typeof value === 'object') {
               for (const key of Object.keys(value)) {
-                if (
-                  key === 'imageUrl' &&
-                  typeof value[key] === 'string' &&
-                  /^https?:\/\//i.test(value[key])
-                ) {
-                  value[key] = await downloadImage(value[key]);
+                if (key === 'imageUrl' && typeof value[key] === 'string' && /^https?:\/\//i.test(value[key])) {
+                  const originalUrl = value[key];
+                  const localPath = await downloadImage(originalUrl);
+                  if (localPath) value[key] = localPath;
+                  else value[key] = null;
                 } else {
                   value[key] = await processValue(value[key]);
                 }
               }
             }
-
             return value;
           }
 
@@ -245,22 +150,17 @@ jobs:
             const files = getJsonFiles(sourceDir);
 
             for (const file of files) {
-              const original = fs.readFileSync(file, 'utf8');
-              const data = JSON.parse(original);
+              const data = JSON.parse(fs.readFileSync(file, 'utf8'));
               const updated = await processValue(data);
-
-              fs.writeFileSync(
-                file,
-                JSON.stringify(updated, null, 2) + '\n'
-              );
-
+              fs.writeFileSync(file, JSON.stringify(updated, null, 2) + '\n');
               console.log('[JSON]', file);
             }
 
             console.log('--------------------------------');
             console.log('Fichiers JSON analysés:', files.length);
-            console.log('Images uniques téléchargées ou déjà présentes:', downloaded.size);
-            console.log('Dossier:', outputDir);
+            console.log('Images uniques traitées:', downloaded.size);
+            console.log('Images ignorées ou en échec:', missing.length);
+            for (const item of missing) console.log('[À CORRIGER]', item.status, item.url);
             console.log('Préparation hors ligne terminée.');
           }
 
@@ -269,72 +169,4 @@ jobs:
             process.exit(1);
           });
           NODE
-
-      - name: Build web app
-        run: npm run build
-
-      - name: Prepare Android
-        run: |
-          npx cap add android
-          npx cap sync android
-
-      - name: Generate Android launcher icons
-        run: |
-          node <<'NODE'
-          const sharp = require('sharp');
-          const fs = require('fs');
-          const path = require('path');
-
-          const sizes = {
-            mdpi: 48,
-            hdpi: 72,
-            xhdpi: 96,
-            xxhdpi: 144,
-            xxxhdpi: 192
-          };
-
-          async function generateIcons() {
-            const logo = 'public/global-quiz-logo.webp';
-
-            if (!fs.existsSync(logo)) {
-              throw new Error('Logo Global Quiz introuvable: ' + logo);
-            }
-
-            for (const [density, size] of Object.entries(sizes)) {
-              const dir = path.join(
-                'android/app/src/main/res',
-                'mipmap-' + density
-              );
-
-              fs.mkdirSync(dir, { recursive: true });
-
-              for (const name of ['ic_launcher', 'ic_launcher_round']) {
-                await sharp(logo)
-                  .resize(size, size, {
-                    fit: 'contain',
-                    background: '#ffffff'
-                  })
-                  .png()
-                  .toFile(path.join(dir, name + '.png'));
-              }
-            }
-          }
-
-          generateIcons().catch(error => {
-            console.error(error);
-            process.exit(1);
-          });
-          NODE
-
-      - name: Build test APK
-        run: |
-          cd android
-          chmod +x gradlew
-          ./gradlew assembleDebug
-
-      - name: Save APK
-        uses: actions/upload-artifact@v4
-        with:
-          name: Global-Quiz-test-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
           
