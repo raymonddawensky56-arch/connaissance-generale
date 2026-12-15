@@ -30,9 +30,17 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Install project dependencies
+      - name: Diagnose and install dependencies
         run: |
-          npm install
+          node -v
+          npm -v
+          echo "Recherche de la version Babel problématique..."
+          grep -R -n "7.29.20" . \
+            --include="package.json" \
+            --include="package-lock.json" \
+            --exclude-dir=node_modules \
+            --exclude-dir=.git || true
+          npm install --verbose
           npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6 sharp
 
       - name: Configure Capacitor
@@ -75,9 +83,6 @@ jobs:
 
           const downloaded = new Map();
           const missing = [];
-          const queue = [];
-          let active = 0;
-          const MAX_CONCURRENT = 3;
 
           function sleep(ms) {
             return new Promise(resolve => setTimeout(resolve, ms));
@@ -88,9 +93,11 @@ jobs:
 
             const hash = crypto.createHash('sha256')
               .update(url).digest('hex').slice(0, 12);
+
             const original = path.basename(new URL(url).pathname);
             const filename = hash + '-' +
               (original.replace(/[^a-zA-Z0-9._-]/g, '_') || 'image.img');
+
             const destination = path.join(outputDir, filename);
 
             if (fs.existsSync(destination)) {
@@ -103,8 +110,8 @@ jobs:
               try {
                 const response = await fetch(url, {
                   headers: {
-                    'User-Agent': 'GlobalQuizAndroidBuild/1.0 (offline image preparation)',
-                    'Accept': 'image/avif,image/webp,image/png,image/jpeg,image/*'
+                    'User-Agent': 'GlobalQuizAndroidBuild/1.0',
+                    'Accept': 'image/*'
                   },
                   signal: AbortSignal.timeout(30000),
                   redirect: 'follow'
@@ -116,7 +123,8 @@ jobs:
                     ? Number(retryAfter) * 1000
                     : attempt * 10000;
 
-                  console.log('[ATTENTE]', response.status, delay + 'ms', url);
+                  console.log('[ATTENTE]', response.status, url);
+
                   if (attempt < 5) await sleep(delay);
                   continue;
                 }
@@ -127,17 +135,21 @@ jobs:
                 }
 
                 const type = response.headers.get('content-type') || '';
+
                 if (!type.toLowerCase().startsWith('image/')) {
                   console.log('[FORMAT INVALIDE]', type, url);
                   break;
                 }
 
                 const buffer = Buffer.from(await response.arrayBuffer());
+
                 if (!buffer.length) break;
 
                 fs.writeFileSync(destination, buffer);
+
                 const local = '/images/' + filename;
                 downloaded.set(url, local);
+
                 console.log('[OK]', filename);
                 return local;
 
@@ -153,41 +165,6 @@ jobs:
             return null;
           }
 
-          function runQueue() {
-            return new Promise(resolve => {
-              queue.push(resolve);
-              processQueue();
-            });
-          }
-
-          function processQueue() {
-            while (active < MAX_CONCURRENT && queue.length > 0) {
-              const task = queue.shift();
-              active++;
-              task();
-            }
-          }
-
-          const originalDownload = downloadImage;
-          const pending = new Map();
-
-          async function safeDownload(url) {
-            if (pending.has(url)) return pending.get(url);
-
-            const promise = new Promise(resolve => {
-              const start = async () => {
-                const result = await originalDownload(url);
-                resolve(result);
-              };
-
-              queue.push(start);
-              processQueue();
-            });
-
-            pending.set(url, promise);
-            return promise;
-          }
-
           async function processValue(value) {
             if (Array.isArray(value)) {
               const results = [];
@@ -199,15 +176,19 @@ jobs:
 
             if (value && typeof value === 'object') {
               const result = {};
+
               for (const [key, item] of Object.entries(value)) {
-                if (key === 'imageUrl' &&
-                    typeof item === 'string' &&
-                    /^https?:\/\//i.test(item)) {
-                  result[key] = await safeDownload(item);
+                if (
+                  key === 'imageUrl' &&
+                  typeof item === 'string' &&
+                  /^https?:\/\//i.test(item)
+                ) {
+                  result[key] = await downloadImage(item);
                 } else {
                   result[key] = await processValue(item);
                 }
               }
+
               return result;
             }
 
@@ -220,7 +201,12 @@ jobs:
             for (const file of files) {
               const data = JSON.parse(fs.readFileSync(file, 'utf8'));
               const updated = await processValue(data);
-              fs.writeFileSync(file, JSON.stringify(updated, null, 2) + '\n');
+
+              fs.writeFileSync(
+                file,
+                JSON.stringify(updated, null, 2) + '\n'
+              );
+
               console.log('[JSON]', file);
             }
 
@@ -290,12 +276,18 @@ jobs:
               fs.mkdirSync(foreground, { recursive: true });
 
               await sharp(logo)
-                .resize(Math.round(size * 0.85), Math.round(size * 0.85), {
-                  fit: 'contain',
-                  background: { r: 0, g: 0, b: 0, alpha: 0 }
-                })
+                .resize(
+                  Math.round(size * 0.85),
+                  Math.round(size * 0.85),
+                  {
+                    fit: 'contain',
+                    background: { r: 0, g: 0, b: 0, alpha: 0 }
+                  }
+                )
                 .png()
-                .toFile(path.join(foreground, 'ic_launcher_foreground.png'));
+                .toFile(
+                  path.join(foreground, 'ic_launcher_foreground.png')
+                );
             }
 
             const adaptive = path.join(root, 'mipmap-anydpi-v26');
