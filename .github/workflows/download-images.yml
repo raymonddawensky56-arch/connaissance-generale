@@ -1,0 +1,36 @@
+name: Télécharger les images hors ligne
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  download-images:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Exécuter le script de téléchargement
+        run: node download-images.mjs
+
+      - name: Sauvegarder les images et JSON modifiés
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add public/images src/data
+          if ! git diff --staged --quiet; then
+            git commit -m "Ajout des images hors ligne et mise à jour des JSON"
+            git push
+          else
+            echo "Aucune nouvelle image à télécharger."
+          fi
+          
