@@ -5,9 +5,12 @@ const DATA_DIR = path.resolve('src/data');
 const PUBLIC_DIR = path.resolve('public');
 const PUBLIC_IMAGES_DIR = path.join(PUBLIC_DIR, 'images');
 
-const CONCURRENCY = 10; // Télécharge 10 images en parallèle
-const TIMEOUT_MS = 5000; // Passe à la suite après 5 secondes sans réponse
-const MAX_FILE_SIZE_BYTES = 250 * 1024; // Limite à 250 Ko max par image pour économiser le stockage
+const MAX_ATTEMPTS = 20; // Tente jusqu'à 20 fois par image
+const TIMEOUT_MS = 15000; // 15 secondes max par tentative
+const DELAY_BETWEEN_IMAGES_MS = 1500; // Pause de 1.5s entre chaque image
+const MAX_FILE_SIZE_BYTES = 300 * 1024; // 300 Ko max par image
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function getJsonFiles(dir) {
   const entries = await fs.readdir(dir, { withFileTypes: true });
@@ -32,51 +35,95 @@ async function fileExists(filePath) {
   }
 }
 
-// Optimise les URLs Wikimedia pour récupérer une version légère (480px) au lieu du fichier original de plusieurs Mo
 function getOptimizedUrl(rawUrl) {
   try {
     const url = new URL(rawUrl);
-    if (url.hostname.includes('wikimedia.org') && url.pathname.includes('/wikipedia/commons/') && !url.pathname.includes('/thumb/')) {
-      const parts = url.pathname.split('/');
-      const fileName = parts[parts.length - 1];
-      url.pathname = url.pathname.replace('/wikipedia/commons/', '/wikipedia/commons/thumb/') + `/480px-${fileName}`;
-      return url.toString();
+    if (url.hostname.includes('wikimedia.org')) {
+      if (url.pathname.includes('/Special:FilePath/')) {
+        if (!url.searchParams.has('width')) {
+          url.searchParams.set('width', '480');
+        }
+        return url.toString();
+      }
+      if (url.pathname.includes('/wikipedia/commons/') && !url.pathname.includes('/thumb/')) {
+        const parts = url.pathname.split('/');
+        const fileName = parts[parts.length - 1];
+        url.pathname =
+          url.pathname.replace('/wikipedia/commons/', '/wikipedia/commons/thumb/') +
+          `/480px-${fileName}`;
+        return url.toString();
+      }
     }
   } catch {
-    // Garde l'URL d'origine si non standard
+    // Garde l'URL d'origine
   }
   return rawUrl;
 }
 
-async function downloadFile(url, destPath) {
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), TIMEOUT_MS);
-  try {
-    const targetUrl = getOptimizedUrl(url);
-    const res = await fetch(targetUrl, {
-      signal: controller.signal,
-      headers: {
-        'User-Agent': 'GlobalQuizAppBot/1.0 (contact@globalquiz.app)'
+async function downloadWithRetries(rawUrl, destPath, questionId) {
+  const targetUrl = getOptimizedUrl(rawUrl);
+
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), TIMEOUT_MS);
+
+    try {
+      const res = await fetch(targetUrl, {
+        signal: controller.signal,
+        redirect: 'follow',
+        headers: {
+          'User-Agent': 'GlobalQuizAppBot/1.0 (https://github.com; educational-quiz)',
+          'Accept': 'image/webp,image/jpeg,image/png,*/*'
+        }
+      });
+
+      if (res.status === 429 || res.status >= 500) {
+        clearTimeout(timeout);
+        const retryAfter = res.headers.get('retry-after');
+        const waitMs = retryAfter && !Number.isNaN(Number(retryAfter))
+          ? Math.min(Number(retryAfter) * 1000, 30000)
+          : Math.min(attempt * 3000, 20000);
+
+        console.log(`[TENTATIVE ${attempt}/${MAX_ATTEMPTS}] HTTP ${res.status} pour ${questionId} — attente ${waitMs / 1000}s...`);
+        if (attempt < MAX_ATTEMPTS) {
+          await sleep(waitMs);
+          continue;
+        }
+        throw new Error(`HTTP ${res.status} après ${MAX_ATTEMPTS} tentatives`);
       }
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
-    // Vérifie la taille annoncée avant de télécharger
-    const contentLength = Number(res.headers.get('content-length') || 0);
-    if (contentLength > MAX_FILE_SIZE_BYTES) {
-      throw new Error(`Image trop lourde (${Math.round(contentLength / 1024)} Ko > 250 Ko)`);
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.toLowerCase().startsWith('image/')) {
+        throw new Error(`Format non image (${contentType})`);
+      }
+
+      const buffer = Buffer.from(await res.arrayBuffer());
+      if (buffer.length === 0) {
+        throw new Error('Fichier vide');
+      }
+      if (buffer.length > MAX_FILE_SIZE_BYTES) {
+        throw new Error(`Trop lourde (${Math.round(buffer.length / 1024)} Ko > 300 Ko)`);
+      }
+
+      await fs.mkdir(path.dirname(destPath), { recursive: true });
+      await fs.writeFile(destPath, buffer);
+      return buffer.length;
+    } catch (err) {
+      clearTimeout(timeout);
+      if (attempt < MAX_ATTEMPTS && (err.name === 'AbortError' || err.message.includes('fetch'))) {
+        const waitMs = Math.min(attempt * 2000, 15000);
+        console.log(`[TENTATIVE ${attempt}/${MAX_ATTEMPTS}] Délai/réseau pour ${questionId} — nouvel essai dans ${waitMs / 1000}s...`);
+        await sleep(waitMs);
+        continue;
+      }
+      throw err;
+    } finally {
+      clearTimeout(timeout);
     }
-
-    const buffer = Buffer.from(await res.arrayBuffer());
-    if (buffer.length > MAX_FILE_SIZE_BYTES) {
-      throw new Error(`Image trop lourde (${Math.round(buffer.length / 1024)} Ko > 250 Ko)`);
-    }
-
-    await fs.mkdir(path.dirname(destPath), { recursive: true });
-    await fs.writeFile(destPath, buffer);
-    return buffer.length;
-  } finally {
-    clearTimeout(timeout);
   }
 }
 
@@ -84,9 +131,11 @@ async function main() {
   await fs.mkdir(PUBLIC_IMAGES_DIR, { recursive: true });
   const jsonFiles = await getJsonFiles(DATA_DIR);
 
-  const tasks = [];
-  const fileDataMap = new Map();
+  let downloadedCount = 0;
   let skippedCount = 0;
+  let failedCount = 0;
+  let updatedFiles = 0;
+  let totalBytes = 0;
 
   for (const filePath of jsonFiles) {
     const raw = await fs.readFile(filePath, 'utf-8');
@@ -97,65 +146,58 @@ async function main() {
       continue;
     }
     if (!Array.isArray(data)) continue;
-    fileDataMap.set(filePath, { data, modified: false });
+    let modified = false;
 
     for (const q of data) {
       if (!q.imageUrl) continue;
 
+      // 1. Ignore si c'est déjà un chemin local existant
       if (!q.imageUrl.startsWith('http')) {
-        if (await fileExists(path.join(PUBLIC_DIR, q.imageUrl))) skippedCount++;
-        continue;
-      }
-
-      const category = q.categoryId || 'misc';
-      const urlObj = new URL(q.imageUrl);
-      let ext = path.extname(urlObj.pathname).toLowerCase();
-      if (!['.jpg', '.jpeg', '.png', '.webp', '.svg'].includes(ext)) ext = '.jpg';
-
-      const safeId = (q.id || path.basename(urlObj.pathname, ext)).replace(/[^a-zA-Z0-9_-]/g, '_');
-      const fileName = `${safeId}${ext}`;
-      const localRelativePath = `images/${category}/${fileName}`;
-      const localFullPath = path.join(PUBLIC_IMAGES_DIR, category, fileName);
-
-      if (await fileExists(localFullPath)) {
-        skippedCount++;
-        if (q.imageUrl !== localRelativePath) {
-          q.imageUrl = localRelativePath;
-          fileDataMap.get(filePath).modified = true;
+        const cleanRel = q.imageUrl.replace(/^\/+/, '');
+        if (await fileExists(path.join(PUBLIC_DIR, cleanRel))) {
+          skippedCount++;
+          continue;
         }
-      } else {
-        tasks.push({ filePath, q, localRelativePath, localFullPath });
       }
-    }
-  }
 
-  console.log(`${tasks.length} images à vérifier (${skippedCount} déjà présentes)...`);
+      // 2. Télécharge uniquement les URLs restantes une par une
+      if (q.imageUrl.startsWith('http')) {
+        const category = q.categoryId || 'misc';
+        const urlObj = new URL(q.imageUrl);
+        let ext = path.extname(urlObj.pathname).toLowerCase();
+        if (!['.jpg', '.jpeg', '.png', '.webp', '.svg'].includes(ext)) {
+          ext = '.jpg';
+        }
 
-  let downloadedCount = 0;
-  let failedCount = 0;
-  let totalBytes = 0;
+        const safeId = (q.id || path.basename(urlObj.pathname, ext)).replace(/[^a-zA-Z0-9_-]/g, '_');
+        const fileName = `${safeId}${ext}`;
+        const localRelativePath = `images/${category}/${fileName}`;
+        const localFullPath = path.join(PUBLIC_IMAGES_DIR, category, fileName);
 
-  for (let i = 0; i < tasks.length; i += CONCURRENCY) {
-    const batch = tasks.slice(i, i + CONCURRENCY);
-    await Promise.all(
-      batch.map(async ({ filePath, q, localRelativePath, localFullPath }) => {
-        try {
-          const size = await downloadFile(q.imageUrl, localFullPath);
+        // Si le fichier existe déjà sur le disque, on met juste le JSON à jour sans retélécharger
+        if (await fileExists(localFullPath)) {
           q.imageUrl = localRelativePath;
-          fileDataMap.get(filePath).modified = true;
+          modified = true;
+          skippedCount++;
+          continue;
+        }
+
+        try {
+          const size = await downloadWithRetries(q.imageUrl, localFullPath, q.id);
+          q.imageUrl = localRelativePath;
+          modified = true;
           downloadedCount++;
           totalBytes += size;
+          console.log(`[OK] ${q.id} -> public/${localRelativePath} (${Math.round(size / 1024)} Ko)`);
         } catch (err) {
-          // Passe l'image qui ne répond pas ou qui est trop lourde sans bloquer le script
           failedCount++;
-          console.log(`Ignorée (${q.id}) : ${err.message}`);
+          console.log(`[IGNORÉE] ${q.id} (${q.imageUrl}) : ${err.message}`);
         }
-      })
-    );
-  }
 
-  let updatedFiles = 0;
-  for (const [filePath, { data, modified }] of fileDataMap.entries()) {
+        await sleep(DELAY_BETWEEN_IMAGES_MS);
+      }
+    }
+
     if (modified) {
       await fs.writeFile(filePath, JSON.stringify(data, null, 2) + '\n', 'utf-8');
       updatedFiles++;
@@ -164,7 +206,7 @@ async function main() {
 
   const totalMb = (totalBytes / (1024 * 1024)).toFixed(2);
   console.log(
-    `\nTerminé en un éclair ! ${downloadedCount} téléchargées (${totalMb} Mo ajoutés), ${skippedCount} déjà présentes, ${failedCount} ignorées (sans réponse ou trop lourdes), ${updatedFiles} JSON mis à jour.`
+    `\nTerminé ! ${downloadedCount} nouvelles images téléchargées (${totalMb} Mo), ${skippedCount} déjà présentes, ${failedCount} ignorées, ${updatedFiles} JSON mis à jour.`
   );
 }
 
