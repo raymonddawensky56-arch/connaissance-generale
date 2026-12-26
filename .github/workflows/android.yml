@@ -1,4 +1,3 @@
-
 name: Global Quiz Android Build
 
 on:
@@ -55,177 +54,6 @@ jobs:
           export default config;
           EOF
 
-      - name: Download offline question images
-        run: |
-          node <<'NODE'
-          const fs = require('fs');
-          const path = require('path');
-          const crypto = require('crypto');
-
-          const sourceDir = 'src/data/categories';
-          const outputDir = 'public/images';
-
-          if (!fs.existsSync(sourceDir)) {
-            throw new Error('Dossier des catégories introuvable');
-          }
-
-          fs.mkdirSync(outputDir, { recursive: true });
-
-          function getJsonFiles(dir) {
-            let files = [];
-            for (const item of fs.readdirSync(dir, { withFileTypes: true })) {
-              const full = path.join(dir, item.name);
-              if (item.isDirectory()) files.push(...getJsonFiles(full));
-              else if (item.name.endsWith('.json')) files.push(full);
-            }
-            return files;
-          }
-
-          const downloaded = new Map();
-          const missing = [];
-
-          function sleep(ms) {
-            return new Promise(resolve => setTimeout(resolve, ms));
-          }
-
-          async function downloadImage(url) {
-            if (downloaded.has(url)) return downloaded.get(url);
-
-            const hash = crypto.createHash('sha256')
-              .update(url).digest('hex').slice(0, 12);
-
-            const original = path.basename(new URL(url).pathname);
-            const filename = hash + '-' +
-              (original.replace(/[^a-zA-Z0-9._-]/g, '_') || 'image.img');
-
-            const destination = path.join(outputDir, filename);
-
-            if (fs.existsSync(destination)) {
-              const local = '/images/' + filename;
-              downloaded.set(url, local);
-              return local;
-            }
-
-            for (let attempt = 1; attempt <= 5; attempt++) {
-              try {
-                const response = await fetch(url, {
-                  headers: {
-                    'User-Agent': 'GlobalQuizAndroidBuild/1.0',
-                    'Accept': 'image/*'
-                  },
-                  signal: AbortSignal.timeout(30000),
-                  redirect: 'follow'
-                });
-
-                if (response.status === 429 || response.status >= 500) {
-                  const retryAfter = response.headers.get('retry-after');
-                  const delay = retryAfter && !isNaN(Number(retryAfter))
-                    ? Number(retryAfter) * 1000
-                    : attempt * 10000;
-
-                  console.log('[ATTENTE]', response.status, url);
-
-                  if (attempt < 5) await sleep(delay);
-                  continue;
-                }
-
-                if (!response.ok) {
-                  console.log('[ERREUR HTTP]', response.status, url);
-                  break;
-                }
-
-                const type = response.headers.get('content-type') || '';
-
-                if (!type.toLowerCase().startsWith('image/')) {
-                  console.log('[FORMAT INVALIDE]', type, url);
-                  break;
-                }
-
-                const buffer = Buffer.from(await response.arrayBuffer());
-
-                if (!buffer.length) break;
-
-                fs.writeFileSync(destination, buffer);
-
-                const local = '/images/' + filename;
-                downloaded.set(url, local);
-
-                console.log('[OK]', filename);
-                return local;
-
-              } catch (error) {
-                console.log('[RETRY]', attempt, url, error.message);
-                if (attempt < 5) await sleep(attempt * 5000);
-              }
-            }
-
-            console.log('[IGNORÉE]', url);
-            missing.push(url);
-            downloaded.set(url, null);
-            return null;
-          }
-
-          async function processValue(value) {
-            if (Array.isArray(value)) {
-              const results = [];
-              for (const item of value) {
-                results.push(await processValue(item));
-              }
-              return results;
-            }
-
-            if (value && typeof value === 'object') {
-              const result = {};
-
-              for (const [key, item] of Object.entries(value)) {
-                if (
-                  key === 'imageUrl' &&
-                  typeof item === 'string' &&
-                  /^https?:\/\//i.test(item)
-                ) {
-                  result[key] = await downloadImage(item);
-                } else {
-                  result[key] = await processValue(item);
-                }
-              }
-
-              return result;
-            }
-
-            return value;
-          }
-
-          async function main() {
-            const files = getJsonFiles(sourceDir);
-
-            for (const file of files) {
-              const data = JSON.parse(fs.readFileSync(file, 'utf8'));
-              const updated = await processValue(data);
-
-              fs.writeFileSync(
-                file,
-                JSON.stringify(updated, null, 2) + '\n'
-              );
-
-              console.log('[JSON]', file);
-            }
-
-            console.log('JSON analysés:', files.length);
-            console.log('Images traitées:', downloaded.size);
-            console.log('Images ignorées:', missing.length);
-
-            fs.writeFileSync(
-              'public/images/missing-images-report.txt',
-              missing.join('\n')
-            );
-          }
-
-          main().catch(error => {
-            console.error(error);
-            process.exit(1);
-          });
-          NODE
-
       - name: Build web app
         run: npm run build
 
@@ -266,7 +94,7 @@ jobs:
                 await sharp(logo)
                   .resize(size, size, {
                     fit: 'contain',
-                    background: '#ffffff'
+                    background: '#0f2b5b'
                   })
                   .png()
                   .toFile(path.join(mipmap, name + '.png'));
@@ -311,7 +139,7 @@ jobs:
               path.join(values, 'ic_launcher_background.xml'),
               '<?xml version="1.0" encoding="utf-8"?>\n' +
               '<resources>\n' +
-              '    <color name="ic_launcher_background">#ffffff</color>\n' +
+              '    <color name="ic_launcher_background">#0f2b5b</color>\n' +
               '</resources>\n'
             );
 
