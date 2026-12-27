@@ -1,3 +1,4 @@
+
 name: Global Quiz Android Build
 
 on:
@@ -8,7 +9,7 @@ on:
       - master
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-android:
@@ -17,6 +18,8 @@ jobs:
     steps:
       - name: Get project
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
       - name: Install Node
         uses: actions/setup-node@v4
@@ -29,28 +32,335 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Diagnose and install dependencies
+      # -----------------------------------------
+      # DOWNLOAD AND SAVE OFFLINE QUESTION IMAGES
+      # -----------------------------------------
+
+      - name: Download and prepare offline images
         run: |
-          node -v
-          npm -v
-          echo "Recherche de la version Babel problématique..."
-          grep -R -n "7.29.20" . \
-            --include="package.json" \
-            --include="package-lock.json" \
-            --exclude-dir=node_modules \
-            --exclude-dir=.git || true
-          npm install --verbose
+          node <<'NODE'
+          const fs = require('fs');
+          const path = require('path');
+          const crypto = require('crypto');
+
+          const ROOT = 'src/data/categories';
+          const imageMap = new Map();
+          const failures = [];
+
+          function sleep(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+          }
+
+          async function getJsonFiles(dir) {
+            const result = [];
+
+            if (!fs.existsSync(dir)) {
+              throw new Error('Dossier introuvable : ' + dir);
+            }
+
+            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+              const full = path.join(dir, entry.name);
+
+              if (entry.isDirectory()) {
+                result.push(...await getJsonFiles(full));
+              } else if (entry.isFile() && entry.name.endsWith('.json')) {
+                result.push(full);
+              }
+            }
+
+            return result;
+          }
+
+          function getCategory(url, file) {
+            const host = new URL(url).hostname.toLowerCase();
+            const lowerFile = file.toLowerCase();
+
+            if (host === 'flagcdn.com' || host.endsWith('.flagcdn.com')) {
+              return 'flags';
+            }
+
+            if (host === 'commons.wikimedia.org') {
+              return 'people';
+            }
+
+            if (lowerFile.includes('flags') || lowerFile.includes('flag')) {
+              return 'flags';
+            }
+
+            if (lowerFile.includes('people')) {
+              return 'people';
+            }
+
+            return null;
+          }
+
+          function detectExtension(buffer, contentType) {
+            if (
+              buffer.length >= 8 &&
+              buffer.subarray(0, 8).equals(
+                Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])
+              )
+            ) return 'png';
+
+            if (
+              buffer.length >= 3 &&
+              buffer[0] === 255 &&
+              buffer[1] === 216 &&
+              buffer[2] === 255
+            ) return 'jpg';
+
+            if (buffer.toString('ascii', 0, 4) === 'RIFF' &&
+                buffer.toString('ascii', 8, 12) === 'WEBP') return 'webp';
+
+            if (buffer.toString('ascii', 0, 3) === 'GIF') return 'gif';
+
+            if (contentType.includes('image/svg+xml')) {
+              const start = buffer.toString('utf8', 0, 500).toLowerCase();
+              if (start.includes('<svg')) return 'svg';
+            }
+
+            return null;
+          }
+
+          async function downloadImage(url, category) {
+            const hash = crypto
+              .createHash('sha256')
+              .update(url)
+              .digest('hex')
+              .slice(0, 24);
+
+            const folder = path.join('public', 'images', category);
+            fs.mkdirSync(folder, { recursive: true });
+
+            for (let attempt = 1; attempt <= 5; attempt++) {
+              try {
+                console.log(`Téléchargement ${attempt}/5 : ${url}`);
+
+                const response = await fetch(url, {
+                  redirect: 'follow',
+                  headers: {
+                    'User-Agent': 'GlobalQuizOfflineImages/1.0',
+                    'Accept': 'image/*,*/*;q=0.8'
+                  },
+                  signal: AbortSignal.timeout(60000)
+                });
+
+                if (!response.ok) {
+                  throw new Error('HTTP ' + response.status);
+                }
+
+                const contentType = (
+                  response.headers.get('content-type') || ''
+                ).toLowerCase();
+
+                const buffer = Buffer.from(await response.arrayBuffer());
+
+                if (!buffer.length) {
+                  throw new Error('Fichier vide');
+                }
+
+                const extension = detectExtension(buffer, contentType);
+
+                if (!extension) {
+                  throw new Error('Format image non reconnu');
+                }
+
+                const filename = `${hash}.${extension}`;
+                const destination = path.join(folder, filename);
+
+                fs.writeFileSync(destination, buffer);
+
+                console.log('Image enregistrée : ' + destination);
+
+                return `/images/${category}/${filename}`;
+
+              } catch (error) {
+                console.log(
+                  `Échec tentative ${attempt} : ${error.message}`
+                );
+
+                if (attempt < 5) {
+                  await sleep(1500 * Math.pow(2, attempt - 1));
+                }
+              }
+            }
+
+            throw new Error('Téléchargement impossible après 5 tentatives');
+          }
+
+          function replaceImageUrls(value) {
+            let changed = false;
+
+            if (Array.isArray(value)) {
+              for (const item of value) {
+                if (replaceImageUrls(item)) changed = true;
+              }
+              return changed;
+            }
+
+            if (!value || typeof value !== 'object') {
+              return false;
+            }
+
+            if (
+              typeof value.imageUrl === 'string' &&
+              imageMap.has(value.imageUrl)
+            ) {
+              value.imageUrl = imageMap.get(value.imageUrl);
+              changed = true;
+            }
+
+            for (const child of Object.values(value)) {
+              if (replaceImageUrls(child)) changed = true;
+            }
+
+            return changed;
+          }
+
+          async function main() {
+            const files = await getJsonFiles(ROOT);
+            const references = new Map();
+
+            for (const file of files) {
+              const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+
+              function collect(value) {
+                if (Array.isArray(value)) {
+                  value.forEach(collect);
+                  return;
+                }
+
+                if (!value || typeof value !== 'object') return;
+
+                if (
+                  typeof value.imageUrl === 'string' &&
+                  /^https?:\/\//i.test(value.imageUrl)
+                ) {
+                  if (!references.has(value.imageUrl)) {
+                    references.set(value.imageUrl, file);
+                  }
+                }
+
+                Object.values(value).forEach(collect);
+              }
+
+              collect(data);
+            }
+
+            console.log('Fichiers JSON : ' + files.length);
+            console.log('Images Internet uniques : ' + references.size);
+
+            for (const [url, file] of references) {
+              const category = getCategory(url, file);
+
+              if (!category) {
+                failures.push({ url, reason: 'Catégorie inconnue' });
+                continue;
+              }
+
+              try {
+                const localPath = await downloadImage(url, category);
+                imageMap.set(url, localPath);
+              } catch (error) {
+                failures.push({ url, reason: error.message });
+              }
+            }
+
+            let updatedFiles = 0;
+
+            for (const file of files) {
+              const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+
+              if (replaceImageUrls(data)) {
+                fs.writeFileSync(
+                  file,
+                  JSON.stringify(data, null, 2) + '\n'
+                );
+
+                updatedFiles++;
+              }
+            }
+
+            console.log('Images téléchargées : ' + imageMap.size);
+            console.log('Fichiers JSON modifiés : ' + updatedFiles);
+            console.log('Images en échec : ' + failures.length);
+
+            fs.mkdirSync('public/images/flags', { recursive: true });
+            fs.mkdirSync('public/images/people', { recursive: true });
+
+            fs.writeFileSync(
+              'image-download-report.json',
+              JSON.stringify({
+                downloaded: imageMap.size,
+                failed: failures
+              }, null, 2)
+            );
+
+            if (failures.length) {
+              console.log('Images à récupérer lors du prochain lancement :');
+
+              for (const failure of failures) {
+                console.log(failure.url + ' : ' + failure.reason);
+              }
+            }
+          }
+
+          main().catch(error => {
+            console.error(error);
+            process.exit(1);
+          });
+          NODE
+
+      # -----------------------------------------
+      # SAVE IMAGES IN THE GITHUB REPOSITORY
+      # -----------------------------------------
+
+      - name: Save downloaded images in GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add public/images src/data/categories image-download-report.json
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Save offline quiz images [skip ci]"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "Aucun nouveau fichier à enregistrer."
+          fi
+
+      - name: Stop if images are missing
+        run: |
+          node -e "
+            const fs = require('fs');
+            const report = JSON.parse(fs.readFileSync('image-download-report.json'));
+            console.log('Images téléchargées :', report.downloaded);
+            console.log('Images manquantes :', report.failed.length);
+            if (report.failed.length > 0) {
+              console.error('Relance le workflow pour réessayer les images manquantes.');
+              process.exit(1);
+            }
+          "
+
+      # -----------------------------------------
+      # INSTALL AND BUILD
+      # -----------------------------------------
+
+      - name: Install dependencies
+        run: |
           npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6 sharp
 
       - name: Configure Capacitor
         run: |
           cat > capacitor.config.ts <<'EOF'
           import type { CapacitorConfig } from '@capacitor/cli';
+
           const config: CapacitorConfig = {
             appId: 'com.globalquiz.app',
             appName: 'Global Quiz',
             webDir: 'dist'
           };
+
           export default config;
           EOF
 
@@ -59,8 +369,15 @@ jobs:
 
       - name: Prepare Android
         run: |
-          npx cap add android
+          if [ ! -d android ]; then
+            npx cap add android
+          fi
+
           npx cap sync android
+
+      # -----------------------------------------
+      # GENERATE APP ICONS
+      # -----------------------------------------
 
       - name: Generate Android launcher icons
         run: |
@@ -72,7 +389,7 @@ jobs:
           const logo = 'public/global-quiz-logo.webp';
 
           if (!fs.existsSync(logo)) {
-            throw new Error('Logo introuvable: ' + logo);
+            throw new Error('Logo introuvable : ' + logo);
           }
 
           const root = 'android/app/src/main/res';
