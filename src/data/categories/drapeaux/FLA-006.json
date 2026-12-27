@@ -4,7 +4,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/al.png",
+    "imageUrl": "/images/flags/9c7d300f54a30e648d83f821.png",
     "imageAlt": "Drapeau de l'Albanie",
     "translations": {
       "fr": {
@@ -94,7 +94,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/ad.png",
+    "imageUrl": "/images/flags/2b069ff3475374f23ecc6a7b.png",
     "imageAlt": "Drapeau d'Andorre",
     "translations": {
       "fr": {
@@ -184,7 +184,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/at.png",
+    "imageUrl": "/images/flags/852ad090e0ff17cefc104676.png",
     "imageAlt": "Drapeau de l'Autriche",
     "translations": {
       "fr": {
@@ -274,7 +274,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/by.png",
+    "imageUrl": "/images/flags/0b7fa18a38209d098a29531a.png",
     "imageAlt": "Drapeau de la Biélorussie",
     "translations": {
       "fr": {
@@ -364,7 +364,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/ba.png",
+    "imageUrl": "/images/flags/76cf4b97adf46bae590590ad.png",
     "imageAlt": "Drapeau de la Bosnie-Herzégovine",
     "translations": {
       "fr": {
@@ -454,7 +454,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/bg.png",
+    "imageUrl": "/images/flags/11567250f7b0790a665c00f0.png",
     "imageAlt": "Drapeau de la Bulgarie",
     "translations": {
       "fr": {
@@ -544,7 +544,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/hr.png",
+    "imageUrl": "/images/flags/34e70c05e4d10cc5a3eac0ee.png",
     "imageAlt": "Drapeau de la Croatie",
     "translations": {
       "fr": {
@@ -634,7 +634,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/cy.png",
+    "imageUrl": "/images/flags/f5989513e41ceb030be3b4c7.png",
     "imageAlt": "Drapeau de Chypre",
     "translations": {
       "fr": {
@@ -724,7 +724,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/cz.png",
+    "imageUrl": "/images/flags/f311b567d126554fb5afe2b6.png",
     "imageAlt": "Drapeau de la Tchéquie",
     "translations": {
       "fr": {
@@ -814,7 +814,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/dk.png",
+    "imageUrl": "/images/flags/293d09633ba9c09420ba1190.png",
     "imageAlt": "Drapeau du Danemark",
     "translations": {
       "fr": {
@@ -904,7 +904,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/ee.png",
+    "imageUrl": "/images/flags/e1bb3ae8e2350128d8e6a866.png",
     "imageAlt": "Drapeau de l'Estonie",
     "translations": {
       "fr": {
@@ -994,7 +994,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/fi.png",
+    "imageUrl": "/images/flags/005b0d0161bcd0e27a9c04e6.png",
     "imageAlt": "Drapeau de la Finlande",
     "translations": {
       "fr": {
@@ -1084,7 +1084,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/hu.png",
+    "imageUrl": "/images/flags/d210b151ef75fc21a17be913.png",
     "imageAlt": "Drapeau de la Hongrie",
     "translations": {
       "fr": {
@@ -1174,7 +1174,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/is.png",
+    "imageUrl": "/images/flags/a544e81e83ad21c56d8cf849.png",
     "imageAlt": "Drapeau de l'Islande",
     "translations": {
       "fr": {
@@ -1264,7 +1264,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/lv.png",
+    "imageUrl": "/images/flags/0ba34414aa49b27b56924933.png",
     "imageAlt": "Drapeau de la Lettonie",
     "translations": {
       "fr": {
@@ -1354,7 +1354,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/lt.png",
+    "imageUrl": "/images/flags/dfd21c3cfd44900dd17af95b.png",
     "imageAlt": "Drapeau de la Lituanie",
     "translations": {
       "fr": {
@@ -1444,7 +1444,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/lu.png",
+    "imageUrl": "/images/flags/12de428eaf48f640d9543237.png",
     "imageAlt": "Drapeau du Luxembourg",
     "translations": {
       "fr": {
@@ -1534,7 +1534,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/mt.png",
+    "imageUrl": "/images/flags/71af462939540cea8ec59635.png",
     "imageAlt": "Drapeau de Malte",
     "translations": {
       "fr": {
@@ -1624,7 +1624,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/md.png",
+    "imageUrl": "/images/flags/eb7d7f9d670800d2abb92d81.png",
     "imageAlt": "Drapeau de la Moldavie",
     "translations": {
       "fr": {
@@ -1714,7 +1714,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-006",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/mc.png",
+    "imageUrl": "/images/flags/2d589acf556a806259bd8236.png",
     "imageAlt": "Drapeau de Monaco",
     "translations": {
       "fr": {

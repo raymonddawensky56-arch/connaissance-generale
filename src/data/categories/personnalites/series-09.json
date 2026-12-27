@@ -94,7 +94,7 @@
     "categoryId": "people",
     "seriesId": "PEO-009",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Victor_Hugo.jpg",
+    "imageUrl": "/images/people/aa270df1f651a6188c03dbe6.jpg",
     "imageAlt": "Portrait de Victor Hugo",
     "translations": {
       "fr": {
@@ -544,7 +544,7 @@
     "categoryId": "people",
     "seriesId": "PEO-009",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dante_Alighieri.jpg",
+    "imageUrl": "/images/people/d5001ac71fccd0df737bde81.jpg",
     "imageAlt": "Portrait artistique de Dante Alighieri",
     "translations": {
       "fr": {
@@ -634,7 +634,7 @@
     "categoryId": "people",
     "seriesId": "PEO-009",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Goethe_(Stieler_1828).jpg",
+    "imageUrl": "/images/people/2f34b8d61ecb64c3921a9a53.jpg",
     "imageAlt": "Portrait de Johann Wolfgang von Goethe",
     "translations": {
       "fr": {
@@ -724,7 +724,7 @@
     "categoryId": "people",
     "seriesId": "PEO-009",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Twain_by_AF_Bradley.jpg",
+    "imageUrl": "/images/people/ec7acdc79f877d352d7d900a.jpg",
     "imageAlt": "Portrait de Mark Twain",
     "translations": {
       "fr": {
@@ -994,7 +994,7 @@
     "categoryId": "people",
     "seriesId": "PEO-009",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rabindranath_Tagore.jpg",
+    "imageUrl": "/images/people/0f8c3d1b18a2467b1262850a.jpg",
     "imageAlt": "Photographie de Rabindranath Tagore",
     "translations": {
       "fr": {

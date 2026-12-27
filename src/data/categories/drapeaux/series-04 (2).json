@@ -4,7 +4,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/am.png",
+    "imageUrl": "/images/flags/80e74cde41fb2143bd06a419.png",
     "imageAlt": "Drapeau de l'Arménie",
     "translations": {
       "fr": {
@@ -94,7 +94,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/az.png",
+    "imageUrl": "/images/flags/3f9b5a8a75b52696551cee4e.png",
     "imageAlt": "Drapeau de l'Azerbaïdjan",
     "translations": {
       "fr": {
@@ -184,7 +184,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/ge.png",
+    "imageUrl": "/images/flags/d975092b321f84c91f032921.png",
     "imageAlt": "Drapeau de la Géorgie",
     "translations": {
       "fr": {
@@ -274,7 +274,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/kz.png",
+    "imageUrl": "/images/flags/86019e048fc62c4d4e53df05.png",
     "imageAlt": "Drapeau du Kazakhstan",
     "translations": {
       "fr": {
@@ -364,7 +364,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/uz.png",
+    "imageUrl": "/images/flags/dd86b6bf0d108498148605ef.png",
     "imageAlt": "Drapeau de l'Ouzbékistan",
     "translations": {
       "fr": {
@@ -454,7 +454,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/kg.png",
+    "imageUrl": "/images/flags/d1de3fc343ab7d77b3bdf2fc.png",
     "imageAlt": "Drapeau du Kirghizistan",
     "translations": {
       "fr": {
@@ -544,7 +544,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/tj.png",
+    "imageUrl": "/images/flags/785ce4e9410cab74699d3215.png",
     "imageAlt": "Drapeau du Tadjikistan",
     "translations": {
       "fr": {
@@ -634,7 +634,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/tm.png",
+    "imageUrl": "/images/flags/22d157c9e73fc0467907aaa0.png",
     "imageAlt": "Drapeau du Turkménistan",
     "translations": {
       "fr": {
@@ -724,7 +724,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/af.png",
+    "imageUrl": "/images/flags/a7a37ce0e9d27d15abc3eb1b.png",
     "imageAlt": "Drapeau de l'Afghanistan",
     "translations": {
       "fr": {
@@ -814,7 +814,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/bt.png",
+    "imageUrl": "/images/flags/c4dedcc25537af09fde56326.png",
     "imageAlt": "Drapeau du Bhoutan",
     "translations": {
       "fr": {
@@ -904,7 +904,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/lk.png",
+    "imageUrl": "/images/flags/9d529e782f7b60f9acede808.png",
     "imageAlt": "Drapeau du Sri Lanka",
     "translations": {
       "fr": {
@@ -994,7 +994,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/mm.png",
+    "imageUrl": "/images/flags/99198dc829e5f16dbf93c715.png",
     "imageAlt": "Drapeau du Myanmar",
     "translations": {
       "fr": {
@@ -1084,7 +1084,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/kh.png",
+    "imageUrl": "/images/flags/663da942b0744b489db5d60d.png",
     "imageAlt": "Drapeau du Cambodge",
     "translations": {
       "fr": {
@@ -1174,7 +1174,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/la.png",
+    "imageUrl": "/images/flags/9d46811d2c49347586b17fe4.png",
     "imageAlt": "Drapeau du Laos",
     "translations": {
       "fr": {
@@ -1264,7 +1264,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/my.png",
+    "imageUrl": "/images/flags/3cbebccc4a839ae713f1365c.png",
     "imageAlt": "Drapeau de la Malaisie",
     "translations": {
       "fr": {
@@ -1354,7 +1354,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/sg.png",
+    "imageUrl": "/images/flags/aa791f5478af321dc1d456e7.png",
     "imageAlt": "Drapeau de Singapour",
     "translations": {
       "fr": {
@@ -1444,7 +1444,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/ph.png",
+    "imageUrl": "/images/flags/1f0121cfb54859f7cc2f7896.png",
     "imageAlt": "Drapeau des Philippines",
     "translations": {
       "fr": {
@@ -1534,7 +1534,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/bn.png",
+    "imageUrl": "/images/flags/50c4b2c0a3461725bdf62b44.png",
     "imageAlt": "Drapeau de Brunei",
     "translations": {
       "fr": {
@@ -1624,7 +1624,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/mn.png",
+    "imageUrl": "/images/flags/6bfc68120b4d1e451f7b45a9.png",
     "imageAlt": "Drapeau de la Mongolie",
     "translations": {
       "fr": {
@@ -1714,7 +1714,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-004",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/mv.png",
+    "imageUrl": "/images/flags/906beb4162eded916c15bacf.png",
     "imageAlt": "Drapeau des Maldives",
     "translations": {
       "fr": {

@@ -634,7 +634,7 @@
     "categoryId": "people",
     "seriesId": "PEO-007",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_Hawking.StarChild.jpg",
+    "imageUrl": "/images/people/9748e1b032151bbb1ed86e03.jpg",
     "imageAlt": "Portrait de Stephen Hawking",
     "translations": {
       "fr": {
@@ -814,7 +814,7 @@
     "categoryId": "people",
     "seriesId": "PEO-007",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katherine_Johnson_at_NASA,_in_1966.jpg",
+    "imageUrl": "/images/people/bca501626c83d4be8626eecd.jpg",
     "imageAlt": "Portrait de Katherine Johnson",
     "translations": {
       "fr": {
@@ -994,7 +994,7 @@
     "categoryId": "people",
     "seriesId": "PEO-007",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Clerk_Maxwell.png",
+    "imageUrl": "/images/people/5d245e3215196850b0b3a238.jpg",
     "imageAlt": "Portrait de James Clerk Maxwell",
     "translations": {
       "fr": {
@@ -1174,7 +1174,7 @@
     "categoryId": "people",
     "seriesId": "PEO-007",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibn_Al-Haytham_portrait.jpg",
+    "imageUrl": "/images/people/cd0414e1cbd1196df429a748.jpg",
     "imageAlt": "Représentation d'Ibn al-Haytham",
     "translations": {
       "fr": {
@@ -1534,7 +1534,7 @@
     "categoryId": "people",
     "seriesId": "PEO-007",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosalind_Franklin.jpg",
+    "imageUrl": "/images/people/0d62d3435b8b8d81121ab6c7.jpg",
     "imageAlt": "Portrait de Rosalind Franklin",
     "translations": {
       "fr": {

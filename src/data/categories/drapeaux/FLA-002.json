@@ -4,7 +4,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/gb.png",
+    "imageUrl": "/images/flags/6498e3d905bf0849c049367c.png",
     "imageAlt": "Drapeau du Royaume-Uni",
     "translations": {
       "fr": {
@@ -94,7 +94,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/ie.png",
+    "imageUrl": "/images/flags/2ed0cc65a39525f10d09f82d.png",
     "imageAlt": "Drapeau de l'Irlande",
     "translations": {
       "fr": {
@@ -184,7 +184,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/pl.png",
+    "imageUrl": "/images/flags/fe6563821974b91d5ce20abc.png",
     "imageAlt": "Drapeau de la Pologne",
     "translations": {
       "fr": {
@@ -274,7 +274,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/gr.png",
+    "imageUrl": "/images/flags/52562dc2d230a17b0f04e3e9.png",
     "imageAlt": "Drapeau de la Grèce",
     "translations": {
       "fr": {
@@ -364,7 +364,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/ua.png",
+    "imageUrl": "/images/flags/ed8eebd0472d114a422a25fe.png",
     "imageAlt": "Drapeau de l'Ukraine",
     "translations": {
       "fr": {
@@ -454,7 +454,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/ru.png",
+    "imageUrl": "/images/flags/c7523ac243ed114a1d8082f6.png",
     "imageAlt": "Drapeau de la Russie",
     "translations": {
       "fr": {
@@ -544,7 +544,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/cn.png",
+    "imageUrl": "/images/flags/965b3172354c62d46394e0b6.png",
     "imageAlt": "Drapeau de la Chine",
     "translations": {
       "fr": {
@@ -634,7 +634,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/in.png",
+    "imageUrl": "/images/flags/0059fb76735db0fdccf0dba5.png",
     "imageAlt": "Drapeau de l'Inde",
     "translations": {
       "fr": {
@@ -724,7 +724,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/kr.png",
+    "imageUrl": "/images/flags/a3a042dc750d8b64c446f079.png",
     "imageAlt": "Drapeau de la Corée du Sud",
     "translations": {
       "fr": {
@@ -814,7 +814,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/id.png",
+    "imageUrl": "/images/flags/b799d080887f3fdb25afdb1b.png",
     "imageAlt": "Drapeau de l'Indonésie",
     "translations": {
       "fr": {
@@ -904,7 +904,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/th.png",
+    "imageUrl": "/images/flags/291db9e9df8b62f18fe662b7.png",
     "imageAlt": "Drapeau de la Thaïlande",
     "translations": {
       "fr": {
@@ -994,7 +994,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/vn.png",
+    "imageUrl": "/images/flags/15cb4dc97464e3a5edba034b.png",
     "imageAlt": "Drapeau du Vietnam",
     "translations": {
       "fr": {
@@ -1084,7 +1084,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/sa.png",
+    "imageUrl": "/images/flags/61cece5fa579d2729bbedfdf.png",
     "imageAlt": "Drapeau de l'Arabie saoudite",
     "translations": {
       "fr": {
@@ -1174,7 +1174,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/eg.png",
+    "imageUrl": "/images/flags/758da9243836be9b37e58851.png",
     "imageAlt": "Drapeau de l'Égypte",
     "translations": {
       "fr": {
@@ -1264,7 +1264,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/ng.png",
+    "imageUrl": "/images/flags/7b84b1d6240b600690f3b566.png",
     "imageAlt": "Drapeau du Nigeria",
     "translations": {
       "fr": {
@@ -1354,7 +1354,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/gh.png",
+    "imageUrl": "/images/flags/f93e64a003971f666c74c23b.png",
     "imageAlt": "Drapeau du Ghana",
     "translations": {
       "fr": {
@@ -1444,7 +1444,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/ma.png",
+    "imageUrl": "/images/flags/41abe3ec0d86efc499ff43ee.png",
     "imageAlt": "Drapeau du Maroc",
     "translations": {
       "fr": {
@@ -1534,7 +1534,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/ke.png",
+    "imageUrl": "/images/flags/41d8fc4e273b3b560f32c75f.png",
     "imageAlt": "Drapeau du Kenya",
     "translations": {
       "fr": {
@@ -1624,7 +1624,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/nz.png",
+    "imageUrl": "/images/flags/474b76cd6fabdc947de6233f.png",
     "imageAlt": "Drapeau de la Nouvelle-Zélande",
     "translations": {
       "fr": {
@@ -1714,7 +1714,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-002",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/tr.png",
+    "imageUrl": "/images/flags/15258f7bd5ec6983e6231620.png",
     "imageAlt": "Drapeau de la Turquie",
     "translations": {
       "fr": {

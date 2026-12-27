@@ -184,7 +184,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Watt_James_von_Breda.jpg",
+    "imageUrl": "/images/people/286ec8d35696c3fb33be8d15.jpg",
     "imageAlt": "Portrait de James Watt",
     "translations": {
       "fr": {
@@ -274,7 +274,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Gutenberg.jpg",
+    "imageUrl": "/images/people/12d9b2ab57f5008cd159c99a.jpg",
     "imageAlt": "Représentation historique de Johannes Gutenberg",
     "translations": {
       "fr": {
@@ -454,7 +454,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Orville_Wilbur_Wright.jpg",
+    "imageUrl": "/images/people/86bb718bf26fa99d6eaa0268.jpg",
     "imageAlt": "Portrait d'Orville et Wilbur Wright",
     "translations": {
       "fr": {
@@ -814,7 +814,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Braille.jpg",
+    "imageUrl": "/images/people/171f63b971ac6489f6000e87.jpg",
     "imageAlt": "Portrait de Louis Braille",
     "translations": {
       "fr": {
@@ -994,7 +994,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tim_Berners-Lee.jpg",
+    "imageUrl": "/images/people/e4bc71e7df29ed498f7d1c2e.jpg",
     "imageAlt": "Portrait de Tim Berners-Lee",
     "translations": {
       "fr": {

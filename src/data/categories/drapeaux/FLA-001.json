@@ -4,7 +4,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/ca.png",
+    "imageUrl": "/images/flags/a4d2665f227f5cce5e691f1d.png",
     "imageAlt": "Drapeau du Canada",
     "translations": {
       "fr": {
@@ -94,7 +94,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/us.png",
+    "imageUrl": "/images/flags/be3e5b118e5e328083cbea1c.png",
     "imageAlt": "Drapeau des États-Unis",
     "translations": {
       "fr": {
@@ -184,7 +184,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/mx.png",
+    "imageUrl": "/images/flags/34d5b5aa2e7f024e54704bc5.png",
     "imageAlt": "Drapeau du Mexique",
     "translations": {
       "fr": {
@@ -274,7 +274,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/fr.png",
+    "imageUrl": "/images/flags/554364bd4eedbd9e15a7a627.png",
     "imageAlt": "Drapeau de la France",
     "translations": {
       "fr": {
@@ -364,7 +364,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/br.png",
+    "imageUrl": "/images/flags/ea4b3c873da547f0b777a596.png",
     "imageAlt": "Drapeau du Brésil",
     "translations": {
       "fr": {
@@ -454,7 +454,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/ar.png",
+    "imageUrl": "/images/flags/2efed87c594307abed211bbf.png",
     "imageAlt": "Drapeau de l'Argentine",
     "translations": {
       "fr": {
@@ -544,7 +544,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/cl.png",
+    "imageUrl": "/images/flags/45e43015945cfce44236f251.png",
     "imageAlt": "Drapeau du Chili",
     "translations": {
       "fr": {
@@ -634,7 +634,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/co.png",
+    "imageUrl": "/images/flags/444a87b22ce70ae78e57c773.png",
     "imageAlt": "Drapeau de la Colombie",
     "translations": {
       "fr": {
@@ -724,7 +724,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/de.png",
+    "imageUrl": "/images/flags/5b7c4e687206a72339594943.png",
     "imageAlt": "Drapeau de l'Allemagne",
     "translations": {
       "fr": {
@@ -814,7 +814,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/it.png",
+    "imageUrl": "/images/flags/eb7f836f1efed586d2ebed71.png",
     "imageAlt": "Drapeau de l'Italie",
     "translations": {
       "fr": {
@@ -904,7 +904,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/es.png",
+    "imageUrl": "/images/flags/ab83b0ea889f59a6a452cb9b.png",
     "imageAlt": "Drapeau de l'Espagne",
     "translations": {
       "fr": {
@@ -994,7 +994,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/pt.png",
+    "imageUrl": "/images/flags/b5676a6fb882be286d4963fa.png",
     "imageAlt": "Drapeau du Portugal",
     "translations": {
       "fr": {
@@ -1084,7 +1084,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/nl.png",
+    "imageUrl": "/images/flags/b8c747f49e4dc041ef689c1f.png",
     "imageAlt": "Drapeau des Pays-Bas",
     "translations": {
       "fr": {
@@ -1174,7 +1174,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/be.png",
+    "imageUrl": "/images/flags/0b9bff6482a081c76c018fa0.png",
     "imageAlt": "Drapeau de la Belgique",
     "translations": {
       "fr": {
@@ -1264,7 +1264,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/ch.png",
+    "imageUrl": "/images/flags/f89ff83053be479a55dbcb19.png",
     "imageAlt": "Drapeau de la Suisse",
     "translations": {
       "fr": {
@@ -1354,7 +1354,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/se.png",
+    "imageUrl": "/images/flags/ae75310245acbd4ebc6dffe0.png",
     "imageAlt": "Drapeau de la Suède",
     "translations": {
       "fr": {
@@ -1444,7 +1444,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/no.png",
+    "imageUrl": "/images/flags/d3b8710905aaf4715cb80f7e.png",
     "imageAlt": "Drapeau de la Norvège",
     "translations": {
       "fr": {
@@ -1534,7 +1534,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/jp.png",
+    "imageUrl": "/images/flags/68e00bfaf2c1ade6df4a4dc4.png",
     "imageAlt": "Drapeau du Japon",
     "translations": {
       "fr": {
@@ -1624,7 +1624,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/au.png",
+    "imageUrl": "/images/flags/fb9e70731e86788d65c16c45.png",
     "imageAlt": "Drapeau de l'Australie",
     "translations": {
       "fr": {
@@ -1714,7 +1714,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-001",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/za.png",
+    "imageUrl": "/images/flags/e39fe6327f1b0c8cec674342.png",
     "imageAlt": "Drapeau de l'Afrique du Sud",
     "translations": {
       "fr": {

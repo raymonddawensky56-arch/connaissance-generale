@@ -4,7 +4,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/me.png",
+    "imageUrl": "/images/flags/d22eb125bc8c8c109c8d49b8.png",
     "imageAlt": "Drapeau du Monténégro",
     "translations": {
       "fr": {
@@ -94,7 +94,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/mk.png",
+    "imageUrl": "/images/flags/a1e79a86302b962f660c7f63.png",
     "imageAlt": "Drapeau de la Macédoine du Nord",
     "translations": {
       "fr": {
@@ -184,7 +184,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/ro.png",
+    "imageUrl": "/images/flags/5b1643bcbee62cf39161af10.png",
     "imageAlt": "Drapeau de la Roumanie",
     "translations": {
       "fr": {
@@ -274,7 +274,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/sm.png",
+    "imageUrl": "/images/flags/625e0b1fe8173f37d25301f8.png",
     "imageAlt": "Drapeau de Saint-Marin",
     "translations": {
       "fr": {
@@ -364,7 +364,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/rs.png",
+    "imageUrl": "/images/flags/ca3a806089cd84c89fe89342.png",
     "imageAlt": "Drapeau de la Serbie",
     "translations": {
       "fr": {
@@ -454,7 +454,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/sk.png",
+    "imageUrl": "/images/flags/0c72bdd19f34b3da5d168ec1.png",
     "imageAlt": "Drapeau de la Slovaquie",
     "translations": {
       "fr": {
@@ -544,7 +544,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/si.png",
+    "imageUrl": "/images/flags/302ff42ce2f35fae10b3ce5f.png",
     "imageAlt": "Drapeau de la Slovénie",
     "translations": {
       "fr": {
@@ -634,7 +634,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/va.png",
+    "imageUrl": "/images/flags/84aa1322e674dfd50c77afab.png",
     "imageAlt": "Drapeau de la Cité du Vatican",
     "translations": {
       "fr": {
@@ -724,7 +724,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/dz.png",
+    "imageUrl": "/images/flags/6fff0b73abcba8a1c97acb5a.png",
     "imageAlt": "Drapeau de l'Algérie",
     "translations": {
       "fr": {
@@ -814,7 +814,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/ao.png",
+    "imageUrl": "/images/flags/5c0901f99d27fe6e3139cc83.png",
     "imageAlt": "Drapeau de l'Angola",
     "translations": {
       "fr": {
@@ -904,7 +904,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/bj.png",
+    "imageUrl": "/images/flags/fbf9eb0046170c601b39d2fc.png",
     "imageAlt": "Drapeau du Bénin",
     "translations": {
       "fr": {
@@ -994,7 +994,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/bw.png",
+    "imageUrl": "/images/flags/9190e73ebeef75bd41eaa911.png",
     "imageAlt": "Drapeau du Botswana",
     "translations": {
       "fr": {
@@ -1084,7 +1084,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/bf.png",
+    "imageUrl": "/images/flags/db200501c55154d1a6585b65.png",
     "imageAlt": "Drapeau du Burkina Faso",
     "translations": {
       "fr": {
@@ -1174,7 +1174,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/bi.png",
+    "imageUrl": "/images/flags/ebaaeeba406a79a1ce747e1b.png",
     "imageAlt": "Drapeau du Burundi",
     "translations": {
       "fr": {
@@ -1264,7 +1264,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/cm.png",
+    "imageUrl": "/images/flags/cf9a87e555f1cd41ac763bd5.png",
     "imageAlt": "Drapeau du Cameroun",
     "translations": {
       "fr": {
@@ -1354,7 +1354,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/cv.png",
+    "imageUrl": "/images/flags/6db0a96ed2fdc6c7f558c7ce.png",
     "imageAlt": "Drapeau du Cap-Vert",
     "translations": {
       "fr": {
@@ -1444,7 +1444,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "A",
-    "imageUrl": "https://flagcdn.com/w320/cf.png",
+    "imageUrl": "/images/flags/6f538cef6b51ecc8eff2378e.png",
     "imageAlt": "Drapeau de la République centrafricaine",
     "translations": {
       "fr": {
@@ -1534,7 +1534,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "B",
-    "imageUrl": "https://flagcdn.com/w320/td.png",
+    "imageUrl": "/images/flags/f2339a7ed6588bce2e1a1b48.png",
     "imageAlt": "Drapeau du Tchad",
     "translations": {
       "fr": {
@@ -1624,7 +1624,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "C",
-    "imageUrl": "https://flagcdn.com/w320/gh.png",
+    "imageUrl": "/images/flags/f93e64a003971f666c74c23b.png",
     "imageAlt": "Drapeau du Ghana",
     "translations": {
       "fr": {
@@ -1714,7 +1714,7 @@
     "categoryId": "flags",
     "seriesId": "FLA-007",
     "correctOptionId": "D",
-    "imageUrl": "https://flagcdn.com/w320/ci.png",
+    "imageUrl": "/images/flags/e1bdc5f70f6cb4aa7c173416.png",
     "imageAlt": "Drapeau de la Côte d'Ivoire",
     "translations": {
       "fr": {

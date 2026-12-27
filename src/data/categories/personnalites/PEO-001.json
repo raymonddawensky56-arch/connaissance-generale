@@ -4,7 +4,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Lincoln%20Photograph.jpg",
+    "imageUrl": "/images/people/71b8296abbcb63d4aaac42a2.jpg",
     "imageAlt": "Photographie de Abraham Lincoln",
     "translations": {
       "fr": {
@@ -94,7 +94,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Napoleon%20III.png",
+    "imageUrl": "/images/people/b8db80163bfbd1231c9f4e6b.png",
     "imageAlt": "Photographie de Napoleon III",
     "translations": {
       "fr": {
@@ -184,7 +184,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulysses%20S%20Grant.png",
+    "imageUrl": "/images/people/a6a6b4eb5b3a848fa419398b.png",
     "imageAlt": "Photographie de Ulysses S. Grant",
     "translations": {
       "fr": {
@@ -274,7 +274,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bismarck.jpg",
+    "imageUrl": "/images/people/e63bbbe4228848cef2f0a749.jpg",
     "imageAlt": "Photographie de Otto von Bismarck",
     "translations": {
       "fr": {
@@ -814,7 +814,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohandas%20K.%20Gandhi%2C%20portrait.jpg",
+    "imageUrl": "/images/people/cb59cbf50543accc4271b242.jpg",
     "imageAlt": "Photographie de Mahatma Gandhi",
     "translations": {
       "fr": {
@@ -904,7 +904,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mustafa%20Kemal%20Ataturk.png",
+    "imageUrl": "/images/people/2c782cd9327f1a73c9b44b46.png",
     "imageAlt": "Photographie de Mustafa Kemal Atatürk",
     "translations": {
       "fr": {
@@ -1084,7 +1084,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mao%20Zedong%20sitting.jpg",
+    "imageUrl": "/images/people/df945748c551b1255c56aa93.jpg",
     "imageAlt": "Photographie de Mao Zedong",
     "translations": {
       "fr": {
@@ -1174,7 +1174,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ho%20Chi%20Minh%201946.jpg",
+    "imageUrl": "/images/people/c10adbe488b9005a536bdc60.jpg",
     "imageAlt": "Photographie de Ho Chi Minh",
     "translations": {
       "fr": {
@@ -1444,7 +1444,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson%20Mandela.jpg",
+    "imageUrl": "/images/people/8c67d947a6d4c75df9c3ce86.jpg",
     "imageAlt": "Photographie de Nelson Mandela",
     "translations": {
       "fr": {

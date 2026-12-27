@@ -274,7 +274,7 @@
     "categoryId": "people",
     "seriesId": "PEO-006",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Konfuzius-1770.jpg",
+    "imageUrl": "/images/people/f4702d18ae5558bc846749d5.jpg",
     "imageAlt": "Portrait traditionnel de Confucius",
     "translations": {
       "fr": {
@@ -634,7 +634,7 @@
     "categoryId": "people",
     "seriesId": "PEO-006",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Immanuel_Kant_portrait_c1790.jpg",
+    "imageUrl": "/images/people/049ed684371f4a1e5a8801a2.jpg",
     "imageAlt": "Portrait d'Immanuel Kant",
     "translations": {
       "fr": {
@@ -1264,7 +1264,7 @@
     "categoryId": "people",
     "seriesId": "PEO-006",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benedictus_de_Spinoza_-_Franz_Wulfhagen_-_1664.jpg",
+    "imageUrl": "/images/people/e374d46b1f175cacd13f5f63.jpg",
     "imageAlt": "Portrait de Baruch Spinoza",
     "translations": {
       "fr": {

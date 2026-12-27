@@ -6,7 +6,7 @@
     {
       "id": "FLA-009-001",
       "correctOptionId": "A",
-      "imageUrl": "https://flagcdn.com/w320/ne.png",
+      "imageUrl": "/images/flags/1a8e452060b23917e9d8fa81.png",
       "imageAlt": "Drapeau du Niger",
       "translations": {
         "fr": {
@@ -94,7 +94,7 @@
     {
       "id": "FLA-009-002",
       "correctOptionId": "B",
-      "imageUrl": "https://flagcdn.com/w320/rw.png",
+      "imageUrl": "/images/flags/350aa6ce55beac724730d751.png",
       "imageAlt": "Drapeau du Rwanda",
       "translations": {
         "fr": {
@@ -182,7 +182,7 @@
     {
       "id": "FLA-009-003",
       "correctOptionId": "C",
-      "imageUrl": "https://flagcdn.com/w320/st.png",
+      "imageUrl": "/images/flags/c94945ec3f41614a2f11fad4.png",
       "imageAlt": "Drapeau de Sao Tomé-et-Principe",
       "translations": {
         "fr": {
@@ -270,7 +270,7 @@
     {
       "id": "FLA-009-004",
       "correctOptionId": "D",
-      "imageUrl": "https://flagcdn.com/w320/sn.png",
+      "imageUrl": "/images/flags/b691250f5c70ff1ff3fabd35.png",
       "imageAlt": "Drapeau du Sénégal",
       "translations": {
         "fr": {
@@ -358,7 +358,7 @@
     {
       "id": "FLA-009-005",
       "correctOptionId": "A",
-      "imageUrl": "https://flagcdn.com/w320/sc.png",
+      "imageUrl": "/images/flags/c2b18183471a8079e6dc390f.png",
       "imageAlt": "Drapeau des Seychelles",
       "translations": {
         "fr": {
@@ -446,7 +446,7 @@
     {
       "id": "FLA-009-006",
       "correctOptionId": "B",
-      "imageUrl": "https://flagcdn.com/w320/sl.png",
+      "imageUrl": "/images/flags/11fa58ed3cffc51d51240da2.png",
       "imageAlt": "Drapeau de la Sierra Leone",
       "translations": {
         "fr": {
@@ -534,7 +534,7 @@
     {
       "id": "FLA-009-007",
       "correctOptionId": "C",
-      "imageUrl": "https://flagcdn.com/w320/so.png",
+      "imageUrl": "/images/flags/57d937816025bc8b5c6ea6c9.png",
       "imageAlt": "Drapeau de la Somalie",
       "translations": {
         "fr": {
@@ -622,7 +622,7 @@
     {
       "id": "FLA-009-008",
       "correctOptionId": "D",
-      "imageUrl": "https://flagcdn.com/w320/ss.png",
+      "imageUrl": "/images/flags/bb6159e32c5b9592485f5ef5.png",
       "imageAlt": "Drapeau du Soudan du Sud",
       "translations": {
         "fr": {
@@ -710,7 +710,7 @@
     {
       "id": "FLA-009-009",
       "correctOptionId": "A",
-      "imageUrl": "https://flagcdn.com/w320/sd.png",
+      "imageUrl": "/images/flags/5b13d268020674a19e4c756c.png",
       "imageAlt": "Drapeau du Soudan",
       "translations": {
         "fr": {
@@ -798,7 +798,7 @@
     {
       "id": "FLA-009-010",
       "correctOptionId": "B",
-      "imageUrl": "https://flagcdn.com/w320/tz.png",
+      "imageUrl": "/images/flags/03ee7415363589a16a7b8946.png",
       "imageAlt": "Drapeau de la Tanzanie",
       "translations": {
         "fr": {
@@ -886,7 +886,7 @@
     {
       "id": "FLA-009-011",
       "correctOptionId": "C",
-      "imageUrl": "https://flagcdn.com/w320/tg.png",
+      "imageUrl": "/images/flags/27915f5bce1d7d2b642bdf41.png",
       "imageAlt": "Drapeau du Togo",
       "translations": {
         "fr": {
@@ -974,7 +974,7 @@
     {
       "id": "FLA-009-012",
       "correctOptionId": "D",
-      "imageUrl": "https://flagcdn.com/w320/ug.png",
+      "imageUrl": "/images/flags/0a54249e00ff7adef3a017b1.png",
       "imageAlt": "Drapeau de l'Ouganda",
       "translations": {
         "fr": {
@@ -1062,7 +1062,7 @@
     {
       "id": "FLA-009-013",
       "correctOptionId": "A",
-      "imageUrl": "https://flagcdn.com/w320/zm.png",
+      "imageUrl": "/images/flags/9959ae59181a462d70d2b53a.png",
       "imageAlt": "Drapeau de la Zambie",
       "translations": {
         "fr": {
@@ -1150,7 +1150,7 @@
     {
       "id": "FLA-009-014",
       "correctOptionId": "B",
-      "imageUrl": "https://flagcdn.com/w320/zw.png",
+      "imageUrl": "/images/flags/9fafdc9acfa4e6eb9b28650a.png",
       "imageAlt": "Drapeau du Zimbabwe",
       "translations": {
         "fr": {
@@ -1238,7 +1238,7 @@
     {
       "id": "FLA-009-015",
       "correctOptionId": "C",
-      "imageUrl": "https://flagcdn.com/w320/af.png",
+      "imageUrl": "/images/flags/a7a37ce0e9d27d15abc3eb1b.png",
       "imageAlt": "Drapeau de l'Afghanistan",
       "translations": {
         "fr": {
@@ -1326,7 +1326,7 @@
     {
       "id": "FLA-009-016",
       "correctOptionId": "D",
-      "imageUrl": "https://flagcdn.com/w320/am.png",
+      "imageUrl": "/images/flags/80e74cde41fb2143bd06a419.png",
       "imageAlt": "Drapeau de l'Arménie",
       "translations": {
         "fr": {
@@ -1414,7 +1414,7 @@
     {
       "id": "FLA-009-017",
       "correctOptionId": "A",
-      "imageUrl": "https://flagcdn.com/w320/az.png",
+      "imageUrl": "/images/flags/3f9b5a8a75b52696551cee4e.png",
       "imageAlt": "Drapeau de l'Azerbaïdjan",
       "translations": {
         "fr": {
@@ -1502,7 +1502,7 @@
     {
       "id": "FLA-009-018",
       "correctOptionId": "B",
-      "imageUrl": "https://flagcdn.com/w320/bh.png",
+      "imageUrl": "/images/flags/afefb66b5fd67d5bc384784d.png",
       "imageAlt": "Drapeau de Bahreïn",
       "translations": {
         "fr": {
@@ -1590,7 +1590,7 @@
     {
       "id": "FLA-009-019",
       "correctOptionId": "C",
-      "imageUrl": "https://flagcdn.com/w320/bd.png",
+      "imageUrl": "/images/flags/7a57b75f292a03dd5bd8383e.png",
       "imageAlt": "Drapeau du Bangladesh",
       "translations": {
         "fr": {
@@ -1678,7 +1678,7 @@
     {
       "id": "FLA-009-020",
       "correctOptionId": "D",
-      "imageUrl": "https://flagcdn.com/w320/bt.png",
+      "imageUrl": "/images/flags/c4dedcc25537af09fde56326.png",
       "imageAlt": "Drapeau du Bhoutan",
       "translations": {
         "fr": {

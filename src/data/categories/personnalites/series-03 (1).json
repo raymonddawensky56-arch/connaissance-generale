@@ -4,7 +4,7 @@
     "categoryId": "people",
     "seriesId": "PEO-003",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marco%20Polo%20portrait.jpg",
+    "imageUrl": "/images/people/ded9deffce80a84058e2b142.jpg",
     "imageAlt": "Portrait historique attribué à Marco Polo",
     "translations": {
       "fr": {
@@ -184,7 +184,7 @@
     "categoryId": "people",
     "seriesId": "PEO-003",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Zheng%20He%2C%20published%20about%201600.jpg",
+    "imageUrl": "/images/people/7568ece6f5a5d24e1134a0a9.jpg",
     "imageAlt": "Portrait ancien de Zheng He, représentation historique",
     "translations": {
       "fr": {
@@ -364,7 +364,7 @@
     "categoryId": "people",
     "seriesId": "PEO-003",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20Magellan.jpg",
+    "imageUrl": "/images/people/dc4426341b676d41058899e3.jpg",
     "imageAlt": "Portrait historique de Fernand de Magellan",
     "translations": {
       "fr": {
@@ -544,7 +544,7 @@
     "categoryId": "people",
     "seriesId": "PEO-003",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Amerigo%20Vespucci.jpg",
+    "imageUrl": "/images/people/1e06b29ce1c5c03e39a2efd9.jpg",
     "imageAlt": "Portrait historique d'Amerigo Vespucci",
     "translations": {
       "fr": {
@@ -724,7 +724,7 @@
     "categoryId": "people",
     "seriesId": "PEO-003",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RoaldAmundsen.JPG",
+    "imageUrl": "/images/people/518e4d5e4b3aab3c079afe66.jpg",
     "imageAlt": "Photographie de l'explorateur polaire Roald Amundsen",
     "translations": {
       "fr": {
@@ -904,7 +904,7 @@
     "categoryId": "people",
     "seriesId": "PEO-003",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Retrato%20de%20Hern%C3%A1n%20Cort%C3%A9s.jpg",
+    "imageUrl": "/images/people/85611a91888a36e04fac0cfd.jpg",
     "imageAlt": "Portrait historique de Hernán Cortés",
     "translations": {
       "fr": {
@@ -1084,7 +1084,7 @@
     "categoryId": "people",
     "seriesId": "PEO-003",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/HenryHudson.jpg",
+    "imageUrl": "/images/people/2224bf0a0aae02acbacc6582.jpg",
     "imageAlt": "Gravure ancienne représentant Henry Hudson ; son apparence réelle est inconnue",
     "translations": {
       "fr": {

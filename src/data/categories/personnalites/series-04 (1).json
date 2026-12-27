@@ -94,7 +94,7 @@
     "categoryId": "people",
     "seriesId": "PEO-004",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean%20Jacques%20Dessalines.jpg",
+    "imageUrl": "/images/people/f7050b3d6960b0129d060333.jpg",
     "imageAlt": "Portrait historique de Jean-Jacques Dessalines",
     "translations": {
       "fr": {
@@ -274,7 +274,7 @@
     "categoryId": "people",
     "seriesId": "PEO-004",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Christophe.jpg",
+    "imageUrl": "/images/people/894e6684be6d5d7cacc4e4c0.jpg",
     "imageAlt": "Portrait historique du roi Henri Christophe",
     "translations": {
       "fr": {
@@ -454,7 +454,7 @@
     "categoryId": "people",
     "seriesId": "PEO-004",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jose%20de%20San%20Martin.jpg",
+    "imageUrl": "/images/people/8f1232ff91911b75f1f361c1.jpg",
     "imageAlt": "Photographie de José de San Martín",
     "translations": {
       "fr": {
@@ -544,7 +544,7 @@
     "categoryId": "people",
     "seriesId": "PEO-004",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ohiggins.jpg",
+    "imageUrl": "/images/people/7ded4041070b8bfadb208bc2.jpg",
     "imageAlt": "Portrait de Bernardo O'Higgins",
     "translations": {
       "fr": {
@@ -1264,7 +1264,7 @@
     "categoryId": "people",
     "seriesId": "PEO-004",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrice%20Lumumba%20official%20portrait.jpg",
+    "imageUrl": "/images/people/f0829022cc475166d46a1014.jpg",
     "imageAlt": "Portrait officiel de Patrice Lumumba",
     "translations": {
       "fr": {
@@ -1624,7 +1624,7 @@
     "categoryId": "people",
     "seriesId": "PEO-004",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sun%20Yat%20Sen%20portrait.jpg",
+    "imageUrl": "/images/people/4512eb58e4902ea48d704801.jpg",
     "imageAlt": "Portrait de Sun Yat-sen",
     "translations": {
       "fr": {
@@ -1714,7 +1714,7 @@
     "categoryId": "people",
     "seriesId": "PEO-004",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jomo%20Kenyatta.jpg",
+    "imageUrl": "/images/people/e7c13e87c11ccc3d23a00213.jpg",
     "imageAlt": "Photographie de Jomo Kenyatta",
     "translations": {
       "fr": {

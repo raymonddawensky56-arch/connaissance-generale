@@ -274,7 +274,7 @@
     "categoryId": "people",
     "seriesId": "PEO-010",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_picasso_1.jpg",
+    "imageUrl": "/images/people/0efd9e012d8fa613504c0716.jpg",
     "imageAlt": "Portrait de Pablo Picasso",
     "translations": {
       "fr": {
@@ -364,7 +364,7 @@
     "categoryId": "people",
     "seriesId": "PEO-010",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+    "imageUrl": "/images/people/762f7010d544df32fc297712.jpg",
     "imageAlt": "Photographie de Frida Kahlo",
     "translations": {
       "fr": {
@@ -814,7 +814,7 @@
     "categoryId": "people",
     "seriesId": "PEO-010",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolfgang-amadeus-mozart_1.jpg",
+    "imageUrl": "/images/people/aec21dbd188e6ea8f2786e03.jpg",
     "imageAlt": "Portrait de Wolfgang Amadeus Mozart",
     "translations": {
       "fr": {
@@ -904,7 +904,7 @@
     "categoryId": "people",
     "seriesId": "PEO-010",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg",
+    "imageUrl": "/images/people/4143fa7a8f7f43c409e1cb40.jpg",
     "imageAlt": "Portrait de Johann Sebastian Bach",
     "translations": {
       "fr": {
@@ -1624,7 +1624,7 @@
     "categoryId": "people",
     "seriesId": "PEO-010",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Billie_Holiday_1949.jpg",
+    "imageUrl": "/images/people/f1222561e8fe7bd300b92ce1.jpg",
     "imageAlt": "Portrait de Billie Holiday",
     "translations": {
       "fr": {

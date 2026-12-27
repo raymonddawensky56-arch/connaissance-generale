@@ -1,0 +1,613 @@
+{
+  "downloaded": 214,
+  "failed": [
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Victoria.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/TheodoreRoosevelt.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franklin%20D.%20Roosevelt%20LCCN2016821655.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Picture%20of%20Winston%20Churchill.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20de%20Gaulle%20%28Correio%20da%20Manh%C3%A3%20%E2%80%93%20AN%20413%29.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Selassie.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Photo%20of%20President%20John%20F.%20Kennedy.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Luther%20King%2C%20Jr%20-%20NARA%20-%20559202.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/FidelCastro.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Golda%20Meir.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IndiraGandhi.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Victoria%201844.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20VII%20inaugure%20le%20stade%20des%20JO%20de%201908.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Geo.%20at%20Trooping%20of%20Colors%2C%20May%201911%20%28LOC%29.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Czar%20Nicholas%20II.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaiser%20Franz%20Joseph%201898%20zu%20Pferd.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alphonse%20XIII%20et%20Wilbur%20Wright%20%28cropped%29.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C3%B6nig%20Albert%20I%20beim%20Klettern%201910.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Baumg1889%29%20K%C3%B6nig%20Christian%20IX.%20von%20D%C3%A4nemark.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Gustaf%20V%20of%20Sweden%20playing%20tennis%20in%201923.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Olav%20V%20of%20Norway%201960%20%28JOKAMT2He15A-2%29.tif",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/109.%20H.M.%20Kong%20Haakon%20VII%20-%20f%C3%B8dt%20i%201872%20-%20norsk%20konge%20fra%201905%20-%20no-nb%20digifoto%2020160111%2000011%20bldsa%20pk%20kgl0076.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl%20XVI%20Gustaf%20of%20Sweden%20as%20cadet%20at%20Royal%20Swedish%20Naval%20Academy%201960s.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denmark%27s%20royal%27s%20visiting%20Finland%201958%20%28JOKAHBL3D%20I09-1%29.tif",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Haile%20Selassie%20I%201935.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand%20of%20Bulgaria%20%28ca.%201917%29.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/King%20Oscar%20II%20of%20Sweden.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/S.M.%20Re%20Umberto%20I%20in%20Val%20di%20Gesso.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Umbertoii.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl%20XV%201865%20fotograferad%20av%20Mathias%20Hansen.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaiser%20Wilhelm%20II%20and%20King%20Edward%20VII%20in%20Berlin%201909.jpeg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Alexander_Graham_Bell.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Thomas_Edison_Wellcome_M0006711.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Franklin.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Guglielmo_Marconi_1908.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel_Morse.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Nobel3.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hedy_Lamarr,_1939.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl_Benz.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottlieb_Daimler.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eli_Whitney.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Fulton.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Stephenson.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Arkwright.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Josephine_Cochrane.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Garrett_Morgan.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_da_Vinci.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo_Daniele_da_Volterra.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Monet_1899_Nadar.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salvador_Dali_NYWTS.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_van_Beethoven.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Chopin.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Armstrong.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob_Marley_1976.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Jackson_1984.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aretha_Franklin_1968.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Freddie_Mercury_1984.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis_Presley_1970.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rihanna_2018.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ibn%20Battuta%2C%20Sayr%20mulhimah%20min%20al-Sharq%20wa-al-Gharb.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Possible%20portrait%20of%20Christopher%20Columbus.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cavaleiro%20dito%20vasco%20da%20gama.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Cook%20portrait.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Davidlivingstone.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Francisco%20Pizarro.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Cabot.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Francis%20Drakes%20portrait%20in%20The%20World%20Encompassed.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Champlain.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AbelTasman.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques%20Cartier.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Fridtjof%20Nansen.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bartolomeu-Dias-217x300.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toussaint-Louverture.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20du%20pr%C3%A9sident%20Alexandre%20P%C3%A9tion.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sim%C3%B3n%20Bol%C3%ADvar.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miguel%20Hidalgo%20retrato.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mexico.JoseMariaMorelos.01.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jos%C3%A9%20Mart%C3%AD%20retrato%20hecho%20en%201869.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General%20George%20Washington.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Jefferson.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Gandhi.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20photo%20of%20Dr.%20Kwame%20Nkrumah%20%281%29.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amilcar%20Cabral.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sukarno.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ho%20Chi%20Minh%20-%201946%20Portrait.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Napol%C3%A9on_Bonaparte_par_Paul_Delaroche.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Julius_Caesar.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Alexander_the_Great.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Horatio_Nelson.webp",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Arthur_Wellesley,_Duke_of_Wellington_(4673879).jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulysses_grant_001.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Patton.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dwight_D._Eisenhower,_official_Presidential_portrait.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_General_Douglas_MacArthur.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Georgy_Zhukov.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mustafa_Kemal_Atat%C3%BCrk.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%9D%B4%EC%88%9C%EC%8B%A0.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tamerlane_image.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Scipio_Africanus_the_Elder.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1st_Duke_of_Marlborough.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_II_of_Prussia.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joan_of_arc.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlemagne.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SOCRATES.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plato_portrait.svg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aristotle_Altemps_Inv8575.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gandhara_Buddha_(tnm).jpeg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Avicenna_(980_-_1037).jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/St-thomas-aquinas.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rene_Descartes.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Marx.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nietzsche1882_smaller.jpeg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Jacques_Rousseau_(painted_portrait).jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_David_Hume_Esq_(4672915).jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Locke_(4673783).jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gottfried_Wilhelm_Leibniz_c1700.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Lord_Bacon_(4672400).jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Thomas_Hobbes_Malmesburiensis_(4670898).jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Seifert_Hypatia.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Denis_Diderot_by_Claude_Bornet.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Albert_Einstein.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Marie_Curie.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isaac_Newton.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Darwin.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Pasteur-portrait.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Galileo_Galilei_(Justus_Sustermans).jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikola_Tesla,_by_Sarony,_1890.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ada_Lovelace_portrait.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Faraday.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Niels_Bohr_Portrait.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dmitri_Mendeleev.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolaus_Copernicus_portrait.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine_Lavoisier.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Kepler_1610.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Archimedes.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakespeare.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moliere_-_Nicolas_Mignard.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jane_Austen_cropped.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Dickens_1842.jpeg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L.N.Tolstoy_Prokudin-Gorsky.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jules_Verne_by_Nadar.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Edgar_Allan_Poe_2.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Kahlil_Gibran.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Emily_dickinson.png",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Oscar_Wilde_Sarony.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Franz_Kafka_1917.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandre_Dumas_by_Nadar.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_Neruda_1966.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Maya_Angelou,_2008.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumi_portrait.jpg",
+      "reason": "Téléchargement impossible après 5 tentatives"
+    }
+  ]
+}
