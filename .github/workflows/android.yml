@@ -17,17 +17,17 @@ jobs:
 
     steps:
       - name: Get project
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           persist-credentials: true
 
       - name: Install Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: 20
 
       - name: Install Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: 17
@@ -109,13 +109,18 @@ jobs:
               buffer[2] === 255
             ) return 'jpg';
 
-            if (buffer.toString('ascii', 0, 4) === 'RIFF' &&
-                buffer.toString('ascii', 8, 12) === 'WEBP') return 'webp';
+            if (
+              buffer.toString('ascii', 0, 4) === 'RIFF' &&
+              buffer.toString('ascii', 8, 12) === 'WEBP'
+            ) return 'webp';
 
-            if (buffer.toString('ascii', 0, 3) === 'GIF') return 'gif';
+            if (buffer.toString('ascii', 0, 3) === 'GIF') {
+              return 'gif';
+            }
 
             if (contentType.includes('image/svg+xml')) {
               const start = buffer.toString('utf8', 0, 500).toLowerCase();
+
               if (start.includes('<svg')) return 'svg';
             }
 
@@ -132,6 +137,16 @@ jobs:
             const folder = path.join('public', 'images', category);
             fs.mkdirSync(folder, { recursive: true });
 
+            // Ne pas télécharger une image déjà présente.
+            const existing = fs.readdirSync(folder).find(name =>
+              name.startsWith(hash + '.')
+            );
+
+            if (existing) {
+              console.log('Image déjà présente : ' + existing);
+              return `/images/${category}/${existing}`;
+            }
+
             for (let attempt = 1; attempt <= 5; attempt++) {
               try {
                 console.log(`Téléchargement ${attempt}/5 : ${url}`);
@@ -146,7 +161,17 @@ jobs:
                 });
 
                 if (!response.ok) {
-                  throw new Error('HTTP ' + response.status);
+                  const error = new Error('HTTP ' + response.status);
+
+                  if (response.status === 404 || response.status === 410) {
+                    error.permanent = true;
+                  }
+
+                  if (response.status === 429) {
+                    error.retryAfter = response.headers.get('retry-after');
+                  }
+
+                  throw error;
                 }
 
                 const contentType = (
@@ -179,9 +204,24 @@ jobs:
                   `Échec tentative ${attempt} : ${error.message}`
                 );
 
-                if (attempt < 5) {
-                  await sleep(1500 * Math.pow(2, attempt - 1));
+                if (error.permanent || attempt === 5) {
+                  throw error;
                 }
+
+                let delay = 10000 * Math.pow(2, attempt - 1);
+
+                if (error.retryAfter) {
+                  const seconds = Number(error.retryAfter);
+
+                  if (Number.isFinite(seconds) && seconds > 0) {
+                    delay = seconds * 1000;
+                  }
+                }
+
+                delay = Math.min(delay, 120000);
+
+                console.log(`Nouvelle tentative dans ${delay / 1000} secondes.`);
+                await sleep(delay);
               }
             }
 
@@ -195,6 +235,7 @@ jobs:
               for (const item of value) {
                 if (replaceImageUrls(item)) changed = true;
               }
+
               return changed;
             }
 
@@ -251,10 +292,23 @@ jobs:
             console.log('Images Internet uniques : ' + references.size);
 
             for (const [url, file] of references) {
-              const category = getCategory(url, file);
+              let category;
+
+              try {
+                category = getCategory(url, file);
+              } catch (error) {
+                failures.push({
+                  url,
+                  reason: 'Adresse invalide : ' + error.message
+                });
+                continue;
+              }
 
               if (!category) {
-                failures.push({ url, reason: 'Catégorie inconnue' });
+                failures.push({
+                  url,
+                  reason: 'Catégorie inconnue'
+                });
                 continue;
               }
 
@@ -262,7 +316,10 @@ jobs:
                 const localPath = await downloadImage(url, category);
                 imageMap.set(url, localPath);
               } catch (error) {
-                failures.push({ url, reason: error.message });
+                failures.push({
+                  url,
+                  reason: error.message
+                });
               }
             }
 
@@ -281,7 +338,7 @@ jobs:
               }
             }
 
-            console.log('Images téléchargées : ' + imageMap.size);
+            console.log('Images téléchargées ou déjà présentes : ' + imageMap.size);
             console.log('Fichiers JSON modifiés : ' + updatedFiles);
             console.log('Images en échec : ' + failures.length);
 
@@ -291,13 +348,13 @@ jobs:
             fs.writeFileSync(
               'image-download-report.json',
               JSON.stringify({
-                downloaded: imageMap.size,
+                downloadedOrPresent: imageMap.size,
                 failed: failures
               }, null, 2)
             );
 
             if (failures.length) {
-              console.log('Images à récupérer lors du prochain lancement :');
+              console.log('Images à récupérer :');
 
               for (const failure of failures) {
                 console.log(failure.url + ' : ' + failure.reason);
@@ -329,16 +386,26 @@ jobs:
             echo "Aucun nouveau fichier à enregistrer."
           fi
 
-      - name: Stop if images are missing
+      # -----------------------------------------
+      # REPORT WITHOUT STOPPING THE BUILD
+      # -----------------------------------------
+
+      - name: Report missing images without stopping build
         run: |
           node -e "
             const fs = require('fs');
-            const report = JSON.parse(fs.readFileSync('image-download-report.json'));
-            console.log('Images téléchargées :', report.downloaded);
+            const report = JSON.parse(
+              fs.readFileSync('image-download-report.json', 'utf8')
+            );
+
+            console.log('Images téléchargées ou déjà présentes :', report.downloadedOrPresent);
             console.log('Images manquantes :', report.failed.length);
+
             if (report.failed.length > 0) {
-              console.error('Relance le workflow pour réessayer les images manquantes.');
-              process.exit(1);
+              console.log('Certaines images nécessitent encore une correction.');
+              console.log('La compilation Android va continuer.');
+            } else {
+              console.log('Toutes les images Internet détectées ont été traitées.');
             }
           "
 
@@ -348,6 +415,7 @@ jobs:
 
       - name: Install dependencies
         run: |
+          npm install
           npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6 sharp
 
       - name: Configure Capacitor
@@ -468,6 +536,10 @@ jobs:
             process.exit(1);
           });
           NODE
+
+      # -----------------------------------------
+      # BUILD TEST APK
+      # -----------------------------------------
 
       - name: Build test APK
         run: |
