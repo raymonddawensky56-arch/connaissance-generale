@@ -364,7 +364,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Franklin.png",
+    "imageUrl": "/images/people/3a849c93642399de33ac09a0.png",
     "imageAlt": "Portrait de Benjamin Franklin",
     "translations": {
       "fr": {
@@ -634,7 +634,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Samuel_Morse.jpg",
+    "imageUrl": "/images/people/19fcbfe3d73409625d6df1f7.jpg",
     "imageAlt": "Portrait de Samuel Morse",
     "translations": {
       "fr": {
@@ -724,7 +724,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfred_Nobel3.jpg",
+    "imageUrl": "/images/people/404c591466d48190d285ae98.jpg",
     "imageAlt": "Portrait d'Alfred Nobel",
     "translations": {
       "fr": {
@@ -904,7 +904,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hedy_Lamarr,_1939.jpg",
+    "imageUrl": "/images/people/8f9ac93103ac2a30194543b8.jpg",
     "imageAlt": "Portrait de Hedy Lamarr",
     "translations": {
       "fr": {
@@ -1534,7 +1534,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Arkwright.jpg",
+    "imageUrl": "/images/people/0ca239c7e0cfc3b132ede588.jpg",
     "imageAlt": "Portrait de Richard Arkwright",
     "translations": {
       "fr": {
@@ -1714,7 +1714,7 @@
     "categoryId": "people",
     "seriesId": "PEO-008",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Garrett_Morgan.jpg",
+    "imageUrl": "/images/people/ba24d6ad6bca39772560b543.jpg",
     "imageAlt": "Portrait de Garrett Morgan",
     "translations": {
       "fr": {

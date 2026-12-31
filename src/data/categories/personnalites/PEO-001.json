@@ -364,7 +364,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "A",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Victoria.jpg",
+    "imageUrl": "/images/people/44e76694000dd7ac79f9378e.jpg",
     "imageAlt": "Photographie de Queen Victoria",
     "translations": {
       "fr": {
@@ -454,7 +454,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "B",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TheodoreRoosevelt.jpg",
+    "imageUrl": "/images/people/f999b22da60de0e9f1852dcc.jpg",
     "imageAlt": "Photographie de Theodore Roosevelt",
     "translations": {
       "fr": {
@@ -634,7 +634,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Picture%20of%20Winston%20Churchill.jpg",
+    "imageUrl": "/images/people/6c5ac6df93034d1ef123cfed.jpg",
     "imageAlt": "Photographie de Winston Churchill",
     "translations": {
       "fr": {
@@ -1354,7 +1354,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "D",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Luther%20King%2C%20Jr%20-%20NARA%20-%20559202.jpg",
+    "imageUrl": "/images/people/220c672628093779fdfe11ab.jpg",
     "imageAlt": "Photographie de Martin Luther King Jr.",
     "translations": {
       "fr": {
@@ -1624,7 +1624,7 @@
     "categoryId": "people",
     "seriesId": "PEO-001",
     "correctOptionId": "C",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Golda%20Meir.jpg",
+    "imageUrl": "/images/people/194ae0b260de6a60415d3f6b.jpg",
     "imageAlt": "Photographie de Golda Meir",
     "translations": {
       "fr": {
