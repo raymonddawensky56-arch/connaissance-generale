@@ -1,357 +1,241 @@
+name: Global Quiz Android Build
 
-      - name: Download and prepare offline images
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+jobs:
+  build-android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+
+    steps:
+      - name: Get project
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Download offline images
         run: |
           node <<'NODE'
           const fs = require('fs');
           const path = require('path');
           const crypto = require('crypto');
 
-          const ROOT = 'src/data/categories';
-          const MAX_NEW_DOWNLOADS = 50;
-          const imageMap = new Map();
-          const failures = [];
-          let newDownloads = 0;
+          const root = 'src/data/categories';
+          const map = new Map();
+          const failed = [];
+          const MAX = 50;
+          let count = 0;
 
-          const waits = [5000, 10000, 20000, 40000];
+          const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-          function sleep(ms) {
-            return new Promise(resolve => setTimeout(resolve, ms));
+          function files(dir) {
+            if (!fs.existsSync(dir)) throw Error('Dossier introuvable: ' + dir);
+            return fs.readdirSync(dir, {withFileTypes:true}).flatMap(e => {
+              const p = path.join(dir,e.name);
+              return e.isDirectory() ? files(p) :
+                e.isFile() && e.name.endsWith('.json') ? [p] : [];
+            });
           }
 
-          async function getJsonFiles(dir) {
-            if (!fs.existsSync(dir)) {
-              throw new Error('Dossier introuvable : ' + dir);
-            }
-
-            let result = [];
-
-            for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-              const full = path.join(dir, entry.name);
-
-              if (entry.isDirectory()) {
-                result.push(...await getJsonFiles(full));
-              } else if (entry.isFile() && entry.name.endsWith('.json')) {
-                result.push(full);
-              }
-            }
-
-            return result;
-          }
-
-          function getCategory(url, file) {
-            const host = new URL(url).hostname.toLowerCase();
-            const lowerFile = file.toLowerCase();
-
-            if (host === 'flagcdn.com' || host.endsWith('.flagcdn.com')) {
-              return 'flags';
-            }
-
-            if (host === 'commons.wikimedia.org') {
-              return 'people';
-            }
-
-            if (lowerFile.includes('flags') || lowerFile.includes('flag')) {
-              return 'flags';
-            }
-
-            if (lowerFile.includes('people')) {
-              return 'people';
-            }
-
+          function category(url,file) {
+            const host = new URL(url).hostname;
+            if (host.includes('flagcdn.com')) return 'flags';
+            if (host === 'commons.wikimedia.org') return 'people';
+            if (/flag/i.test(file)) return 'flags';
+            if (/people/i.test(file)) return 'people';
             return null;
           }
 
-          function detectExtension(buffer, contentType) {
-            if (buffer.length >= 8 &&
-                buffer.subarray(0, 8).equals(
-                  Buffer.from([137,80,78,71,13,10,26,10])
-                )) return 'png';
-
-            if (buffer.length >= 3 &&
-                buffer[0] === 255 &&
-                buffer[1] === 216 &&
-                buffer[2] === 255) return 'jpg';
-
-            if (buffer.toString('ascii', 0, 4) === 'RIFF' &&
-                buffer.toString('ascii', 8, 12) === 'WEBP') return 'webp';
-
-            if (buffer.toString('ascii', 0, 3) === 'GIF') return 'gif';
-
-            if (contentType.includes('image/svg+xml') &&
-                buffer.toString('utf8', 0, 500).toLowerCase().includes('<svg')) {
-              return 'svg';
-            }
-
+          function extension(b,type) {
+            if (b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))) return 'png';
+            if (b[0]===255 && b[1]===216 && b[2]===255) return 'jpg';
+            if (b.toString('ascii',0,4)==='RIFF' && b.toString('ascii',8,12)==='WEBP') return 'webp';
+            if (b.toString('ascii',0,3)==='GIF') return 'gif';
+            if (type.includes('image/svg+xml') && b.toString().includes('<svg')) return 'svg';
             return null;
           }
 
-          function getRetryAfterMs(value) {
-            if (!value) return 0;
+          async function download(url,cat) {
+            const hash = crypto.createHash('sha256').update(url).digest('hex').slice(0,24);
+            const dir = `public/images/${cat}`;
+            fs.mkdirSync(dir,{recursive:true});
 
-            const seconds = Number(value);
+            const old = fs.readdirSync(dir).find(n => n.startsWith(hash+'.'));
+            if (old) return `/images/${cat}/${old}`;
 
-            if (Number.isFinite(seconds) && seconds > 0) {
-              return seconds * 1000;
-            }
-
-            const date = Date.parse(value);
-
-            if (Number.isFinite(date)) {
-              return Math.max(0, date - Date.now());
-            }
-
-            return 0;
-          }
-
-          async function downloadImage(url, category) {
-            const hash = crypto.createHash('sha256')
-              .update(url)
-              .digest('hex')
-              .slice(0, 24);
-
-            const folder = path.join('public', 'images', category);
-            fs.mkdirSync(folder, { recursive: true });
-
-            const existing = fs.readdirSync(folder).find(name =>
-              name.startsWith(hash + '.')
-            );
-
-            if (existing) {
-              console.log('Image déjà présente : ' + existing);
-              return {
-                localPath: `/images/${category}/${existing}`,
-                downloaded: false
-              };
-            }
-
-            if (newDownloads >= MAX_NEW_DOWNLOADS) {
-              throw new Error('LOT_SUIVANT');
-            }
-
-            for (let attempt = 1; attempt <= 5; attempt++) {
-              let retryAfter = 0;
-
+            for (let i=0;i<4;i++) {
+              const controller = new AbortController();
+              const timer = setTimeout(() => controller.abort(),25000);
               try {
-                console.log(`Téléchargement ${attempt}/5 : ${url}`);
-
-                const response = await fetch(url, {
-                  redirect: 'follow',
-                  headers: {
-                    'User-Agent': 'GlobalQuizOfflineImages/1.0',
-                    'Accept': 'image/*,*/*;q=0.8'
-                  },
-                  signal: AbortSignal.timeout(60000)
+                const res = await fetch(url,{
+                  signal:controller.signal,
+                  headers:{'User-Agent':'GlobalQuiz/1.0','Accept':'image/*'}
                 });
-
-                if (!response.ok) {
-                  const error = new Error('HTTP ' + response.status);
-
-                  if (response.status === 404 || response.status === 410) {
-                    error.permanent = true;
-                  }
-
-                  if (response.status === 429) {
-                    error.is429 = true;
-                    retryAfter = getRetryAfterMs(
-                      response.headers.get('retry-after')
-                    );
-                  }
-
-                  throw error;
+                if (!res.ok) {
+                  const e = Error('HTTP '+res.status);
+                  if ([404,410].includes(res.status)) e.permanent = true;
+                  if (res.status===429) e.retry = res.headers.get('retry-after');
+                  throw e;
                 }
-
-                const contentType = (
-                  response.headers.get('content-type') || ''
-                ).toLowerCase();
-
-                const buffer = Buffer.from(await response.arrayBuffer());
-
-                if (!buffer.length) {
-                  throw new Error('Fichier vide');
+                const type = (res.headers.get('content-type')||'').toLowerCase();
+                const b = Buffer.from(await res.arrayBuffer());
+                const ext = extension(b,type);
+                if (!ext) throw Error('Format invalide');
+                const name = `${hash}.${ext}`;
+                fs.writeFileSync(path.join(dir,name),b);
+                return `/images/${cat}/${name}`;
+              } catch(e) {
+                if (e.permanent || i===3) throw e;
+                let delay = Math.min(5000*2**i,60000);
+                if (e.retry) {
+                  const n = Number(e.retry);
+                  if (Number.isFinite(n) && n>0) delay = Math.min(n*1000,60000);
                 }
-
-                const extension = detectExtension(buffer, contentType);
-
-                if (!extension) {
-                  throw new Error('Format image non reconnu');
-                }
-
-                const filename = `${hash}.${extension}`;
-                const destination = path.join(folder, filename);
-
-                fs.writeFileSync(destination, buffer);
-
-                newDownloads++;
-
-                console.log(
-                  `Image enregistrée : ${newDownloads}/${MAX_NEW_DOWNLOADS}`
-                );
-
-                await sleep(1000);
-
-                return {
-                  localPath: `/images/${category}/${filename}`,
-                  downloaded: true
-                };
-
-              } catch (error) {
-                console.log(
-                  `Échec tentative ${attempt}/5 : ${error.message}`
-                );
-
-                if (error.permanent || attempt === 5) {
-                  throw error;
-                }
-
-                let delay = waits[attempt - 1];
-
-                if (error.is429 && retryAfter > 0) {
-                  if (retryAfter > 300000) {
-                    throw new Error(
-                      '429 : délai serveur supérieur à 5 minutes. Report à la prochaine exécution.'
-                    );
-                  }
-
-                  delay = Math.max(delay, retryAfter);
-                }
-
-                console.log(
-                  `Nouvelle tentative dans ${Math.ceil(delay / 1000)} secondes.`
-                );
-
+                console.log(e.message,'Nouvel essai dans',delay/1000,'secondes');
                 await sleep(delay);
+              } finally {
+                clearTimeout(timer);
               }
             }
-
-            throw new Error('Téléchargement impossible');
           }
 
-          function replaceImageUrls(value) {
-            let changed = false;
-
-            if (Array.isArray(value)) {
-              for (const item of value) {
-                if (replaceImageUrls(item)) changed = true;
-              }
-              return changed;
-            }
-
-            if (!value || typeof value !== 'object') return false;
-
-            if (
-              typeof value.imageUrl === 'string' &&
-              imageMap.has(value.imageUrl)
-            ) {
-              value.imageUrl = imageMap.get(value.imageUrl);
-              changed = true;
-            }
-
-            for (const child of Object.values(value)) {
-              if (replaceImageUrls(child)) changed = true;
-            }
-
-            return changed;
+          function replace(v) {
+            if (Array.isArray(v)) return v.forEach(replace);
+            if (!v || typeof v !== 'object') return;
+            if (typeof v.imageUrl==='string' && map.has(v.imageUrl))
+              v.imageUrl = map.get(v.imageUrl);
+            Object.values(v).forEach(replace);
           }
 
           async function main() {
-            const files = await getJsonFiles(ROOT);
-            const references = new Map();
+            const jsonFiles = files(root);
+            const refs = new Map();
 
-            for (const file of files) {
-              const data = JSON.parse(fs.readFileSync(file, 'utf8'));
-
-              function collect(value) {
-                if (Array.isArray(value)) {
-                  value.forEach(collect);
-                  return;
-                }
-
-                if (!value || typeof value !== 'object') return;
-
-                if (
-                  typeof value.imageUrl === 'string' &&
-                  /^https?:\/\//i.test(value.imageUrl)
-                ) {
-                  if (!references.has(value.imageUrl)) {
-                    references.set(value.imageUrl, file);
-                  }
-                }
-
-                Object.values(value).forEach(collect);
+            for (const file of jsonFiles) {
+              const data = JSON.parse(fs.readFileSync(file,'utf8'));
+              function collect(v) {
+                if (Array.isArray(v)) return v.forEach(collect);
+                if (!v || typeof v !== 'object') return;
+                if (typeof v.imageUrl==='string' && /^https?:\/\//i.test(v.imageUrl))
+                  refs.set(v.imageUrl,file);
+                Object.values(v).forEach(collect);
               }
-
               collect(data);
             }
 
-            console.log('Fichiers JSON : ' + files.length);
-            console.log('Images Internet restantes : ' + references.size);
-
-            for (const [url, file] of references) {
-              let category;
-
+            for (const [url,file] of refs) {
+              if (count>=MAX) break;
+              count++;
               try {
-                category = getCategory(url, file);
-
-                if (!category) {
-                  failures.push({
-                    url,
-                    reason: 'Catégorie inconnue'
-                  });
-                  continue;
-                }
-
-                const result = await downloadImage(url, category);
-                imageMap.set(url, result.localPath);
-
-              } catch (error) {
-                if (error.message === 'LOT_SUIVANT') {
-                  failures.push({
-                    url,
-                    reason: 'En attente du prochain lot'
-                  });
-                } else {
-                  failures.push({
-                    url,
-                    reason: error.message
-                  });
-                }
+                const cat = category(url,file);
+                if (!cat) throw Error('Catégorie inconnue');
+                map.set(url,await download(url,cat));
+              } catch(e) {
+                failed.push({url,reason:e.message});
+                console.log('Échec:',url,e.message);
               }
             }
 
-            let updatedFiles = 0;
-
-            for (const file of files) {
-              const data = JSON.parse(fs.readFileSync(file, 'utf8'));
-
-              if (replaceImageUrls(data)) {
-                fs.writeFileSync(
-                  file,
-                  JSON.stringify(data, null, 2) + '\n'
-                );
-                updatedFiles++;
-              }
+            for (const file of jsonFiles) {
+              const data = JSON.parse(fs.readFileSync(file,'utf8'));
+              replace(data);
+              fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n');
             }
 
-            fs.mkdirSync('public/images/flags', { recursive: true });
-            fs.mkdirSync('public/images/people', { recursive: true });
+            fs.writeFileSync('image-download-report.json',JSON.stringify({
+              processed:count,
+              downloadedOrPresent:map.size,
+              failed
+            },null,2));
 
-            fs.writeFileSync(
-              'image-download-report.json',
-              JSON.stringify({
-                downloadedOrPresent: imageMap.size,
-                downloadedThisRun: newDownloads,
-                failed: failures
-              }, null, 2)
-            );
-
-            console.log('Nouvelles images téléchargées : ' + newDownloads);
-            console.log('Images locales réutilisées ou préparées : ' + imageMap.size);
-            console.log('Fichiers JSON modifiés : ' + updatedFiles);
-            console.log('Images encore à traiter : ' + failures.length);
+            console.log('Traitées:',count,'Converties:',map.size,'Échecs:',failed.length);
           }
 
-          main().catch(error => {
-            console.error(error);
-            process.exit(1);
-          });
+          main().catch(e=>{console.error(e);process.exit(1)});
           NODE
+
+      - name: Save images in GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/images src/data/categories image-download-report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Save offline images [skip ci]"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Install dependencies
+        run: |
+          npm install
+          npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6 sharp
+
+      - name: Configure Capacitor
+        run: |
+          cat > capacitor.config.ts <<'EOF'
+          import type { CapacitorConfig } from '@capacitor/cli';
+          const config: CapacitorConfig = {
+            appId: 'com.globalquiz.app',
+            appName: 'Global Quiz',
+            webDir: 'dist'
+          };
+          export default config;
+          EOF
+
+      - name: Build web app
+        run: npm run build
+
+      - name: Prepare Android
+        run: |
+          if [ ! -d android ]; then npx cap add android; fi
+          npx cap sync android
+
+      - name: Generate Android icons
+        run: |
+          node <<'NODE'
+          const sharp = require('sharp');
+          const fs = require('fs');
+          const path = require('path');
+          const logo = 'public/global-quiz-logo.webp';
+          if (!fs.existsSync(logo)) throw Error('Logo introuvable: '+logo);
+          const root = 'android/app/src/main/res';
+          const sizes = {mdpi:48,hdpi:72,xhdpi:96,xxhdpi:144,xxxhdpi:192};
+          async function main() {
+            for (const [density,size] of Object.entries(sizes)) {
+              const dir = path.join(root,'mipmap-'+density);
+              fs.mkdirSync(dir,{recursive:true});
+              for (const name of ['ic_launcher','ic_launcher_round'])
+                await sharp(logo).resize(size,size,{fit:'contain',background:'#0f2b5b'})
+                  .png().toFile(path.join(dir,name+'.png'));
+            }
+          }
+          main().catch(e=>{console.error(e);process.exit(1)});
+          NODE
+
+      - name: Build test APK
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Save APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Global-Quiz-test-APK
+          path: android/app/build/outputs/apk/debug/app-debug.apk
